@@ -885,3 +885,11 @@ html[data-consent="ask"] .ag-plain { display: none; }
 .guide-fig { margin: 12px 0 20px; }
 .guide-fig img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
 .guide-fig figcaption { margin-top: 4px; }
+/* Phone menu: scrollable panel, collapsible Guides group */
+.nav-panel { max-height: calc(100dvh - 60px); overflow-y: auto; -webkit-overflow-scrolling: touch; }
+.nav-group-btn { display: flex; width: 100%; align-items: center; justify-content: space-between; padding: 14px 20px; background: none; border: 0; border-bottom: 1px solid var(--line); color: var(--text); font: inherit; font-weight: 600; font-size: 1.05rem; text-align: left; cursor: pointer; }
+.nav-group-btn .caret { font-size: .8em; opacity: .7; transition: transform .15s; }
+.nav-group.open .nav-group-btn .caret { transform: rotate(180deg); }
+.nav-sub { display: none; list-style: none; margin: 0; padding: 0; background: var(--bg); }
+.nav-group.open .nav-sub { display: block; }
+.nav-sub a { padding-left: 36px; font-size: .98rem; font-weight: 500; }

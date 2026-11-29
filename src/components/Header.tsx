@@ -1,13 +1,13 @@
 import Link from 'next/link';
 import { FEATURES, NAV, NAV_CTA, SITE } from '@/lib/config';
-import { MobileNav } from './MobileNav';
+import { MobileNav, type MobileItem } from './MobileNav';
 import { HeaderSearch } from './HeaderSearch';
 
 const Heart = () => <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden fill="currentColor"><path d="M12 21s-7.5-4.6-9.5-9.2C1 8.3 3.2 5 6.6 5c1.9 0 3.4 1 4.4 2.4C12 6 13.5 5 15.4 5 18.8 5 21 8.3 20.5 11.8 19.5 16.4 12 21 12 21z"/></svg>;
 
 export function Header() {
-  const mobile: { href: string; label: string }[] = [
-    ...NAV.flatMap((n): { href: string; label: string }[] => ('menu' in n ? [{ href: n.href, label: n.label }, ...n.menu.filter((m) => m.href !== n.href).map((m) => ({ href: m.href, label: `· ${m.label}` }))] : [{ href: n.href, label: n.label }])),
+  const mobile: MobileItem[] = [
+    ...NAV.map((n): MobileItem => ('menu' in n ? { href: n.href, label: n.label, children: n.menu.map((m) => ({ href: m.href, label: m.label })) } : { href: n.href, label: n.label })),
     ...(FEATURES.realMoney ? [{ href: NAV_CTA.href, label: NAV_CTA.label }] : []),
     { href: '/favorites', label: 'Favourites' },
   ];
