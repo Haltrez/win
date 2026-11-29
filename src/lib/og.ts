@@ -35,7 +35,7 @@ export async function artUrl(image: string | null | undefined, w: number, h: num
 }
 
 /** The drop mark, for the centre of the home card. */
-export const DROP_MARK = `data:image/svg+xml;base64,${Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" viewBox="9 6 46 54"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd83d"/><stop offset=".55" stop-color="#ffa41c"/><stop offset="1" stop-color="#ff5a1f"/></linearGradient></defs><path d="M32 9C32 9 15 29 15 40a17 17 0 0 0 34 0C49 29 32 9 32 9Z" fill="url(#g)"/><ellipse cx="25" cy="34" rx="3.2" ry="6" fill="#fff" opacity=".28" transform="rotate(25 25 34)"/><circle cx="50" cy="15" r="3" fill="#ffc23a"/><circle cx="14" cy="18" r="2.2" fill="#ffc23a"/></svg>').toString('base64')}`;
+export const DROP_MARK = `data:image/svg+xml;base64,${Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" viewBox="9 6 46 54"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ddf74"/><stop offset=".55" stop-color="#4BB543"/><stop offset="1" stop-color="#2f8f2a"/></linearGradient></defs><path d="M32 9C32 9 15 29 15 40a17 17 0 0 0 34 0C49 29 32 9 32 9Z" fill="url(#g)"/><ellipse cx="25" cy="34" rx="3.2" ry="6" fill="#fff" opacity=".28" transform="rotate(25 25 34)"/><circle cx="50" cy="15" r="3" fill="#4BB543"/><circle cx="14" cy="18" r="2.2" fill="#4BB543"/></svg>').toString('base64')}`;
 
 /** Brand fonts for share cards (Sora 800 for headings, Inter 600 for text), loaded once per instance. */
 let fontCache: Promise<{ name: string; data: ArrayBuffer; weight: 600 | 800; style: 'normal' }[]> | null = null;

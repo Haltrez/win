@@ -25,10 +25,10 @@ export default async function OGImage() {
           {tiles.slice(0, 5).map((t, i) => (t ? <img key={`r${i}`} src={t} width={240} height={180} alt="" /> : null))}
         </div>
         <div style={{ position: 'absolute', inset: 0, display: 'flex', background: 'rgba(11,13,18,.45)' }} />
-        <div style={{ position: 'absolute', left: 315, top: 95, width: 570, height: 440, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', borderRadius: 32, background: 'rgba(11,13,18,.95)', border: '2px solid rgba(255,190,60,.45)', boxShadow: '0 30px 80px rgba(0,0,0,.7)' }}>
+        <div style={{ position: 'absolute', left: 315, top: 95, width: 570, height: 440, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', borderRadius: 32, background: 'rgba(11,13,18,.95)', border: '2px solid rgba(75,181,67,.55)', boxShadow: '0 30px 80px rgba(0,0,0,.7)' }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={DROP_MARK} width={120} height={140} alt="" />
-          <div style={{ display: 'flex', marginTop: 18, fontSize: 76, fontWeight: 800, fontFamily: 'Sora', color: '#fff' }}>Scatter<span style={{ color: '#ffb21a', marginLeft: 18 }}>Drop</span></div>
+          <div style={{ display: 'flex', marginTop: 18, fontSize: 76, fontWeight: 800, fontFamily: 'Sora', color: '#fff' }}>Scatter<span style={{ color: '#4BB543', marginLeft: 18 }}>Drop</span></div>
           <div style={{ display: 'flex', marginTop: 10, fontSize: 30, fontWeight: 600, color: '#e5e7eb' }}>{slots.length} free slot demos</div>
         </div>
       </div>

@@ -41,7 +41,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ categor
           ))}
         </div>
         <div style={{ position: 'absolute', left: 300, top: 498, width: 600, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
-          <div style={{ display: 'flex', padding: '12px 28px', borderRadius: 999, background: 'rgba(11,13,18,.9)', border: '1px solid rgba(255,190,60,.45)', fontSize: label.length > 22 ? 28 : 34, fontWeight: 800, fontFamily: 'Sora', color: '#ffc23a' }}>{label}</div>
+          <div style={{ display: 'flex', padding: '12px 28px', borderRadius: 999, background: 'rgba(11,13,18,.9)', border: '1px solid rgba(75,181,67,.55)', fontSize: label.length > 22 ? 28 : 34, fontWeight: 800, fontFamily: 'Sora', color: '#4BB543' }}>{label}</div>
           <div style={{ display: 'flex', marginTop: 12, fontSize: 22, color: '#e5e7eb', fontWeight: 600 }}>{getCategorySlots(c).length} slots ranked · scatterdrop.com</div>
         </div>
       </div>

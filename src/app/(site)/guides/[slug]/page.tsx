@@ -37,8 +37,6 @@ export default async function GuidePage({ params }: { params: Promise<P> }) {
       <article className="prose">
         <h1>{g.title}</h1>
         <p className="muted small">By <Link href="/about">{a.name}</Link> · Updated {fmtDate(g.updatedAt)} · {g.readingMinutes} min read</p>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="guide-hero" src={`/og/guide/${g.slug}`} alt="" width={1200} height={630} />
         <div dangerouslySetInnerHTML={{ __html: g.html }} />
       </article>
       {g.casinos === 'sweeps' ? <CasinoModule casinos={getCasinos().filter((c) => c.sweeps)} title="Sweepstakes casinos we work with" context={`guide:${g.slug}`} /> : g.casinos === 'all' ? <CasinoModule casinos={getCasinos()} title="Where to play it" context={`guide:${g.slug}`} /> : null}

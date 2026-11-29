@@ -29,7 +29,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ provide
           {art ? <img src={art} width={600} height={450} alt="" /> : <div style={{ display: 'flex', width: 600, height: 450, background: '#1f2937', alignItems: 'center', justifyContent: 'center', fontSize: 56, fontWeight: 800, fontFamily: 'Sora' }}>{s.name}</div>}
         </div>
         <div style={{ position: 'absolute', left: 300, top: 498, width: 600, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
-          <div style={{ display: 'flex', padding: '12px 26px', borderRadius: 999, background: 'rgba(11,13,18,.88)', border: '1px solid rgba(255,190,60,.45)', fontSize: 30, fontWeight: 800, fontFamily: 'Sora', color: '#ffc23a' }}>{facts || `${p?.name ?? ''} slot`}</div>
+          <div style={{ display: 'flex', padding: '12px 26px', borderRadius: 999, background: 'rgba(11,13,18,.88)', border: '1px solid rgba(75,181,67,.55)', fontSize: 30, fontWeight: 800, fontFamily: 'Sora', color: '#4BB543' }}>{facts || `${p?.name ?? ''} slot`}</div>
           <div style={{ display: 'flex', marginTop: 12, fontSize: 22, color: '#e5e7eb', fontWeight: 600 }}>Free demo · scatterdrop.com</div>
         </div>
       </div>

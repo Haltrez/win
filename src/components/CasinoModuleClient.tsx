@@ -18,7 +18,7 @@ const EN: CasinoLabels = {
   noPartner: "We don't have a licensed partner casino carrying this game yet. You can still play it in free demo mode on this page.",
   unavailable: 'Not available in your country',
   infoNote: 'Shown for information only: these casinos do not accept players from your country, so there are no offers or links for them here.',
-  allTitle: 'All our partners', allNote: 'Every casino we work with. Offers and links open only in the countries each casino accepts; the greyed-out ones don\'t accept players from your country.', vpn: 'VPN-friendly',
+  allTitle: 'All our partners', allNote: 'Every casino we work with. Each casino only accepts players from certain countries, so some of these links won\'t open an offer where you are.', vpn: 'VPN-friendly',
   checked: 'What we checked', pros: 'Good', cons: 'Watch out for', method: 'How we rate casinos', checkedOn: 'Facts checked {date} on the operator\'s site and the regulator\'s register.',
 };
 /** Visitors from these countries see the offshore notice (our partners are not licensed there). */
@@ -137,7 +137,7 @@ export function CasinoModuleClient({ casinos, title, context, slotName, t, all }
                     {o.sub ? <p className="casino-offer-sub">{o.sub}</p> : null}
                     {c.trust ? <ul className="casino-trust">{trustPills(c.trust).map((p) => <li key={p} className={p.startsWith('+') ? 'pos' : undefined}>{p.replace(/^\+/, '')}</li>)}</ul> : null}
                     {!c.sweeps ? <p className="casino-vpn">★ {L.vpn}</p> : null}
-                    <span className="btn btn-outline casino-get is-off" aria-disabled="true">{c.cta ?? ctaFor(o.title, L.getBonus)}</span>
+                    <a className="btn btn-primary casino-get" href={`/go/${c.slug}?src=all-partners`} rel="sponsored nofollow noopener" target="_blank" data-event="affiliate_click">{c.cta ?? ctaFor(o.title, L.getBonus)}</a>
                     <p className="casino-unavail-line">{L.unavailable}</p>
                   </li>
                 );

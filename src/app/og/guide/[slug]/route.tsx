@@ -1,46 +1,56 @@
 import { ImageResponse } from 'next/og';
-import { getGuide, getGuides } from '@/lib/data';
-import { OG, OG_HEADERS, ogFonts } from '@/lib/og';
+import { getGuide, getGuides, getSlotBySlug, getSlots } from '@/lib/data';
+import { getCategory, getCategorySlots } from '@/lib/categories';
+import { OG, OG_HEADERS, artUrl, ogFonts } from '@/lib/og';
+import type { Slot } from '@/lib/types';
 
-/** 1200x630 thumbnail per guide: dark card, green accent, category label, title and a topic glyph. Used on guide cards, as the share image and in the Article schema. */
+/** 1200x630 thumbnail per guide: real slot artwork (the slots the guide covers) over a blurred, tinted background, with a small category label. No title text – the card shows that. */
 export const runtime = 'nodejs';
 export const revalidate = 604800;
 export const dynamicParams = true;
 export function generateStaticParams() { return getGuides().map((g) => ({ slug: g.slug })); }
 
 const G = '#4BB543';
-const LABEL: Record<string, string> = { basics: 'Slot basics', mechanics: 'Mechanics explained', strategy: 'Bankroll & strategy', 'responsible-gambling': 'Responsible gambling', regional: 'By country', providers: 'Studios', comparisons: 'Comparisons' };
+const LABEL: Record<string, string> = { basics: 'Slot basics', mechanics: 'Mechanics', strategy: 'Strategy', 'responsible-gambling': 'Play safe', regional: 'By country', providers: 'Studios', comparisons: 'Comparison' };
 
-/** A simple glyph per category so thumbnails differ at a glance. */
-function Glyph({ cat }: { cat: string }) {
-  const s = { display: 'flex' } as const;
-  switch (cat) {
-    case 'mechanics': return <div style={{ ...s, flexWrap: 'wrap', width: 170, gap: 10 }}>{Array.from({ length: 9 }, (_, i) => <div key={i} style={{ display: 'flex', width: 50, height: 50, background: i === 4 ? G : 'rgba(255,255,255,.08)', border: `2px solid ${i === 4 ? G : 'rgba(255,255,255,.14)'}` }} />)}</div>;
-    case 'strategy': return <div style={{ ...s, alignItems: 'flex-end', gap: 12, height: 170 }}>{[60, 95, 75, 130, 170].map((h, i) => <div key={i} style={{ display: 'flex', width: 28, height: h, background: i === 4 ? G : 'rgba(255,255,255,.12)' }} />)}</div>;
-    case 'responsible-gambling': return <div style={{ ...s, width: 170, height: 170, border: `10px solid ${G}`, borderRadius: 999, alignItems: 'center', justifyContent: 'center', fontSize: 72, fontWeight: 800, color: G, fontFamily: 'Sora' }}>18+</div>;
-    case 'regional': return <div style={{ ...s, width: 170, height: 170, border: `6px solid rgba(255,255,255,.14)`, borderRadius: 999, alignItems: 'center', justifyContent: 'center' }}><div style={{ display: 'flex', width: 80, height: 80, background: G, borderRadius: 999 }} /></div>;
-    case 'comparisons': return <div style={{ ...s, gap: 14 }}><div style={{ display: 'flex', width: 78, height: 170, background: 'rgba(255,255,255,.1)' }} /><div style={{ display: 'flex', width: 78, height: 170, background: G }} /></div>;
-    case 'providers': return <div style={{ ...s, width: 170, height: 170, alignItems: 'center', justifyContent: 'center', fontSize: 110, fontWeight: 800, color: G, fontFamily: 'Sora' }}>S</div>;
-    default: return <div style={{ ...s, width: 170, height: 170, alignItems: 'center', justifyContent: 'center', fontSize: 96, fontWeight: 800, color: G, fontFamily: 'Sora' }}>%</div>;
-  }
+/** Slots to picture: the guide's own, then its related lists, then top-rated – always 4 with artwork. */
+function pick(g: ReturnType<typeof getGuide>): Slot[] {
+  const out: Slot[] = [];
+  const add = (s?: Slot) => { if (s?.image && !out.some((x) => x.slug === s.slug)) out.push(s); };
+  (g?.relatedSlots ?? []).forEach((slug) => add(getSlotBySlug(slug)));
+  (g?.relatedCategories ?? []).forEach((c) => { const cat = getCategory(c); if (cat) getCategorySlots(cat).slice(0, 6).forEach(add); });
+  // deterministic filler so every guide looks different: offset by the slug
+  const seed = [...(g?.slug ?? '')].reduce((a, ch) => a + ch.charCodeAt(0), 0);
+  const all = getSlots().filter((s) => s.image);
+  for (let i = 0; out.length < 3 && i < all.length; i++) add(all[(seed + i * 37) % all.length]);
+  return out.slice(0, 3);
 }
 
 export async function GET(_req: Request, { params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const g = getGuide(slug);
   if (!g) return new Response('Not found', { status: 404 });
-  const title = g.title.length > 80 ? g.title.slice(0, 77).replace(/\s+\S*$/, '') + '…' : g.title;
-  const size = title.length > 60 ? 44 : title.length > 40 ? 52 : 60;
+  const slots = pick(g);
+  const [bg, ...tiles] = await Promise.all([artUrl(slots[0]?.image, 1200, 630, 34), ...slots.map((s) => artUrl(s.image, 320, 240))]);
   return new ImageResponse(
     (
-      <div style={{ width: '100%', height: '100%', display: 'flex', background: 'linear-gradient(135deg, #111823 0%, #0b0f17 100%)', color: '#fff', fontFamily: 'Inter', position: 'relative' }}>
-        <div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, width: 14, background: G, display: 'flex' }} />
-        <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '60px 70px 60px 84px', width: 840 }}>
-          <div style={{ display: 'flex', fontSize: 22, fontWeight: 600, letterSpacing: 4, color: G, textTransform: 'uppercase' }}>{LABEL[g.category] ?? 'Guide'}</div>
-          <div style={{ display: 'flex', marginTop: 18, fontSize: size, lineHeight: 1.12, fontWeight: 800, fontFamily: 'Sora', letterSpacing: -1 }}>{title}</div>
-          <div style={{ display: 'flex', marginTop: 28, fontSize: 24, color: '#9aa7b8', fontWeight: 600 }}>{g.readingMinutes} min read · scatterdrop.com</div>
+      <div style={{ width: '100%', height: '100%', display: 'flex', position: 'relative', background: '#0b0f17', fontFamily: 'Inter' }}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        {bg ? <img src={bg} width={OG.w} height={OG.h} style={{ position: 'absolute', left: 0, top: 0 }} alt="" /> : null}
+        <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(90deg, rgba(75,181,67,.35) 0%, rgba(11,15,23,.1) 45%, rgba(11,15,23,.55) 100%)', display: 'flex' }} />
+        <div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, width: 16, background: G, display: 'flex' }} />
+        <div style={{ position: 'absolute', left: 80, top: 64, display: 'flex', gap: 20 }}>
+          {tiles.map((t, i) => (
+            <div key={i} style={{ display: 'flex', width: 320, height: 240, overflow: 'hidden', border: '2px solid rgba(255,255,255,.18)', boxShadow: '0 16px 40px rgba(0,0,0,.6)', transform: `rotate(${(i % 2 ? 1 : -1) * 2}deg)` }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              {t ? <img src={t} width={320} height={240} alt="" /> : <div style={{ display: 'flex', width: 320, height: 240, background: '#1f2937' }} />}
+            </div>
+          ))}
         </div>
-        <div style={{ position: 'absolute', right: 90, top: 0, bottom: 0, display: 'flex', alignItems: 'center' }}><Glyph cat={g.category} /></div>
+        <div style={{ position: 'absolute', left: 80, top: 360, display: 'flex', flexDirection: 'column' }}>
+          <div style={{ display: 'flex', padding: '10px 22px', background: G, color: '#03140a', fontSize: 26, fontWeight: 800, fontFamily: 'Sora', letterSpacing: 2, textTransform: 'uppercase' }}>{LABEL[g.category] ?? 'Guide'}</div>
+          <div style={{ display: 'flex', marginTop: 120, fontSize: 24, color: 'rgba(255,255,255,.85)', fontWeight: 600 }}>scatterdrop.com · {g.readingMinutes} min read</div>
+        </div>
       </div>
     ),
     { width: OG.w, height: OG.h, headers: OG_HEADERS, fonts: await ogFonts().catch(() => undefined) },
