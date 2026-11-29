@@ -71,7 +71,8 @@
   "cons": [
    "Anjouan licence, a lighter regulator than MGA or UKGC",
    "Not available in the US or UK"
-  ]
+  ],
+  "cta": "Get up to $700"
  },
  {
   "slug": "wildz",
@@ -148,7 +149,7 @@
    "Fast withdrawals",
    "Big game library"
   ],
-  "cta": "Claim bonus",
+  "cta": "Get €500 + 200 spins",
   "facts": [
    "MGA licence",
    "Casino and sportsbook"
@@ -258,7 +259,7 @@
   "name": "Casino.Click",
   "logo": "/casinos/casinoclick.svg",
   "sweeps": true,
-  "cta": "Play for free",
+  "cta": "Claim 22 free SC",
   "licenses": [
    "US sweepstakes & social casino – free to play, no purchase necessary"
   ],
@@ -461,7 +462,7 @@
   "pros": [
    "Newest Wildz Group brand"
   ],
-  "cta": "Claim bonus",
+  "cta": "Get 100% up to $500",
   "facts": [
    "MGA licence",
    "Launched June 2026"
@@ -478,7 +479,7 @@
   "name": "FreeSpin.com",
   "logo": "/casinos/freespin.webp",
   "sweeps": true,
-  "cta": "Play for free",
+  "cta": "Claim 20 free SC",
   "licenses": [
    "US sweepstakes & social casino – free to play, no purchase necessary"
   ],
@@ -654,7 +655,7 @@
   "pros": [
    "Crypto-first casino"
   ],
-  "cta": "Visit MetaWin",
+  "cta": "Play at MetaWin",
   "offer": {
    "default": {
     "title": "Crypto casino",
@@ -865,13 +866,14 @@
    "Bank withdrawals take 3–10 days",
    "Max bet $5 while a bonus is active",
    "Very large wins can be paid in monthly instalments"
-  ]
+  ],
+  "cta": "Get 5 BTC + 180 spins"
  },
  {
   "slug": "cashy",
   "promoCode": "SCATTERDROP",
   "name": "Cashy",
-  "logo": "/casinos/cashy.webp",
+  "logo": "/casinos/cashy-dark.webp",
   "licenses": [
    "Licence details on the casino's site"
   ],
@@ -1010,7 +1012,8 @@
    "Bank withdrawals take 3–10 days",
    "Max bet $10 while a bonus is active",
    "Current welcome deal is cashback rather than a deposit match"
-  ]
+  ],
+  "cta": "Get 150% up to $3,000"
  },
  {
   "slug": "7bit",
@@ -1303,7 +1306,8 @@
   "cons": [
    "Withdrawal cap of 0.16 BTC a week and 0.64 BTC a month",
    "Max bet 16 µBTC per spin on the welcome package"
-  ]
+  ],
+  "cta": "Get 325% + 250 spins"
  },
  {
   "slug": "mirax",
@@ -1593,7 +1597,8 @@
    "Withdrawal cap of €10,000 a week",
    "Free spins wins carry 45x wagering",
    "Cards and bank transfers take 3–7 days"
-  ]
+  ],
+  "cta": "Get 325% + 150 spins"
  },
  {
   "slug": "playamo",
@@ -1868,6 +1873,7 @@
    "payout": "Payouts under 5 min",
    "checked": "2026-11-25",
    "regulator": "Curaçao"
-  }
+  },
+  "cta": "Get €200 + 50 spins"
  }
 ]
