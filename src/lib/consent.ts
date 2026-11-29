@@ -1,0 +1,2 @@
+/** EEA, UK and Switzerland: analytics cookies only after consent. Elsewhere analytics runs by default. */
+export const CONSENT_COUNTRIES = 'AT,BE,BG,HR,CY,CZ,DK,EE,FI,FR,DE,GR,HU,IE,IT,LV,LT,LU,MT,NL,PL,PT,RO,SK,SI,ES,SE,IS,LI,NO,GB,CH';

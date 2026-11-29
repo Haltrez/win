@@ -111,7 +111,6 @@ export default async function SlotPage({ params }: { params: Promise<Params> }) 
   const casinos = getCasinosForProvider(p.slug);
   const series = getSeries(s);
   const related = getRelatedSlots(s).filter((r) => !series.some((x) => x.slug === r.slug));
-  const moreFromProvider = getSlotsByProvider(p.slug).filter((x) => x.slug !== s.slug && !series.some((y) => y.slug === x.slug) && !related.some((y) => y.slug === x.slug)).slice(0, 10);
   const cats = getCategoriesForSlot(s);
   const comparisons = getComparisons().filter((c) => c.a.slug === s.slug || c.b.slug === s.slug);
   const guides = pickGuides(s);
@@ -213,39 +212,17 @@ export default async function SlotPage({ params }: { params: Promise<Params> }) 
 
 
 
-      <h2>Explore more</h2>
-      <div className="link-groups">
-        {series.length ? (
-          <section>
-            <h3>{seriesLabel(s)} series</h3>
-            <ul className="inline-links">{series.map((x) => <li key={x.slug}><Link href={slotUrl(x)}>{x.name}</Link></li>)}</ul>
-          </section>
-        ) : null}
-        {comparisons.length ? (
-          <section>
-            <h3>Compare</h3>
-            <ul className="inline-links">{comparisons.slice(0, 6).map((c) => <li key={c.slug}><Link href={`/compare/${c.slug}`}>{c.a.slug === s.slug ? `vs ${c.b.name}` : `vs ${c.a.name}`}</Link></li>)}</ul>
-          </section>
-        ) : null}
-        {cats.length ? (
-          <section>
-            <h3>Featured in</h3>
-            <ul className="inline-links">{cats.slice(0, 6).map((c) => <li key={c.slug}><Link href={`/best/${c.slug}`}>{c.title.replace(/\s+\d{4}$/, '')}</Link></li>)}</ul>
-          </section>
-        ) : null}
-        {moreFromProvider.length ? (
-          <section>
-            <h3>More from {p.name}</h3>
-            <ul className="inline-links">{moreFromProvider.slice(0, 8).map((x) => <li key={x.slug}><Link href={slotUrl(x)}>{x.name}</Link></li>)}</ul>
-          </section>
-        ) : null}
-        {guides.length ? (
-          <section>
-            <h3>Guides</h3>
-            <ul className="inline-links">{guides.map((g) => <li key={g.slug}><Link href={`/guides/${g.slug}`}>{g.title.split(/[:(]/)[0].trim()}</Link></li>)}</ul>
-          </section>
-        ) : null}
-      </div>
+      {/* Internal links kept in one slim row (lists, comparisons and guides are discovered from slot pages) */}
+      {series.length || comparisons.length || cats.length || guides.length ? (
+        <p className="also-see">
+          <span className="also-k">Also see:</span>
+          {series.slice(0, 3).map((x) => <Link key={x.slug} href={slotUrl(x)}>{x.name}</Link>)}
+          {comparisons.slice(0, 2).map((c) => <Link key={c.slug} href={`/compare/${c.slug}`}>{c.a.slug === s.slug ? `vs ${c.b.name}` : `vs ${c.a.name}`}</Link>)}
+          {cats.slice(0, 3).map((c) => <Link key={c.slug} href={`/best/${c.slug}`}>{c.title.replace(/\s+\d{4}$/, '')}</Link>)}
+          {guides.slice(0, 2).map((g) => <Link key={g.slug} href={`/guides/${g.slug}`}>{g.title.split(/[:(]/)[0].trim()}</Link>)}
+          <Link href={`/providers/${p.slug}`}>All {p.name} slots</Link>
+        </p>
+      ) : null}
 
       <FAQ items={autoFaq(s, p.name)} title={`${s.name} FAQ`} />
 

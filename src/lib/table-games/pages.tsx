@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
+import { TableArt } from '@/components/TableArt';
 import { CHART_COLS, HARD, SOFT, PAIRS } from './blackjack';
 import { PAY_21P3, PAY_PP } from './blackjack-side';
 import { PAYS } from './roulette';
@@ -43,14 +44,7 @@ const BlackjackChart = () => {
   );
 };
 
-const Icon = ({ d }: { d: ReactNode }) => <svg viewBox="0 0 100 100" aria-hidden>{d}</svg>;
-const ICONS: Record<GameKey, ReactNode> = {
-  blackjack: <Icon d={<><rect x="18" y="22" width="40" height="56" rx="6" fill="#fff" stroke="#c9c2ad" transform="rotate(-12 38 50)" /><text x="30" y="52" fontSize="26" fontWeight="800" fill="#c3202f" transform="rotate(-12 38 50)">A</text><rect x="44" y="24" width="40" height="56" rx="6" fill="#fff" stroke="#c9c2ad" transform="rotate(10 64 52)" /><text x="56" y="56" fontSize="26" fontWeight="800" fill="#15161a" transform="rotate(10 64 52)">K</text></>} />,
-  roulette: <Icon d={<><circle cx="50" cy="50" r="46" fill="#5a3a16" /><circle cx="50" cy="50" r="40" fill="#e2b358" /><circle cx="50" cy="50" r="36" fill="#14161c" />{Array.from({ length: 12 }, (_, i) => <path key={i} d={`M50 50 L${50 + 36 * Math.cos((i * 30 * Math.PI) / 180)} ${50 + 36 * Math.sin((i * 30 * Math.PI) / 180)} A36 36 0 0 1 ${50 + 36 * Math.cos(((i + 1) * 30 * Math.PI) / 180)} ${50 + 36 * Math.sin(((i + 1) * 30 * Math.PI) / 180)} Z`} fill={i % 2 ? '#b3152b' : '#14161c'} />)}<circle cx="50" cy="50" r="20" fill="#2a1c0a" stroke="#e2b358" strokeWidth="2" /><circle cx="50" cy="50" r="7" fill="#e2b358" /><circle cx="50" cy="19" r="4" fill="#fff" /></>} />,
-  baccarat: <Icon d={<><rect x="12" y="30" width="34" height="48" rx="5" fill="#fff" stroke="#c9c2ad" /><text x="18" y="60" fontSize="22" fontWeight="800" fill="#15161a">9</text><rect x="54" y="30" width="34" height="48" rx="5" fill="#fff" stroke="#c9c2ad" /><text x="60" y="60" fontSize="22" fontWeight="800" fill="#c3202f">8</text><circle cx="50" cy="20" r="9" fill="#e2b358" /></>} />,
-  'video-poker': <Icon d={<>{[0, 1, 2, 3, 4].map((i) => <rect key={i} x={8 + i * 17} y={34 - (i === 2 ? 6 : 0)} width="15" height="24" rx="2.5" fill={i % 2 ? '#fff' : '#f4f1e8'} stroke="#c9c2ad" />)}<rect x="6" y="66" width="88" height="14" rx="4" fill="#14161c" stroke="#e2b358" /><text x="50" y="77" fontSize="9" fontWeight="800" fill="#e2b358" textAnchor="middle">JACKS OR BETTER</text></>} />,
-  'casino-holdem': <Icon d={<>{[0, 1, 2].map((i) => <rect key={i} x={14 + i * 25} y="20" width="22" height="30" rx="3" fill="#fff" stroke="#c9c2ad" />)}<rect x="28" y="58" width="20" height="28" rx="3" fill="#fff" stroke="#c9c2ad" transform="rotate(-8 38 72)" /><rect x="50" y="58" width="20" height="28" rx="3" fill="#fff" stroke="#c9c2ad" transform="rotate(8 60 72)" /><circle cx="84" cy="74" r="9" fill="#c62828" stroke="#f3efe3" strokeWidth="2" strokeDasharray="4 3" /></>} />,
-};
+const ICONS = TableArt;
 
 export const GAME_PAGES: Record<GameKey, GamePage> = {
   blackjack: {

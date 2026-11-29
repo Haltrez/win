@@ -13,8 +13,7 @@ declare global {
 
 const PLAUSIBLE = process.env.NEXT_PUBLIC_PLAUSIBLE_DOMAIN;
 const GA = SITE.ga4;
-/** EEA, UK and Switzerland: analytics cookies only after consent. Elsewhere GA runs by default. */
-const CONSENT_COUNTRIES = 'AT,BE,BG,HR,CY,CZ,DK,EE,FI,FR,DE,GR,HU,IE,IT,LV,LT,LU,MT,NL,PL,PT,RO,SK,SI,ES,SE,IS,LI,NO,GB,CH';
+import { CONSENT_COUNTRIES } from '@/lib/consent';
 
 export function track(event: string, props: Record<string, string> = {}) {
   // Vercel custom events (Pro plan): affiliate clicks broken down by casino and placement, next to visitor numbers.

@@ -6,18 +6,19 @@ import { geoAllowed, geoExcluded } from '@/lib/geo-match';
 import { trustPills } from '@/lib/trust';
 
 /** Interface text; localised pages pass their own (see lib/i18n-dict.ts). */
-export type CasinoLabels = { title?: string; getBonus: string; tc: string; checking: string; none: string; partners: string; disclosure: string; note: string; playResponsibly: string; code: string; copy: string; offshoreTitle: string; offshoreText: string; noPartner?: string; showAll?: string; checked?: string; pros?: string; cons?: string; method?: string; checkedOn?: string; unavailable?: string; infoNote?: string };
+export type CasinoLabels = { title?: string; getBonus: string; tc: string; checking: string; none: string; partners: string; disclosure: string; note: string; playResponsibly: string; code: string; copy: string; offshoreTitle: string; offshoreText: string; noPartner?: string; showAll?: string; checked?: string; pros?: string; cons?: string; method?: string; checkedOn?: string; unavailable?: string; infoNote?: string; allTitle?: string; allNote?: string; vpn?: string };
 const EN: CasinoLabels = {
   getBonus: 'Claim bonus', tc: '18+ | T&Cs apply', checking: 'Checking which casinos are available in your country…',
   none: "None of our casino partners accept players from your location, so we don't show offers here. You can still play every slot in free demo mode.",
   partners: 'Our partners', disclosure: 'Affiliate disclosure',
-  note: "We may earn a commission from these links. Availability and bonuses depend on your country; check each casino's terms. Real-money play involves risk – you can lose your stake.",
+  note: 'Ad · 18+ · We may earn a commission from these links · T&Cs apply ·',
   playResponsibly: 'Play responsibly', code: 'Code', copy: 'Copy promo code {code}',
   offshoreTitle: 'Notice: offshore casinos',
   offshoreText: "The casinos shown here are offshore operators licensed in Curaçao. They are not licensed in your country. Check your local law before playing. If you have self-excluded through a national scheme (such as Spelpaus, OASIS, RGIAJ or BetStop), these casinos do not check it – please don't play.",
   noPartner: "We don't have a licensed partner casino carrying this game yet. You can still play it in free demo mode on this page.",
   unavailable: 'Not available in your country',
   infoNote: 'Shown for information only: these casinos do not accept players from your country, so there are no offers or links for them here.',
+  allTitle: 'All our partners', allNote: 'Every casino we work with. Offers and links open only in the countries each casino accepts; the greyed-out ones don\'t accept players from your country.', vpn: 'VPN-friendly',
   checked: 'What we checked', pros: 'Good', cons: 'Watch out for', method: 'How we rate casinos', checkedOn: 'Facts checked {date} on the operator\'s site and the regulator\'s register.',
 };
 /** Visitors from these countries see the offshore notice (our partners are not licensed there). */
@@ -38,7 +39,7 @@ function readGeo(): string | null {
 }
 
 /** Geo-aware partner table. Filters to operators licensed for the visitor's country (cookie set by proxy.ts). */
-export function CasinoModuleClient({ casinos, title, context, slotName, t }: { casinos: Casino[]; title: string; context: string; slotName?: string; t?: Partial<CasinoLabels> }) {
+export function CasinoModuleClient({ casinos, title, context, slotName, t, all }: { casinos: Casino[]; title: string; context: string; slotName?: string; t?: Partial<CasinoLabels>; all?: boolean }) {
   const L = { ...EN, ...t };
   const [geo, setGeo] = useState<string | null>(null);
   const enabled = FEATURES.realMoney;
@@ -49,7 +50,9 @@ export function CasinoModuleClient({ casinos, title, context, slotName, t }: { c
   // Offers are shown only once the visitor's country is known and a casino accepts it – never by default.
   const list = !FEATURES.geoFilter ? casinos.filter((c) => !geoExcluded(c.geos, region, geo)) : ready && geo ? casinos.filter((c) => geoAllowed(c.geos, region, geo)) : [];
   // Info-only cards: global brands that exclude this visitor's country fill the row up to 3 – logo and facts, no offer, no link.
-  const info = ready && geo ? casinos.filter((c) => c.geos.includes('*') && !list.includes(c)).slice(0, Math.max(0, 3 - list.length)) : [];
+  const info = ready && geo && !all ? casinos.filter((c) => c.geos.includes('*') && !list.includes(c)).slice(0, Math.max(0, 3 - list.length)) : [];
+  // "All our partners" (casinos/bonuses pages): every brand as a full card; the ones that don't accept this country get a greyed button instead of a link.
+  const rest = all ? casinos.filter((c) => !list.includes(c)) : [];
   if (!enabled) return null;
   const bonusFor = (c: Casino) => (geo && c.bonus[geo]) || (region && c.bonus[region]) || c.bonus.default;
   const offerFor = (c: Casino) => (geo && c.offer?.[geo]) || (region && c.offer?.[region]) || c.offer?.default || { title: bonusFor(c) };
@@ -76,7 +79,7 @@ export function CasinoModuleClient({ casinos, title, context, slotName, t }: { c
           {list.map((c, i) => {
             const o = offerFor(c);
             return (
-              <li key={c.slug} className="casino-tile">
+              <li key={c.slug} id={c.slug} className="casino-tile">
                 {c.badge ? <span className="casino-ribbon" title={BADGE_HELP[c.badge] ?? c.badge}>{c.badge}</span> : null}
                 <div className={`casino-tile-logo${c.logoLight ? ' light' : ''}`}>
                   {c.logo ? (
@@ -117,6 +120,31 @@ export function CasinoModuleClient({ casinos, title, context, slotName, t }: { c
           ))}
         </ol>
         {info.length ? <p className="muted small">{L.infoNote}</p> : null}
+        {all && rest.length ? (
+          <>
+            <h3 className="casinos-all-h">{L.allTitle}</h3>
+            <p className="muted small">{L.allNote}</p>
+            <ol className="casino-grid casino-grid-all">
+              {rest.map((c) => {
+                const o = c.offer?.default || { title: c.bonus.default };
+                return (
+                  <li key={c.slug} id={`all-${c.slug}`} className="casino-tile casino-off">
+                    <div className={`casino-tile-logo${c.logoLight ? ' light' : ''}`}>
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      {c.logo ? <img src={c.logo} alt={`${c.name} logo`} width={160} height={48} loading="lazy" /> : <strong>{c.name}</strong>}
+                    </div>
+                    <p className="casino-offer">{o.title}</p>
+                    {o.sub ? <p className="casino-offer-sub">{o.sub}</p> : null}
+                    {c.trust ? <ul className="casino-trust">{trustPills(c.trust).map((p) => <li key={p} className={p.startsWith('+') ? 'pos' : undefined}>{p.replace(/^\+/, '')}</li>)}</ul> : null}
+                    {!c.sweeps ? <p className="casino-vpn">★ {L.vpn}</p> : null}
+                    <span className="btn btn-outline casino-get is-off" aria-disabled="true">{c.cta ?? ctaFor(o.title, L.getBonus)}</span>
+                    <p className="casino-unavail-line">{L.unavailable}</p>
+                  </li>
+                );
+              })}
+            </ol>
+          </>
+        ) : null}
         {!showAll && list.length > 3 ? <button type="button" className="btn btn-ghost casino-more" onClick={() => setShowAll(true)}>{(L.showAll ?? 'Show all {n} casinos').replace('{n}', String(list.length))}</button> : null}
         </>
       )}

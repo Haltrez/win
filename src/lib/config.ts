@@ -50,12 +50,20 @@ export const RG = {
 const ALL_NAV = [
   { href: '/slots', label: 'Slots' },
   { href: '/table-games', label: 'Table games' },
-  { href: '/providers', label: 'Providers' },
-  { href: '/best', label: 'Best Slots' },
+  { href: '/best', label: 'Best slots' },
   { href: '/best/new-slots', label: 'New' },
-  { href: '/guides', label: 'Guides' },
-  { href: '/tools', label: 'Tools' },
-  { href: '/casinos', label: 'Casinos', realMoney: true },
+  { href: '/bonuses', label: 'Bonuses', realMoney: true },
+  { href: '/guides', label: 'Guides', menu: [
+    { href: '/guides', label: 'All guides' },
+    { href: '/tools', label: 'Tools' },
+    { href: '/providers', label: 'Providers' },
+    { href: '/slot-database', label: 'Slot RTP database' },
+    { href: '/compare', label: 'Slot comparisons' },
+    { href: '/glossary', label: 'Glossary' },
+  ] },
 ] as const;
+
+/** Right-hand header button (hidden when real-money features are off). */
+export const NAV_CTA = { href: '/casinos', label: 'Casinos' } as const;
 
 export const NAV = ALL_NAV.filter((n) => !('realMoney' in n) || FEATURES.realMoney);

@@ -68,7 +68,7 @@ export function Footer() {
         ) : null}
         <p className="legal" data-nosnippet="">
           {SITE.name} is an independent information site. We do not operate gambling services and you cannot gamble for real money on this
-          site. Demos use play money only.{FEATURES.realMoney ? ' Some links are affiliate links: we may earn a commission if you sign up with a casino, at no extra cost to you – this never affects our review scores.' : ''} Online gambling is restricted or illegal in some jurisdictions; check
+          site. Demos use play money only.{FEATURES.realMoney ? ' Some links are affiliate links: we may earn a commission if you sign up with a casino, at no extra cost to you – this never affects our review scores. Casino availability and bonuses depend on your country; check each casino\'s terms. Real-money play involves risk: you can lose your stake.' : ''} Online gambling is restricted or illegal in some jurisdictions; check
           your local laws. You must be {RG.minAge}+ (or the legal age in your country, if higher) to gamble.
         </p>
         <p className="legal">© {new Date().getFullYear()} {SITE.name}. Game names and trademarks belong to their respective owners.</p>

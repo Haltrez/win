@@ -8,6 +8,8 @@ export function ConsentBar({ countries }: { countries: string }) {
     let choice: string | null = null;
     try { choice = localStorage.getItem('ga_consent'); } catch { /* private mode */ }
     if (choice) return;
+    // New visitors answer inside the age gate; this bar is only for returning visitors who confirmed their age before the merged gate existed.
+    if (document.documentElement.dataset.age !== 'ok') return;
     const m = document.cookie.match(/(?:^|; )geo=([^;]+)/);
     const cc = m ? decodeURIComponent(m[1]).split('-')[0] : '';
     if (!cc || countries.split(',').includes(cc)) setShow(true);

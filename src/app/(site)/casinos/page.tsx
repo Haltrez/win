@@ -7,7 +7,13 @@ import { SITE } from '@/lib/config';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CasinoModule } from '@/components/CasinoModule';
 
-export const metadata = buildMetadata({ title: `Licensed Slot Casinos (${SITE.year}) – Bonuses Compared`, description: 'Compare licensed online casinos for slots: bonuses with full terms, wagering, licences and the providers each casino carries. 18+.', path: '/casinos' });
+export const metadata = buildMetadata({ title: `Licensed Slot Casinos (${SITE.year}) – Bonuses Compared`, description: 'Compare licensed online casinos for slots: bonuses with full terms, wagering, payout speed and licences. Filtered to casinos that accept players in your country. 18+.', path: '/casinos' });
+
+const GAME_LINKS = [
+  { href: '/casinos/blackjack', name: 'Best blackjack casinos', sub: '3:2 tables, S17, live dealers', icon: <svg width="34" height="34" viewBox="0 0 48 48" aria-hidden><rect x="9" y="8" width="22" height="32" rx="2" fill="#fff" transform="rotate(-10 20 24)" /><rect x="19" y="8" width="22" height="32" rx="2" fill="#4BB543" transform="rotate(8 30 24)" /><text x="25" y="30" fontSize="14" fontWeight="800" fill="#03140a" textAnchor="middle">A</text></svg> },
+  { href: '/casinos/roulette', name: 'Best roulette casinos', sub: 'Single zero, La Partage', icon: <svg width="34" height="34" viewBox="0 0 48 48" aria-hidden><circle cx="24" cy="24" r="21" fill="#1a1f2b" stroke="#4BB543" strokeWidth="3" /><circle cx="24" cy="24" r="9" fill="#4BB543" /><circle cx="24" cy="7" r="3" fill="#fff" /></svg> },
+  { href: '/casinos/baccarat', name: 'Best baccarat casinos', sub: 'Banker 0.95:1, Tie 9:1', icon: <svg width="34" height="34" viewBox="0 0 48 48" aria-hidden><rect x="6" y="10" width="17" height="26" rx="2" fill="#fff" /><rect x="25" y="10" width="17" height="26" rx="2" fill="#4BB543" /><text x="14" y="28" fontSize="12" fontWeight="800" fill="#03140a" textAnchor="middle">9</text><text x="33" y="28" fontSize="12" fontWeight="800" fill="#03140a" textAnchor="middle">8</text></svg> },
+];
 
 export default function Casinos() {
   if (!FEATURES.realMoney) notFound();
@@ -18,42 +24,19 @@ export default function Casinos() {
       <section className="prose">
         <p>We only list operators that hold a licence for your region and that we have an agreement with. Ranking is based on licensing, bonus fairness (wagering and caps), game selection, payment speed and responsible gambling tools – <Link href="/how-we-review">see our methodology</Link>. Bonuses always come with terms: read them before you deposit.</p>
       </section>
-      <CasinoModule casinos={getCasinos()} title="Casinos available to you" context="casinos" />
-      <section className="prose">
+      <CasinoModule casinos={getCasinos()} title="Casinos available to you" context="casinos" all />
+      <section>
         <h2>Casinos by game</h2>
-        <ul className="inline-links"><li><Link href="/casinos/blackjack">Best blackjack casinos</Link></li><li><Link href="/casinos/roulette">Best roulette casinos</Link></li><li><Link href="/casinos/baccarat">Best baccarat casinos</Link></li></ul>
-        <h2 id="reviews">Why we list each casino</h2>
-        <p>Facts below come from each operator&apos;s own site and the regulator&apos;s public register, checked on the date shown. Where we could not confirm something, it is left out rather than guessed.</p>
+        <div className="cards-3 casino-game-cards">
+          {GAME_LINKS.map((g) => (
+            <Link key={g.href} href={g.href} className="info-card">
+              {g.icon}
+              <span><h3>{g.name}</h3><span className="muted small">{g.sub}</span></span>
+            </Link>
+          ))}
+        </div>
       </section>
-      <section className="casino-reviews">
-        {getCasinos().filter((c) => c.trust || c.cons?.length).map((c) => (
-          <article key={c.slug} id={c.slug} className="casino-review">
-            <h3>{c.name}</h3>
-            <dl className="feature-list">
-              {c.trust?.since ? <div><dt>Running since</dt><dd>{c.trust.since} ({new Date().getFullYear() - c.trust.since} years)</dd></div> : null}
-              {c.trust?.payout ? <div><dt>Withdrawal time</dt><dd>{c.trust.payout}</dd></div> : null}
-              {c.trust?.wagering ? <div><dt>Bonus wagering</dt><dd>{c.trust.wagering}</dd></div> : null}
-              {c.trust?.minDeposit ? <div><dt>Min deposit</dt><dd>{c.trust.minDeposit}</dd></div> : null}
-              {c.trust?.maxCashout ? <div><dt>Max bonus cashout</dt><dd>{c.trust.maxCashout}</dd></div> : null}
-              {c.trust?.payments?.length ? <div><dt>Payments</dt><dd>{c.trust.payments.join(', ')}</dd></div> : null}
-              {c.trust?.regulator ? <div><dt>Licence</dt><dd>{c.trust.regulator}</dd></div> : null}
-              {c.trust?.support ? <div><dt>Support</dt><dd>{c.trust.support}</dd></div> : null}
-              {c.pros?.length ? <div><dt>Good</dt><dd>{c.pros.join(' · ')}</dd></div> : null}
-              {c.cons?.length ? <div><dt>Watch out for</dt><dd>{c.cons.join(' · ')}</dd></div> : null}
-            </dl>
-            {c.trust?.checked ? <p className="muted small">Checked {c.trust.checked}. Terms change – read them at the casino before you deposit.</p> : null}
-          </article>
-        ))}
-      </section>
-      <section className="prose">
-        <h2>Before you sign up</h2>
-        <ul>
-          <li>Check the licence number on the casino&apos;s footer against the regulator&apos;s public register.</li>
-          <li>Wagering requirements decide how much you must bet before withdrawing bonus winnings – lower is better.</li>
-          <li>Set deposit, loss and time limits as soon as you register. All licensed operators must offer them.</li>
-          <li>Never deposit money you need for bills or essentials, and never chase losses.</li>
-        </ul>
-      </section>
+      <p className="muted small">Looking for the offers only? See <Link href="/bonuses">all casino bonuses and promo codes</Link>.</p>
     </>
   );
 }

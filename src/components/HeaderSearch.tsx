@@ -10,7 +10,7 @@ const Icon = () => (
 );
 
 /**
- * Site-wide search in the header. Desktop: inline field with a dropdown. Phone: icon that opens a full-width bar.
+ * Site-wide search in the header: an icon that opens a full-width bar under the header (all screen sizes).
  * Uses the same static /search-index.json as the page search, fetched on first focus. Arrow keys + Enter, Esc closes.
  */
 export function HeaderSearch() {
@@ -40,7 +40,7 @@ export function HeaderSearch() {
     const init = new URLSearchParams(location.search).get('q');
     if (!init) return;
     setQ(init); load(); setOpen(true);
-    if (window.matchMedia('(max-width: 859px)').matches) setBar(true);
+    setBar(true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 

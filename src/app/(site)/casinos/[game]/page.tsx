@@ -89,7 +89,7 @@ export default async function CasinosForGame({ params }: { params: Promise<Param
         <p>{g.intro}</p>
         <p><Link className="btn btn-ghost" href={g.free}>Play {g.name.toLowerCase()} free first →</Link></p>
       </section>
-      <CasinoModule casinos={getCasinos()} title={`Play ${g.name.toLowerCase()} for real money`} context={`casinos:${game}`} />
+      <CasinoModule casinos={getCasinos()} title={`Play ${g.name.toLowerCase()} for real money`} context={`casinos:${game}`} all />
       <section className="prose">
         <h2>What to check before you deposit</h2>
         <dl className="feature-list">
