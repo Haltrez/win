@@ -7,6 +7,7 @@ import { SITE } from '@/lib/config';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CasinoModule } from '@/components/CasinoModule';
 import { FAQ } from '@/components/FAQ';
+import { CasinoReviewPage, casinoDescription, casinoTitle } from '@/components/CasinoReviewPage';
 
 /** "Best casinos for <table game>" pages: high-intent searches with a natural home next to our free tables. */
 const GAMES = {
@@ -66,21 +67,29 @@ const GAMES = {
   },
 } as const;
 
-type Params = { game: string };
+type Params = { slug: string };
 export const dynamicParams = false;
-export function generateStaticParams(): Params[] { return Object.keys(GAMES).map((game) => ({ game })); }
+export function generateStaticParams(): Params[] { return [...Object.keys(GAMES), ...getCasinos().map((c) => c.slug)].map((slug) => ({ slug })); }
 
 export async function generateMetadata({ params }: { params: Promise<Params> }) {
-  const { game } = await params;
+  const { slug: game } = await params;
   const g = GAMES[game as keyof typeof GAMES];
-  if (!g) return {};
+  if (!g) {
+    const c = getCasinos().find((x) => x.slug === game);
+    return c ? buildMetadata({ title: casinoTitle(c), description: casinoDescription(c), path: `/casinos/${c.slug}` }) : {};
+  }
   return buildMetadata({ title: g.title, description: g.description, path: `/casinos/${game}` });
 }
 
 export default async function CasinosForGame({ params }: { params: Promise<Params> }) {
-  const { game } = await params;
+  const { slug: game } = await params;
+  if (!FEATURES.realMoney) notFound();
   const g = GAMES[game as keyof typeof GAMES];
-  if (!g || !FEATURES.realMoney) notFound();
+  if (!g) {
+    const c = getCasinos().find((x) => x.slug === game);
+    if (!c) notFound();
+    return <CasinoReviewPage c={c} />;
+  }
   return (
     <>
       <Breadcrumbs items={[{ name: 'Casinos', path: '/casinos' }, { name: g.name, path: `/casinos/${game}` }]} />

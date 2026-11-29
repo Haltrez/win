@@ -81,14 +81,16 @@ export function CasinoModuleClient({ casinos, title, context, slotName, t, all }
             return (
               <li key={c.slug} id={c.slug} className="casino-tile">
                 {c.badge ? <span className="casino-ribbon" title={BADGE_HELP[c.badge] ?? c.badge}>{c.badge}</span> : null}
-                <div className={`casino-tile-logo${c.logoLight ? ' light' : ''}`}>
-                  {c.logo ? (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img src={c.logo} alt={`${c.name} logo`} width={160} height={48} />
-                  ) : <strong>{c.name}</strong>}
-                </div>
-                <p className="casino-offer">{o.title}</p>
-                {o.sub ? <p className="casino-offer-sub">{o.sub}</p> : null}
+                <a className="casino-tile-link" href={`/casinos/${c.slug}`} aria-label={`${c.name} bonus and review`}>
+                  <div className={`casino-tile-logo${c.logoLight ? ' light' : ''}`}>
+                    {c.logo ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={c.logo} alt={`${c.name} logo`} width={160} height={48} />
+                    ) : <strong>{c.name}</strong>}
+                  </div>
+                  <p className="casino-offer">{o.title}</p>
+                  {o.sub ? <p className="casino-offer-sub">{o.sub}</p> : null}
+                </a>
                 {c.trust ? <ul className="casino-trust">{trustPills(c.trust).map((p) => <li key={p} className={p.startsWith('+') ? 'pos' : undefined}>{p.replace(/^\+/, '')}</li>)}</ul> : c.facts?.length ? <p className="casino-facts">{c.facts.join(' · ')}</p> : null}
                 {c.promoCode ? <PromoCode code={c.promoCode} label={L.code} copyLabel={L.copy} /> : null}
                 <a className={`btn ${i === 0 ? 'btn-primary' : 'btn-outline'} casino-get`} href={`/go/${c.slug}?src=${encodeURIComponent(context)}&pos=${i + 1}`} rel="sponsored nofollow noopener" target="_blank" data-event="affiliate_click">
@@ -129,12 +131,14 @@ export function CasinoModuleClient({ casinos, title, context, slotName, t, all }
                 const o = c.offer?.default || { title: c.bonus.default };
                 return (
                   <li key={c.slug} id={`all-${c.slug}`} className="casino-tile casino-off">
-                    <div className={`casino-tile-logo${c.logoLight ? ' light' : ''}`}>
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      {c.logo ? <img src={c.logo} alt={`${c.name} logo`} width={160} height={48} loading="lazy" /> : <strong>{c.name}</strong>}
-                    </div>
-                    <p className="casino-offer">{o.title}</p>
-                    {o.sub ? <p className="casino-offer-sub">{o.sub}</p> : null}
+                    <a className="casino-tile-link" href={`/casinos/${c.slug}`} aria-label={`${c.name} bonus and review`}>
+                      <div className={`casino-tile-logo${c.logoLight ? ' light' : ''}`}>
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        {c.logo ? <img src={c.logo} alt={`${c.name} logo`} width={160} height={48} loading="lazy" /> : <strong>{c.name}</strong>}
+                      </div>
+                      <p className="casino-offer">{o.title}</p>
+                      {o.sub ? <p className="casino-offer-sub">{o.sub}</p> : null}
+                    </a>
                     {c.trust ? <ul className="casino-trust">{trustPills(c.trust).map((p) => <li key={p} className={p.startsWith('+') ? 'pos' : undefined}>{p.replace(/^\+/, '')}</li>)}</ul> : null}
                     {!c.sweeps ? <p className="casino-vpn">★ {L.vpn}</p> : null}
                     <a className="btn btn-primary casino-get" href={`/go/${c.slug}?src=all-partners`} rel="sponsored nofollow noopener" target="_blank" data-event="affiliate_click">{c.cta ?? ctaFor(o.title, L.getBonus)}</a>
