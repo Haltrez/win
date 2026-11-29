@@ -2,6 +2,8 @@
 title: "Mega Wheel Explained: Segments, Mega Multipliers and RTP"
 metaTitle: "Mega Wheel Explained: Segments, Multipliers & RTP"
 description: "How Pragmatic Play's Mega Wheel works: the 54-segment wheel with nine numbers, the Mega Lucky Number with multipliers up to 500x, payouts and the 96.51% RTP."
+image: "/guides/mega-wheel-explained.webp"
+imageCredit: "Pragmatic Play"
 category: basics
 author: editorial-team
 publishedAt: 2026-11-23

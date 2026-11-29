@@ -2,6 +2,7 @@
 title: "Baccarat Odds Explained: Banker, Player and Tie Compared"
 metaTitle: "Baccarat Odds: Banker vs Player vs Tie"
 description: "How often Banker, Player and Tie actually win in eight-deck baccarat, why Banker pays 0.95 to 1, the house edge of every bet, and why roadmaps and no-commission tables don't help."
+image: "/guides/table-baccarat.webp"
 category: strategy
 author: editorial-team
 publishedAt: 2026-11-21

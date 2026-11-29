@@ -2,6 +2,8 @@
 title: "Monopoly Live Explained: How It Works, the Bonus Board and RTP"
 metaTitle: "Monopoly Live Explained: Rules, Bonus Board & RTP"
 description: "How Evolution's Monopoly Live works: the money wheel, Chance cards, the 2 Rolls and 4 Rolls bonus on the 3D board with Mr. Monopoly, and the RTP per bet."
+image: "/guides/monopoly-live-explained.webp"
+imageCredit: "Evolution"
 category: basics
 author: editorial-team
 publishedAt: 2026-11-23

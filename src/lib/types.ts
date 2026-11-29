@@ -174,6 +174,9 @@ export interface Guide {
   relatedSlots?: string[];
   /** Show partner cards on the guide: 'sweeps' = US sweepstakes brands only (they stay hidden outside the US). */
   casinos?: 'sweeps' | 'all';
+  /** Official artwork for the thumbnail (path under /public); slot collage otherwise. */
+  image?: string;
+  imageCredit?: string;
   html: string;
   readingMinutes: number;
 }

@@ -2,6 +2,8 @@
 title: "Funky Time Explained: Rules, the Four Bonus Games and RTP"
 metaTitle: "Funky Time Explained: Rules, Bonus Games & RTP"
 description: "How Evolution's Funky Time works: the 64-segment wheel, the PLAY letter bets, Digit multipliers, and the four bonus games – Bar, Stayin' Alive, Disco and VIP Disco – plus RTP."
+image: "/guides/funky-time-explained.webp"
+imageCredit: "Evolution"
 category: basics
 author: editorial-team
 publishedAt: 2026-11-23

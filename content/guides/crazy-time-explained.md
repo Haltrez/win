@@ -2,6 +2,8 @@
 title: "Crazy Time Explained: Rules, Bonus Games, RTP and Max Win"
 metaTitle: "Crazy Time Explained: Rules, Bonus Games, RTP & Max Win"
 description: "How Evolution's Crazy Time works: the 54-segment wheel, Top Slot, the four bonus games (Coin Flip, Cash Hunt, Pachinko, Crazy Time), RTP per bet and the max multiplier."
+image: "/guides/crazy-time-explained.webp"
+imageCredit: "Evolution"
 category: basics
 author: editorial-team
 publishedAt: 2026-11-23

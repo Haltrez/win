@@ -882,3 +882,6 @@ html[data-consent="ask"] .ag-plain { display: none; }
 .casino-tile-link:hover { text-decoration: none; }
 .casino-tile-link:hover .casino-offer { color: var(--brand-text); }
 .casino-tile-link .casino-offer, .casino-tile-link .casino-offer-sub { margin-left: 0; margin-right: 0; }
+.guide-fig { margin: 12px 0 20px; }
+.guide-fig img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.guide-fig figcaption { margin-top: 4px; }

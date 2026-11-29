@@ -266,3 +266,11 @@ needs a human; 2–3 suggestions (outreach angles from new data, topic-queue ide
 - Every new guide opens with a two-sentence direct answer to the question in its title, before any heading. Figures in guides carry their source (provider sheet, regulator, or named study) in the sentence.
 - Every new slot review keeps the "key facts" table first; prose never contradicts the table.
 - Only bump a page's `updatedAt` when its content actually changes. Never bulk-touch dates.
+
+## Guide thumbnails (from 30 Nov 2026)
+
+Every guide gets a thumbnail automatically (`/og/guide/<slug>`): a collage of the slots it mentions (`relatedSlots` /
+`relatedCategories` – always set them). For a guide about one specific game or show (live game shows, table games),
+add official artwork instead: download it from the studio's own site (games.evolution.com, pragmaticplay.com – check
+robots.txt first, never Google Images or other review sites), save it as `public/guides/<slug>.webp` (1200×675), and
+set `image: "/guides/<slug>.webp"` and `imageCredit: "<Studio>"` in the frontmatter.

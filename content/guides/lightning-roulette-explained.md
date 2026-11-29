@@ -2,6 +2,8 @@
 title: "Lightning Roulette Explained: Multipliers, Payouts and RTP"
 metaTitle: "Lightning Roulette Explained: Multipliers, Payouts & RTP"
 description: "How Evolution's Lightning Roulette works: Lucky Numbers with 50x–500x multipliers, why straight-up bets pay 29:1 instead of 35:1, and what the 97.30% RTP really covers."
+image: "/guides/lightning-roulette-explained.webp"
+imageCredit: "Evolution"
 category: basics
 author: editorial-team
 publishedAt: 2026-11-23

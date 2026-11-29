@@ -110,5 +110,5 @@ export const article = (g: Guide, a: Author) => ({
   author: authorNode(a),
   publisher: { '@id': `${SITE.url}/#organization` },
   mainEntityOfPage: abs(`/guides/${g.slug}`),
-  image: { '@type': 'ImageObject', url: abs(`/og/guide/${g.slug}?v=2`), width: 1200, height: 630 },
+  image: { '@type': 'ImageObject', url: abs(`/og/guide/${g.slug}?v=3`), width: 1200, height: 630 },
 });

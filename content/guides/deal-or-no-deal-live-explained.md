@@ -2,6 +2,8 @@
 title: "Deal or No Deal Live Explained: Qualifying, Top-Up and the Banker's Offer"
 metaTitle: "Deal or No Deal Live Explained: How It Works & RTP"
 description: "How Evolution's Deal or No Deal Live works: the qualifying round, the top-up round, the 16 briefcases, the banker's three offers, and the RTP."
+image: "/guides/deal-or-no-deal-live-explained.webp"
+imageCredit: "Evolution"
 category: basics
 author: editorial-team
 publishedAt: 2026-11-23

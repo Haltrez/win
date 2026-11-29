@@ -2,6 +2,7 @@
 title: "Table Games House Edge Compared: Blackjack to Roulette"
 metaTitle: "Casino Table Games House Edge Compared"
 description: "The house edge of blackjack, video poker, baccarat, Casino Hold'em and roulette side by side, what the number means for your money, how skill changes it, and how table games compare with slots."
+image: "/guides/table-roulette.webp"
 category: strategy
 author: editorial-team
 publishedAt: 2026-11-21

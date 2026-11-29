@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<P> }) {
   const { slug } = await params;
   const g = getGuide(slug);
   if (!g) return {};
-  return buildMetadata({ title: [g.title, ...(g.metaTitle ? [g.metaTitle] : [])], description: g.description, path: `/guides/${g.slug}`, type: 'article', image: `${SITE.url}/og/guide/${g.slug}?v=2`, imageAlt: g.title, publishedTime: g.publishedAt, modifiedTime: g.updatedAt });
+  return buildMetadata({ title: [g.title, ...(g.metaTitle ? [g.metaTitle] : [])], description: g.description, path: `/guides/${g.slug}`, type: 'article', image: `${SITE.url}/og/guide/${g.slug}?v=3`, imageAlt: g.title, publishedTime: g.publishedAt, modifiedTime: g.updatedAt });
 }
 
 export default async function GuidePage({ params }: { params: Promise<P> }) {
@@ -37,6 +37,13 @@ export default async function GuidePage({ params }: { params: Promise<P> }) {
       <article className="prose">
         <h1>{g.title}</h1>
         <p className="muted small">By <Link href="/about">{a.name}</Link> · Updated {fmtDate(g.updatedAt)} · {g.readingMinutes} min read</p>
+        {g.image ? (
+          <figure className="guide-fig">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={g.image} alt={g.title} width={1200} height={675} />
+            {g.imageCredit ? <figcaption className="muted small">Image: {g.imageCredit}</figcaption> : null}
+          </figure>
+        ) : null}
         <div dangerouslySetInnerHTML={{ __html: g.html }} />
       </article>
       {g.casinos === 'sweeps' ? <CasinoModule casinos={getCasinos().filter((c) => c.sweeps)} title="Sweepstakes casinos we work with" context={`guide:${g.slug}`} /> : g.casinos === 'all' ? <CasinoModule casinos={getCasinos()} title="Where to play it" context={`guide:${g.slug}`} /> : null}

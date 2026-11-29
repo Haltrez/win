@@ -2,6 +2,8 @@
 title: "Sweet Bonanza CandyLand Explained: Sugar Bombs, Sweet Spins and Candy Drop"
 metaTitle: "Sweet Bonanza CandyLand Explained: Rules & Bonuses"
 description: "How Pragmatic Play's Sweet Bonanza CandyLand live game show works: the six bet spots, Sugar Bomb multipliers, Sweet Spins, Candy Drop, Bubble Surprise and the max win."
+image: "/guides/sweet-bonanza-candyland-explained.webp"
+imageCredit: "Pragmatic Play"
 category: basics
 author: editorial-team
 publishedAt: 2026-11-23

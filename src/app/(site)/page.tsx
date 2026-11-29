@@ -118,7 +118,7 @@ export default function Home() {
             <article key={g!.slug} className="info-card guide-card">
               <Link prefetch={false} href={`/guides/${g!.slug}`} className="guide-thumb" aria-hidden tabIndex={-1}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={`/og/guide/${g!.slug}?v=2`} alt="" width={600} height={315} loading="lazy" />
+                <img src={`/og/guide/${g!.slug}?v=3`} alt="" width={600} height={315} loading="lazy" />
               </Link>
               <h3><Link prefetch={false} href={`/guides/${g!.slug}`}>{g!.title}</Link></h3>
               <p className="muted small">{g!.description}</p>

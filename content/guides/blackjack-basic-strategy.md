@@ -2,6 +2,7 @@
 title: "Blackjack Basic Strategy: The Chart Explained Hand by Hand"
 metaTitle: "Blackjack Basic Strategy Chart Explained"
 description: "The full basic strategy chart for 6-deck blackjack where the dealer stands on soft 17, with the reasoning behind each row: when to hit, stand, double and split, and what every mistake costs."
+image: "/guides/table-blackjack.webp"
 category: strategy
 author: editorial-team
 publishedAt: 2026-11-21

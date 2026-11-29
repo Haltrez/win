@@ -2,6 +2,8 @@
 title: "Dream Catcher Explained: The Money Wheel, Multipliers and RTP"
 metaTitle: "Dream Catcher Explained: Wheel, Multipliers & RTP"
 description: "How Evolution's Dream Catcher works: the 54-segment money wheel with 1, 2, 5, 10, 20 and 40, the 2x and 7x multiplier segments, payouts and RTP."
+image: "/guides/dream-catcher-explained.webp"
+imageCredit: "Evolution"
 category: basics
 author: editorial-team
 publishedAt: 2026-11-23
