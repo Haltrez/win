@@ -48,7 +48,7 @@ New domain: grow steadily, never in bursts. Hard ceiling for ALL new indexable p
 ## Weekly mix (owner rule, from 30 Nov 2026)
 
 Depth over breadth. Each week: **~10 new slots** (step 1), **3 guides** (step 3), **2 decision pages** (step 3f),
-**30 deepened reviews** (step 3a), ~10 Spanish pages (step 3c). New slots are the part to cut if time runs short;
+**30 deepened reviews** (step 3a), ~5 Turkish + ~5 Spanish pages (step 3c). New slots are the part to cut if time runs short;
 deepening the most-visited reviews comes first.
 
 ## 1. New slots (target: ~10 per week – pick the best candidates, skip the rest for later weeks)
@@ -168,9 +168,19 @@ existing guides; 600–1,000 words; link to 3+ real slot pages and 1–2 `/best/
 queue. Use only data that is on the site or on official provider pages. Add new topic ideas to the end of the queue
 if you notice gaps.
 
-## 3c. Spanish pages (from 23 Nov 2026, once `src/lib/i18n.ts` exists on the deploy branch)
+## 3c. Turkish and Spanish pages
 
-Add **~10 Spanish game pages a week** (they count towards the pace ceiling). For each, write
+**From 30 Nov 2026 (owner decision): ~5 Turkish + ~5 Spanish pages a week.** Turkey gave half of all Google
+clicks in the week of 21–27 Nov at a 2% click rate (20x the site average), so Turkish comes first. Pick Turkish games
+in the order of the English deepen queue (`content/deepen-queue.md`) that have no Turkish page yet.
+
+Turkish pages: same rules as Spanish below, written to `content/i18n/tr/slots/<provider>/<slug>.json`, natural Turkish
+("slot", "demo", "ücretsiz oyna", "bedava döndürme", "bonus satın alma"); `description` ≤158 characters starting
+"<name> demo ücretsiz oyna" and naming the main feature; name the game and say "slot" in the first sentence of the
+review; no promise words ("garanti", "risksiz", "kolay para"). Turkish pages stay demo-only (no casino offers) – that's
+an owner setting, leave it. Check the page renders at `/tr/slots/<provider>/<slug>`.
+
+Spanish pages (~5 a week): For each, write
 `content/i18n/es/slots/<provider>/<slug>.json` with `description`, `review` and `features` translated from the English
 slot. Rules:
 - Pick popular games that have a demo and no Spanish page yet (Pragmatic Play, Hacksaw, Nolimit City, BGaming hits first).
