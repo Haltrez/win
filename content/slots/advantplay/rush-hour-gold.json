@@ -1,0 +1,59 @@
+{
+  "slug": "rush-hour-gold",
+  "name": "Rush Hour Gold",
+  "provider": "advantplay",
+  "rtp": 97.03,
+  "volatility": "medium",
+  "maxWin": 1500,
+  "releaseDate": "2024-10-25",
+  "releaseDatePrecision": "day",
+  "reels": "6x5",
+  "winType": "Scatter pays",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "scatter-pays",
+    "free-spins",
+    "multipliers",
+    "cascades",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Cascading reels",
+      "description": "Winning symbols are removed and new ones drop in."
+    },
+    {
+      "name": "Increasing multipliers",
+      "description": "Multipliers build during a cascade chain to accumulate rewards."
+    },
+    {
+      "name": "Collected scatters",
+      "description": "Collecting specific scatter symbols triggers Free Spins, where further collection boosts wins."
+    }
+  ],
+  "review": "Rush Hour Gold is an AdvantPlay slot that turns a motorway traffic jam into a 6x5 scatter-pays game, and the free demo shows its cascades in motion. Each cascade brings new symbols, and increasing multipliers accumulate rewards as the chain continues. Collecting specific scatter symbols triggers the Free Spins mode.\n\nDuring Free Spins, collecting symbols both enhances your wins and accumulates towards greater rewards. AdvantPlay publishes a 97.03% RTP, medium volatility and a 1,500x max win, so despite the big grid this is a low-ceiling game aimed at frequent cascade wins rather than a large single payout.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10058&lang=en-EN",
+  "pros": [
+    "Excellent 97.03% RTP – among the highest published",
+    "Lower volatility suits longer, steadier sessions",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Modest 1,500x max win",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/rush-hour-gold.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=rush-hour-gold"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "kingyo-riches",
+  "name": "Kingyo Riches",
+  "provider": "advantplay",
+  "rtp": 97.01,
+  "volatility": "medium-high",
+  "maxWin": 18600,
+  "releaseDate": "2024-07-31",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "winType": "20 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "asian",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Retriggering free spins",
+      "description": "The free spin mode gives more chances to win additional free spins."
+    },
+    {
+      "name": "Multiplier wilds",
+      "description": "Wild symbols carry multipliers that boost wins."
+    },
+    {
+      "name": "Sticky wilds",
+      "description": "Some wilds stay in place for following spins."
+    }
+  ],
+  "review": "Kingyo Riches is an AdvantPlay slot set in a goldfish pond, with 5x3 reels, 20 paylines and a free demo. The free spin mode can award more free spins as it runs, and multiplier wilds and sticky wilds appear to lift the payouts within it.\n\nAdvantPlay publishes a 97.01% RTP, medium-high volatility and an 18,600x max win, the same top prize the studio quotes in its own description. The multiplier design is the main driver, so the biggest results come from stacking the multiplier wilds during the free spins rather than from base game line wins.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10054&lang=en-EN",
+  "pros": [
+    "Excellent 97.01% RTP – among the highest published",
+    "Very high 18,600x win ceiling",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/kingyo-riches.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=kingyo-riches"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

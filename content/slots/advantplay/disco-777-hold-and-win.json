@@ -1,0 +1,58 @@
+{
+  "slug": "disco-777-hold-and-win",
+  "name": "Disco 777 Hold and Win",
+  "provider": "advantplay",
+  "rtp": 97.07,
+  "volatility": "medium-high",
+  "maxWin": 512000,
+  "releaseDate": "2025-04-11",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "winType": "10 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "hold-and-win"
+  ],
+  "themes": [
+    "music",
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Disco Ball trigger",
+      "description": "Landing enough Disco Balls starts the Hold and Win Bonus Game."
+    },
+    {
+      "name": "Bonus features",
+      "description": "Collecting more Disco Balls in the bonus activates features that boost the total."
+    },
+    {
+      "name": "Golden Disco Balls",
+      "description": "Gathering 15 Golden Disco Balls unlocks the 25,000x award."
+    }
+  ],
+  "review": "Disco 777 Hold and Win is an AdvantPlay slot that adds a hold-and-win bonus to the studio's earlier Disco 777, with 5x3 reels, 10 paylines and a free demo. Landing enough Disco Balls starts the Bonus Game, where more balls lock in and trigger special features that push the round's total higher.\n\nThe headline prize is the 25,000x award for gathering 15 Golden Disco Balls, though the published max win goes further: AdvantPlay lists a 512,000x max win, a 97.07% RTP and medium-high volatility. That ceiling is the highest in the studio's catalogue and explains why the game is built around collecting balls rather than line wins.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10071&lang=en-EN",
+  "pros": [
+    "Excellent 97.07% RTP – among the highest published",
+    "Very high 512,000x win ceiling",
+    "Second route to big wins via respins or jackpots"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/disco-777-hold-and-win.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=disco-777-hold-and-win"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

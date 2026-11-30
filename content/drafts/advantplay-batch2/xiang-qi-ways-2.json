@@ -1,0 +1,58 @@
+{
+  "slug": "xiang-qi-ways-2",
+  "name": "Xiang Qi Ways 2",
+  "provider": "advantplay",
+  "rtp": 97.04,
+  "volatility": "medium",
+  "maxWin": 2500,
+  "releaseDate": "2023-10-26",
+  "releaseDatePrecision": "day",
+  "reels": "3x4x5x4x3",
+  "winType": "720 ways",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "multipliers",
+    "cascades",
+    "grid-expansion"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Avalanche Reel",
+      "description": "Winning symbols are cleared and new ones cascade in."
+    },
+    {
+      "name": "Cascade multipliers",
+      "description": "Consecutive cascades can yield higher multipliers."
+    },
+    {
+      "name": "Expanding Reel",
+      "description": "The reels expand during the free games for more winning chances."
+    }
+  ],
+  "review": "Xiang Qi Ways 2 is an AdvantPlay slot based on Chinese chess, with a 3x4x5x4x3 layout, 720 ways and a free demo on the studio's site. The Avalanche Reel clears winning symbols and the cascading gameplay can yield higher multipliers as the chain continues.\n\nThe Expanding Reel feature opens up a larger layout during the free games, which is the same idea the studio later reused in Mahjong Roar and Royal Ace. AdvantPlay publishes a 97.04% RTP, medium volatility and a 2,500x max win. The chess-piece symbols and the dragon animation are the main difference from its two stablemates.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10042&lang=en-EN",
+  "pros": [
+    "Excellent 97.04% RTP – among the highest published",
+    "Lower volatility suits longer, steadier sessions",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/xiang-qi-ways-2.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=xiang-qi-ways-2"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

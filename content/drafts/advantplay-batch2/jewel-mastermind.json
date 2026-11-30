@@ -1,0 +1,59 @@
+{
+  "slug": "jewel-mastermind",
+  "name": "Jewel Mastermind",
+  "provider": "advantplay",
+  "rtp": 97.04,
+  "volatility": "medium",
+  "maxWin": 162,
+  "releaseDate": "2023-08-17",
+  "releaseDatePrecision": "day",
+  "reels": "4x3",
+  "winType": "9 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "respins"
+  ],
+  "themes": [
+    "crime",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Special Symbol respins",
+      "description": "The Special Symbol can trigger from any position and spins repeatedly for extra bonuses."
+    },
+    {
+      "name": "Left-side multiplier",
+      "description": "A high multiplier on the left side of the screen boosts the win."
+    },
+    {
+      "name": "Free games",
+      "description": "The free games feature grants more spins without a stake."
+    }
+  ],
+  "review": "Jewel Mastermind is an AdvantPlay slot in which you play a thief raiding jewellery stores, with a 4x3 reel set, 9 paylines and a free demo. The Special Symbol can trigger from any position and spins repeatedly for additional bonuses, and the high multiplier on the left side of the screen adds to the result.\n\nFree games are listed on the sheet alongside the multipliers. AdvantPlay publishes a 97.04% RTP, medium volatility and a 162x max win, which is a tiny ceiling by the studio's standards. Treat it as a quick heist with frequent small payouts rather than a game that can produce a big score.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10039&lang=en-EN",
+  "pros": [
+    "Excellent 97.04% RTP – among the highest published",
+    "Lower volatility suits longer, steadier sessions",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Modest 162x max win",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/jewel-mastermind.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=jewel-mastermind"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

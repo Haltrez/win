@@ -48,7 +48,7 @@ export default async function ProviderPage({ params }: { params: Promise<P> }) {
         { q: `What is the best ${p.name} slot?`, a: rated[0] ? `Based on our reviews, ${rated[0].name} is currently the highest-rated ${p.name} slot on our site, scoring ${rated[0].rating}/10.` : `We haven't scored ${p.name} slots yet. Popular picks include ${byRating.slice(0, 3).map((s) => s.name).join(', ')} – try them in demo and compare their RTP, volatility and max win below.` },
         ...(biggest ? [{ q: `Which ${p.name} slot has the highest max win?`, a: `${biggest.name} has the highest published max win among the ${p.name} slots we have reviewed, at ${fmtX(biggest.maxWin)} the stake.` }] : []),
         { q: `What is the average RTP of ${p.name} slots?`, a: `Across the ${withRtp.length} ${p.name} slots we list with a published RTP, the average default RTP is ${fmtRtp(avgRtp)}. Many casinos run lower RTP configurations, so check the game info screen.` },
-        { q: `Is ${p.name} licensed?`, a: `${p.name} holds licences or approvals including ${p.licenses.join(', ')}.` },
+        ...(p.licenses.length ? [{ q: `Is ${p.name} licensed?`, a: `${p.name} holds licences or approvals including ${p.licenses.join(', ')}.` }] : []),
       ]
     : [];
   const ins = listInsights(slots);
@@ -61,7 +61,7 @@ export default async function ProviderPage({ params }: { params: Promise<P> }) {
         <ProviderLogo p={p} size="md" />
         <h1>{p.name} demo slots</h1>
       </div>
-      <p className="muted">{slots.length} slots reviewed{p.founded ? ` · Founded ${p.founded}` : ''}{p.headquarters ? ` · ${p.headquarters}` : ''} · Licences: {p.licenses.join(', ')}</p>
+      <p className="muted">{slots.length} slots reviewed{p.founded ? ` · Founded ${p.founded}` : ''}{p.headquarters ? ` · ${p.headquarters}` : ''}{p.licenses.length ? ` · Licences: ${p.licenses.join(', ')}` : ''}</p>
       <section className="prose"><p>Every {p.name} slot on this page opens the official {p.name} demo: free play with virtual credits, no sign-up and no download.</p><p>{p.description}</p>
         {p.signatureMechanics?.length ? <p><strong>Signature mechanics:</strong> {p.signatureMechanics.join(', ')}.</p> : null}
         {facts.length ? <><h2>{p.name} slots at a glance</h2><p>{facts.join(' ')}</p></> : null}

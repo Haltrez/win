@@ -1,0 +1,57 @@
+{
+  "slug": "infinity-ocean",
+  "name": "Infinity Ocean",
+  "provider": "advantplay",
+  "rtp": 95.94,
+  "volatility": "medium-high",
+  "maxWin": 250000,
+  "releaseDate": "2023-05-31",
+  "releaseDatePrecision": "day",
+  "reels": "3x3",
+  "winType": "Infinity Reels",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "grid-expansion"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Infinity Reels",
+      "description": "The reels expand without a fixed limit as wins continue."
+    },
+    {
+      "name": "Expanding Reel",
+      "description": "Each push of the waves can add reels and rows to the game area."
+    },
+    {
+      "name": "Free games",
+      "description": "A free games feature is listed on the provider sheet."
+    }
+  ],
+  "review": "Infinity Ocean is an AdvantPlay slot that starts at three reels and grows, with unlimited rows, an Infinity Reels win type and a free demo. Each push of the waves can add more reels, which gives you more chances to reach the deeper ocean and the bigger prizes hidden there.\n\nFree games and the Expanding Reel are listed on the sheet, and the studio's description also names a multiplier. AdvantPlay publishes a 95.94% RTP, the lowest in its range, with medium-high volatility and a 250,000x max win, one of its largest ceilings. That combination makes it a high-ceiling, below-average-RTP game, so the demo is worth a long look first.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10034&lang=en-EN",
+  "pros": [
+    "Very high 250,000x win ceiling",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Slightly below-average 95.94% RTP",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/infinity-ocean.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=infinity-ocean"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

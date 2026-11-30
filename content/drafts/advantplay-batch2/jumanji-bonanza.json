@@ -1,0 +1,56 @@
+{
+  "slug": "jumanji-bonanza",
+  "name": "Jumanji Bonanza",
+  "provider": "advantplay",
+  "rtp": 97.01,
+  "volatility": "low",
+  "maxWin": 150,
+  "releaseDate": "2024-09-23",
+  "releaseDatePrecision": "day",
+  "reels": "5x6",
+  "winType": "Scatter pays",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "scatter-pays",
+    "cascades"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Board movement",
+      "description": "Each spin's cleared symbols decide how many steps the game piece moves."
+    },
+    {
+      "name": "Bonus tiles",
+      "description": "Landing on a bonus tile pays a reward."
+    },
+    {
+      "name": "Tile upgrades",
+      "description": "Bonus tiles upgrade over time to offer bigger bonuses."
+    }
+  ],
+  "review": "Jumanji Bonanza is an AdvantPlay slot that plays like a board game, with a 5x6 grid, scatter pays and a free demo. Every spin clears symbols and also decides how many steps your game piece moves across the jungle map. Landing on a bonus tile pays a reward, and tiles upgrade over time to offer larger bonuses.\n\nThe published figures mark it as the gentlest game in the catalogue: AdvantPlay lists a 97.01% RTP, low volatility and a 150x max win. There are no free games or multipliers on the sheet, so the appeal is the steady movement around the board rather than any big payout.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10061&lang=en-EN",
+  "pros": [
+    "Excellent 97.01% RTP – among the highest published",
+    "Lower volatility suits longer, steadier sessions",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Modest 150x max win",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/jumanji-bonanza.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=jumanji-bonanza"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

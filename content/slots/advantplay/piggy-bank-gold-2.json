@@ -1,0 +1,56 @@
+{
+  "slug": "piggy-bank-gold-2",
+  "name": "Piggy Bank Gold 2",
+  "provider": "advantplay",
+  "rtp": 97.0,
+  "volatility": "medium-high",
+  "maxWin": 150000,
+  "releaseDate": "2026-01-21",
+  "releaseDatePrecision": "day",
+  "reels": "3x3",
+  "winType": "Scatter pays",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "scatter-pays",
+    "multipliers",
+    "money-collect"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Piggy Bank collect",
+      "description": "When the Piggy Bank appears you instantly collect the prizes shown on it."
+    },
+    {
+      "name": "Money and Diamond multipliers",
+      "description": "A Piggy Bank landing with Money or Diamond symbols unlocks multipliers on the payout."
+    },
+    {
+      "name": "Scatter pays",
+      "description": "Symbols pay by count on the 3x3 grid rather than along lines."
+    }
+  ],
+  "review": "Piggy Bank Gold 2 is an AdvantPlay slot on a tiny 3x3 grid with scatter pays, and the free demo shows how quickly the collect feature resolves. When the Piggy Bank lands you collect the prizes printed on it straight away, which is the whole base game loop.\n\nThe bigger results come when the Piggy Bank arrives with Money or Diamond symbols, which unlock multipliers on the collected total. AdvantPlay lists a 97% RTP, medium-high volatility and a 150,000x max win, five times the ceiling of the original Piggy Bank Gold and on a larger grid. There are no free games; every spin is about whether the pig shows up and what sits next to it.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10084&lang=en-EN",
+  "pros": [
+    "Excellent 97.00% RTP – among the highest published",
+    "Very high 150,000x win ceiling",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/piggy-bank-gold-2.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=piggy-bank-gold-2"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

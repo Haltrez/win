@@ -1,0 +1,57 @@
+{
+  "slug": "maya-elemental-totem",
+  "name": "Maya: Elemental Totem",
+  "provider": "advantplay",
+  "rtp": 97.31,
+  "volatility": "medium",
+  "maxWin": 1180,
+  "releaseDate": "2024-02-01",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "winType": "Cluster pays",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "cluster-pays",
+    "money-collect"
+  ],
+  "themes": [
+    "history",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Totem collection",
+      "description": "Totem symbols are collected each round towards bonuses."
+    },
+    {
+      "name": "Symbol swap and exchange",
+      "description": "Symbol swapping and special symbol exchange can change a spin's outcome."
+    },
+    {
+      "name": "Mystery symbols",
+      "description": "Random mystery symbols appear and bring unpredictable results."
+    }
+  ],
+  "review": "Maya: Elemental Totem is an AdvantPlay slot that plays like a match-three puzzle, with a 5x5 grid, cluster pays, a collect mechanic and a free demo. Each round you accumulate totem symbols, and the symbol swapping and special symbol exchange features can turn a dead screen into a winning one.\n\nRandom mystery symbols add further twists to the spins. AdvantPlay publishes a 97.31% RTP, medium volatility and a 1,180x max win, so it is a low-ceiling, high-RTP game aimed at frequent clusters. The 2025 sequel kept the grid but raised the ceiling to 2,500x and added the expanding seals.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10046&lang=en-EN",
+  "pros": [
+    "Excellent 97.31% RTP – among the highest published",
+    "Lower volatility suits longer, steadier sessions",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Modest 1,180x max win",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/maya-elemental-totem.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=maya-elemental-totem"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

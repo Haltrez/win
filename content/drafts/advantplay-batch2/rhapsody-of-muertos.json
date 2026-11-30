@@ -1,0 +1,57 @@
+{
+  "slug": "rhapsody-of-muertos",
+  "name": "Rhapsody of Muertos",
+  "provider": "advantplay",
+  "rtp": 97.02,
+  "volatility": "medium-high",
+  "maxWin": 250000,
+  "releaseDate": "2024-08-15",
+  "releaseDatePrecision": "day",
+  "reels": "3x3",
+  "winType": "5 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "respins",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Respins",
+      "description": "The respin feature gives extra chances to land the ideal combination."
+    },
+    {
+      "name": "Sticky wilds",
+      "description": "Wild symbols lock in place during the respins."
+    },
+    {
+      "name": "Sticky multiplier wilds",
+      "description": "Locked wilds can carry multipliers that boost the final win."
+    }
+  ],
+  "review": "Rhapsody of Muertos is an AdvantPlay slot built around the Day of the Dead, with a 3x3 layout, 5 paylines and a free demo. The respin feature gives you extra chances to complete a combination, and sticky wilds and sticky multiplier wilds stay in place while the respins run.\n\nDespite the small grid the ceiling is huge: AdvantPlay publishes a 250,000x max win alongside a 97.02% RTP and medium-high volatility. There are no free games on the sheet, so everything flows from the respins and the multiplier wilds that lock during them. The marigold-lit artwork is some of the studio's most detailed.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10057&lang=en-EN",
+  "pros": [
+    "Excellent 97.02% RTP – among the highest published",
+    "Very high 250,000x win ceiling",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/rhapsody-of-muertos.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=rhapsody-of-muertos"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

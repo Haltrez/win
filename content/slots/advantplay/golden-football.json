@@ -1,0 +1,58 @@
+{
+  "slug": "golden-football",
+  "name": "Golden Football",
+  "provider": "advantplay",
+  "rtp": 96.99,
+  "volatility": "medium-high",
+  "maxWin": 128000,
+  "releaseDate": "2026-06-18",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "winType": "10 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "hold-and-win",
+    "respins"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Golden Shot",
+      "description": "Triggers at random in the base game to boost wins or grant extra Hold and Win chances."
+    },
+    {
+      "name": "Hold and Win",
+      "description": "Special symbols stick and can multiply prizes and upgrade icons."
+    },
+    {
+      "name": "Last respin",
+      "description": "When the spins run out, Golden Shot fires again for one final respin."
+    }
+  ],
+  "review": "Golden Football is an AdvantPlay slot that puts a Hold and Win bonus on a 5x3, 10-payline pitch, and the free demo shows how the Golden Shot sets it up. In the base game the Golden Shot can fire at random to enlarge a win or create extra chances to enter the Hold and Win round. Once there, special symbols can multiply prizes and upgrade other icons.\n\nWhen the respins are used up, Golden Shot triggers one more time for a final respin, so the round never ends on an empty spin. AdvantPlay publishes a 96.99% RTP, medium-high volatility and a 128,000x max win, which puts this among the studio's highest-paying line games.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10093&lang=en-EN",
+  "pros": [
+    "Above-average 96.99% RTP",
+    "Very high 128,000x win ceiling",
+    "Second route to big wins via respins or jackpots"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/golden-football.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=golden-football"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

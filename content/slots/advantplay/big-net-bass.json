@@ -1,0 +1,57 @@
+{
+  "slug": "big-net-bass",
+  "name": "Big Net Bass",
+  "provider": "advantplay",
+  "rtp": 97.03,
+  "volatility": "medium",
+  "maxWin": 16000,
+  "releaseDate": "2025-05-14",
+  "releaseDatePrecision": "day",
+  "reels": "5x4",
+  "winType": "40 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "money-collect"
+  ],
+  "themes": [
+    "fishing"
+  ],
+  "features": [
+    {
+      "name": "Prize fish",
+      "description": "Fish symbols carry random cash prizes on every spin."
+    },
+    {
+      "name": "Fishing boat collect",
+      "description": "When the boat lands it collects all visible fish prizes at once."
+    },
+    {
+      "name": "Special fish in free games",
+      "description": "Special fish boost the win multiplier or grant extra free spins."
+    }
+  ],
+  "review": "Big Net Bass is an AdvantPlay slot in the fishing collect style, with a 5x4 layout, 40 paylines and a free demo to try the boat. Fish carrying random prizes appear on the reels, and when the fishing boat lands it scoops up every visible fish for an instant payout.\n\nIn the free game special fish can raise the win multiplier or add extra free spins, so the round can grow as it goes. AdvantPlay publishes a 97.03% RTP, medium volatility and a 16,000x max win, a higher ceiling than most fishing slots of this type. The hand-drawn boat and bass give it a different look from the genre's usual cartoon fisherman.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10070&lang=en-EN",
+  "pros": [
+    "Excellent 97.03% RTP – among the highest published",
+    "Very high 16,000x win ceiling",
+    "Lower volatility suits longer, steadier sessions"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/big-net-bass.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=big-net-bass"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

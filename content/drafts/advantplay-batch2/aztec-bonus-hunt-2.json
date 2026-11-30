@@ -1,0 +1,56 @@
+{
+  "slug": "aztec-bonus-hunt-2",
+  "name": "Aztec: Bonus Hunt 2",
+  "provider": "advantplay",
+  "rtp": 97.01,
+  "volatility": "medium-high",
+  "maxWin": 12000,
+  "releaseDate": "2024-05-20",
+  "releaseDatePrecision": "day",
+  "reels": "5x4",
+  "winType": "Mega Ways",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "ways",
+    "free-spins"
+  ],
+  "themes": [
+    "history",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Giant Spin",
+      "description": "A feature that drops bonus prizes across the reels."
+    },
+    {
+      "name": "Free games",
+      "description": "Extra spins with more chances to find the treasure."
+    },
+    {
+      "name": "Symbol upgrades",
+      "description": "Upgraded symbols and bonus features unlock high-multiplier prizes."
+    }
+  ],
+  "review": "Aztec: Bonus Hunt 2 is an AdvantPlay slot that returns to the Aztec Empire on a 5x4 layout, and the free demo shows the Giant Spin feature that defines it. The studio lists the win type as Mega Ways on its sheet, with free games and bonus games alongside the base game.\n\nFree games give more chances at the hidden treasure, while upgraded symbols and bonus features unlock the higher-multiplier prizes. AdvantPlay publishes a 97.01% RTP, medium-high volatility and a 12,000x max win, up from 800x in the first Aztec: Bonus Hunt. A Christmas edition with identical figures followed in 2025.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10052&lang=en-EN",
+  "pros": [
+    "Excellent 97.01% RTP – among the highest published",
+    "High 12,000x win ceiling",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/aztec-bonus-hunt-2.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=aztec-bonus-hunt-2"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

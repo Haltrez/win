@@ -274,3 +274,10 @@ Every guide gets a thumbnail automatically (`/og/guide/<slug>`): a collage of th
 add official artwork instead: download it from the studio's own site (games.evolution.com, pragmaticplay.com – check
 robots.txt first, never Google Images or other review sites), save it as `public/guides/<slug>.webp` (1200×675), and
 set `image: "/guides/<slug>.webp"` and `imageCredit: "<Studio>"` in the frontmatter.
+
+### AdvantPlay batch 2 (run of 7 Dec 2026)
+
+33 AdvantPlay slots are prepared in `content/drafts/advantplay-batch2/` (official spec sheet, reviews written, thumbnails already in
+`public/thumbs/advantplay/`). Publish them in the 7 Dec run: move the JSON files to `content/slots/advantplay/`, merge
+`_descriptions.json` into `content/slot-descriptions.json`, set `addedAt`/`updatedAt` to the run date, run the quality gate. They
+count towards that week's pace (so cap fresh imports at ~15). Cai Shen Fortune's max win stays null until AdvantPlay confirms it.

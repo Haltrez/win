@@ -1,0 +1,57 @@
+{
+  "slug": "oktoberfest-fortune",
+  "name": "Oktoberfest Fortune",
+  "provider": "advantplay",
+  "rtp": 96.95,
+  "volatility": "medium",
+  "maxWin": 10000,
+  "releaseDate": "2026-09-23",
+  "releaseDatePrecision": "day",
+  "reels": "4x3",
+  "winType": "5 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "ante-bet"
+  ],
+  "themes": [
+    "food",
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Reel multipliers",
+      "description": "Special reels carry multipliers that boost base game wins."
+    },
+    {
+      "name": "Lucky Wheel",
+      "description": "When the wheel symbol lands on the special reels it spins for an extra prize on top of the reel win."
+    },
+    {
+      "name": "ExtraBet",
+      "description": "Paying extra removes all 1x multipliers from the special reels, and the wheel then shows 3 to 12 multipliers from 2x to 15x."
+    }
+  ],
+  "review": "Oktoberfest Fortune is a compact AdvantPlay slot set in a beer hall, with a 4x3 layout, 5 paylines and a free demo on the studio's site. Base game wins can be multiplied by reel multipliers on the special reels, and when the Lucky Wheel lands there you get a wheel spin on top of the regular reel payout.\n\nExtraBet changes the maths: it removes every 1x multiplier from the special reels, so only the higher values remain. With ExtraBet active, a triggered Lucky Wheel shows between 3 and 12 multipliers worth 2x, 3x, 5x, 10x or 15x. AdvantPlay lists a 96.95% RTP, medium volatility and a 10,000x max win. There are no free games here; the wheel and multipliers do the work.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/funplay?game=10085",
+  "pros": [
+    "Above-average 96.95% RTP",
+    "High 10,000x win ceiling",
+    "Lower volatility suits longer, steadier sessions"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/oktoberfest-fortune.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=oktoberfest-fortune"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

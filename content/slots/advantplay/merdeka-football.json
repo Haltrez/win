@@ -1,0 +1,58 @@
+{
+  "slug": "merdeka-football",
+  "name": "Merdeka Football",
+  "provider": "advantplay",
+  "rtp": 96.96,
+  "volatility": "medium",
+  "maxWin": 9600,
+  "releaseDate": "2026-08-03",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "winType": "10 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "hold-and-win",
+    "respins"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Golden Shot",
+      "description": "A random base game feature that boosts wins or opens extra routes into Hold and Win."
+    },
+    {
+      "name": "Hold and Win",
+      "description": "Special symbols lock in place and can award prize multipliers and symbol upgrades."
+    },
+    {
+      "name": "Final respin",
+      "description": "When the Hold and Win spins run out, Golden Shot triggers once more for a last respin."
+    }
+  ],
+  "review": "Merdeka Football is an AdvantPlay slot built for Malaysia's independence celebrations, playable in a free demo with 5x3 reels and 10 paylines. The Golden Shot feature can fire at random in the base game, lifting a win or handing out extra chances to reach the Hold and Win round. Inside Hold and Win, special symbols can award prize multipliers and upgrade other symbols.\n\nThe round has a safety net: when your respins run out, a final Golden Shot fires for one more respin and a possible late comeback. AdvantPlay publishes a 96.96% RTP with medium volatility and a 9,600x max win, slightly lower on both counts than its sister game Golden Football.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10098&lang=en-EN",
+  "pros": [
+    "Above-average 96.96% RTP",
+    "Solid 9,600x win ceiling",
+    "Lower volatility suits longer, steadier sessions"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/merdeka-football.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=merdeka-football"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

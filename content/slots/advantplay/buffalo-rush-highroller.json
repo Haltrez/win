@@ -1,0 +1,59 @@
+{
+  "slug": "buffalo-rush-highroller",
+  "name": "Buffalo Rush HIGHROLLER",
+  "provider": "advantplay",
+  "rtp": 97.0,
+  "volatility": "high",
+  "maxWin": 15120,
+  "releaseDate": "2025-08-13",
+  "releaseDatePrecision": "day",
+  "reels": "5x4",
+  "winType": "1,024 ways",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "multipliers",
+    "expanding-wilds"
+  ],
+  "themes": [
+    "animals",
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Stacked Buffalo multiplier",
+      "description": "A reel entirely filled with Buffalo symbols adds an extra multiplier."
+    },
+    {
+      "name": "Expanding multiplier wilds",
+      "description": "In free games wilds expand to the full reel and carry additional multipliers."
+    },
+    {
+      "name": "Higher-variance maths",
+      "description": "The HIGHROLLER edition raises the volatility and the max win compared with the original."
+    }
+  ],
+  "review": "Buffalo Rush HIGHROLLER is the heavier version of an AdvantPlay slot, with a 5x4 layout, 1,024 ways and a free demo to compare it against the original. A reel fully stacked with Buffalo symbols triggers an extra multiplier, and in the free games the wilds expand to cover the whole reel with multipliers attached.\n\nAdvantPlay says the HIGHROLLER edition pays bigger prizes with higher volatility, and the figures back that up: a 97% RTP, high volatility and a 15,120x max win against 4,915x for standard Buffalo Rush. The trade-off is longer gaps between the big hits, so it suits players who want the top end rather than steady returns.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10080&lang=en-EN",
+  "pros": [
+    "Excellent 97.00% RTP – among the highest published",
+    "Very high 15,120x win ceiling",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "High volatility makes sessions swingy",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/buffalo-rush-highroller.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=buffalo-rush-highroller"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "sugar-crush",
+  "name": "Sugar Crush",
+  "provider": "advantplay",
+  "rtp": 97.0,
+  "volatility": "medium",
+  "maxWin": 20000,
+  "releaseDate": "2025-04-30",
+  "releaseDatePrecision": "day",
+  "reels": "7x7",
+  "winType": "Cluster pays",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "cluster-pays",
+    "free-spins",
+    "multipliers",
+    "cascades"
+  ],
+  "themes": [
+    "candy"
+  ],
+  "features": [
+    {
+      "name": "Colour collect effects",
+      "description": "Crushing specific candy colours activates special board-clearing effects."
+    },
+    {
+      "name": "Golden wrappers",
+      "description": "Cleared spaces leave wrappers that stack multipliers when crushed again."
+    },
+    {
+      "name": "Persistent free game multipliers",
+      "description": "Stacked multipliers stay in place for the entire free game feature."
+    }
+  ],
+  "review": "Sugar Crush is an AdvantPlay slot on a 7x7 candy grid, and the free demo is the best way to see its colour-collect effects. Wins are cleared as clusters without paylines, and crushing specific candy colours charges special effects that clear more of the board.\n\nEvery cleared space leaves a golden wrapper behind; crush that spot again and the multiplier stacks, and in the free game those multipliers persist for the whole feature. AdvantPlay publishes a 97% RTP, medium volatility and a 20,000x max win. The sheet lists it as a cluster-pays game even though the description uses the words scatter pays, so expect group-based wins.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10068&lang=en-EN",
+  "pros": [
+    "Excellent 97.00% RTP – among the highest published",
+    "Very high 20,000x win ceiling",
+    "Lower volatility suits longer, steadier sessions"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/sugar-crush.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=sugar-crush"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "book-of-safari",
+  "name": "Book of Safari",
+  "provider": "advantplay",
+  "rtp": 97.05,
+  "volatility": "medium-high",
+  "maxWin": 25065,
+  "releaseDate": "2026-07-01",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "winType": "10 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "expanding-symbols"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Expanding symbols",
+      "description": "Special symbols in a winning combination grow to cover the full reel."
+    },
+    {
+      "name": "Any-position pays",
+      "description": "Expanded symbols pay without following the left-to-right rule."
+    },
+    {
+      "name": "Free game multipliers",
+      "description": "Reels that trigger expanding symbols during free games may add extra multipliers."
+    }
+  ],
+  "review": "Book of Safari is AdvantPlay's take on the book slot, with 5x3 reels, 10 paylines and a free demo. Special symbols that land in a winning combination expand to fill the whole reel, and they pay without the usual left-to-right rule, which is where the game's bigger hits come from.\n\nFree games add a second layer: reels that trigger an expanding symbol may also hand out extra multipliers on top of the expanded win. AdvantPlay lists a 97.05% RTP, medium-high volatility and a 25,065x max win, a high ceiling for a 10-line game. The savanna setting swaps the usual pharaohs for lions and elephants without changing the format players know.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10087&lang=en-EN",
+  "pros": [
+    "Excellent 97.05% RTP – among the highest published",
+    "Very high 25,065x win ceiling",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/book-of-safari.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=book-of-safari"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

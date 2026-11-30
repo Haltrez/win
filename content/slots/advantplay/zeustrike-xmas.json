@@ -1,0 +1,58 @@
+{
+  "slug": "zeustrike-xmas",
+  "name": "Zeustrike Xmas",
+  "provider": "advantplay",
+  "rtp": 97.1,
+  "volatility": "high",
+  "maxWin": 30000,
+  "releaseDate": "2025-12-19",
+  "releaseDatePrecision": "day",
+  "reels": "6x5",
+  "winType": "Scatter pays",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "scatter-pays",
+    "free-spins",
+    "multipliers",
+    "cascades"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Festive multipliers",
+      "description": "Winning cascades can trigger random multipliers on the snowy 6x5 grid."
+    },
+    {
+      "name": "Saved multipliers",
+      "description": "During free games the collected multipliers stack and apply to future wins."
+    },
+    {
+      "name": "Super Free Games",
+      "description": "Light the two Lightning Totems to unlock a round where only 10x or higher multipliers appear."
+    }
+  ],
+  "review": "Zeustrike Xmas is the holiday edition of AdvantPlay's Zeustrike slot, keeping the 6x5 scatter-pays grid and offering the same free demo access. The snowy reskin does not alter the engine: a winning cascade may bring a random multiplier, and during the free games those multipliers are saved and used on later payouts.\n\nLighting both Lightning Totems with multiplied base game wins opens the Super Free Games, where the random multipliers start at 10x. AdvantPlay quotes identical figures to the original, a 97.1% RTP, high volatility and a 30,000x max win, so your choice between the two comes down to whether you want Zeus in a Santa hat.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10090&lang=en-EN",
+  "pros": [
+    "Excellent 97.10% RTP – among the highest published",
+    "Very high 30,000x win ceiling",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "High volatility makes sessions swingy",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/zeustrike-xmas.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=zeustrike-xmas"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

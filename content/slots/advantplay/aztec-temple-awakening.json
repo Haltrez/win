@@ -1,0 +1,58 @@
+{
+  "slug": "aztec-temple-awakening",
+  "name": "Aztec: Temple Awakening",
+  "provider": "advantplay",
+  "rtp": 97.03,
+  "volatility": "medium",
+  "maxWin": 3281,
+  "releaseDate": "2026-11-30",
+  "releaseDatePrecision": "day",
+  "reels": "6x5",
+  "winType": "32,400 ways",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "multipliers",
+    "cascades"
+  ],
+  "themes": [
+    "history",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Quetzalcoatl multipliers",
+      "description": "Serpent symbols with random multipliers can appear on any spin and multiply the board's total win by the values collected."
+    },
+    {
+      "name": "Evolving symbols",
+      "description": "Silver-framed symbols upgrade to gold when cleared and then transform into wilds."
+    },
+    {
+      "name": "Collected free game symbols",
+      "description": "Free Game symbols that did not trigger the feature are collected, so a later spin can start the free games directly."
+    }
+  ],
+  "review": "Aztec: Temple Awakening is an AdvantPlay slot on a 6x5 board with 32,400 ways, and the free demo is the easiest way to see how its multiplier symbols behave. Quetzalcoatl symbols carry random multipliers and can land on any spin; when they do, the board's win is multiplied by everything collected. Silver-framed symbols evolve each time they are cleared, moving from silver to gold and finally into wilds.\n\nThe free games have a collect twist: Free Game symbols that have not yet triggered the feature are stored, so a later spin can open the bonus directly. AdvantPlay publishes a 97.03% RTP, medium volatility and a 3,281x max win, which is modest next to the studio's bigger payers but fits the steadier maths.",
+  "demoUrl": "https://fun.gjdqlqbg.com/launch/cover?gameId=10097",
+  "pros": [
+    "Excellent 97.03% RTP – among the highest published",
+    "Lower volatility suits longer, steadier sessions",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/aztec-temple-awakening.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=aztec-temple-awakening"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

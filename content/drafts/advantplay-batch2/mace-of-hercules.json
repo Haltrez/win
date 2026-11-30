@@ -1,0 +1,56 @@
+{
+  "slug": "mace-of-hercules",
+  "name": "Mace of Hercules",
+  "provider": "advantplay",
+  "rtp": 97.0,
+  "volatility": "medium-high",
+  "maxWin": 16128,
+  "releaseDate": "2023-09-12",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "winType": "20 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Bonus Game",
+      "description": "Triggering the bonus continues the underworld challenge with extra prizes."
+    },
+    {
+      "name": "Super Bonus Game",
+      "description": "The enhanced bonus unlocks the Wheel of Fortune."
+    },
+    {
+      "name": "Free games with multipliers",
+      "description": "Free games and multipliers are listed on the provider sheet."
+    }
+  ],
+  "review": "Mace of Hercules is an AdvantPlay slot that sends the hero into the underworld to face the three-headed hound, on a 5x3 layout with 20 paylines and a free demo. Free games and multipliers are listed on the sheet, and the Bonus Game takes the fight deeper for additional prizes.\n\nThe Super Bonus Game unlocks the Wheel of Fortune, a wheel spin with the game's larger rewards. AdvantPlay publishes a 97% RTP, medium-high volatility and a 16,128x max win. It is a straightforward feature ladder: base game, bonus, super bonus, wheel, with the hand-drawn Cerberus as the highlight.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10040&lang=en-EN",
+  "pros": [
+    "Excellent 97.00% RTP – among the highest published",
+    "Very high 16,128x win ceiling",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/mace-of-hercules.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=mace-of-hercules"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

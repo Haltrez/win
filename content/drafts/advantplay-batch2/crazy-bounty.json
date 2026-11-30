@@ -1,0 +1,57 @@
+{
+  "slug": "crazy-bounty",
+  "name": "Crazy Bounty",
+  "provider": "advantplay",
+  "rtp": 97.07,
+  "volatility": "medium",
+  "maxWin": 10000,
+  "releaseDate": "2024-03-06",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "winType": "50 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "money-collect"
+  ],
+  "themes": [
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Random prize multipliers",
+      "description": "Multiplier elements and random prize multipliers appear during the chase."
+    },
+    {
+      "name": "Free games",
+      "description": "Meeting certain conditions rewards free games."
+    },
+    {
+      "name": "Bonus Game",
+      "description": "Apprehending criminals can open a bonus round with additional prizes."
+    }
+  ],
+  "review": "Crazy Bounty is an AdvantPlay slot in which you play a sheriff chasing wanted outlaws, with a 5x5 game area, 50 paylines and a free demo. Multiplier elements and random prize multipliers appear during the chase, and meeting certain conditions rewards you with free games.\n\nCapturing criminals can also lead into the Bonus Game, where additional prizes are on offer, and the collection feature tracks what you gather. AdvantPlay publishes a 97.07% RTP, medium volatility and a 10,000x max win, the figure the studio itself quotes for the bonus. A separate game, Crazy Bounty: Jackpot, uses a different format and is not a line slot.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10045&lang=en-EN",
+  "pros": [
+    "Excellent 97.07% RTP – among the highest published",
+    "High 10,000x win ceiling",
+    "Lower volatility suits longer, steadier sessions"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/crazy-bounty.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=crazy-bounty"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

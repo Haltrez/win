@@ -1,0 +1,57 @@
+{
+  "slug": "dj-fever",
+  "name": "DJ FEVER",
+  "provider": "advantplay",
+  "rtp": 97.15,
+  "volatility": "medium",
+  "maxWin": 5000,
+  "releaseDate": "2023-09-28",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "winType": "20 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Random wilds and Wild Reel",
+      "description": "Wilds appear at random and the Wild Reel can turn a whole reel wild."
+    },
+    {
+      "name": "Mystery symbols",
+      "description": "Mystery symbols reveal bonus surprises."
+    },
+    {
+      "name": "Multiplier wheel",
+      "description": "A random spinning wheel feature unlocks higher multipliers."
+    }
+  ],
+  "review": "DJ FEVER is an AdvantPlay slot set at a dance party, with a 5x3 layout, 20 paylines and a free demo to try. Random wilds land during play, mystery symbols reveal bonus surprises, and the Wild Reel can turn an entire reel wild.\n\nA random spinning wheel feature unlocks higher multipliers, and free games are listed on the sheet alongside those multipliers. AdvantPlay publishes a 97.15% RTP, medium volatility and a 5,000x max win. It is a feature-dense base game for a 20-line format, and the demo is the simplest way to see how often the modifiers fire.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10037&lang=en-EN",
+  "pros": [
+    "Excellent 97.15% RTP – among the highest published",
+    "Solid 5,000x win ceiling",
+    "Lower volatility suits longer, steadier sessions"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/dj-fever.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=dj-fever"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

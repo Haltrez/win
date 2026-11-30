@@ -1,0 +1,57 @@
+{
+  "slug": "fantastic-beast",
+  "name": "Fantastic Beast",
+  "provider": "advantplay",
+  "rtp": 96.06,
+  "volatility": "medium",
+  "maxWin": 1200,
+  "releaseDate": "2023-03-17",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "winType": "30 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "money-collect",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Collected Symbol",
+      "description": "Collect symbols towards a bonus as they land."
+    },
+    {
+      "name": "Swap Wild and Stacked Wild",
+      "description": "The Swap Wild substitutes for symbols and stacked wilds fill reel positions."
+    },
+    {
+      "name": "Symbol Replace with multiplier",
+      "description": "The Symbol Replace feature changes symbols and a multiplier boosts the win."
+    }
+  ],
+  "review": "Fantastic Beast is an AdvantPlay slot set in an enchanted forest of dragons and wizards, with 5x3 reels, 30 paylines and a free demo. The feature set is broad for an early release: Collected Symbol, Symbol Replace, Swap Wild, Stacked Wild and a multiplier.\n\nNo free games are listed on the sheet, so the collect and wild features carry the base game on their own. AdvantPlay publishes a 96.06% RTP, medium volatility and a 1,200x max win. The creature artwork is the draw here; the maths are closer to a steady, low-ceiling game than to the studio's later high-payout titles.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10033&lang=en-EN",
+  "pros": [
+    "Lower volatility suits longer, steadier sessions",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Modest 1,200x max win",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/fantastic-beast.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=fantastic-beast"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

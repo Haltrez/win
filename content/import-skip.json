@@ -550,5 +550,19 @@
    "checked": "2026-11-10",
    "reason": "not a slot (Reels / Lines:)"
   }
+ },
+ "advantplay": {
+  "wheel-of-gems": {
+   "checked": "2026-11-30",
+   "reason": "not a slot (Mini Game per provider sheet)"
+  },
+  "crazy-bounty-jackpot": {
+   "checked": "2026-11-30",
+   "reason": "GameType '-' on the provider sheet (no line/way/cluster win type)"
+  },
+  "blackjack-21": {
+   "checked": "2026-11-30",
+   "reason": "blackjack-themed game excluded by editorial rule (table-game name)"
+  }
  }
 }

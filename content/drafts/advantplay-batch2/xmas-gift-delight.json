@@ -1,0 +1,57 @@
+{
+  "slug": "xmas-gift-delight",
+  "name": "Xmas Gift Delight",
+  "provider": "advantplay",
+  "rtp": 97.0,
+  "volatility": "medium",
+  "maxWin": 20000,
+  "releaseDate": "2023-12-05",
+  "releaseDatePrecision": "day",
+  "reels": "6x5",
+  "winType": "Cluster pays",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "cluster-pays",
+    "free-spins",
+    "multipliers",
+    "cascades"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Cluster pays",
+      "description": "Groups of matching adjacent symbols pay on the 6x5 grid."
+    },
+    {
+      "name": "Avalanche cascades",
+      "description": "Winning clusters are removed and new symbols fall in for consecutive wins."
+    },
+    {
+      "name": "Multipliers and free games",
+      "description": "A multiplier element and free games add to the cascades."
+    }
+  ],
+  "review": "Xmas Gift Delight is an AdvantPlay slot with a 6x5 cluster-pays grid, and the free demo lets you try its Christmas cascades. Winning clusters are removed in avalanche style and new symbols fall in, so one spin can produce several consecutive wins, with a multiplier element applied as the wins stack.\n\nFree games are listed on the sheet as well. AdvantPlay publishes a 97% RTP, medium volatility and a 20,000x max win, the same top prize the studio quotes in its description. It is one of the first games the studio released, and the gift-wrapped artwork still holds up next to its newer titles.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10041&lang=en-EN",
+  "pros": [
+    "Excellent 97.00% RTP – among the highest published",
+    "Very high 20,000x win ceiling",
+    "Lower volatility suits longer, steadier sessions"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/xmas-gift-delight.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=xmas-gift-delight"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

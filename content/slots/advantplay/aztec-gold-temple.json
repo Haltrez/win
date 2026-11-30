@@ -1,0 +1,59 @@
+{
+  "slug": "aztec-gold-temple",
+  "name": "Aztec: Gold Temple",
+  "provider": "advantplay",
+  "rtp": 97.04,
+  "volatility": "medium",
+  "maxWin": 10000,
+  "releaseDate": "2024-12-16",
+  "releaseDatePrecision": "day",
+  "reels": "6x5",
+  "winType": "Scatter pays",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "scatter-pays",
+    "free-spins",
+    "multipliers",
+    "cascades",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "history",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Scatter pays",
+      "description": "Symbols pay by count anywhere on the 6x5 grid."
+    },
+    {
+      "name": "Win streaks",
+      "description": "Consecutive wins cascade and each drop unlocks multipliers and more rewards."
+    },
+    {
+      "name": "Streak multiplier",
+      "description": "Building longer streaks pushes the multiplier higher."
+    }
+  ],
+  "review": "Aztec: Gold Temple is an AdvantPlay slot with 6x5 reels and scatter pays, and the free demo shows its win streaks at work. Consecutive wins chain into cascades, and every drop unlocks multipliers and further rewards, so a long streak builds the multiplier steadily.\n\nThe published max win is 10,000x, which matches the figure in the game's own description, alongside a 97.04% RTP and medium volatility. Free games and multipliers are both on AdvantPlay's sheet. It sits between the studio's other Aztec titles: higher ceiling than Aztec: Bonus Hunt, lower than the Bonus Hunt 2 editions, and with the scatter-pays engine instead of ways.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10064&lang=en-EN",
+  "pros": [
+    "Excellent 97.04% RTP – among the highest published",
+    "High 10,000x win ceiling",
+    "Lower volatility suits longer, steadier sessions"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/aztec-gold-temple.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=aztec-gold-temple"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

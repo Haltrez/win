@@ -1,0 +1,57 @@
+{
+  "slug": "fighting-bull",
+  "name": "Fighting Bull",
+  "provider": "advantplay",
+  "rtp": 97.0,
+  "volatility": "medium",
+  "maxWin": 8000,
+  "releaseDate": "2025-11-26",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "winType": "40 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "expanding-wilds"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Bull Rush",
+      "description": "When the Matador and Bull share a row, the Bull charges and turns the Matador into a wild, raising the multiplier for each Bull met."
+    },
+    {
+      "name": "Expanding Matador wild",
+      "description": "In free games the Matador holds reel one and can expand to a full-reel wild."
+    },
+    {
+      "name": "Super Free Game",
+      "description": "The Bull Wild joins and transforms every symbol in its path into Bull Wilds."
+    }
+  ],
+  "review": "Fighting Bull is an AdvantPlay slot set in a bullring, with a 5x5 grid, 40 paylines and a free demo to try. When the Matador and the Bull land in the same row, the Bull charges across and turns the Matador into a wild, and every Bull it meets on the way increases the multiplier.\n\nIn the free games the Matador stays on reel one and can expand into a full-reel wild, which sets off repeated Bull Rushes. The Super Free Game adds the Bull Wild, which turns every symbol in its path into more Bull Wilds. AdvantPlay lists a 97% RTP, medium volatility and an 8,000x max win.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10082&lang=en-EN",
+  "pros": [
+    "Excellent 97.00% RTP – among the highest published",
+    "Solid 8,000x win ceiling",
+    "Lower volatility suits longer, steadier sessions"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/fighting-bull.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=fighting-bull"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

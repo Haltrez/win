@@ -1,0 +1,57 @@
+{
+  "slug": "world-cup-final",
+  "name": "World Cup Final",
+  "provider": "advantplay",
+  "rtp": 97.31,
+  "volatility": "medium",
+  "maxWin": 1180,
+  "releaseDate": "2022-10-18",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "winType": "Cluster pays",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "cluster-pays",
+    "sticky-wilds",
+    "money-collect"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Cluster pays",
+      "description": "Groups of matching adjacent symbols pay on the 5x5 grid."
+    },
+    {
+      "name": "Swap Wild and Sticky Wild",
+      "description": "Wilds substitute for symbols or stay in place for later spins."
+    },
+    {
+      "name": "Collected Symbol",
+      "description": "Symbols are collected during play towards a bonus."
+    }
+  ],
+  "review": "World Cup Final is an AdvantPlay slot released for the 2022 tournament in Qatar, with a 5x5 cluster-pays grid and a free demo. The features are Swap Wild, Sticky Wild and Collected Symbol, so wins come from forming clusters with the help of wilds that substitute or stay in place.\n\nThere are no free games or win multipliers on the sheet. AdvantPlay publishes a 97.31% RTP, medium volatility and a 1,180x max win, the same maths as Maya: Elemental Totem, which suggests a shared cluster engine with football artwork. It is a low-ceiling game aimed at frequent cluster wins.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10031&lang=en-EN",
+  "pros": [
+    "Excellent 97.31% RTP – among the highest published",
+    "Lower volatility suits longer, steadier sessions",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Modest 1,180x max win",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/world-cup-final.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=world-cup-final"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

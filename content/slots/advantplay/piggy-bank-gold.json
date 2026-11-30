@@ -1,0 +1,56 @@
+{
+  "slug": "piggy-bank-gold",
+  "name": "Piggy Bank Gold",
+  "provider": "advantplay",
+  "rtp": 97.08,
+  "volatility": "medium",
+  "maxWin": 30000,
+  "releaseDate": "2025-01-20",
+  "releaseDatePrecision": "day",
+  "reels": "3x1",
+  "winType": "1 payline",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "money-collect"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Golden Pig",
+      "description": "When the Golden Pig lands you win instantly."
+    },
+    {
+      "name": "Diamond multipliers",
+      "description": "Diamonds multiply the Golden Pig's prize."
+    },
+    {
+      "name": "Cash notes",
+      "description": "Cash note symbols add to the prize amount."
+    }
+  ],
+  "review": "Piggy Bank Gold is an AdvantPlay mini slot with three reels, one row and a single payline, and its free demo takes seconds to understand. When the Golden Pig appears you win on the spot, with the prize shown on the pig itself.\n\nDiamonds multiply the Golden Pig's win and cash notes add to it, so the result depends on what lands beside the pig. AdvantPlay publishes a 97.08% RTP, medium volatility and a 30,000x max win, a surprising ceiling for a one-line game. There are no free games, which makes it a quick-fire format closer to an instant win than a feature slot; the 3x3 sequel moved the idea to scatter pays.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10067&lang=en-EN",
+  "pros": [
+    "Excellent 97.08% RTP – among the highest published",
+    "Very high 30,000x win ceiling",
+    "Lower volatility suits longer, steadier sessions"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/piggy-bank-gold.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=piggy-bank-gold"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

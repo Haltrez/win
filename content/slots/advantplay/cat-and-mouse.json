@@ -1,0 +1,57 @@
+{
+  "slug": "cat-and-mouse",
+  "name": "Cat & Mouse",
+  "provider": "advantplay",
+  "rtp": 97.0,
+  "volatility": "medium-high",
+  "maxWin": 5000,
+  "releaseDate": "2025-11-19",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "winType": "27 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "walking-wilds"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Moving wilds",
+      "description": "Wild symbols move randomly across the reels every round."
+    },
+    {
+      "name": "Unlimited free games",
+      "description": "The free games keep going without a fixed spin count."
+    },
+    {
+      "name": "Wild multiplier",
+      "description": "Wins that include a wild receive an extra multiplier boost."
+    }
+  ],
+  "review": "Cat & Mouse is an AdvantPlay slot that borrows the chase of the old Tom and Jerry cartoons, with a 5x5 grid, 27 paylines and a free demo. Wild symbols move randomly across the reels between rounds, so the same spin can set up different lines depending on where the chase ends.\n\nThe free games are described as unlimited, meaning they continue without a fixed count, and any win that includes a wild gets an extra multiplier. AdvantPlay publishes a 97% RTP, medium-high volatility and a 5,000x max win. It is a lighter game than most of the studio's range, with the comedy carrying it as much as the maths.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10081&lang=en-EN",
+  "pros": [
+    "Excellent 97.00% RTP – among the highest published",
+    "Solid 5,000x win ceiling",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/cat-and-mouse.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=cat-mouse"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

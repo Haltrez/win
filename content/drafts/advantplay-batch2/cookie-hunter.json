@@ -1,0 +1,56 @@
+{
+  "slug": "cookie-hunter",
+  "name": "Cookie Hunter",
+  "provider": "advantplay",
+  "rtp": 97.08,
+  "volatility": "medium-low",
+  "maxWin": 268,
+  "releaseDate": "2023-11-07",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "winType": "20 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins"
+  ],
+  "themes": [
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Cookie Reward",
+      "description": "Capturing gingerbread men unlocks the Cookie Reward feature with extra prizes."
+    },
+    {
+      "name": "Free games",
+      "description": "The free games feature offers more spins without a stake."
+    },
+    {
+      "name": "20 paylines",
+      "description": "Line wins on a 5x3 grid."
+    }
+  ],
+  "review": "Cookie Hunter is an AdvantPlay slot in which a lonely Santa shoots down gingerbread men, with a 5x3 grid, 20 paylines and a free demo. Catching the gingerbread cookies unlocks the Cookie Reward feature for extra goodies, and free games are listed on the sheet too.\n\nThe maths are soft: AdvantPlay publishes a 97.08% RTP, medium-low volatility and a 268x max win, one of the lowest ceilings in its catalogue. The studio's description calls the volatility medium, but the sheet says medium-low, and we follow the sheet. This is a light holiday game for short sessions rather than a chase for a big number.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10043&lang=en-EN",
+  "pros": [
+    "Excellent 97.08% RTP – among the highest published",
+    "Lower volatility suits longer, steadier sessions",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Modest 268x max win",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/cookie-hunter.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=cookie-hunter"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

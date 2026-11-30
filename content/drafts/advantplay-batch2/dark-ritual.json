@@ -1,0 +1,57 @@
+{
+  "slug": "dark-ritual",
+  "name": "Dark Ritual",
+  "provider": "advantplay",
+  "rtp": 97.09,
+  "volatility": "high",
+  "maxWin": 20000,
+  "releaseDate": "2024-04-25",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "winType": "3,125 ways",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "cascades"
+  ],
+  "themes": [
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Elimination cascades",
+      "description": "Winning symbols are cleared and replaced in a continuous chain."
+    },
+    {
+      "name": "Bonus Game",
+      "description": "More special symbols in the bonus round mean more bonuses collected."
+    },
+    {
+      "name": "Free games",
+      "description": "A free games feature is listed on the provider sheet."
+    }
+  ],
+  "review": "Dark Ritual is an AdvantPlay slot about summoning demons and bargaining with them, with a 5x5 layout, 3,125 ways and a free demo. Wins are removed in a continuous elimination chain, and both free games and a bonus game sit on top of the base game.\n\nIn the bonus round the number of special symbols you hold decides how much you collect, so the feature scales with what the reels deliver. AdvantPlay publishes a 97.09% RTP, high volatility and a 20,000x max win; no win multipliers are listed on the sheet. The high volatility means the demons pay rarely but the ceiling is substantial.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10048&lang=en-EN",
+  "pros": [
+    "Excellent 97.09% RTP – among the highest published",
+    "Very high 20,000x win ceiling",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "High volatility makes sessions swingy",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/dark-ritual.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=dark-ritual"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

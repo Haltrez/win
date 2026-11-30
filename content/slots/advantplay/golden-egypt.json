@@ -1,0 +1,57 @@
+{
+  "slug": "golden-egypt",
+  "name": "Golden Egypt",
+  "provider": "advantplay",
+  "rtp": 97.05,
+  "volatility": "medium",
+  "maxWin": 6000,
+  "releaseDate": "2025-07-31",
+  "releaseDatePrecision": "day",
+  "reels": "5x6",
+  "winType": "243 ways",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "cascades",
+    "grid-expansion"
+  ],
+  "themes": [
+    "egypt"
+  ],
+  "features": [
+    {
+      "name": "Crumbling blocks",
+      "description": "Each cascade breaks adjacent stone blocks, expanding the game area and the number of ways."
+    },
+    {
+      "name": "Scarab Bonus Game",
+      "description": "Six or more scarabs open the vault bonus, where more scarabs unlock more reels."
+    },
+    {
+      "name": "Vault prizes",
+      "description": "Unlocking reels in the bonus raises the win rate and multiplies prizes up to the top award."
+    }
+  ],
+  "review": "Golden Egypt is an AdvantPlay slot whose grid starts at 243 ways and opens up as you win, and the free demo is the quickest way to see the 5x6 area unlock. Each cascade crumbles the adjacent stone blocks too, enlarging the playable area, with the description quoting up to 7,776 ways once fully open.\n\nSix or more scarabs trigger the Bonus Game inside the pharaoh's vault, and collecting more scarabs there unlocks further reels and multiplies the prizes, up to the game's top Jackpot award. AdvantPlay publishes a 97.05% RTP, medium volatility and a 6,000x max win. The sheet lists no separate win multipliers outside the bonus.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10074&lang=en-EN",
+  "pros": [
+    "Excellent 97.05% RTP – among the highest published",
+    "Solid 6,000x win ceiling",
+    "Lower volatility suits longer, steadier sessions"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/golden-egypt.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=golden-egypt"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

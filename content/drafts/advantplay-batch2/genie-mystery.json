@@ -1,0 +1,59 @@
+{
+  "slug": "genie-mystery",
+  "name": "Genie Mystery",
+  "provider": "advantplay",
+  "rtp": 97.45,
+  "volatility": "high",
+  "maxWin": 15000,
+  "releaseDate": "2023-01-17",
+  "releaseDatePrecision": "day",
+  "reels": "6x5",
+  "winType": "Cluster pays",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "cluster-pays",
+    "free-spins",
+    "multipliers",
+    "cascades",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Avalanche Reel",
+      "description": "Winning clusters are removed and new symbols fall in."
+    },
+    {
+      "name": "Consecutive Multiplier",
+      "description": "The multiplier grows with each consecutive cascade."
+    },
+    {
+      "name": "Multiplier Symbols",
+      "description": "Multiplier symbols add further boosts to cluster wins."
+    }
+  ],
+  "review": "Genie Mystery is an AdvantPlay slot about a magic lamp in a far-off palace, with a 6x5 cluster-pays grid and a free demo. The Avalanche Reel clears winning clusters, and the Consecutive Multiplier grows with each cascade in a chain, with Multiplier Symbols adding further boosts.\n\nFree games are listed on the sheet alongside the multipliers. AdvantPlay publishes a 97.45% RTP, among the studio's highest, with high volatility and a 15,000x max win. That mix of high RTP and high volatility is unusual, and the demo is the right place to see how long the gaps between cascade chains can be.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10030&lang=en-EN",
+  "pros": [
+    "Excellent 97.45% RTP – among the highest published",
+    "Very high 15,000x win ceiling",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "High volatility makes sessions swingy",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/genie-mystery.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=genie-mystery"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

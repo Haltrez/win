@@ -1,0 +1,57 @@
+{
+  "slug": "phantom-multiplier",
+  "name": "Phantom Multiplier",
+  "provider": "advantplay",
+  "rtp": 97.07,
+  "volatility": "medium-high",
+  "maxWin": 120000,
+  "releaseDate": "2024-08-29",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "winType": "9 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "walking-wilds"
+  ],
+  "themes": [
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Sudden multipliers",
+      "description": "Multiplier symbols appear unexpectedly and boost the win."
+    },
+    {
+      "name": "Roaming wilds",
+      "description": "Moving wild symbols travel around the house between spins."
+    },
+    {
+      "name": "Free games",
+      "description": "A free games feature is listed on the provider sheet."
+    }
+  ],
+  "review": "Phantom Multiplier is an AdvantPlay slot set in a haunted house on Halloween, with a 5x3 layout, 9 paylines and a free demo to try. Multiplier symbols appear suddenly to boost wins, and moving wild symbols roam around the house, changing the lines they help from one spin to the next.\n\nFree games are listed on the sheet alongside the multipliers. AdvantPlay publishes a 97.07% RTP, medium-high volatility and a 120,000x max win, a large ceiling for a 9-line game, which tells you the multipliers are doing most of the work. The hand-drawn ghosts and trick-or-treaters give it more character than the format suggests.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10056&lang=en-EN",
+  "pros": [
+    "Excellent 97.07% RTP – among the highest published",
+    "Very high 120,000x win ceiling",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/phantom-multiplier.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=phantom-multiplier"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

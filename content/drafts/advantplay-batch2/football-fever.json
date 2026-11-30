@@ -1,0 +1,58 @@
+{
+  "slug": "football-fever",
+  "name": "Football Fever",
+  "provider": "advantplay",
+  "rtp": 97.07,
+  "volatility": "high",
+  "maxWin": 70000,
+  "releaseDate": "2024-05-20",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "winType": "20 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "respins"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Free games",
+      "description": "The free games feature awards extra spins."
+    },
+    {
+      "name": "Multiplier symbols",
+      "description": "Multiplier symbols boost wins during the feature."
+    },
+    {
+      "name": "Respins",
+      "description": "The respin feature allows consecutive results."
+    }
+  ],
+  "review": "Football Fever is an AdvantPlay slot that stages a match on 5x3 reels with 20 paylines, and the free demo lets you kick off without staking anything. The free games feature awards extra spins, multiplier symbols lift the wins inside it, and a respin feature lets you chain results together.\n\nAdvantPlay publishes a 97.07% RTP, high volatility and a 70,000x max win, which matches the 70,000 times stake the studio quotes in its description. The high volatility means long stretches of small results between the feature hits, so the demo is a sensible place to learn the pacing before playing with real money.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10051&lang=en-EN",
+  "pros": [
+    "Excellent 97.07% RTP – among the highest published",
+    "Very high 70,000x win ceiling",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "High volatility makes sessions swingy",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/football-fever.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=football-fever"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

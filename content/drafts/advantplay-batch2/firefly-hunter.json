@@ -1,0 +1,56 @@
+{
+  "slug": "firefly-hunter",
+  "name": "Firefly Hunter",
+  "provider": "advantplay",
+  "rtp": 97.03,
+  "volatility": "medium-high",
+  "maxWin": 4027,
+  "releaseDate": "2024-05-14",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "winType": "27 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "walking-wilds"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Moving wilds",
+      "description": "Wild symbols move randomly across the reels."
+    },
+    {
+      "name": "Doubled wins",
+      "description": "Multiple wild symbols appearing together instantly double the win."
+    },
+    {
+      "name": "Infinite free game",
+      "description": "The free game feature keeps going rather than ending after a set number of spins."
+    }
+  ],
+  "review": "Firefly Hunter is an AdvantPlay slot about spiders stalking insects, with a 5x5 layout, 27 paylines and a free demo. Wild symbols move randomly across the grid as the prey moves, and when several wilds land together the win is doubled.\n\nThe free game feature is described as infinite, meaning it keeps running rather than ending after a fixed count. AdvantPlay publishes a 97.03% RTP, medium-high volatility and a 4,027x max win, an odd figure that reflects the multiplier maths rather than a rounded target. The insect artwork is darker than most of the studio's output but drawn in the same hand-painted style.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10049&lang=en-EN",
+  "pros": [
+    "Excellent 97.03% RTP – among the highest published",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/firefly-hunter.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=firefly-hunter"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

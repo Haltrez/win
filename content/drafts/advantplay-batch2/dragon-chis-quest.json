@@ -1,0 +1,58 @@
+{
+  "slug": "dragon-chis-quest",
+  "name": "Dragon Chi's Quest",
+  "provider": "advantplay",
+  "rtp": 97.08,
+  "volatility": "medium",
+  "maxWin": 80000,
+  "releaseDate": "2024-01-30",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "winType": "25 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "cascades"
+  ],
+  "themes": [
+    "asian",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Elimination wins",
+      "description": "Winning symbols are cleared and replaced, allowing consecutive wins."
+    },
+    {
+      "name": "Random rewards",
+      "description": "Randomly awarded rewards and collected prizes appear during play."
+    },
+    {
+      "name": "Free games with multipliers",
+      "description": "Free games and high multipliers are listed on the provider sheet."
+    }
+  ],
+  "review": "Dragon Chi's Quest is an AdvantPlay slot with 5x3 reels and 25 paylines, playable in a free demo, in which wins are eliminated and replaced so one hit can lead to the next. Free games and wild symbols sit alongside the cascades, and randomly awarded rewards drop in during play.\n\nCollected rewards build as you go, and the studio describes high multipliers as the main source of larger results. AdvantPlay publishes a 97.08% RTP, medium volatility and an 80,000x max win. The 2026 sequel added the Lotus and Tai-Chi bonus ladder and raised the top prize to 100,000x.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10044&lang=en-EN",
+  "pros": [
+    "Excellent 97.08% RTP – among the highest published",
+    "Very high 80,000x win ceiling",
+    "Lower volatility suits longer, steadier sessions"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/dragon-chis-quest.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=dragon-chis-quest"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

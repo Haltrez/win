@@ -1,0 +1,58 @@
+{
+  "slug": "last-samurai",
+  "name": "Last Samurai",
+  "provider": "advantplay",
+  "rtp": 97.27,
+  "volatility": "medium-high",
+  "maxWin": 15000,
+  "releaseDate": "2023-07-31",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "winType": "20 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "cascades"
+  ],
+  "themes": [
+    "asian",
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Avalanche Reel",
+      "description": "Winning symbols are cleared so new ones can bring consecutive wins."
+    },
+    {
+      "name": "Swap Wild",
+      "description": "The Swap Wild substitutes for other symbols to complete combinations."
+    },
+    {
+      "name": "Special Symbol and free games",
+      "description": "The Special Symbol unlocks treasures and the free games add rounds without a stake."
+    }
+  ],
+  "review": "Last Samurai is an AdvantPlay slot about Japan's legendary swordsmen, with 5x3 reels, 20 paylines and a free demo on the studio's site. The Avalanche Reel clears winning symbols for consecutive wins, and a multiplier intensifies the rewards as the chain continues.\n\nThe Swap Wild substitutes for other symbols to complete combinations, the Special Symbol unlocks hidden treasures, and the free games feature gives rounds of spins without a stake. AdvantPlay publishes a 97.27% RTP, medium-high volatility and a 15,000x max win, matching the 15,000 times stake quoted in the description.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10038&lang=en-EN",
+  "pros": [
+    "Excellent 97.27% RTP – among the highest published",
+    "Very high 15,000x win ceiling",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/last-samurai.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=last-samurai"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

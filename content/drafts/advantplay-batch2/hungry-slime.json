@@ -1,0 +1,57 @@
+{
+  "slug": "hungry-slime",
+  "name": "Hungry Slime",
+  "provider": "advantplay",
+  "rtp": 97.09,
+  "volatility": "medium-high",
+  "maxWin": 50000,
+  "releaseDate": "2024-04-10",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "winType": "50 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "respins",
+    "walking-wilds"
+  ],
+  "themes": [
+    "sci-fi"
+  ],
+  "features": [
+    {
+      "name": "Wild Upgrade",
+      "description": "As the slime eats more waste it upgrades into a more powerful wild form."
+    },
+    {
+      "name": "Respins",
+      "description": "The growing slime can trigger a respin feature."
+    },
+    {
+      "name": "Moving Wild and Drop and Win",
+      "description": "Wilds move across the reels and the Drop and Win feature adds extra prizes."
+    }
+  ],
+  "review": "Hungry Slime is an AdvantPlay slot in which a blob keeps eating radioactive waste, with a 5x5 layout, 50 paylines and a free demo. As the slime grows it can trigger the respin feature and even the free games, and the Wild Upgrade feature lets the slime step up into stronger forms.\n\nMoving Wild and Drop and Win features add further variety. AdvantPlay publishes a 97.09% RTP, medium-high volatility and a 50,000x max win; the sheet lists no win multipliers, so the top prize comes through the upgraded wilds and bonus features. It is one of the stranger themes in the catalogue, drawn with the studio's usual care.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10047&lang=en-EN",
+  "pros": [
+    "Excellent 97.09% RTP – among the highest published",
+    "Very high 50,000x win ceiling",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/hungry-slime.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=hungry-slime"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

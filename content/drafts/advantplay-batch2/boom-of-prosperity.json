@@ -1,0 +1,57 @@
+{
+  "slug": "boom-of-prosperity",
+  "name": "Boom of Prosperity",
+  "provider": "advantplay",
+  "rtp": 97.47,
+  "volatility": "medium",
+  "maxWin": 730,
+  "releaseDate": "2023-01-04",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "winType": "25 paylines",
+  "hitRate": null,
+  "bonusRate": null,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "money-collect"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Collected Symbols",
+      "description": "Symbols are collected during play towards a bonus."
+    },
+    {
+      "name": "Free games",
+      "description": "The free games feature offers spins without a stake."
+    },
+    {
+      "name": "Jackpot award",
+      "description": "A Jackpot award is named among the game's features."
+    }
+  ],
+  "review": "Boom of Prosperity is an AdvantPlay slot set during a fireworks festival, with 5x3 reels, 25 paylines and a free demo. Free games and Collected Symbols are the listed features, and the studio's description also names a Jackpot award for the luckiest spins.\n\nWin multipliers are not listed on the sheet. AdvantPlay publishes a 97.47% RTP, one of its highest, with medium volatility and a 730x max win, which is a small ceiling. The red-and-gold festival artwork, the dancers and the firecracker animations are the reason to try it rather than the maths, and the demo shows all of that without a stake.",
+  "demoUrl": "https://fun.gjdqlqbg.com/web/fun/launch?game=10032&lang=en-EN",
+  "pros": [
+    "Excellent 97.47% RTP – among the highest published",
+    "Lower volatility suits longer, steadier sessions",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Modest 730x max win",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/advantplay/boom-of-prosperity.webp",
+  "related": [],
+  "sources": [
+    "https://advantplay.com/game.html?id=boom-of-prosperity"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}
