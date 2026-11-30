@@ -24,8 +24,8 @@ Work through this section before the broad topics below. Each piece answers ONE 
 (the title is the search phrase), gives the answer in the first paragraph, uses only data on the site or official
 provider pages, and runs 500–900 words. When the owner shares Search Console queries, add the specific ones here.
 
-- [ ] Gates of Olympus vs Gates of Olympus 1000: what actually changes – `gates-of-olympus-vs-gates-of-olympus-1000`
-- [ ] Sweet Bonanza vs Sweet Bonanza 1000: what actually changes – `sweet-bonanza-vs-sweet-bonanza-1000`
+- [x] Gates of Olympus vs Gates of Olympus 1000: what actually changes – `gates-of-olympus-vs-gates-of-olympus-1000`
+- [x] Sweet Bonanza vs Sweet Bonanza 1000: what actually changes – `sweet-bonanza-vs-sweet-bonanza-1000`
 - [ ] Le Bandit vs Le Pharaoh: which Hacksaw Le game suits you – `le-bandit-vs-le-pharaoh`
 - [ ] 📊 Slots with the lowest RTP (official figures, and why it matters) – `lowest-rtp-slots`
 - [ ] 📊 Slots where the bonus triggers most often (BGaming's published bonus frequency) – `slots-with-most-frequent-bonus`
@@ -42,7 +42,7 @@ provider pages, and runs 500–900 words. When the owner shares Search Console q
 
 - [x] 📊 Average RTP by slot provider (BGaming, Pragmatic Play, Nolimit City, Thunderkick, Hacksaw) – `average-slot-rtp-by-provider`
 - [x] 📊 Max-win inflation: how advertised max wins grew by release year – `slot-max-win-inflation`
-- [ ] Megaways vs cluster pays: which suits which player – `megaways-vs-cluster-pays`
+- [x] Megaways vs cluster pays: which suits which player – `megaways-vs-cluster-pays`
 - [x] Bonus buy vs natural bonus: what changes and what doesn't – `bonus-buy-vs-natural-bonus`
 - [ ] 📊 Why some new slots publish ~94% RTP (Thunderkick case study, official figures) – `why-some-slots-have-lower-rtp`
 - [ ] Best low-volatility slots for long sessions (data from our lists) – `best-low-volatility-slots-guide`
@@ -93,4 +93,12 @@ recommended demos). Drafts live in `content/drafts/`. Avoid publishing a topic B
 
 ## Decision pages (step 3f of docs/WEEKLY-AGENT.md)
 
-Add new decision-page topics here once the seven listed in the playbook are done.
+Two per week, top first. Add new decision-page topics at the bottom once the seven from the playbook are done.
+
+- [x] No-wagering casino bonuses explained – `no-wagering-casino-bonuses-explained`
+- [x] Instant-withdrawal crypto casinos: how fast payouts actually work – `instant-withdrawal-crypto-casinos-explained`
+- [ ] Online slots in Canada: what's legal by province, Ontario's separate market, how to check a licence – `online-slots-in-canada`
+- [ ] Online slots in South Africa: the legal position, payment methods, checking an operator – `online-slots-in-south-africa`
+- [ ] Rakeback vs welcome bonus: which is worth more for a slot player – `rakeback-vs-welcome-bonus`
+- [ ] How to read bonus terms in 5 minutes – `how-to-read-bonus-terms`
+- [ ] Crypto vs card deposits at casinos: fees, speed, limits – `crypto-vs-card-casino-deposits`

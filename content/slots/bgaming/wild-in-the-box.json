@@ -1,0 +1,59 @@
+{
+  "slug": "wild-in-the-box",
+  "name": "Wild in the Box",
+  "provider": "bgaming",
+  "rtp": 97.0,
+  "volatility": "medium",
+  "maxWin": 5000,
+  "releaseDate": "2026-11-25",
+  "releaseDatePrecision": "day",
+  "winType": "20 paylines",
+  "hitRate": 5.73,
+  "bonusRate": 146.51,
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-wilds",
+    "multipliers",
+    "bonus-buy"
+  ],
+  "themes": [
+    "fruit",
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Expanding joker wilds",
+      "description": "In free spins the wild grows upward from its starting position, and a wild that starts at the bottom covers the reel with a 4x multiplier."
+    },
+    {
+      "name": "Free spins",
+      "description": "Three or more diamond scatters award up to 15 free spins, and further scatters retrigger the round."
+    },
+    {
+      "name": "Bonus buy",
+      "description": "Buying the feature starts it on the next spin with a random number of free spins."
+    }
+  ],
+  "review": "Wild in the Box is a BGaming slot that dresses the classic fruit machine up with a joker in a pink box, and the free demo lets you try it. The grid is 5x4 with 20 paylines, filled with watermelons, lucky sevens, BAR symbols and gems. The joker is the wild and only appears on the three middle reels, where she fills gaps in winning lines. Diamond scatters open the bonus: three or more award up to 15 free spins.\n\nIn the free spins the joker stretches upward out of her box as an expanding wild, and where she starts decides the multiplier. A wild starting at the bottom covers the whole reel with 4x, and wilds on the same payline add together for up to 12x. More scatters retrigger the round, and a bonus buy starts it on the next spin with a random number of spins. BGaming lists a 97% RTP, medium volatility and a 5,000x max win.",
+  "demoUrl": "https://demo.bgaming-network.com/play/WildInTheBox/FUN?server=demo",
+  "pros": [
+    "Excellent 97.00% RTP – among the highest published",
+    "Solid 5,000x win ceiling",
+    "Lower volatility suits longer, steadier sessions"
+  ],
+  "cons": [
+    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/bgaming/wild-in-the-box.webp",
+  "related": [],
+  "sources": [
+    "https://bgaming.com/games/wild-in-the-box"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

@@ -6,36 +6,6 @@ Search Console; when "Next" runs out, take the most-visited slot pages that aren
 classics.
 
 ## Next
-pragmatic-play/sugar-rush-1000
-pragmatic-play/sweet-bonanza
-hacksaw-gaming/wanted-dead-or-a-wild
-play-n-go/legacy-of-dead
-hacksaw-gaming/le-bandit
-hacksaw-gaming/get-the-cheese
-play-n-go/rise-of-olympus
-nolimit-city/bushido-ways-xnudge
-bgaming/pin-up-bonanza
-hacksaw-gaming/the-wildwood-curse
-pragmatic-play/gates-of-olympus
-pragmatic-play/wild-west-gold
-wazdan/bells-of-fortune
-nolimit-city/tombstone
-hacksaw-gaming/rise-of-ymir
-pragmatic-play/wolf-gold
-play-n-go/book-of-dead
-bgaming/gift-rush-merge-up
-nolimit-city/tomb-of-akhenaten
-bgaming/arrow
-wazdan/mighty-wild-jaguar
-bgaming/royal-fruits-multilines
-pragmatic-play/sugar-rush
-pragmatic-play/big-bass-bonanza
-pragmatic-play/the-dog-house
-pragmatic-play/starlight-princess
-pragmatic-play/fruit-party
-pragmatic-play/gates-of-olympus-1000
-pragmatic-play/sweet-bonanza-1000
-pragmatic-play/big-bass-splash
 pragmatic-play/starlight-princess-1000
 pragmatic-play/zeus-vs-hades
 hacksaw-gaming/le-pharaoh
@@ -48,3 +18,33 @@ nolimit-city/san-quentin-xways
 nolimit-city/tombstone-rip
 
 ## Done
+pragmatic-play/sugar-rush-1000 – 2026-11-30
+pragmatic-play/sweet-bonanza – 2026-11-30
+hacksaw-gaming/wanted-dead-or-a-wild – 2026-11-30
+play-n-go/legacy-of-dead – 2026-11-30
+hacksaw-gaming/le-bandit – 2026-11-30
+hacksaw-gaming/get-the-cheese – 2026-11-30
+play-n-go/rise-of-olympus – 2026-11-30
+nolimit-city/bushido-ways-xnudge – 2026-11-30
+bgaming/pin-up-bonanza – 2026-11-30
+hacksaw-gaming/the-wildwood-curse – 2026-11-30
+pragmatic-play/gates-of-olympus – 2026-11-30
+pragmatic-play/wild-west-gold – 2026-11-30
+wazdan/bells-of-fortune – 2026-11-30
+nolimit-city/tombstone – 2026-11-30
+hacksaw-gaming/rise-of-ymir – 2026-11-30
+pragmatic-play/wolf-gold – 2026-11-30
+play-n-go/book-of-dead – 2026-11-30
+bgaming/gift-rush-merge-up – 2026-11-30
+nolimit-city/tomb-of-akhenaten – 2026-11-30
+bgaming/arrow – 2026-11-30
+wazdan/mighty-wild-jaguar – 2026-11-30
+bgaming/royal-fruits-multilines – 2026-11-30
+pragmatic-play/sugar-rush – 2026-11-30
+pragmatic-play/big-bass-bonanza – 2026-11-30
+pragmatic-play/the-dog-house – 2026-11-30
+pragmatic-play/starlight-princess – 2026-11-30
+pragmatic-play/fruit-party – 2026-11-30
+pragmatic-play/gates-of-olympus-1000 – 2026-11-30
+pragmatic-play/sweet-bonanza-1000 – 2026-11-30
+pragmatic-play/big-bass-splash – 2026-11-30

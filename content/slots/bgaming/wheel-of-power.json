@@ -1,0 +1,54 @@
+{
+  "slug": "wheel-of-power",
+  "name": "Wheel Of Power",
+  "provider": "bgaming",
+  "rtp": 96.13,
+  "volatility": "medium-high",
+  "maxWin": 3000,
+  "releaseDate": "2026-11-24",
+  "releaseDatePrecision": "day",
+  "hitRate": 5.13,
+  "mechanics": [
+    "respins",
+    "multipliers",
+    "money-collect",
+    "bonus-buy",
+    "ante-bet"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Bolt respins",
+      "description": "Three or more Bolt symbols start a respin round that grows with every new Bolt collected."
+    },
+    {
+      "name": "Power Wheel",
+      "description": "Collected Bolts unlock Super, Mega and Ultra wheel levels with multipliers up to 3,000x, plus an all-or-nothing Max Power Wheel."
+    },
+    {
+      "name": "Power Coins",
+      "description": "Filling the whole grid with premium symbols turns every position into a coin with a fixed value."
+    }
+  ],
+  "review": "Wheel of Power is a compact 3x3 slot from BGaming and Perfect Position that returns to the Temple of Power setting, with Zeus watching the reels, and the free demo on BGaming's site shows how it plays. Spartan helmets, golden harps and gems fill the nine positions, and filling the whole grid with premium symbols switches on Power Coins, which turn every position into a coin with a fixed value.\n\nThe main chase is the Bolt symbol. Three or more start a respin round, though one or two can occasionally trigger it, and every new Bolt extends the round and moves you toward the Power Wheel. The wheel climbs through Super, Mega and Ultra levels with multipliers up to the 3,000x max win, and the Max Power Wheel is a single all-or-nothing spin at that same 3,000x. A Boost option and four bonus buy options get you in faster. BGaming lists a 96.13% RTP and medium-high volatility.",
+  "demoUrl": "https://demo.bgaming-network.com/play/WheelOfPower/FUN?server=demo",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/bgaming/wheel-of-power.webp",
+  "related": [],
+  "sources": [
+    "https://bgaming.com/games/wheel-of-power"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

@@ -1,0 +1,18 @@
+{
+  "description": "Juega la demo de Get the CHEESE gratis: el queso limpia la cuadrícula y los comodines saltarines suman multiplicador en cada salto. 10,000x máx.",
+  "review": "Get the CHEESE es una tragamonedas de grupos llena de ratones, con Super Cascades que eliminan todos los símbolos del tipo ganador. Un símbolo de queso en un grupo ganador va más allá: limpia toda la cuadrícula salvo los símbolos FS y los comodines con multiplicador.\n\nEsos comodines saltan a un nuevo lugar después de cada cascada: los normales empiezan en 1x y suman +1x por salto, los Epic empiezan en 10x y suman +10x, con hasta cuatro en el tablero. Una cascada larga con un comodín Epic rebotando por ahí es el camino al máximo de 10,000x.",
+  "features": [
+    {
+      "name": "Limpieza de queso",
+      "description": "Un queso en un premio limpia todo salvo los símbolos FS y los comodines."
+    },
+    {
+      "name": "Comodines saltarines con multiplicador",
+      "description": "Los comodines normales ganan +1x y los Epic +10x por salto."
+    },
+    {
+      "name": "Super Cascades",
+      "description": "Eliminan todos los símbolos del tipo ganador."
+    }
+  ]
+}

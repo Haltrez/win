@@ -1,0 +1,18 @@
+{
+  "description": "The Wildwood Curse demo ücretsiz oyna: yapışkan wild'larla Nightmare Respins ve 2x2 wild karelerinden çıkan Cursed Clusters. 10.000x maks. kazanç.",
+  "review": "The Wildwood Curse, Nightmare Respins özellikli, ormandaki kulübe temalı bir korku slotu. Gelen her wild yapışır ve bir respin tetikler; yeni wild'lar da yapışır ve wild'lar gelmeye devam ettiği sürece sürer, her adımda ödeme yapar.\n\n2x2 bir karede dört wild, üç karakterden birini ortaya çıkaran bir Cursed Cluster oluşturur; örneğin The Psycho, her respinde kümesi için çarpanı yeniden belirler. Yani wild'ların sadece herhangi bir yere değil, yan yana gelmesini umuyorsun. 10.000x maks. kazanç.",
+  "features": [
+    {
+      "name": "Nightmare Respins",
+      "description": "Wild'lar yapışır ve respinleri sürdürür."
+    },
+    {
+      "name": "Cursed Clusters",
+      "description": "2x2 wild kareleri üç karakterden birini ortaya çıkarır."
+    },
+    {
+      "name": "The Psycho",
+      "description": "Her respinde çarpanı yeniden belirlenen bir küme."
+    }
+  ]
+}

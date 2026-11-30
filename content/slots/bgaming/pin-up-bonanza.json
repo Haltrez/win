@@ -36,15 +36,18 @@
       "description": "Ensures a 4+ scatter trigger where permitted."
     }
   ],
-  "review": "Retro pin-up style on the Bonanza engine. Fruits and scatters pay anywhere and the reels refill after each win.\n\nThe multiplier only shows up in free spins, landing with a random value and staying until the refill sequence ends. High volatility, 15,000x max and 96% RTP. Free spins average around once every 395 spins, so it's a waiting game. The theme is what sets it apart from its siblings.",
+  "review": "Pin-Up Bonanza is BGaming's retro pin-up take on its Bonanza engine, a pay-anywhere slot where the free demo is the best way to learn the rhythm before any real stake. There are no paylines: wins are based on how many matching symbols land anywhere on the grid, the winners are removed, and the reels refill from above. Refilling continues as long as new wins keep forming, so one spin can produce a chain of payouts.\n\nThe base game has no multiplier at all. Multipliers only appear during free spins, where they land with a random value and stay sticky until the current refill sequence ends. That means a long refill chain with a couple of multipliers on screen is the moment the game is built around. Four or more scatters trigger the bonus. A bonus buy, where permitted, ensures a four-plus scatter trigger, and an ante bet option raises the stake for a better chance at scatters.\n\nThe default RTP is 96%, volatility is high, and the max win is 15,000x the stake. The bonus is rare: our stored data puts it at roughly one in 395 spins on average, so natural triggers take time.\n\nThat number sets the tone. Pin-Up Bonanza suits players who are happy with a waiting game, who use longer sessions, and whose bankroll can carry a few hundred spins between features. The base game pays small refill wins along the way but nothing that changes a session. Anyone who wants a multiplier in the base game or a more frequent bonus will be better served by a different engine.\n\nOn the site, Bonanza Billion is the original BGaming version with the same 15,000x cap and a slightly lower 95.97% RTP, Aztec Magic Bonanza runs a 10,200x cap, and Bonanza Billion Merge Up+ adds merging symbols on top with a 97.04% RTP. The theme is what sets Pin-Up Bonanza apart rather than the maths. The honest downside is that the multipliers only live inside a bonus you may wait a long time for, so most sessions are a sequence of refills that never reach the part of the game that matters.",
   "pros": [
     "High 15,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Sticky multipliers inside the refill sequence can stack",
+    "Full game playable in the official free demo",
+    "Bonus buy ensures a four-plus scatter trigger where permitted"
   ],
   "cons": [
     "High volatility makes sessions swingy",
     "Bonus is rare (about 1 in 395 spins on average)",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
+    "No multipliers in the base game"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/PinUpBonanza/FUN?server=demo",
   "image": "/thumbs/bgaming/pin-up-bonanza.webp",
@@ -54,7 +57,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-11-30",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

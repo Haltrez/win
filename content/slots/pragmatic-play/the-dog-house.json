@@ -32,14 +32,17 @@
       "description": "A classic 5x3 layout with fixed lines."
     }
   ],
-  "review": "The Dog House is the 2019 Pragmatic Play original that started one of the provider's longest series: a 20-line slot with cartoon dogs and a kennel wild. Wilds only land on reels 2, 3 and 4, each with a multiplier, so a line through two or three of them can pay far above normal.\n\nThe free spins are what made it famous: every wild sticks for the rest of the round, so a few early wilds set up multiplied wins on every remaining spin. 96.51% RTP. Simple and readable, and the free demo shows the sticky-wild bonus well enough that you'll know within a few rounds whether it's your kind of game.",
+  "review": "The Dog House is the 2019 Pragmatic Play original that started one of the provider's longest series, a 20-line slot with cartoon dogs and a kennel wild, and the free demo shows its sticky-wild bonus well enough that a few rounds will tell you whether it suits you. The layout is a classic 5x3 with fixed paylines, and line wins form from the left.\n\nThe wilds are the point. They land only on reels 2, 3 and 4, and each carries a multiplier that applies to the lines it completes. A line running through two or three multiplier wilds pays far above its normal value, which gives the base game more upside than the simple layout suggests. Scatters trigger free spins, and in the bonus every wild that lands stays in place until the round ends. A few early sticky wilds therefore set up multiplied wins on every remaining spin, and that snowball is what made the game famous. There is no bonus buy in our data.\n\nThe default RTP is 96.51%, above the typical Pragmatic setting. Our data does not carry a volatility rating or a confirmed official max win figure for the original, so we have not stated either.\n\nThe structure makes it a game for players who like a readable, traditional free spins round where progress is visible on the reels. The base game pays ordinary line wins between triggers and can go quiet, so the bankroll has to cover the wait, and a bonus with few early wilds pays modestly. Players who want tumbles, cluster pays or a modern bonus buy will find it old-fashioned.\n\nThe series on the site has grown around this core. The Dog House Megaways moves the sticky wilds to a Megaways layout with a 12,305x cap, The Dog House Megaways 1000 raises that ceiling to 25,000x with a medium rating, and The Dog House Multihold adds grid expansion at 9,000x. The original is the simplest and the one to learn on. The honest downside is that the whole bonus hinges on wilds landing early: a free spins round with no wilds in the first few spins is often over before it starts.",
   "pros": [
     "Above-average 96.51% RTP",
+    "Multiplier wilds on reels 2 to 4 in the base game",
+    "Every wild sticks for the rest of the free spins",
     "Full game playable in the official free demo"
   ],
   "cons": [
     "No confirmed official max win figure",
-    "Short-session results can differ widely from the RTP"
+    "No volatility rating in our data",
+    "A bonus without early wilds pays little"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20doghouse&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/the-dog-house.webp",
@@ -49,8 +52,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-23",
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

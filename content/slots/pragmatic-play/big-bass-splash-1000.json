@@ -3,7 +3,7 @@
   "name": "Big Bass Splash 1000",
   "provider": "pragmatic-play",
   "rtp": 96.52,
-  "volatility": null,
+  "volatility": "high",
   "maxWin": 25000,
   "releaseDate": "2025-11-01",
   "releaseDatePrecision": "month",
@@ -48,5 +48,6 @@
   "updatedAt": "2026-11-12",
   "addedAt": "2026-11-11",
   "author": "editorial-team",
-  "maxWinSource": "third-party"
+  "maxWinSource": "third-party",
+  "volatilitySource": "third-party"
 }

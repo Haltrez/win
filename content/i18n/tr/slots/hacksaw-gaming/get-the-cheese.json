@@ -1,0 +1,18 @@
+{
+  "description": "Get the CHEESE demo ücretsiz oyna: peynir sembolü ızgarayı temizler, zıplayan wild çarpanları her sıçrayışta büyür. 10.000x maks. kazanç.",
+  "review": "Get the CHEESE, farelerle dolu bir küme slotu; Super Cascades kazanan türdeki her sembolü temizler. Kazanan bir kümedeki peynir sembolü daha da ileri gider: FS sembolleri ve wild çarpanları dışında tüm ızgarayı temizler.\n\nBu wild'lar her kademeli düşüşten sonra yeni bir yere zıplar: normal olanlar 1x'ten başlayıp her sıçrayışta +1x ekler, Epic olanlar 10x'ten başlayıp +10x ekler ve tahtada en fazla dört tane bulunabilir. Etrafta zıplayan bir Epic wild ile uzun bir kademeli düşüş, 10.000x maks. kazanca giden yol.",
+  "features": [
+    {
+      "name": "Peynir temizliği",
+      "description": "Kazançtaki bir peynir, FS sembolleri ve wild'lar dışında her şeyi temizler."
+    },
+    {
+      "name": "Zıplayan wild çarpanları",
+      "description": "Normal wild'lar her sıçrayışta +1x, Epic wild'lar +10x kazanır."
+    },
+    {
+      "name": "Super Cascades",
+      "description": "Kazanan türdeki her sembolü kaldırır."
+    }
+  ]
+}

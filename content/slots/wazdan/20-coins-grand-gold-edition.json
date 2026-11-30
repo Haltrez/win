@@ -1,0 +1,56 @@
+{
+  "slug": "20-coins-grand-gold-edition",
+  "name": "20 Coins Grand Gold Edition",
+  "provider": "wazdan",
+  "rtp": 96.15,
+  "volatility": "high",
+  "maxWin": 2000,
+  "releaseDate": "2025-02-06",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "jackpot",
+    "respins",
+    "money-collect",
+    "ante-bet"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Hold the Jackpot",
+      "description": "Symbols lock on the 20 reels while respins reset after each new landing, with a 2,000x Grand Jackpot at the top."
+    },
+    {
+      "name": "Sticky to Infinity",
+      "description": "Mystery and Jackpot Mystery symbols stay locked in place until the next bonus game."
+    },
+    {
+      "name": "Chance Level",
+      "description": "Choosing a 2x, 5x or 10x stake raises the chance of the bonus by the same multiple."
+    }
+  ],
+  "review": "20 Coins Grand Gold Edition is a Wazdan slot that gives the 20-reel Coins game a refined math model and a 2,000x Grand Jackpot, and you can play the free demo on the Wazdan site. Each of the 20 positions is its own reel, and the goal is the Hold the Jackpot round, where symbols lock and respins reset with every new landing until the grid fills or the respins run out.\n\nThe edition's new element is Sticky to Infinity, which keeps Mystery and Jackpot Mystery symbols locked in place until the next bonus game rather than clearing them. Cash Infinity symbols sit in the base game and feed the bonus, and Chance Level offers 2x, 5x or 10x bet multipliers that raise the odds of triggering Hold the Jackpot by the same amount. Wazdan lists a 96.15% RTP and high volatility. It suits players who want a mid-sized Coins grid rather than the bigger 36-reel editions.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/20-coins-grand-gold-edition",
+  "pros": [
+    "Second route to big wins via respins or jackpots",
+    "Free demo available on the Wazdan website"
+  ],
+  "cons": [
+    "High volatility makes sessions swingy",
+    "Modest 2,000x max win",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/wazdan/20-coins-grand-gold-edition.webp",
+  "related": [],
+  "sources": [
+    "https://wazdan.com/games/20-coins-grand-gold-edition"
+  ],
+  "verified": true,
+  "lastVerified": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "author": "editorial-team"
+}

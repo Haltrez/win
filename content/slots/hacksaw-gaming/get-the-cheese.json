@@ -32,13 +32,17 @@
       "description": "Remove every symbol of the winning type."
     }
   ],
-  "review": "A cluster game full of mice, with Super Cascades that clear every symbol of a winning type. A cheese symbol in a winning cluster goes further – it clears the whole grid except FS symbols and wild multipliers.\n\nThose wilds hop to a new spot after every cascade: normal ones start at 1x and add +1x per jump, Epic ones start at 10x and add +10x, with up to four on the board. A long cascade with an Epic wild bouncing around is the road to the 10,000x max.",
+  "review": "Get the Cheese is a Hacksaw Gaming cluster slot full of mice, and the free demo is the easiest way to understand its jumping wilds before you commit any real money. The grid is 6x5 and wins form from clusters of matching symbols rather than paylines. After a win the symbols cascade away and new ones fall in, with Super Cascades going further by removing every symbol of the winning type from the grid in one go.\n\nThe cheese symbol is the headline. When a cheese takes part in a win, it clears the entire grid except free spins symbols and wild multipliers, which is a big reset that often sets up a fresh cascade. The wilds are the engine behind the max win. Normal wilds start at 1x and gain +1x every time they jump to a new position after a cascade, while Epic wilds start at 10x and add +10x per jump. Up to four wilds can be on the board at once, so a long cascade with an Epic wild hopping around is how the 10,000x ceiling comes into reach. Free spins extend that mechanic over several spins. There is no bonus buy listed in our data.\n\nVolatility is rated medium, and the max win is 10,000x the stake. We do not hold a confirmed RTP figure for Get the Cheese, so we have not stated one.\n\nThe medium rating makes it one of the more approachable Hacksaw games. It suits players who enjoy cascade chains and who like watching multipliers grow visibly on screen, and it works in moderate sessions without demanding a large bankroll. Players who want paylines, or who prefer a bonus with a single clear build-up, may find the constant movement of wilds hard to follow.\n\nOn the site it sits alongside Le Bandit, another medium-volatility 6x5 cluster game with golden squares instead of jumping wilds, and The Wildwood Curse, which uses sticky wilds and respins at the same 10,000x cap. The honest downside of Get the Cheese is that the wild values only become meaningful after several jumps, so most cascades end before the multipliers reach anything significant.",
   "pros": [
-    "High 10,000x win ceiling",
+    "Jumping wild multipliers that grow with every cascade",
+    "Super Cascades and the cheese clear extend winning chains",
+    "Medium volatility for a 10,000x game",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No confirmed RTP figure in our data",
+    "Wilds rarely reach high values before a cascade ends",
+    "No bonus buy listed"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1580/{version}/index.html?language=en&channel=desktop&gameid=1580&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/get-the-cheese.webp",
@@ -49,7 +53,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-11-30",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

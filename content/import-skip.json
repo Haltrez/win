@@ -1,5 +1,17 @@
 {
  "bgaming": {
+  "a-los-gatos-les-encanta-yummy": {
+   "checked": "2026-11-30",
+   "reason": "already on site (same official demo)"
+  },
+  "aloha-king-elvis-xmas": {
+   "checked": "2026-11-30",
+   "reason": "already on site (same official demo)"
+  },
+  "astromaster": {
+   "checked": "2026-11-30",
+   "reason": "not a slot (Casual)"
+  },
   "aviamasters": {
    "checked": "2026-11-10",
    "reason": "not a slot (Casual)"
@@ -20,13 +32,33 @@
    "checked": "2026-11-10",
    "reason": "not a slot (Casual)"
   },
+  "big-tuna-bonanza": {
+   "checked": "2026-11-30",
+   "reason": "already on site (same official demo)"
+  },
   "black-friday-madness": {
    "checked": "2026-11-23",
    "reason": "already on site (name match)"
   },
+  "bonanza-billion-merge-up-xmas": {
+   "checked": "2026-11-30",
+   "reason": "no demo ID"
+  },
   "bonanza-billion-xmas": {
    "checked": "2026-11-10",
    "reason": "already on site (same official demo)"
+  },
+  "candy-monsta-halloween": {
+   "checked": "2026-11-30",
+   "reason": "already on site (same official demo)"
+  },
+  "candy-monsta-xmas": {
+   "checked": "2026-11-30",
+   "reason": "already on site (same official demo)"
+  },
+  "capymania-yellow": {
+   "checked": "2026-11-30",
+   "reason": "not a slot (Scratch)"
   },
   "chicken-halloween": {
    "checked": "2026-11-10",
@@ -35,6 +67,10 @@
   "chicken-shot": {
    "checked": "2026-11-10",
    "reason": "not a slot (Casual)"
+  },
+  "de-train-heist-johnny-coin": {
+   "checked": "2026-11-30",
+   "reason": "already on site (name match)"
   },
   "divine-queen-heart-of-ice-2": {
    "checked": "2026-11-23",
@@ -59,6 +95,14 @@
   "fortune-red-packets": {
    "checked": "2026-11-10",
    "reason": "not a slot (Casual)"
+  },
+  "fruit-million-halloween": {
+   "checked": "2026-11-30",
+   "reason": "already on site (same official demo)"
+  },
+  "fruit-million-xmas": {
+   "checked": "2026-11-30",
+   "reason": "already on site (same official demo)"
   },
   "gemhalla-x-mas": {
    "checked": "2026-11-10",
@@ -116,6 +160,14 @@
    "checked": "2026-11-23",
    "reason": "already on site (name match)"
   },
+  "maneki-88-gold-xmas": {
+   "checked": "2026-11-30",
+   "reason": "already on site (same official demo)"
+  },
+  "mascara-del-joker": {
+   "checked": "2026-11-30",
+   "reason": "already on site (same official demo)"
+  },
   "merge-up-tm": {
    "checked": "2026-11-10",
    "reason": "already on site (same official demo)"
@@ -132,6 +184,10 @@
    "checked": "2026-11-10",
    "reason": "not a slot (Casual)"
   },
+  "miss-cherry-fruits-xmas": {
+   "checked": "2026-11-30",
+   "reason": "already on site (same official demo)"
+  },
   "open-it": {
    "checked": "2026-11-10",
    "reason": "not a slot (Casual)"
@@ -140,9 +196,21 @@
    "checked": "2026-11-23",
    "reason": "not a slot (Casual)"
   },
+  "piggy-bank-holdwin": {
+   "checked": "2026-11-30",
+   "reason": "already on site (same official demo)"
+  },
   "plinko-2": {
    "checked": "2026-11-10",
    "reason": "not a slot (Casual)"
+  },
+  "road-2-riches-xmas": {
+   "checked": "2026-11-30",
+   "reason": "already on site (same official demo)"
+  },
+  "roda-do-poder": {
+   "checked": "2026-11-30",
+   "reason": "already on site (name match)"
   },
   "royal-beellion-hold-win": {
    "checked": "2026-11-10",
@@ -164,13 +232,37 @@
    "checked": "2026-11-10",
    "reason": "not a slot (Cards)"
   },
+  "st-patricks-pots-hold-and-win": {
+   "checked": "2026-11-30",
+   "reason": "already on site (name match)"
+  },
   "totally-hot-2": {
    "checked": "2026-11-10",
    "reason": "already on site (same official demo)"
   },
+  "train-heist-johnny-coin": {
+   "checked": "2026-11-30",
+   "reason": "already on site (name match)"
+  },
+  "wheel-of-power": {
+   "checked": "2026-11-30",
+   "reason": "already on site (name match)"
+  },
+  "wild-coin-gold": {
+   "checked": "2026-11-30",
+   "reason": "already on site (name match)"
+  },
+  "wild-in-the-box": {
+   "checked": "2026-11-30",
+   "reason": "already on site (name match)"
+  },
   "wild-moon-thieves-x-mas": {
    "checked": "2026-11-23",
    "reason": "already on site (same official demo)"
+  },
+  "winter-fishing-club": {
+   "checked": "2026-11-30",
+   "reason": "not a slot (Casual)"
   },
   "witchcraft-riches": {
    "checked": "2026-11-10",
@@ -230,9 +322,53 @@
    "checked": "2026-11-10",
    "reason": "no official max win published"
   },
+  "hi-lo": {
+   "checked": "2026-11-30",
+   "reason": "not a slot (hi-lo card game)"
+  },
+  "instant-win-games": {
+   "checked": "2026-11-30",
+   "reason": "not a slot (category page)"
+  },
   "le-bandit-hold-%26-win": {
    "checked": "2026-11-23",
    "reason": "already on site (same official demo)"
+  },
+  "limbo": {
+   "checked": "2026-11-30",
+   "reason": "not a slot (limbo/crash-style game)"
+  },
+  "lines": {
+   "checked": "2026-11-30",
+   "reason": "not a slot (instant win game)"
+  },
+  "moneyplane": {
+   "checked": "2026-11-30",
+   "reason": "not a slot (crash game)"
+  },
+  "plinko": {
+   "checked": "2026-11-30",
+   "reason": "not a slot (plinko instant win game)"
+  },
+  "scratchcards": {
+   "checked": "2026-11-30",
+   "reason": "not a slot (category page)"
+  },
+  "slots": {
+   "checked": "2026-11-30",
+   "reason": "not a slot (category page, no game data)"
+  },
+  "speed-crash": {
+   "checked": "2026-11-30",
+   "reason": "not a slot (crash game)"
+  },
+  "the-jade-path-hold-%26-win": {
+   "checked": "2026-11-30",
+   "reason": "already on site (same official demo)"
+  },
+  "twenty-one": {
+   "checked": "2026-11-30",
+   "reason": "not a slot (blackjack-style instant win game)"
   }
  },
  "nolimit-city": {
@@ -304,6 +440,14 @@
   },
   "jewels-of-ra": {
    "checked": "2026-11-10",
+   "reason": "no demo symbol (not a slot or not released)"
+  },
+  "starlight-princess-pop": {
+   "checked": "2026-11-30",
+   "reason": "no demo symbol (not a slot or not released)"
+  },
+  "sweet-bonanza-xmas-2500": {
+   "checked": "2026-11-30",
    "reason": "no demo symbol (not a slot or not released)"
   },
   "xmas-guardians-megaways": {
