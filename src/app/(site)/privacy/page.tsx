@@ -21,6 +21,8 @@ export default function Page() {
         </ul>
         <h2>Your rights</h2>
         <p>You can request access to or deletion of personal data we hold through our <a href="/contact">contact form</a>. You can clear cookies and local storage in your browser at any time.</p>
+        <h2>Newsletter</h2>
+        <p>If you subscribe to our newsletter, your email address, the page you signed up from and your country (from your IP address) are stored by our email provider, MailerLite (EU), and used only to send the newsletter: new slots, exclusive bonus codes and free-play offers, about once a week. Subscribing needs email confirmation (double opt-in). Every email has an unsubscribe link, and you can ask us to delete your data at any time via the contact page. We never sell or share the list. The newsletter is for adults (18+) only.</p>
         <h2>Embedded demos</h2>
         <p>Game demos are served by the game provider in an iframe only after you click play. The provider&apos;s own privacy policy applies to that content.</p>
       </article>

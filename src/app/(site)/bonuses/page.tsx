@@ -6,6 +6,7 @@ import { buildMetadata } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CasinoModule } from '@/components/CasinoModule';
 import { FAQ } from '@/components/FAQ';
+import { Subscribe } from '@/components/Subscribe';
 import { JsonLd } from '@/components/JsonLd';
 import { webPage } from '@/lib/schema';
 import { abs } from '@/lib/seo';
@@ -34,6 +35,7 @@ export default function Bonuses() {
         <p>Every offer from the casinos we work with, in one place. The cards at the top are the casinos that accept players in your country; the full list underneath shows every partner. For how to read bonus terms, see <Link href="/guides">our guides</Link>, and check each casino&apos;s own terms before you deposit.</p>
       </section>
       <CasinoModule casinos={all} title="Bonuses available to you" context="bonuses" all />
+      <Subscribe source="bonuses" />
       <section>
         <h2>All offers at a glance</h2>
         <div className="table-wrap">

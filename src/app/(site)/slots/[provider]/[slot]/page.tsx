@@ -21,6 +21,7 @@ import { BestCasinoButton } from '@/components/BestCasinoButton';
 import { PlayForRealLogos } from '@/components/PlayForRealLogos';
 import { getClipsForSlot } from '@/lib/wins';
 import { FAQ } from '@/components/FAQ';
+import { Subscribe } from '@/components/Subscribe';
 import { FavoriteButton } from '@/components/Favorites';
 
 type Params = { provider: string; slot: string };
@@ -211,6 +212,8 @@ export default async function SlotPage({ params }: { params: Promise<Params> }) 
       </section>
 
 
+
+      <Subscribe source={`slot:${s.provider}/${s.slug}`} />
 
       {/* Internal links kept in one slim row (lists, comparisons and guides are discovered from slot pages) */}
       {series.length || comparisons.length || cats.length || guides.length ? (

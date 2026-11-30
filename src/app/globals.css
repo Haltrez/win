@@ -897,3 +897,16 @@ html[data-consent="ask"] .ag-plain { display: none; }
 .nav-sub { display: none; list-style: none; margin: 0; padding: 0; background: var(--bg); }
 .nav-group.open .nav-sub { display: block; }
 .nav-sub a { padding-left: 36px; font-size: .98rem; font-weight: 500; }
+/* Newsletter signup */
+.subscribe { margin: 22px 0; padding: 18px; background: var(--card); border: 1px solid var(--line); border-top: 3px solid #4BB543; }
+.subscribe .sub-text { display: flex; flex-direction: column; gap: 2px; margin-bottom: 10px; }
+.subscribe .sub-text strong { font-family: var(--font-display, var(--font)); font-size: 1.05rem; }
+.sub-row { display: flex; gap: 8px; }
+.sub-row input[type="email"] { flex: 1; min-width: 0; height: 44px; padding: 0 12px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font: inherit; }
+.sub-row input:focus { outline: none; border-color: #4BB543; }
+.sub-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.sub-legal { margin: 8px 0 0; }
+.sub-err { color: var(--danger-text); margin: 6px 0 0; }
+.sub-done { margin: 0; font-weight: 600; }
+.subscribe.compact { padding: 14px; }
+@media (max-width: 480px) { .sub-row { flex-direction: column; } .sub-row .btn { width: 100%; } }

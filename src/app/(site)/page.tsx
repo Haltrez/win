@@ -7,6 +7,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { webPage } from '@/lib/schema';
 import { FEATURES, SITE } from '@/lib/config';
 import { SlotThumb } from '@/components/SlotThumb';
+import { Subscribe } from '@/components/Subscribe';
 import { TableArt } from '@/components/TableArt';
 import { SlotRail } from '@/components/SlotCard';
 import { CasinoModule } from '@/components/CasinoModule';
@@ -94,6 +95,7 @@ export default function Home() {
       </section>
       <Section title="Top-rated slots" href="/best/best-slots" linkText="See all"><SlotRail slots={top} ranked label="Top-rated slots" /></Section>
       <CasinoModule casinos={getCasinos()} title="Top casino bonuses" context="home" />
+      <Subscribe source="home" />
       <Section title="New releases" href="/best/new-slots" linkText="All new slots"><SlotRail slots={newest} label="New releases" /></Section>
       <Section title="Biggest max wins" href="/best/highest-max-win-slots" linkText="Highest max wins"><SlotRail slots={maxWin} label="Biggest max wins" /></Section>
       <Section title="Highest RTP" href="/best/high-rtp-slots" linkText="All high RTP slots"><SlotRail slots={highRtp} label="Highest RTP slots" /></Section>

@@ -1,3 +1,4 @@
+import { Subscribe } from '@/components/Subscribe';
 import Link from 'next/link';
 import { buildMetadata } from '@/lib/seo';
 import { fmtDate } from '@/lib/format';
@@ -27,6 +28,7 @@ export default function NewPage() {
           Every week we add new slots from the providers&apos; official game lists, re-check existing data and publish a new guide. This page lists each update.
           Follow along with the <a href="/feed.xml">RSS feed</a>, or see games by release date in <Link href="/best/new-slots">new slot releases</Link>.
         </p>
+      <Subscribe source="new" />
       </section>
       {upcoming.length ? (
         <section className="update" aria-labelledby="coming-soon">
