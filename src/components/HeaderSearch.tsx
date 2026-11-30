@@ -2,7 +2,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
 
-type Row = { n: string; p: string; u: string };
+type Row = { n: string; p: string; u: string; i?: string };
+const PAGE = 8;
 let cache: Row[] | null = null;
 
 const Icon = () => (
@@ -19,6 +20,7 @@ export function HeaderSearch() {
   const [open, setOpen] = useState(false); // dropdown
   const [bar, setBar] = useState(false); // phone bar
   const [sel, setSel] = useState(0);
+  const [limit, setLimit] = useState(PAGE);
   const box = useRef<HTMLDivElement>(null);
   const input = useRef<HTMLInputElement>(null);
   const router = useRouter();
@@ -44,14 +46,15 @@ export function HeaderSearch() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const res = useMemo(() => {
+  const all = useMemo(() => {
     const t = q.trim().toLowerCase();
     if (!idx || t.length < 2) return [];
     const starts = idx.filter((r) => r.n.toLowerCase().startsWith(t));
     const rest = idx.filter((r) => !r.n.toLowerCase().startsWith(t) && (r.n.toLowerCase().includes(t) || r.p.toLowerCase().includes(t)));
-    return [...starts, ...rest].slice(0, 8);
+    return [...starts, ...rest];
   }, [q, idx]);
-  useEffect(() => setSel(0), [q]);
+  const res = all.slice(0, limit);
+  useEffect(() => { setSel(0); setLimit(PAGE); }, [q]);
 
   const go = (u: string) => { setOpen(false); setBar(false); setQ(''); router.push(u); };
   const onKey = (e: React.KeyboardEvent) => {
@@ -84,10 +87,13 @@ export function HeaderSearch() {
           {res.length ? res.map((r, i) => (
             <li key={r.u} role="option" aria-selected={i === sel}>
               <a href={r.u} className={i === sel ? 'on' : undefined} onMouseEnter={() => setSel(i)} onClick={(e) => { e.preventDefault(); go(r.u); }}>
-                <span className="hs-name">{r.n}</span><span className="hs-prov">{r.p}</span>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                {r.i ? <img className="hs-thumb" src={r.i} alt="" width={64} height={48} loading="lazy" /> : <span className="hs-thumb hs-thumb-empty" />}
+                <span className="hs-text"><span className="hs-name">{r.n}</span><span className="hs-prov">{r.p}</span></span>
               </a>
             </li>
           )) : <li className="hs-empty">{idx ? 'No slots found' : 'Loading…'}</li>}
+          {all.length > res.length ? <li className="hs-more"><button type="button" onClick={() => setLimit((l) => l + PAGE)}>Show more ({all.length - res.length})</button></li> : null}
         </ul>
       )}
     </div>

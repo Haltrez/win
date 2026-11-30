@@ -73,7 +73,11 @@ export function CasinoReviewPage({ c }: { c: Casino }) {
         <ol>
           <li>Press the green button above. It opens {c.name}&apos;s registration page.</li>
           <li>Create an account{c.promoCode ? <> and enter the promo code <strong>{c.promoCode}</strong> where it asks for one</> : null}.</li>
-          <li>Make your first deposit{t?.minDeposit ? ` (minimum ${t.minDeposit})` : ''}. The offer is applied to that deposit{c.sweeps ? ' or first purchase' : ''}.</li>
+          {/no deposit/i.test(o.title + ' ' + (o.sub ?? '')) ? (
+            <li>No deposit is needed: the bonus is credited to the new account according to {c.name}&apos;s terms.</li>
+          ) : (
+            <li>Make your first deposit{t?.minDeposit ? ` (minimum ${t.minDeposit})` : ''}. The offer is applied to that deposit{c.sweeps ? ' or first purchase' : ''}.</li>
+          )}
           <li>Read the bonus terms before you play{t?.wagering ? `: ${t.wagering}` : ''}. Check which games count and the maximum bet while a bonus is active.</li>
         </ol>
 

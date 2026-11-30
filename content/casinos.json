@@ -17,7 +17,7 @@
    "default": "https://click.koalabetaffiliates.com/redirect.aspx?pid=2408&lpid=8&bid=1479"
   },
   "bonus": {
-   "default": "Welcome bonus up to $700 for new players"
+   "default": "No-deposit welcome bonus up to $700 for new players"
   },
   "terms": "18+. New players only. T&Cs apply.",
   "providers": [
@@ -43,14 +43,15 @@
   ],
   "rating": 1,
   "pros": [
+   "No deposit required to claim the welcome bonus (per KoalaBet)",
    "Large slot library from major studios",
    "No wagering requirement on the welcome bonus (per KoalaBet)"
   ],
   "badge": "Top pick",
   "offer": {
    "default": {
-    "title": "Up to $700",
-    "sub": "welcome bonus for new players"
+    "title": "Up to $700 no deposit",
+    "sub": "No deposit needed, no wagering on the bonus"
    }
   },
   "facts": [
@@ -72,7 +73,7 @@
    "Anjouan licence, a lighter regulator than MGA or UKGC",
    "Not available in the US or UK"
   ],
-  "cta": "Get up to $700"
+  "cta": "Claim $700 no deposit"
  },
  {
   "slug": "wildz",
