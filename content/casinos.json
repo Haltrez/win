@@ -17,7 +17,7 @@
    "default": "https://click.koalabetaffiliates.com/redirect.aspx?pid=2408&lpid=8&bid=1479"
   },
   "bonus": {
-   "default": "No-deposit welcome bonus up to $700 for new players"
+   "default": "No-deposit welcome offer: one free spin a day for 7 days, each with a prize of up to $100 (up to $700 in total)"
   },
   "terms": "18+. New players only. T&Cs apply.",
   "providers": [
@@ -43,15 +43,15 @@
   ],
   "rating": 1,
   "pros": [
-   "No deposit required to claim the welcome bonus (per KoalaBet)",
-   "Large slot library from major studios",
-   "No wagering requirement on the welcome bonus (per KoalaBet)"
+   "No deposit needed: a free spin every day for 7 days",
+   "Each daily spin can pay up to $100, with no wagering on the winnings (per KoalaBet)",
+   "Large slot library from major studios"
   ],
   "badge": "Top pick",
   "offer": {
    "default": {
-    "title": "Up to $700 no deposit",
-    "sub": "No deposit needed, no wagering on the bonus"
+    "title": "7 daily free spins, no deposit",
+    "sub": "One spin a day for 7 days, each worth up to $100 – up to $700 in total, no wagering"
    }
   },
   "facts": [
@@ -71,9 +71,10 @@
   },
   "cons": [
    "Anjouan licence, a lighter regulator than MGA or UKGC",
-   "Not available in the US or UK"
+   "Not available in the US or UK",
+   "You have to log in each day to collect the spin"
   ],
-  "cta": "Claim $700 no deposit"
+  "cta": "Claim 7 free spins"
  },
  {
   "slug": "wildz",
