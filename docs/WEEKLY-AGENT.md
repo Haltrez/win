@@ -281,3 +281,10 @@ set `image: "/guides/<slug>.webp"` and `imageCredit: "<Studio>"` in the frontmat
 `public/thumbs/advantplay/`). Publish them in the 7 Dec run: move the JSON files to `content/slots/advantplay/`, merge
 `_descriptions.json` into `content/slot-descriptions.json`, set `addedAt`/`updatedAt` to the run date, run the quality gate. They
 count towards that week's pace (so cap fresh imports at ~15). Cai Shen Fortune's max win stays null until AdvantPlay confirms it.
+
+## Newsletter draft (every Monday, from 7 Dec 2026)
+
+After publishing, write `content/drafts/newsletter/<date>.md`: subject line, 4–6 new slots with one line each and the demo
+link, the deepened reviews worth re-reading, one exclusive code or no-deposit offer from `content/casinos.json` (only
+brands allowed in the subscriber's country – the geo-rules apply to email too), and the 18+/responsible-gambling footer.
+Plain, no hype words. Include it in the report; the owner sends it from MailerLite. Nothing is sent automatically.
