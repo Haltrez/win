@@ -53,7 +53,9 @@ export default async function sitemap(props: { id: Promise<string> }): Promise<M
     default:
       return [
         { url: u('/'), lastModified: latest, changeFrequency: 'daily', priority: 1 },
-        ...['/slots', '/providers', '/best', '/guides', '/glossary', '/slot-database', '/biggest-slot-wins', '/new', '/widgets', '/tools', '/tools/slot-finder', '/tools/slot-cost-calculator', '/table-games', '/table-games/blackjack', '/table-games/roulette', '/table-games/baccarat', '/table-games/video-poker', '/table-games/casino-holdem', ...(FEATURES.realMoney ? ['/casinos', '/bonuses', '/casinos/blackjack', '/casinos/roulette', '/casinos/baccarat', ...getCasinos().map((c) => `/casinos/${c.slug}`)] : [])].map((p) => ({ url: u(p), lastModified: latest, changeFrequency: 'weekly' as const, priority: 0.7 })),
+        ...['/slots', '/providers', '/best', '/guides', '/glossary', '/slot-database', '/biggest-slot-wins', '/new', '/widgets', '/tools', '/tools/slot-finder', '/tools/slot-cost-calculator', '/table-games', '/table-games/blackjack', '/table-games/roulette', '/table-games/baccarat', '/table-games/video-poker', '/table-games/casino-holdem', ...(FEATURES.realMoney ? ['/casinos', '/casinos/blackjack', '/casinos/roulette', '/casinos/baccarat'] : [])].map((p) => ({ url: u(p), lastModified: latest, changeFrequency: 'weekly' as const, priority: 0.7 })),
+        // Casino pages and /bonuses: dated by the newest casino fact check, not the slot catalogue.
+        ...(FEATURES.realMoney ? ['/bonuses', ...getCasinos().map((c) => `/casinos/${c.slug}`)].map((p) => ({ url: u(p), lastModified: getCasinos().reduce((m, c) => ((c.trust?.checked ?? '') > m ? c.trust!.checked! : m), '2026-11-30'), changeFrequency: 'weekly' as const, priority: 0.7 })) : []),
         ...getLetters().map((l) => ({ url: u(`/slots/a-z/${l}`), lastModified: latest, changeFrequency: 'weekly' as const, priority: 0.3 })),
         ...['/about', '/how-we-review', ...(FEATURES.realMoney ? ['/affiliate-disclosure'] : []), '/responsible-gambling', '/contact', '/privacy', '/terms'].map((p) => ({ url: u(p), changeFrequency: 'yearly' as const, priority: 0.2 })),
       ];

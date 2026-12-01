@@ -31,7 +31,10 @@ export const casinoDescription = (c: Casino) => {
   if (c.trust?.wagering) bits.push(`wagering ${c.trust.wagering}`);
   if (c.trust?.payout) bits.push(c.trust.payout.toLowerCase());
   if (c.promoCode) bits.push(`promo code ${c.promoCode}`);
-  return `${bits.join(', ')}. What we checked, who it suits and how to claim it. 18+.`.slice(0, 158);
+  const tail = '. What we checked and how to claim it. 18+.';
+  let body = bits.join(', ');
+  if (body.length + tail.length > 158) body = body.slice(0, 158 - tail.length).replace(/[,\s]+\S*$/, '');
+  return body + tail;
 };
 
 export function CasinoReviewPage({ c }: { c: Casino }) {
