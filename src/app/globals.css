@@ -565,6 +565,9 @@ a.demo-facade, a.demo-facade:hover { text-decoration: none; }
 .casinos > h2::after { content: ""; display: block; width: 90px; height: 4px; margin: 10px auto 0; border-radius: 2px; background: var(--cta); }
 .casino-grid { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (min-width: 900px) { .casino-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* Reserved space while the geo check runs, so the cards don't push the page down when they appear (CLS). */
+.casino-skel > li { min-height: 414px; border: 1px solid var(--line); border-radius: 4px; background: var(--card); opacity: .5; }
+@media (min-width: 900px) { .casino-skel > li { min-height: 426px; } }
 .casino-tile { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 18px 14px 12px; border-radius: 4px; background: linear-gradient(180deg, #171d2b 0%, #0e131c 100%); border: 1px solid #263042; border-top: 4px solid #4BB543; color: #fff; box-shadow: 0 10px 28px rgba(0,0,0,.25); transition: transform .15s, box-shadow .15s; }
 .casino-tile:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(0,0,0,.35); }
 .casino-ribbon { position: absolute; top: 14px; left: -34px; transform: rotate(-38deg); width: 130px; padding: 3px 0; background: #e0283e; color: #fff; font-size: .7rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; box-shadow: 0 2px 8px rgba(0,0,0,.4); }

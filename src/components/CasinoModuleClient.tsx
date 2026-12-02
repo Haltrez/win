@@ -63,7 +63,7 @@ export function CasinoModuleClient({ casinos, title, context, slotName, t, all }
       {casinos.length === 0 ? (
         <p className="muted">{L.noPartner}</p>
       ) : FEATURES.geoFilter && !ready ? (
-        <p className="muted">{L.checking}</p>
+        <ol className="casino-grid collapsed casino-skel" aria-busy="true"><li><span className="sr-only">{L.checking}</span></li><li /><li /></ol>
       ) : list.length === 0 && info.length === 0 ? (
         <>
           <p className="muted">{geo ? L.none : "We couldn't detect your country, so we're not showing casino offers. You can still play every slot in free demo mode."}</p>
