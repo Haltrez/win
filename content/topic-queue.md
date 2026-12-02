@@ -102,3 +102,9 @@ Two per week, top first. Add new decision-page topics at the bottom once the sev
 - [ ] Rakeback vs welcome bonus: which is worth more for a slot player – `rakeback-vs-welcome-bonus`
 - [ ] How to read bonus terms in 5 minutes – `how-to-read-bonus-terms`
 - [ ] Crypto vs card deposits at casinos: fees, speed, limits – `crypto-vs-card-casino-deposits`
+- [ ] Slot stake caps and spin-speed rules in Europe 2027 (Germany €1 stake / 5 s spin, UK £5 and £2, NL deposit checks) – `slot-stake-limits-europe` (source: SoftSwiss 2027 iGaming Trends, p.78)
+- [ ] How to judge whether a casino is trustworthy: reviews, licence, payout speed, contact methods – `how-to-check-if-a-casino-is-trustworthy` (source: SoftSwiss 2027 Trends p.65–68, Tonybet Canada survey)
+- [ ] Why payout speed matters more than bonus size – `casino-payout-speed-vs-bonus` (source: Paysafe 2026 via SoftSwiss 2027 Trends p.44)
+- [ ] Slot tournaments, drops and quests explained: how in-game promos work at Pragmatic Play, Wazdan, 3 Oaks, Relax, BGaming – `slot-tournaments-drops-and-quests-explained` (source: SoftSwiss 2027 Trends p.55–56)
+- [ ] Online slots in Australia and New Zealand: NZ licensed online casino from December 2026, Australia's offshore gap – `online-slots-in-australia-and-new-zealand` (source: SoftSwiss 2027 Trends p.104–107)
+- [ ] Fortune Tiger and crash games: why PG Soft and Aviator dominate Latin America – `fortune-tiger-and-crash-games-latam` (source: ENV Media via SoftSwiss 2027 Trends p.85; demo-only, we do not list PG Soft yet)
