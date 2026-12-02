@@ -143,6 +143,8 @@ export interface TrustFacts {
   payout?: string;
   payments?: string[];
   support?: string;
+  /** When identity verification is required, as stated in the operator's terms, e.g. "Before the first withdrawal". */
+  kyc?: string;
   /** Welcome bonus wagering as stated in the bonus terms, e.g. "40x bonus". */
   wagering?: string;
   minDeposit?: string;

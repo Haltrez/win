@@ -1,3 +1,4 @@
+import { Subscribe } from '@/components/Subscribe';
 import Link from 'next/link';
 import { ProviderLogo } from '@/components/ProviderLogo';
 import { insightFaq, insightSentences, listInsights } from '@/lib/insights';
@@ -83,6 +84,7 @@ export default async function ProviderPage({ params }: { params: Promise<P> }) {
           ) : null}
           <h2>Newest {p.name} releases</h2>
           <SlotGrid slots={newest} />
+          <Subscribe source={`provider:${p.slug}`} compact title={`Follow ${p.name}: new releases first`} blurb={`One email when ${p.name} puts out a new slot, with the demo link and the RTP. No spam, unsubscribe any time. 18+.`} />
           <h2>All {p.name} slots</h2>
           <div className="table-wrap">
             <table className="cmp">

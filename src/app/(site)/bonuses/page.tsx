@@ -40,7 +40,7 @@ export default function Bonuses() {
         <h2>All offers at a glance</h2>
         <div className="table-wrap">
           <table className="stats bonus-table">
-            <thead><tr><th>Casino</th><th>Offer</th><th>Promo code</th><th>Wagering</th><th>Payouts</th></tr></thead>
+            <thead><tr><th>Casino</th><th>Offer</th><th>Promo code</th><th>Wagering</th><th>Payouts</th><th>ID check</th></tr></thead>
             <tbody>
               {all.map((c) => {
                 const o = c.offer?.default ?? { title: c.bonus.default };
@@ -51,6 +51,7 @@ export default function Bonuses() {
                     <td>{c.promoCode ? <code>{c.promoCode}</code> : <span className="muted">Not needed</span>}</td>
                     <td>{c.trust?.wagering ?? <span className="muted">See casino</span>}</td>
                     <td>{c.trust?.payout ?? <span className="muted">See casino</span>}</td>
+                    <td>{c.trust?.kyc ?? <span className="muted">Not stated</span>}</td>
                   </tr>
                 );
               })}

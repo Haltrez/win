@@ -103,6 +103,7 @@ export function CasinoModuleClient({ casinos, title, context, slotName, t, all }
                     {c.pros?.length ? <p><strong>{L.pros}:</strong> {c.pros.join(' · ')}</p> : null}
                     {c.cons?.length ? <p><strong>{L.cons}:</strong> {c.cons.join(' · ')}</p> : null}
                     {c.trust?.minDeposit || c.trust?.maxCashout ? <p>{[c.trust.minDeposit ? `Min deposit ${c.trust.minDeposit}` : '', c.trust.maxCashout ? `Max bonus cashout ${c.trust.maxCashout}` : ''].filter(Boolean).join(' · ')}</p> : null}
+                    {c.trust?.payments?.length || c.trust?.support || c.trust?.kyc ? <p>{[c.trust.payments?.length ? `Payments: ${c.trust.payments.join(', ')}` : '', c.trust.kyc ? `ID check: ${c.trust.kyc}` : '', c.trust.support ? `Support: ${c.trust.support}` : ''].filter(Boolean).join(' · ')}</p> : null}
                     <p className="small">{c.trust?.checked ? (L.checkedOn ?? '').replace('{date}', c.trust.checked) + ' ' : ''}<a href="/how-we-review">{L.method}</a></p>
                   </details>
                 ) : null}

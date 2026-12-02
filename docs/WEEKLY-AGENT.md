@@ -101,6 +101,9 @@ python3 scripts/import/recheck.py --per-provider 15
 - Apply clear, official changes: `python3 scripts/import/recheck.py --per-provider 15 --apply`. Use `--providers hacksaw-gaming --per-provider 200` to re-check one provider in full.
 - If a changed number also appears in the review text (e.g. "rated 4 out of 5"), fix the wording by hand.
 - Report "source unreachable / no official page" items in the PR; don't guess replacements.
+- Casino trust facts (`content/casinos.json` → `trust`): once a month, re-read each partner's own terms/banking page and
+  update `payout`, `payments`, `support` and `kyc` (when ID verification is required, in the operator's words, e.g.
+  "Before the first withdrawal"). Set `trust.checked` to the date. Never guess `kyc`; leave it out if the terms don't say.
 
 ## 3. Guides: 3 per week – 2 long-tail + 1 broad (owner rule, Nov 2026)
 
@@ -282,9 +285,18 @@ set `image: "/guides/<slug>.webp"` and `imageCredit: "<Studio>"` in the frontmat
 `_descriptions.json` into `content/slot-descriptions.json`, set `addedAt`/`updatedAt` to the run date, run the quality gate. They
 count towards that week's pace (so cap fresh imports at ~15). Cai Shen Fortune's max win stays null until AdvantPlay confirms it.
 
+## Thursday new-release pass (from 4 Dec 2026, separate scheduled task)
+
+A short mid-week run, Thursday morning Riga, that does only step 1 for releases from the last 7 days: run
+`discover.py`, publish every slot released this week by Pragmatic Play, Hacksaw, Nolimit City, BGaming, Thunderkick
+and Wazdan that has a working official demo (full review, thumbnail, meta description, quality gate, IndexNow).
+Skip anything older. No guides, no deepening, no i18n. Counts toward the weekly page cap. Report as usual.
+
 ## Newsletter draft (every Monday, from 7 Dec 2026)
 
 After publishing, write `content/drafts/newsletter/<date>.md`: subject line, 4–6 new slots with one line each and the demo
 link, the deepened reviews worth re-reading, one exclusive code or no-deposit offer from `content/casinos.json` (only
 brands allowed in the subscriber's country – the geo-rules apply to email too), and the 18+/responsible-gambling footer.
 Plain, no hype words. Include it in the report; the owner sends it from MailerLite. Nothing is sent automatically.
+Subscribers who signed up from a provider page have `signup_page` = `provider:<slug>` in MailerLite: once a studio
+has 20+ of them, also draft a studio-only issue (that studio's releases of the week) and note the segment to send it to.

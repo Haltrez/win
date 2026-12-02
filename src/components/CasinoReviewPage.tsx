@@ -46,6 +46,7 @@ export function CasinoReviewPage({ c }: { c: Casino }) {
   const faq = [
     { q: `What is the ${c.name} welcome offer?`, a: `${o.title}${o.sub ? ` – ${o.sub}` : ''}.${t?.wagering ? ` Wagering: ${t.wagering}.` : ''}${c.promoCode ? ` Enter the promo code ${c.promoCode} when you register.` : ' No promo code is needed; the offer is applied through our link.'} ${c.terms}` },
     { q: `Is ${c.name} licensed?`, a: t?.regulator ? `${c.name} lists a ${t.regulator} licence${c.licenses?.[0] ? ` (${c.licenses[0]})` : ''}. We checked this on the operator's site${t.checked ? ` on ${fmtDate(t.checked)}` : ''}; licences can change, so check the footer of the casino before you deposit.` : `${c.name} states its licence in the footer of its site. We don't list regulators we couldn't confirm, so check there before you deposit.` },
+    ...(t?.kyc ? [{ q: `Does ${c.name} ask for ID verification?`, a: `${t.kyc}, according to ${c.name}'s terms. Having a photo ID and a proof of address ready avoids a delay on the first payout.` }] : []),
     { q: `How fast are ${c.name} withdrawals?`, a: t?.payout ? `${t.payout}, according to the operator's own published terms and our check. Your first withdrawal can take longer if identity verification is requested.` : `${c.name} publishes its withdrawal times in its banking section; we only quote figures we could confirm.` },
     { q: `Which countries does ${c.name} accept?`, a: avail.kind === 'most' ? `Most countries. Not accepted: ${avail.list.join(', ')}${c.geos.filter((g) => g.startsWith('!')).length > 12 ? ' and others' : ''}. The card above shows whether it accepts players where you are.` : `Only players from ${avail.list.join(', ')}. The card above shows whether that includes you.` },
     { q: `Can I try the slots first?`, a: `Yes. Every slot on Scatter Drop has a free official demo. Play a game here first, then use the ${c.name} link if you want to play it for real.` },
@@ -64,13 +65,21 @@ export function CasinoReviewPage({ c }: { c: Casino }) {
           {t?.wagering ? <div><dt>Wagering</dt><dd>{t.wagering}</dd></div> : null}
           {t?.minDeposit ? <div><dt>Min deposit</dt><dd>{t.minDeposit}</dd></div> : null}
           {t?.maxCashout ? <div><dt>Max bonus cashout</dt><dd>{t.maxCashout}</dd></div> : null}
-          {t?.payout ? <div><dt>Withdrawals</dt><dd>{t.payout}</dd></div> : null}
-          {t?.payments?.length ? <div><dt>Payments</dt><dd>{t.payments.join(', ')}</dd></div> : null}
-          {t?.regulator ? <div><dt>Licence</dt><dd>{t.regulator}</dd></div> : null}
-          {t?.since ? <div><dt>Running since</dt><dd>{t.since} ({year - t.since} {year - t.since === 1 ? 'year' : 'years'})</dd></div> : null}
-          {t?.support ? <div><dt>Support</dt><dd>{t.support}</dd></div> : null}
         </dl>
-        <p className="muted small">Terms: {c.terms}{t?.checked ? ` Facts checked ${fmtDate(t.checked)} on the operator's site.` : ''} <Link href="/how-we-review">How we rate casinos</Link>.</p>
+        <p className="muted small">Terms: {c.terms}</p>
+
+        <h2>Trust checklist</h2>
+        <p>The things players say they check before they deposit: who regulates the casino, how fast it pays, what it asks for before paying out, and how you reach a human. Everything below comes from {c.name}&apos;s own site, not from us.</p>
+        <dl className="feature-list trust-list">
+          <div><dt>Licence</dt><dd>{t?.regulator ? t.regulator : 'Stated in the casino footer; we could not confirm it, so check before you deposit'}</dd></div>
+          {t?.since ? <div><dt>Running since</dt><dd>{t.since} ({year - t.since} {year - t.since === 1 ? 'year' : 'years'})</dd></div> : null}
+          <div><dt>Withdrawals</dt><dd>{t?.payout ?? 'See the casino\'s banking page'}</dd></div>
+          <div><dt>ID verification</dt><dd>{t?.kyc ?? 'Not stated up front; expect a request before a larger withdrawal'}</dd></div>
+          {t?.payments?.length ? <div><dt>Payments</dt><dd>{t.payments.join(', ')}</dd></div> : null}
+          <div><dt>Support</dt><dd>{t?.support ?? 'See the casino\'s help page'}</dd></div>
+          <div><dt>Last checked</dt><dd>{t?.checked ? fmtDate(t.checked) : 'Not yet'}</dd></div>
+        </dl>
+        <p className="muted small">{t?.checked ? `Facts checked ${fmtDate(t.checked)} on the operator's site. ` : ''}<Link href="/how-we-review">How we rate casinos</Link>.</p>
 
         <h2>How to claim the {c.name} bonus</h2>
         <ol>

@@ -2,7 +2,7 @@
 import { useState } from 'react';
 
 /** Newsletter box: new slots, exclusive codes and free-play offers, once a week. Posts to /api/subscribe (MailerLite, double opt-in). */
-export function Subscribe({ source, compact = false }: { source: string; compact?: boolean }) {
+export function Subscribe({ source, compact = false, title, blurb }: { source: string; compact?: boolean; title?: string; blurb?: string }) {
   const [email, setEmail] = useState('');
   const [state, setState] = useState<'idle' | 'busy' | 'done' | 'error'>('idle');
   const submit = async (e: React.FormEvent) => {
@@ -19,8 +19,8 @@ export function Subscribe({ source, compact = false }: { source: string; compact
   return (
     <form className={`subscribe${compact ? ' compact' : ''}`} onSubmit={submit} aria-label="Newsletter signup">
       <div className="sub-text">
-        <strong>New slots, exclusive codes and free-play offers</strong>
-        <span className="muted small">Once a week, no spam. Unsubscribe any time. 18+.</span>
+        <strong>{title ?? 'New slots, exclusive codes and free-play offers'}</strong>
+        <span className="muted small">{blurb ?? 'Once a week, no spam. Unsubscribe any time. 18+.'}</span>
       </div>
       <div className="sub-row">
         <input type="email" name="email" required autoComplete="email" inputMode="email" placeholder="your@email.com" value={email} onChange={(e) => setEmail(e.target.value)} aria-label="Email address" />
