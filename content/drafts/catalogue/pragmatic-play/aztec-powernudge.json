@@ -1,0 +1,52 @@
+{
+  "slug": "aztec-powernudge",
+  "name": "Aztec Powernudge",
+  "provider": "pragmatic-play",
+  "rtp": 96.46,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-03-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "pay-anywhere",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "adventure",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Powernudge",
+      "description": "Winning reels nudge down one position and the screen pays again until no wins remain."
+    },
+    {
+      "name": "Diamond Multipliers",
+      "description": "Multipliers from x5 to x100 in the base game, rising to x1,000 in free spins, apply to the spin's wins."
+    },
+    {
+      "name": "Minimum Bonus Win",
+      "description": "The free spins round has an assured minimum win of 15x, with more spins awarded until it is met."
+    }
+  ],
+  "review": "Aztec Powernudge sets jewels and card ranks on a 6×5 grid with a pay anywhere system, where eight or more matching symbols win. Diamond multiplier symbols worth x5 to x100 can appear on any base game spin and apply to that spin's wins.\n\nThe Powernudge feature replaces the usual tumble: wins go into a meter, winning reels nudge down one spot, and the screen pays again until no wins remain. Four or more scatters collected during a sequence start the free spins, where multipliers can reach x250, x500 or x1,000, and three more retrigger five games. The bonus has an assured minimum win of 15x, with extra spins awarded until it is reached. Pragmatic Play lists the RTP at 96.46%. The Aztec Powernudge slot suits multiplier hunters, and the free demo shows the nudges clearly.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20sbpnudge&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/aztec-powernudge.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/aztec-powernudge/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

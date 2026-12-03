@@ -1,0 +1,56 @@
+{
+  "slug": "fury-of-anubis",
+  "name": "Fury of Anubis",
+  "provider": "pragmatic-play",
+  "rtp": 96.52,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-05-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "pay-anywhere",
+    "tumble",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins",
+    "gamble"
+  ],
+  "themes": [
+    "egypt",
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Doubling Multiplier",
+      "description": "A win multiplier starts at 1x and doubles with every consecutive tumble up to 1,024x."
+    },
+    {
+      "name": "Free Spins",
+      "description": "3-6 scatters award 10 free spins with a starting multiplier of 8x to 64x."
+    },
+    {
+      "name": "Multiplier Gamble",
+      "description": "Before the bonus, players can gamble to double the starting multiplier up to 256x."
+    }
+  ],
+  "review": "Fury of Anubis follows the Egyptian god on the path to the afterlife across a 5×6 grid where 8 or more matching symbols anywhere pay. Tumbling reels keep each spin going, and a win multiplier above the reels starts at 1x and doubles with every consecutive tumble, up to 1,024x.\n\nThree to six scatters award 10 free spins with a starting multiplier between 8x and 64x. Before the round, a gamble lets you try to double that starting value up to 256x, or keep what you have. The multiplier resets to that starting value before each spin, and three to six scatters during the bonus reset the counter to 10 and multiply the starting value by 2x-16x. Pragmatic Play lists 96.52% RTP. The Fury of Anubis slot suits players who like doubling multipliers and a gamble decision, and the free demo is the place to test it.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20wraanu&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.52% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/fury-of-anubis.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/fury-of-anubis/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

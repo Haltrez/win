@@ -1,0 +1,53 @@
+{
+  "slug": "super-tiki-strike",
+  "name": "Super Tiki Strike",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "money-collect",
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Wild Multiplier",
+      "description": "A Wild Multiplier in a winning combination multiplies the win by 5x."
+    },
+    {
+      "name": "Collect on Reel Two",
+      "description": "Money symbols up to 2,000x on reels one and three pay when a collect symbol lands on reel two."
+    },
+    {
+      "name": "Position Multipliers",
+      "description": "In respins, wilds add +1x and Wild Multipliers +5x to their positions, up to 1,000x."
+    }
+  ],
+  "review": "Super Tiki Strike is a classic-style 3×3 game with five paylines, where matching three symbols pays up to 2,000x. Pragmatic Play gives it a tropical island setting and a Wild Multiplier symbol that multiplies any win it joins by 5x.\n\nMoney symbols worth up to 2,000x land on reels one and three and pay when a collect symbol lands on reel two, and symbols on those outer reels can randomly transform into paying symbols, wilds or money symbols. A collect plus money symbols on reels one and three triggers the respins round. There, wilds add +1x and Wild Multipliers +5x to their grid positions, stacking up to 1,000x on any money symbol landing there. RTP is 96.50%. The Super Tiki Strike slot suits players who like small grids with deep features, and the free demo is good for learning the multiplier spots.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5tikistrike&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/super-tiki-strike.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/super-tiki-strike/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

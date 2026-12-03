@@ -1,0 +1,54 @@
+{
+  "slug": "bounty-hunter",
+  "name": "Bounty Hunter",
+  "provider": "pragmatic-play",
+  "rtp": 96.51,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "money-collect",
+    "multipliers",
+    "free-spins",
+    "progressive-multiplier",
+    "expanding-symbols"
+  ],
+  "themes": [
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Collector Duels",
+      "description": "An expanding Collector on reel one duels each money symbol and adds +1x for every win."
+    },
+    {
+      "name": "Multiplier Symbol",
+      "description": "A reel five Multiplier of x10 to x100 can apply to all wins when it lands with the Collector."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three to five scatters award 8–16 free spins where the Collector's multiplier keeps building to x100."
+    }
+  ],
+  "review": "Bounty Hunter takes the Wild West theme and turns its collect feature into a showdown. Combinations of 3–5 matching symbols pay up to 100x, while money symbols worth up to 100x can land in both the base game and free spins.\n\nWhen a Collector symbol hits reel one, it expands and duels each money symbol in turn, taking the prize and adding +1x to its multiplier for every duel it wins. A Multiplier symbol on reel five carries x10, x20, x30, x50 or x100, and landing it with the Collector can apply that value to every win on the spin. Three, four or five scatters award 8, 12 or 16 free spins, and in that round the Collector’s multiplier no longer resets, capping at x100. Pragmatic Play lists the RTP at 96.51%. The Bounty Hunter slot suits players who like money-collect mechanics with a twist; the free demo shows how the duels play out.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20bhunter&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.51% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/bounty-hunter.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/bounty-hunter/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

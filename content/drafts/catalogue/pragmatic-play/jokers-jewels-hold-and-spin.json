@@ -1,0 +1,54 @@
+{
+  "slug": "jokers-jewels-hold-and-spin",
+  "name": "Joker’s Jewels Hold & Spin",
+  "provider": "pragmatic-play",
+  "rtp": 96.52,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-12-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "hold-and-win",
+    "respins"
+  ],
+  "themes": [
+    "classic",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Five Paylines",
+      "description": "Three or more matching symbols on the five paylines pay up to 1,000x."
+    },
+    {
+      "name": "Hold and Spin",
+      "description": "Three or more money symbols trigger the feature with three respins, and each new money symbol resets the count."
+    },
+    {
+      "name": "Full Grid Prize",
+      "description": "Filling every grid position in the feature awards a 10,000x prize."
+    }
+  ],
+  "review": "Joker’s Jewels Hold & Spin gives Pragmatic Play's jester a neon makeover. Three or more matching symbols on any of the five paylines pay up to 1,000x, and money symbols carry values of up to 5,000x.\n\nLanding three or more money symbols starts the Hold and Spin feature, a standard hold and win round with three respins. Only sticky money symbols and blanks appear, each new money symbol resets the count, and everything is paid at the end. Fill every position and the prize is 10,000x. RTP is 96.52%. The Joker’s Jewels Hold & Spin slot suits players who want one well-known respin feature without extra layers, and the free demo is a quick way to see how the money symbols build up.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5jokjewhs&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.52% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/jokers-jewels-hold-and-spin.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/jokers-jewels-hold-spin/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "heart-of-venus",
+  "name": "Heart of Venus",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-08-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "pay-anywhere",
+    "tumble",
+    "multipliers",
+    "free-spins",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Heart Multipliers",
+      "description": "Heart multipliers up to 1,024x can mark random positions and increase by their starting value with repeat wins in a tumble."
+    },
+    {
+      "name": "Multiplier Booster",
+      "description": "Free spins start with a 2x-16x booster that applies to winning positions after the first tumble."
+    },
+    {
+      "name": "Scatter Collection",
+      "description": "Every third scatter in the bonus awards two more spins and doubles the booster, with 10 extra spins at 1,024x."
+    }
+  ],
+  "review": "Heart of Venus brings the ancient goddess of love to a 6×5 grid where 8 or more matching symbols anywhere pay out. Tumbling reels clear wins and drop new symbols, and on any spin or tumble, heart-shaped multipliers up to 1,024x can mark random spots, boosting any win that lands on top of them. If another winning symbol explodes on a marked spot during the same sequence, that multiplier rises by its starting value.\n\nThree to six scatters unlock six free spins with a multiplier booster of 2x, 4x, 8x or 16x, applied to winning positions after the first tumble and kept for the round. Every third scatter collected adds two spins and doubles the booster up to 1,024x, and reaching that cap awards 10 more spins. Pragmatic Play quotes 96.50% RTP. The Heart of Venus slot suits players drawn to multiplier spots, and the free demo shows how the booster climbs.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20sugarrusha&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/heart-of-venus.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/heart-of-venus/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

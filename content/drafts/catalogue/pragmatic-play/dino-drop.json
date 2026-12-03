@@ -1,0 +1,50 @@
+{
+  "slug": "dino-drop",
+  "name": "Dino Drop",
+  "provider": "pragmatic-play",
+  "rtp": 96.47,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-08-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "respins",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Green Dinosaur Stacks",
+      "description": "One or two full reels of green dinosaurs trigger the main feature."
+    },
+    {
+      "name": "Sticky Wild Reels",
+      "description": "The triggering dinosaur symbols turn into sticky wilds."
+    },
+    {
+      "name": "Respin Until You Win",
+      "description": "The other reels respin until any winning combination lands."
+    }
+  ],
+  "review": "Dino Drop is a compact Jurassic-themed slot where three matching symbols can win up to 60x. Its main feature is easy to follow: when one or two reels fill with a vertical stack of green dinosaur symbols, those symbols turn into wilds and the Respin Until You Win feature begins.\n\nThe transformed reels stay sticky while the remaining reels respin again and again until any winning combination lands, so the feature ends with a prize every time. That makes the green dinosaur stack the symbol to watch on each spin. Pragmatic Play lists the RTP at 96.47%. The Dino Drop slot suits players who like short sessions and a clear trigger over long bonus rounds with many rules, and the free demo is the easiest way to see how often the green stacks appear and how many respins it usually takes to land a win.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5tdragresk&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/dino-drop.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/dino-drop/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

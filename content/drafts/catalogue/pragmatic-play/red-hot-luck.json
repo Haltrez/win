@@ -1,0 +1,52 @@
+{
+  "slug": "red-hot-luck",
+  "name": "Red Hot Luck",
+  "provider": "pragmatic-play",
+  "rtp": 96.0,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Points Ladder",
+      "description": "Each win earns points by rarity and cluster size, and every threshold passed awards a larger prize."
+    },
+    {
+      "name": "Cascades",
+      "description": "Winning gems are removed so new icons fall in and can form further wins."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Four or more scatters start free spins, where extra scatters carry multipliers and can retrigger the round."
+    }
+  ],
+  "review": "Red Hot Luck is a 7x7 cluster pays slot from Pragmatic Play set inside a glowing volcano, with coloured gemstones as its symbols. Five or more matching adjacent gems form a win, and those pieces then vanish so a cascade of new icons can drop in for follow-up wins.\n\nWhat sets it apart is the points ladder. Each cluster earns points based on symbol rarity and cluster size, and passing each threshold on the ladder awards a bigger prize. Four or more scatters trigger free spins, where extra scatters can land carrying multipliers, and retriggers add more spins. RTP is 96.00%. The Red Hot Luck slot suits players who like progress-style rewards and cascading grids rather than classic paylines, and the free demo shows how quickly the ladder moves in practice.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20powerpays&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/red-hot-luck.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/red-hot-luck/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "gem-trio",
+  "name": "Gem Trio",
+  "provider": "pragmatic-play",
+  "rtp": 96.53,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-07-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "grid-expansion"
+  ],
+  "themes": [
+    "gems",
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "3x Wild",
+      "description": "The 3x wild multiplies wins it forms part of, except those with another wild."
+    },
+    {
+      "name": "Gem Collection",
+      "description": "Collected emeralds, diamonds and rubies can randomly trigger free spins with 1–3 modifiers."
+    },
+    {
+      "name": "Gem Modifiers",
+      "description": "Modifiers add extra spins, four prizes up to 10,000x, or an additional 3×3 grid."
+    }
+  ],
+  "review": "Gem Trio is a compact retro-style game built on emeralds, diamonds and rubies, with a stated top win of up to 20,000x. Three matching symbols pay up to 250x in the base game, and there are three different wilds, including a ‘3x’ symbol that triples wins it is part of unless another wild is involved.\n\nWhenever a gem lands, it is collected by its matching symbol above the grid, and this can randomly trigger free spins with one, two or three modifiers. Three scatters also start the bonus with 10 free spins. The emerald modifier adds +1 or +2 spins each time an emerald hits, the diamond modifier offers four prizes worth up to 10,000x, and the ruby modifier adds a second 3×3 grid. Pragmatic Play lists the RTP at 96.53%. The Gem Trio slot suits classic fans who want a modern bonus, and the free demo shows the modifiers.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs9gemtrio&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.53% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/gem-trio.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/gem-trio/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

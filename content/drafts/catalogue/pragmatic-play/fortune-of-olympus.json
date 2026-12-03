@@ -1,0 +1,53 @@
+{
+  "slug": "fortune-of-olympus",
+  "name": "Fortune of Olympus",
+  "provider": "pragmatic-play",
+  "rtp": 96.55,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-11-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "tumble",
+    "multipliers",
+    "free-spins",
+    "ante-bet"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Random Multipliers",
+      "description": "Multipliers worth up to 500x can land in the base game and bonus, with their total applied after a tumble sequence."
+    },
+    {
+      "name": "Running Total",
+      "description": "In up to 30 free spins, every multiplier joins a running total applied to all wins in the round."
+    },
+    {
+      "name": "Special Bets",
+      "description": "Up to four special bets add multipliers to every spin, raise the minimum to 50x or improve the free spins chance."
+    }
+  ],
+  "review": "Fortune of Olympus takes you into Zeus's gold-filled throne room. Pragmatic Play built it around random multipliers worth up to 500x that can land in the base game and bonus; if several hit during a tumble sequence, their total is applied once the tumbles end.\n\nFour to seven scatters award up to 30 free spins, and here every multiplier that hits joins a running total applied to each win for the rest of the round. Up to four special bets are on offer: multipliers on every spin, a higher 50x minimum on those multipliers, or a better chance of reaching free spins. RTP is 96.55%. The Fortune of Olympus slot suits players who like the tumble-and-multiplier style, and the free demo is a sensible way to compare the bet modes.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20olympgcl&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.55% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/fortune-of-olympus.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/fortune-of-olympus/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "santas-slay",
+  "name": "Santa’s Slay",
+  "provider": "pragmatic-play",
+  "rtp": 96.53,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-11-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "sticky-wilds",
+    "multipliers"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "Reindeer Scatters",
+      "description": "Three, four or five reindeer scatters trigger 10, 15 or 30 free spins."
+    },
+    {
+      "name": "Sticky Wild Drops",
+      "description": "Up to 8 wilds are added to random positions in free spins and stay until they form a win."
+    },
+    {
+      "name": "Wild Multipliers",
+      "description": "A wild landing on an occupied wild spot adds a +1x multiplier, and multiplier wilds in one win add together."
+    }
+  ],
+  "review": "Santa’s Slay is a festive 5×4 game from Pragmatic Play with 25 paylines and base game wins of up to 200x. Three, four or five reindeer scatters open the bonus with 10, 15 or 30 free spins respectively.\n\nThe free spins round is where the Santa’s Slay slot gets its character. Up to 8 wilds are dropped onto random positions, and they stay sticky until they help form a winning combination. When a wild lands on a spot already holding one, that position gains a +1x multiplier, and several multiplier wilds in the same win add their values together. It is a steady, line-based design rather than a pay-anywhere one, so it fits players who like watching wilds build up over a bonus round. Try the free demo to get a feel for the pacing; the listed RTP is 96.53%.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10santasl&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.53% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/santas-slay.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/santas-slay/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

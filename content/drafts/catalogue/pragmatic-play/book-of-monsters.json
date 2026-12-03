@@ -1,0 +1,54 @@
+{
+  "slug": "book-of-monsters",
+  "name": "Book of Monsters",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "cluster-pays",
+    "free-spins",
+    "gamble",
+    "expanding-symbols"
+  ],
+  "themes": [
+    "horror",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Giant Symbols",
+      "description": "Symbols from 3×3 up to 7×7 can land at random in the base game."
+    },
+    {
+      "name": "Bonus Gamble",
+      "description": "Before free spins you can gamble for more spins or a higher-paying Fat symbol."
+    },
+    {
+      "name": "Growing Fat Symbol",
+      "description": "The Fat symbol expands up to 7×7 and adds one to three free spins each time it grows."
+    }
+  ],
+  "review": "Book of Monsters is a spooky cluster-style game where blocks of five or more matching symbols connect to pay, with wins of up to 5,000x. In the base game, oversized symbols from 3×3 up to 7×7 can drop in on any spin.\n\nFour to seven bonus symbols trigger 5 to 8 free spins with a random Fat symbol. Before the round you can gamble for extra spins, up to 8, or for a higher-paying Fat symbol. As matching symbols land, the Fat symbol grows from 1×1 toward a full 7×7 and each growth adds one to three free spins. Pragmatic Play lists the RTP at 96.50%. The Book of Monsters slot suits players who like a pre-bonus gamble and expanding symbols, and the free demo lets you try the gamble without stakes.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20fatbook&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/book-of-monsters.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/book-of-monsters/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

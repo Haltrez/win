@@ -1,0 +1,53 @@
+{
+  "slug": "cyberheist-city",
+  "name": "Cyberheist City",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "tumble",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "crime",
+    "sci-fi"
+  ],
+  "features": [
+    {
+      "name": "Tumble Total Multiplier",
+      "description": "Wild multipliers up to 100x add to a total that applies to every win until the tumble sequence ends."
+    },
+    {
+      "name": "Sportscar Free Spins",
+      "description": "Three to five scatters award 10–20 free spins, with up to 20 more on a retrigger."
+    },
+    {
+      "name": "Super Free Spins",
+      "description": "Triggering with a Super Scatter gives Super Free Spins where all wilds carry at least 10x."
+    }
+  ],
+  "review": "Cyberheist City is a neon-lit heist game on a 5×3 grid from Pragmatic Play. Wilds on reels 2–5 can carry multipliers of up to 100x, and during tumbles each one adds to a total multiplier that applies to every win until the tumbles from that spin end.\n\nThree to five sportscar scatters trigger 10–20 free spins, with 2–5 more scatters adding up to 20 extra. Trigger with at least one Super Scatter and you get Super Free Spins instead, where every wild carries at least 10x. The RTP is 96.50%. The Cyberheist City slot suits players who like multipliers that build during a tumble chain, and the free demo gives a feel for how often the Super Scatter turns up.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayscyhecity&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/cyberheist-city.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/cyberheist-city/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

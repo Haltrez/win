@@ -1,0 +1,56 @@
+{
+  "slug": "ra-vs-osiris",
+  "name": "Ra vs Osiris",
+  "provider": "pragmatic-play",
+  "rtp": 96.53,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-08-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "expanding-wilds",
+    "walking-wilds",
+    "multipliers",
+    "free-spins",
+    "gamble",
+    "respins"
+  ],
+  "themes": [
+    "egypt",
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Volatility Choice",
+      "description": "Players choose between Ra and Osiris modes, with Osiris offering less frequent bonus games with higher average wins."
+    },
+    {
+      "name": "Expanding Wild Multipliers",
+      "description": "Expanding wilds that form part of a win award multipliers of up to 1,000x, adding together when several land."
+    },
+    {
+      "name": "Walking Wilds",
+      "description": "In free spins, expanding wilds become walking wild multipliers that award respins as they move one reel left."
+    }
+  ],
+  "review": "Ra vs Osiris lets you pick a side before spinning: Pragmatic Play offers two volatility modes, with Osiris the more volatile choice, giving less frequent bonus games with higher average wins. In both, expanding wilds can land on any reel and, when they would complete a win, stretch vertically and award a multiplier up to 1,000x. Several on one spin add their values together.\n\nThree, four or five scatters award six free spins with a minimum wild multiplier of 2x, 4x or 8x, and an optional gamble can push that starting value as high as 100x. During the round every expanding wild becomes a walking wild multiplier, granting respins as it moves one reel left until it leaves the grid. Retriggers add six spins and lift the minimum multiplier toward 1,000x. RTP is 96.53%. The Ra vs Osiris slot is a free demo worth trying if you like Egyptian wilds that keep moving.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs15raos&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.53% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/ra-vs-osiris.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/ra-vs-osiris/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

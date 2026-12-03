@@ -1,0 +1,49 @@
+{
+  "slug": "the-alter-ego",
+  "name": "The Alter Ego",
+  "provider": "pragmatic-play",
+  "rtp": 96.07,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "ways",
+    "grid-expansion",
+    "free-spins"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "Expanding Reels",
+      "description": "Each Scatter that lands extends its reel by one position, up to 10 symbols and 100,000 ways."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Scatters trigger free spins, and Scatters in the round add three more spins."
+    },
+    {
+      "name": "Mystery Modifiers",
+      "description": "Mystery symbols can be added to the grid and then transform into the same symbol."
+    }
+  ],
+  "review": "The Alter Ego sets a duel at dusk on a moonlit, old-fashioned street, played on an unusual 3-4-4-4-3 grid with up to 576 ways in the base game. Wins pay from left to right, and wilds can appear on reels two, three and four. The twist in this Pragmatic Play release is the Scatter: whenever one lands, its reel grows by a position, up to 10 symbols tall, so the layout can stretch to 10-10-10-10-10 and 100,000 ways.\n\nThree or more Scatters start the free spins round, where each new Scatter adds three more spins and any reel extension stays in place until the round ends. Mystery modifiers can also drop mystery symbols that all turn into the same symbol, in both the base game and the bonus. RTP is 96.07%. The Alter Ego slot fits players who enjoy grids that expand as a bonus runs, and the free demo shows how quickly the ways count climbs.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysalterego&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/the-alter-ego.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/the-alter-ego/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

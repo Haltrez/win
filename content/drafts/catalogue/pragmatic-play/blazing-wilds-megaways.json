@@ -1,0 +1,52 @@
+{
+  "slug": "blazing-wilds-megaways",
+  "name": "Blazing Wilds Megaways",
+  "provider": "pragmatic-play",
+  "rtp": 96.06,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "megaways",
+    "cascades",
+    "expanding-wilds",
+    "multipliers"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Cascading Wins",
+      "description": "Symbols that create a win are removed and new ones drop in for possible further wins."
+    },
+    {
+      "name": "Wild Columns",
+      "description": "In the bonus round, a wild turns all symbols above it into additional wilds."
+    },
+    {
+      "name": "Random Multipliers",
+      "description": "Each bonus wild grants a random multiplier, and several wilds can land at once."
+    }
+  ],
+  "review": "Blazing Wilds Megaways moves to a neon setting, with rings, diamonds and gold bars as the top symbols on six ever-changing reels. In this Pragmatic Play megaways release, a Wild substitutes for all base game symbols, and every winning combination is cleared so a cascade of new symbols can fall in for further wins.\n\nFour or more scatters open the bonus round. Here any wild on the reels turns every symbol above it into an additional wild and adds a random multiplier, and several wilds can land together for more wilds and more multipliers at once. RTP is listed at 96.06%. The Blazing Wilds Megaways slot suits players who like wild-driven bonuses on a shifting reel layout, and the free demo lets you get a feel for the cascade rhythm and how the wild columns form.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysfirewmw&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/blazing-wilds-megaways.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/blazing-wilds-megaways/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

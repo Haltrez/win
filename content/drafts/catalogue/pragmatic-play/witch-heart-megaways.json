@@ -1,0 +1,54 @@
+{
+  "slug": "witch-heart-megaways",
+  "name": "Witch Heart Megaways",
+  "provider": "pragmatic-play",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-04-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "megaways",
+    "tumble",
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Exploding Wilds",
+      "description": "After helping three wins in one tumble sequence, a Witch Heart wild explodes into 2 to 9 extra wilds."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three to six bonus symbols award between 10 and 30 free spins."
+    },
+    {
+      "name": "Growing Multiplier",
+      "description": "The bonus multiplier rises by 1x per tumble and by 6x, 13x or 20x when wilds explode."
+    }
+  ],
+  "review": "Witch Heart Megaways™ pairs megaways reels with tumbles and some explosive wilds. Witch Heart wilds land on reels 2 to 6 and can join a win up to three times in one tumble sequence; after the third, the wild explodes and scatters 2 to 9 new wilds around the grid.\n\nThree to six bonus symbols award 10, 15, 20 or 30 free spins. The round starts with a 1x multiplier that grows by 1x on every tumble, and exploding wilds add much bigger jumps: 6x for one, 13x for two at once and 20x for three. Pragmatic Play gives the Witch Heart Megaways slot a clear focus on building that multiplier, which suits players who enjoy long tumble chains. The free demo shows how the exploding wilds feed the bonus.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayswildbrst&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish the RTP outside the game – check the info screen",
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/witch-heart-megaways.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/witch-heart-megaways/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

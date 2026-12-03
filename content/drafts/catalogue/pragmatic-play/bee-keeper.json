@@ -1,0 +1,50 @@
+{
+  "slug": "bee-keeper",
+  "name": "Bee Keeper",
+  "provider": "pragmatic-play",
+  "rtp": 96.51,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "money-collect",
+    "multipliers"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Three to five scatters award 10, 15 or 20 free spins."
+    },
+    {
+      "name": "Money Collect Wilds",
+      "description": "During free spins, wilds collect the values of all visible money symbols."
+    },
+    {
+      "name": "Honey Pots",
+      "description": "Every fourth wild opens a pot adding spins with 2x, 3x and finally 20x multipliers."
+    }
+  ],
+  "review": "Bee Keeper lines its reels with honey, hives and flowers, and matching symbols in the base game can pay up to 200x. The real focus, though, is the free spins round, triggered by 3, 4 or 5 scatters for 10, 15 or 20 spins.\n\nDuring the feature, wilds collect the values of every visible money symbol. Every fourth wild lights up one of three honey pots beneath the reels: the first adds 10 spins and a 2x win multiplier, the second 10 more spins at 3x, and the third 20 spins with a 20x multiplier. Reaching that final pot is what the whole round builds toward. The Bee Keeper slot from Pragmatic Play lists a 96.51% RTP and suits fans of money-collect bonuses who like a clear progression path. The free demo lets you follow the honey pot ladder at no cost.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10beekeep&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.51% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/bee-keeper.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/bee-keeper/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "mummys-jewels-100",
+  "name": "Mummy’s Jewels 100",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "money-collect",
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "egypt"
+  ],
+  "features": [
+    {
+      "name": "Eye of Ra Collect",
+      "description": "Collect and super collect symbols on reel one award adjacent money symbols, with super collects adding up to 100x."
+    },
+    {
+      "name": "Jewel Wild Features",
+      "description": "Purple, green and red wilds trigger Upgrade, Extra or Respins features linked to a prize wheel."
+    },
+    {
+      "name": "Respins Wheel",
+      "description": "Red wilds spin a wheel that awards 5–50 respins with only collect and money symbols."
+    }
+  ],
+  "review": "Mummy’s Jewels 100 is an Egyptian collect game from Pragmatic Play. Eye of Ra collect and super collect symbols on reel one gather adjacent money symbols from reel two onwards, money values reach up to 10,000x, and super collects add multipliers of up to 100x.\n\nColoured jewel wilds build piles above the grid, each tied to a feature. Purple can trigger Upgrade, raising values on the prize wheel. Green triggers Extra, adding up to three pointers so the wheel pays more than once. Red spins a wheel for 5–50 respins where only collect symbols and money symbols land. Two or three can fire together for bigger wheel prizes or more respins. RTP is 96.50%. The Mummy’s Jewels 100 slot suits players who enjoy collect mechanics and wheel bonuses, and the free demo helps make sense of the three wilds.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysmjwl2&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/mummys-jewels-100.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/mummys-jewels-100/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

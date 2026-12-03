@@ -1,0 +1,49 @@
+{
+  "slug": "three-star-fortune",
+  "name": "Three Star Fortune",
+  "provider": "pragmatic-play",
+  "rtp": 96.27,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-06-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "expanding-wilds",
+    "respins"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "Both-Ways Pays",
+      "description": "Symbols pay from left to right and from right to left on selected paylines."
+    },
+    {
+      "name": "Expanding Wilds",
+      "description": "Wilds landing on reels 2-4 expand across their reel position."
+    },
+    {
+      "name": "Wild Respins",
+      "description": "Each expanding wild triggers a free respin, repeating until no more wilds land."
+    }
+  ],
+  "review": "Three Star Fortune sets a treasure-filled garden on a 5x3 grid with a modest 500x maximum win and a pay-both-ways twist. All symbols pay left to right and right to left on selected paylines, and five adjacent matching symbols pay out in both directions.\n\nThe feature in this Pragmatic Play slot is the expanding wild respin. When a wild lands on reels 2-4, it expands and triggers a free respin; if another wild lands, it expands too and awards another respin, and this repeats until no new wilds hit. RTP is 96.27%. No free spins round is described, so the Three Star Fortune slot suits players who want a simple respin feature and a lower ceiling, and the free demo shows how the wild chains extend from one spin to the next.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10threestar&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/three-star-fortune.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/three-star-fortune-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

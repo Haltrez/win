@@ -1,0 +1,53 @@
+{
+  "slug": "santas-xmas-rush",
+  "name": "Santa's Xmas Rush",
+  "provider": "pragmatic-play",
+  "rtp": 96.51,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-11-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "cluster-pays",
+    "tumble",
+    "respins",
+    "free-spins",
+    "multipliers",
+    "ante-bet"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "Snowflake Prizes",
+      "description": "A visible Santa reveals cash or respin prizes on up to eight snowflake-marked positions."
+    },
+    {
+      "name": "Santa Multiplier",
+      "description": "Cash prizes are multiplied by the number of Santa symbols on the grid."
+    },
+    {
+      "name": "Sticky Snowflakes",
+      "description": "In the 10 to 22 free spins, snowflakes stay in place."
+    }
+  ],
+  "review": "Santa's Xmas Rush is a 6×6 cluster game with tumbles, prize respins, free spins and wins of up to 10,000x. On each spin snowflakes can appear behind up to eight symbols, and once the tumbles finish, any visible Santa reveals a cash or respin prize on every snowflake spot.\n\nMore than one Santa multiplies those cash prizes by the number on screen. Four to seven scatters trigger 10 to 22 free spins where snowflakes stay sticky. Pragmatic Play also offers two ante bet options: 30x the stake for three times the chance of the feature, or 60x for eight times. RTP is 96.51%. The Santa's Xmas Rush slot suits players who like collection mechanics in a festive setting, and the free demo is the place to compare the ante bets.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20rainbowrsh&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.51% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/santas-xmas-rush.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/santas-xmas-rush/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

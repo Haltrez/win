@@ -1,0 +1,52 @@
+{
+  "slug": "triple-hop-pots",
+  "name": "Triple Hop Pots",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-08-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Frog Collectors",
+      "description": "Green, red and purple scatters are collected by matching frogs above the reels and can randomly trigger six free spins."
+    },
+    {
+      "name": "Reel Multipliers",
+      "description": "Each active frog applies a 2x-6x multiplier to an entire reel for the duration of the bonus game."
+    },
+    {
+      "name": "Bonus Coins",
+      "description": "Coins landing during the feature award up to 500x, while scatters can add modifiers and more free spins."
+    }
+  ],
+  "review": "Triple Hop Pots is a compact 3×3 game from Pragmatic Play built around three frogs perched above the reels. Green, red and purple scatters landing anywhere are collected by the matching frog, and any of them can randomly kick off six free spins. Most of the action comes from watching those pots fill.\n\nWhen the bonus starts, each active frog applies a multiplier between 2x and 6x to an entire reel for the whole feature, and more than one frog can switch on at once. Coin symbols in the round award up to 500x, while further scatters can randomly add modifiers and extra free spins. RTP sits at 96.50%. The Triple Hop Pots slot suits players who like small grids and a bonus that can stack reel multipliers, and the free demo shows how often the frogs wake up.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5luckytpg&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/triple-hop-pots.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/triple-hop-pots/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

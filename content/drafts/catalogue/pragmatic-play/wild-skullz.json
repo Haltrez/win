@@ -1,0 +1,52 @@
+{
+  "slug": "wild-skullz",
+  "name": "Wild Skullz",
+  "provider": "pragmatic-play",
+  "rtp": 96.44,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "expanding-wilds",
+    "walking-wilds",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Expanding Wilds",
+      "description": "Wilds expand to fill entire reels and can carry multipliers of up to 512x."
+    },
+    {
+      "name": "Walking Rockstar Wild",
+      "description": "In the bonus, an expanded wild starts on reel five and moves one reel left each spin, returning to reel five when a scatter lands."
+    },
+    {
+      "name": "Doubling Multiplier",
+      "description": "Each time the expanded wild is part of a win in the feature, its multiplier doubles from 2x up to 512x."
+    }
+  ],
+  "review": "Wild Skullz is a rock-show slot from Pragmatic Play where expanding wilds fill whole reels and multipliers climb as high as 512x. When an expanded wild is part of a win, its multiplier applies to the whole combination.\n\nThree skull scatters start the bonus, which works differently from standard free spins. An expanded rockstar wild fills reel five and walks one reel to the left each spin. If a scatter lands it jumps back to reel five, but if it reaches reel one with no scatter, the round ends. Each time that wild is part of a win, its multiplier starts at 2x and doubles, up to 512x. The RTP is 96.44%. The Wild Skullz slot suits players who like a walking wild and a doubling multiplier with clear rules, and the free demo shows how long the bonus tends to last.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayscyclop&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/wild-skullz.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/wild-skullz/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

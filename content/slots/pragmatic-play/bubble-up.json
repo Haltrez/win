@@ -1,0 +1,52 @@
+{
+  "slug": "bubble-up",
+  "name": "Bubble Up!",
+  "provider": "pragmatic-play",
+  "rtp": 96.52,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-08-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Bubble Frames",
+      "description": "Frames from 2×2 to 6×6 award money symbols that land inside, boosting those in overlapping frames by up to 10x."
+    },
+    {
+      "name": "Coin Pick Modifiers",
+      "description": "Before free spins begin, players select coins to reveal 1-4 modifiers such as larger frames or extra scatters."
+    },
+    {
+      "name": "Growing Frames",
+      "description": "Every three scatters in the bonus award two more free spins and expand frames one level up to 6×6."
+    }
+  ],
+  "review": "Bubble Up! heads under the sea, where matching three to six sea creatures pays and money symbols that join a winning combination can be worth up to 10,000x. The signature feature is the bubble frame: in base and bonus play, frames from 2×2 up to 6×6 can appear on random parts of the grid. Money symbols landing inside are paid, and where frames overlap their values get boosted by up to 10x.\n\nThree to six pearl scatters trigger six free spins with one to four modifiers, chosen by selecting coins before the round. They can add more coins or scatters, enlarge the starting frames, or make sure two frames show on every spin. Frames appear on every free spin, and each set of three scatters adds two spins and grows the frames a level. This Pragmatic Play title has a 96.52% RTP, and the free demo of the Bubble Up! slot is a good look at how the frames behave.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20bblup&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.52% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/bubble-up.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/bubble-up/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

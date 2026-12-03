@@ -1,0 +1,52 @@
+{
+  "slug": "wheel-ogold",
+  "name": "Wheel O’Gold",
+  "provider": "pragmatic-play",
+  "rtp": 96.02,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "cluster-pays",
+    "tumble",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "irish"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Wheel",
+      "description": "Five tumbles in a row in the base game spin a wheel for a 2x to 50x multiplier."
+    },
+    {
+      "name": "Persistent Spots",
+      "description": "In free spins, marked spots stay for the whole round and their multipliers grow."
+    },
+    {
+      "name": "Retrigger",
+      "description": "Three more scatters during the bonus add ten free spins."
+    }
+  ],
+  "review": "Wheel O'Gold is an Irish-themed 6×5 game where gems, four-leaf clovers and horseshoes must land in adjacent groups of eight or more to pay. Winning symbols are removed and new ones tumble in from above.\n\nIn the base game, five tumbles in a row on one spin bring up a wheel that picks a multiplier of 2x, 3x, 5x, 7x, 10x, 15x, 25x or 50x for every later win on that spin. Four or more scatters trigger 10 free spins, where marked spots left by wins stay for the whole round and their multipliers grow after each tumble sequence. Three more scatters add another ten games. Pragmatic Play lists the RTP at 96.02%. The Wheel O'Gold slot suits cluster fans, and the free demo shows how often the wheel appears.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20multiup&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/wheel-ogold.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/wheel-ogold/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

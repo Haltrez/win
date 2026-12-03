@@ -1,0 +1,53 @@
+{
+  "slug": "bloody-dawn",
+  "name": "Bloody Dawn",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-11-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "tumble",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins"
+  ],
+  "themes": [
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Golden Symbols",
+      "description": "Gold symbols on reels 2–4 that are part of a win transform into wilds for the next tumble."
+    },
+    {
+      "name": "Tumble Multiplier",
+      "description": "Each consecutive tumble win adds +1x to the win multiplier, which resets after the tumbles end."
+    },
+    {
+      "name": "Escalating Free Spins",
+      "description": "Three to ten scatters award 12 free spins with up to 8x, and retriggers add six spins with a higher multiplier."
+    }
+  ],
+  "review": "Bloody Dawn is a gothic hunting game from Pragmatic Play driven by tumbles. During the base game, golden symbols can land on reels 2–4, and if they're part of a win they become wilds for the next tumble. Each tumble win also adds +1x to a win multiplier that resets once the tumbles stop.\n\nThree to ten scatters trigger 12 free spins with a starting multiplier of up to 8x, and gold symbols land on reel three every time during the bonus. Another 3–10 scatters add six spins and raise the multiplier from its current level, depending on how many scatters retriggered it. RTP is 96.50%. The Bloody Dawn slot suits players who like a multiplier that climbs with each retrigger, and the free demo is a good way to see how the gold symbols change the tumbles.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayswildb&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/bloody-dawn.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/bloody-dawn/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

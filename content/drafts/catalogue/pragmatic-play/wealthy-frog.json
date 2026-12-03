@@ -1,0 +1,52 @@
+{
+  "slug": "wealthy-frog",
+  "name": "Wealthy Frog",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-05-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "scatter-pays"
+  ],
+  "themes": [
+    "fruit",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Five Paylines",
+      "description": "Matching up to five symbols across five lines awards instant cash wins."
+    },
+    {
+      "name": "Diamond Scatters",
+      "description": "Three to five diamond scatters pay up to 250x from any position on the grid."
+    },
+    {
+      "name": "Golden Frog Max Win",
+      "description": "Five golden frogs on a payline award the 1,000x max win."
+    }
+  ],
+  "review": "Wealthy Frog is a straightforward line game from Pragmatic Play, built around classic fruit symbols and five paylines. Match up to five symbols on a line for instant cash, while the diamond scatter pays from any position: three to five of them award up to 250x.\n\nThe golden frog is the symbol to watch, since five of them across a payline land the 1,000x max win. There is no elaborate bonus round described on the official page, which keeps the pace quick and the rules easy to follow. RTP is listed at 96.50%. The Wealthy Frog slot suits players who prefer old-school fruit-machine play with a scatter on the side, and the free demo is enough to learn the whole paytable.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5wfrog&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/wealthy-frog.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/wealthy-frog/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

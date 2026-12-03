@@ -1,0 +1,53 @@
+{
+  "slug": "good-luck-and-good-fortune",
+  "name": "Good Luck & Good Fortune",
+  "provider": "pragmatic-play",
+  "rtp": 96.05,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-12-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "bonus-buy"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Wild Multiplier",
+      "description": "Any winning combination with at least one Wild is multiplied by 2x."
+    },
+    {
+      "name": "Two-Scatter Prize",
+      "description": "Two scatters on the same spin award a random amount of up to 1,000x the bet."
+    },
+    {
+      "name": "Free Spins Multiplier",
+      "description": "A random multiplier of up to x10 is chosen before free spins and applies to every win."
+    }
+  ],
+  "review": "Good Luck & Good Fortune sets a 5x3 grid in a charming forest, where four-leaf clovers, lanterns and rabbits pay across 10 paylines. Pragmatic Play doubles any win that includes a wild, and two glowing scatters on one spin award a random amount up to 1,000x the bet.\n\nThree, four or five scatters start the bonus with 10, 15 or 20 free spins. A random multiplier up to x10 is picked before the round and applies to every win. Each wild adds one more spin, a wild in the middle position adds three, and scatters in that centre spot push retriggers to 20, 30 or 40 spins. A bonus buy is available in the base game, and RTP is 96.05%. The Good Luck & Good Fortune slot suits players who like long free spins rounds with a set multiplier, and the free demo is a calm way to test it.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10luckfort&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/good-luck-and-good-fortune.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/good-luck-good-fortune/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "jade-legends",
+  "name": "Jade Legends",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-07-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "cluster-pays",
+    "tumble",
+    "multipliers",
+    "money-collect",
+    "free-spins"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Gold Spot Multipliers",
+      "description": "Winning positions are marked in gold and gain a multiplier starting at 2x that rises by +1x with later wins."
+    },
+    {
+      "name": "Dragon Coin Collect",
+      "description": "Golden dragons add coins up to 500x to marked spots, boosted by each spot's multiplier."
+    },
+    {
+      "name": "Bonus Levels",
+      "description": "Four scatters trigger eight free spins, while 5-7 scatters unlock three enhanced bonus game levels."
+    }
+  ],
+  "review": "Jade Legends unleashes a dragon on a 7×7 grid, where clusters of five or more matching symbols pay and then explode in a tumble. Each winning position is marked in gold, and if another symbol explodes there in the same sequence, the spot gains a 2x multiplier that grows by +1x with each further hit.\n\nGolden dragons can trigger a coin collect after a tumble sequence, dropping coins worth up to 500x onto marked spots and boosting each by its spot multiplier, while up to three pot symbols can pay the sum of all coins. Four scatters award eight free spins, and 5-7 scatters unlock three enhanced levels. In the feature, marked spots stay put until a golden dragon collects, and a jade dragon collect leaves them in place. This Pragmatic Play release has a 96.50% RTP. The Jade Legends slot rewards patience with persistent multiplier spots, as the free demo shows.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20jademrich&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/jade-legends.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/jade-legends/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

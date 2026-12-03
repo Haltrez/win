@@ -1,0 +1,56 @@
+{
+  "slug": "3-magic-eggs",
+  "name": "3 Magic Eggs",
+  "provider": "pragmatic-play",
+  "rtp": 96.51,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "jackpot",
+    "multipliers",
+    "grid-expansion",
+    "money-collect"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Dragon Egg Collection",
+      "description": "Green, red and blue eggs are collected by dragons above the grid and can randomly trigger Chest Respins."
+    },
+    {
+      "name": "Extra Rows",
+      "description": "Each active modifier adds a row to the grid during respins."
+    },
+    {
+      "name": "Three Modifiers",
+      "description": "Green adds collect symbols, red adds Mini to Grand jackpots and blue adds multipliers of up to 5x."
+    }
+  ],
+  "review": "3 Magic Eggs puts Vikings against dragons on a 5×3 grid. In this Pragmatic Play game, green, red and blue eggs are collected by three dragons above the reels, and any of them can randomly trigger the Chest Respins feature.\n\nThat feature is a hold and win round with three respins. Golden egg money symbols up to 50x stay locked and reset the counter. Each active egg colour adds a row. Green brings collect symbols that gather the money below them, or across all reels for a super collect. Red adds Mini, Minor, Major and Grand jackpot symbols, and blue adds multipliers of up to 5x. The RTP is 96.51%. The 3 Magic Eggs slot suits players who like respin games with variety, and the free demo lets you see each egg's modifier.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25wolfgmm&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.51% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/3-magic-eggs.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/3-magic-eggs/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

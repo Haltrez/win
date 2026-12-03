@@ -1,0 +1,51 @@
+{
+  "slug": "jelly-candy",
+  "name": "Jelly Candy",
+  "provider": "pragmatic-play",
+  "rtp": 96.52,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-04-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "multipliers"
+  ],
+  "themes": [
+    "candy"
+  ],
+  "features": [
+    {
+      "name": "Five Paylines",
+      "description": "Matching adjacent symbols from left to right on the 3×3 grid awards prizes."
+    },
+    {
+      "name": "Multiplier Reel",
+      "description": "A horizontal reel above the grid can randomly multiply wins by up to 15x on every spin."
+    },
+    {
+      "name": "Lemon Wilds",
+      "description": "Lemon wilds help complete winning lines."
+    }
+  ],
+  "review": "Jelly Candy is a compact 3×3 slot with five paylines and a sweet-shop look. Wins come from matching adjacent symbols from left to right, with lemon wilds helping to fill out lines, and Pragmatic Play caps the top prize at 375x.\n\nThe twist is an extra horizontal reel above the grid that spins every time and can multiply wins by up to 15x. There are no free spins described on the official page, so this is all about base game hits and that multiplier reel. RTP is listed at 96.52%. The Jelly Candy slot suits players who want short, low-fuss sessions, and the free demo shows how often the top reel lines up with a win.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5jellyc&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.52% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/jelly-candy.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/jelly-candy/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

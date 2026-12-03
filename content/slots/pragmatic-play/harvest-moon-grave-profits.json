@@ -1,0 +1,54 @@
+{
+  "slug": "harvest-moon-grave-profits",
+  "name": "Harvest Moon – Grave Profits",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-07-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "respins",
+    "hold-and-win",
+    "money-collect",
+    "multipliers"
+  ],
+  "themes": [
+    "sci-fi"
+  ],
+  "features": [
+    {
+      "name": "Silver and Gold Wilds",
+      "description": "Silver wilds add 1-6 more wilds to the grid, while gold wilds do the same with multipliers of up to 1,000x."
+    },
+    {
+      "name": "Collect Respins",
+      "description": "Three scatters trigger three respins, where each collect symbol resets the count and stays until the feature ends."
+    },
+    {
+      "name": "Diamond Collect",
+      "description": "Diamond collects take all money values on the grid, then each money symbol draws up to six values from the top row."
+    }
+  ],
+  "review": "Harvest Moon – Grave Profits, from Pragmatic Play, drops you into a reptilian retrofuture where matching radioactive symbols award wins and respins. Wilds come in two grades: silver wilds add 1-6 extra wilds around the grid before turning wild themselves, and gold wilds do the same, except each added wild can carry a multiplier up to 1,000x.\n\nThree scatters start the bonus, a hold and win style round with three respins. Collect symbols in silver, gold and diamond each turn into money symbols, stay in place and reset the count. Silver takes up to six values from a row of seven money symbols above the grid; gold also grabs money already on the grid; diamond collects everything on screen first, then every money symbol draws from the top row. All values are paid when the respins end. At 96.50% RTP, the Harvest Moon – Grave Profits slot is best tried in free demo first.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs15grprofits&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/harvest-moon-grave-profits.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/harvest-moon-grave-profits/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

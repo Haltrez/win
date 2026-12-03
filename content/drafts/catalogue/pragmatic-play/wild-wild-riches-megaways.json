@@ -1,0 +1,55 @@
+{
+  "slug": "wild-wild-riches-megaways",
+  "name": "Wild Wild Riches Megaways",
+  "provider": "pragmatic-play",
+  "rtp": 96.02,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "megaways",
+    "money-collect",
+    "jackpot",
+    "multipliers",
+    "free-spins",
+    "gamble"
+  ],
+  "themes": [
+    "irish"
+  ],
+  "features": [
+    {
+      "name": "Money Symbols",
+      "description": "Wilds on reels one and two collect money symbols worth 1x to 20x the bet."
+    },
+    {
+      "name": "Free Spins Gamble",
+      "description": "The bonus starts with 6-20 free spins, with an option to gamble for more before it begins."
+    },
+    {
+      "name": "Win Multipliers",
+      "description": "Random 2x, 3x or 5x multipliers can apply to the total win."
+    }
+  ],
+  "review": "Wild Wild Riches Megaways gives the Irish favourite a Megaways makeover with 117,649 possible ways and a stated 10,000x maximum win. Compared with the original, Pragmatic Play stretches the action to six reels: wilds sit on reels one and two, money symbols worth 1x to 20x land on reels 3-6, and reel six carries jackpot values of 25x, 50x, 100x or 250x plus random 2x, 3x or 5x multipliers on the total win.\n\nWilds on the first two reels with the bonus symbol on reel three start 6-20 free spins with more wilds and money symbols. Before the round you can gamble for extra spins, and retriggers add six spins with no limit. RTP is 96.02%. The Wild Wild Riches Megaways slot suits players who liked the original but want more ways and a gamble option, and the free demo makes comparing the two simple.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayswwriches&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/wild-wild-riches-megaways.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/wild-wild-riches-megaways/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

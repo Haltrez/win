@@ -1,0 +1,50 @@
+{
+  "slug": "777-rush",
+  "name": "777 Rush",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Classic 3×3 Grid",
+      "description": "Diamond, bell and bar symbols fill a 3×3 grid where three of a kind pay up to 40x."
+    },
+    {
+      "name": "Wild 7",
+      "description": "The wild 7 substitutes for all symbols to complete winning lines."
+    },
+    {
+      "name": "Line-Based Wild Pays",
+      "description": "Three wild 7s pay between 200x and 1,200x depending on the payline."
+    }
+  ],
+  "review": "777 Rush is a stripped-back classic with a 3×3 grid of diamonds, bells and bars. Three matching symbols on a line pay up to 40x, and the wild 7 substitutes for every symbol to help complete those lines.\n\nThe twist sits in that wild. Three wild 7s pay a different amount depending on which payline they land on, ranging from 200x up to 1,200x. The official description lists no extra bonus round, so the payline positions are what to watch on each spin. Pragmatic Play lists the RTP at 96.50%. The 777 Rush slot suits players who prefer fruit-machine simplicity and quick spins over layered features, and the free demo is an easy way to learn which lines pay the most for the triple wild combination and how often the 7s line up.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5t8goldfp&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/777-rush.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/777-rush/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

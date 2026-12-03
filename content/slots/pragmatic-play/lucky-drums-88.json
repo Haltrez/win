@@ -1,0 +1,54 @@
+{
+  "slug": "lucky-drums-88",
+  "name": "Lucky Drums 88",
+  "provider": "pragmatic-play",
+  "rtp": 96.53,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-08-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "pay-anywhere",
+    "hold-and-win",
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Coin Drums",
+      "description": "Silver and gold coins are collected by drums that can award the bonus, a cash prize up to 1,000x or a multiplier up to 10x."
+    },
+    {
+      "name": "Hold & Spin",
+      "description": "The bonus plays on one or two 5×3 grids seeded with up to eight coins collected in the base game."
+    },
+    {
+      "name": "Full Grid Bonus",
+      "description": "The sum of all coins is paid at the end, with an extra 1,000x awarded for a filled grid."
+    }
+  ],
+  "review": "Lucky Drums 88 pays when 7 to 12 or more matching symbols land anywhere on its 5×5 grid, so there are no lines to track. Silver and gold coins are collected by two drums above the reels, and those drums can randomly award an instant cash prize up to 1,000x, a multiplier up to 10x on that spin's wins, or the Hold & Spin bonus.\n\nThat hold and win round plays on a gold or silver 5×3 grid, or both when both coin types trigger it. Up to eight coins banked in the base game seed the grid with money values before three respins begin, and every coin or drum resets the count. With one grid active, a drum symbol can randomly open the second. Filling a grid adds 1,000x on top of the coin total. Pragmatic Play lists RTP at 96.53%. Try the Lucky Drums 88 slot in free demo mode to see how the drums build.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20luckycoi88&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.53% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/lucky-drums-88.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/lucky-drums-88/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "sunnydaze-asylum",
+  "name": "Sunnydaze Asylum",
+  "provider": "pragmatic-play",
+  "rtp": 96.53,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-07-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "tumble",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "Multiplier Scatter",
+      "description": "A multiplier scatter can award silver or gold multipliers at the end of a tumble sequence."
+    },
+    {
+      "name": "Silver and Gold",
+      "description": "Silver multipliers up to 100x are added together, then gold multipliers multiply that total by 2x-10x."
+    },
+    {
+      "name": "Free Spins",
+      "description": "3+ scatters award 10 free spins, where the triggering scatter count sets the minimum multipliers per tumble."
+    }
+  ],
+  "review": "Sunnydaze Asylum is a colourful 5×5 game where three to five matching symbols pay and tumbling reels keep the sequence going. The multiplier system is what sets it apart. On each tumble sequence, a multiplier scatter can land and reveal a number, awarding that many silver or gold multipliers when the sequence ends: one to three in the base game, up to five in the bonus.\n\nSilver multipliers, each up to 100x, are added together, then every gold multiplier multiplies that silver total by 2x-10x. Three or more scatters trigger 10 free spins, with 3-5 scatters in the round adding 3-15 more. The number of scatters that started the feature sets the minimum number of multipliers at the end of each tumble. Pragmatic Play quotes 96.53% RTP. The Sunnydaze Asylum slot suits players who enjoy stacking multipliers, and the free demo shows how silver and gold combine.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayssndzaslm&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.53% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/sunnydaze-asylum.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/sunnydaze-asylum/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

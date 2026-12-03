@@ -1,0 +1,55 @@
+{
+  "slug": "fire-stampede",
+  "name": "Fire Stampede",
+  "provider": "pragmatic-play",
+  "rtp": 96.0,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-12-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "money-collect",
+    "jackpot",
+    "respins",
+    "free-spins",
+    "bonus-buy"
+  ],
+  "themes": [
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Connect & Collect",
+      "description": "Linked Connect & Collect symbols reaching a special position grant its respin, cash, wilds, free spins or jackpot."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Scatters start at least seven free games plus any spins collected."
+    },
+    {
+      "name": "Bonus Buy",
+      "description": "The free spins round can be bought in the base game for 100x the bet."
+    }
+  ],
+  "review": "Fire Stampede is a desert-plains slot from Pragmatic Play built on a 5x5 grid of cacti, eagles and gold nuggets, with wins paying from left to right. The top and bottom spots on reel three, plus an extra sixth reel at the side, are special positions holding chips with cash or other rewards, and a cowboy hat wild can land on any reel.\n\nThe Connect & Collect symbol drives the game: adjacent ones linking left to right into a special position grant its reward, which can be a respin, a cash prize, added wilds, free spins or one of three jackpots. Three or more Scatters trigger free spins with at least seven games plus any collected, and the grand jackpot can also drop at random in the base game. A bonus buy costs 100x the bet. RTP is 96.00%. The Fire Stampede slot suits collect-feature fans, and the free demo shows how the links work.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysstampede&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/fire-stampede.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/fire-stampede/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

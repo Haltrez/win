@@ -1,0 +1,54 @@
+{
+  "slug": "luckys-wild-pub-2",
+  "name": "Lucky’s Wild Pub 2",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-03-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "multipliers",
+    "grid-expansion"
+  ],
+  "themes": [
+    "irish"
+  ],
+  "features": [
+    {
+      "name": "Pot Respin Feature",
+      "description": "Bonus coins can randomly trigger the Pot Respin feature with three initial respins."
+    },
+    {
+      "name": "Coin Modifiers",
+      "description": "Purple coins add four multiplier zones up to 100x, red coins add an extra 5×3 grid and green coins add a respin."
+    },
+    {
+      "name": "Locking Money Symbols",
+      "description": "Money symbols up to 30x and bonus values up to 150x lock in place and reset the respin count."
+    }
+  ],
+  "review": "Lucky’s Wild Pub 2 brings the leprechaun landlord back behind the bar, and this Pragmatic Play sequel is all about its Pot Respin feature. Bonus coins can trigger it at random with three respins, and each coin colour brings its own modifier.\n\nPurple splits the grid into four zones, each with a multiplier of up to 100x for money symbols landing inside. Red adds a second 5×3 grid, and green starts you with an extra respin. Land one, two or all three and the matching modifiers stack. Inside the round it's hold and win in style: money symbols worth up to 30x lock in place, bonus values of 10x, 20x and 150x can join them, and every new money symbol resets the counter until respins run out or the grid fills. RTP is 96.50%. The Lucky’s Wild Pub 2 slot suits respin fans; try the free demo first.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25luckpub&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/luckys-wild-pub-2.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/luckys-wild-pub-2/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

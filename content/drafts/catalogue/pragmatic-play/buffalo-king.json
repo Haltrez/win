@@ -1,0 +1,50 @@
+{
+  "slug": "buffalo-king",
+  "name": "Buffalo King",
+  "provider": "pragmatic-play",
+  "rtp": 96.06,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-11-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Three to six bonus symbols trigger between 8 and 100 free spins."
+    },
+    {
+      "name": "Multiplier Wilds",
+      "description": "During free spins every wild carries a 2x, 3x or 5x multiplier."
+    },
+    {
+      "name": "Retriggers",
+      "description": "Two to six bonus symbols in the feature add 5 to 100 extra free spins."
+    }
+  ],
+  "review": "Buffalo King puts elks, eagles, wolves and the title buffalo on a 6x4 grid built around a wide free spins range. Pragmatic Play lets 3-6 bonus symbols trigger anywhere from 8 to 100 free spins, and 2-6 more during the round add 5 to 100 extra spins.\n\nIn the bonus, every wild carries a 2x, 3x or 5x multiplier, and when more than one wild joins a winning combination their multipliers stack. That stacking is what the free spins round is built around. RTP is 96.06%. The Buffalo King slot suits players who like a wide spread in bonus length and wild multipliers that can combine, and the free demo lets you see how the number of bonus symbols changes the spin count you start with.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs4096bufking&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/buffalo-king.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/buffalo-king-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

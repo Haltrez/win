@@ -1,0 +1,54 @@
+{
+  "slug": "tuts-treasure-tower",
+  "name": "Tut’s Treasure Tower",
+  "provider": "pragmatic-play",
+  "rtp": 96.51,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-03-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "grid-expansion",
+    "jackpot"
+  ],
+  "themes": [
+    "egypt"
+  ],
+  "features": [
+    {
+      "name": "Lucky Respin Tower",
+      "description": "Four or more golden coins trigger three respins, and up to three coins can trigger it randomly."
+    },
+    {
+      "name": "Growing Tower",
+      "description": "Collecting coins unlocks up to four extra rows, reaching seven rows high."
+    },
+    {
+      "name": "Grand Jackpot",
+      "description": "Filling all 21 positions with coins awards the 5,000x Grand Jackpot."
+    }
+  ],
+  "review": "Tut’s Treasure Tower takes an ancient Egyptian temple and squeezes it onto a small 3×3 grid, with one feature to aim for: the Lucky Respin Tower. Four or more golden coins trigger it, and landing up to three coins can also set it off at random.\n\nThe tower opens with three rows and the triggering coins held in place, plus three respins. Every new coin sticks and resets the count to three, in the usual hold and win style. Collecting more coins unlocks up to four extra rows, stretching the tower to seven high, and filling all 21 positions awards the 5,000x Grand Jackpot. Pragmatic Play lists RTP at 96.51%. The Tut’s Treasure Tower slot suits players who want a straightforward game with a single, readable goal, and the free demo shows how often the tower grows past its starting rows.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5luckytwr&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.51% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/tuts-treasure-tower.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/tuts-treasure-tower/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

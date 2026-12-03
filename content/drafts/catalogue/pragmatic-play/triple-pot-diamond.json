@@ -1,0 +1,52 @@
+{
+  "slug": "triple-pot-diamond",
+  "name": "Triple Pot Diamond",
+  "provider": "pragmatic-play",
+  "rtp": 96.57,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-03-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "money-collect",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Coin Collect",
+      "description": "Money symbols worth up to 500x on reels 1–4 are paid when a collect symbol lands on reel five."
+    },
+    {
+      "name": "Positional Multipliers",
+      "description": "In the bonus, each triggering scatter's position gets a 5x multiplier and adjacent positions get 2x, applied to money symbols landing there."
+    },
+    {
+      "name": "Scatter Retriggers",
+      "description": "Additional scatters during the feature award three more free spins each."
+    }
+  ],
+  "review": "In Triple Pot Diamond, a phoenix, a dragon and a tiger each guard a pot above the reels. Pragmatic Play gives this one a collect-style base game: golden coin money symbols worth up to 500x land on reels 1–4 and pay out when a collect symbol shows up on reel five.\n\nScatters landing on reels two, three and four fill the matching pots, and one or more can randomly open six free spins. In the bonus no collect symbol is needed – every money symbol pays. Each triggering scatter leaves a 5x multiplier on its spot, with 2x on the neighbouring positions, and those multipliers boost any coin that lands there. Extra scatters add three spins each. RTP is 96.57%. The Triple Pot Diamond slot suits fans of cash-collect games, and the free demo lets you test how those position multipliers line up.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaystrpgug&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.57% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/triple-pot-diamond.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/triple-pot-diamond/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

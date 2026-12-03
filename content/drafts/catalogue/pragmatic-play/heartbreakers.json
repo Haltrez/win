@@ -1,0 +1,50 @@
+{
+  "slug": "heartbreakers",
+  "name": "Heartbreakers",
+  "provider": "pragmatic-play",
+  "rtp": 96.53,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-04-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "respins",
+    "multipliers",
+    "money-collect"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "Reel Multipliers",
+      "description": "A multiplier of up to 100x appears above each of the five reels on every spin."
+    },
+    {
+      "name": "Bottle Collects",
+      "description": "Green, red and yellow bottles pay using the multipliers above the reels in different ways."
+    },
+    {
+      "name": "Respins Bonus",
+      "description": "Three scatters trigger respins where bottles raise reel multipliers, paid as a sum against the total bet at the end."
+    }
+  ],
+  "review": "Heartbreakers stages a cabaret show on a 5×4 grid, with coloured bottle collect symbols doing the heavy lifting. Every spin, a multiplier up to 100x sits above each of the five reels. A green bottle pays the bet times the multiplier above its reel, a red bottle carries its own random multiplier up to 100x that is multiplied by the one above, and a yellow bottle applies the sum of all five multipliers to the total bet.\n\nThree scatters trigger the respins bonus with three spins, where the reel multipliers start at 1x and only green, red and yellow bottles can land. Each bottle raises the multiplier over its reel, depending on colour, and resets the count. When respins run out, the five multipliers are added together and paid against the total bet. Pragmatic Play quotes 96.53% RTP. The Heartbreakers slot suits players who like reading multipliers rather than paylines, and the free demo makes the bottle colours clear.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20prizegrow&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.53% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/heartbreakers.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/heartbreakers/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

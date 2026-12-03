@@ -1,0 +1,54 @@
+{
+  "slug": "eternal-diamonds",
+  "name": "Eternal Diamonds",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-08-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "multipliers",
+    "money-collect"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Chip Pots",
+      "description": "Blue, red and green chips collected in pots can randomly trigger respins with up to three active modifiers."
+    },
+    {
+      "name": "Respin Modifiers",
+      "description": "Modifiers add position multipliers up to 100x, activate expanding respins, or add extra starting respins."
+    },
+    {
+      "name": "Full Grid Prize",
+      "description": "Filling all 15 positions with diamonds or chips awards an additional 10,000x prize."
+    }
+  ],
+  "review": "Eternal Diamonds sets its hold and win action on the strip, with blue, red and green chips feeding pots above the reels during base play. Any of those pots can randomly trigger the bonus, which opens with three respins and up to three modifiers. Blue adds multipliers up to 100x to random positions, red activates an expanding respins feature, and green adds one extra starting respin for each green chip involved in the trigger.\n\nDuring respins only diamond money symbols and chips land, carrying cash values up to 125x. Each new one sticks and resets the counter, and chips can randomly switch on more modifiers. When spins run out, every value on screen is paid, and filling all 15 positions adds a further 10,000x prize. The Eternal Diamonds slot from Pragmatic Play has a 96.50% RTP, and the free demo suits anyone who enjoys money-symbol respin features.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs50tphns&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/eternal-diamonds.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/eternal-diamonds/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

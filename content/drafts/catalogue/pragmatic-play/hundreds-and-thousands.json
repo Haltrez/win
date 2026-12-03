@@ -1,0 +1,52 @@
+{
+  "slug": "hundreds-and-thousands",
+  "name": "Hundreds and Thousands",
+  "provider": "pragmatic-play",
+  "rtp": 96.52,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Bar and X Symbols",
+      "description": "Matching Bar or X symbols on a 5×5 grid with blanks form the wins."
+    },
+    {
+      "name": "Line-Based Free Spins",
+      "description": "Five Free Spins symbols on winning lines award up to 100 free spins, set by the number of lines."
+    },
+    {
+      "name": "Doubled Wins",
+      "description": "All wins during free spins are multiplied by x2."
+    }
+  ],
+  "review": "Hundreds and Thousands lines a 5×5 grid with Bar symbols, X symbols and blanks, paying out when matching Bar or X symbols land on a line. It is a money-themed design with very little clutter on screen and a short list of rules to learn.\n\nThe bonus hinges on Free Spins symbols. Land five of them on winning lines and the feature starts, with the number of free spins tied to how many winning lines they land on, up to 100 in total. Every win during the round is multiplied by x2. Pragmatic Play lists the RTP at 96.52%. The Hundreds and Thousands slot suits players who like classic symbols and a straightforward multiplier bonus rather than stacked modifiers, and the free demo is an easy way to learn how the Free Spins symbols and winning lines interact.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs100hsandks&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.52% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/hundreds-and-thousands.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/hundreds-and-thousands/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

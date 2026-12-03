@@ -1,0 +1,52 @@
+{
+  "slug": "hammerstorm",
+  "name": "Hammerstorm",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-11-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "respins",
+    "money-collect",
+    "grid-expansion"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Collection Zone",
+      "description": "A zone moves to a random position each respin and collects coin and lightning symbols that land inside it."
+    },
+    {
+      "name": "Zone Growth",
+      "description": "Collecting lightning symbols expands the zone from 2×2 up to 5×5 and awards extra respins."
+    },
+    {
+      "name": "Chest Modifiers",
+      "description": "Double adds gold symbols collected twice, Expand grows the grid to 7×7 and Spins adds +1 Spin symbols."
+    }
+  ],
+  "review": "Hammerstorm is a Viking-themed respin game from Pragmatic Play. Red, green and purple lightning symbols fill the Double, Expand and Spins chests above the reels, and any of them can randomly trigger the Respins feature with five respins. Thor on reel one plus a lightning symbol elsewhere triggers it too.\n\nCoins and lightning symbols worth up to 10,000x land in the round. A 2×2 zone appears in a random spot each respin and collects what lands inside. After 5, 4 and 3 lightning symbols it grows to 3×3, 4×4 and 5×5, adding 3, 2 and 1 respins. Modifiers can stack: Double brings gold symbols collected twice, Expand grows the grid from 5×5 to 7×7, and Spins adds +1 Spin symbols. RTP is 96.50%. The Hammerstorm slot suits collect-respin fans, and the free demo shows how the zone moves.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs40hmrstrm&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/hammerstorm.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/hammerstorm/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

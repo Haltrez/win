@@ -1,0 +1,49 @@
+{
+  "slug": "master-gems",
+  "name": "Master Gems",
+  "provider": "pragmatic-play",
+  "rtp": 96.46,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-07-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "multipliers"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Gem Wins",
+      "description": "Three or more matching gems pay up to 100x."
+    },
+    {
+      "name": "Dynamite Wild",
+      "description": "Wilds land on reel three and help form winning combinations."
+    },
+    {
+      "name": "Win Multiplier",
+      "description": "A winning wild triggers a multiplier on the total win from 2x up to 100x."
+    }
+  ],
+  "review": "Master Gems is an underground treasure hunt where landing 3+ matching gems pays up to 100x. The layout is simple, and the action centres on reel three, home to the dynamite wild that helps complete winning combinations.\n\nWhenever that wild lands as part of a win, it triggers the win multiplier feature, which applies a multiplier to the total win, starting at 2x and reaching up to 100x. That multiplier feature is the main event here, so each spin either pays a standard gem combination or offers a shot at a boosted one. Pragmatic Play lists the RTP at 96.46%. The Master Gems slot suits players who want quick rounds and a feature that is easy to read at a glance, and the free demo is a straightforward way to see how often the dynamite wild shows up on reel three.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs1mjokfp&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/master-gems.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/master-gems/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

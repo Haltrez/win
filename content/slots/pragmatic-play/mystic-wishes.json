@@ -1,0 +1,52 @@
+{
+  "slug": "mystic-wishes",
+  "name": "Mystic Wishes",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-10-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "respins",
+    "jackpot"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Wild Respin",
+      "description": "When wilds land on two of the three reels, the reel missing a wild respins for free."
+    },
+    {
+      "name": "Jackpot Badges",
+      "description": "Lamp symbols can carry jackpot badges, and three of them trigger the Jackpot bonus game."
+    },
+    {
+      "name": "Jackpot Reveal",
+      "description": "Symbols are revealed until three matching prizes of 38x, 88x or 888x are found."
+    }
+  ],
+  "review": "Mystic Wishes brings a genie and a three-tier jackpot game to a compact Pragmatic Play slot. Its main hook is simple: if wilds land on two of the three reels, the reel without one respins for free, giving another shot at completing the line.\n\nLamp symbols can randomly carry jackpot badges, and three badges landing together launch the bonus game. There you reveal symbols until three matching jackpot prizes appear, paying 38x, 88x or 888x the total bet. The respin and the jackpot reveal carry most of the action, which keeps the rules easy to follow. The Mystic Wishes slot has a listed RTP of 96.50% and suits players who prefer short, classic-style sessions with a clear jackpot target. The free demo shows how the wild respin and the lamp badges come together without staking anything.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs7fire88fp&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/mystic-wishes.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/mystic-wishes/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

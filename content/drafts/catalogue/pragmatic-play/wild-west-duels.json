@@ -1,0 +1,53 @@
+{
+  "slug": "wild-west-duels",
+  "name": "Wild West Duels",
+  "provider": "pragmatic-play",
+  "rtp": 96.0,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-wilds",
+    "sticky-wilds",
+    "multipliers"
+  ],
+  "themes": [
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Lost Relic Bonus",
+      "description": "Players dig for wilds and multipliers that are available across three following spins."
+    },
+    {
+      "name": "Duel Bonus",
+      "description": "Ten spins with expanding wild reels and multipliers, with prizes that depend on the duel."
+    },
+    {
+      "name": "Beer Free Spins",
+      "description": "Ten free spins with multiplier wilds that are held across all spins."
+    }
+  ],
+  "review": "Wild West Duels brings a new sheriff to town on a 5x5 grid where cowboy hats, boots and other frontier symbols pay across 15 paylines. Pragmatic Play packs three separate bonuses into this release, so the base game mostly works as a route into one of them.\n\nIn the Lost Relic bonus you dig for wilds and multipliers that stay available across three following spins. The Duel bonus runs for 10 spins with expanding wild reels carrying multipliers, and the prize varies with how the duel plays out. The Beer free spins give 10 spins with multiplier wilds held across the whole round. RTP is 96.00%. The Wild West Duels slot suits players who like variety between bonus rounds instead of one repeated feature, and the free demo is a good way to compare all three.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20pistols&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/wild-west-duels.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/wild-west-duels/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

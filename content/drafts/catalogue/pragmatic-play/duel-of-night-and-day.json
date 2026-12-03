@@ -1,0 +1,51 @@
+{
+  "slug": "duel-of-night-and-day",
+  "name": "Duel of Night & Day",
+  "provider": "pragmatic-play",
+  "rtp": 96.47,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-10-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "tumble",
+    "multipliers",
+    "free-spins",
+    "gamble",
+    "progressive-multiplier"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "Both-Ways Pays",
+      "description": "Symbols pay left to right and right to left, with tumbling reels after each win."
+    },
+    {
+      "name": "Sun and Moon Meters",
+      "description": "Sun and Moon symbols add to separate multiplier meters that boost wins starting on their side."
+    },
+    {
+      "name": "Multiplier Gamble",
+      "description": "Before free spins begin, players can gamble to raise each meter's starting multiplier up to 8x."
+    }
+  ],
+  "review": "Duel of Night & Day pays from left to right and right to left, and tumbling reels clear winning symbols so new ones can drop in. Sun and Moon multiplier symbols can appear on any reel; in the base game each can add +1x to its own meter, which then boosts wins starting on that side.\n\nThree to six scatters trigger 10 free spins, and the number of scatters can lift each meter by up to 8x at the start. Before play begins there is also an optional gamble to push each starting multiplier up to 8x. Once the round is running, every Sun or Moon hit raises its multiplier, and the values hold until the end. Another 3–6 scatters add 10 more spins. The Duel of Night & Day slot from Pragmatic Play, listed at 96.47% RTP, suits players who enjoy building multipliers across a bonus, and the free demo is a good place to test the gamble option.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysyinyang&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/duel-of-night-and-day.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/duel-of-night-day/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

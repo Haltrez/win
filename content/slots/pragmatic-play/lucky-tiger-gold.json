@@ -1,0 +1,52 @@
+{
+  "slug": "lucky-tiger-gold",
+  "name": "Lucky Tiger Gold",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "asian",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Full Screen Multiplier",
+      "description": "If the same symbol fills the 3×3 grid in the base game, wins are multiplied by up to 100x."
+    },
+    {
+      "name": "Random Respins",
+      "description": "The respin feature can trigger on any spin, choosing a paying symbol and a multiplier of up to 1,000x."
+    },
+    {
+      "name": "Coin Modifiers",
+      "description": "Coins in the feature award Extra Life, Multiplier Upgrader or Symbol Upgrade modifiers."
+    }
+  ],
+  "review": "Lucky Tiger Gold is a compact 3×3 game where matching three Far East-themed symbols pays straight away. Pragmatic Play keeps the base simple: if one symbol covers the whole grid, every win is multiplied at random by up to 100x.\n\nThe respin feature can fire on any spin. It picks a random paying symbol and a full screen multiplier of up to 1,000x, then only coins, that symbol and blanks land. Coins award modifiers – Extra Life, Multiplier Upgrader or Symbol Upgrade – and if the chosen symbol fills the grid, all wins take the total multiplier built during the respins. RTP is 96.50%. The Lucky Tiger Gold slot suits players who prefer short, punchy sessions on a small grid over long bonus rounds, and the free demo lets you see how often respins appear without staking anything.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5luckytru&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/lucky-tiger-gold.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/lucky-tiger-gold/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

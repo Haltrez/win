@@ -1,0 +1,52 @@
+{
+  "slug": "trees-of-treasure",
+  "name": "Trees of Treasure",
+  "provider": "pragmatic-play",
+  "rtp": 96.1,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "money-collect"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Money Respin",
+      "description": "Three or more Scatters trigger a bonus on an empty grid with reels holding only Money symbols."
+    },
+    {
+      "name": "Sticky Money Symbols",
+      "description": "Money symbols stay in place and reset the respin counter to three each time one lands."
+    },
+    {
+      "name": "Scatter-Boosted Values",
+      "description": "The more Scatters that trigger the bonus, the higher the Money values, up to 15,000x the bet."
+    }
+  ],
+  "review": "Trees of Treasure places its 5x3 grid in a countryside at dusk, where tigers, turtles and birds have to line up from left to right to pay. Pragmatic Play keeps the base game simple and saves the action for the Money Respin bonus, which starts once three or more Scatters land on any spin.\n\nThis is a hold and win style round: the grid empties, the reels carry only Money symbols, and you start with three respins. Every Money symbol that lands stays put and resets the counter to three, and the round ends when respins run out or every position is filled, paying the total of all Money values. More Scatters on the trigger mean higher Money values, with a top prize of 15,000x the bet. RTP sits at 96.10%. The Trees of Treasure slot suits players who like collect-and-lock bonuses, and the free demo is a sensible way to watch the respin counter at work.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20treesot&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/trees-of-treasure.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/trees-of-treasure/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

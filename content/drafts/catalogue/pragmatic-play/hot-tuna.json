@@ -1,0 +1,52 @@
+{
+  "slug": "hot-tuna",
+  "name": "Hot Tuna",
+  "provider": "pragmatic-play",
+  "rtp": 96.53,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "money-collect",
+    "multipliers"
+  ],
+  "themes": [
+    "fishing"
+  ],
+  "features": [
+    {
+      "name": "Fisherman Collect",
+      "description": "Wilds collect the values of money symbols landing on the same spin and award one extra free spin."
+    },
+    {
+      "name": "Money Meter",
+      "description": "Money symbols that land without a wild fill a meter that awards 10 more free spins."
+    },
+    {
+      "name": "Hot Tuna Multiplier",
+      "description": "Hot Tuna symbols landing with a fisherman pay the collected total with a 10x multiplier."
+    }
+  ],
+  "review": "Hot Tuna is a fishing game from Pragmatic Play where three or more matching symbols pay up to 200x in the base game, and 3–5 scatters open 10–20 free spins.\n\nIn the bonus, fisherman wilds collect any money symbols that land on the same spin and add one extra spin each time. Money symbols that land without a wild aren't lost – they go into a meter. Fill it and you get 10 more free spins with special Hot Tuna symbols; when one lands with a fisherman, he collects all the fish values first and the total is paid with a 10x multiplier. RTP is 96.53%. The Hot Tuna slot suits fans of fisherman-collect bonuses who like a second goal in the meter, and the free demo is a simple way to see how fast it fills.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10hottuna&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.53% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/hot-tuna.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/hot-tuna/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

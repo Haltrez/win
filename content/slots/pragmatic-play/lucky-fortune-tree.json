@@ -1,0 +1,52 @@
+{
+  "slug": "lucky-fortune-tree",
+  "name": "Lucky Fortune Tree",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "money-collect",
+    "respins",
+    "hold-and-win",
+    "multipliers"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "Collect Symbols",
+      "description": "Money symbols up to 1,000x on reels 1 and 2 pay when a collect symbol lands on reel 3."
+    },
+    {
+      "name": "Collect Multiplier",
+      "description": "Collect symbols can carry a multiplier of up to 8x."
+    },
+    {
+      "name": "Sticky Collect Respins",
+      "description": "The respins feature starts with three respins, and sticky collects gather all money symbols that land."
+    }
+  ],
+  "review": "Lucky Fortune Tree is a nature-themed collect game from Pragmatic Play. Money symbols worth up to 1,000x land on reels 1 and 2 and pay when a collect symbol hits reel 3, and that collect symbol can carry a multiplier of up to 8x.\n\nLand a collect symbol together with at least one money symbol on both reels one and two to trigger the respins feature. It starts with three respins, which reset whenever a money symbol or sticky collect symbol lands, in hold and win fashion. Sticky collects gather every money symbol that hits, and all values are paid when the round ends. RTP is 96.50%. The Lucky Fortune Tree slot suits players who want one simple mechanic, and the free demo is an easy way to check how often the respins come round.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vssg5luckycol&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/lucky-fortune-tree.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/lucky-fortune-tree/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "sleeping-dragon",
+  "name": "Sleeping Dragon",
+  "provider": "pragmatic-play",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-04-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "free-spins",
+    "money-collect"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Respin Bonus",
+      "description": "Six or more money symbols trigger respins with sticky money symbols and a resetting count of three."
+    },
+    {
+      "name": "Giant Reel",
+      "description": "During free spins, reels 2 to 4 combine into a single giant reel."
+    },
+    {
+      "name": "7,000x Prize",
+      "description": "Filling every grid position during the Respin Bonus awards an extra 7,000x."
+    }
+  ],
+  "review": "Sleeping Dragon is a money-symbol game with a giant-reel twist. Six or more money symbols in the base game trigger the Respin Bonus, where only sticky money symbols stay on the reels; three respins reset with every new symbol, all values are paid at the end, and a full grid adds a 7,000x prize.\n\nScatters award free spins, and during the round reels 2 to 4 merge into one giant reel. A giant scatter there adds three more spins, while a giant money symbol triggers the Respin Bonus. Pragmatic Play gives the Sleeping Dragon slot two routes into its hold and win style feature, which suits players who like respins with a free spins layer on top. The free demo is a good way to see the giant reel in play.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25sleepdrag&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish the RTP outside the game – check the info screen",
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/sleeping-dragon.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/sleeping-dragon/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

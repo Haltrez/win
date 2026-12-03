@@ -1,0 +1,52 @@
+{
+  "slug": "cult",
+  "name": "CULT",
+  "provider": "pragmatic-play",
+  "rtp": 96.51,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-03-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "multipliers",
+    "free-spins",
+    "ante-bet"
+  ],
+  "themes": [
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Wilds",
+      "description": "Wilds can land with multiplier values of up to 100x in the base game and free spins."
+    },
+    {
+      "name": "Growing Total Multiplier",
+      "description": "In free spins, winning multiplier wild values add to a total multiplier applied to later wins that feature a multiplier wild."
+    },
+    {
+      "name": "Special Bets",
+      "description": "Optional bet modes can place a multiplier wild on every spin or raise the chance of triggering the bonus game."
+    }
+  ],
+  "review": "CULT from Pragmatic Play is a dark 5×4 slot where multiplier wilds can carry values of up to 100x in both the base game and bonus. The RTP is 96.51%.\n\nThree, four or five scatters award 10, 15 or 20 free spins. During the round, the values of winning multiplier wilds are added to a total multiplier, and that total applies to later wins that also include a multiplier wild, so the feature gets stronger as it goes. Another 3–5 scatters add up to 20 more spins. Special bet options let you put a multiplier wild on every spin, raise the odds of hitting the bonus, or start the bonus with a higher chance of multiplier wilds. The CULT slot suits players who like a single, focused multiplier system, and the free demo is a fair way to compare those bet modes.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25scolymp&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.51% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/cult.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/cult/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

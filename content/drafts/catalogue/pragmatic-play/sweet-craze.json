@@ -1,0 +1,53 @@
+{
+  "slug": "sweet-craze",
+  "name": "Sweet Craze",
+  "provider": "pragmatic-play",
+  "rtp": 97.54,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-11-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "cluster-pays",
+    "tumble",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "candy"
+  ],
+  "features": [
+    {
+      "name": "Chest Money Symbols",
+      "description": "Chest symbols landing with a win on screen become money symbols worth up to 500x."
+    },
+    {
+      "name": "Tumble Boost",
+      "description": "Money symbols stay sticky during tumbles and gain +1x with each tumble."
+    },
+    {
+      "name": "Sticky Bonus Money",
+      "description": "In up to 16 free spins, chest money symbols stay sticky for the entire feature."
+    }
+  ],
+  "review": "Sweet Craze is a sweets game where blocks of 5 to 25+ matching symbols pay up to 50x. Pragmatic Play adds special chest symbols: if one lands while a win is on screen, it becomes a money symbol worth up to 500x.\n\nMoney symbols stay sticky until the tumble sequence ends, and every tumble adds +1x to each money symbol on screen. Four to seven scatters award up to 16 free spins, and in the bonus any money symbol made from a chest stays sticky for the whole feature, so its multiplier keeps building. Another 4–7 scatters add 5–16 spins. The listed RTP is 97.54%. The Sweet Craze slot suits players who like cluster pays with something that builds over time, and the free demo shows how chest symbols grow.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20chestcol&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Excellent 97.54% RTP – among the highest published",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/sweet-craze.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/sweet-craze/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

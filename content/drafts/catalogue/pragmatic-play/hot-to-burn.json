@@ -1,0 +1,51 @@
+{
+  "slug": "hot-to-burn",
+  "name": "Hot to Burn",
+  "provider": "pragmatic-play",
+  "rtp": 96.71,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-04-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "scatter-pays"
+  ],
+  "themes": [
+    "classic",
+    "fruit"
+  ],
+  "features": [
+    {
+      "name": "Retro Fruit Symbols",
+      "description": "Classic fruit symbols form wins on a 5x3 grid."
+    },
+    {
+      "name": "Star Scatters",
+      "description": "Three to five star scatters pay anywhere across the reels."
+    },
+    {
+      "name": "1,000x Max Win",
+      "description": "Wins can reach up to 1,000x the stake."
+    }
+  ],
+  "review": "Hot to Burn is a nostalgic 5x3 slot from Pragmatic Play, filled with retro fruit symbols and aimed at players who prefer the basics. Matching fruits across the grid lands wins, and the maximum is 1,000x the stake.\n\nThe main extra is the star scatter. Three to five stars pay anywhere on the grid, so they count wherever they fall rather than needing a line. No bonus round is described on the official page, which makes this the plainest entry in the Hot to Burn family next to the Extreme and Hold and Spin editions. RTP is 96.71%. The Hot to Burn slot suits classic-slot fans who want quick, uncomplicated spins, and the free demo is a good way to judge whether that pace works for you.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5hotburn&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.71% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/hot-to-burn.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/hot-to-burn-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

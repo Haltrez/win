@@ -1,0 +1,52 @@
+{
+  "slug": "cosmic-clusters",
+  "name": "Cosmic Clusters!",
+  "provider": "pragmatic-play",
+  "rtp": 96.45,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-07-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "cluster-pays",
+    "tumble",
+    "free-spins",
+    "money-collect"
+  ],
+  "themes": [
+    "space"
+  ],
+  "features": [
+    {
+      "name": "Symbol Sweep",
+      "description": "Other instances of a winning symbol also disappear during a tumble and can be replaced by money symbols."
+    },
+    {
+      "name": "Tumble Wilds",
+      "description": "A wild is added to a random grid position after every tumble win."
+    },
+    {
+      "name": "Money Clusters",
+      "description": "Clusters of five or more money symbols pay their total, then return a new money symbol carrying that value."
+    }
+  ],
+  "review": "Cosmic Clusters! heads into space on a 6×6 grid, with tumbling reels, random wilds and money symbols worth up to 1,000x. Clusters of 5-14 matching symbols pay, and when they clear, every other instance of that symbol vanishes too, with money symbols able to fill the gaps. Each tumble also adds a wild to a random spot before fresh symbols fall.\n\nMoney symbols form their own clusters in bronze, silver and gold; five or more pay their combined value, then a new money symbol carrying that total drops into an empty position. Three to six scatters trigger 12-21 free spins, and two scatters add two more. In the bonus, money symbols that miss a win sink to the bottom and stay until they pay, while symbols removed outside the triggering win turn into money symbols. Pragmatic Play lists 96.45% RTP. Try the Cosmic Clusters! slot in free demo mode to watch values snowball.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20cjoinclust&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/cosmic-clusters.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/cosmic-clusters/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

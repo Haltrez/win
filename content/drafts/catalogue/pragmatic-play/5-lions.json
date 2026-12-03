@@ -1,0 +1,52 @@
+{
+  "slug": "5-lions",
+  "name": "5 Lions",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-05-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "grid-expansion"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Lion Wild Multiplier",
+      "description": "Every win featuring the lion wild is multiplied by a random value up to 40x."
+    },
+    {
+      "name": "Free Spins Choice",
+      "description": "Three to five scatters let players choose free spins and wild multiplier options."
+    },
+    {
+      "name": "Extra Row",
+      "description": "An extra row is added during free spins, raising the winning lines to 576."
+    }
+  ],
+  "review": "5 Lions is the original reel-guardian release from Pragmatic Play, a 5x3 slot where any base game win with the golden lion wild gets a random multiplier of up to 40x. That wild multiplier is the main hook from the first spin.\n\nThree to five scatters trigger the bonus, where you choose from combinations of free spins and wild multipliers, up to 25 spins and a 40x multiplier. During the feature an extra row is added to the top of the grid, more than doubling the winning lines to 576. Unlike 5 Lions Gold, no golden reels jackpot is described here. RTP is 96.50%. The 5 Lions slot suits players who want the pick-a-bonus format without jackpots, and the free demo is a simple way to compare the free spins options.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs243lions&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/5-lions.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/5-lions-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

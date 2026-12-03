@@ -1,0 +1,50 @@
+{
+  "slug": "hot-chilli",
+  "name": "Hot Chilli",
+  "provider": "pragmatic-play",
+  "rtp": 96.52,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-06-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "multipliers"
+  ],
+  "themes": [
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Three-Reel Wins",
+      "description": "Matching three symbols across reels 1-3 awards a prize."
+    },
+    {
+      "name": "Mixed Combinations",
+      "description": "Some non-matching symbols combine to award wins."
+    },
+    {
+      "name": "Chilli Multipliers",
+      "description": "Chilli pepper symbols carry 2x, 3x, 4x or 5x win multipliers."
+    }
+  ],
+  "review": "Hot Chilli is a 3x3 Pragmatic Play slot where kitchen ingredients mix with red-hot multipliers. Matching three symbols across reels 1-3 lands a prize, and certain symbols also combine to award wins even when they don't match, which gives the small grid more ways to pay than it first appears.\n\nChilli pepper symbols carry 2x, 3x, 4x or 5x multipliers, and those are the route to the 888x maximum win. No free spins or respin round is described, so everything happens spin by spin. RTP is 96.52%. The Hot Chilli slot suits players who like short sessions on a classic three-reel layout with a multiplier kicker, and the free demo shows which mixed combinations pay and how the chilli values apply.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs9hotroll&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.52% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/hot-chilli.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/hot-chilli-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "coven-rising",
+  "name": "Coven Rising",
+  "provider": "pragmatic-play",
+  "rtp": 96.42,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "cluster-pays",
+    "respins",
+    "reel-modifiers",
+    "money-collect",
+    "free-spins"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Cluster Respins",
+      "description": "Clusters of five or more matching symbols pay, then every winning position and the centre position respin."
+    },
+    {
+      "name": "Centre Modifiers",
+      "description": "Modifier symbols on the central position collect coins up to 500x, upgrade symbols, transform blanks or add wilds."
+    },
+    {
+      "name": "Free Spins",
+      "description": "3-6 scatters trigger 12-24 free spins, where collected coin values can accumulate and symbol upgrades persist."
+    }
+  ],
+  "review": "Coven Rising arranges its witchcraft on an unusual 1-4-7-6-7-4-1 grid, where each position spins on its own and blank spaces can land between paying symbols. Clusters of five or more matching symbols pay, after which the winning positions respin, along with the centre position. That centre spot matters most, since modifier symbols landing there trigger one of four standard or four enhanced effects: collecting coin values up to 500x, upgrading paying symbols, turning blanks into paying symbols, or adding wilds.\n\nThree to six scatters award 12-24 free spins, and two scatters retrigger the round. Inside the feature, an enhanced coin collect leaves coin values on the reels to accumulate, while upgrades from modifier symbols persist. This Pragmatic Play release returns 96.42% RTP. The Coven Rising slot fits players who enjoy cluster pays and respins with layered modifiers, and the free demo is the easiest way to learn what each centre symbol does.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20coven&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/coven-rising.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/coven-rising/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

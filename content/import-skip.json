@@ -448,6 +448,14 @@
   }
  },
  "pragmatic-play": {
+  "american-blackjack": {
+   "checked": "2026-12-03",
+   "reason": "not a slot (table game: Blackjack)"
+  },
+  "baccarat": {
+   "checked": "2026-12-03",
+   "reason": "not a slot (table game: Baccarat)"
+  },
   "big-bass-christmas-blast-1000": {
    "checked": "2026-11-10",
    "reason": "no demo symbol (not a slot or not released)"
@@ -459,6 +467,14 @@
   "big-bass-double-down-deluxe": {
    "checked": "2026-12-03",
    "reason": "already on site (same official demo)"
+  },
+  "bigger-bass-splash": {
+   "checked": "2026-12-03",
+   "reason": "official data looks broken: page text describes Big Bass Splash, not Bigger Bass Splash"
+  },
+  "dragon-tiger": {
+   "checked": "2026-12-03",
+   "reason": "not a slot – two-card table game (baccarat variant)"
   },
   "dwarf-dragon": {
    "checked": "2026-12-03",
@@ -472,6 +488,10 @@
    "checked": "2026-12-03",
    "reason": "no demo symbol (not a slot or not released)"
   },
+  "hell-butcher": {
+   "checked": "2026-12-03",
+   "reason": "explicit gore theme (\"gory\", \"gruesome\" per official text)"
+  },
   "high-flyer": {
    "checked": "2026-12-03",
    "reason": "no demo symbol (not a slot or not released)"
@@ -479,6 +499,26 @@
   "jewels-of-ra": {
    "checked": "2026-11-10",
    "reason": "no demo symbol (not a slot or not released)"
+  },
+  "lobster-bobs-sea-food-and-win-it": {
+   "checked": "2026-12-03",
+   "reason": "official data looks broken: page text describes Ice Lobster, not this game"
+  },
+  "multihand-blackjack": {
+   "checked": "2026-12-03",
+   "reason": "not a slot (table game: Blackjack)"
+  },
+  "pandemic-rising": {
+   "checked": "2026-12-03",
+   "reason": "tragedy theme (pandemic/virus outbreak)"
+  },
+  "ratinho-sortudo": {
+   "checked": "2026-12-03",
+   "reason": "near-duplicate – needs distinct review (localized version of Lucky Mouse; official text is the same game)"
+  },
+  "roulette": {
+   "checked": "2026-12-03",
+   "reason": "not a slot (table game: European Roulette)"
   },
   "spaceman": {
    "checked": "2026-12-03",
@@ -491,6 +531,10 @@
   "sweet-bonanza-xmas-2500": {
    "checked": "2026-11-30",
    "reason": "no demo symbol (not a slot or not released)"
+  },
+  "touro-sortudo": {
+   "checked": "2026-12-03",
+   "reason": "near-duplicate – needs distinct review (localized version of Lucky Bull; official text is the same game)"
   },
   "xmas-guardians-megaways": {
    "checked": "2026-11-23",

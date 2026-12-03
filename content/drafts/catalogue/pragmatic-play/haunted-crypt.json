@@ -1,0 +1,51 @@
+{
+  "slug": "haunted-crypt",
+  "name": "Haunted Crypt",
+  "provider": "pragmatic-play",
+  "rtp": 96.51,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Value and Speed Modes",
+      "description": "Two base game modes are offered, with Speed increasing the chance of triggering free spins."
+    },
+    {
+      "name": "Electrified Frames",
+      "description": "Wilds in the bonus leave frames whose multiplier increases by +1x on each subsequent free spin."
+    },
+    {
+      "name": "Frame Wilds",
+      "description": "A wild landing outside the frames turns all framed symbols into wilds carrying their multipliers."
+    }
+  ],
+  "review": "Haunted Crypt is an eerie 5×3 game from Pragmatic Play that offers two base game modes: Value and Speed, with Speed raising the chance of triggering free spins. Base game wilds can carry multipliers of up to 10x, and three scatters open the bonus with 10 spins.\n\nThe feature runs on electrified frames. Every wild that lands leaves a frame behind, and that frame's multiplier grows by +1x each following spin. A wild landing inside an existing frame gets an extra +1x, while a wild landing elsewhere turns every framed symbol into a wild, with its multiplier counting in any win through it. Five more spins can be retriggered. RTP sits at 96.51%. The Haunted Crypt slot suits players who like multipliers that build within a round, and the free demo is a good place to compare the two modes.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20dhousehm&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.51% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/haunted-crypt.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/haunted-crypt/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "chilli-heat-megaways",
+  "name": "Chilli Heat Megaways",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-08-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "megaways",
+    "hold-and-win",
+    "respins",
+    "money-collect",
+    "multipliers"
+  ],
+  "themes": [
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Money Respins",
+      "description": "Six or more money symbols trigger a bonus with three respins that reset on each new money symbol."
+    },
+    {
+      "name": "Reel Unlocks",
+      "description": "Special symbols can unlock reels one or six and extend a reel to seven symbols."
+    },
+    {
+      "name": "Collect and Multiply",
+      "description": "Top-row specials can instantly collect money values or multiply them by up to 10x."
+    }
+  ],
+  "review": "Chilli Heat Megaways brings the spicy favourite to 200,704 ways with a stated 5,000x maximum win. Money symbols on this Pragmatic Play megaways slot carry values from 1x to 250x the bet, and landing six or more of them launches the bonus.\n\nThat bonus plays as a hold and win round: reels one and six lock, only money symbols remain, and you start with three respins that reset whenever a new money symbol lands. Special symbols can appear in the top row to unlock reels one or six, extend a reel to seven symbols, instantly collect money values, or multiply them by 2x, 3x, 5x or 10x. RTP is 96.50%. The Chilli Heat Megaways slot suits players who prefer respin bonuses to free spins, and the free demo shows how the top-row specials change a round.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayschilheat&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/chilli-heat-megaways.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/chilli-heat-megaways/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

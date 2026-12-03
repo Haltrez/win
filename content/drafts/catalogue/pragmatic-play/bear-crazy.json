@@ -1,0 +1,53 @@
+{
+  "slug": "bear-crazy",
+  "name": "Bear Crazy",
+  "provider": "pragmatic-play",
+  "rtp": 96.52,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-06-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "expanding-wilds",
+    "expanding-symbols"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Jar Pick",
+      "description": "Before free spins, players choose one of three jars to randomly activate a modifier for the round."
+    },
+    {
+      "name": "Bear Modifiers",
+      "description": "Mega Bear adds a giant symbol, Multiplier Bear adds wild multipliers up to 5x and Expanding Bear expands wilds."
+    },
+    {
+      "name": "Pawprint Meter",
+      "description": "Every seventh pawprint collected awards 10 more free spins and adds extra wilds to the reels."
+    }
+  ],
+  "review": "Bear Crazy sets a picnic on a 5×3 grid and lets a group of honey-loving grizzlies shape its bonus. Three to five scatters award 10-20 free spins, but first you pick one of three jars, which randomly sets the modifier for the round.\n\nMega Bear merges the middle three reels into one giant 3×3 symbol, and each giant pawprint adds +5 to the meter and +1x to a total win multiplier. Multiplier Bear gives wilds multipliers up to 5x that combine to boost wins, while Expanding Bear makes wilds fill their reel. Whatever the pick, pawprints collect in a trail above the reels, and every seventh one adds 10 free spins and drops extra wilds. Pragmatic Play lists RTP at 96.52%. The Bear Crazy slot suits players who like a little choice in their free spins, and the free demo lets you compare all three jars.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20bigbbear&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.52% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/bear-crazy.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/bear-crazy/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "fiesta-fortune",
+  "name": "Fiesta Fortune",
+  "provider": "pragmatic-play",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-04-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "free-spins",
+    "money-collect"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "Skull Money",
+      "description": "One to five Skull Money symbols in the base game can take values of up to 200x, awarded instantly."
+    },
+    {
+      "name": "Money Respin",
+      "description": "Six or more money symbols start three resetting respins, with 5,000x for a full grid."
+    },
+    {
+      "name": "Sticky Free Spins",
+      "description": "In the six free spins, money symbols stay sticky until they trigger the Money Respin feature."
+    }
+  ],
+  "review": "Fiesta Fortune throws a taco-and-music party with money symbols at the centre. In the base game, one to five Skull Money symbols can take random values of up to 200x and pay instantly, while six or more Skull Money or Money symbols launch the Money Respin feature.\n\nThat hold and win round clears every other symbol, starts with three respins and resets them each time a new symbol lands; at the end all values are paid, and a full grid awards the 5,000x prize. Three or more scatters give six free spins where money symbols stay sticky until they trigger the respins, and three more scatters add six spins. The Fiesta Fortune slot from Pragmatic Play suits money-respin fans, and the free demo is an easy way to test both routes in.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10gbseries&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish the RTP outside the game – check the info screen",
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/fiesta-fortune.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/fiesta-fortune/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

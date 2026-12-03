@@ -1,0 +1,55 @@
+{
+  "slug": "release-the-bison",
+  "name": "Release the Bison",
+  "provider": "pragmatic-play",
+  "rtp": 96.54,
+  "volatility": null,
+  "maxWin": 3000,
+  "releaseDate": "2024-03-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "respins",
+    "walking-wilds",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "western",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Wheel of Fortune",
+      "description": "A wheel sets up to 18 free spins and a random x2 to x5 multiplier."
+    },
+    {
+      "name": "Travelling Bison Wild",
+      "description": "During free spins the bison wild moves across the board."
+    },
+    {
+      "name": "Bison Retrigger",
+      "description": "Landing five bison wilds awards more free spins and progressive multipliers."
+    }
+  ],
+  "review": "Release the Bison heads out onto the frontier with a 5×4 grid, eagles, coyotes and a bison wild. Pragmatic Play packs in a respins feature, random wins in the base game and a free spins round, with the max win set at 3,000x.\n\nLanding three, four or five gems in the base game unlocks the bonus. A wheel of fortune then decides how many free spins you get, up to 18, alongside a random multiplier between x2 and x5. During the round the bison wild travels across the board, and landing five of them awards more free spins and progressive multipliers. RTP is listed at 96.54%. The Release the Bison slot suits players who like a wheel-driven bonus with a moving wild, and the free demo shows the bison in action.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20bison&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.54% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/release-the-bison.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/release-the-bison/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

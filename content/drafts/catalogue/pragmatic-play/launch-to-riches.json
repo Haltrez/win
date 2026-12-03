@@ -1,0 +1,52 @@
+{
+  "slug": "launch-to-riches",
+  "name": "Launch to Riches",
+  "provider": "pragmatic-play",
+  "rtp": 96.52,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-04-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "money-collect",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "space"
+  ],
+  "features": [
+    {
+      "name": "Rocket Collect",
+      "description": "Rocket collect symbols fire at a 5×4 asteroid grid to reveal cash prizes, scatters or bombs."
+    },
+    {
+      "name": "Asteroid Free Spins",
+      "description": "3+ scatters award at least 10 free spins on a 5×1 row with a 5×7 asteroid grid above."
+    },
+    {
+      "name": "Clear the Field",
+      "description": "Hitting every asteroid in the bonus applies a multiplier of up to 10x to the total win."
+    }
+  ],
+  "review": "Launch to Riches is a space-themed Pragmatic Play game where rockets do the collecting. When one of three rocket collect symbols lands in the base game, a 5×4 grid of asteroids appears above the reels and up to three rockets fire into it. Each hit reveals a cash prize, three scatter symbols, or a bomb that can pay neighbouring prizes or set off more bombs.\n\nThree or more scatters trigger 10 free spins, plus two for each scatter beyond the third. The bonus changes shape: rocket collect symbols land on a single 5×1 row and fire at a 5×7 asteroid field overhead. The feature ends when spins run out or every asteroid is cleared, and clearing them all applies a multiplier of up to 10x to the total win. RTP is 96.52%. The Launch to Riches slot suits players who like a bonus with a visible target, and the free demo shows how the asteroid field empties.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysrocktrls&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.52% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/launch-to-riches.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/launch-to-riches/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

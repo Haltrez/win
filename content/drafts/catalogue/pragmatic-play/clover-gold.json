@@ -1,0 +1,53 @@
+{
+  "slug": "clover-gold",
+  "name": "Clover Gold",
+  "provider": "pragmatic-play",
+  "rtp": 96.54,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-04-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "money-collect",
+    "respins",
+    "free-spins",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "irish"
+  ],
+  "features": [
+    {
+      "name": "Collect Symbols",
+      "description": "Special symbols on reel five collect, boost or add money symbols, or trigger respins."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three bonus symbols on reels 2-4 trigger eight free spins."
+    },
+    {
+      "name": "Progressive Multiplier",
+      "description": "Every fourth collect symbol adds eight spins and raises the collection multiplier up to 5x."
+    }
+  ],
+  "review": "Clover Gold heads to the Irish countryside, where money symbols and special collect modifiers work together toward a 5000x maximum win. Money symbols land on reels 1-4 worth 1x to 100x the bet, while reel five holds the collect symbols that do the heavy lifting in this Pragmatic Play slot.\n\nThose reel-five specials can collect money values, increase or multiply them, add new money symbols, or trigger respins. Three bonus symbols on reels 2-4 start eight free spins with a progressive feature: every fourth collect symbol retriggers eight more spins and raises the collection multiplier to 2x, then 3x, then 5x. RTP is 96.54%. The Clover Gold slot suits players who enjoy money-collect mechanics with a build-up during the bonus, and the free demo lets you track how often reel five fires.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20mustanggld2&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.54% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/clover-gold.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/clover-gold/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "anaconda-gold",
+  "name": "Anaconda Gold",
+  "provider": "pragmatic-play",
+  "rtp": 96.54,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-11-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "tumble",
+    "grid-expansion",
+    "money-collect",
+    "free-spins"
+  ],
+  "themes": [
+    "adventure",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Growing Grid",
+      "description": "Each tumble win adds a row, expanding the grid from 6×4 up to 6×8."
+    },
+    {
+      "name": "Anaconda Paths",
+      "description": "Two anacondas connect on a random path, turning symbols into matching or money symbols and collecting them."
+    },
+    {
+      "name": "Persistent Free Spins Grid",
+      "description": "Three to six scatters award 10–25 free spins, where the expanded grid does not reset between spins."
+    }
+  ],
+  "review": "Anaconda Gold is a temple game from Pragmatic Play with a grid that grows. It starts at 6×4, and every tumble win adds a row, up to 6×8, before resetting when the spin ends. Paying symbols can land as giants up to 6×6, breaking the symbols beneath them, and wilds can turn the symbol below into a wild.\n\nMoney symbols up to 100x pay when a collect symbol lands. If two anacondas land, they link along a random path that turns symbols into matching symbols or money symbols, then collects them. Three to six scatters give 10–25 free spins, where rows are added after three tumbles and the grid stays big between spins. RTP is 96.54%. The Anaconda Gold slot suits players who like a lot happening on screen, and the free demo is useful for following the snake paths.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysacnd&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.54% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/anaconda-gold.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/anaconda-gold/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

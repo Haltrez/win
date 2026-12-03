@@ -1,0 +1,52 @@
+{
+  "slug": "super-serge",
+  "name": "Super Serge",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-07-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "money-collect",
+    "free-spins",
+    "multipliers",
+    "grid-expansion",
+    "reel-modifiers"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "Light Bulb Modifiers",
+      "description": "Wilds can activate Expand, Collect or Cash modifiers, expanding the grid to 6×6 or adding collect or money symbols."
+    },
+    {
+      "name": "Cash Collect Spins",
+      "description": "Up to 10 spins where only money and collect symbols land, with up to three modifiers active."
+    },
+    {
+      "name": "Free Spins Option",
+      "description": "Up to 40 free spins where wilds carry random multipliers of up to 5x."
+    }
+  ],
+  "review": "Super Serge is an electrified 5×4 game where collect symbols on reels one or six gather money symbols worth up to 2,500x. Above the reels sit three light bulbs, and any wild can light one up to trigger a modifier for that spin. Expand grows the grid to 6×6, Collect improves the chance of hitting collect symbols, and Cash fills at least one reel with money symbols.\n\nThree or more scatters bring a choice. Cash collect spins give up to 10 spins where only money and collect symbols land, with up to three modifiers active for the whole round. The free spins option gives up to 40 spins, wilds carry random multipliers up to 5x, and up to 40 more can be won. Pragmatic Play lists RTP at 96.50%. The Super Serge slot suits players who like picking their own bonus, and the free demo makes it easy to test both.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayssparkadv&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/super-serge.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/super-serge/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

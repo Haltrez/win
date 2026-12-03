@@ -1,0 +1,53 @@
+{
+  "slug": "congo-cash",
+  "name": "Congo Cash",
+  "provider": "pragmatic-play",
+  "rtp": 96.51,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "money-collect",
+    "jackpot",
+    "free-spins"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Jewel Prizes",
+      "description": "Random jewels above reels 2-4 hold money values, fixed jackpots or free spins."
+    },
+    {
+      "name": "Butterfly Collect",
+      "description": "Butterflies on reels one and five with a Congo Cash symbol collect the jewel above it."
+    },
+    {
+      "name": "Free Spins Wild",
+      "description": "During free spins at least one wild lands on the reel the free spins jewel came from."
+    }
+  ],
+  "review": "Congo Cash heads into the jungle, where random jewels sit above reels two, three and four on every base game spin. Each jewel in this Pragmatic Play slot carries a money value of 5x to 200x the bet, a fixed jackpot worth 25x, 100x or 2,000x, or a block of 8-100 free spins.\n\nTo claim them, land butterfly symbols on reels one and five with at least one Congo Cash symbol on reels 2-4; that collects the first jewel above where Congo Cash landed, with up to three jewels per spin. During free spins at least one wild is assured on the reel the free spins jewel came from. RTP is 96.51%. The Congo Cash slot suits players who like seeing the available prizes before each spin, and the free demo is useful for getting familiar with the trigger.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs432congocash&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.51% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/congo-cash.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/congo-cash/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

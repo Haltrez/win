@@ -1,0 +1,53 @@
+{
+  "slug": "fortune-of-aztec",
+  "name": "Fortune of Aztec",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-07-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "tumble",
+    "multipliers",
+    "free-spins",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Tumble Multiplier",
+      "description": "Each tumble adds +1x to the win multiplier, resetting after the spin."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Four to 14 scatters award 10–30 free spins."
+    },
+    {
+      "name": "Persistent Multiplier",
+      "description": "In free spins the multiplier grows +2x per tumble and lasts the whole feature."
+    }
+  ],
+  "review": "Fortune of Aztec sends you into an ancient temple with a stated top win of up to 100,000x. The base game rests on a simple tumble mechanic: every tumble raises the win multiplier by +1x, which applies to all wins on that tumble and resets when the spin ends.\n\nLand 4–14 scatters and the bonus awards 10–30 free spins. Here the multiplier grows by +2x per tumble and no longer resets, so it carries through the rest of the feature. That persistent climb is what gives the round its upside. Pragmatic Play lists the RTP at 96.50%. The Fortune of Aztec slot suits players who prefer one clear progressive multiplier over a stack of modifiers, and the free demo gives a sense of how long tumble chains tend to run before you decide whether the format suits you.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysaztecgm&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/fortune-of-aztec.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/fortune-of-aztec/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "strawberry-cocktail",
+  "name": "Strawberry Cocktail",
+  "provider": "pragmatic-play",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "multipliers"
+  ],
+  "themes": [
+    "fruit"
+  ],
+  "features": [
+    {
+      "name": "10 Paylines",
+      "description": "Cocktail symbols pay when they form matched combinations across 10 lines, with wilds substituting."
+    },
+    {
+      "name": "Mini Slot and Border Game",
+      "description": "The bonus pairs a mini slot with a surrounding border game of in-game symbols."
+    },
+    {
+      "name": "Match Multiplier",
+      "description": "Matching several symbols between the two games builds a multiplier of up to 10x."
+    }
+  ],
+  "review": "Strawberry Cocktail serves up a beach-bar setting, with cocktails as symbols on reels that pay across 10 paylines. Wilds substitute for all base game symbols, and three or more scatters open the bonus round.\n\nThe bonus is unusual for Pragmatic Play: two mini-games run together, a mini slot in the middle and a border game around it filled with in-game symbols. When a symbol on the mini slot matches one on the border, you win, and matching several symbols builds a multiplier of up to 10x. The base game stays simple, so the bonus carries most of the interest. The Strawberry Cocktail slot suits players who like a novelty bonus, and the free demo is a relaxed way to learn how the two games link.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10strawberry&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish the RTP outside the game – check the info screen",
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/strawberry-cocktail.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/strawberry-cocktail/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

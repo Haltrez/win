@@ -1,0 +1,53 @@
+{
+  "slug": "candy-rush",
+  "name": "Candy Rush",
+  "provider": "pragmatic-play",
+  "rtp": 96.58,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-05-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "tumble",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins"
+  ],
+  "themes": [
+    "candy"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Areas",
+      "description": "Multipliers spanning up to 7×7 can mark the grid at 2x and stay in place during tumbles."
+    },
+    {
+      "name": "Doubling Values",
+      "description": "Marked multipliers double with every consecutive tumble win up to 128x."
+    },
+    {
+      "name": "Super Free Spins",
+      "description": "If Super Free Spins triggers, the multiplier spans the full grid throughout the feature."
+    }
+  ],
+  "review": "Candy Rush serves up a confectionery wonderland of rainbow rivers and tumbling reels, where matching at least five symbols pays. The main ingredient from Pragmatic Play is a multiplier area: in the base game, blocks up to 7×7 in size can mark the grid with a 2x multiplier that stays through tumbles and doubles with each consecutive tumble win, up to 128x.\n\nThree to seven scatters trigger 10-30 free spins, with three or more scatters in the round adding more. Multipliers land on every free spin, still doubling with successive tumbles up to 128x. If Super Free Spins triggers at random, the multiplier covers the full grid for the round. RTP is 96.58%. The Candy Rush slot suits players who enjoy sweet themes and multipliers that build within a spin, and the free demo shows how large the marked areas get.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20candyia&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.58% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/candy-rush.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/candy-rush/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

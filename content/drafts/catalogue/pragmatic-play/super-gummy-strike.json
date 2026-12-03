@@ -1,0 +1,54 @@
+{
+  "slug": "super-gummy-strike",
+  "name": "Super Gummy Strike",
+  "provider": "pragmatic-play",
+  "rtp": 96.47,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-10-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "money-collect",
+    "hold-and-win",
+    "respins",
+    "multipliers",
+    "grid-expansion"
+  ],
+  "themes": [
+    "candy"
+  ],
+  "features": [
+    {
+      "name": "Collect Symbols",
+      "description": "Money symbols up to 2,000x on reels one and three are collected by a Collect or Super Collect on reel two."
+    },
+    {
+      "name": "Sticky Collect Respins",
+      "description": "The bonus starts with three respins and sticky collect symbols add up money values until the end."
+    },
+    {
+      "name": "Super Collect Grid",
+      "description": "Triggering with a Super Collect symbol plays the feature on an expanded 3×5 grid."
+    }
+  ],
+  "review": "Super Gummy Strike sets sweets on a 3×3 grid, with money symbols worth up to 2,000x able to land on reels one and three. They pay when a Collect or Super Collect symbol lands on reel two, and that same hit also starts the bonus.\n\nThe bonus is a hold and win style round that begins with three respins, reset whenever a money, collect or wild symbol arrives. Collect symbols stay sticky and keep absorbing money values until the round pays out. Each wild adds a +1x multiplier to its spot, boosting any money symbol that later lands there. Trigger with a Super Collect and the round expands to a 3×5 grid. Pragmatic Play lists the RTP at 96.47%. The Super Gummy Strike slot suits collect-feature fans, and the free demo shows how the position multipliers stack up over a round.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5supergummy&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/super-gummy-strike.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/super-gummy-strike/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

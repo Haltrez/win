@@ -1,0 +1,52 @@
+{
+  "slug": "lucky-dice",
+  "name": "Lucky Dice",
+  "provider": "pragmatic-play",
+  "rtp": 96.53,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-11-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "respins"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Reel Two Wild",
+      "description": "The wild on reel two multiplies prizes by 2x, 3x, 5x, 8x or 10x."
+    },
+    {
+      "name": "Scatter Respins",
+      "description": "Three scatters trigger respins where only scatters and blanks land, with each scatter adding a respin."
+    },
+    {
+      "name": "Scatter Payouts",
+      "description": "Ending the feature with 1–8 scatters awards 2x–500x, and a retrigger icon can start another round."
+    }
+  ],
+  "review": "Lucky Dice is a compact Pragmatic Play game with five lines, where three matching symbols pay up to 50x in the base game. The wild on reel two can multiply prizes by 2x, 3x, 5x, 8x or 10x, and if one symbol covers the whole grid, wins get 5x–25x.\n\nThree scatters trigger the Respin feature, where only scatters and blanks land. You start with one respin and earn another for every scatter. Finish with 1–8 scatters for 2x–500x, with eight paying the 500x top prize, and a random 2x multiplier can boost the result. When it ends, the middle symbol spins and a retrigger icon starts a new round. RTP is 96.53%. The Lucky Dice slot suits players who like short, simple respins, and the free demo makes the scatter ladder easy to follow.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5luckdce88&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.53% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/lucky-dice.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/lucky-dice/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

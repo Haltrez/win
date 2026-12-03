@@ -1,0 +1,51 @@
+{
+  "slug": "madame-destiny",
+  "name": "Madame Destiny",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-06-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Wild Multiplier",
+      "description": "Winning combinations with at least one Madame Destiny wild are multiplied by 2x."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more crystal ball scatters award 15 free spins with unlimited retriggers."
+    },
+    {
+      "name": "3x Bonus Wins",
+      "description": "All wins during free spins are multiplied by 3x, which can combine with the wild multiplier."
+    }
+  ],
+  "review": "Madame Destiny takes players into a spiritual realm where black cats, tarot cards and candles fill a 5x3 grid. The fortune teller herself is the wild in this Pragmatic Play slot, and any win she is part of is multiplied by 2x.\n\nThree or more crystal ball scatters trigger 15 free spins, and every win during the round is multiplied by 3x. That bonus multiplier can combine with the wild's 2x, so a wild win in the bonus can carry both. Another three scatters add 15 more spins, with no limit on retriggers. RTP is 96.50%. The Madame Destiny slot suits players who like a classic free spins setup with fixed multipliers rather than random ones, and the free demo is an easy way to try its spooky mood.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10madame&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/madame-destiny.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/madame-destiny-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

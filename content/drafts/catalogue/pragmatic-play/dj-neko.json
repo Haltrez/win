@@ -1,0 +1,52 @@
+{
+  "slug": "dj-neko",
+  "name": "DJ Neko",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-12-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "free-spins"
+  ],
+  "themes": [
+    "music",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "3x4x3 Grid",
+      "description": "The game uses a 3x4x3 grid with ten paylines."
+    },
+    {
+      "name": "Random Bonus Trigger",
+      "description": "The DJ symbol can randomly trigger the bonus game with eight free spins."
+    },
+    {
+      "name": "Money-Only Spins",
+      "description": "During the feature, only money symbols and blanks can land."
+    }
+  ],
+  "review": "DJ Neko takes you to a club where a cat runs the decks. This Pragmatic Play game uses an unusual 3x4x3 grid – three reels, with the middle one four symbols tall – and pays across ten paylines, with headphones and turntables among the symbols.\n\nThe bonus trigger is simple: the DJ symbol can randomly trigger the bonus game, which awards eight free spins. In those spins, only money symbols and blanks can land, so each spin is about collecting cash values. The RTP is 96.50%. The DJ Neko slot suits players who prefer a compact layout and one straightforward bonus over a long feature list, and the free demo is an easy way to try the grid shape.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10djneko&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/dj-neko.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/dj-neko/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

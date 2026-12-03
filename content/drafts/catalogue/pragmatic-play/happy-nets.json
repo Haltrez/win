@@ -1,0 +1,51 @@
+{
+  "slug": "happy-nets",
+  "name": "Happy Nets",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-11-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "money-collect",
+    "free-spins"
+  ],
+  "themes": [
+    "fishing"
+  ],
+  "features": [
+    {
+      "name": "Random Nets",
+      "description": "A square or rectangular net appears in a random position each spin and awards money symbols inside it."
+    },
+    {
+      "name": "Money Symbols",
+      "description": "Money symbols worth up to 300x can land anywhere on the 5×4 grid."
+    },
+    {
+      "name": "Bigger Bonus Nets",
+      "description": "Three to five bonus symbols award 10–25 free spins, where nets are always bigger than 1×1."
+    }
+  ],
+  "review": "Happy Nets is a fishing game with a twist on the usual collect setup. On its 5×4 grid, Pragmatic Play lets money symbols worth up to 300x land anywhere, and on every spin a square or rectangular net drops into a random position – any prize inside it is paid.\n\nThree to five bonus symbols trigger 10–25 free spins, which can be retriggered. In the bonus, nets are always bigger than 1×1, so they cover more of the grid on every spin. The RTP is 96.50%. The Happy Nets slot suits players who want a light, easy-to-follow game where every spin has a chance to pay from the net, and the free demo shows how net sizes vary before you commit to anything.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20fishptrn&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/happy-nets.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/happy-nets/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

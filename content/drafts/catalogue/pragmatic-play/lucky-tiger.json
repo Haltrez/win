@@ -1,0 +1,53 @@
+{
+  "slug": "lucky-tiger",
+  "name": "Lucky Tiger",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-03-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "asian",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Full-Screen Multiplier",
+      "description": "A grid covered by one symbol multiplies all winning lines by 5x, 10x, 15x or 25x."
+    },
+    {
+      "name": "Respin Feature",
+      "description": "Respins leave only wilds, blanks and one chosen symbol, continuing while new ones land."
+    },
+    {
+      "name": "Five Paylines",
+      "description": "Fortune cats, golden frogs and Lucky Tiger wilds pay across five lines on a 3×3 grid."
+    }
+  ],
+  "review": "Lucky Tiger is the original Far Eastern 3×3 game, with five paylines and wins of up to 2,500x. Fortune cats, golden frogs and Lucky Tiger wilds fill the reels, and Pragmatic Play keeps the rules short.\n\nIf one symbol takes over the whole grid, every winning line is multiplied by 5x, 10x, 15x or 25x. Separately, the respin feature can trigger on any spin, leaving only wilds, blanks and one random symbol in play; each time that symbol or a wild lands, another respin follows, until nothing hits or the grid is full. RTP is 96.50%. Compared with the 1000 edition, the multipliers here are smaller, so the Lucky Tiger slot suits players who prefer a gentler ceiling. The free demo covers both features quickly.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5luckytigly&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/lucky-tiger.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/lucky-tiger/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

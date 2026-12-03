@@ -1,0 +1,55 @@
+{
+  "slug": "inca-queen",
+  "name": "Inca Queen",
+  "provider": "pragmatic-play",
+  "rtp": 96.55,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-03-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "expanding-wilds",
+    "multipliers"
+  ],
+  "themes": [
+    "adventure",
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Money Respins",
+      "description": "Landing six or more money symbols or frames starts Money Respins with three respins, where only coins and frames can appear."
+    },
+    {
+      "name": "Coin and Frame Respins",
+      "description": "Coins or frames in the base game can randomly trigger Coin, Frame or combined respin features that run until six of them land."
+    },
+    {
+      "name": "End-of-Round Multiplier",
+      "description": "When Money Respins comes from the combined Coin and Frame feature, a multiplier of up to 10x applies to all coin values at the end."
+    }
+  ],
+  "review": "Inca Queen sends you into the jungle after a Peruvian ruler's lost treasure, using a 5×3 grid stocked with money symbols worth up to 250x, fiery frames and an expanding Inca Queen wild. Pragmatic Play lists the RTP at 96.55%.\n\nThe real action is respin-driven. A coin or frame landing in the base game can randomly kick off Coin Respins, Frame Respins or a combined version, each running until six of the relevant symbols arrive and open the Money Respins round. That round plays like a hold and win: three respins, every new coin or frame locks and resets the count, and a coin sitting on a frame activates that spot. Enter via the combined feature and a multiplier of up to 10x lands on all coin values at the end. Try the Inca Queen slot in free demo mode if you like collecting cash symbols more than chasing lines.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20thunder&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.55% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/inca-queen.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/inca-queen/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

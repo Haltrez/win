@@ -1,0 +1,51 @@
+{
+  "slug": "emotiwins",
+  "name": "Emotiwins",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-03-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "pay-anywhere",
+    "jackpot"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "10 Paylines",
+      "description": "Matching adjacent emoji symbols on the 5×3 grid awards line wins."
+    },
+    {
+      "name": "Heart Pays",
+      "description": "Six to 15 hearts or wilds anywhere on the reels pay between 1x and 5,000x."
+    },
+    {
+      "name": "Wild Jackpot",
+      "description": "Filling the grid with 15 wilds awards the 25,000x jackpot."
+    }
+  ],
+  "review": "Emotiwins swaps fruit for emojis such as thumbs up, fire and cakes, plus flying money wilds, on a 5×3 grid with 10 paylines. Standard wins come from matching adjacent symbols, but the hearts work differently.\n\nAny combination of six or more hearts and wilds anywhere on the reels pays between 1x and 5,000x, so the grid can pay out without lines at all. Fill all 15 positions with wilds and you land the 25,000x jackpot, the top prize Pragmatic Play lists. RTP is 96.50%. There is no free spins round described, which keeps the Emotiwins slot focused on line hits and heart counts. It suits players who like a quirky theme with a simple structure, and the free demo shows how often the hearts gather.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10emotiwins&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/emotiwins.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/emotiwins/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

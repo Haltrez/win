@@ -1,0 +1,49 @@
+{
+  "slug": "odds-on-winner",
+  "name": "Odds On Winner",
+  "provider": "pragmatic-play",
+  "rtp": 96.51,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-05-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "Trophy Wild",
+      "description": "A trophy wild substitutes to help form matching combinations on the 5×3 grid."
+    },
+    {
+      "name": "Horse Race",
+      "description": "Horse symbols move their runner along a six-position track and add an extra spin."
+    },
+    {
+      "name": "Finish Multipliers",
+      "description": "Horses crossing the line award 3x, 6x and 12x multipliers plus three free spins each."
+    }
+  ],
+  "review": "Odds On Winner takes you to the racetrack on a 5×3 grid filled with horseshoes, a rosette and a badge, while a trophy wild helps complete combinations. The real action starts when three to five jockey bonus symbols land, awarding ten to fifteen free spins.\n\nDuring the round, green, red and blue horses race along a six-position track below the reels. Every horse symbol moves its runner forward one place and adds an extra spin. The first horse home awards a 3x multiplier, the second 6x and the third 12x, each with three more free spins. Pragmatic Play lists the RTP at 96.51%. The Odds On Winner slot suits players who enjoy a bonus with visible progress, and the free demo is a fun way to watch the race unfold.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10frontrun&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.51% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/odds-on-winner.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/odds-on-winner/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

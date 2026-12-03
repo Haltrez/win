@@ -1,0 +1,53 @@
+{
+  "slug": "3-dancing-monkeys",
+  "name": "3 Dancing Monkeys",
+  "provider": "pragmatic-play",
+  "rtp": 96.0,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-04-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "reel-modifiers",
+    "grid-expansion",
+    "multipliers"
+  ],
+  "themes": [
+    "asian",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Gem Features",
+      "description": "Three coloured gems can each trigger a feature that changes the game."
+    },
+    {
+      "name": "Free Spins",
+      "description": "The bonus awards 10 free spins with at least two modifiers active."
+    },
+    {
+      "name": "Reel Growth",
+      "description": "A modifier can enlarge the reels to 5x5, while others add wilds or multipliers."
+    }
+  ],
+  "review": "3 Dancing Monkeys is an Asian-inspired 5x3 slot from Pragmatic Play, filled with lamps, fans and jars that need matching combinations to pay. The three monkeys are tied to three coloured gems, and each gem can set off its own game-altering feature, all in pursuit of a max win of over 12,000x.\n\nThe bonus round gives 10 free spins with at least two modifiers active. Those modifiers can grow the reels to 5x5, add more wilds, or lift wins through a multiplier mechanic, and landing more gems during the round can trigger more monkey features and award extra spins. RTP is 96.00%. The 3 Dancing Monkeys slot suits players who enjoy combined modifiers rather than a single bonus trick, and the free demo is a handy way to see which combinations turn up.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysmonkey&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/3-dancing-monkeys.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/3-dancing-monkeys/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

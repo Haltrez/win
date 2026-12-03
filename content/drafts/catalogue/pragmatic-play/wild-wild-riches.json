@@ -1,0 +1,54 @@
+{
+  "slug": "wild-wild-riches",
+  "name": "Wild Wild Riches",
+  "provider": "pragmatic-play",
+  "rtp": 96.77,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "money-collect",
+    "jackpot",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "irish"
+  ],
+  "features": [
+    {
+      "name": "Money Symbols",
+      "description": "Wilds on reels one and two with money symbols on reels 3-5 award values of 1x to 25x."
+    },
+    {
+      "name": "Jackpots and Multipliers",
+      "description": "Reel five holds 50x, 100x or 500x jackpots and 2x, 3x or 5x total-win multipliers."
+    },
+    {
+      "name": "Free Spins",
+      "description": "The bonus gives 10 free spins with extra wilds and money symbols and can be retriggered endlessly."
+    }
+  ],
+  "review": "Wild Wild Riches is the original five-reel take on Pragmatic Play's Irish pot-of-gold theme, built around free spins, multipliers and money symbols. Wilds appear on reels one and two, and when they line up with money symbols on reels 3-5 those values pay out, ranging from 1x to 25x the bet.\n\nReel five also carries jackpot values of 50x, 100x or 500x, along with random 2x, 3x or 5x multipliers on the total win. Landing wilds on the first two reels with the bonus symbol on reel three opens 10 free spins with extra wilds and money symbols, and the round can be retriggered endlessly for 10 more each time. RTP is 96.77%, a touch higher than the Megaways version. The Wild Wild Riches slot suits players who want a tidy collect mechanic on a standard layout, and the free demo is an easy place to start.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs576treasures&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.77% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/wild-wild-riches.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/wild-wild-riches-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

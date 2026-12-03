@@ -1,0 +1,51 @@
+{
+  "slug": "ripe-rewards",
+  "name": "Ripe Rewards",
+  "provider": "pragmatic-play",
+  "rtp": 96.02,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-03-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "multipliers",
+    "free-spins",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "fruit"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Wilds",
+      "description": "Wilds carry random x2, x3 or x5 multipliers that combine when several join one win."
+    },
+    {
+      "name": "Sticky Free Spins",
+      "description": "Every wild that lands during the seven free spins stays until the round ends."
+    },
+    {
+      "name": "Scatter Boosts",
+      "description": "Scatters in the bonus add spins and raise the multipliers on all wilds on screen."
+    }
+  ],
+  "review": "Ripe Rewards puts watermelon, grapes and other fruit on a 5×5 grid, where three or more matching symbols landing next to each other form a win. Wilds can appear on any spin, substituting for everything but the scatter, and each one carries a random x2, x3 or x5 multiplier; several wilds in one win combine their values.\n\nThree or more scatters trigger seven free spins, and every wild that lands stays put until the round ends. Two scatters in the bonus add three spins plus a x2 boost to all wilds, three scatters add x3 and five add x5. Pragmatic Play lists the RTP at 96.02%. The Ripe Rewards slot suits players who like sticky wilds with multipliers, and the free demo shows how quickly the board fills up.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs40stckwldlvl&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/ripe-rewards.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/ripe-rewards/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

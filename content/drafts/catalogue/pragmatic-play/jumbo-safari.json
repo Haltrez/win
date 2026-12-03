@@ -1,0 +1,51 @@
+{
+  "slug": "jumbo-safari",
+  "name": "Jumbo Safari",
+  "provider": "pragmatic-play",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-04-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Animal Prizes",
+      "description": "Each animal has a prize above the reels, from the Frog's 20x to the Gorilla's 1,000x."
+    },
+    {
+      "name": "Chest Pick",
+      "description": "Free spins begin with a choice of eight chests revealing an animal that becomes stacked."
+    },
+    {
+      "name": "Growing Values",
+      "description": "Spins without a prize increase the prize values by between 0.2x and 4x the bet."
+    }
+  ],
+  "review": "Jumbo Safari is a five-reel jungle game where three to five matching symbols pay up to 500x in the base game and wilds can appear on every reel. Above the reels sits a row of animal prizes, ranging from the Frog's 20x to the Gorilla's 1,000x.\n\nThree, four or five scatters award 15, 30 or 50 free spins. Before they start, you choose one of eight chests to reveal an animal that becomes stacked for the round. Five matching animals collect that animal's prize, and spins without a prize raise the values by 0.2x to 4x the bet. If nothing is won by the end, a bonus spin reveals an animal and awards its prize. Pragmatic Play built the Jumbo Safari slot for players who like prize ladders, and the free demo shows how they grow.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20jjjack&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish the RTP outside the game – check the info screen",
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/jumbo-safari.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/jumbo-safari/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

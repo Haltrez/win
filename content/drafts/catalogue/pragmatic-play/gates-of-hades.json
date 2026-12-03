@@ -1,0 +1,54 @@
+{
+  "slug": "gates-of-hades",
+  "name": "Gates of Hades",
+  "provider": "pragmatic-play",
+  "rtp": 96.52,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-05-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "pay-anywhere",
+    "tumble",
+    "multipliers",
+    "free-spins",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Pay Anywhere",
+      "description": "Eight or more matching symbols anywhere on the screen form a win."
+    },
+    {
+      "name": "Multiplier Symbols",
+      "description": "Multipliers from 2x to 500x can land on any tumble and are added together on a single spin."
+    },
+    {
+      "name": "Running Total Free Spins",
+      "description": "During the 15 free spins, multipliers on winning spins add to a running total that applies to those wins."
+    }
+  ],
+  "review": "Gates of Hades takes the pay anywhere formula to the underworld. Eight or more matching symbols anywhere on the screen form a win, winning symbols tumble away for new ones, and multiplier symbols worth 2x to 500x can drop on any tumble. When several land on one base game spin, their values are added together and applied to the total.\n\nScatters open the bonus with 15 free spins. Here the multipliers feed a running total: whenever multiplier symbols appear on a winning spin, they are added to that total, which then applies to the win. Pragmatic Play lists the RTP at 96.52%. The Gates of Hades slot suits players who enjoy tumble games with a multiplier that keeps building, and the free demo lets you watch the running total in action.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20gtsofhades&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.52% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/gates-of-hades.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/gates-of-hades/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "pig-farm",
+  "name": "Pig Farm",
+  "provider": "pragmatic-play",
+  "rtp": 96.0,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-06-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "free-spins",
+    "expanding-symbols",
+    "jackpot"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Money Respin",
+      "description": "Six money symbols trigger three respins with sticky money symbols worth up to 100x."
+    },
+    {
+      "name": "Mega Jackpot",
+      "description": "Filling all 15 positions during the Money Respin awards the 1,000x Mega Jackpot."
+    },
+    {
+      "name": "Giant Reel Free Spins",
+      "description": "Three scatters award free spins where reels two to four combine into one giant reel."
+    }
+  ],
+  "review": "Pig Farm is a farmyard slot with two distinct bonus routes. Six money symbols trigger the Money Respin feature, a hold and win round that starts with three respins, where sticky money symbols worth up to 100x can land and each new one resets the count.\n\nWhen the respins run out, every money value is paid, and filling all 15 positions also awards the 1,000x Mega Jackpot. Three scatters lead to free spins instead, where reels two to four merge into one giant reel so oversized symbols can land; another three scatters add three more spins. Pragmatic Play mentions three in-game jackpots in its description. The listed RTP is 96.00%. The Pig Farm slot suits players who like having both a respin and a free spins bonus to aim for, and the free demo shows how the giant reel changes the free spins.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25pfarmfp&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/pig-farm.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/pig-farm/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

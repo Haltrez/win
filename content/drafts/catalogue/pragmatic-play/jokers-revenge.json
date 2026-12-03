@@ -1,0 +1,51 @@
+{
+  "slug": "jokers-revenge",
+  "name": "Joker’s Revenge",
+  "provider": "pragmatic-play",
+  "rtp": 96.51,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-05-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "free-spins"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Five Paylines",
+      "description": "Circus-themed symbols pay across five paylines with prizes up to 500x in the base game."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three bonus symbols trigger five free spins, with one more spin for any three bonus or wild symbols."
+    },
+    {
+      "name": "Progressive BONUS Pay",
+      "description": "Two or more bonus or wild symbols award the BONUS pay, which grows each free spin up to 10,000x."
+    }
+  ],
+  "review": "Joker’s Revenge introduces a new jester to Pragmatic Play's lineup and keeps the layout simple: circus-themed symbols pay across five paylines, with base game prizes up to 500x. The headline figure is a top win of 10,000x, and it is tied directly to the bonus.\n\nThree bonus symbols trigger five free spins. During the round, joker wilds also stand in for bonus symbols, and any three bonus or wild symbols add one more spin. Land at least two bonus or wild symbols on a spin and you collect the BONUS pay, a prize that grows with every free spin up to its 10,000x cap, so each extra spin matters. RTP is 96.51%. The Joker’s Revenge slot suits players who prefer a few lines and one clear target, and the free demo shows how the BONUS pay climbs.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5jkrrevenge&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.51% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/jokers-revenge.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/jokers-revenge/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

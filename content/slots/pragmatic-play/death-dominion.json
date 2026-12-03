@@ -1,0 +1,53 @@
+{
+  "slug": "death-dominion",
+  "name": "Death Dominion",
+  "provider": "pragmatic-play",
+  "rtp": 96.54,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-07-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "tumble",
+    "multipliers",
+    "free-spins",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Doom Symbols",
+      "description": "Doom symbols either transform into random multipliers at the end of tumbles or nullify all multipliers in play."
+    },
+    {
+      "name": "Total Multiplier",
+      "description": "In free spins, winning multipliers add to a total multiplier that applies to the total bonus game win."
+    },
+    {
+      "name": "Enhanced Bonus Games",
+      "description": "Four or more scatters including a Dominion or Immortal scatter trigger one of three enhanced bonus games."
+    }
+  ],
+  "review": "Death Dominion puts the Grim Reaper among the headstones and builds its tumbling gameplay around a double-edged symbol. Multipliers up to 100x can land in the base game and up to 1,000x in the bonus, but Doom symbols decide their fate: at the end of a tumble they either turn into random multipliers or wipe out every multiplier in play.\n\nFour to six scatters award 12-20 free spins, with three or more scatters adding five spins. In the feature, winning multipliers join a total multiplier that applies to the whole bonus win. Any four-plus scatter combination including a special Dominion or Immortal scatter opens one of three enhanced bonus games, adding multipliers, removing the Doom symbol's power to nullify, or both. Pragmatic Play lists 96.54% RTP. The Death Dominion slot suits players who don't mind multipliers vanishing at the wrong moment, and the free demo shows how often Doom helps or hurts.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20ddominion&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.54% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/death-dominion.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/death-dominion/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

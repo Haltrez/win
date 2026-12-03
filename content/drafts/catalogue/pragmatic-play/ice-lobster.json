@@ -1,0 +1,52 @@
+{
+  "slug": "ice-lobster",
+  "name": "Ice Lobster",
+  "provider": "pragmatic-play",
+  "rtp": 96.06,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-03-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "money-collect",
+    "multipliers"
+  ],
+  "themes": [
+    "fishing"
+  ],
+  "features": [
+    {
+      "name": "Golden Fish Wild",
+      "description": "The wild substitutes for all symbols except scatter and money symbols."
+    },
+    {
+      "name": "Anchor Free Spins",
+      "description": "Three to five anchor scatters award eight, twelve or fifteen free spins."
+    },
+    {
+      "name": "Money Multiplier",
+      "description": "Money symbols worth up to 1,000x the total bet are cashed with a multiplier that grows as positions are marked."
+    }
+  ],
+  "review": "Ice Lobster is a high volatility fishing game on a 5×3 grid with 20 paylines, stocked with sea creatures, hooks and rods. A golden fish acts as the wild, substituting for everything except scatter and money symbols.\n\nThree, four or five anchor scatters trigger eight, twelve or fifteen free spins. During the round, scatter positions are locked in place to catch high-paying lobsters, and money symbols worth up to 1,000x the total bet can be cashed with a multiplier that rises as more positions are marked on the reels. Pragmatic Play lists the RTP at 96.06%. The Ice Lobster slot suits players who accept bigger swings for a shot at the money symbols, and the free demo is the safest place to judge that volatility.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20stickypos&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/ice-lobster.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/ice-lobster/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

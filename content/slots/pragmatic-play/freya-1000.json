@@ -1,0 +1,53 @@
+{
+  "slug": "freya-1000",
+  "name": "Freya 1000",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "expanding-symbols",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Bonus Wheel",
+      "description": "Wheel symbols trigger a prize wheel awarding money up to 20x, multipliers up to 1,000x or entry to a bonus game."
+    },
+    {
+      "name": "Shield Money Symbols",
+      "description": "Shields award instant prizes of up to 40x, and the reels can nudge to make way for more when one or two land."
+    },
+    {
+      "name": "Super Free Spins",
+      "description": "During 6-12 super free spins, multipliers add to a persistent total that also boosts money symbols on the same spin."
+    }
+  ],
+  "review": "Freya 1000 fills a 5×3 grid with wolves, longships and horns, and Pragmatic Play gives its shield money symbols instant prizes up to 40x. If only one or two shields show, the reels can nudge up or down to make room for more. Wheel symbols trigger a bonus wheel with one prize per wheel symbol: a money value up to 20x, multipliers up to 1,000x, or direct entry to a bonus game.\n\nThat bonus comes in two forms, six standard free spins or 6-12 super free spins. In both, shields fill the whole reel when they land, and money symbols can randomly add three more spins. Standard spins add multipliers to the current win when a wheel is present, while super spins feed a persistent total multiplier that also boosts money symbols. The Freya 1000 slot has a 96.50% RTP, and the free demo shows how the two modes compare.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10freya&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/freya-1000.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/freya-1000/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

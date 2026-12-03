@@ -1,0 +1,48 @@
+{
+  "slug": "wheel-of-happiness",
+  "name": "Wheel of Happiness",
+  "provider": "pragmatic-play",
+  "rtp": 96.47,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-12-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "Bonus Wheel",
+      "description": "Three scatters spin a wheel for one of four awards: Wild Wins, Wild Wins+, Free Spins or Free Spins+."
+    },
+    {
+      "name": "Wild Wins",
+      "description": "The grid is cleared and 2–7 wilds are placed at random positions to form a win every time."
+    },
+    {
+      "name": "Multiplier Stacking",
+      "description": "An existing multiplier is multiplied by Wilds+ or added to by Free Spins+ during free spins."
+    }
+  ],
+  "review": "Wheel of Happiness puts the whole game on one wheel. In this Pragmatic Play release, three scatters spin it for one of four random awards rather than going straight into free spins.\n\nWild Wins clears the grid and places 2–7 wilds at random, so a win comes every time. Wild Wins+ does the same and adds a 2x, 3x, 4x, 5x or 10x multiplier. Free Spins gives 2–25 spins, and Free Spins+ adds a 2x–10x multiplier. During free spins, three or more scatters spin the wheel again. If a win multiplier is already running, Wilds+ multiplies it and Free Spins+ adds to it. RTP is 96.47%. The Wheel of Happiness slot suits players who like a bonus with a different result each time, and the free demo shows the range of outcomes.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayswildeq&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/wheel-of-happiness.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/wheel-of-happiness/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

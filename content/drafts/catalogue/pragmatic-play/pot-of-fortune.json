@@ -1,0 +1,52 @@
+{
+  "slug": "pot-of-fortune",
+  "name": "Pot of Fortune",
+  "provider": "pragmatic-play",
+  "rtp": 96.0,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-03-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "sticky-wilds",
+    "bonus-buy"
+  ],
+  "themes": [
+    "irish"
+  ],
+  "features": [
+    {
+      "name": "Wild Pots",
+      "description": "Wild Pots substitute for all symbols, and three to five pay an instant cash prize."
+    },
+    {
+      "name": "Sticky Trigger Wilds",
+      "description": "Symbols that trigger the eight free spins become wilds that stay until the round ends."
+    },
+    {
+      "name": "Bonus Buy",
+      "description": "The free spins round can be bought for 80x the total bet."
+    }
+  ],
+  "review": "Pot of Fortune brings Irish luck to a 5×4 grid with card ranks, a leprechaun's hat and an overflowing tankard. Scatter Pot and Wild Pot symbols can land on any spin, with Wild Pots substituting for all symbols and three to five of them paying an instant cash prize.\n\nSix or more Wild Pot or Scatter Pot symbols in any mix trigger eight free spins. Every symbol that triggered the round turns into a wild and stays on the reels until the end, so the bonus starts with sticky wilds already in place. If you would rather skip the wait, the bonus buy option costs 80x the total bet. Pragmatic Play lists the RTP at 96.00%. The Pot of Fortune slot suits players who like sticky wild bonuses, and the free demo lets you try the buy feature freely.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20stckwldsc&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/pot-of-fortune.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/pot-of-fortune/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

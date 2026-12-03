@@ -1,0 +1,56 @@
+{
+  "slug": "golden-retriever",
+  "name": "Golden Retriever",
+  "provider": "pragmatic-play",
+  "rtp": 96.52,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-07-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "money-collect",
+    "hold-and-win",
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "dogs",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Two Bonus Paths",
+      "description": "3-5 scatters award either 10-20 free spins or a Hold & Spin round with a 1x-10x starting multiplier."
+    },
+    {
+      "name": "Wild Collectors",
+      "description": "During free spins, wilds collect all dog bowl money symbols, and every fourth wild retriggers with a higher multiplier up to 10x."
+    },
+    {
+      "name": "Hold & Spin Retriggers",
+      "description": "Filling the grid with coins pays the total boosted by the multiplier and restarts the feature with a multiplier up to 25x."
+    }
+  ],
+  "review": "Golden Retriever gives the money collect formula a canine twist, with dog bowls standing in for money symbols. In this Pragmatic Play release, three to five scatters trigger one of two bonuses: 10-20 free spins, or a Hold & Spin round with a 1x, 5x or 10x starting multiplier.\n\nIn the free spins, wilds collect every dog bowl money symbol on screen, each worth up to 100x, and if a wild lands alone, random symbols can turn into money symbols. Every fourth wild retriggers 10 spins with the multiplier stepping to 2x, 3x and then 10x, plus a modifier each time. The hold and win option starts with three respins, where coins up to 10x reset the counter. Fill the grid and the total is multiplied by the starting value, then the round restarts with a higher multiplier up to 25x. RTP is 96.52%. The Golden Retriever slot's free demo lets you compare both bonus paths.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10goldenret&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.52% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/golden-retriever.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/golden-retriever/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

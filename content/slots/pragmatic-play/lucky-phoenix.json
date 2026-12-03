@@ -1,0 +1,52 @@
+{
+  "slug": "lucky-phoenix",
+  "name": "Lucky Phoenix",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-06-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Wild Collection",
+      "description": "Each wild that lands is collected and can randomly trigger the bonus game with 10 free spins."
+    },
+    {
+      "name": "Rising Multiplier",
+      "description": "During free spins the win multiplier increases by +1x after each spin."
+    },
+    {
+      "name": "Wild Retrigger",
+      "description": "Additional wilds in the feature can randomly award another 10 free spins."
+    }
+  ],
+  "review": "Lucky Phoenix leans almost entirely on its wilds. Every wild that lands is collected, and that collection can randomly kick off the bonus game with 10 free spins. Pragmatic Play lists the RTP at 96.50% and puts the top prize at 2,000x.\n\nInside the feature, a win multiplier climbs by +1x after every spin, so the later spins carry more weight than the early ones. Extra wilds during the round can randomly add another 10 spins, which keeps the multiplier climbing. Because the trigger is random rather than scatter-based, the Lucky Phoenix slot suits players who want a simple base game with one feature that builds. The free demo is a handy way to get a feel for how often the wild collection pays off.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5luckyphnly&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/lucky-phoenix.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/lucky-phoenix/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

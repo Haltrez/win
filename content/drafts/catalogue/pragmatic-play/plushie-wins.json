@@ -1,0 +1,50 @@
+{
+  "slug": "plushie-wins",
+  "name": "Plushie Wins",
+  "provider": "pragmatic-play",
+  "rtp": 96.84,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-06-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Single Payline",
+      "description": "Wins come from three symbols landing on the central row of the 3×3 grid."
+    },
+    {
+      "name": "Animal Paytable",
+      "description": "Three puppies pay 25x, three turtles pay 50x and three chicks pay 100x."
+    },
+    {
+      "name": "Mixed Combo Prize",
+      "description": "Any combination of the three animals on the winning line awards 5x."
+    }
+  ],
+  "review": "Plushie Wins borrows its look from an arcade claw machine, with plush animals dropping onto a 3×3 grid. Only the middle row counts, so this Pragmatic Play release is about as stripped back as a modern slot gets: three puppies pay 25x, three turtles pay 50x and three chicks pay the top 100x.\n\nAny mixed line of those three animals still returns 5x, which softens the near misses. The appeal is the simplicity rather than any bonus round, and the RTP is listed at 96.84%. The Plushie Wins slot suits players who like fast, readable spins on a single payline, and the free demo explains the whole paytable within a few rounds.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs1dragon888&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.84% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/plushie-wins.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/plushie-wins/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "lucky-mouse",
+  "name": "Lucky Mouse",
+  "provider": "pragmatic-play",
+  "rtp": 96.57,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-03-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "multipliers"
+  ],
+  "themes": [
+    "asian",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Wilds",
+      "description": "Wilds carry random multipliers of 2x, 3x, 4x or 5x."
+    },
+    {
+      "name": "Added Multipliers",
+      "description": "When several wilds are on one winning line, their multipliers are added together."
+    },
+    {
+      "name": "Mouse Feature",
+      "description": "The mouse above the grid can award up to 10 wilds on any spin."
+    }
+  ],
+  "review": "Lucky Mouse is a small Asian-themed game on a 3-4-3 layout with 10 paylines. Its wilds carry multipliers of 2x, 3x, 4x or 5x, and when more than one wild sits on a winning line their values are added together.\n\nThe mouse perched above the reels is the main feature: on any spin it can drop up to 10 wilds onto the grid, each with its own multiplier. There is no separate free spins round in the official description, so everything happens in the base game. Pragmatic Play lists the RTP at 96.57%. The Lucky Mouse slot suits players who like quick spins with random wild boosts, and the free demo shows how the stacked multipliers add up.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10forwildly&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.57% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/lucky-mouse.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/lucky-mouse/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

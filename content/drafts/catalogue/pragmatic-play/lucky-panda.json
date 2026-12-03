@@ -1,0 +1,52 @@
+{
+  "slug": "lucky-panda",
+  "name": "Lucky Panda",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-12-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "asian",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Every-Spin Multiplier",
+      "description": "A special multiplier symbol boosts winning combinations by 2x to 10x on every spin."
+    },
+    {
+      "name": "Panda Trigger",
+      "description": "The panda wild can randomly trigger the bonus game with eight free spins."
+    },
+    {
+      "name": "Combined Multipliers",
+      "description": "In the bonus, up to three multipliers can land per spin and are added together."
+    }
+  ],
+  "review": "Lucky Panda is a calm, cherry-blossom game from Pragmatic Play built around one idea: on every spin, a special multiplier symbol spins alongside the reels and boosts any win by 2x to 10x.\n\nThe panda wild can randomly trigger the bonus game whenever it lands, awarding eight free spins. In the bonus up to three multipliers can land on each spin, and their values are added together and applied to that spin's total win. The RTP is 96.50%. The Lucky Panda slot suits players who want an easygoing game where multipliers are always involved and the rules take seconds to learn, and the free demo shows how often the panda kicks off its bonus.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5lckpnd&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/lucky-panda.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/lucky-panda/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

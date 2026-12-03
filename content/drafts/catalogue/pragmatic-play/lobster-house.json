@@ -1,0 +1,50 @@
+{
+  "slug": "lobster-house",
+  "name": "Lobster House",
+  "provider": "pragmatic-play",
+  "rtp": 96.51,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-08-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "multipliers",
+    "free-spins",
+    "sticky-wilds"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "Wild Multipliers",
+      "description": "Wilds carry x2 or x3 multipliers that add together in a winning combination."
+    },
+    {
+      "name": "Clam Reveal",
+      "description": "Nine clams reveal 1–3 spins each for 9 to 27 free spins."
+    },
+    {
+      "name": "Sticky Wilds",
+      "description": "During free spins wild multipliers stay on the reels until the round ends."
+    }
+  ],
+  "review": "Lobster House sets a sunny beach scene where wilds on the same reel come with a x2 or x3 multiplier on every spin. When more than one wild is part of a winning combination, their multipliers are added together.\n\nTo reach the bonus, land a bonus symbol on reels 1, 3 and 5. Before free spins start, nine clams open to reveal 1–3 spins each, so the round can begin with anywhere from 9 to 27 free spins. During the feature, wild multipliers turn sticky and stay put until the end, which is where the larger combined multipliers come from. Pragmatic Play lists the RTP at 96.51%. The Lobster House slot suits players who prefer a straightforward wild-multiplier design over complex modifiers, and the free demo makes it easy to see how the clam reveal shapes the length of each bonus.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20lbstrhouse&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.51% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/lobster-house.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/lobster-house/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "lucky-dog",
+  "name": "Lucky Dog",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-04-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "respins",
+    "multipliers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "dogs"
+  ],
+  "features": [
+    {
+      "name": "Doggy Bag Pick",
+      "description": "The random respin feature starts with a choice of four doggy bags that reveal the number of respins."
+    },
+    {
+      "name": "Climbing Multiplier",
+      "description": "A win multiplier increases by +1x after each respin during the feature."
+    },
+    {
+      "name": "Second Chance",
+      "description": "When respins end, another pick from four options can award more respins."
+    }
+  ],
+  "review": "Lucky Dog is built around a single respin feature that can trigger at random. When it does, you pick one of four doggy bags to reveal how many respins you get, and a win multiplier rises by +1x with each respin for as long as the feature runs.\n\nWhen the respins run out, you choose again from four options, either earning more respins to keep the multiplier climbing or heading back to the base game. Pragmatic Play caps wins at 1,000x and lists the RTP at 96.50%. The Lucky Dog slot suits players who like a pick-style bonus with a multiplier that grows, and the free demo shows how the doggy bag picks shape each round.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5luckydogly&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/lucky-dog.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/lucky-dog/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "jelly-express",
+  "name": "Jelly Express",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "pay-anywhere",
+    "tumble",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "candy"
+  ],
+  "features": [
+    {
+      "name": "Train Wild Multipliers",
+      "description": "Train wilds can land anywhere on the reels with multipliers of up to 100x."
+    },
+    {
+      "name": "Bonus Choice",
+      "description": "Three scatters let players choose from six free spins options or a mystery pick, with up to 25 spins."
+    },
+    {
+      "name": "Super Free Spins",
+      "description": "A scatter during free spins can trigger five Super Free Spins where wild multipliers build a running total."
+    }
+  ],
+  "review": "Jelly Express runs a candy train through a 6×5 grid where eight or more matching treats anywhere on screen pay. Pragmatic Play adds tumbling reels, so winning symbols clear and new ones drop for more chances in the same spin.\n\nTrain wilds can land anywhere carrying multipliers of up to 100x. Three coin scatters lead to a choice of six bonus options, each mixing a different number of free spins (up to 25) with wild multiplier ranges up to 100x, plus a mystery pick. A scatter during the bonus can upgrade you to Super Free Spins with five extra spins, where wilds in wins feed a running total multiplier for later wild wins. The RTP is 96.50%. The Jelly Express slot suits players who like choosing their own bonus risk, and the free demo is handy for comparing the options.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20payanyvol&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/jelly-express.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/jelly-express/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

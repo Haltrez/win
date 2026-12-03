@@ -1,0 +1,53 @@
+{
+  "slug": "lokis-riches",
+  "name": "Loki’s Riches",
+  "provider": "pragmatic-play",
+  "rtp": 96.04,
+  "volatility": null,
+  "maxWin": 10000,
+  "releaseDate": "2024-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "cluster-pays",
+    "tumble",
+    "expanding-symbols",
+    "free-spins"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Special Expanding Symbol",
+      "description": "A randomly chosen icon skips the tumble and expands into a 2x2 grouping."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Four or more scatters award 10 free spins, with extra scatters granting more."
+    },
+    {
+      "name": "Tumble",
+      "description": "Winning clusters are removed and new icons fall in to form further clusters."
+    }
+  ],
+  "review": "Loki’s Riches hands the reels to the Norse god of mischief, spreading hammers, rings and shields across a 7x7 cluster grid. Pragmatic Play asks for at least five adjacent matching symbols to make a win, after which the cluster clears and a tumble drops fresh icons into the gaps.\n\nThe key mechanic is a special expanding symbol. At random in the base game one icon is chosen, and instead of exploding with the tumble it grows into a 2x2 block. Land four or more scatters for 10 free spins, with extra scatters adding more, and during the bonus that expanding symbol is active on every spin. The max win is 10,000x and RTP is 96.04%. The Loki’s Riches slot is a good pick for cluster fans who want a mythology setting, and the free demo is an easy way to see the 2x2 growth in action.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20loksriches&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "High 10,000x win ceiling",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/lokis-riches.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/lokis-riches/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

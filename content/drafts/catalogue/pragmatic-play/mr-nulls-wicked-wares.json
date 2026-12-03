@@ -1,0 +1,51 @@
+{
+  "slug": "mr-nulls-wicked-wares",
+  "name": "Mr Null’s Wicked Wares",
+  "provider": "pragmatic-play",
+  "rtp": 96.49,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-04-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "multipliers",
+    "free-spins",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Mystery Symbols",
+      "description": "Mystery symbols on reels 2-4 transform into a random paying symbol with a 2x-10x multiplier."
+    },
+    {
+      "name": "Multiplying Multipliers",
+      "description": "When two or more mystery symbols form part of a win, their multipliers are multiplied together."
+    },
+    {
+      "name": "Climbing Reel Values",
+      "description": "In free spins, numbers above reels 2-4 start at 2 and rise by +1 each time a mystery symbol lands below."
+    }
+  ],
+  "review": "Mr Null’s Wicked Wares invites you into a sorcerer's lair laid out on a 3-4-4-4-3 grid. The key mechanic is the mystery symbol: landing on reels two, three or four, it turns into a random paying symbol and carries a 2x-10x multiplier for any win it is part of. If two or more mystery symbols contribute to the same win, their multipliers are multiplied together rather than added.\n\nThree scatters trigger seven free spins, and each further scatter adds one. In the bonus, numbers over the centre three reels set the multiplier for any mystery symbol landing below; each starts at 2 and rises by +1 every time a mystery symbol hits that reel. Pragmatic Play lists RTP at 96.49%. The Mr Null’s Wicked Wares slot is a good fit for players who like multiplier maths with a dark fantasy look, and the free demo shows how quickly the reel numbers climb.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysmrcursc&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/mr-nulls-wicked-wares.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/mr-nulls-wicked-wares/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

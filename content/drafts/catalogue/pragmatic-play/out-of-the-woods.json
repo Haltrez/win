@@ -1,0 +1,52 @@
+{
+  "slug": "out-of-the-woods",
+  "name": "Out of the Woods",
+  "provider": "pragmatic-play",
+  "rtp": 96.52,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-06-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "respins",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Wild Multiplier Stacks",
+      "description": "Stacked wilds cover reels with multipliers from 1x at the bottom to 4x at the top."
+    },
+    {
+      "name": "Sliding Respins",
+      "description": "Wins with a stack award a respin that moves symbols down and reveals new wilds worth +1x more."
+    },
+    {
+      "name": "Gold-Rimmed Wilds",
+      "description": "A gold-rimmed wild reaching the bottom spot moves the stack down up to 10 positions on the next respin."
+    }
+  ],
+  "review": "Out of the Woods sends you running through a dark, scary forest, and Pragmatic Play hangs the whole game on stacks of wild multipliers. When a stack lands it covers the reel, with values from 1x at the bottom up to 4x at the top.\n\nAny win involving a stack awards a respin that slides the symbols down one or more spots, revealing new wild multipliers above, each +1x higher. If a gold-rimmed wild multiplier reaches the bottom spot and another respin follows, the stack can drop up to 10 positions and the values climb further. Three to five scatters trigger 10-20 free spins, with 20 more available, and here the stacks carry the highest multiplier reached so far at the top, never resetting between spins. RTP is 96.52%. The Out of the Woods slot suits players who like one mechanic explored in depth, and its free demo shows how far a stack can travel.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25bstackwild&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.52% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/out-of-the-woods.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/out-of-the-woods/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "pompeii-megareels-megaways",
+  "name": "Pompeii Megareels Megaways",
+  "provider": "pragmatic-play",
+  "rtp": 96.0,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "megaways",
+    "tumble",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Tumble Feature",
+      "description": "Winning symbols are removed and new ones fall from above, allowing chain reaction wins."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Four or more Scatters on one spin award 15 free games to start."
+    },
+    {
+      "name": "Symbol-Count Multipliers",
+      "description": "Each bonus win is multiplied by the number of winning symbols on screen, including during tumbles."
+    }
+  ],
+  "review": "Pompeii Megareels Megaways puts Vesuvius on the horizon and lines up armour, shields and gold medallions on six ever-changing reels. This Pragmatic Play release runs on the Megaways engine, so wins pay for three or more matching symbols on adjacent reels from left to right, and wilds on reels two to six stand in for everything except Scatters. Every win sets off a tumble that clears the winning symbols and drops new ones in for chain reactions.\n\nFour or more Scatters open the free spins round with 15 games to start. Each win in the bonus is multiplied by the number of winning symbols on screen, and those multipliers keep applying through a tumble sequence. RTP is listed at 96.00%. The Pompeii Megareels Megaways slot suits players who like cascading reels with a bonus that scales with symbol counts, and the free demo lets you see how those chains build.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysmegareel&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/pompeii-megareels-megaways.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/pompeii-megareels-megaways/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

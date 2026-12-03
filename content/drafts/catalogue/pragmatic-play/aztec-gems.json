@@ -1,0 +1,52 @@
+{
+  "slug": "aztec-gems",
+  "name": "Aztec Gems",
+  "provider": "pragmatic-play",
+  "rtp": 96.52,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "multipliers"
+  ],
+  "themes": [
+    "history",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Three-Symbol Wins",
+      "description": "Matching three symbols on reels 1-3 wins up to 5x the bet."
+    },
+    {
+      "name": "Stacking Paylines",
+      "description": "Wins across multiple paylines stack together."
+    },
+    {
+      "name": "Multiplier Reel",
+      "description": "Reel four holds 1x, 2x, 3x, 5x, 10x or 15x multiplier symbols."
+    }
+  ],
+  "review": "Aztec Gems is a compact 3x3 Pragmatic Play slot set in the Aztec empire, with one twist added to the classic format. Matching three symbols across reels 1-3 wins up to 5x the bet, and if wins land on more than one payline they stack together.\n\nThe twist is reel four, which holds only multiplier symbols worth 1x, 2x, 3x, 5x, 10x or 15x to take the win higher. No free spins or respins are described for this game, so every result is settled on a single spin. RTP is 96.52%. Next to Aztec Gems Deluxe and its Money Respin bonus, this original is much simpler. The Aztec Gems slot suits players who want quick rounds with a multiplier reel, and the free demo makes it easy to see how the fourth reel affects each win.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5aztecgems&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.52% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/aztec-gems.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/aztec-gems-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

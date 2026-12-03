@@ -1,0 +1,53 @@
+{
+  "slug": "fruity-treats",
+  "name": "Fruity Treats",
+  "provider": "pragmatic-play",
+  "rtp": 96.05,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-04-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "cluster-pays",
+    "tumble",
+    "multipliers",
+    "free-spins",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "fruit"
+  ],
+  "features": [
+    {
+      "name": "Marked Multiplier Spots",
+      "description": "Four spots carry 5x, 10x, 15x or 20x multipliers that activate when a win forms on them."
+    },
+    {
+      "name": "Tumble Growth",
+      "description": "Active spot multipliers increase by 1x with each tumble and add together across spots."
+    },
+    {
+      "name": "Persistent Free Spins",
+      "description": "In the ten free spins, multipliers keep their value for the entire round."
+    }
+  ],
+  "review": "Fruity Treats lays Vegas-style fruit across a 7×7 board, where clusters of five or more pay and then tumble away. At the start of every spin, Pragmatic Play marks four coloured spots on the grid with multipliers of 5x, 10x, 15x and 20x.\n\nA win formed on a marked spot activates its multiplier, which then applies to later wins there and rises by 1x with each tumble. Wins across several spots add their values together, and everything resets once the tumbles stop. Three or more scatters award ten free spins in which the multipliers keep their value for the whole round, and three more scatters add five spins. RTP is 96.05%. The Fruity Treats slot suits cluster fans, and the free demo shows how the spots build.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20fortbon&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/fruity-treats.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/fruity-treats/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

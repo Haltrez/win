@@ -1,0 +1,53 @@
+{
+  "slug": "mahjong-wins-triple-pot",
+  "name": "Mahjong Wins Triple Pot",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-06-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "tumble",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Trail",
+      "description": "Consecutive tumbles in the base game raise a win multiplier up to 5x."
+    },
+    {
+      "name": "Golden Tiles",
+      "description": "Gold-marked tiles on reels 2-4 that form part of a win leave a wild in place for the next tumble."
+    },
+    {
+      "name": "Triple Pots",
+      "description": "Coin scatters fill three pots that can trigger eight free spins and award an instant win up to 100,000x."
+    }
+  ],
+  "review": "Mahjong Wins Triple Pot borrows its tiles from the classic game and lays them on a 4-5-5-5-4 grid, where three to five matching tiles pay. Wins tumble, and a multiplier trail climbs with consecutive tumbles up to 5x. Random paying symbols on reels two to four can also be marked in gold, and a golden tile that wins leaves a wild behind for the next tumble.\n\nBlue, red and purple coin scatters are collected by pots over the middle three reels, and these can randomly trigger eight free spins along with an instant win of up to 100,000x. In the bonus, reels under any triggering pot are fully marked in gold, the multiplier starts at 2x and rises through 4x and 6x to 10x, and any coin retriggers the round. Pragmatic Play quotes 96.50% RTP. The Mahjong Wins Triple Pot slot suits tumble fans, and the free demo shows the pot triggers in action.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysmajhng3p&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/mahjong-wins-triple-pot.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/mahjong-wins-triple-pot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

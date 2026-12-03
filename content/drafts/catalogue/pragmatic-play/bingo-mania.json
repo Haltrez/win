@@ -1,0 +1,53 @@
+{
+  "slug": "bingo-mania",
+  "name": "Bingo Mania",
+  "provider": "pragmatic-play",
+  "rtp": 96.51,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-10-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "multipliers",
+    "free-spins",
+    "grid-expansion"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "Bingo Bonus",
+      "description": "Six or more fiery bingo symbols turn into coins up to 1,000x and trigger three respins on a 5×5 grid."
+    },
+    {
+      "name": "Line Merging",
+      "description": "Sticky coins combine into one symbol when they complete a vertical, horizontal or diagonal line."
+    },
+    {
+      "name": "Mystery Free Spins",
+      "description": "Three scatters award six free spins where mystery symbols become wilds or bingo symbols."
+    }
+  ],
+  "review": "Bingo Mania mixes slot reels with a bingo card twist. When six or more fiery bingo symbols land, they turn into coins worth up to 1,000x and start the Bingo Bonus, a hold and win round with three respins on an expanded 5×5 grid.\n\nCoins stay sticky until they complete a vertical, horizontal or diagonal line, at which point their values merge into one symbol on that line. Super coins can add prizes up to 250x or 2–3x multipliers, and any coin hit resets the respins. Complete 10 lines and the top prize of 5,000x is awarded. Separately, three scatters in the base game give six free spins where mystery symbols can become wilds or bingo symbols. Pragmatic Play lists the RTP at 96.51%. The Bingo Mania slot suits players who like a puzzle-style bonus, and the free demo shows how lines form.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs30bingomania&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.51% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/bingo-mania.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/bingo-mania/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

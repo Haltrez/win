@@ -1,0 +1,55 @@
+{
+  "slug": "aztec-gems-deluxe",
+  "name": "Aztec Gems Deluxe",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-07-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "multipliers",
+    "jackpot"
+  ],
+  "themes": [
+    "history",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Money Respin",
+      "description": "Four money symbols trigger three respins where only money symbols remain."
+    },
+    {
+      "name": "Full Grid Feature",
+      "description": "Filling every position triggers either a 2x-10x multiplier or a wheel of fortune."
+    },
+    {
+      "name": "Wheel of Fortune",
+      "description": "The wheel adds an 18x-388x multiplier or awards a Mini, Minor, Major or Grand jackpot."
+    }
+  ],
+  "review": "Aztec Gems Deluxe keeps a 3x3 layout but builds toward a 22,519x maximum payout through a Money Respin bonus. Matching three symbols across reels 1-3 pays in the base game, set in the green jungle of the Aztec empire.\n\nFour money symbols trigger the hold and win style feature with three respins, where only money symbols remain and each new one resets the counter to three. When respins end, all values are paid. Fill every position and a random extra feature kicks in: either a 2x to 10x multiplier on the total, or a wheel of fortune that adds an 18x to 388x multiplier or one of the Mini, Minor, Major or Grand jackpots. RTP is 96.50%. Pragmatic Play built the Aztec Gems Deluxe slot for players who like a small grid with a big finale, and the free demo shows how the round unfolds.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs9aztecgemsdx&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/aztec-gems-deluxe.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/aztec-gems-deluxe-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

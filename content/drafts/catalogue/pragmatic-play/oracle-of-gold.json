@@ -1,0 +1,52 @@
+{
+  "slug": "oracle-of-gold",
+  "name": "Oracle of Gold",
+  "provider": "pragmatic-play",
+  "rtp": 96.55,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-10-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "cluster-pays",
+    "tumble",
+    "multipliers",
+    "free-spins",
+    "progressive-multiplier"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "Wild Multipliers",
+      "description": "Wilds can carry 2x or 3x and multiply together when several form part of one win."
+    },
+    {
+      "name": "Golden Symbols",
+      "description": "Golden paying symbols leave a wild behind for the next tumble."
+    },
+    {
+      "name": "Rising Free Spins Multiplier",
+      "description": "In free spins a win multiplier grows by +1x per tumble and lasts the whole round."
+    }
+  ],
+  "review": "Oracle of Gold is a cluster pays slot where groups of 5 to 15+ matching symbols award up to 150x. Wild symbols can carry 2x or 3x, and when more than one multiplier sits in the same winning cluster, their values multiply together rather than add.\n\nAny paying symbol can randomly arrive in a golden version, which leaves a wild behind for the next tumble, so one win can set up the next. Four, five or six scatters trigger 10, 15 or 20 free spins, where a win multiplier rises by +1x after every tumble and stays for the entire round. That persistent multiplier is the core of the bonus. Pragmatic Play lists the RTP at 96.55%. The Oracle of Gold slot fits players who like cascading clusters and multiplier chains, and the free demo is an easy way to watch the golden symbols at work.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20oragold&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.55% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/oracle-of-gold.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/oracle-of-gold/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

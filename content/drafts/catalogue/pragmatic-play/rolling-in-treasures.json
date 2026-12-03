@@ -1,0 +1,54 @@
+{
+  "slug": "rolling-in-treasures",
+  "name": "Rolling in Treasures",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "pay-anywhere",
+    "tumble",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Tumble Multipliers",
+      "description": "On any tumble, new symbols can carry a 2x multiplier that rises by +1 with each further tumble."
+    },
+    {
+      "name": "Miner Bonus",
+      "description": "Four to six bonus symbols trigger 10, 15 or 20 free spins, with five more spins on a retrigger."
+    },
+    {
+      "name": "Non-Resetting Multiplier",
+      "description": "During free spins the multiplier keeps climbing by +1 across all spins and tumbles."
+    }
+  ],
+  "review": "Rolling in Treasures is a gold-mining game from Pragmatic Play where eight or more matching symbols anywhere on screen pay. Wins tumble away, and on any tumble a multiplier feature can kick in: new symbols carry 2x, rising by +1 on each tumble after, and all multipliers in a win are added together.\n\nFour, five or six miner bonus symbols give 10, 15 or 20 free spins, with five more available on a retrigger. After the first tumble, new symbols carry 2x, but here the progressive multiplier never resets – it keeps climbing by +1 across every spin and tumble until the round ends. The RTP is 96.50%. The Rolling in Treasures slot suits players who enjoy a multiplier that builds through a whole bonus rather than resetting, and the free demo is a simple way to watch that climb.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20rnriches&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/rolling-in-treasures.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/rolling-in-treasures/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

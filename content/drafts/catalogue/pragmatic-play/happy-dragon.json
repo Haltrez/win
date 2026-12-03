@@ -1,0 +1,52 @@
+{
+  "slug": "happy-dragon",
+  "name": "Happy Dragon",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-03-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "expanding-wilds",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Expanding Dragon Wilds",
+      "description": "Dragon wilds land only on reel two and expand to fill the whole reel."
+    },
+    {
+      "name": "Twin Multiplier Reels",
+      "description": "Two multiplier reels below the grid offer up to 5x and 10x, combining when both show a value."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Any wild can randomly trigger five free spins, where reel two is fully wild and a 100x multiplier can hit."
+    }
+  ],
+  "review": "Happy Dragon is a festive East Asian game on a compact 3x4x3 layout, where matching three celebratory symbols pays. Dragon wilds land only on reel two and expand to fill it, and beneath the grid sit two multiplier reels: one offers up to 5x and the other up to 10x in base play. When both show a multiplier on a win, the values combine before boosting it.\n\nAny wild can randomly trigger five free spins. During the round, an expanding wild covers reel two every time, and the second multiplier reel adds a possible 100x value. That pairing of a fixed wild reel and bigger multipliers is the whole bonus. Pragmatic Play quotes 96.50% RTP. The Happy Dragon slot suits players who like a short, simple feature, and the free demo is an easy way to see the multiplier reels at work.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10dmreels&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/happy-dragon.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/happy-dragon/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

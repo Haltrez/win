@@ -1,0 +1,55 @@
+{
+  "slug": "spellmaster",
+  "name": "Spellmaster",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-08-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "multipliers",
+    "jackpot",
+    "grid-expansion"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Jackpot Modifier",
+      "description": "The gold orb expands the grid to 5×6 and awards up to 1,875x for three matching jackpot values."
+    },
+    {
+      "name": "Multiply Modifier",
+      "description": "Red orbs add multipliers to 10 random money symbols, up to 10x for the tenth."
+    },
+    {
+      "name": "Charge Modifier",
+      "description": "Each blue orb multiplies a random money symbol by up to 25x on every respin."
+    }
+  ],
+  "review": "Spellmaster builds its bonus out of three coloured orbs, each tied to a modifier. Gold, red and blue bonus orbs can trigger a hold and win style round that begins with three respins, reset whenever a money symbol or orb lands.\n\nThe gold orb adds the Jackpot modifier, expanding the grid to 5×6 and awarding up to 1,875x for three matching jackpot values. Red orbs bring Multiply, adding multipliers to 10 random money symbols: 2x for the first nine and up to 10x for the tenth, with one symbol boosted up to four times. Blue orbs power Charge, where a random money symbol is multiplied by up to 25x on each respin. Modifiers missing at the start can still activate mid-round. Filling the grid awards 40,000x. Pragmatic Play lists the RTP at 96.50%. The Spellmaster slot suits modifier fans, and the free demo shows each orb in action.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10spellmastr&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/spellmaster.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/spellmaster/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

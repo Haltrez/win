@@ -1,0 +1,53 @@
+{
+  "slug": "argonauts",
+  "name": "Argonauts",
+  "provider": "pragmatic-play",
+  "rtp": 96.47,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-07-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "money-collect",
+    "hold-and-win",
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Adjacent Collect",
+      "description": "Wilds collect money symbols worth up to 50x that land next to them."
+    },
+    {
+      "name": "Wild Multipliers",
+      "description": "Wilds can carry multipliers up to 2,000x, gaining +1x per money symbol collected."
+    },
+    {
+      "name": "Respin Feature",
+      "description": "Six or more money symbols trigger sticky respins, with all values doubled on a full grid."
+    }
+  ],
+  "review": "Argonauts draws on Ancient Greek adventure, with money symbols worth up to 50x that pay when they land next to a wild. Those wilds can carry multipliers of up to 2,000x, and each money symbol they collect raises the multiplier by +1x.\n\nSix or more money symbols trigger the respin feature, a hold and win round where only money symbols, wilds and blanks can land. Money symbols stay sticky for the whole round, and every new one resets the respins to three. When the feature ends, all values are paid, and filling every grid position doubles them. Pragmatic Play lists the RTP at 96.47%. The Argonauts slot suits players who like adjacency-based collect mechanics with a classic respin bonus behind them, and the free demo is a good way to learn how the wild multipliers climb.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysargonts&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/argonauts.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/argonauts/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

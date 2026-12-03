@@ -1,0 +1,52 @@
+{
+  "slug": "ice-mints",
+  "name": "Ice Mints",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-07-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "multipliers",
+    "free-spins",
+    "expanding-wilds"
+  ],
+  "themes": [
+    "candy"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Cups",
+      "description": "Cups below reels two to four hold multipliers up to 20x or 25x."
+    },
+    {
+      "name": "Mint Wilds",
+      "description": "Mints falling into a cup can reveal wilds on the whole reel and activate its multiplier."
+    },
+    {
+      "name": "Growing Cups",
+      "description": "In free spins cups start at 1x and gain +1x when a mint lands without revealing wilds."
+    }
+  ],
+  "review": "Ice Mints places a row of cups beneath the middle reels, holding multipliers of up to 20x on reels two and three and up to 25x on reel four. Mint symbols can drop into these cups, where they may reveal wilds on every position above that reel and switch on the cup’s multiplier, which then boosts every win on screen.\n\nThree, four or five scatters trigger 10, 15 or 20 free spins. In the bonus the cups reset to 1x, and each mint that falls in without revealing wilds adds +1x to that cup, so even a miss builds value. Pragmatic Play lists the RTP at 96.50%. The Ice Mints slot suits players who like a mechanic that turns near-misses into progress, and the free demo is a good way to see how the three cups develop over a full round of free spins.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20popbottles&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/ice-mints.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/ice-mints/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

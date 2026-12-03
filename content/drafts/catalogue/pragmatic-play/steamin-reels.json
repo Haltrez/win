@@ -1,0 +1,52 @@
+{
+  "slug": "steamin-reels",
+  "name": "Steamin’ Reels",
+  "provider": "pragmatic-play",
+  "rtp": 96.53,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-03-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "money-collect",
+    "multipliers"
+  ],
+  "themes": [
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Signalman Trigger",
+      "description": "If no scatters land, the signalman can randomly turn three symbols into scatters to trigger the bonus."
+    },
+    {
+      "name": "Train Carriages",
+      "description": "Level crossing and station master symbols award the prizes on the three carriages below the grid, with the station master adding up to 5x."
+    },
+    {
+      "name": "Golden Ticket Retriggers",
+      "description": "Collecting three golden tickets awards 10 more free spins and raises the multiplier to 2x, then 5x and 10x."
+    }
+  ],
+  "review": "Steamin’ Reels is a Western train ride on a 5×3 grid from Pragmatic Play, built mostly around its free spins. Three to five scatters award up to 20 spins, and if a spin shows no scatters the signalman can step in and turn three symbols into scatters; two scatters on screen also leave a chance for a third.\n\nIn the bonus a locomotive pulls carriages under the reels, each loaded with golden tickets or money symbols of up to 500x. Level crossing or station master symbols collect what's on the three carriages, and the station master adds a multiplier of up to 5x. Gather three golden tickets for 10 more spins at 2x, then 5x and finally 10x on later triggers. RTP sits at 96.53%. The Steamin’ Reels slot suits collect-feature fans, and the free demo shows the train mechanic clearly.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10stmreels&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.53% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/steamin-reels.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/steamin-reels/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

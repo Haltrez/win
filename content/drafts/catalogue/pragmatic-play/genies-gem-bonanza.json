@@ -1,0 +1,53 @@
+{
+  "slug": "genies-gem-bonanza",
+  "name": "Genie’s Gem Bonanza",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-08-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "pay-anywhere",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "fantasy",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Mystery Symbols",
+      "description": "Mystery symbols transform into paying symbols or Cash Coins worth up to 100x."
+    },
+    {
+      "name": "Multiplier Symbols",
+      "description": "Multipliers of x2 to x100 land in the base game and free spins and add together."
+    },
+    {
+      "name": "Lamp Scatters",
+      "description": "Four or more lamp scatters award 12 free spins plus two for each extra scatter."
+    }
+  ],
+  "review": "Genie’s Gem Bonanza is a pay-anywhere slot where 8–30 matching symbols win up to 50x. Mystery symbols add some unpredictability, transforming into paying symbols or Cash Coins worth 1x, 2x, 5x, 10x, 20x, 50x or 100x.\n\nMultiplier symbols can appear in the base game and free spins with values of x2, x3, x5, x10 or x100, and several on one winning spin are added together. Four lamp-themed scatters trigger 12 free spins, with two more for each scatter beyond the fourth, and 3+ scatters during the round add 4+ extra spins. Pragmatic Play lists the RTP at 96.50%. The Genie’s Gem Bonanza slot suits players who like the familiar pay-anywhere format with an added cash coin layer, and the free demo is a good way to see how often the mystery symbols turn into coins.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20gengembnz&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/genies-gem-bonanza.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/genies-gem-bonanza/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

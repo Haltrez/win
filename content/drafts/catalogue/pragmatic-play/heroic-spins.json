@@ -1,0 +1,53 @@
+{
+  "slug": "heroic-spins",
+  "name": "Heroic Spins",
+  "provider": "pragmatic-play",
+  "rtp": 96.0,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-04-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "expanding-wilds",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "fantasy",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Expanding Wilds",
+      "description": "Wilds expand vertically to fill the whole reel."
+    },
+    {
+      "name": "Wild Multipliers",
+      "description": "Two or three wilds landing on the same reel apply a multiplier to each wild."
+    },
+    {
+      "name": "Fiery Wheel",
+      "description": "A wheel spin before free spins sets the number of spins and the multiplier on all wins."
+    }
+  ],
+  "review": "Heroic Spins sends you on a fantasy rescue mission across a 5×3 grid with 20 paylines. Princesses, dragons, treasure chests, monsters and owls make up the symbols, and wilds expand to fill their whole reel.\n\nWhen more than one wild lands on the same reel, the expanding wilds pick up multipliers, which is where the bigger line wins come from. Three or more Hero scatters trigger free spins, and before the round a fiery wheel decides both the number of spins and the multiplier applied to all wins. Pragmatic Play lists the RTP at 96.00%. The Heroic Spins slot suits players who like classic payline play with a wheel to set up the bonus, and the free demo shows what the wheel tends to award.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20shootstars&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/heroic-spins.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/heroic-spins/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "mermaids-treasure-trove",
+  "name": "Mermaid’s Treasure Trove",
+  "provider": "pragmatic-play",
+  "rtp": 96.54,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "cluster-pays",
+    "tumble",
+    "multipliers",
+    "free-spins",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Wild Multiplier Spawn",
+      "description": "A wild multiplier appears after any win without a wild and grows by +1x each time it wins."
+    },
+    {
+      "name": "Symbol Multipliers",
+      "description": "Paying symbols can randomly carry multipliers of up to 100x."
+    },
+    {
+      "name": "Sticky Free Spins",
+      "description": "Three to seven scatters award 10–18 free spins where wild multipliers stay until the end."
+    }
+  ],
+  "review": "Mermaid’s Treasure Trove is an underwater cluster game where groups of 5–15+ matching symbols win up to 150x in the base game. Paying symbols can randomly carry multipliers of up to 100x, and any win that does not already include a wild leaves a wild multiplier behind for the next tumble.\n\nThat wild starts at 1x and gains +1x each time it forms part of a win, and several wild multipliers in one combination are added together after the payout. Three to seven scatters trigger 10–18 free spins, with each landing scatter adding an extra spin, and the wild multipliers turn sticky until the end of the round. Pragmatic Play lists the RTP at 96.54%. The Mermaid’s Treasure Trove slot suits players who enjoy multipliers growing with each tumble, and the free demo shows how quickly the wilds can build.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20mmdtres&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.54% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/mermaids-treasure-trove.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/mermaids-treasure-trove/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

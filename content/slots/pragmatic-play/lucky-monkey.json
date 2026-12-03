@@ -1,0 +1,53 @@
+{
+  "slug": "lucky-monkey",
+  "name": "Lucky Monkey",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": 5000,
+  "releaseDate": "2025-05-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "respins",
+    "hold-and-win",
+    "multipliers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Prize Feature",
+      "description": "On any spin a random symbol can be assigned values of up to 50x, paying out when one to three appear."
+    },
+    {
+      "name": "Respins",
+      "description": "Four to eight prize symbols trigger three respins where new money symbols stick and reset the counter."
+    },
+    {
+      "name": "Lucky Wheel",
+      "description": "Filling all nine positions spins a wheel that multiplies the total by up to 8x or awards the 5,000x max win."
+    }
+  ],
+  "review": "Lucky Monkey hides most of its action inside the Prize Feature, which can trigger on any spin and assigns a random symbol values of up to 50x. If one to three of those symbols are showing, they simply pay out; four to eight start the respin round instead.\n\nThat round is a hold and win style feature from Pragmatic Play. You begin with three respins, only blanks or the chosen symbol can land, new money symbols stick and each one resets the counter to three. Fill all nine positions and the Lucky Wheel multiplies the total by 2x, 3x, 5x or 8x, or awards the 5,000x max win. RTP sits at 96.50%. The Lucky Monkey slot suits fans of compact respin games, and the free demo shows how often the feature lands.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5luckymly&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Solid 5,000x win ceiling",
+    "Second route to big wins via respins or jackpots"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/lucky-monkey.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/lucky-monkey/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

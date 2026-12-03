@@ -1,0 +1,54 @@
+{
+  "slug": "jackpot-blaze",
+  "name": "Jackpot Blaze",
+  "provider": "pragmatic-play",
+  "rtp": 96.56,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-08-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "pay-anywhere",
+    "tumble",
+    "jackpot",
+    "free-spins"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Five Jackpots",
+      "description": "Special award symbols link to Mini, Minor, Major, Grand and Super Grand jackpots from 5x to 1,000x."
+    },
+    {
+      "name": "Collection Meter",
+      "description": "Award symbols on winning spins fill a meter, paying a jackpot when enough land in one tumble sequence."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Four to six scatters award 15–25 free spins where collected symbols stay between spins."
+    }
+  ],
+  "review": "Jackpot Blaze is a retro-styled pay-anywhere slot where 8–30 matching symbols win up to 50x and tumbling reels keep the spin going after each win. Its five special award symbols tie into fixed jackpots: Mini at 5x, Minor at 20x, Major at 100x, Grand at 500x and Super Grand at 1,000x.\n\nAward symbols are collected in a meter whenever they land on a winning spin. Collect 2 Mini, 4 Minor, 6 Major, 8 Grand or 10 Super Grand within the same tumbling sequence to claim that jackpot. Four, five or six scatters give 15, 20 or 25 free spins, and in that round the collected symbols carry over between spins; 3–6 scatters during the feature add 15–30 more. Pragmatic Play lists the RTP at 96.56%. The Jackpot Blaze slot suits jackpot hunters, and the free demo shows how the meter fills.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10jpblaze&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.56% RTP",
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/jackpot-blaze.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/jackpot-blaze/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

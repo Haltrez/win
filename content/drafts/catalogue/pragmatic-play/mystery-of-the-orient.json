@@ -1,0 +1,53 @@
+{
+  "slug": "mystery-of-the-orient",
+  "name": "Mystery of the Orient",
+  "provider": "pragmatic-play",
+  "rtp": 96.0,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "multipliers",
+    "free-spins",
+    "grid-expansion",
+    "jackpot"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Wilds",
+      "description": "Wilds help form wins and increase the value of wins they are part of."
+    },
+    {
+      "name": "Expanding Reels",
+      "description": "During free spins an arrow symbol adds a cell to the top of the reels."
+    },
+    {
+      "name": "Mystery Symbols",
+      "description": "Mystery symbols can reveal extra scatters and wild multipliers for retriggers."
+    }
+  ],
+  "review": "Mystery of the Orient is a 5x3 Pragmatic Play slot with coins, tigers and swords on the reels, where matching combinations across the grid pay out. Multiplier wilds help build wins and raise the value of any win they join.\n\nThree Scatters award 15 free spins, and this is where the title's idea comes in: an arrow symbol landing expands the reels, adding a cell at the top of the grid and giving more room for symbols. Mystery symbols can reveal extra scatters and wild multipliers, making retriggers easier to come by, and jackpot prizes are also on offer. RTP is 96.00%. The Mystery of the Orient slot suits players who like reels that grow during free spins, and the free demo is the simplest way to see how far the grid can stretch.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysmorient&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Second route to big wins via respins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/mystery-of-the-orient.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/mystery-of-the-orient/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "starlight-wins",
+  "name": "Starlight Wins",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-07-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "ways",
+    "tumble",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Golden Symbols",
+      "description": "Gold symbols on reels two to four transform into wilds for the next tumble."
+    },
+    {
+      "name": "Tumble Multiplier",
+      "description": "Each base game tumble raises the win multiplier to 2x, 3x and then 5x."
+    },
+    {
+      "name": "Gold Reel Free Spins",
+      "description": "In free spins reel three is all gold and wins start at 2x, rising to 10x."
+    }
+  ],
+  "review": "Starlight Wins floats among the clouds on a 2,000 ways-to-win layout, with a top prize of up to 100,000x available in both the base game and free spins. Pragmatic Play built it around golden symbols: on any spin, symbols on reels two, three and four can be marked gold and turn into wilds for the next tumble.\n\nEach tumble in the base game lifts a win multiplier to 2x, then 3x, then 5x. Three scatters trigger 10 free spins, with two extra for each additional scatter. In the bonus, all of reel three is gold and every win starts at 2x, climbing as high as 10x with consecutive tumbles. The Starlight Wins slot, listed at 96.50% RTP, suits players who like cascading wins with a multiplier ladder, and the free demo is a handy way to watch reel three convert into wilds during the feature.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayssw&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/starlight-wins.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/starlight-wins/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}

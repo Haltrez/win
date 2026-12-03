@@ -1,0 +1,53 @@
+{
+  "slug": "gears-of-horus",
+  "name": "Gears of Horus",
+  "provider": "pragmatic-play",
+  "rtp": 96.09,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "cluster-pays",
+    "tumble",
+    "grid-expansion",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "egypt"
+  ],
+  "features": [
+    {
+      "name": "Expanding Grid",
+      "description": "Each winning tumble expands the grid by a row or column, from 6×6 up to 8×8."
+    },
+    {
+      "name": "Expansion Multipliers",
+      "description": "During free spins, each grid expansion can reveal a win multiplier of up to 3x."
+    },
+    {
+      "name": "Random Wilds",
+      "description": "Wilds can land at random on any spin in the base game and bonus."
+    }
+  ],
+  "review": "Gears of Horus mixes ancient Egypt with clockwork on a grid that starts at 6×6. Wins need eight or more adjacent symbols, winning symbols tumble away, and each win expands the grid by a row or column, up to 8×8 after four tumble wins in a row.\n\nFour or more scatters trigger eight free spins. In the bonus, each expansion of the grid can reveal a win multiplier of up to 3x, so long tumble chains matter even more. Random wilds can also land on any spin in both the base game and the bonus. Pragmatic Play lists the RTP at 96.09%. The Gears of Horus slot suits players who enjoy grids that grow as they win, and the free demo shows how the expansion builds.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20clustext&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/gears-of-horus.webp",
+  "related": [],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/gears-of-horus/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "addedAt": "2026-12-03",
+  "author": "editorial-team"
+}
