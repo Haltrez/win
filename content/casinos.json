@@ -1904,7 +1904,7 @@
     },
     "terms": "18+. New UK customers only. T&Cs apply. BeGambleAware.org.",
     "providers": [],
-    "rating": 0.4,
+    "rating": 0.01,
     "pros": [
       "Licensed by the UK Gambling Commission, so UK player protections and dispute rules apply",
       "The welcome offer is a loss-back: if you win on day one you keep it, if you lose you get 50% back as bonus funds",
@@ -1939,5 +1939,101 @@
       "wagering": "see bonus terms"
     },
     "cta": "Claim 50% losses back"
+  },
+  {
+    "slug": "rainbet",
+    "name": "Rainbet",
+    "logo": "/casinos/rainbet.webp",
+    "licenses": [
+      "Anjouan (see the casino's site for licence details)"
+    ],
+    "geos": [
+      "*",
+      "!US",
+      "!GB",
+      "!FR",
+      "!NL",
+      "!DE",
+      "!ES",
+      "!AT",
+      "!AU",
+      "!CW",
+      "!AW",
+      "!SX",
+      "!KP",
+      "!IR"
+    ],
+    "links": {
+      "default": "https://playrainbet.com/t6wfzybnw",
+      "TR": "https://playrainbet.com/tm1vnyryu",
+      "MX": "https://playrainbet.com/t9cdcrdgn",
+      "AR": "https://playrainbet.com/t9cdcrdgn",
+      "CL": "https://playrainbet.com/t9cdcrdgn",
+      "CO": "https://playrainbet.com/t9cdcrdgn",
+      "PE": "https://playrainbet.com/t9cdcrdgn",
+      "EC": "https://playrainbet.com/t9cdcrdgn",
+      "UY": "https://playrainbet.com/t9cdcrdgn",
+      "PY": "https://playrainbet.com/t9cdcrdgn",
+      "BO": "https://playrainbet.com/t9cdcrdgn",
+      "VE": "https://playrainbet.com/t9cdcrdgn",
+      "GT": "https://playrainbet.com/t9cdcrdgn",
+      "CR": "https://playrainbet.com/t9cdcrdgn",
+      "PA": "https://playrainbet.com/t9cdcrdgn",
+      "DO": "https://playrainbet.com/t9cdcrdgn",
+      "HN": "https://playrainbet.com/t9cdcrdgn",
+      "SV": "https://playrainbet.com/t9cdcrdgn",
+      "NI": "https://playrainbet.com/t9cdcrdgn"
+    },
+    "bonus": {
+      "default": "Welcome bonus on your first deposit via our link, plus rakeback you can claim every 15 minutes"
+    },
+    "terms": "18+. New players only. Opt in before depositing. T&Cs apply.",
+    "providers": [
+      "pragmatic-play",
+      "hacksaw-gaming",
+      "nolimit-city",
+      "bgaming",
+      "relax-gaming",
+      "pg-soft",
+      "evolution"
+    ],
+    "rating": 0.3,
+    "pros": [
+      "Rakeback on every bet, claimable every 15 minutes, plus a weekly bonus",
+      "Crypto withdrawals approved in 5 to 15 minutes, no ID check for crypto play (per Rainbet's help centre)",
+      "8,000+ games: Pragmatic Play, Hacksaw, Nolimit City, BGaming, Relax, PG Soft and Evolution live"
+    ],
+    "cons": [
+      "Anjouan licence, a lighter regulator than MGA or UKGC",
+      "Not available in the US, UK, Germany, France, Spain, Netherlands, Austria or Australia",
+      "Welcome bonus funds carry 40x wagering, so read the terms before you opt in"
+    ],
+    "offer": {
+      "default": {
+        "title": "250% welcome bonus",
+        "sub": "On your first deposit via our link, plus rakeback every 15 minutes. Opt in before depositing."
+      }
+    },
+    "facts": [
+      "Anjouan licence",
+      "Crypto, cards and local methods"
+    ],
+    "trust": {
+      "regulator": "Anjouan",
+      "since": 2023,
+      "payout": "Crypto approved in 5–15 min",
+      "payments": [
+        "Crypto",
+        "Cards",
+        "Apple Pay",
+        "Interac",
+        "Pix"
+      ],
+      "support": "24/7 live chat",
+      "kyc": "None for crypto play; ID needed for Interac and on request",
+      "checked": "2026-12-03",
+      "wagering": "40x bonus"
+    },
+    "cta": "Claim 250% bonus"
   }
 ]
