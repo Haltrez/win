@@ -1,4 +1,18 @@
 {
+ "advantplay": {
+  "blackjack-21": {
+   "checked": "2026-11-30",
+   "reason": "blackjack-themed game excluded by editorial rule (table-game name)"
+  },
+  "crazy-bounty-jackpot": {
+   "checked": "2026-11-30",
+   "reason": "GameType '-' on the provider sheet (no line/way/cluster win type)"
+  },
+  "wheel-of-gems": {
+   "checked": "2026-11-30",
+   "reason": "not a slot (Mini Game per provider sheet)"
+  }
+ },
  "bgaming": {
   "a-los-gatos-les-encanta-yummy": {
    "checked": "2026-11-30",
@@ -438,8 +452,36 @@
    "checked": "2026-11-10",
    "reason": "no demo symbol (not a slot or not released)"
   },
+  "big-bass-cluster-catch": {
+   "checked": "2026-12-03",
+   "reason": "no demo symbol (not a slot or not released)"
+  },
+  "big-bass-double-down-deluxe": {
+   "checked": "2026-12-03",
+   "reason": "already on site (same official demo)"
+  },
+  "dwarf-dragon": {
+   "checked": "2026-12-03",
+   "reason": "already on site (same official demo)"
+  },
+  "escape-the-pyramid-fire-ice": {
+   "checked": "2026-12-03",
+   "reason": "already on site (same official demo)"
+  },
+  "genie-triple-wish": {
+   "checked": "2026-12-03",
+   "reason": "no demo symbol (not a slot or not released)"
+  },
+  "high-flyer": {
+   "checked": "2026-12-03",
+   "reason": "no demo symbol (not a slot or not released)"
+  },
   "jewels-of-ra": {
    "checked": "2026-11-10",
+   "reason": "no demo symbol (not a slot or not released)"
+  },
+  "spaceman": {
+   "checked": "2026-12-03",
    "reason": "no demo symbol (not a slot or not released)"
   },
   "starlight-princess-pop": {
@@ -549,20 +591,6 @@
   "valentines-coins": {
    "checked": "2026-11-10",
    "reason": "not a slot (Reels / Lines:)"
-  }
- },
- "advantplay": {
-  "wheel-of-gems": {
-   "checked": "2026-11-30",
-   "reason": "not a slot (Mini Game per provider sheet)"
-  },
-  "crazy-bounty-jackpot": {
-   "checked": "2026-11-30",
-   "reason": "GameType '-' on the provider sheet (no line/way/cluster win type)"
-  },
-  "blackjack-21": {
-   "checked": "2026-11-30",
-   "reason": "blackjack-themed game excluded by editorial rule (table-game name)"
   }
  }
 }
