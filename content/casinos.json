@@ -1884,5 +1884,60 @@
       "kyc": "Can be required before any withdrawal; photo ID, proof of address and proof of payment"
     },
     "cta": "Get €200 + 50 spins"
+  },
+  {
+    "slug": "octobet",
+    "name": "Octobet",
+    "logo": "/casinos/octobet.svg",
+    "licenses": [
+      "UK Gambling Commission (Octopus Game Limited, account 62545)"
+    ],
+    "geos": [
+      "@strict",
+      "GB"
+    ],
+    "links": {
+      "default": "https://tracker.octobet.com/link?btag=109027265_528440"
+    },
+    "bonus": {
+      "default": "Casino welcome offer: 50% of your first-day casino net losses back as bonus funds, up to £100"
+    },
+    "terms": "18+. New UK customers only. T&Cs apply. BeGambleAware.org.",
+    "providers": [],
+    "rating": 0.4,
+    "pros": [
+      "Licensed by the UK Gambling Commission, so UK player protections and dispute rules apply",
+      "The welcome offer is a loss-back: if you win on day one you keep it, if you lose you get 50% back as bonus funds",
+      "Debit cards with no deposit or withdrawal fees, £10 minimum"
+    ],
+    "cons": [
+      "UK residents only",
+      "Debit cards only, no e-wallets or crypto",
+      "Bonus funds carry wagering; roulette and blackjack count 1% towards it"
+    ],
+    "offer": {
+      "default": {
+        "title": "50% losses back, up to £100",
+        "sub": "On your first day of casino play. Bonus funds, T&Cs apply."
+      }
+    },
+    "facts": [
+      "UKGC licensed",
+      "Debit cards"
+    ],
+    "trust": {
+      "regulator": "UKGC",
+      "payout": "Back to your debit card, no fees",
+      "payments": [
+        "Visa Debit",
+        "Mastercard",
+        "Maestro"
+      ],
+      "support": "Email support",
+      "kyc": "Age and identity checked at sign-up, as the UK licence requires",
+      "checked": "2026-12-03",
+      "wagering": "see bonus terms"
+    },
+    "cta": "Claim 50% losses back"
   }
 ]
