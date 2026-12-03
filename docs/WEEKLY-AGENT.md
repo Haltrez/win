@@ -39,22 +39,40 @@ towards this week's pace ceiling, so cap fresh imports at the remainder (~20 pag
 already ticked guides in `content/topic-queue.md`. Re-run the quality gate after merging. Slots and guides in the
 branch have `addedAt`/`publishedAt` dates set when they were prepared; set them to today's date before publishing.
 
-## Publishing pace (owner rule, Nov 2026)
+## Publishing pace (owner rule, updated 3 Dec 2026: "go 120")
 
-New domain: grow steadily, never in bursts. Hard ceiling for ALL new indexable pages combined (slots + guides + lists): **~50 per week**, and no single day above ~30. If the owner or another session already published this week, count those pages and fill only the remainder. Quality beats volume: every page needs official data and text written for that game – no templated or thin pages, no near-duplicates. If Search Console shows impressions falling after a batch, pause new pages for a week.
+Hard ceiling for ALL new indexable pages combined (slots + guides + lists + translations): **~120 per week**, and no
+single day above ~30. Count what the owner, the Thursday pass or another session already published this week (Mon–Sun)
+and fill only the remainder. Quality rules are unchanged: official data, text written for that game, no templated or
+thin pages, no near-duplicates.
+
+**Indexing check (every second Monday, from 14 Dec 2026):** compare Search Console's indexed-page count with the
+previous check. If fewer than half of the slot pages published in the last two weeks are indexed, drop the cap back to
+~60 for two weeks and say so in the report. If impressions fall week on week after a big batch, pause new pages for a week.
 
 **Focus: smaller providers and less-known games** (Wazdan, Thunderkick's back catalogue, smaller BGaming titles) rather than more famous hits that every big site already covers – that's where a new site can rank.
 
-## Weekly mix (owner rule, from 30 Nov 2026)
+## Weekly mix (owner rule, updated 3 Dec 2026)
 
-Depth over breadth. Each week: **~10 new slots** (step 1), **3 guides** (step 3), **2 decision pages** (step 3f),
-**30 deepened reviews** (step 3a), ~5 Turkish + ~5 Spanish pages (step 3c). New slots are the part to cut if time runs short;
-deepening the most-visited reviews comes first.
+Each week: **~90–100 new slots** (step 1, in the catalogue order below), **3 guides** (step 3), **2 decision pages**
+(step 3f), **30 deepened reviews** (step 3a), **~10 Turkish pages** (step 3c; Turkey first, Spanish only when Turkish
+top-100 is done). New slots fill whatever is left under the 120 cap after the other items.
 
-## 1. New slots (target: ~10 per week – pick the best candidates, skip the rest for later weeks)
+### Catalogue expansion order (from 3 Dec 2026, target ~2,500 slots by March 2027)
+
+1. Pragmatic Play: every remaining slot in the official catalogue (`discover.py --providers pragmatic-play --max 200`).
+2. Hacksaw Gaming remainder, then BGaming remainder.
+3. Wazdan remainder.
+4. New studios once an adapter exists in `scripts/import/providers.py` and an official demo source is confirmed:
+   Play'n GO, Endorphina, Evoplay, Relax Gaming. Never add a studio without an official demo source.
+
+Drafts prepared by another session sit in `content/drafts/catalogue/<provider>/` with `_reviews.json`: publish those first,
+oldest first, before running discover again.
+
+## 1. New slots (target: ~90–100 per week under the 120 cap – follow the catalogue order above)
 
 ```bash
-python3 scripts/import/discover.py --max 12   # 6 providers incl. Wazdan → up to ~70 candidates
+python3 scripts/import/discover.py --providers <next in catalogue order> --max 120
 ```
 
 Read `.import/candidates.json`. For every candidate decide **publish** or **skip**:
@@ -284,6 +302,15 @@ set `image: "/guides/<slug>.webp"` and `imageCredit: "<Studio>"` in the frontmat
 `public/thumbs/advantplay/`). Publish them in the 7 Dec run: move the JSON files to `content/slots/advantplay/`, merge
 `_descriptions.json` into `content/slot-descriptions.json`, set `addedAt`/`updatedAt` to the run date, run the quality gate. They
 count towards that week's pace (so cap fresh imports at ~15). Cai Shen Fortune's max win stays null until AdvantPlay confirms it.
+
+## Daily draft publisher (Tue, Wed, Fri, Sat – from 8 Dec 2026, separate scheduled task)
+
+Publishes prepared slots from `content/drafts/catalogue/<provider>/` (oldest first): up to 30 per day, and never past the
+120 weekly cap (count Mon–Sun so far from git log). For each slot: move the JSON to `content/slots/<provider>/`, the
+thumbnail is already in `public/thumbs/`, merge its meta description from the draft's `_descriptions.json` into
+`content/slot-descriptions.json`, set `addedAt`/`publishedAt` to today. Then the quality gate (section 4), push to the
+live branch, IndexNow, and a three-line report (published count, week total, drafts left). If no drafts are left,
+change nothing.
 
 ## Thursday new-release pass (from 4 Dec 2026, separate scheduled task)
 
