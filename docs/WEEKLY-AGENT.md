@@ -306,7 +306,7 @@ count towards that week's pace (so cap fresh imports at ~15). Cai Shen Fortune's
 ## Daily draft publisher (Tue, Wed, Fri, Sat – from 8 Dec 2026, separate scheduled task)
 
 Publishes prepared slots from `content/drafts/catalogue/<provider>/` (oldest first): up to 30 per day, and never past the
-120 weekly cap (count Mon–Sun so far from git log). For each slot: move the JSON to `content/slots/<provider>/`, the
+120 weekly cap (count Mon–Sun so far with `git log --no-renames --diff-filter=A`, otherwise moved drafts are missed). For each slot: move the JSON to `content/slots/<provider>/`, the
 thumbnail is already in `public/thumbs/`, merge its meta description from the draft's `_descriptions.json` into
 `content/slot-descriptions.json`, set `addedAt`/`publishedAt` to today. Then the quality gate (section 4), push to the
 live branch, IndexNow, and a three-line report (published count, week total, drafts left). If no drafts are left,
