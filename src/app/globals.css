@@ -914,9 +914,10 @@ html[data-consent="ask"] .ag-plain { display: none; }
 .subscribe.compact { padding: 14px; }
 @media (max-width: 480px) { .sub-row { flex-direction: column; } .sub-row .btn { width: 100%; } }
 
-/* Phones: mobile game builds render too large in the in-page player. Render the iframe at 1/0.85 of the box
-   and scale it down to 85%, so the game lays out as on a slightly bigger screen (owner request 5 Dec 2026).
-   Real full screen is left at 100%. */
-@media (max-width: 768px) {
-  .demo.playing:not(:fullscreen) iframe { width: calc(100% / .85); height: calc(100% / .85); transform: scale(.85); transform-origin: 0 0; }
+/* Phones and tablets in full screen: mobile game builds look too zoomed in. Lay the iframe out at 1/0.85 of
+   the screen and scale it down to 85% (owner request 5 Dec 2026). Touch detection, not width, so landscape counts. */
+@media (hover: none) and (pointer: coarse) {
+  .demo.demo-fake-fs iframe { width: calc(100% / .85); height: calc(100% / .85); transform: scale(.85); transform-origin: 0 0; }
+  .demo:fullscreen iframe { width: calc(100% / .85); height: calc(100% / .85); transform: scale(.85); transform-origin: 0 0; }
+  .demo:-webkit-full-screen iframe { width: calc(100% / .85); height: calc(100% / .85); transform: scale(.85); transform-origin: 0 0; }
 }
