@@ -6,12 +6,26 @@ Search Console; when "Next" runs out, take the most-visited slot pages that aren
 classics.
 
 ## Next
+pragmatic-play/sugar-megarush
+advantplay/aztec-temple-awakening
+thunderkick/1429-uncharted-seas
+hacksaw-gaming/le-fisherman
+pragmatic-play/sugar-rush-super-scatter
+advantplay/disco-777-hold-and-win
+nolimit-city/fire-in-the-hole-4
+pragmatic-play/double-mummys-jewels-1000
+pragmatic-play/gates-of-olympus-2500
+pragmatic-play/sweet-bonanza-super-scatter
+hacksaw-gaming/croco-clover
+hacksaw-gaming/ghost-vision
+pragmatic-play/777-rush
+thunderkick/king-of-the-party
+relax-gaming/money-train-2
+pragmatic-play/book-of-tut-megaways
 bgaming/elvis-frog-in-vegas
 advantplay/cai-shen-fortune
 pragmatic-play/lucky-tiger-1000
 pragmatic-play/candy-rush
-pragmatic-play/sugar-megarush
-advantplay/aztec-temple-awakening
 pragmatic-play/fury-of-anubis
 bgaming/joker-mask
 advantplay/labubu-fall-in-wild
