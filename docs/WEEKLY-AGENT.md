@@ -326,6 +326,8 @@ Skip anything older. No guides, no deepening, no i18n. Counts toward the weekly 
 
 ## Newsletter draft (every Monday, from 7 Dec 2026)
 
+**Paused (owner, 7 Dec 2026: "lets not push emails for now").** Skip this section until the owner turns it back on.
+
 After publishing, write `content/drafts/newsletter/<date>.md`: subject line, 4–6 new slots with one line each and the demo
 link, the deepened reviews worth re-reading, one exclusive code or no-deposit offer from `content/casinos.json` (only
 brands allowed in the subscriber's country – the geo-rules apply to email too), and the 18+/responsible-gambling footer.
