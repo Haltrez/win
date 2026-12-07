@@ -52,11 +52,12 @@ previous check. If fewer than half of the slot pages published in the last two w
 
 **Focus: smaller providers and less-known games** (Wazdan, Thunderkick's back catalogue, smaller BGaming titles) rather than more famous hits that every big site already covers – that's where a new site can rank.
 
-## Weekly mix (owner rule, updated 3 Dec 2026)
+## Weekly mix (owner rule, updated 7 Dec 2026)
 
 Each week: **~90–100 new slots** (step 1, in the catalogue order below), **3 guides** (step 3), **2 decision pages**
-(step 3f), **30 deepened reviews** (step 3a), **~10 Turkish pages** (step 3c; Turkey first, Spanish only when Turkish
-top-100 is done). New slots fill whatever is left under the 120 cap after the other items.
+(step 3f), **~60 deepened reviews** (30 in the Monday run, step 3a, plus ~8 in each daily publisher run), **~10 Turkish pages** (step 3c; Turkey first, Spanish only when Turkish
+top-100 is done). New slots fill whatever is left under the 120 cap after the other items. Deepened reviews are
+not new pages, so they never count toward the cap (owner, 7 Dec: "deepen AND release slots, both").
 
 ### Catalogue expansion order (from 3 Dec 2026, target ~2,500 slots by March 2027)
 
@@ -147,7 +148,7 @@ one; SlotsLaunch and SlotsMate share a feed). Store third-party values with `"vo
 Read individual pages only; skip any site with a bot check or 403. `scripts/apply-filled-stats.py` applies a results
 file in the format it documents.
 
-## 3a. Deepen the most-visited reviews (30 per week, 300–400 words each)
+## 3a. Deepen the most-visited reviews (30 in the Monday run + ~8 per daily publisher run, 300–400 words each)
 
 Take the next 30 entries from `content/deepen-queue.md` and expand each `review` to **300–400 words**. Pages ranking
 for "[game] demo" usually carry this much; ours average ~76 words. Cover, in plain paragraphs:
@@ -309,8 +310,12 @@ Publishes prepared slots from `content/drafts/catalogue/<provider>/` (oldest fir
 120 weekly cap (count Mon–Sun so far with `git log --no-renames --diff-filter=A`, otherwise moved drafts are missed). For each slot: move the JSON to `content/slots/<provider>/`, the
 thumbnail is already in `public/thumbs/`, merge its meta description from the draft's `_descriptions.json` into
 `content/slot-descriptions.json`, set `addedAt`/`publishedAt` to today. Then the quality gate (section 4), push to the
-live branch, IndexNow, and a three-line report (published count, week total, drafts left). If no drafts are left,
-change nothing.
+live branch, IndexNow, and a three-line report (published count, week total, drafts left, reviews deepened).
+
+Also deepen the **next 8 entries** of `content/deepen-queue.md` in every run, following step 3a exactly (300–400
+words, only stored sourced numbers, sibling links; if the official page disagrees with our data, fix the data only
+from the official page and say so in the report). Move them to "Done" with the date and include them in IndexNow.
+This runs even when no drafts are left. If "Next" is empty, take the most-visited slot pages not done yet.
 
 ## Thursday new-release pass (from 4 Dec 2026, separate scheduled task)
 
