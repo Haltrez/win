@@ -6,7 +6,21 @@ Search Console; when "Next" runs out, take the most-visited slot pages that aren
 classics.
 
 ## Next
-(empty – the Sunday check-up refills this from Vercel/Search Console; otherwise take the most-visited slot pages not done yet)
+bgaming/elvis-frog-in-vegas
+advantplay/cai-shen-fortune
+pragmatic-play/lucky-tiger-1000
+pragmatic-play/candy-rush
+pragmatic-play/sugar-megarush
+advantplay/aztec-temple-awakening
+pragmatic-play/fury-of-anubis
+bgaming/joker-mask
+advantplay/labubu-fall-in-wild
+wazdan/9-balls
+advantplay/zeustrike
+hacksaw-gaming/miami-mayhem
+bgaming/slot-machine
+wazdan/30-coins-grand-gold-edition
+(then the most-visited slot pages not done yet)
 
 ## Done
 pragmatic-play/starlight-princess-1000 – 2026-12-07
