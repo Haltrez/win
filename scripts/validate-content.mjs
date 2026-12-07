@@ -81,7 +81,9 @@ for (const s of slots) {
   if ((s.addedAt || '') >= '2026-11-16') {
     const r = (s.review || '').toLowerCase();
     const first = r.split(/(?<=[.!?])\s/)[0] || '';
-    if (!first.includes(s.name.toLowerCase())) err(`${at}: review's first sentence must name the game ("${s.name}")`);
+    // The name must start inside the first sentence (names with dots such as "St. Patrick's" would otherwise split it).
+    const at0 = r.indexOf(s.name.toLowerCase());
+    if (at0 === -1 || at0 > first.length) err(`${at}: review's first sentence must name the game ("${s.name}")`);
     if (!/\bslot\b/.test(r)) err(`${at}: review must call it a slot (e.g. "${s.name} slot")`);
     if (!/\b(demo|free play|play free|for free)\b/.test(r)) err(`${at}: review must mention the free demo`);
   }

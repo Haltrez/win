@@ -37,15 +37,17 @@
       "description": "Special symbols collect, boost or upgrade moon values."
     }
   ],
-  "review": "A 25-line moon heist where moon spiders keep things lively by swapping random symbols for wilds.\n\nTwo bonus symbols start Moon Respin, where moons with multipliers up to 20x hold in place, joined by a Collector (grabs all moon values), a Booster (raises them) and a Cleaner. Free spins are very rare – about once every 600 spins – so the respin is the real event. Medium-low volatility, 5,000x max and 97% RTP.",
+  "review": "Wild Moon Thieves is a BGaming slot about a heist on a magical moon, and the free demo is a relaxed way to try it because the action is easy to follow. It plays on a 5x4 grid with 25 paylines, filled with gems, sevens and golden bells, and the moon spiders are the stars: on random spins in the base game they drop down and replace regular symbols with wilds.\n\nTwo bonus symbols on reels 2 to 4 trigger Moon Respin, a hold-and-win round. You start with three respins, and Moon symbols carrying multipliers of up to 20x stay on the grid. Three special symbols join in: the Collector takes the values of all moons on screen, the Booster raises the multipliers of every moon, and the Cleaner is an upgraded Collector that also removes the other moons. Any of these symbols landing resets the respins. The round ends when every cell is filled or the respins run out, and the sum of all the multipliers is applied to your bet.\n\nThe free spins are a separate, much rarer event. Three scatters on reels 1, 3 and 5 open a mini-game with 16 doors on the moon's surface; you pick doors, or use Autoselect, until a Collector shows how many wilds you will get, up to 60. Then come three free spins, with the spiders weaving those wilds onto the reels on every spin. BGaming publishes a free spins rate of 600, which works out to about one trigger every 600 spins on average, so Moon Respin is the main event in most sessions.\n\nThe RTP is 97%, volatility is medium-low, and the max win is 5,000x the stake.\n\nThat high RTP and gentle rating make the Wild Moon Thieves slot a good fit for long, low-stress sessions and for players who like a hold-and-win round with a clear goal. It is not for anyone chasing huge multipliers: the ceiling is modest, and individual moons top out at 20x before Boosters.\n\nOn the site, [Lady Wolf Moon](/slots/bgaming/lady-wolf-moon) is the obvious companion: another moonlit BGaming game with an even higher 97.09% RTP and a medium rating, built on classic free spins rather than respins. The honest downside is the free spins themselves: they are rare, short at three spins, and their value depends almost entirely on how many wilds the door game hands out.",
   "pros": [
     "Excellent 97.00% RTP – among the highest published",
-    "Lower volatility suits longer, steadier sessions",
-    "Second route to big wins via respins or jackpots"
+    "Medium-low volatility suits longer, steadier sessions",
+    "Moon Respin with Collector, Booster and Cleaner symbols",
+    "Full game playable in the official free demo"
   ],
   "cons": [
     "Bonus is rare (about 1 in 600 spins on average)",
-    "Short-session results can differ widely from the RTP"
+    "Free spins round is only three spins long",
+    "Modest 5,000x max win"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/WildMoonThieves/FUN?server=demo",
   "image": "/thumbs/bgaming/wild-moon-thieves.webp",
@@ -55,7 +57,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-07",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

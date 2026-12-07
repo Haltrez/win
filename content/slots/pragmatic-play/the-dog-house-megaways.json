@@ -24,21 +24,24 @@
   "features": [
     {
       "name": "Multiplier wilds",
-      "description": "Wilds carry 1x–3x multipliers which multiply together when they combine on a win."
+      "description": "Wilds carry 2x or 3x multipliers which multiply together when they combine on a win."
     },
     {
       "name": "Choice of free spins",
       "description": "Pick sticky wilds (fewer spins, wilds stay) or raining wilds (more spins, new wilds each spin)."
     }
   ],
-  "review": "The classic sticky-wild Dog House bonus on BTG's Megaways engine. The highlight is the free spins choice: sticky wilds are the classic high-risk option, while raining wilds tend to pay more consistently.\n\nWild multipliers multiply each other, so two or three wilds on one win can surprise you. High volatility, 12,305x max, 96.55% RTP. One of the best Dog House games.",
+  "review": "The Dog House Megaways is Pragmatic Play's 2020 Megaways version of its cartoon-dog series, and the free demo is a quick way to try both of its free spins modes side by side. The Dog House Megaways slot uses six reels whose heights change every spin, with up to 117,649 ways to win. Three to six matching symbols on adjacent reels pay. Wilds land on reels 2 to 5 and carry a 2x or 3x multiplier, and when several wilds sit on the same win their multipliers multiply together, so two or three of them can turn an ordinary hit into a big one.\n\nThree to six scatters trigger the bonus, and you pick the mode. Sticky Wilds gives 7 to 20 free spins, and wilds that land stick for the rest of the round, changing size as the reel heights change. Raining Wilds gives more spins, 15 to 30, with up to six wilds landing in random positions on each spin. Sticky is the higher-risk choice, building towards a strong board or not, while raining wilds tend to pay more evenly. A bonus buy is listed in our data where regulations allow it.\n\nThe default RTP is 96.55%, volatility is high and the max win is 12,305x the stake.\n\nIt suits players who like a decision to make and wild multipliers that can stack, and who can sit through a Megaways base game that is often quiet. It is less suited to short sessions on a tight bankroll, because most of the value sits in the bonus.\n\nWithin the series, [The Dog House](/slots/pragmatic-play/the-dog-house) is the 5x3 original with fixed paylines and a single sticky-wild bonus. [The Dog House Megaways 1000](/slots/pragmatic-play/the-dog-house-megaways-1000) pushes wild multipliers up to 1,000x and the cap to 25,000x at a 96.5% RTP, and [The Big Dog House](/slots/pragmatic-play/the-big-dog-house) tops out at 15,000x. For other Megaways games built around multipliers, see [Bonanza Megaways](/slots/big-time-gaming/bonanza-megaways) and [Extra Chilli](/slots/big-time-gaming/extra-chilli).\n\nThe honest downside is the sticky-wild mode's all-or-nothing nature: if few wilds land early, the round can finish with very little, and the base game rarely makes up for it.",
   "pros": [
     "Choice of two distinct bonus types",
-    "Multiplying wild multipliers",
-    "12,305x max win"
+    "Wild multipliers multiply each other on a shared win",
+    "12,305x max win",
+    "Full game playable in the official free demo"
   ],
   "cons": [
-    "Megaways base game can be quiet"
+    "Megaways base game can be quiet",
+    "Sticky-wild bonus can end with little if wilds land late",
+    "High volatility – results swing a lot over short sessions"
   ],
   "related": [
     "bonanza-megaways",
@@ -52,7 +55,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-07",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

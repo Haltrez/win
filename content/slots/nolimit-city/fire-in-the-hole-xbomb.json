@@ -27,16 +27,20 @@
     },
     {
       "name": "Lucky Wagon spins",
-      "description": "Persistent sticky multipliers on a fully unlocked grid."
+      "description": "A coin-collect round of 3 spins that reset whenever a coin lands, with enhancers on the top row."
     }
   ],
-  "review": "Dwarves in a collapsing mine, where xBomb wilds blow open extra rows and raise the multiplier as they go.\n\nThe Lucky Wagon bonus has sticky multipliers, so the later spins of a bonus are the most exciting. It strikes a nice balance: Nolimit-level upside, but with a gameplay loop you can actually follow. Very high volatility, 60,000x max.",
+  "review": "Fire in the Hole xBomb is the 2021 Nolimit City mining game that started the Fire in the Hole series, and the free demo is a good way to learn its collapsing grid before staking anything. The Fire in the Hole xBomb slot starts each spin on a 6x3 grid with 64 ways. Every collapse opens one more row, up to 6x6 and 46,656 ways. A collapse can come from a win, from an xBomb wild exploding, or from Wild Mining, so the grid can grow even on spins that have not paid yet.\n\nWild Mining kicks in when three, four or five matching symbols line up horizontally without a win; it awards one, two or three wilds and blows away the rest of the symbols above the bar. The xBomb wild substitutes for any symbol except bonus symbols, explodes after a win (or on a dead spin), clears its neighbours and raises the win multiplier by one for the next collapse.\n\nThe bonus is Lucky Wagon Spins. Three, four or five bonus symbols open two, three or four rows and start the round with three spins, which reset to three every time a coin lands. Coins carry values as multiples of the bet, and the top row reveals enhancers – more coin value, multipliers, dynamite, bags, chests and the dwarf – that switch on when a coin lands directly below them. A bonus buy is available in markets that allow it.\n\nThe RTP is 96.06%, volatility is very high and the max win is 60,000x the stake.\n\nIt suits players who enjoy a grid that builds within a spin and a coin-collect bonus they can follow, and who can accept long gaps between bonuses. Anyone who wants frequent mid-sized wins should look elsewhere.\n\nThe series on the site goes further each time: [Fire in the Hole 2](/slots/nolimit-city/fire-in-the-hole-2) adds buried features at 65,000x, [Fire in the Hole 3](/slots/nolimit-city/fire-in-the-hole-3) brings xHole and a 70,000x cap, and [Fire In The Hole 4](/slots/nolimit-city/fire-in-the-hole-4) reaches 75,000x. Siblings such as [Mental](/slots/nolimit-city/mental) and [San Quentin xWays](/slots/nolimit-city/san-quentin-xways) show the same studio at its most extreme. The honest downside is the trigger: the bonus is where the big numbers live, and reaching it through play can take a long time.",
   "pros": [
-    "Grid expansion is satisfying",
-    "60,000x max win"
+    "Grid expansion from 64 to 46,656 ways is satisfying",
+    "60,000x max win",
+    "Wild Mining helps dead spins turn into collapses",
+    "Full game playable in the official free demo"
   ],
   "cons": [
-    "Bonus hit rate is low"
+    "Bonus hit rate is low",
+    "Very high volatility – long dry spells are normal",
+    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
   ],
   "related": [
     "mental",
@@ -49,7 +53,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-07",
   "author": "editorial-team",
   "releaseDatePrecision": "day",
   "hitRate": 3.85,

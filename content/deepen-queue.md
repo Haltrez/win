@@ -6,18 +6,39 @@ Search Console; when "Next" runs out, take the most-visited slot pages that aren
 classics.
 
 ## Next
-pragmatic-play/starlight-princess-1000
-pragmatic-play/zeus-vs-hades
-hacksaw-gaming/le-pharaoh
-hacksaw-gaming/le-zeus
-hacksaw-gaming/chaos-crew
-hacksaw-gaming/hand-of-anubis
-hacksaw-gaming/rip-city
-nolimit-city/mental
-nolimit-city/san-quentin-xways
-nolimit-city/tombstone-rip
+(empty – the Sunday check-up refills this from Vercel/Search Console; otherwise take the most-visited slot pages not done yet)
 
 ## Done
+pragmatic-play/starlight-princess-1000 – 2026-12-07
+pragmatic-play/zeus-vs-hades – 2026-12-07
+hacksaw-gaming/le-pharaoh – 2026-12-07
+hacksaw-gaming/le-zeus – 2026-12-07
+hacksaw-gaming/chaos-crew – 2026-12-07
+hacksaw-gaming/hand-of-anubis – 2026-12-07
+hacksaw-gaming/rip-city – 2026-12-07
+nolimit-city/mental – 2026-12-07
+nolimit-city/san-quentin-xways – 2026-12-07
+nolimit-city/tombstone-rip – 2026-12-07
+nolimit-city/hot-4-cash – 2026-12-07
+nolimit-city/six-feet-under – 2026-12-07
+nolimit-city/tanked-3-first-blood-2 – 2026-12-07
+hacksaw-gaming/fist-of-destruction-megamultiplier – 2026-12-07
+bgaming/wild-moon-thieves – 2026-12-07
+pragmatic-play/big-bass-hold-and-spinner-megaways – 2026-12-07
+nolimit-city/fire-in-the-hole-xbomb – 2026-12-07
+pragmatic-play/the-dog-house-megaways – 2026-12-07
+hacksaw-gaming/le-viking – 2026-12-07
+nolimit-city/mental-2 – 2026-12-07
+nolimit-city/san-quentin-2-death-row – 2026-12-07
+pragmatic-play/big-bass-bonanza-megaways – 2026-12-07
+pragmatic-play/big-bass-splash-1000 – 2026-12-07
+pragmatic-play/big-bass-bonanza-1000 – 2026-12-07
+pragmatic-play/gates-of-olympus-super-scatter – 2026-12-07
+nolimit-city/das-xboot – 2026-12-07
+nolimit-city/deadwood – 2026-12-07
+nolimit-city/fire-in-the-hole-3 – 2026-12-07
+nolimit-city/duck-hunters – 2026-12-07
+hacksaw-gaming/chaos-crew-2 – 2026-12-07
 pragmatic-play/sugar-rush-1000 – 2026-11-30
 pragmatic-play/sweet-bonanza – 2026-11-30
 hacksaw-gaming/wanted-dead-or-a-wild – 2026-11-30

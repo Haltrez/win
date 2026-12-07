@@ -26,8 +26,8 @@ provider pages, and runs 500–900 words. When the owner shares Search Console q
 
 - [x] Gates of Olympus vs Gates of Olympus 1000: what actually changes – `gates-of-olympus-vs-gates-of-olympus-1000`
 - [x] Sweet Bonanza vs Sweet Bonanza 1000: what actually changes – `sweet-bonanza-vs-sweet-bonanza-1000`
-- [ ] Le Bandit vs Le Pharaoh: which Hacksaw Le game suits you – `le-bandit-vs-le-pharaoh`
-- [ ] 📊 Slots with the lowest RTP (official figures, and why it matters) – `lowest-rtp-slots`
+- [x] Le Bandit vs Le Pharaoh: which Hacksaw Le game suits you – `le-bandit-vs-le-pharaoh` (published 2026-12-07)
+- [x] 📊 Slots with the lowest RTP (official figures, and why it matters) – `lowest-rtp-slots` (published 2026-12-07)
 - [ ] 📊 Slots where the bonus triggers most often (BGaming's published bonus frequency) – `slots-with-most-frequent-bonus`
 - [ ] 📊 Every Hacksaw slot's RTP versions, from highest to lowest – `hacksaw-rtp-versions-list`
 - [ ] Thunderkick slots with 97%+ RTP – `highest-rtp-thunderkick-slots`
@@ -44,7 +44,7 @@ provider pages, and runs 500–900 words. When the owner shares Search Console q
 - [x] 📊 Max-win inflation: how advertised max wins grew by release year – `slot-max-win-inflation`
 - [x] Megaways vs cluster pays: which suits which player – `megaways-vs-cluster-pays`
 - [x] Bonus buy vs natural bonus: what changes and what doesn't – `bonus-buy-vs-natural-bonus`
-- [ ] 📊 Why some new slots publish ~94% RTP (Thunderkick case study, official figures) – `why-some-slots-have-lower-rtp`
+- [x] 📊 Why some new slots publish ~94% RTP (Thunderkick case study, official figures) – `why-some-slots-have-lower-rtp` (published 2026-12-07)
 - [ ] Best low-volatility slots for long sessions (data from our lists) – `best-low-volatility-slots-guide`
 - [x] How slot jackpots work: fixed vs progressive – `how-slot-jackpots-work`
 - [x] Hacksaw's "Le" series explained: Le Bandit to Le Cowboy – `hacksaw-le-series-explained`
@@ -97,8 +97,8 @@ Two per week, top first. Add new decision-page topics at the bottom once the sev
 
 - [x] No-wagering casino bonuses explained – `no-wagering-casino-bonuses-explained`
 - [x] Instant-withdrawal crypto casinos: how fast payouts actually work – `instant-withdrawal-crypto-casinos-explained`
-- [ ] Online slots in Canada: what's legal by province, Ontario's separate market, how to check a licence – `online-slots-in-canada`
-- [ ] Online slots in South Africa: the legal position, payment methods, checking an operator – `online-slots-in-south-africa`
+- [x] Online slots in Canada: what's legal by province, Ontario's separate market, how to check a licence – `online-slots-in-canada` (published 2026-12-07)
+- [x] Online slots in South Africa: the legal position, payment methods, checking an operator – `online-slots-in-south-africa` (published 2026-12-07)
 - [ ] Rakeback vs welcome bonus: which is worth more for a slot player – `rakeback-vs-welcome-bonus`
 - [ ] How to read bonus terms in 5 minutes – `how-to-read-bonus-terms`
 - [ ] Crypto vs card deposits at casinos: fees, speed, limits – `crypto-vs-card-casino-deposits`

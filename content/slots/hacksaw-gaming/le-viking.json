@@ -11,7 +11,8 @@
     "hold-and-win",
     "respins",
     "money-collect",
-    "multipliers"
+    "multipliers",
+    "free-spins"
   ],
   "themes": [
     "animals",
@@ -31,13 +32,16 @@
       "description": "Green and gold clovers boost nearby or all coin values."
     }
   ],
-  "review": "Le Viking puts Smokey in a horned helmet, and this Hacksaw Gaming slot is all about Raid Spins: land six coins of any kind and you enter a hold and win round with three lives, where coins, diamonds and clovers stick until it ends.\n\nEvery new coin, diamond or clover resets you to three lives; three blank respins in a row and it's over. At the end, coins and diamonds reveal cash values (bronze can be as low as 0.2x) and clovers boost what's around them. Familiar format, Hacksaw touches, medium volatility, 10,000x max. Worth a go in the free demo to get a feel for how often the six coins actually line up.",
+  "review": "Le Viking puts Hacksaw Gaming's raccoon Smokey in a horned helmet, and the free demo is the best way to see how often its coin feature actually comes together. The Le Viking slot plays on a 6x5 grid built around collecting coins rather than long line wins.\n\nRaid Spins is the core feature: land six coins of any kind at once in the base game and a hold and win round begins with three lives. Coins, diamonds and both kinds of clover are sticky, and each new one refills you to three lives; three blank respins in a row end the round. At the end every coin and diamond reveals a value: bronze from 0.2x to 4x, silver 5x to 20x, gold 25x to 100x and diamonds 150x to 500x. Then clovers act: a green clover multiplies the coins and diamonds next to it, a gold clover multiplies every one on the grid, by 2x up to 20x.\n\nHacksaw's official page also lists four free spins bonuses triggered by three to six FS scatters: Berserk, Valkyrie, Ragnarök and Journey to Valhalla. They use the same lives system, add sticky grid multipliers that start at x2, x3, x5 or x10 depending on the bonus, and bring in Magic Cauldrons that collect everything in their area. Hearts can raise the number of lives to five. The official page does not mention a bonus buy, and our data lists none.\n\nOur data has no RTP for Le Viking, so we do not quote one; check the game's information screen. Volatility is listed as medium (a third-party rating) and the max win is 10,000x.\n\nThat medium profile suits players who like hold and win rounds and steady sessions more than all-or-nothing chases. If you want the extreme swings of Hacksaw's very high titles, look elsewhere.\n\nIn the Le series, [Le Bandit](/slots/hacksaw-gaming/le-bandit) is also medium with the same 10,000x cap and publishes its RTP at 96.34%, [Le Pharaoh](/slots/hacksaw-gaming/le-pharaoh) goes to 15,000x and [Le King](/slots/hacksaw-gaming/le-king) to 20,000x. [Le Bandit Hold & Win](/slots/hacksaw-gaming/le-bandit-hold-and-win) is the closest match for the coin format, with a lower 2,500x cap.\n\nThe honest downside: the six-coin trigger in the base game can take a while, and without a published RTP in our data you cannot compare its return with the rest of the series.",
   "pros": [
     "High 10,000x win ceiling",
-    "Second route to big wins via respins or jackpots",
+    "Raid Spins with refilling lives and clover multipliers",
+    "Four free spins bonuses with sticky grid multipliers",
     "Full game playable in the official free demo"
   ],
   "cons": [
+    "No RTP stored in our data",
+    "Six-coin trigger can take a while in the base game",
     "Short-session results can differ widely from the long-term average"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1689/{version}/index.html?language=en&channel=desktop&gameid=1689&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
@@ -49,7 +53,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-07",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"
