@@ -1,40 +1,5 @@
 [
   {
-    "name": "Santa's Gifts Frenzy x2500",
-    "provider": "wazdan",
-    "releaseDate": "2026-12-01",
-    "source": "https://wazdan.com/games/santas-gifts-frenzy-x2500",
-    "note": "Festive Gifts Frenzy edition, up to 2,500x"
-  },
-  {
-    "name": "Beware of Bear",
-    "provider": "thunderkick",
-    "releaseDate": "2026-12-02",
-    "source": "https://www.thunderkick.com/games/beware-of-bear/",
-    "note": "Camping-trip bear, Wild Swipe respins"
-  },
-  {
-    "name": "Monopoly Wild Christmas",
-    "provider": "big-time-gaming",
-    "releaseDate": "2026-12-02",
-    "source": "https://www.bigtimegaming.com/news/monopoly-wild-christmas",
-    "note": "Festive Monopoly, 4,096 ways (global launch via Evolution)"
-  },
-  {
-    "name": "Bonanza Billion Merge Up+ X-mas",
-    "provider": "bgaming",
-    "releaseDate": "2026-12-03",
-    "source": "https://www.bgaming.com/games/bonanza-billion-merge-up-x-mas/",
-    "note": "Christmas fruit slot, Merge Up+ mechanic"
-  },
-  {
-    "name": "Crabby's Gold III",
-    "provider": "play-n-go",
-    "releaseDate": "2026-12-03",
-    "source": "https://www.playngo.com/games/crabby's-gold-iii",
-    "note": "Adventure sequel"
-  },
-  {
     "name": "Mad Santa Triple Christmas",
     "provider": "bgaming",
     "releaseDate": "2026-12-08",
@@ -102,5 +67,12 @@
     "provider": "nolimit-city",
     "releaseDate": "2027-01-12",
     "source": "https://nolimitcity.com/games/bowel-of-beelzebub"
+  },
+  {
+    "name": "Crush the Crown",
+    "provider": "thunderkick",
+    "releaseDate": "2027-01-15",
+    "source": "https://www.thunderkick.com/a-royal-rumble-is-coming-to-the-reels/",
+    "note": "Medieval castle siege, cluster pays on an expanding grid"
   }
 ]
