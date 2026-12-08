@@ -31,18 +31,18 @@
       "description": "A Treble Scatter in the triggering combination makes multiplier spots triple on consecutive wins, up to 2,187x."
     }
   ],
-  "review": "Sugar Megarush is Pragmatic Play's new candy slot, and the free demo on this page is the quickest way to see what makes it different from the Sugar Rush games it follows. The grid is not fixed: every spin, each reel shows between four and nine symbols, so the playing area changes shape constantly. There are no paylines. Wins come from clusters of five or more matching symbols touching each other, and the biggest clusters of fifteen or more pay up to 150x the bet.\n\nThe core mechanic is the marked spot. When a cluster wins, its symbols explode and their positions are marked. New symbols tumble down into the gaps, and if a fresh winning symbol lands on a marked spot during the same spin, that spot gains a multiplier. It starts at 2x and doubles with each further win on the same position, up to a cap of 2,048x.\n\nThree or more scatters trigger the bonus game with 10 to 30 initial free spins, depending on how many scatters landed. During free spins the marked spots and their multipliers stay on the grid until the feature ends, which is where the multipliers can stack up. If one of the triggering scatters is a Treble Scatter, Treble Free Spins start instead: multiplier spots triple on consecutive wins rather than doubling, and can reach 2,187x.\n\nThe default RTP is 96.53%. Pragmatic Play has not published a volatility rating or a maximum win for this game on its site, so we do not state them; the in-game information screen is the place to check them for the version you are playing. Multipliers only pay off when wins repeat on the same spots, so expect quiet stretches between the big tumble chains; it suits players who are comfortable with swings.\n\nCompared with Sugar Rush and Sugar Rush 1000, which keep a fixed 7x7 grid and multiplier spots that build in a similar way, Sugar Megarush adds the shifting reel sizes and the Treble Scatter twist, and raises the multiplier cap. The honest downside: the changing grid makes it harder to read where multipliers will land, and in the base game the marks vanish each spin, so most sessions are quiet until the bonus hits.",
+  "review": "Sugar Megarush is a Pragmatic Play candy slot whose grid changes shape on every spin, and the free demo is the simplest way to get used to it. Each reel shows anywhere from four to nine symbols. There are no paylines: clusters of five or more matching symbols pay, up to 150x the bet for fifteen or more.\n\nWinning symbols explode and mark their positions. Replacements tumble in, and if another winning symbol explodes on a marked spot within the same spin, that spot picks up a multiplier. It starts at 2x and doubles with every repeat, up to 2,048x. Because the reels resize, a multiplier can be pushed out of place; it then drops to a new position or, when every spot is already marked, boosts the lowest multiplier on the board. In the base game all of this is wiped when the spin ends.\n\nThree to seven scatters start the bonus with 10 to 30 initial free spins, scaled by the number of scatters. Marked spots and their multipliers stay put until the feature ends. If one of the triggering scatters is a Treble Scatter, Treble Free Spins begin instead: spot values triple on consecutive wins and can climb to 2,187x. Pragmatic's page does not mention retriggers or a bonus buy.\n\nThe published RTP is 96.53%, and the provider's page shows no lower RTP versions. It also gives no volatility rating and no maximum win, so we leave both blank rather than guess.\n\nThe Sugar Megarush slot suits players who enjoy multipliers building across a bonus round and can sit through quiet base-game stretches. It is a poor fit for short sessions on a small balance, because most of the value is concentrated in the free spins.\n\nOn the site, [Sugar Rush](/slots/pragmatic-play/sugar-rush) is the original fixed 7x7 version with spot multipliers capped at 128x and a 5,000x top prize, [Sugar Rush 1000](/slots/pragmatic-play/sugar-rush-1000) lifts the spot cap to 1,024x and the ceiling to 25,000x, and [Sugar Rush Super Scatter](/slots/pragmatic-play/sugar-rush-super-scatter) adds Super Scatters worth up to 50,000x. Megarush is the only one of them whose grid changes size.\n\nThe honest downside is readability: with reel heights moving every spin it is hard to follow where multipliers sit, and the missing volatility and max win figures make it harder to compare.",
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20mgsugarush&lang=en&cur=USD&jurisdiction=99",
   "pros": [
-    "Marked-spot multipliers double up to 2,048x, or 2,187x in Treble Free Spins",
-    "Reel sizes change every spin, so the grid never looks the same",
-    "Bonus keeps every multiplier spot in place until the feature ends",
-    "Official free demo with the same maths as the real game"
+    "Spot multipliers double up to 2,048x, or triple up to 2,187x in Treble Free Spins",
+    "Reels show four to nine symbols each spin, so the grid keeps changing",
+    "Marked spots and multipliers stay for the whole bonus round",
+    "Above-average 96.53% RTP and an official free demo"
   ],
   "cons": [
-    "Base-game multipliers reset at the end of each spin",
-    "Volatility and max win are not published by Pragmatic Play",
-    "Shifting reels make multiplier positions hard to plan around"
+    "Base-game marks and multipliers reset after every spin",
+    "Pragmatic Play publishes no volatility rating or max win for it",
+    "Shifting reel heights make multiplier positions hard to follow"
   ],
   "image": "/thumbs/pragmatic-play/sugar-megarush.webp",
   "related": [],
@@ -51,7 +51,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-11-23",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-08",
   "addedAt": "2026-11-23",
   "author": "editorial-team"
 }

@@ -6,14 +6,6 @@ Search Console; when "Next" runs out, take the most-visited slot pages that aren
 classics.
 
 ## Next
-pragmatic-play/sugar-megarush
-advantplay/aztec-temple-awakening
-thunderkick/1429-uncharted-seas
-hacksaw-gaming/le-fisherman
-pragmatic-play/sugar-rush-super-scatter
-advantplay/disco-777-hold-and-win
-nolimit-city/fire-in-the-hole-4
-pragmatic-play/double-mummys-jewels-1000
 pragmatic-play/gates-of-olympus-2500
 pragmatic-play/sweet-bonanza-super-scatter
 hacksaw-gaming/croco-clover
@@ -37,6 +29,14 @@ wazdan/30-coins-grand-gold-edition
 (then the most-visited slot pages not done yet)
 
 ## Done
+pragmatic-play/sugar-megarush – 2026-12-08
+advantplay/aztec-temple-awakening – 2026-12-08
+thunderkick/1429-uncharted-seas – 2026-12-08
+hacksaw-gaming/le-fisherman – 2026-12-08
+pragmatic-play/sugar-rush-super-scatter – 2026-12-08
+advantplay/disco-777-hold-and-win – 2026-12-08
+nolimit-city/fire-in-the-hole-4 – 2026-12-08
+pragmatic-play/double-mummys-jewels-1000 – 2026-12-08
 pragmatic-play/starlight-princess-1000 – 2026-12-07
 pragmatic-play/zeus-vs-hades – 2026-12-07
 hacksaw-gaming/le-pharaoh – 2026-12-07
