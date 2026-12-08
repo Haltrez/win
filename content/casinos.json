@@ -2035,5 +2035,111 @@
       "wagering": "40x bonus"
     },
     "cta": "Claim 250% bonus"
+  },
+  {
+    "slug": "gamdom",
+    "name": "Gamdom",
+    "promoCode": "SCATTERDROP",
+    "logo": "/casinos/gamdom.webp",
+    "licenses": [
+      "Anjouan ALSI-152406043-FI4 (Moon Revolution Limitada)"
+    ],
+    "geos": [
+      "*",
+      "!AW",
+      "!AT",
+      "!AU",
+      "!BE",
+      "!BQ",
+      "!CW",
+      "!DK",
+      "!FR",
+      "!GF",
+      "!PF",
+      "!DE",
+      "!GG",
+      "!GI",
+      "!GR",
+      "!HU",
+      "!IM",
+      "!IR",
+      "!JE",
+      "!LV",
+      "!LT",
+      "!LI",
+      "!LU",
+      "!MT",
+      "!MQ",
+      "!YT",
+      "!MM",
+      "!KP",
+      "!NL",
+      "!PT",
+      "!PR",
+      "!RE",
+      "!RS",
+      "!SK",
+      "!SI",
+      "!ES",
+      "!SE",
+      "!US",
+      "!GB",
+      "!NZ"
+    ],
+    "links": {
+      "default": "https://gamdom.com/r/scatterdrop"
+    },
+    "bonus": {
+      "default": "15% boosted rakeback for your first 7 days – claim it on the Rewards page within 6 hours of signing up"
+    },
+    "terms": "18+. New players only. Claim within 6 hours of registering. T&Cs apply.",
+    "providers": [
+      "pragmatic-play",
+      "hacksaw-gaming",
+      "nolimit-city",
+      "bgaming",
+      "big-time-gaming",
+      "netent",
+      "play-n-go",
+      "relax-gaming",
+      "pg-soft",
+      "evolution"
+    ],
+    "rating": 0.29,
+    "pros": [
+      "15% boosted rakeback on every bet for your first week",
+      "Crypto withdrawals usually in 5 minutes to 1 hour (per Gamdom's help centre)",
+      "Pragmatic Play, Hacksaw, Nolimit City, NetEnt, Play'n GO and Evolution live"
+    ],
+    "cons": [
+      "Anjouan licence, a lighter regulator than MGA or UKGC",
+      "The boosted rakeback must be claimed within 6 hours of signing up",
+      "Withdrawals are crypto only, in the same coin you deposited"
+    ],
+    "offer": {
+      "default": {
+        "title": "15% rakeback",
+        "sub": "Boosted for your first 7 days. Claim it within 6 hours of signing up."
+      }
+    },
+    "facts": [
+      "Anjouan licence",
+      "Crypto, cards and bank deposits"
+    ],
+    "trust": {
+      "regulator": "Anjouan",
+      "since": 2016,
+      "payout": "Crypto in 5 min–1 hour",
+      "payments": [
+        "Crypto",
+        "Cards",
+        "Bank",
+        "Gift cards"
+      ],
+      "support": "Help centre",
+      "kyc": "Not needed to play, deposit or withdraw unless requested",
+      "checked": "2026-12-08"
+    },
+    "cta": "Get 15% rakeback"
   }
 ]
