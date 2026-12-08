@@ -2141,5 +2141,90 @@
       "checked": "2026-12-08"
     },
     "cta": "Get 15% rakeback"
+  },
+  {
+    "slug": "maxxed",
+    "name": "Maxxed",
+    "logo": "/casinos/maxxed.webp",
+    "licenses": [
+      "Anjouan (see the casino's site for licence details)"
+    ],
+    "geos": [
+      "*",
+      "!AT",
+      "!AU",
+      "!AW",
+      "!BE",
+      "!BQ",
+      "!CW",
+      "!DE",
+      "!DK",
+      "!ES",
+      "!FR",
+      "!GB",
+      "!GF",
+      "!GG",
+      "!GI",
+      "!GR",
+      "!HU",
+      "!IM",
+      "!IR",
+      "!JE",
+      "!KP",
+      "!LI",
+      "!LT",
+      "!LU",
+      "!LV",
+      "!MM",
+      "!MQ",
+      "!MT",
+      "!NL",
+      "!NZ",
+      "!PF",
+      "!PR",
+      "!PT",
+      "!RE",
+      "!RS",
+      "!SE",
+      "!SI",
+      "!SK",
+      "!SX",
+      "!US",
+      "!YT"
+    ],
+    "links": {
+      "default": "https://mxd.vordyne.com/?mid=398969_2292710"
+    },
+    "bonus": {
+      "default": "Pick your welcome: 20% cashback, 2,500 free spins or a $2,500 free bet – full terms on Maxxed's Rewards page"
+    },
+    "terms": "18+. New players only. Full terms on Maxxed's Rewards page. T&Cs apply.",
+    "providers": [],
+    "rating": 0.28,
+    "pros": [
+      "Choose your own welcome offer: cashback, free spins or a sports free bet",
+      "Casino and sportsbook in one account",
+      "Crypto casino"
+    ],
+    "cons": [
+      "Anjouan licence, a lighter regulator than MGA or UKGC",
+      "New brand, so it has a short track record",
+      "Check the wagering on your chosen welcome offer on the Rewards page before you claim it"
+    ],
+    "offer": {
+      "default": {
+        "title": "Pick your welcome",
+        "sub": "20% cashback, 2,500 free spins or a $2,500 free bet. Full terms on the Rewards page."
+      }
+    },
+    "facts": [
+      "Anjouan licence",
+      "Casino + sportsbook"
+    ],
+    "trust": {
+      "regulator": "Anjouan",
+      "checked": "2026-12-08"
+    },
+    "cta": "Pick your welcome"
   }
 ]
