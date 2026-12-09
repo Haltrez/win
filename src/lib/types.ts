@@ -105,6 +105,8 @@ export interface Casino {
   /** Sweepstakes/social brand: pop-up and cards avoid real-money wording. */
   sweeps?: boolean;
   logoLight?: boolean;
+  /** The operator's terms forbid VPN use (e.g. Stake ToS 14.4): never show the "VPN-friendly" label. */
+  vpnForbidden?: boolean;
   /** Promo code from the affiliate manager, shown on the tile with a copy button. */
   promoCode?: string;
   /** Short ribbon on the casino tile, e.g. "Exclusive". Keep it true. */

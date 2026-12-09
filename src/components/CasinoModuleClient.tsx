@@ -141,7 +141,7 @@ export function CasinoModuleClient({ casinos, title, context, slotName, t, all }
                       {o.sub ? <p className="casino-offer-sub">{o.sub}</p> : null}
                     </a>
                     {c.trust ? <ul className="casino-trust">{trustPills(c.trust).map((p) => <li key={p} className={p.startsWith('+') ? 'pos' : undefined}>{p.replace(/^\+/, '')}</li>)}</ul> : null}
-                    {!c.sweeps ? <p className="casino-vpn">★ {L.vpn}</p> : null}
+                    {!c.sweeps && !c.vpnForbidden ? <p className="casino-vpn">★ {L.vpn}</p> : null}
                     <a className="btn btn-primary casino-get" href={`/go/${c.slug}?src=all-partners`} rel="sponsored nofollow noopener" target="_blank" data-event="affiliate_click">{c.cta ?? ctaFor(o.title, L.getBonus)}</a>
                     <p className="casino-unavail-line">{L.unavailable}</p>
                   </li>

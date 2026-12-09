@@ -2226,5 +2226,98 @@
       "checked": "2026-12-08"
     },
     "cta": "Pick your welcome"
+  },
+  {
+    "slug": "stake",
+    "name": "Stake",
+    "promoCode": "SCATTERDROP",
+    "vpnForbidden": true,
+    "logo": "/casinos/stake.webp",
+    "licenses": [
+      "Curaçao Gaming Authority OGL/2024/1451/0918 (Medium Rare N.V.)"
+    ],
+    "geos": [
+      "*",
+      "!AF",
+      "!CA-AB",
+      "!AR",
+      "!AT",
+      "!AU",
+      "!BE",
+      "!BR",
+      "!KY",
+      "!CO",
+      "!HR",
+      "!CU",
+      "!CW",
+      "!CZ",
+      "!CY",
+      "!CD",
+      "!DK",
+      "!FR",
+      "!DE",
+      "!GR",
+      "!IR",
+      "!IQ",
+      "!IE",
+      "!IL",
+      "!IT",
+      "!LR",
+      "!LY",
+      "!LT",
+      "!MT",
+      "!MX",
+      "!NL",
+      "!KP",
+      "!CA-ON",
+      "!PE",
+      "!PL",
+      "!PT",
+      "!RS",
+      "!SK",
+      "!ZA",
+      "!SS",
+      "!ES",
+      "!SD",
+      "!SY",
+      "!SE",
+      "!GB",
+      "!US",
+      "!ZW"
+    ],
+    "links": {
+      "default": "https://stake.com/?offer=scatterdrop&c=GUEXzwTl"
+    },
+    "bonus": {
+      "default": "Lifetime rakeback with welcome code SCATTERDROP – enter it when you register, or within 24 hours in Settings > Offers > Welcome Code"
+    },
+    "terms": "18+. New players only. Enter the welcome code within 24 hours of registering. T&Cs apply.",
+    "providers": [],
+    "rating": 0.275,
+    "pros": [
+      "Lifetime rakeback when you register with the welcome code SCATTERDROP",
+      "Forgot the code? You can still add it within 24 hours in Settings > Offers > Welcome Code",
+      "Casino and sportsbook in one account"
+    ],
+    "cons": [
+      "Curaçao licence, a lighter regulator than MGA or UKGC",
+      "Not available in the US, UK, most of the EU, Australia, Brazil, Mexico and other restricted countries",
+      "Stake's terms ban VPNs: play only from a country it accepts"
+    ],
+    "offer": {
+      "default": {
+        "title": "Lifetime rakeback",
+        "sub": "Use welcome code SCATTERDROP when you sign up."
+      }
+    },
+    "facts": [
+      "Curaçao licence",
+      "Casino + sportsbook"
+    ],
+    "trust": {
+      "regulator": "Curaçao",
+      "checked": "2026-12-09"
+    },
+    "cta": "Get rakeback"
   }
 ]
