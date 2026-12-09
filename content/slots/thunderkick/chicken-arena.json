@@ -1,0 +1,64 @@
+{
+  "slug": "chicken-arena",
+  "name": "Chicken Arena",
+  "provider": "thunderkick",
+  "rtp": 94.21,
+  "volatility": "high",
+  "maxWin": 10000,
+  "releaseDate": null,
+  "reels": "7 reels",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "animals",
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Cluster pays",
+      "description": "Clusters of 5+ matching symbols win on the 7x7 grid."
+    },
+    {
+      "name": "Avalanche",
+      "description": "Winning symbols are removed and new ones fall in."
+    },
+    {
+      "name": "Multiplier Wilds",
+      "description": "Wilds that boost the wins they join."
+    },
+    {
+      "name": "Mystery Rooster",
+      "description": "A special symbol with an unpredictable outcome."
+    },
+    {
+      "name": "Bonus Game",
+      "description": "Retriggers and progressive Wild upgrades."
+    }
+  ],
+  "review": "Chicken Arena is a Thunderkick slot set in a Roman-style arena where gladiator chickens fight under the eye of their ruler Caesar, and the free demo is the easiest way to see how its cluster wins and wilds work together. It plays on a 7x7 grid with no paylines: wins come from clusters of five or more matching symbols.\n\nEvery win triggers an Avalanche. The winning symbols are removed and new ones fall into the gaps, so a single spin can produce several wins in a row. Multiplier Wilds join clusters and raise the value of the wins they are part of, and the Mystery Rooster is a special symbol whose outcome Thunderkick describes only as unpredictable. The provider's page does not give the multiplier values or explain exactly what the Mystery Rooster can turn into, so the paytable inside the demo is the place to check.\n\nThe Bonus Game is where the game is built to pay. It can be retriggered, and its Wilds upgrade step by step as the feature goes on. Thunderkick does not publish the trigger rule or the number of bonus spins on its game page.\n\nThe published figures are a 94.21% RTP, high volatility and a 10,000x maximum win. That RTP is below the 96% many players look for, so expect slightly less back over the long run than from most newer releases.\n\nThe Chicken Arena slot suits players who like cluster grids with cascading wins and are comfortable with long quiet spells while waiting for the bonus. It is a weaker choice for short sessions on a small balance.\n\nFrom the same studio, [Esqueleto Explosivo 3](/slots/thunderkick/esqueleto-explosivo-3) is another grid game with dropping symbols and multipliers, and [King of the Party](/slots/thunderkick/king-of-the-party) uses scatter pays instead of clusters with a 5,000x ceiling.\n\nThe honest downside: a below-average RTP combined with high volatility means most of the game's value sits in a bonus round whose rules Thunderkick only partly explains.",
+  "pros": [
+    "Cluster pays on a 7x7 grid with Avalanche wins, so one spin can chain several wins",
+    "Multiplier Wilds and the Mystery Rooster add variety to the base game",
+    "Bonus Game with retriggers and Wilds that upgrade as it goes, up to a 10,000x max win"
+  ],
+  "cons": [
+    "Below-average 94.21% published RTP",
+    "High volatility: much of the value sits in the Bonus Game",
+    "Thunderkick's page gives no multiplier values, bonus trigger rule or spin count"
+  ],
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g116-94&operatorId=2&playMode=demo",
+  "image": "/thumbs/thunderkick/chicken-arena.webp",
+  "related": [],
+  "sources": [
+    "https://www.thunderkick.com/games/chicken-arena/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "author": "editorial-team",
+  "addedAt": "2026-12-09"
+}
