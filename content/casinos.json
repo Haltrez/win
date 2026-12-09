@@ -617,7 +617,7 @@
     "name": "MetaWin",
     "logo": "/casinos/metawin.webp",
     "licenses": [
-      "Licence details on the casino's site"
+      "Anjouan ALSI-202602025-FI1 (Rivolo Limited)"
     ],
     "geos": [
       "*",
@@ -631,9 +631,9 @@
       "default": "https://affiliates-link.metawin.com/fyGggh4Z?campaign=Scatterdrop"
     },
     "bonus": {
-      "default": "Crypto casino – play with your crypto wallet"
+      "default": "30% of every deposit back as Prize Funds"
     },
-    "terms": "18+. T&Cs apply.",
+    "terms": "18+. Prize Funds only usable when your cash balance is 0. T&Cs apply.",
     "providers": [
       "avatarux",
       "bgaming",
@@ -657,13 +657,15 @@
     ],
     "rating": 0.35,
     "pros": [
+      "30% of every deposit back as Prize Funds",
+      "20 free spins every Friday",
       "Crypto-first casino"
     ],
-    "cta": "Play at MetaWin",
+    "cta": "Get 30% back",
     "offer": {
       "default": {
-        "title": "Crypto casino",
-        "sub": "Play with your crypto wallet"
+        "title": "30% back as Prize Funds",
+        "sub": "On every deposit, for the $2k Daily Drop. Until 1 Jan 2027."
       }
     },
     "facts": [
@@ -678,7 +680,7 @@
         "Cards via MoonPay"
       ],
       "support": "In-site chat, replies within 12 h",
-      "checked": "2026-12-02",
+      "checked": "2026-12-09",
       "kyc": "None for crypto wallet play; ID, age and address checks only if you buy crypto via MoonPay"
     },
     "cons": [
