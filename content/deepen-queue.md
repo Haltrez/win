@@ -6,14 +6,6 @@ Search Console; when "Next" runs out, take the most-visited slot pages that aren
 classics.
 
 ## Next
-pragmatic-play/gates-of-olympus-2500
-pragmatic-play/sweet-bonanza-super-scatter
-hacksaw-gaming/croco-clover
-hacksaw-gaming/ghost-vision
-pragmatic-play/777-rush
-thunderkick/king-of-the-party
-relax-gaming/money-train-2
-pragmatic-play/book-of-tut-megaways
 bgaming/elvis-frog-in-vegas
 advantplay/cai-shen-fortune
 pragmatic-play/lucky-tiger-1000
@@ -27,6 +19,16 @@ hacksaw-gaming/miami-mayhem
 bgaming/slot-machine
 wazdan/30-coins-grand-gold-edition
 (then the most-visited slot pages not done yet)
+
+## Done – 2026-12-09
+pragmatic-play/gates-of-olympus-2500
+pragmatic-play/sweet-bonanza-super-scatter
+hacksaw-gaming/croco-clover
+hacksaw-gaming/ghost-vision
+pragmatic-play/777-rush
+thunderkick/king-of-the-party
+relax-gaming/money-train-2
+pragmatic-play/book-of-tut-megaways
 
 ## Done
 pragmatic-play/sugar-megarush – 2026-12-08

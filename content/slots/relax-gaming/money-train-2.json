@@ -29,13 +29,16 @@
       "description": "Collector, Payer, Sniper and Necromancer symbols interact to boost values."
     }
   ],
-  "review": "Still the yardstick for money-cart bonuses. The fun is in the persistent special symbols: Collectors, Payers, Snipers and the Necromancer all stay on the grid and set each other off, so no two bonuses play out the same way.\n\nIt's very volatile, and plenty of bonuses end small. But it's one of the few games where even a weak bonus is fun to watch. Up to 50,000x, 96.4% RTP. There's no demo here, so look for it at a casino that offers one.",
+  "review": "Money Train 2 is a Relax Gaming western slot about a gang of train robbers, and since no official free demo is embedded on this page yet, this review relies on the rules Relax publishes for it. The base game is a standard reel slot whose main job is to land three or more scatters, which start the Money Cart Bonus Round.\n\nThe bonus is a respin round with only bonus symbols in play. It starts with three spins, and each symbol that lands adds to what can be won. Scatters carrying a value add that value to the total. Special characters do the rest: the Payer adds her own value to the pot, the Sniper doubles the values of up to eight symbols, and the Collector sums all the values on the grid and adds his own. Persistent versions of these characters activate on every spin, while non-persistent ones fire once and stop, until the Necromancer lands and brings them back to life. When a reel fills completely, another column is added, giving the remaining spins more room.\n\nRelax also offers a Buy feature that goes straight to the bonus round where it is permitted. Bets on the product page run from 0.10 to 20 euros.\n\nRelax's page confirms the 50,000x maximum win and lists a German RTP of 90%. It does not show the standard RTP, volatility rating, reel layout or payline count. The 96.4% RTP, very high volatility, 5x4 grid and 40 paylines shown on this page come from our earlier game sheet and are not yet confirmed by Relax, so treat them with caution.\n\nThe Money Train 2 slot suits players who enjoy feature-heavy bonus rounds where symbols interact, and who accept that the base game is mostly a wait for the trigger. It is a poor fit for short sessions, because almost all of the value sits in the bonus round.\n\nIts sequel [Money Train 3](/slots/relax-gaming/money-train-3) keeps the persistent-symbol formula, adds new special symbols and doubles the cap to 100,000x.\n\nThe honest downside is how much rides on the Money Cart round: a bonus that collects few symbols can end quickly with a small total, and the German version's 90% RTP shows how much the return can differ between markets.",
   "pros": [
-    "Best-in-class bonus design",
-    "50,000x max win"
+    "Money Cart bonus where Collector, Payer, Sniper and Necromancer symbols interact",
+    "Filling a reel adds an extra column, and the official max win is 50,000x",
+    "A Buy feature leads straight to the bonus round where it is permitted"
   ],
   "cons": [
-    "Bonus can be expensive to reach"
+    "No official free demo on the site yet",
+    "Relax's page lists only a 90% German RTP; the standard RTP is not shown there",
+    "Most of the value sits in the bonus, so the base game can feel empty"
   ],
   "related": [
     "money-train-3",
@@ -45,11 +48,12 @@
   "demoUrl": null,
   "image": "/thumbs/relax-gaming/money-train-2.webp",
   "sources": [
+    "https://relax-gaming.com/products/casino/moneytrain2",
     "Provider game sheet / in-game info screen (verify before launch)"
   ],
   "verified": false,
-  "lastVerified": null,
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-09",
+  "updatedAt": "2026-12-09",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

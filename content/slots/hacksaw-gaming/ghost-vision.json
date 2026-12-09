@@ -36,16 +36,17 @@
       "description": "Four free spins symbols award ten free spins that collect symbols to replace progressively."
     }
   ],
-  "review": "Ghost Vision is a Hacksaw Gaming slot about a black-ops unit, released on 19 November 2026 with a 96% RTP, high volatility (4 out of 5) and a 10,000x maximum win. The core mechanic is SwitchSpins: a Ghost Vision symbol triggers a respin that selects up to ten paying symbol types and replaces them with wilds, and more Ghost Vision symbols can award further respins and more replacements. Fill the entire grid with wilds and you win the maximum prize.\n\nThree free spins symbols trigger Operation Black Rain, ten free spins with an increased chance of SwitchSpins, while four trigger Project Iron Curtain, ten free spins that progressively collect symbols to replace. Hacksaw also publishes 94%, 92% and 86% RTP versions, so check the setting at your casino. Try the free demo to see how fast a grid fills; it suits players who like Hacksaw's paylines games with one strong gimmick.",
+  "review": "Ghost Vision is a Hacksaw Gaming slot about a classified black-ops unit, released on 19 November 2026, and the free demo is the clearest way to understand its SwitchSpins mechanic, which works differently from an ordinary respin. Wins are paid on paylines.\n\nEverything revolves around the Ghost Vision symbol. When one lands, it triggers a respin called SwitchSpins: the game selects up to ten paying symbol types and replaces them with wilds. Further Ghost Vision symbols during that sequence award more respins and select more symbols for replacement, so the share of the grid turning wild can grow step by step. If the entire grid fills with wilds, the maximum prize of 10,000x is paid.\n\nTwo free spins rounds sit on top. Three FS symbols trigger Operation Black Rain, ten free spins with an increased chance of SwitchSpins. Four FS symbols trigger Project Iron Curtain, ten free spins that progressively collect symbols to be replaced in SwitchSpins, so later sequences in the round can turn more of the grid wild. Hacksaw's page does not mention retriggers or a bonus buy, so we leave them out.\n\nHacksaw rates the volatility 4 out of 5, sets the maximum win at 10,000x and publishes a 96% RTP, with 94%, 92% and 86% versions also available to casinos. That spread is wide, so the info screen is worth checking before real-money play.\n\nThe Ghost Vision slot suits players who like one strong mechanic they can follow spin by spin and who are comfortable with the swings a 4-out-of-5 rating implies. It is less suited to small balances, because high volatility means many spins return little.\n\nOn the site, [Chaos Crew](/slots/hacksaw-gaming/chaos-crew) is an earlier Hacksaw paylines game built around multiplying wilds that also tops out at 10,000x, and [Chaos Crew 2](/slots/hacksaw-gaming/chaos-crew-2) pushes the same idea to very high volatility and a 20,000x cap.\n\nThe honest downside: the official page lists no base-game feature other than the Ghost Vision symbol, so spins without one are plain payline spins with little else going on.",
   "demoUrl": "https://static-live.hacksawgaming.com/2528/{version}/index.html?language=en&channel=desktop&gameid=2528&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "SwitchSpins turn up to ten paying symbol types into wilds, and a full wild grid pays the 10,000x max",
+    "Two distinct bonuses: Operation Black Rain (more SwitchSpins) and Project Iron Curtain (collected symbols)",
+    "Volatility (4/5), max win and RTP all published by Hacksaw, with an official free demo"
   ],
   "cons": [
-    "Casinos can run versions as low as 86.00% RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "Casinos can run versions as low as 86% RTP instead of the standard 96%",
+    "High 4/5 volatility makes sessions swingy on small balances",
+    "Little happens in the base game unless a Ghost Vision symbol lands"
   ],
   "image": "/thumbs/hacksaw-gaming/ghost-vision.webp",
   "related": [],
@@ -53,8 +54,8 @@
     "https://www.hacksawgaming.com/games/ghost-vision"
   ],
   "verified": true,
-  "lastVerified": "2026-11-23",
-  "updatedAt": "2026-11-23",
+  "lastVerified": "2026-12-09",
+  "updatedAt": "2026-12-09",
   "addedAt": "2026-11-23",
   "author": "editorial-team"
 }
