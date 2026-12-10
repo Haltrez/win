@@ -1,0 +1,59 @@
+{
+  "slug": "hellmageddon",
+  "name": "Hellmageddon",
+  "provider": "hacksaw-gaming",
+  "rtp": 96.0,
+  "rtpVariants": [
+    94.0,
+    92.0,
+    86.0
+  ],
+  "volatility": "medium",
+  "maxWin": 10000,
+  "releaseDate": "2026-12-03",
+  "releaseDatePrecision": "day",
+  "winType": "Ways",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "CoinWays",
+      "description": "Coins in a ways formation fill each reel's Coin Bar, and the bars multiply left to right for the final win."
+    },
+    {
+      "name": "Dynamite symbols",
+      "description": "Up to five can land per spin, each adding up to 10x to the Coins next to it."
+    },
+    {
+      "name": "Two free spins bonuses",
+      "description": "Three FS symbols give Hellcation and four give Tandemonium, each with 10 free spins."
+    }
+  ],
+  "review": "Hellmageddon is a Hacksaw Gaming slot built around CoinWays, and you can try it in the free demo before playing anywhere for real. Coins that land in a ways-to-win formation from the leftmost reel add their values to a Coin Bar on each reel, and those bars are then multiplied together from left to right. Up to five Dynamite symbols can land in one spin, adding up to 10x to every Coin next to them.\n\nThere are two free spins bonuses. Three FS symbols start Hellcation, 10 free spins with a higher chance of Coins and Dynamite. Four FS symbols start Tandemonium, 10 free spins where every spin is assured at least one Coin and one Dynamite. Hacksaw rates volatility 3 out of 5 and caps the max win at 10,000x. The top RTP is 96%, but casinos can run versions as low as 86%, so check the game info before you play.",
+  "demoUrl": "https://static-live.hacksawgaming.com/2521/{version}/index.html?language=en&channel=desktop&gameid=2521&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
+  "pros": [
+    "High 10,000x win ceiling",
+    "Lower volatility suits longer, steadier sessions",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Casinos can run versions as low as 86.00% RTP",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/hacksaw-gaming/hellmageddon.webp",
+  "related": [],
+  "sources": [
+    "https://www.hacksawgaming.com/games/hellmageddon"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "addedAt": "2026-12-10",
+  "author": "editorial-team"
+}
