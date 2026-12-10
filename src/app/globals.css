@@ -921,3 +921,17 @@ html[data-consent="ask"] .ag-plain { display: none; }
   .demo:fullscreen iframe { width: calc(100% / .85); height: calc(100% / .85); transform: scale(.85); transform-origin: 0 0; }
   .demo:-webkit-full-screen iframe { width: calc(100% / .85); height: calc(100% / .85); transform: scale(.85); transform-origin: 0 0; }
 }
+
+/* Demo toolbar: our Full screen / Exit button sits in its own strip outside the game,
+   so it never covers the game's own corner buttons (menu, settings close). */
+.demo.playing { display: flex; flex-direction: column; }
+.demo.playing iframe { flex: 1 1 auto; min-height: 0; height: auto; }
+.demo-bar { flex: 0 0 auto; display: flex; justify-content: flex-end; align-items: center; padding: 4px 8px; background: #0b0f16; border-top: 1px solid rgba(255,255,255,.08); }
+.demo-bar .demo-fs, .demo-fake-fs .demo-bar .demo-fs, .demo:fullscreen .demo-bar .demo-fs { position: static; top: auto; right: auto; bottom: auto; opacity: 1; min-height: 36px; padding: 4px 12px; }
+.demo-fake-fs .demo-bar, .demo:fullscreen .demo-bar { order: -1; border-top: 0; border-bottom: 1px solid rgba(255,255,255,.08); padding-top: max(4px, env(safe-area-inset-top)); padding-right: max(8px, env(safe-area-inset-right)); }
+.demo:-webkit-full-screen .demo-bar { order: -1; border-top: 0; border-bottom: 1px solid rgba(255,255,255,.08); padding-top: max(4px, env(safe-area-inset-top)); }
+.demo:-webkit-full-screen .demo-bar .demo-fs { position: static; opacity: 1; }
+/* Phones in full screen: the game is scaled to 85%, so its layout height must be the space under the toolbar / .85. */
+@media (hover: none) and (pointer: coarse) {
+  .demo.demo-fake-fs.playing iframe, .demo.playing:fullscreen iframe, .demo.playing:-webkit-full-screen iframe { flex: 0 0 auto; height: calc((100% - 41px - max(4px, env(safe-area-inset-top))) / .85); }
+}

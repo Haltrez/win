@@ -100,7 +100,9 @@ export function DemoEmbed({ name, url, providerName, launchPath, image, cta, ext
       {on ? (
         <>
         <iframe src={src ?? undefined} title={fill(L.iframeTitle)} allow="fullscreen; autoplay" allowFullScreen sandbox="allow-scripts allow-same-origin allow-popups allow-forms allow-pointer-lock" />
-        <button className="demo-fs" onClick={fullscreen} aria-label={fs === 'off' ? L.fullscreen.replace('⤢ ', '') : L.exitFs}>{fs === 'off' ? L.fullscreen : '✕'}</button>
+        <div className="demo-bar">
+          <button className="demo-fs" onClick={fullscreen} aria-label={fs === 'off' ? L.fullscreen.replace('⤢ ', '') : L.exitFs}>{fs === 'off' ? L.fullscreen : `✕ ${L.exitFs}`}</button>
+        </div>
         {cta?.casinos.length || isCtaTest() ? <DemoCta casinos={cta?.casinos ?? []} slotName={name} slotKey={cta?.slotKey ?? name} t={ctaT} /> : null}
         </>
       ) : (
