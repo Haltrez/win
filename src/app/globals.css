@@ -935,8 +935,14 @@ html[data-consent="ask"] .ag-plain { display: none; }
 @media (hover: none) and (pointer: coarse) {
   .demo.demo-fake-fs.playing iframe, .demo.playing:fullscreen iframe, .demo.playing:-webkit-full-screen iframe { flex: 0 0 auto; height: calc((100% - 41px - max(4px, env(safe-area-inset-top))) / .85); }
 }
-/* iPhone "full screen" is the page filling the window: Safari's floating address bar overlays the bottom,
-   covering the game's bet controls. Keep the game above it. */
+/* iPhone "full screen" is the page filling the window. Safari already keeps it above its address bar
+   (100dvh), so no bottom reserve: an extra one left a black gap (owner, 11 Dec 2026). */
 @media (hover: none) and (pointer: coarse) {
-  .demo.demo-fake-fs { padding-bottom: max(72px, calc(env(safe-area-inset-bottom) + 40px)); }
+  .demo.demo-fake-fs { padding-bottom: 0; }
+}
+/* Slimmer full-screen toolbar so the game gets the height. */
+.demo-fake-fs .demo-bar, .demo:fullscreen .demo-bar, .demo:-webkit-full-screen .demo-bar { padding-bottom: 2px; }
+.demo-fake-fs .demo-bar .demo-fs, .demo:fullscreen .demo-bar .demo-fs, .demo:-webkit-full-screen .demo-bar .demo-fs { min-height: 30px; padding: 2px 10px; font-size: .75rem; }
+@media (hover: none) and (pointer: coarse) {
+  .demo.demo-fake-fs.playing iframe, .demo.playing:fullscreen iframe, .demo.playing:-webkit-full-screen iframe { height: calc((100% - 33px - max(4px, env(safe-area-inset-top))) / .85); }
 }
