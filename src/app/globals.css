@@ -935,3 +935,8 @@ html[data-consent="ask"] .ag-plain { display: none; }
 @media (hover: none) and (pointer: coarse) {
   .demo.demo-fake-fs.playing iframe, .demo.playing:fullscreen iframe, .demo.playing:-webkit-full-screen iframe { flex: 0 0 auto; height: calc((100% - 41px - max(4px, env(safe-area-inset-top))) / .85); }
 }
+/* iPhone "full screen" is the page filling the window: Safari's floating address bar overlays the bottom,
+   covering the game's bet controls. Keep the game above it. */
+@media (hover: none) and (pointer: coarse) {
+  .demo.demo-fake-fs { padding-bottom: max(72px, calc(env(safe-area-inset-bottom) + 40px)); }
+}
