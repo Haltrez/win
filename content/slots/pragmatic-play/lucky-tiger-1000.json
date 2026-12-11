@@ -4,7 +4,7 @@
   "provider": "pragmatic-play",
   "rtp": 96.5,
   "volatility": null,
-  "maxWin": null,
+  "maxWin": 25000,
   "releaseDate": "2025-05-01",
   "releaseDatePrecision": "month",
   "mechanics": [
@@ -30,15 +30,17 @@
       "description": "The top prize rises to 25,000x, ten times the original game's 2,500x."
     }
   ],
-  "review": "Lucky Tiger 1000 keeps the 3×3 grid and five paylines of the original Lucky Tiger but raises the ceiling to 25,000x. Fortune cats, golden frogs and Lucky Tiger wilds make up the reels, and this Pragmatic Play sequel changes the full-screen bonus most of all.\n\nWhen one symbol covers the entire grid, all winning lines are multiplied by 5x, 10x, 15x, 25x or a new 1,000x option. The respin feature can still trigger on any spin, leaving only wilds, blanks and one random symbol; every hit of that symbol or a wild earns another respin until nothing lands or the grid is full. RTP is 96.50%. The Lucky Tiger 1000 slot suits players who liked the original but want a much bigger top multiplier, and the free demo makes the comparison easy.",
+  "review": "Lucky Tiger 1000 is a Pragmatic Play slot that brings back the original Lucky Tiger on the same 3×3 grid with five paylines, and the free demo on this page lets you compare it with the first game. The big change is the ceiling: Pragmatic Play says wins can now reach up to 25,000x.\n\nFortune cats, golden frogs and Lucky Tiger wilds fill the reels. The main feature is the full-screen multiplier. When one symbol covers the whole 3×3 grid, every winning line is multiplied by 5x, 10x, 15x, 25x or a new 1,000x option. That 1,000x value is what the \"1000\" in the name refers to, and it's where the 25,000x maximum comes from.\n\nThe respin feature can trigger on any spin. When it does, the reels show only wilds, blanks and one randomly chosen symbol. Every time that symbol or a wild lands, you get another respin, and the feature continues until nothing new lands or the grid is full. A full grid is what unlocks the multiplier, so the respins are the main route to the big wins.\n\nPragmatic Play lists a 96.50% RTP, slightly above the industry average. It doesn't publish a volatility rating, but a small grid with a rare 1,000x multiplier usually means most spins pay little and the big wins come rarely.\n\nThe Lucky Tiger 1000 slot suits players who liked the original's quick, simple spins but want a much bigger top prize. The original [Lucky Tiger](/slots/pragmatic-play/lucky-tiger) has the same grid, paylines and 96.50% RTP without the 1,000x option, and [Lucky Tiger Gold](/slots/pragmatic-play/lucky-tiger-gold) is another variation on the same formula. Playing them side by side in the free demo is the easiest way to see what the extra multiplier changes.\n\nThe honest downside is that the 25,000x headline depends on a full grid landing with the rarest multiplier. Most sessions will look much more like the original game than the top prize suggests.",
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5luckyt1kly&lang=en&cur=USD&jurisdiction=99",
   "pros": [
-    "Above-average 96.50% RTP",
-    "Full game playable in the official free demo"
+    "Up to 25,000x, much higher than the original Lucky Tiger",
+    "Full-screen multipliers of 5x, 10x, 15x, 25x or 1,000x",
+    "Respins can trigger on any spin, playable in the official free demo"
   ],
   "cons": [
+    "The 25,000x top prize needs a full grid and the rarest multiplier",
     "Pragmatic Play doesn't publish a volatility rating for this game",
-    "Short-session results can differ widely from the long-term average"
+    "Only five paylines, so ordinary spins pay small amounts"
   ],
   "image": "/thumbs/pragmatic-play/lucky-tiger-1000.webp",
   "related": [],
@@ -47,7 +49,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "addedAt": "2026-12-04",
   "author": "editorial-team"
 }

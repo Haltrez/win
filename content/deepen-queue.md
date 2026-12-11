@@ -6,6 +6,13 @@ Search Console; when "Next" runs out, take the most-visited slot pages that aren
 classics.
 
 ## Next
+advantplay/zeustrike
+hacksaw-gaming/miami-mayhem
+bgaming/slot-machine
+wazdan/30-coins-grand-gold-edition
+(then the most-visited slot pages not done yet)
+
+## Done – 2026-12-11
 bgaming/elvis-frog-in-vegas
 advantplay/cai-shen-fortune
 pragmatic-play/lucky-tiger-1000
@@ -14,11 +21,6 @@ pragmatic-play/fury-of-anubis
 bgaming/joker-mask
 advantplay/labubu-fall-in-wild
 wazdan/9-balls
-advantplay/zeustrike
-hacksaw-gaming/miami-mayhem
-bgaming/slot-machine
-wazdan/30-coins-grand-gold-edition
-(then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-09
 pragmatic-play/gates-of-olympus-2500
