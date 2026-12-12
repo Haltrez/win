@@ -6,11 +6,17 @@ Search Console; when "Next" runs out, take the most-visited slot pages that aren
 classics.
 
 ## Next
+(then the most-visited slot pages not done yet)
+
+## Done – 2026-12-12
 advantplay/zeustrike
 hacksaw-gaming/miami-mayhem
 bgaming/slot-machine
 wazdan/30-coins-grand-gold-edition
-(then the most-visited slot pages not done yet)
+pragmatic-play/buffalo-king
+wazdan/36-coins
+pragmatic-play/great-rhino-megaways
+pragmatic-play/madame-destiny-megaways
 
 ## Done – 2026-12-11
 bgaming/elvis-frog-in-vegas
