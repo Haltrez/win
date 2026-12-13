@@ -118,7 +118,13 @@ export default async function SlotPage({ params }: { params: Promise<Params> }) 
   const cats = getCategoriesForSlot(s);
   const comparisons = getComparisons().filter((c) => c.a.slug === s.slug || c.b.slug === s.slug);
   const guides = pickGuides(s);
-  const reviewHtml = marked.parse(s.review, { async: false }) as string;
+  const reviewHtmlFull = marked.parse(s.review, { async: false }) as string;
+  // The review's opening paragraph is rendered right under the demo, ahead of the casino block and the related rail,
+  // so readers and AI search engines meet the citable "<name> is a <provider> slot…" sentence before ~25 KB of card markup.
+  // The casino cards keep their position (owner decision, 13 Dec). Single-paragraph reviews are not split.
+  const leadMatch = /^\s*<p>([\s\S]*?)<\/p>\s*([\s\S]*<p>[\s\S]*)$/.exec(reviewHtmlFull);
+  const reviewLead = leadMatch ? leadMatch[1] : null;
+  const reviewHtml = leadMatch ? leadMatch[2] : reviewHtmlFull;
   const demo = hasDemo(s);
   const clips = getClipsForSlot(s.provider, s.slug);
 
@@ -146,6 +152,8 @@ export default async function SlotPage({ params }: { params: Promise<Params> }) 
           </div>
         </aside>
       </div>
+
+      {reviewLead ? <p className="review-lead prose" dangerouslySetInnerHTML={{ __html: reviewLead }} /> : null}
 
       <CasinoModule casinos={casinos} title="Ready to play for real?" context={`slot:${s.slug}`} slotName={s.name} />
 

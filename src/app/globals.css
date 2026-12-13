@@ -946,3 +946,6 @@ html[data-consent="ask"] .ag-plain { display: none; }
 @media (hover: none) and (pointer: coarse) {
   .demo.demo-fake-fs.playing iframe, .demo.playing:fullscreen iframe, .demo.playing:-webkit-full-screen iframe { height: calc((100% - 33px - max(4px, env(safe-area-inset-top))) / .85); }
 }
+
+/* Review opening paragraph shown under the demo, ahead of the casino block (the rest of the review follows further down). */
+.review-lead { margin: 1rem 0 .25rem; font-size: 1.05rem; line-height: 1.6; }

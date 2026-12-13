@@ -88,6 +88,11 @@ export default async function LocalSlotPage({ params }: { params: Promise<Params
   const inLists = getLists(d.lang).filter((l) => { const c = getCategory(l.base); return c && getCategorySlots(c).some((x) => x.provider === s.provider && x.slug === s.slug); });
   const crumbs = [{ name: t.home, path: `/${d.lang}` }, { name: s.name, path: localeSlotUrl(d.lang, s) }];
 
+  // Opening paragraph shown under the demo, ahead of the casino block (same split as the English page); not split when the review is one paragraph.
+  const reviewHtmlFull = marked.parse(tr.review, { async: false }) as string;
+  const leadMatch = /^\s*<p>([\s\S]*?)<\/p>\s*([\s\S]*<p>[\s\S]*)$/.exec(reviewHtmlFull);
+  const reviewLead = leadMatch ? leadMatch[1] : null;
+  const reviewHtml = leadMatch ? leadMatch[2] : reviewHtmlFull;
   return (
     <>
       <nav aria-label="Breadcrumb" className="crumbs"><ol>{crumbs.map((c, i) => <li key={c.path}>{i < crumbs.length - 1 ? <Link href={c.path}>{c.name}</Link> : <span aria-current="page">{c.name}</span>}</li>)}</ol></nav>
@@ -109,11 +114,13 @@ export default async function LocalSlotPage({ params }: { params: Promise<Params
         </aside>
       </div>
 
+      {reviewLead ? <p className="review-lead prose" dangerouslySetInnerHTML={{ __html: reviewLead }} /> : null}
+
       {casinos.length ? <CasinoModule casinos={casinos} title={t.casino.title} context={`${d.lang}-slot:${s.slug}`} slotName={s.name} t={{ ...t.casino, topPick: t.offers['Top pick'] ?? 'Top pick' }} /> : null}
 
       <section className="prose">
         <h2>{f(t.slot.reviewH, { name: s.name })}</h2>
-        <div dangerouslySetInnerHTML={{ __html: marked.parse(tr.review, { async: false }) as string }} />
+        <div dangerouslySetInnerHTML={{ __html: reviewHtml }} />
 
         {demo ? (
           <>
