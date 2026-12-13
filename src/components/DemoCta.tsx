@@ -2,11 +2,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { track } from './Analytics';
 import { FEATURES } from '@/lib/config';
-import { geoAllowed, geoExcluded } from '@/lib/geo-match';
+import { geoAllowed, geoExcluded, orderCasinos } from '@/lib/geo-match';
 import type { TrustFacts } from '@/lib/types';
 import { trustLine } from '@/lib/trust';
 
-export type CtaCasino = { slug: string; name: string; geos: string[]; bonus: Record<string, string>; terms: string; cta?: string; sweeps?: boolean; logo?: string; logoLight?: boolean; badge?: string; offer?: Record<string, { title: string; sub?: string }>; trust?: TrustFacts };
+export type CtaCasino = { slug: string; name: string; geos: string[]; bonus: Record<string, string>; terms: string; cta?: string; sweeps?: boolean; logo?: string; logoLight?: boolean; badge?: string; offer?: Record<string, { title: string; sub?: string }>; trust?: TrustFacts; rank?: Record<string, number> };
 
 const FIRST_AFTER = 90; // seconds of visible demo play before the first prompt
 const EVERY = 90;        // seconds of visible play between prompts
@@ -58,7 +58,9 @@ export function DemoCta({ casinos, slotName, slotKey, t }: { casinos: CtaCasino[
       const geo = readGeo() || '';
       if (!casinos.length || (FEATURES.geoFilter && !geo)) return;
       const region = geo.split('-')[0];
-      c = FEATURES.geoFilter ? casinos.find((x) => geoAllowed(x.geos, region, geo)) : casinos.find((x) => !geoExcluded(x.geos, region, geo));
+      // Per-geo placement first (same key chain as bonus/offer), then the first casino that accepts this country.
+      const pool = orderCasinos(casinos, region, geo);
+      c = FEATURES.geoFilter ? pool.find((x) => geoAllowed(x.geos, region, geo)) : pool.find((x) => !geoExcluded(x.geos, region, geo));
       if (!c) return;
       bonus = (geo && c.bonus[geo]) || (region && c.bonus[region]) || c.bonus.default;
     }

@@ -278,7 +278,7 @@ needs a human; 2–3 suggestions (outreach angles from new data, topic-queue ide
 - Official provider sources only. Respect robots.txt. A site that blocks crawlers (e.g. bigtimegaming.com) is skipped, never worked around.
 - Don't scrape competitors (Bigwinboard, SlotCatalog, Casino.guru and similar) – no bulk crawling or copying text. Reading individual pages to confirm a missing value under step 3e is allowed.
 - Never guess RTP, volatility or max win. If it isn't published and step 3e can't confirm it from two independent sources, store `null` (the page hides the field).
-- Casino offers, affiliate links, real-money and geo settings (`content/casinos.json`, `FEATURES` in `src/lib/config.ts`, the casino/CTA components) are owner decisions: leave them exactly as they are – never switch them off, edit or add to them.
+- Casino offers, affiliate links, per-country placement (`rank` in `content/casinos.json`), real-money and geo settings (`content/casinos.json`, `FEATURES` in `src/lib/config.ts`, the casino/CTA components) are owner decisions: leave them exactly as they are – never switch them off, edit or add to them.
 - Don't change layout, design or site config. Suggest such changes in the report instead.
 - Only content (slots, guides, topic queue, import-skip list) is published automatically. Never force-push, never rewrite history, never merge someone else's PR.
 

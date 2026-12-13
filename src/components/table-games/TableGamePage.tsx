@@ -5,15 +5,15 @@ import { CasinoModule } from '../CasinoModule';
 import { JsonLd } from '../JsonLd';
 import { TableGame } from './TableGame';
 import type { CtaCasino } from '../DemoCta';
-import { getCasinosFileOrder, getGuides } from '@/lib/data';
+import { getCasinos, getGuides } from '@/lib/data';
 import { FEATURES, SITE } from '@/lib/config';
 import { abs } from '@/lib/seo';
 import { GAME_PAGES, GAME_ORDER, type GameKey } from '@/lib/table-games/pages';
 
-/** Casinos for the table games: every casino in content/casinos.json order, trimmed to the pop-up's fields. */
+/** Casinos for the table games: every casino in the shared default order (getCasinos), trimmed to the pop-up's fields. */
 export function tableGameCasinos(): CtaCasino[] {
   if (!FEATURES.realMoney) return [];
-  return getCasinosFileOrder().map((c) => ({ slug: c.slug, name: c.name, geos: c.geos, bonus: c.bonus, terms: c.terms, cta: c.cta, sweeps: c.sweeps, logo: c.logo, logoLight: c.logoLight, badge: c.badge, offer: c.offer }));
+  return getCasinos().map((c) => ({ slug: c.slug, name: c.name, geos: c.geos, bonus: c.bonus, terms: c.terms, cta: c.cta, sweeps: c.sweeps, logo: c.logo, logoLight: c.logoLight, badge: c.badge, offer: c.offer, rank: c.rank }));
 }
 
 export function TableGamePage({ game }: { game: GameKey }) {
@@ -46,7 +46,7 @@ export function TableGamePage({ game }: { game: GameKey }) {
 
       <FAQ items={g.faq} title={`${g.short} FAQ`} />
 
-      <CasinoModule casinos={getCasinosFileOrder()} title={`Play ${g.short.toLowerCase()} for real money`} context={`table:${g.slug}`} />
+      <CasinoModule casinos={getCasinos()} title={`Play ${g.short.toLowerCase()} for real money`} context={`table:${g.slug}`} />
       {['blackjack', 'roulette', 'baccarat'].includes(g.slug) ? <p className="muted small"><Link href={`/casinos/${g.slug}`}>What to check before you play {g.short.toLowerCase()} for real →</Link></p> : null}
 
       <section aria-labelledby="more-h"><h2 id="more-h">More free table games</h2>

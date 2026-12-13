@@ -61,6 +61,8 @@ export interface Slot {
   /** Editorial score out of 10. */
   rating?: number;
   related?: string[]; // slot slugs (same or other providers)
+  /** Curated "Try next" picks (slot slugs, any provider): a second rail on the English page for pages we want to push. Rendered only when non-empty. */
+  tryNext?: string[];
   faq?: { q: string; a: string }[];
   /** Data provenance */
   sources?: string[];
@@ -124,8 +126,18 @@ export interface Casino {
   minDeposit?: string;
   wagering?: string;
   providers: string[]; // provider slugs available at the casino
-  /** Our own score out of 10; 0 = not rated yet (hidden). */
+  /**
+   * Manual default order, not a displayed score: getCasinos() sorts by rating descending, so a higher value lists the
+   * casino earlier on every page (the server HTML and visitors whose country is unknown always see this order).
+   */
   rating: number;
+  /**
+   * Per-geo placement, applied in the browser once the visitor's country is known. Keys are "default" or a geo key as
+   * used by bonus/offer ("TR", "CA", "CA-ON", "US-NJ"); lookup is full geo ("CA-ON") -> country ("CA") -> "default".
+   * Lower number = higher. Any ranked casino is placed above every unranked one – a lone `"default": 2` lists that casino
+   * first, not second; numbers only order ranked casinos among themselves, equal numbers keep the rating order.
+   */
+  rank?: Record<string, number>;
   pros: string[];
   /** Honest drawbacks, shown under "What we checked". Keep them factual. */
   cons?: string[];

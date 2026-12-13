@@ -1,9 +1,9 @@
 'use client';
 import { useEffect, useState } from 'react';
 import { FEATURES } from '@/lib/config';
-import { geoAllowed, geoExcluded } from '@/lib/geo-match';
+import { geoAllowed, geoExcluded, orderCasinos } from '@/lib/geo-match';
 
-type C = { slug: string; name: string; logo: string; logoLight?: boolean; geos: string[] };
+type C = { slug: string; name: string; logo: string; logoLight?: boolean; geos: string[]; rank?: Record<string, number> };
 const readGeo = () => { const m = document.cookie.match(/(?:^|; )geo=([^;]+)/); return m ? decodeURIComponent(m[1]) : null; };
 
 /** "Play for real" row: up to three casino logos available in the visitor's country, next to the demo. */
@@ -13,7 +13,8 @@ export function PlayForRealLogos({ casinos, slot, label = 'Play for real at', no
     const geo = readGeo();
     const country = geo?.split('-')[0];
     const ok = FEATURES.geoFilter ? casinos.filter((c) => geo && geoAllowed(c.geos, country, geo)) : casinos.filter((c) => !geoExcluded(c.geos, country, geo));
-    setList(ok.slice(0, 3));
+    // Per-geo placement (`rank`) decides which three logos show and in what order.
+    setList(orderCasinos(ok, country, geo).slice(0, 3));
   }, [casinos]);
   if (list.length < 2) return null;
   return (

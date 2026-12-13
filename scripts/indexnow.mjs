@@ -2,8 +2,9 @@
 /**
  * Submit URLs to IndexNow (Bing, Yandex, Seznam, Naver …; Bing also feeds ChatGPT search & DuckDuckGo).
  *
- *   node scripts/indexnow.mjs                 # every URL in the live sitemaps
+ *   node scripts/indexnow.mjs                 # every URL in the live sitemaps (discovered from /sitemap-index.xml)
  *   node scripts/indexnow.mjs /slots/x/y ...  # specific paths (e.g. this week's new pages)
+ *   node scripts/indexnow.mjs --dry-run [...] # print the URLs that would be submitted; sends nothing
  *
  * The key file public/<key>.txt must be live on the site first (it is deployed with the site).
  */
@@ -16,18 +17,33 @@ const keyFile = fs.readdirSync(path.join(process.cwd(), 'public')).find((f) => /
 if (!keyFile) throw new Error('No IndexNow key file (public/<32 hex>.txt) found');
 const key = keyFile.replace('.txt', '');
 
+async function text(url) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`${url} → HTTP ${r.status}`);
+  return r.text();
+}
+/** <loc> entries only – <image:loc> inside the slots sitemap is deliberately not matched. */
+const locs = (xml) => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
+
 async function sitemapUrls() {
-  const ids = ['core', 'slots', 'providers', 'best', 'guides'];
+  // The live index lists every split sitemap, including the per-language ones (/sitemap/es.xml, /sitemap/tr.xml)
+  // that src/app/sitemap.ts adds per active locale – a hard-coded id list would miss them.
+  const maps = locs(await text(`${SITE}/sitemap-index.xml`));
+  if (!maps.length) throw new Error(`No sitemaps listed in ${SITE}/sitemap-index.xml`);
   const out = [];
-  for (const id of ids) {
-    const xml = await (await fetch(`${SITE}/sitemap/${id}.xml`)).text();
-    out.push(...[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]));
-  }
+  for (const sm of maps) out.push(...locs(await text(sm)));
   return out;
 }
 
-const args = process.argv.slice(2);
+const argv = process.argv.slice(2);
+const dryRun = argv.includes('--dry-run');
+const args = argv.filter((a) => a !== '--dry-run');
 const urls = args.length ? args.map((p) => (p.startsWith('http') ? p : SITE + p)) : await sitemapUrls();
+if (dryRun) {
+  for (const u of urls) console.log(u);
+  console.log(`IndexNow dry run: ${urls.length} URLs for host ${host} – nothing sent`);
+  process.exit(0);
+}
 for (let i = 0; i < urls.length; i += 10000) {
   const batch = urls.slice(i, i + 10000);
   const r = await fetch('https://api.indexnow.org/indexnow', {

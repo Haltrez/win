@@ -5,7 +5,8 @@
  *  - required fields / value ranges / controlled vocab
  *  - unique slugs and unique <title> patterns
  *  - demo URLs must be on the provider's allowlisted official demo domains
- *  - related slugs must exist; provider must exist
+ *  - related / tryNext slugs must exist; provider must exist
+ *  - Markdown links to /slots/<provider>/<slug> in reviews and guides must point to an existing slot (warning)
  *  - review length + near-duplicate detection (anti-thin/anti-spam)
  *  - banned promotional language ("guaranteed", "risk-free", ...)
  */
@@ -98,7 +99,47 @@ for (const s of slots) {
   titles.add(title);
   shingles.push([at, shingle(s.review || '')]);
 }
-for (const s of slots) for (const r of s.related || []) if (!slugSet.has(r)) err(`${s.__file}: related slot "${r}" not found`);
+// Editorial `related` picks and curated "Try next" picks (second rail on the English slot page): every slug must exist,
+// never the slot itself, no duplicates (a repeated slug would card the same slot twice in the rail).
+const checkSlugList = (s, field) => {
+  if (s[field] === undefined) return;
+  if (!Array.isArray(s[field])) { err(`${s.__file}: ${field} must be an array of slot slugs`); return; }
+  const seen = new Set();
+  for (const r of s[field]) {
+    if (!slugSet.has(r)) err(`${s.__file}: ${field} slot "${r}" not found`);
+    else if (r === s.slug) err(`${s.__file}: ${field} must not include the slot itself`);
+    else if (seen.has(r)) err(`${s.__file}: ${field} lists "${r}" twice`);
+    seen.add(r);
+  }
+};
+for (const s of slots) { checkSlugList(s, 'related'); checkSlugList(s, 'tryNext'); }
+
+// Markdown links to slot pages inside reviews and guide bodies render as plain <a href> (marked, no custom renderer), so a
+// renamed or deleted slug would 404 silently. Warning only: editorial follow-up, not a build blocker.
+const pageSet = new Set(slots.map((s) => `${s.provider}/${s.slug}`));
+// Segments are "anything up to a delimiter" on purpose: a link with upper case or underscores is a real link that 404s.
+const MD_SLOT_LINK = /\]\(\/slots\/([^\/)#?\s"]+)\/([^\/)#?\s"]+)\/?(?=[)#?\s"])/g;
+let mdLinks = 0, mdBroken = 0;
+const checkMdLinks = (text, at) => {
+  for (const m of text.matchAll(MD_SLOT_LINK)) {
+    if (m[1] === 'a-z') continue; // /slots/a-z/<letter> index pages, not slot pages
+    mdLinks++;
+    if (!pageSet.has(`${m[1]}/${m[2]}`)) { mdBroken++; warn(`${at}: Markdown link to /slots/${m[1]}/${m[2]} – no such slot page`); }
+  }
+};
+for (const s of slots) checkMdLinks(s.review || '', s.__file);
+// Localized reviews (content/i18n/<lang>/slots/**/*.json, field `review`) go through marked as well.
+const walkJson = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walkJson(path.join(d, e.name)) : e.name.endsWith('.json') ? [path.join(d, e.name)] : []));
+const I18N = path.join(ROOT, 'i18n');
+for (const lang of fs.existsSync(I18N) ? fs.readdirSync(I18N) : []) {
+  const dir = path.join(I18N, lang, 'slots');
+  if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) continue;
+  for (const f of walkJson(dir)) {
+    const at = path.relative(ROOT, f).split(path.sep).join('/');
+    try { const t = JSON.parse(fs.readFileSync(f, 'utf8')); checkMdLinks(typeof t.review === 'string' ? t.review : '', at); }
+    catch (e) { err(`${at}: invalid JSON – ${e.message}`); }
+  }
+}
 
 for (let i = 0; i < shingles.length; i++)
   for (let j = i + 1; j < shingles.length; j++) {
@@ -108,12 +149,59 @@ for (let i = 0; i < shingles.length; i++)
 
 // Casinos
 const casinos = JSON.parse(fs.readFileSync(path.join(ROOT, 'casinos.json'), 'utf8'));
+// Same rule as geoAllowed() in src/lib/geo-match.ts: '!CC' / '!CC-RR' win, then '*' or the country/region must be listed.
+const geoAllowed = (geos, country, regionKey) => {
+  if (geos.includes(`!${country}`) || (regionKey && geos.includes(`!${regionKey}`))) return false;
+  return geos.includes('*') || geos.includes(country) || Boolean(regionKey && geos.includes(regionKey));
+};
+// Markets with special advertising rules (docs/COMPLIANCE.md): a paid placement there needs an explicit owner decision.
+const SPECIAL_MARKETS = new Set(['CA-ON', 'GB', 'DE', 'NL']);
+const RANK_KEY = /^(default|[A-Z]{2}(-[A-Z]{2,3})?)$/;
+const rankByKey = new Map(); // rank key → [{ slug, v }] over all casinos, for the cross-casino checks after the loop
 for (const c of casinos) {
   if (!c.terms) err(`casinos/${c.slug}: significant terms are required`);
   if (!c.licenses?.length) err(`casinos/${c.slug}: at least one licence required`);
   if (!c.links?.default) err(`casinos/${c.slug}: links.default required`);
   if (BANNED.test(JSON.stringify(c.bonus))) err(`casinos/${c.slug}: prohibited language in bonus text`);
   if (c.placeholder) warn(`casinos/${c.slug}: PLACEHOLDER partner – replace with a real licensed operator before launch`);
+  // A provider slug missing from providers.json is not a build error, but the casino never appears on that provider's pages.
+  for (const p of c.providers || []) if (!pmap.has(p)) warn(`casinos/${c.slug}: provider "${p}" is not in providers.json (no slot/provider pages list this casino for it)`);
+  // Per-country placement: `rank` keys are "default", "CC" or "CC-RR"; values finite numbers >= 1 (lower = higher).
+  if (c.rank !== undefined) {
+    if (!c.rank || typeof c.rank !== 'object' || Array.isArray(c.rank)) err(`casinos/${c.slug}: rank must be an object of geo key → number`);
+    else {
+      const geos = c.geos || [];
+      for (const [k, v] of Object.entries(c.rank)) {
+        const okKey = RANK_KEY.test(k), okVal = typeof v === 'number' && Number.isFinite(v) && v >= 1;
+        if (!okKey) err(`casinos/${c.slug}: rank key "${k}" must be "default", "CC" or "CC-RR" (upper case, e.g. "TR", "CA-ON")`);
+        if (!okVal) err(`casinos/${c.slug}: rank.${k} must be a finite number >= 1 (got ${JSON.stringify(v)})`);
+        if (okKey && okVal) { if (!rankByKey.has(k)) rankByKey.set(k, []); rankByKey.get(k).push({ slug: c.slug, v }); }
+        if (k === 'default' || !okKey) continue;
+        const country = k.split('-')[0];
+        // A country key also reaches visitors from any listed region of that country (rankFor: "CA-ON" → "CA" → default).
+        const effective = k.includes('-')
+          ? geoAllowed(geos, country, k)
+          : geoAllowed(geos, country, '') || geos.some((g) => g.startsWith(`${country}-`) && geoAllowed(geos, country, g));
+        if (!effective) warn(`casinos/${c.slug}: rank.${k} has no effect – this casino's geos do not allow ${k}`);
+      }
+      // Once per special market: some key resolves there through rankFor's chain (exact key → country → default) and the
+      // casino is allowed there – a bare `default` or `CA` rank places the casino in GB or CA-ON just as an explicit key would.
+      for (const m of SPECIAL_MARKETS) {
+        const cc = m.split('-')[0];
+        const via = [m, cc, 'default'].find((x) => typeof c.rank[x] === 'number');
+        if (via && geoAllowed(geos, cc, m.includes('-') ? m : '')) warn(`casinos/${c.slug}: rank.${via} applies in ${m}, which has special advertising rules (docs/COMPLIANCE.md); confirm the placement is allowed there`);
+      }
+    }
+  }
+}
+// Cross-casino rank checks (orderCasinos in src/lib/geo-match.ts): every ranked casino is listed above every unranked one,
+// so the lowest number for a key is #1 there even when it is 2, and equal numbers keep the rating order.
+for (const [k, entries] of rankByKey) {
+  entries.sort((a, b) => a.v - b.v); // stable: file order kept between equal values
+  const low = entries[0];
+  if (low.v !== 1) warn(`rank.${k}: lowest value across casinos is ${low.v} (${low.slug}) – ranked casinos are always listed above unranked ones, so ${low.slug} is #1 for ${k}; use 1, or also rank the casinos that should sit above it`);
+  for (let i = 1; i < entries.length; i++)
+    if (entries[i].v === entries[i - 1].v) warn(`rank.${k}=${entries[i].v} on ${entries[i - 1].slug} and ${entries[i].slug} – ties keep rating order; give them different numbers`);
 }
 
 // Comparisons
@@ -126,6 +214,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'guides')).filter((f) => f.endsWi
   if (!/^---[\s\S]*?title:[\s\S]*?description:[\s\S]*?---/.test(t)) err(`guides/${f}: frontmatter needs title and description`);
   const body = t.replace(/^---[\s\S]*?---/, '');
   if (BANNED.test(body.replace(/no (guide|strategy)[^.]*guarantee[^.]*\./gi, ''))) warn(`guides/${f}: check wording – "${body.match(BANNED)[0]}"`);
+  checkMdLinks(body, `guides/${f}`);
 }
 
 // Streamer clips: never published without a permission record; sourced wins need sources.
@@ -142,6 +231,7 @@ for (const w of JSON.parse(fs.readFileSync('content/big-wins.json', 'utf8'))) {
 }
 const verbose = process.argv.includes('--verbose');
 console.log(`Content check: ${slots.length} slots, ${providers.length} providers, ${casinos.length} casinos`);
+console.log(`Markdown slot links: ${mdLinks} in reviews (English and localized) and guides, ${mdBroken} point to a missing slot page`);
 if (warnings.length) {
   console.log(`⚠ ${warnings.length} warnings${verbose ? '' : ' (run with --verbose to list)'}`);
   if (verbose) warnings.forEach((w) => console.log('  - ' + w));

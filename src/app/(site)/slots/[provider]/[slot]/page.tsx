@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { marked } from 'marked';
 import { FEATURES, SITE } from '@/lib/config';
-import { getAuthor, getCasinosForProvider, getComparisons, getGuides, getProvider, getRelatedSlots, getSeries, seriesLabel, getSlot, getSlots, getSlotsByProvider, slotUrl } from '@/lib/data';
+import { getAuthor, getCasinosForProvider, getComparisons, getGuides, getProvider, getRelatedSlots, getSeries, seriesLabel, getSlot, getSlotBySlug, getSlots, getSlotsByProvider, slotUrl } from '@/lib/data';
 import { getCategoriesForSlot } from '@/lib/categories';
 import { abs, buildMetadata, hasDemo, slotDescription, slotTitle } from '@/lib/seo';
 import { slotGame, webPage } from '@/lib/schema';
@@ -111,7 +111,10 @@ export default async function SlotPage({ params }: { params: Promise<Params> }) 
   const author = getAuthor(s.author);
   const casinos = getCasinosForProvider(p.slug);
   const series = getSeries(s);
-  const related = getRelatedSlots(s).filter((r) => !series.some((x) => x.slug === r.slug));
+  const tryNext = (s.tryNext ?? []).map(getSlotBySlug).filter((x): x is Slot => Boolean(x));
+  // Over-fetch (12 plus one per series member, so big series such as Big Bass cannot empty the rail), then drop series members
+  // (already linked from "Also see") and the curated "Try next" picks, then slice to 6.
+  const related = getRelatedSlots(s, 12 + series.length).filter((r) => !series.some((x) => x.slug === r.slug) && !tryNext.includes(r)).slice(0, 6);
   const cats = getCategoriesForSlot(s);
   const comparisons = getComparisons().filter((c) => c.a.slug === s.slug || c.b.slug === s.slug);
   const guides = pickGuides(s);
@@ -130,15 +133,15 @@ export default async function SlotPage({ params }: { params: Promise<Params> }) 
       <div className="slot-hero">
         <div>
           <DemoEmbed name={s.name} url={s.demoUrl} providerName={p.name} launchPath={`/api/demo/${s.provider}/${s.slug}`} externalUrl={s.demoLink ?? (s.provider === 'push-gaming' && s.demoUrl ? `https://www.pushgaming.com/games/play/${s.slug}.html` : undefined)} image={s.image ?? undefined}
-            cta={FEATURES.realMoney && casinos.length ? { slotKey: `${s.provider}/${s.slug}`, casinos: casinos.map((c) => ({ slug: c.slug, name: c.name, geos: c.geos, bonus: c.bonus, terms: c.terms, cta: c.cta, sweeps: c.sweeps, logo: c.logo, logoLight: c.logoLight, badge: c.badge, offer: c.offer, trust: c.trust })) } : undefined} />
+            cta={FEATURES.realMoney && casinos.length ? { slotKey: `${s.provider}/${s.slug}`, casinos: casinos.map((c) => ({ slug: c.slug, name: c.name, geos: c.geos, bonus: c.bonus, terms: c.terms, cta: c.cta, sweeps: c.sweeps, logo: c.logo, logoLight: c.logoLight, badge: c.badge, offer: c.offer, trust: c.trust, rank: c.rank })) } : undefined} />
         </div>
         <aside className="side-card" aria-label={`${s.name} key facts`}>
           {s.rating ? <p><span className="score">{s.rating.toFixed(1)}</span><span className="muted">/10 our score</span></p> : null}
           {process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL ? <VoteButtons id={`${s.provider}/${s.slug}`} name={s.name} /> : null}
           <StatsTable slot={s} provider={p} />
           <div className="cta-stack">
-            {FEATURES.realMoney && casinos.length ? <BestCasinoButton casinos={casinos.map((c) => ({ slug: c.slug, name: c.name, geos: c.geos }))} label="Play now" src="slot-hero" slot={`${s.provider}/${s.slug}`} /> : null}
-            {FEATURES.realMoney && casinos.length > 1 ? <PlayForRealLogos casinos={casinos.filter((c) => c.logo).map((c) => ({ slug: c.slug, name: c.name, logo: c.logo!, logoLight: c.logoLight, geos: c.geos }))} slot={`${s.provider}/${s.slug}`} /> : null}
+            {FEATURES.realMoney && casinos.length ? <BestCasinoButton casinos={casinos.map((c) => ({ slug: c.slug, name: c.name, geos: c.geos, rank: c.rank }))} label="Play now" src="slot-hero" slot={`${s.provider}/${s.slug}`} /> : null}
+            {FEATURES.realMoney && casinos.length > 1 ? <PlayForRealLogos casinos={casinos.filter((c) => c.logo).map((c) => ({ slug: c.slug, name: c.name, logo: c.logo!, logoLight: c.logoLight, geos: c.geos, rank: c.rank }))} slot={`${s.provider}/${s.slug}`} /> : null}
             <FavoriteButton id={`${s.provider}/${s.slug}`} name={s.name} url={url} />
           </div>
         </aside>
@@ -146,8 +149,12 @@ export default async function SlotPage({ params }: { params: Promise<Params> }) 
 
       <CasinoModule casinos={casinos} title="Ready to play for real?" context={`slot:${s.slug}`} slotName={s.name} />
 
-      <div className="section-head"><h2>Play next: slots like {s.name}</h2><Link href={`/providers/${p.slug}`}>All {p.name} slots →</Link></div>
-      <SlotRail slots={related} label={`Slots like ${s.name}`} />
+      {related.length ? (
+        <>
+          <div className="section-head"><h2>Play next: slots like {s.name}</h2><Link href={`/providers/${p.slug}`}>All {p.name} slots →</Link></div>
+          <SlotRail slots={related} label={`Slots like ${s.name}`} />
+        </>
+      ) : null}
 
       <section className="prose" aria-labelledby="review-h">
         <h2 id="review-h">{s.name} slot review</h2>
@@ -211,7 +218,12 @@ export default async function SlotPage({ params }: { params: Promise<Params> }) 
         </div>
       </section>
 
-
+      {tryNext.length ? (
+        <>
+          <div className="section-head"><h2>Try next</h2></div>
+          <SlotRail slots={tryNext} label="Try next" />
+        </>
+      ) : null}
 
       <Subscribe source={`slot:${s.provider}/${s.slug}`} />
 

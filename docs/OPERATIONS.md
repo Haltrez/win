@@ -16,7 +16,7 @@
 | New guide | Add `content/guides/<slug>.md` with frontmatter (title, description, category, author, dates, relatedSlots, relatedCategories, faq) |
 | New category | Add a rule in `src/lib/categories.ts` |
 | New comparison | Append a pair to `content/comparisons.json` |
-| Casino partner | Edit `content/casinos.json` – licence, geos, per-geo tracking links (`{clickid}` placeholder supported), bonus text and significant terms |
+| Casino partner | Edit `content/casinos.json` – licence, geos, per-geo tracking links (`{clickid}` placeholder supported), bonus text and significant terms. Optional per-country placement: `"rank": { "TR": 1 }` – keys `default`, `CC` or `CC-RR` (`TR`, `CA`, `CA-ON`, `US-NJ`; lookup full geo → country → default), lower = higher. Any ranked casino is placed above every unranked one – a lone `"default": 2` lists that casino first, not second; numbers only order ranked casinos among themselves, equal numbers keep the `rating` order (the validator warns about both). Applied in the browser once the country is known; the server HTML keeps the `rating` order |
 
 Always run `npm run validate -- --verbose` before committing. `npm run build` runs it automatically and fails on errors.
 

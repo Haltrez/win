@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { track } from '../Analytics';
 import { FEATURES } from '@/lib/config';
-import { geoAllowed, geoExcluded } from '@/lib/geo-match';
+import { geoAllowed, geoExcluded, orderCasinos } from '@/lib/geo-match';
 import { isCtaTest, type CtaCasino } from '../DemoCta';
 
 const HOT_STREAK = 3;          // wins in a row
@@ -33,7 +33,9 @@ export function TableCta({ casinos, game, streak, balance, sessionStart, hands }
     const geo = readGeo() || '';
     if (FEATURES.geoFilter && !geo) return;
     const region = geo.split('-')[0];
-    const c = FEATURES.geoFilter ? casinos.find((x) => geoAllowed(x.geos, region, geo)) : casinos.find((x) => !geoExcluded(x.geos, region, geo));
+    // Per-geo placement first (same key chain as bonus/offer), then the first casino that accepts this country.
+    const pool = orderCasinos(casinos, region, geo);
+    const c = FEATURES.geoFilter ? pool.find((x) => geoAllowed(x.geos, region, geo)) : pool.find((x) => !geoExcluded(x.geos, region, geo));
     if (!c) return;
     const offer = (geo && c.offer?.[geo]) || (region && c.offer?.[region]) || c.offer?.default;
     const bonus = (geo && c.bonus[geo]) || (region && c.bonus[region]) || c.bonus.default;

@@ -10,7 +10,8 @@
     "lint": "tsc --noEmit",
     "validate": "node scripts/validate-content.mjs",
     "test:games": "node scripts/test-table-games.mjs",
-    "import:slots": "node scripts/import-slots.mjs"
+    "import:slots": "node scripts/import-slots.mjs",
+    "gsc": "node scripts/gsc-opportunities.mjs"
   },
   "engines": {
     "node": ">=20.9"

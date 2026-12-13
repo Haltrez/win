@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { marked } from 'marked';
 import { FEATURES } from '@/lib/config';
-import { getCasinosForProvider, getProvider, getSlot, slotUrl } from '@/lib/data';
+import { getCasinosForProvider, getProvider, getRelatedSlots, getSlot, slotUrl } from '@/lib/data';
 import { abs, buildMetadata, hasDemo } from '@/lib/seo';
 import { fmtRelease, fmtRtp, fmtX } from '@/lib/format';
 import { DEMO_ONLY, HREFLANG, LOCALES, getSlotTranslation, isLocale, localeSlotUrl, slotLanguages, translatedSlots, type Locale } from '@/lib/i18n';
@@ -62,8 +62,9 @@ export default async function LocalSlotPage({ params }: { params: Promise<Params
   const casinos = DEMO_ONLY.includes(d.lang) ? [] : getCasinosForProvider(p.slug).map((c) => localizeCasino(c, t));
   const demo = hasDemo(s);
   const vol = s.volatility ? t.vol[s.volatility] ?? s.volatility : null;
-  const others = translatedSlots(d.lang).filter((x) => !(x.provider === s.provider && x.slug === s.slug)).slice(0, 12)
-    .map((x) => getSlot(x.provider, x.slug)).filter(Boolean);
+  // Similar slots (same scoring as the English rail): pages translated into this language first, then English pages to fill 8 (hrefLang="en", as /{lang}/{list} does).
+  const candidates = getRelatedSlots(s, 24).map((x) => ({ s: x, local: Boolean(getSlotTranslation(d.lang, x.provider, x.slug)) }));
+  const others = [...candidates.filter((c) => c.local), ...candidates.filter((c) => !c.local)].slice(0, 8);
   const faq = [
     ...(s.rtp != null ? [{ q: f(t.faq.rtpQ, { name: s.name }), a: f(t.faq.rtpA, { name: s.name, x: fmtRtp(s.rtp) }) }] : []),
     ...(s.maxWin ? [{ q: f(t.faq.maxQ, { name: s.name }), a: f(t.faq.maxA, { name: s.name, x: fmtX(s.maxWin) }) }] : []),
@@ -98,7 +99,7 @@ export default async function LocalSlotPage({ params }: { params: Promise<Params
           <DemoEmbed name={s.name} url={s.demoUrl} providerName={p.name} launchPath={`/api/demo/${s.provider}/${s.slug}`} lang={d.lang}
             externalUrl={s.demoLink ?? (s.provider === 'push-gaming' && s.demoUrl ? `https://www.pushgaming.com/games/play/${s.slug}.html` : undefined)} image={s.image ?? undefined}
             t={t.demo} ctaT={{ ...t.cta, playResponsibly: t.casino.playResponsibly }}
-            cta={FEATURES.realMoney && casinos.length ? { slotKey: `${s.provider}/${s.slug}`, casinos: casinos.map((c) => ({ slug: c.slug, name: c.name, geos: c.geos, bonus: c.bonus, terms: c.terms, cta: c.cta, sweeps: c.sweeps, logo: c.logo, logoLight: c.logoLight, badge: c.badge, offer: c.offer, trust: c.trust })) } : undefined} />
+            cta={FEATURES.realMoney && casinos.length ? { slotKey: `${s.provider}/${s.slug}`, casinos: casinos.map((c) => ({ slug: c.slug, name: c.name, geos: c.geos, bonus: c.bonus, terms: c.terms, cta: c.cta, sweeps: c.sweeps, logo: c.logo, logoLight: c.logoLight, badge: c.badge, offer: c.offer, trust: c.trust, rank: c.rank })) } : undefined} />
         </div>
         <aside className="side-card" aria-label={s.name}>
           <dl className="stat-tiles">{rows.slice(0, 4).map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
@@ -108,7 +109,7 @@ export default async function LocalSlotPage({ params }: { params: Promise<Params
         </aside>
       </div>
 
-      {casinos.length ? <CasinoModule casinos={casinos} title={t.casino.title} context={`${d.lang}-slot:${s.slug}`} slotName={s.name} t={t.casino} /> : null}
+      {casinos.length ? <CasinoModule casinos={casinos} title={t.casino.title} context={`${d.lang}-slot:${s.slug}`} slotName={s.name} t={{ ...t.casino, topPick: t.offers['Top pick'] ?? 'Top pick' }} /> : null}
 
       <section className="prose">
         <h2>{f(t.slot.reviewH, { name: s.name })}</h2>
@@ -147,7 +148,7 @@ export default async function LocalSlotPage({ params }: { params: Promise<Params
       {others.length ? (
         <section>
           <h2>{t.slot.relatedH}</h2>
-          <ul className="inline-links">{others.map((o) => <li key={`${o!.provider}/${o!.slug}`}><Link href={localeSlotUrl(d.lang, o!)}>{o!.name}</Link></li>)}</ul>
+          <ul className="inline-links">{others.map((o) => <li key={`${o.s.provider}/${o.s.slug}`}><Link href={o.local ? localeSlotUrl(d.lang, o.s) : slotUrl(o.s)} {...(o.local ? {} : { hrefLang: 'en' })}>{o.s.name}</Link></li>)}</ul>
         </section>
       ) : null}
 

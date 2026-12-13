@@ -4,6 +4,7 @@ import matter from 'gray-matter';
 import { marked } from 'marked';
 import type { Author, Casino, Guide, Provider, Slot } from './types';
 import { releaseKey } from './format';
+import { hasDemo } from './seo';
 
 /**
  * File-based content layer. All reads happen at build time (pages are statically generated),
@@ -42,8 +43,6 @@ export const getCasino = (slug: string) => getCasinos().find((c) => c.slug === s
 /** Casinos that carry the given provider – used by "best casinos for this slot" modules. */
 /** Sweepstakes brands (US-only) are listed on every slot page as the first US choice; their pop-up copy doesn't claim the exact game. */
 export const getCasinosForProvider = (provider: string) => getCasinos().filter((c) => c.sweeps || c.providers.includes(provider));
-/** Every casino in the order of content/casinos.json (no rating sort) – used by the table games, which aren't tied to a slot provider. */
-export const getCasinosFileOrder = () => memo('casinos-file-order', () => readJson<Casino[]>('casinos.json'));
 
 export const getAuthors = () => memo('authors', () => readJson<Author[]>('authors.json'));
 export const getAuthor = (slug: string) => getAuthors().find((a) => a.slug === slug) ?? getAuthors()[0];
@@ -134,23 +133,70 @@ export const getGuides = () =>
   });
 export const getGuide = (slug: string) => getGuides().find((g) => g.slug === slug);
 
-/** Related slots: explicit editorial picks first, then a similarity score on mechanics/themes/provider/volatility. */
+/** FNV-1a 32-bit hash: dependency-free and stable across builds, used only as a deterministic tie-break. */
+function fnv1a(str: string): number {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+  return h >>> 0;
+}
+
+/**
+ * Related slots: explicit editorial picks (`related`) first, then a similarity score on mechanics/themes/provider/volatility.
+ *
+ * How the scored part is chosen (picks are never filtered or reordered):
+ *  - Score = shared mechanics ×1 + shared themes ×2 + same provider +2 + same published volatility +1 (unchanged).
+ *  - Tie-break: equal scores are ordered by a stable hash of the (page slug, candidate slug) pair, not by release date.
+ *    The old tie-break was getSlots() order (newest release first), so the newest games won every tie on every page: inbound
+ *    rail links piled up on a few recent releases while ~130 slots received none. Hashing the pair spreads tie wins across
+ *    the catalogue, differs from page to page, and is still deterministic (same content → same HTML on every build).
+ *  - Playability: when enough candidates with a positive score have a demo (hasDemo), slots without one are left out –
+ *    the rail's call to action is "play next". Otherwise every slot stays eligible.
+ *  - Provider diversity: at most ⌈2/3⌉ of the scored slots (4 of 6) share the page's provider, provided enough other-provider
+ *    slots with a positive score exist. The ratio holds for every prefix of the returned list (same, same, other, ...) and
+ *    does not depend on `limit`, so a caller may over-fetch (12 + series length), drop entries such as series members and
+ *    slice to 6 without losing the mix.
+ * Cost per page: one pass over the catalogue to score, one sort of the candidates, then linear merges.
+ */
 export function getRelatedSlots(slot: Slot, limit = 6): Slot[] {
-  const all = getSlots();
-  const picked = (slot.related ?? []).map(getSlotBySlug).filter(Boolean) as Slot[];
-  const scored = all
-    .filter((s) => s.slug !== slot.slug && !picked.includes(s))
-    .map((s) => {
-      let score = 0;
-      score += s.mechanics.filter((m) => slot.mechanics.includes(m)).length;
-      score += s.themes.filter((t) => slot.themes.includes(t)).length * 2;
-      if (s.provider === slot.provider) score += 2;
-      if (s.volatility && s.volatility === slot.volatility) score += 1;
-      return { s, score };
-    })
-    .sort((a, b) => b.score - a.score)
-    .map((x) => x.s);
-  return [...picked, ...scored].slice(0, limit);
+  const picked = (slot.related ?? []).map(getSlotBySlug).filter((x): x is Slot => Boolean(x));
+  const want = Math.max(0, limit - picked.length);
+  if (!want) return picked.slice(0, limit);
+  type Cand = { s: Slot; score: number; same: boolean; tie: number };
+  const scored: Cand[] = [];
+  for (const s of getSlots()) {
+    // Identity check on purpose: getSlotBySlug returns the same memoised instances as getSlots().
+    if (s.slug === slot.slug || picked.includes(s)) continue;
+    let score = 0;
+    for (const m of s.mechanics) if (slot.mechanics.includes(m)) score += 1;
+    for (const t of s.themes) if (slot.themes.includes(t)) score += 2;
+    if (s.provider === slot.provider) score += 2;
+    if (s.volatility && s.volatility === slot.volatility) score += 1;
+    scored.push({ s, score, same: s.provider === slot.provider, tie: fnv1a(`${slot.slug}|${s.slug}`) });
+  }
+  scored.sort((a, b) => b.score - a.score || a.tie - b.tie || a.s.slug.localeCompare(b.s.slug));
+
+  const playable = scored.filter((c) => hasDemo(c.s));
+  const pool = playable.filter((c) => c.score > 0).length >= want ? playable : scored;
+
+  const cap = Math.ceil((want * 2) / 3);
+  const same = pool.filter((c) => c.same);
+  const other = pool.filter((c) => !c.same);
+  const out: Slot[] = [];
+  if (other.filter((c) => c.score > 0).length < want - cap) {
+    for (const c of pool.slice(0, want)) out.push(c.s);
+  } else {
+    let si = 0, oi = 0;
+    while (out.length < want && (si < same.length || oi < other.length)) {
+      // ⌈2/3⌉ of every prefix, independent of `want`: scaling `cap` by `want` rounded up to S S S O for limits that are not
+      // multiples of 3 (e.g. 13 = 12 + one series member), so 5 of the first 6 could share the provider.
+      const allowedSame = Math.ceil(((out.length + 1) * 2) / 3);
+      const otherOk = oi < other.length && (other[oi].score > 0 || si >= same.length);
+      if (si < same.length && (si < allowedSame || !otherOk)) out.push(same[si++].s);
+      else if (oi < other.length) out.push(other[oi++].s);
+      else out.push(same[si++].s);
+    }
+  }
+  return [...picked, ...out].slice(0, limit);
 }
 
 export function slotUrl(s: Pick<Slot, 'provider' | 'slug'>) {

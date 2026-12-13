@@ -2,11 +2,11 @@
 import { useEffect, useState } from 'react';
 import type { Casino } from '@/lib/types';
 import { FEATURES } from '@/lib/config';
-import { geoAllowed, geoExcluded } from '@/lib/geo-match';
+import { geoAllowed, geoExcluded, orderCasinos } from '@/lib/geo-match';
 import { trustPills } from '@/lib/trust';
 
 /** Interface text; localised pages pass their own (see lib/i18n-dict.ts). */
-export type CasinoLabels = { title?: string; getBonus: string; tc: string; checking: string; none: string; partners: string; disclosure: string; note: string; playResponsibly: string; code: string; copy: string; offshoreTitle: string; offshoreText: string; noPartner?: string; showAll?: string; checked?: string; pros?: string; cons?: string; method?: string; checkedOn?: string; unavailable?: string; infoNote?: string; allTitle?: string; allNote?: string; vpn?: string };
+export type CasinoLabels = { title?: string; getBonus: string; tc: string; checking: string; none: string; partners: string; disclosure: string; note: string; playResponsibly: string; code: string; copy: string; offshoreTitle: string; offshoreText: string; noPartner?: string; showAll?: string; checked?: string; pros?: string; cons?: string; method?: string; checkedOn?: string; unavailable?: string; infoNote?: string; allTitle?: string; allNote?: string; vpn?: string; /** Translated text of the paid top-placement ribbon (localizeCasino translates `badge`), so the first-tile rule below can recognise it. */ topPick?: string };
 const EN: CasinoLabels = {
   getBonus: 'Claim bonus', tc: '18+ | T&Cs apply', checking: 'Checking which casinos are available in your country…',
   none: "None of our casino partners accept players from your location, so we don't show offers here. You can still play every slot in free demo mode.",
@@ -26,6 +26,8 @@ const EN: CasinoLabels = {
 const OFFSHORE_COUNTRIES: string[] = [];
 /** What each ribbon means – shown on hover so a badge is never mistaken for a rating. */
 const BADGE_HELP: Record<string, string> = { 'Top pick': 'Featured partner: a paid top placement, chosen from casinos we have checked', Exclusive: 'Exclusive bonus with our promo code', Popular: 'Most clicked by our visitors this month' };
+/** The ribbon that means "paid top placement". It is only true on the first tile, so it is hidden wherever a per-geo `rank` puts another casino above it. */
+const TOP_PLACEMENT_BADGE = 'Top pick';
 /** Button copy carries the value: "Get up to $700" beats "Claim bonus". */
 function ctaFor(title: string | undefined, fallback: string): string {
   if (!title || !/\d/.test(title)) return fallback;
@@ -48,12 +50,15 @@ export function CasinoModuleClient({ casinos, title, context, slotName, t, all }
   useEffect(() => { setGeo(readGeo()); setReady(true); }, []);
   const region = geo?.split('-')[0];
   // Offers are shown only once the visitor's country is known and a casino accepts it – never by default.
-  const list = !FEATURES.geoFilter ? casinos.filter((c) => !geoExcluded(c.geos, region, geo)) : ready && geo ? casinos.filter((c) => geoAllowed(c.geos, region, geo)) : [];
+  const allowed = !FEATURES.geoFilter ? casinos.filter((c) => !geoExcluded(c.geos, region, geo)) : ready && geo ? casinos.filter((c) => geoAllowed(c.geos, region, geo)) : [];
+  // Per-geo placement (`rank`) is applied only once the cookie has been read, so the first client render equals the server HTML (default order).
+  const list = ready && geo ? orderCasinos(allowed, region, geo) : allowed;
   // Info-only cards: global brands that exclude this visitor's country fill the row up to 3 – logo and facts, no offer, no link.
   const info = ready && geo && !all ? casinos.filter((c) => c.geos.includes('*') && !list.includes(c)).slice(0, Math.max(0, 3 - list.length)) : [];
   // "All our partners" (casinos/bonuses pages): every brand as a full card; the ones that don't accept this country get a greyed button instead of a link.
   const rest = all ? casinos.filter((c) => !list.includes(c)) : [];
   if (!enabled) return null;
+  const isTopPlacement = (badge: string) => badge === TOP_PLACEMENT_BADGE || badge === L.topPick;
   const bonusFor = (c: Casino) => (geo && c.bonus[geo]) || (region && c.bonus[region]) || c.bonus.default;
   const offerFor = (c: Casino) => (geo && c.offer?.[geo]) || (region && c.offer?.[region]) || c.offer?.default || { title: bonusFor(c) };
 
@@ -80,7 +85,7 @@ export function CasinoModuleClient({ casinos, title, context, slotName, t, all }
             const o = offerFor(c);
             return (
               <li key={c.slug} id={c.slug} className="casino-tile">
-                {c.badge ? <span className="casino-ribbon" title={BADGE_HELP[c.badge] ?? c.badge}>{c.badge}</span> : null}
+                {c.badge && !(i > 0 && isTopPlacement(c.badge)) ? <span className="casino-ribbon" title={BADGE_HELP[c.badge] ?? c.badge}>{c.badge}</span> : null}
                 <a className="casino-tile-link" href={`/casinos/${c.slug}`} aria-label={`${c.name} bonus and review`}>
                   <div className={`casino-tile-logo${c.logoLight ? ' light' : ''}`}>
                     {c.logo ? (

@@ -22,7 +22,7 @@ export default function Casinos() {
       <Breadcrumbs items={[{ name: 'Casinos', path: '/casinos' }]} />
       <h1>Licensed casinos for slots</h1>
       <section className="prose">
-        <p>We only list operators that hold a licence for your region and that we have an agreement with. Ranking is based on licensing, bonus fairness (wagering and caps), game selection, payment speed and responsible gambling tools – <Link href="/how-we-review">see our methodology</Link>. Bonuses always come with terms: read them before you deposit.</p>
+        <p>We only list operators that hold a licence for your region and that we have an agreement with. Every casino listed has passed our checks on licensing, bonus fairness (wagering and caps), game selection, payment speed and responsible gambling tools, and the order can reflect our commercial partnerships – <Link href="/how-we-review">see our methodology</Link> and <Link href="/affiliate-disclosure">affiliate disclosure</Link>. Bonuses always come with terms: read them before you deposit.</p>
       </section>
       <CasinoModule casinos={getCasinos()} title="Casinos available to you" context="casinos" all />
       <section>

@@ -13,5 +13,7 @@ screenshots/
 
 # weekly importer scratch
 .import/
+# Search Console exports + reports (npm run gsc)
+.gsc/
 __pycache__/
 *.pyc
