@@ -1,13 +1,13 @@
 ---
-title: "Crazy Time Explained: Rules, Bonus Games, RTP and Max Win"
-metaTitle: "Crazy Time Explained: Rules, Bonus Games, RTP & Max Win"
-description: "How Evolution's Crazy Time works: the 54-segment wheel, Top Slot, the four bonus games (Coin Flip, Cash Hunt, Pachinko, Crazy Time), RTP per bet and the max multiplier."
+title: "Crazy Time Rules Explained: How the Game Works, Bonus Games, RTP and Max Win"
+metaTitle: "Crazy Time Rules: How the Game Works, Bonus Games, RTP & Max Win"
+description: "Crazy Time rules in plain words: how Evolution's 54-segment wheel works, the eight bets, Top Slot multipliers, the four bonus games (Coin Flip, Cash Hunt, Pachinko, Crazy Time), RTP per bet and the 20,000x max win."
 image: "/guides/crazy-time-explained.webp"
 imageCredit: "Evolution"
 category: basics
 author: editorial-team
 publishedAt: 2026-11-23
-updatedAt: 2026-11-23
+updatedAt: 2026-12-13
 casinos: all
 faq:
   - q: "Is there a Crazy Time demo?"
@@ -18,7 +18,9 @@ faq:
     a: "The game's top multiplier is listed as 20,000x your bet, reached in the Crazy Time bonus when a Top Slot multiplier combines with a high wheel multiplier. Most sessions see nothing close to it."
 ---
 
-**Crazy Time** is Evolution's flagship live game show: a giant 54-segment money wheel spun by a live host, with four bonus games built around it. Evolution launched it in July 2020 as the biggest game it had ever produced, and it's still the most-played live game show online.
+**Crazy Time** is a live casino game show from Evolution, and the rules are simple: you bet on where a 54-segment money wheel will stop. Four of the eight bet spots are numbers (1, 2, 5 and 10) that pay that many times your bet; the other four (Coin Flip, Cash Hunt, Pachinko and Crazy Time) send you into a bonus game where multipliers decide the prize. A Top Slot reel before each spin can attach a multiplier of up to 50x to one spot, and the Crazy Time bonus tops out at 20,000x.
+
+Below, each part in the order a round plays out. First the background: Crazy Time is Evolution's flagship live game show, a giant 54-segment money wheel spun by a live host, with four bonus games built around it. Evolution launched it in July 2020 as the biggest game it had ever produced, and it's still the most-played live game show online.
 
 There is **no free demo** – it's a live broadcast with real bets. If you want free play, every slot on Scatter Drop has a [free demo](/slots); the live game can only be watched or played for real money at a casino.
 

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { SITE } from '@/lib/config';
-import { getProvider } from '@/lib/data';
+import { getProvider, getSlotsForCasino } from '@/lib/data';
+import { SlotRail } from './SlotCard';
 import { fmtDate } from '@/lib/format';
 import { abs } from '@/lib/seo';
 import { webPage } from '@/lib/schema';
@@ -42,6 +43,7 @@ export function CasinoReviewPage({ c }: { c: Casino }) {
   const t = c.trust;
   const avail = availability(c);
   const studios = c.providers.map(getProvider).filter(Boolean).slice(0, 12);
+  const slots = getSlotsForCasino(c.providers, 8);
   const year = new Date().getFullYear();
   const faq = [
     { q: `What is the ${c.name} welcome offer?`, a: `${o.title}${o.sub ? ` – ${o.sub}` : ''}.${t?.wagering ? ` Wagering: ${t.wagering}.` : ''}${c.promoCode ? ` Enter the promo code ${c.promoCode} when you register.` : ' No promo code is needed; the offer is applied through our link.'} ${c.terms}` },
@@ -49,6 +51,7 @@ export function CasinoReviewPage({ c }: { c: Casino }) {
     ...(t?.kyc ? [{ q: `Does ${c.name} ask for ID verification?`, a: `${t.kyc}, according to ${c.name}'s terms. Having a photo ID and a proof of address ready avoids a delay on the first payout.` }] : []),
     { q: `How fast are ${c.name} withdrawals?`, a: t?.payout ? `${t.payout}, according to the operator's own published terms and our check. Your first withdrawal can take longer if identity verification is requested.` : `${c.name} publishes its withdrawal times in its banking section; we only quote figures we could confirm.` },
     { q: `Which countries does ${c.name} accept?`, a: avail.kind === 'most' ? `Most countries. Not accepted: ${avail.list.join(', ')}${c.geos.filter((g) => g.startsWith('!')).length > 12 ? ' and others' : ''}. The card above shows whether it accepts players where you are.` : `Only players from ${avail.list.join(', ')}. The card above shows whether that includes you.` },
+    ...(slots.length ? [{ q: `Which slots can I play at ${c.name}?`, a: `${c.name} carries games from ${studios.map((p) => p!.name).join(', ')}, including ${slots.slice(0, 4).map((s) => s.name).join(', ')}. Every one of them has a free official demo on Scatter Drop, so you can try the game here before playing it at ${c.name}.` }] : []),
     { q: `Can I try the slots first?`, a: `Yes. Every slot on Scatter Drop has a free official demo. Play a game here first, then use the ${c.name} link if you want to play it for real.` },
   ];
   return (
@@ -105,12 +108,13 @@ export function CasinoReviewPage({ c }: { c: Casino }) {
 
         {studios.length ? (
           <>
-            <h2>Slot studios at {c.name}</h2>
-            <ul className="inline-links">{studios.map((p) => <li key={p!.slug}><Link href={`/providers/${p!.slug}`}>{p!.name}</Link></li>)}</ul>
-            <p className="muted small">Try any of their games free on Scatter Drop first, then play the same game at {c.name}.</p>
+            <h2>{c.name} slots</h2>
+            <p>{c.name} carries slots from {studios.map((p) => p!.name).join(', ')}. The games below are popular picks from those studios, each with a free official demo on Scatter Drop: try one here first, then play the same game at {c.name}.</p>
+            <ul className="inline-links">{studios.map((p) => <li key={p!.slug}><Link href={`/providers/${p!.slug}`}>All {p!.name} slots</Link></li>)}</ul>
           </>
         ) : null}
       </section>
+      {slots.length ? <SlotRail slots={slots} label={`Popular slots at ${c.name}`} /> : null}
       <FAQ items={faq} title={`${c.name} FAQ`} />
       <p className="notice small">18+. Real-money play involves risk – you can lose your stake. Set deposit limits before you play and <Link href="/responsible-gambling">play responsibly</Link>. We may earn a commission if you sign up through our link; this never affects what we write.</p>
       <JsonLd data={webPage(`/casinos/${c.slug}`, `${c.name} bonus and review`, abs('/opengraph-image'))} />

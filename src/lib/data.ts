@@ -38,6 +38,18 @@ export const getSlot = (provider: string, slug: string) => getSlots().find((s) =
 export const getSlotBySlug = (slug: string) => getSlots().find((s) => s.slug === slug);
 export const getSlotsByProvider = (provider: string) => getSlots().filter((s) => s.provider === provider);
 
+/** Popular slots a casino carries, for its review page: round-robin across the casino's studios so one studio doesn't
+ *  fill the rail, rated games first, then the longest (deepened) reviews; demo-only so every card plays here first. */
+export function getSlotsForCasino(providers: string[], limit = 8): Slot[] {
+  const score = (s: Slot) => (s.rating ?? 0) * 10_000 + (s.review?.length ?? 0);
+  const pools = providers.map((prov) => getSlotsByProvider(prov).filter((s) => s.demoUrl || s.demoLink).sort((a, b) => score(b) - score(a)));
+  const out: Slot[] = [];
+  for (let i = 0; out.length < limit && pools.some((pool) => pool.length > i); i++) {
+    for (const pool of pools) if (pool[i] && out.length < limit) out.push(pool[i]);
+  }
+  return out;
+}
+
 export const getCasinos = () => memo('casinos', () => readJson<Casino[]>('casinos.json').sort((a, b) => b.rating - a.rating));
 export const getCasino = (slug: string) => getCasinos().find((c) => c.slug === slug);
 /** Casinos that carry the given provider – used by "best casinos for this slot" modules. */

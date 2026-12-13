@@ -51,7 +51,9 @@
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/PinUpBonanza/FUN?server=demo",
   "image": "/thumbs/bgaming/pin-up-bonanza.webp",
-  "related": [],
+  "related": [
+    "sweet-bonanza"
+  ],
   "sources": [
     "https://bgaming.com/games/pin-up-bonanza"
   ],
