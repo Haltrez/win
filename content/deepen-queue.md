@@ -6,6 +6,28 @@ Search Console; when "Next" runs out, take the most-visited slot pages that aren
 classics.
 
 ## Next
+pragmatic-play/lucky-tiger
+pragmatic-play/dino-drop
+pragmatic-play/big-bass-trophy-catch
+pragmatic-play/olympus-wins
+bgaming/lucky-turkey
+bgaming/merge-up
+pragmatic-play/better-barn-house-bonanza
+pragmatic-play/dragon-tiger-fortunes
+pragmatic-play/fortune-of-aztec
+pragmatic-play/caishens-cash-pots
+pragmatic-play/code-of-cairo
+pragmatic-play/eternal-diamonds
+pragmatic-play/jokers-revenge
+advantplay/squid-game-2-mukunghwa
+bgaming/wild-chicago
+pragmatic-play/3-magic-eggs
+pragmatic-play/brick-house-bonanza
+pragmatic-play/dj-neko
+pragmatic-play/emerald-king-wheel-of-wealth
+pragmatic-play/fire-stampede-2
+pragmatic-play/out-of-the-woods
+pragmatic-play/wealthy-frog
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-12
