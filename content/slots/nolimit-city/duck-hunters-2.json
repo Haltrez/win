@@ -48,7 +48,10 @@
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=DuckHunters2&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/duck-hunters-2.webp",
-  "related": [],
+  "related": [
+    "duck-hunters",
+    "duck-hunters-happy-hour"
+  ],
   "sources": [
     "https://nolimitcity.com/games/duck-hunters-2"
   ],

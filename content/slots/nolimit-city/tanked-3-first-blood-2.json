@@ -46,7 +46,9 @@
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=Tanked3&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/tanked-3-first-blood-2.webp",
-  "related": [],
+  "related": [
+    "tanked"
+  ],
   "sources": [
     "https://nolimitcity.com/games/tanked-3-first-blood-2"
   ],

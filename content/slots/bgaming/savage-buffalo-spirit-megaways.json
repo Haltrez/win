@@ -48,7 +48,9 @@
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/SavageBuffaloSpiritMegaways/FUN?server=demo",
   "image": "/thumbs/bgaming/savage-buffalo-spirit-megaways.webp",
-  "related": [],
+  "related": [
+    "savage-buffalo-spirit"
+  ],
   "sources": [
     "https://bgaming.com/games/savage-buffalo-spirit-megaways-tm"
   ],

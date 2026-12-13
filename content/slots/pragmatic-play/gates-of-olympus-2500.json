@@ -7,6 +7,7 @@
   "maxWin": 25000,
   "releaseDate": "2026-09-01",
   "releaseDatePrecision": "month",
+  "reels": "6x5",
   "mechanics": [
     "pay-anywhere",
     "tumble",
@@ -43,13 +44,18 @@
     "No bonus buy or ante bet is listed on the official page"
   ],
   "image": "/thumbs/pragmatic-play/gates-of-olympus-2500.webp",
-  "related": [],
+  "related": [
+    "gates-of-olympus",
+    "gates-of-olympus-1000",
+    "gates-of-olympus-xmas-1000",
+    "gates-of-olympus-super-scatter"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/gates-of-olympus-2500/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-09",
-  "updatedAt": "2026-12-09",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-11",
   "author": "editorial-team",
   "volatilitySource": "third-party",

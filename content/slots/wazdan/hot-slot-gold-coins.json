@@ -7,6 +7,7 @@
   "maxWin": 750,
   "releaseDate": "2025-04-24",
   "releaseDatePrecision": "day",
+  "reels": "15 reels",
   "winType": "10 lines",
   "mechanics": [
     "hold-and-win",
@@ -45,13 +46,20 @@
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/wazdan/hot-slot-gold-coins.webp",
-  "related": [],
+  "related": [
+    "hot-slot-777-cash-out-grand-diamond-edition",
+    "hot-slot-777-gold-crown",
+    "hot-slot-777-hold-the-jackpot",
+    "hot-slot-777-diamond-crown",
+    "hot-slot-platinum-coins",
+    "hot-slot-diamond-coins"
+  ],
   "sources": [
     "https://wazdan.com/games/hot-slot-gold-coins"
   ],
   "verified": true,
-  "lastVerified": "2026-11-12",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

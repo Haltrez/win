@@ -46,7 +46,9 @@
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/MergeUp/FUN?server=demo",
   "image": "/thumbs/bgaming/merge-up.webp",
-  "related": [],
+  "related": [
+    "merge-up-2"
+  ],
   "sources": [
     "https://bgaming.com/games/merge-up-tm"
   ],

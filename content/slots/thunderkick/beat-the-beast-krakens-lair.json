@@ -42,7 +42,12 @@
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g30&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/beat-the-beast-krakens-lair.webp",
-  "related": [],
+  "related": [
+    "beat-the-beast-dragons-wrath",
+    "beat-the-beast-cerberus-inferno",
+    "beat-the-beast-quetzalcoatls-trial",
+    "beat-the-beast-griffins-gold-reborn"
+  ],
   "sources": [
     "https://www.thunderkick.com/games/beat-the-beast-krakens-lair/"
   ],

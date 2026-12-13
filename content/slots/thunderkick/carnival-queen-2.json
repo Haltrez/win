@@ -43,7 +43,9 @@
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g93-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/carnival-queen-2.webp",
-  "related": [],
+  "related": [
+    "carnival-queen-reborn"
+  ],
   "sources": [
     "https://www.thunderkick.com/games/carnival-queen-2/"
   ],

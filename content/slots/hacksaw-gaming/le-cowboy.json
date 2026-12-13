@@ -41,7 +41,14 @@
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1924/{version}/index.html?language=en&channel=desktop&gameid=1924&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/le-cowboy.webp",
-  "related": [],
+  "related": [
+    "le-king",
+    "le-zeus",
+    "le-bunny",
+    "le-santa",
+    "le-digger",
+    "le-viking"
+  ],
   "sources": [
     "https://www.hacksawgaming.com/games/le-cowboy",
     "In-game rules (official demo)"

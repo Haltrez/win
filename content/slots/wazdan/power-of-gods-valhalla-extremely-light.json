@@ -7,6 +7,7 @@
   "maxWin": 2145,
   "releaseDate": "2024-05-23",
   "releaseDatePrecision": "day",
+  "reels": "16 reels",
   "mechanics": [
     "hold-and-win",
     "jackpot",
@@ -42,13 +43,15 @@
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/wazdan/power-of-gods-valhalla-extremely-light.webp",
-  "related": [],
+  "related": [
+    "power-of-gods-medusa-extremely-light"
+  ],
   "sources": [
     "https://wazdan.com/games/power-of-gods-valhalla-extremely-light"
   ],
   "verified": true,
-  "lastVerified": "2026-11-12",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

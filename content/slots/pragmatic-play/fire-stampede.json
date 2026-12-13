@@ -7,6 +7,7 @@
   "maxWin": null,
   "releaseDate": "2023-12-01",
   "releaseDatePrecision": "month",
+  "reels": "5x5",
   "mechanics": [
     "money-collect",
     "jackpot",
@@ -43,13 +44,15 @@
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/pragmatic-play/fire-stampede.webp",
-  "related": [],
+  "related": [
+    "fire-stampede-2"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/fire-stampede/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-05",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-12-05",
   "author": "editorial-team"
 }

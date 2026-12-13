@@ -7,6 +7,7 @@
   "maxWin": 10000,
   "releaseDate": "2020-03-01",
   "releaseDatePrecision": "month",
+  "reels": "5x4",
   "mechanics": [
     "paylines",
     "sticky-wilds",
@@ -44,13 +45,15 @@
     "No bonus buy listed"
   ],
   "image": "/thumbs/pragmatic-play/wild-west-gold.webp",
-  "related": [],
+  "related": [
+    "wild-west-gold-megaways"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/wild-west-gold-slot/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-11",
-  "updatedAt": "2026-11-30",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-11",
   "author": "editorial-team",
   "maxWinSource": "third-party"

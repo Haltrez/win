@@ -42,13 +42,20 @@
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10bhallbnza2&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/big-bass-halloween-2.webp",
-  "related": [],
+  "related": [
+    "big-bass-bonanza",
+    "big-bass-bonanza-megaways",
+    "big-bass-splash",
+    "big-bass-keeping-it-reel",
+    "big-bass-hold-and-spinner",
+    "big-bass-amazon-xtreme"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/big-bass-halloween-2/",
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
+  "lastVerified": "2026-12-13",
   "updatedAt": "2026-11-12",
   "author": "editorial-team",
   "addedAt": "2026-11-09"

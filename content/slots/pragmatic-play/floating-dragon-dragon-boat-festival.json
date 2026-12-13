@@ -42,7 +42,10 @@
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10fdrasbf&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/floating-dragon-dragon-boat-festival.webp",
-  "related": [],
+  "related": [
+    "floating-dragon-megaways",
+    "floating-dragon-year-of-the-snake"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/floating-dragon-dragon-boat-festival/",
     "In-game information screens (official demo)"

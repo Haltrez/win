@@ -48,7 +48,10 @@
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=PunkRocker2&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/punk-rocker-2.webp",
-  "related": [],
+  "related": [
+    "punk-rocker",
+    "punk-rocker-3"
+  ],
   "sources": [
     "https://nolimitcity.com/games/punk-rocker-2"
   ],

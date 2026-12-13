@@ -47,7 +47,9 @@
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=TrueGrit&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/true-grit-redemption.webp",
-  "related": [],
+  "related": [
+    "true-grit-redemption-2"
+  ],
   "sources": [
     "https://nolimitcity.com/games/true-grit-redemption"
   ],

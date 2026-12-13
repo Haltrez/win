@@ -7,6 +7,7 @@
   "maxWin": 1500,
   "releaseDate": "2025-05-15",
   "releaseDatePrecision": "day",
+  "reels": "5 reels",
   "winType": "10 lines",
   "mechanics": [
     "paylines",
@@ -46,13 +47,20 @@
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/wazdan/hot-slot-777-hold-the-jackpot.webp",
-  "related": [],
+  "related": [
+    "hot-slot-777-cash-out-grand-diamond-edition",
+    "hot-slot-777-gold-crown",
+    "hot-slot-gold-coins",
+    "hot-slot-777-diamond-crown",
+    "hot-slot-platinum-coins",
+    "hot-slot-diamond-coins"
+  ],
   "sources": [
     "https://wazdan.com/games/hot-slot-777-hold-the-jackpot"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

@@ -42,7 +42,12 @@
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g33&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/beat-the-beast-quetzalcoatls-trial.webp",
-  "related": [],
+  "related": [
+    "beat-the-beast-krakens-lair",
+    "beat-the-beast-dragons-wrath",
+    "beat-the-beast-cerberus-inferno",
+    "beat-the-beast-griffins-gold-reborn"
+  ],
   "sources": [
     "https://www.thunderkick.com/games/beat-the-beast-quetzalcoatls-trial/"
   ],

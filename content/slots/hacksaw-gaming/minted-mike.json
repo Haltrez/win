@@ -12,7 +12,7 @@
   "maxWin": 5000,
   "releaseDate": "2026-08-27",
   "releaseDatePrecision": "day",
-  "winType": "Paylines",
+  "winType": null,
   "mechanics": [
     "paylines",
     "multipliers",
@@ -51,7 +51,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-11-11",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-11",
   "author": "editorial-team"
 }

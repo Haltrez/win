@@ -7,6 +7,7 @@
   "maxWin": null,
   "releaseDate": "2025-11-01",
   "releaseDatePrecision": "month",
+  "reels": "6x6",
   "mechanics": [
     "pay-anywhere",
     "tumble",
@@ -42,13 +43,16 @@
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/pragmatic-play/wisdom-of-athena-1000-xmas.webp",
-  "related": [],
+  "related": [
+    "wisdom-of-athena",
+    "wisdom-of-athena-1000"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/wisdom-of-athena-1000-xmas/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-11",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-12-11",
   "author": "editorial-team"
 }

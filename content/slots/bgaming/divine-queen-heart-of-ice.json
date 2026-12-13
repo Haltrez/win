@@ -47,7 +47,9 @@
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/DivineQueenHeartOfIce/FUN?server=demo",
   "image": "/thumbs/bgaming/divine-queen-heart-of-ice.webp",
-  "related": [],
+  "related": [
+    "divine-queen-power-of-sun"
+  ],
   "sources": [
     "https://bgaming.com/games/divine-queen-heart-of-ice"
   ],

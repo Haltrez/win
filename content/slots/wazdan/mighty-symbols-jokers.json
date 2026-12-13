@@ -7,6 +7,7 @@
   "maxWin": 750,
   "releaseDate": "2024-10-03",
   "releaseDatePrecision": "day",
+  "reels": "15 reels",
   "mechanics": [
     "hold-and-win",
     "jackpot",
@@ -43,13 +44,15 @@
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/wazdan/mighty-symbols-jokers.webp",
-  "related": [],
+  "related": [
+    "mighty-symbols-sevens"
+  ],
   "sources": [
     "https://wazdan.com/games/mighty-symbols-jokers"
   ],
   "verified": true,
-  "lastVerified": "2026-11-12",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

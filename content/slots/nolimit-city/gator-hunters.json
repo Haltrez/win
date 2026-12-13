@@ -46,7 +46,9 @@
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=GatorHunters&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/gator-hunters.webp",
-  "related": [],
+  "related": [
+    "gator-hunters-2"
+  ],
   "sources": [
     "https://nolimitcity.com/games/gator-hunters"
   ],

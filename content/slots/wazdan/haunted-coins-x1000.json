@@ -7,6 +7,7 @@
   "maxWin": 1000,
   "releaseDate": "2025-10-21",
   "releaseDatePrecision": "day",
+  "reels": "16 reels",
   "mechanics": [
     "hold-and-win",
     "jackpot",
@@ -48,8 +49,8 @@
     "https://wazdan.com/games/haunted-coins-x1000"
   ],
   "verified": true,
-  "lastVerified": "2026-11-12",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

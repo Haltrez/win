@@ -7,6 +7,7 @@
   "maxWin": 1000,
   "releaseDate": "2026-11-10",
   "releaseDatePrecision": "day",
+  "reels": "25 reels",
   "mechanics": [
     "hold-and-win",
     "jackpot",
@@ -49,8 +50,8 @@
     "https://wazdan.com/games/25-magic-plums"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-10",
   "author": "editorial-team"
 }

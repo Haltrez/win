@@ -45,7 +45,9 @@
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/HotChilliBells/FUN?server=demo",
   "image": "/thumbs/bgaming/hot-chilli-bells.webp",
-  "related": [],
+  "related": [
+    "hot-chilli-bells-100"
+  ],
   "sources": [
     "https://bgaming.com/games/hot-chilli-bells"
   ],

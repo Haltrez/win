@@ -49,7 +49,9 @@
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=SanQuentin2&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/san-quentin-2-death-row.webp",
-  "related": [],
+  "related": [
+    "san-quentin-xways"
+  ],
   "sources": [
     "https://nolimitcity.com/games/san-quentin-2-death-row"
   ],

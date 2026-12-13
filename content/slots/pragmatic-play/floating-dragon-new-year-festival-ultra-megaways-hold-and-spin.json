@@ -39,7 +39,7 @@
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "No confirmed official max win figure",
+    "The stored max win is taken from independent slot databases rather than from Pragmatic Play",
     "Short-session results can differ widely from the RTP"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysfltdrgny&lang=en&cur=USD&jurisdiction=99",
@@ -51,7 +51,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-13",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party",

@@ -41,7 +41,9 @@
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/2185/{version}/index.html?language=en&channel=desktop&gameid=2185&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/epic-bullets-and-bounty.webp",
-  "related": [],
+  "related": [
+    "bullets-and-bounty"
+  ],
   "sources": [
     "https://www.hacksawgaming.com/games/epic-bullets-and-bounty",
     "In-game rules (official demo)"

@@ -7,6 +7,7 @@
   "maxWin": 2500,
   "releaseDate": "2026-03-05",
   "releaseDatePrecision": "day",
+  "reels": "10 reels",
   "mechanics": [
     "money-collect",
     "free-spins",
@@ -48,8 +49,8 @@
     "https://wazdan.com/games/fishermans-luck"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

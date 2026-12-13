@@ -7,6 +7,7 @@
   "maxWin": 10000,
   "releaseDate": null,
   "reels": "7 reels",
+  "winType": "Cluster pays (5+ symbols)",
   "mechanics": [
     "cluster-pays",
     "cascades",
@@ -57,8 +58,8 @@
     "https://www.thunderkick.com/games/chicken-arena/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-09",
-  "updatedAt": "2026-12-09",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "author": "editorial-team",
   "addedAt": "2026-12-09"
 }

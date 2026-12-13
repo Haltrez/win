@@ -7,6 +7,7 @@
   "maxWin": null,
   "releaseDate": "2026-01-01",
   "releaseDatePrecision": "month",
+  "reels": "5x5",
   "mechanics": [
     "expanding-wilds",
     "multipliers",
@@ -41,13 +42,15 @@
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/pragmatic-play/zeus-vs-hades-gods-of-war-250.webp",
-  "related": [],
+  "related": [
+    "zeus-vs-hades"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/zeus-vs-hades-gods-of-war-250/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-09",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-12-09",
   "author": "editorial-team"
 }

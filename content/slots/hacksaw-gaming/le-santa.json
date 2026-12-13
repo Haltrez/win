@@ -42,7 +42,14 @@
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1965/{version}/index.html?language=en&channel=desktop&gameid=1965&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/le-santa.webp",
-  "related": [],
+  "related": [
+    "le-king",
+    "le-zeus",
+    "le-bunny",
+    "le-cowboy",
+    "le-digger",
+    "le-viking"
+  ],
   "sources": [
     "https://www.hacksawgaming.com/games/le-santa",
     "In-game rules (official demo)"

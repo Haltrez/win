@@ -41,7 +41,10 @@
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysaztec&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/aztec-gems-megaways.webp",
-  "related": [],
+  "related": [
+    "aztec-gems",
+    "aztec-gems-deluxe"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/aztec-gems-megaways/",
     "In-game information screens (official demo)"

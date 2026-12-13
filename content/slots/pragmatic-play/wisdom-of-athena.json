@@ -41,7 +41,10 @@
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20procount&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/wisdom-of-athena.webp",
-  "related": [],
+  "related": [
+    "wisdom-of-athena-1000",
+    "wisdom-of-athena-1000-xmas"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/wisdom-of-athena/",
     "In-game information screens (official demo)"

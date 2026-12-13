@@ -8,6 +8,7 @@
   "releaseDate": "2023-10-12",
   "reels": "6x5",
   "paylines": "Cluster pays",
+  "winType": "Cluster Pays",
   "mechanics": [
     "cluster-pays",
     "tumble",
@@ -52,8 +53,8 @@
     "https://www.hacksawgaming.com/games/le-bandit"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-30",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "author": "editorial-team",
   "rtpVariants": [
     94.23,

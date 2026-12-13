@@ -7,6 +7,7 @@
   "maxWin": 10000,
   "releaseDate": null,
   "reels": "5 reels",
+  "winType": "15 paylines",
   "mechanics": [
     "cascades",
     "multipliers",
@@ -46,8 +47,8 @@
     "https://www.thunderkick.com/games/lava-lava/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

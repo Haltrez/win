@@ -47,7 +47,9 @@
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=BruteForceAlienOnslaught&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/brute-force-alien-onslaught.webp",
-  "related": [],
+  "related": [
+    "brute-force"
+  ],
   "sources": [
     "https://nolimitcity.com/games/brute-force-alien-onslaught"
   ],

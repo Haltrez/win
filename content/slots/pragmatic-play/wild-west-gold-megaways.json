@@ -41,7 +41,9 @@
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayswildwest&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/wild-west-gold-megaways.webp",
-  "related": [],
+  "related": [
+    "wild-west-gold"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/wild-west-gold-megaways/",
     "In-game information screens (official demo)"

@@ -43,7 +43,10 @@
   ],
   "demoUrl": null,
   "image": "/thumbs/thunderkick/the-wildos-xmas-xpress.webp",
-  "related": [],
+  "related": [
+    "the-wildos",
+    "the-wildos-2"
+  ],
   "sources": [
     "https://www.thunderkick.com/games/the-wildos-xmas-xpress/"
   ],

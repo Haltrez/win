@@ -43,7 +43,10 @@
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g41&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/crystal-quest-arcane-tower.webp",
-  "related": [],
+  "related": [
+    "crystal-quest-frostlands",
+    "crystal-quest-deep-jungle"
+  ],
   "sources": [
     "https://www.thunderkick.com/games/crystal-quest-arcane-tower/"
   ],

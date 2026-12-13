@@ -44,7 +44,9 @@
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20bblitz&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/money-stacks.webp",
-  "related": [],
+  "related": [
+    "money-stacks-megaways"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/money-stacks/",
     "In-game information screens (official demo)"

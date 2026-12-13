@@ -46,7 +46,9 @@
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysgoldcol&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/mustang-gold-megaways.webp",
-  "related": [],
+  "related": [
+    "mustang-gold"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/mustang-gold-megaways/",
     "In-game information screens (official demo)"

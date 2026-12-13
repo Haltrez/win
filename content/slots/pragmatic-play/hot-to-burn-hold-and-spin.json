@@ -4,7 +4,7 @@
   "provider": "pragmatic-play",
   "rtp": 96.7,
   "volatility": null,
-  "maxWin": null,
+  "maxWin": 20000,
   "releaseDate": "2021-02-01",
   "releaseDatePrecision": "month",
   "mechanics": [
@@ -46,8 +46,8 @@
     "https://www.pragmaticplay.com/en/games/hot-to-burn-hold-and-spin/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-08",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-12-08",
   "author": "editorial-team"
 }

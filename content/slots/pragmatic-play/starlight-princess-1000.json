@@ -46,7 +46,10 @@
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20starlightx&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/starlight-princess-1000.webp",
-  "related": [],
+  "related": [
+    "starlight-princess",
+    "starlight-princess-super-scatter"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/starlight-princess-1000/",
     "In-game information screens (official demo)"

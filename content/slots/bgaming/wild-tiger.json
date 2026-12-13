@@ -43,7 +43,9 @@
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/WildTiger/FUN?server=demo",
   "image": "/thumbs/bgaming/wild-tiger.webp",
-  "related": [],
+  "related": [
+    "wild-tiger-2"
+  ],
   "sources": [
     "https://bgaming.com/games/wild-tiger"
   ],

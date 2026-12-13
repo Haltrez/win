@@ -7,6 +7,7 @@
   "maxWin": null,
   "releaseDate": "2019-11-01",
   "releaseDatePrecision": "month",
+  "reels": "6x4",
   "mechanics": [
     "free-spins",
     "multipliers"
@@ -41,13 +42,15 @@
     "Bonus length varies a lot, so results swing heavily"
   ],
   "image": "/thumbs/pragmatic-play/buffalo-king.webp",
-  "related": [],
+  "related": [
+    "buffalo-king-megaways"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/buffalo-king-slot/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-12-08",
   "author": "editorial-team"
 }

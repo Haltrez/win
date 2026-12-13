@@ -43,12 +43,17 @@
     "No bonus buy or ante bet is listed for this version on the official page"
   ],
   "image": "/thumbs/pragmatic-play/sweet-bonanza-super-scatter.webp",
-  "related": [],
+  "related": [
+    "sweet-bonanza",
+    "sweet-bonanza-xmas",
+    "sweet-bonanza-1000",
+    "sweet-bonanza-2500"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/sweet-bonanza-super-scatter/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-09",
+  "lastVerified": "2026-12-13",
   "updatedAt": "2026-12-09",
   "addedAt": "2026-11-11",
   "author": "editorial-team",

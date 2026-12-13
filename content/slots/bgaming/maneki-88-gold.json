@@ -46,7 +46,9 @@
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/Maneki88Gold/FUN?server=demo",
   "image": "/thumbs/bgaming/maneki-88-gold.webp",
-  "related": [],
+  "related": [
+    "maneki-88-fortunes"
+  ],
   "sources": [
     "https://bgaming.com/games/maneki-88-gold"
   ],

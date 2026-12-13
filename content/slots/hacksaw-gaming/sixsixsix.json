@@ -39,7 +39,9 @@
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1534/{version}/index.html?language=en&channel=desktop&gameid=1534&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/sixsixsix.webp",
-  "related": [],
+  "related": [
+    "epic-sixsixsix"
+  ],
   "sources": [
     "https://www.hacksawgaming.com/games/sixsixsix",
     "In-game rules (official demo)"

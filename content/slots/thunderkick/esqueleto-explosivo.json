@@ -42,7 +42,11 @@
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-esqueleto-a&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/esqueleto-explosivo.webp",
-  "related": [],
+  "related": [
+    "esqueleto-explosivo-2-reborn",
+    "esqueleto-explosivo-3",
+    "esqueleto-explosivo-feliz-navidead"
+  ],
   "sources": [
     "https://www.thunderkick.com/games/esqueleto-explosivo/"
   ],

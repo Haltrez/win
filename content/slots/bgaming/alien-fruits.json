@@ -48,7 +48,10 @@
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/AlienFruits/FUN?server=demo",
   "image": "/thumbs/bgaming/alien-fruits.webp",
-  "related": [],
+  "related": [
+    "alien-fruits-2",
+    "alien-fruits-3"
+  ],
   "sources": [
     "https://bgaming.com/games/alien-fruits"
   ],

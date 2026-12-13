@@ -48,13 +48,20 @@
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysbbhas&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/big-bass-hold-and-spinner-megaways.webp",
-  "related": [],
+  "related": [
+    "big-bass-bonanza",
+    "big-bass-bonanza-megaways",
+    "big-bass-splash",
+    "big-bass-keeping-it-reel",
+    "big-bass-hold-and-spinner",
+    "big-bass-amazon-xtreme"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/big-bass-hold-spinner-megaways/",
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
+  "lastVerified": "2026-12-13",
   "updatedAt": "2026-12-07",
   "author": "editorial-team",
   "addedAt": "2026-11-09"

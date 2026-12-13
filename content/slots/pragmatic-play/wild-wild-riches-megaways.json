@@ -4,7 +4,7 @@
   "provider": "pragmatic-play",
   "rtp": 96.02,
   "volatility": null,
-  "maxWin": null,
+  "maxWin": 10000,
   "releaseDate": "2023-02-01",
   "releaseDatePrecision": "month",
   "mechanics": [
@@ -43,13 +43,16 @@
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/pragmatic-play/wild-wild-riches-megaways.webp",
-  "related": [],
+  "related": [
+    "wild-wild-riches",
+    "wild-wild-riches-returns"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/wild-wild-riches-megaways/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-08",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-12-08",
   "author": "editorial-team"
 }

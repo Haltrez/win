@@ -87,7 +87,16 @@ class Pragmatic:
 
 # ------------------------------------------------------------------ BGaming
 class BGaming:
+    """bgaming.com game pages. Since the 2026-12 "Players Hub" redesign the game's own figures sit in one
+    <div class="game-hero-stats"> block right after the description: Game Type, RTP, Max.multiplier, Max Win (EUR),
+    Release Date, Volatility. Lines, Hit Rate, FS Rate and the game ID moved to the operators' portal
+    (b2b.bgaming.com, login only) and are no longer public, so they stay None unless the page carries them again.
+    The "You might also like" cards further down list OTHER games' RTP/volatility and must never be read.
+    The pre-redesign layout (a "| Details |" heading followed by the same pairs plus Lines / Hit Rate / FS Rate / ID)
+    is still understood as a fallback."""
     id = 'bgaming'
+    KEYS = ('Game Type', 'Hit Rate', 'Lines', 'Max.multiplier', 'Volatility', 'Max Win', 'ID', 'RTP', 'Release Date', 'FS Rate', 'Bonus Rate')
+    UNITS = ('%', 'x', '€', 'EUR')
 
     def list_games(self):
         idx = fetch('https://bgaming.com/sitemap.xml')
@@ -97,24 +106,39 @@ class BGaming:
             out += [(re.search(r'/games/([^/?#]+)', u).group(1), u, lm) for u, lm in sitemap_urls(m, r'/games/[^/]+/?$')]
         return out
 
-    def fetch(self, key):
-        url = f'https://bgaming.com/games/{key}'
-        page = fetch(url)
-        t = text_of(page)
-        g = base(self.id, key, (meta(page, 'og:title') or key).split('|')[0])
-        i = t.find('| Details |')
-        seg = t[i + 11: i + 900] if i >= 0 else ''
-        seg = seg.split('Real-Time')[0].split('PLAY DEMO')[0]
-        tok = [x.strip() for x in seg.split('|') if x.strip()]
-        keys = {'Game Type', 'Hit Rate', 'Lines', 'Max.multiplier', 'Volatility', 'Max Win', 'ID', 'RTP', 'Release Date', 'FS Rate', 'Bonus Rate'}
+    def details(self, page: str, t: str) -> dict | None:
+        """Label -> value pairs of THIS game's stats block, or None when no such block is on the page."""
+        hero = re.search(r'<div class="game-hero-stats".*?(?=<aside|</section>)', page, re.S)
+        if hero:
+            seg = text_of(hero.group(0))
+        else:  # pre-2026-12 layout
+            i = t.find('| Details |')
+            if i < 0:
+                return None
+            seg = t[i + 11: i + 900].split('Real-Time')[0].split('PLAY DEMO')[0]
+        tok = [x.strip() for x in seg.split('|') if x.strip() and x.strip() not in self.UNITS]
         d, cur = {}, None
         for x in tok:
-            if x in keys:
+            if x in self.KEYS:
                 cur = x
                 d[cur] = ''
             elif cur:
                 d[cur] = (d[cur] + ' ' + x).strip()
-        if d.get('Game Type', '').lower() not in ('slots', 'slot', ''):
+        return d if 'RTP' in d else None
+
+    def fetch(self, key):
+        url = f'https://bgaming.com/games/{key}'
+        return self.parse(fetch(url), key, url)
+
+    def parse(self, page: str, key: str, url: str) -> dict:
+        t = text_of(page)
+        g = base(self.id, key, (meta(page, 'og:title') or key).split('|')[0])
+        d = self.details(page, t)
+        if d is None:
+            # Never fall back to numbers found elsewhere on the page (catalogue cards, live-RTP widgets).
+            g['skip'] = 'game details block not found (page layout changed?)'
+            d = {}
+        if 'slot' not in d.get('Game Type', 'slots').lower():  # "Slots", "Exclusive Slots"; Casual / Scratch / Cards are skipped
             g['skip'] = f"not a slot ({d.get('Game Type')})"
         g['rtp'] = num(d.get('RTP'))
         g['volatilityRaw'] = d.get('Volatility')
@@ -125,20 +149,35 @@ class BGaming:
         if d.get('Lines'):
             g['winType'] = f"{d['Lines']} paylines" if re.fullmatch(r'\d+', d['Lines']) else d['Lines']
         if d.get('Release Date'):
-            import datetime
             try:
                 g['releaseDate'] = datetime.datetime.strptime(d['Release Date'], '%b %d, %Y').strftime('%Y-%m-%d')
                 g['releaseDatePrecision'] = 'day'
             except ValueError:
                 pass
-        demo = re.search(r'https://demo\.bgaming-network\.com/play/([A-Za-z0-9_]+)/FUN', page)
+        # The game's own demo link sits in the hero section; the recommendation cards below carry other games' demos.
+        cut = page.find('you-might-also-like')
+        demo = re.search(r'https://demo\.bgaming-network\.com/play/([A-Za-z0-9_]+)/FUN', page if cut < 0 else page[:cut])
         gid = d.get('ID') or (demo.group(1) if demo else None)
         if not gid:
             g['skip'] = g['skip'] or 'no demo ID'
         g['demoUrl'] = f'https://demo.bgaming-network.com/play/{gid}/FUN?server=demo' if gid else None
-        g['image'] = meta(page, 'og:image')
+        # Art: og:image (old layout) or the portrait 1020x1280 key art from the hero (largest srcset candidate).
+        art = re.search(r'<img[^>]+class="image-30"[^>]*>', page)
+        cands = re.findall(r'(https://[^\s,"]+)\s+(\d+)w', art.group(0)) if art else []
+        portrait = max(cands, key=lambda c: int(c[1]))[0] if cands else (re.search(r'src="([^"]+)"', art.group(0)).group(1) if art else None)
+        banner = re.search(r'<img[^>]+header_image[^>]*src="([^"]+)"', page) or re.search(r'<img[^>]+src="([^"]+)"[^>]+header_image', page)
+        g['image'] = meta(page, 'og:image') or portrait
+        g['imageFallback'] = banner.group(1) if banner else None
         g['sources'] = [url]
-        g['text'] = t[: max(i, 0)][-3500:] + t[i: i + 2500] if i >= 0 else t[:4000]
+        # Official description + feature list + FAQ (what the hero and the "Features"/"FAQ" sections say about THIS game).
+        a, b = t.find('| Show all |'), t.find('| Demo play |')
+        desc = t[a + 12: b] if 0 <= a < b else ''
+        k = desc.rfind(f"| {g['name']} |")  # edition pickers ("Basic | St.Valentine | ...") precede the game's own heading
+        desc = desc[k + 1:] if k >= 0 else desc
+        fi = t.find('| Features |', max(t.find('| Screenshots |'), 0))
+        ym = t.find('| You might also like |')
+        more = t[fi: ym if ym > fi else fi + 4000] if fi >= 0 else ''
+        g['text'] = (desc + ' ' + more).strip()[:4500] if (desc or more) else (t[t.find('| Details |') - 3500: t.find('| Details |') + 2500] if '| Details |' in t else t[:4000])
         return g
 
 
@@ -162,7 +201,10 @@ class Hacksaw:
             g['skip'] = 'no game id'
             return g
         gid = gid.group(1)
-        gi = page.find('GAME DATA')
+        # First 'GAME DATA' in real markup – the <meta description>/og/twitter tags embed a copy truncated at
+        # 'RTPs: 96.20%,...', which would hide the second RTP and the release date (and can cut a max win short).
+        gi = next((m.start() for m in re.finditer('GAME DATA', page)
+                   if page.rfind('<', 0, m.start()) <= page.rfind('>', 0, m.start())), -1)
         gd = None
         if gi >= 0:
             seg = re.sub(r'<[^>]+>', '', page[gi + 9: gi + 4000])
@@ -175,6 +217,9 @@ class Hacksaw:
                 g['volatility'], g['volatilityRaw'] = VOL_5.get(int(v.group(1))), f'{v.group(1)}/5'
             w = re.search(r'Wintype:\s*(.+?)\s*(?=Max win|RTP|Volatility|$)', s)
             g['winType'] = w.group(1).strip() if w else None
+            if not g['winType']:  # some pages write "Paylines: 24 unique lines" instead of a "Wintype:" row
+                pl = re.search(r'Paylines:\s*(\d[\d,]*)\s*(?:unique\s+)?(?:pay)?lines', s, re.I)
+                g['winType'] = f'{pl.group(1)} paylines' if pl else None
             m = re.search(r'Max win:\s*([\d,. ]+)x', s)
             g['maxWin'] = int_x(m.group(1)) if m else None
             r = re.search(r'RTPs?:\s*([\d.,;%\s]+)', s)  # "RTP: 96.2%" or "RTPs: 96.22%, 94.16%, 92%"
@@ -262,6 +307,17 @@ class Nolimit:
 # ------------------------------------------------------------------ Thunderkick
 class Thunderkick:
     id = 'thunderkick'
+    # (label on the page, lowercased) -> how the value is written. Capitalised labels are symbol-count mechanics
+    # ("5+" / "5 or more" -> "Cluster pays (5+ symbols)"); lowercase ones are suffixes for a number ("4096 ways").
+    WIN_LABELS = [('pay lines', 'paylines'), ('paylines', 'paylines'), ('fixed pay lines', 'paylines'), ('fixed paylines', 'paylines'),
+                  ('connecting paylines', 'connecting paylines'), ('connecting pay lines', 'connecting paylines'),
+                  ('pay ways', 'ways'), ('payways', 'ways'), ('ways', 'ways'), ('connecting pay ways', 'connecting ways'),
+                  ('cluster pay', 'Cluster pays'), ('cluster pays', 'Cluster pays'), ('cluster', 'Cluster pays'),
+                  ('scatter pay', 'Scatter pays'), ('scatter pays', 'Scatter pays'), ('occurrence pay', 'Occurrence pays')]
+    LABELS = {'rtp', 'reels', 'rees', 'volatility', 'max exposure'} | {k for k, _ in WIN_LABELS}
+
+    def is_label(self, p: str) -> bool:
+        return p.lower() in self.LABELS
 
     def list_games(self):
         return [(u.rstrip('/').rsplit('/', 1)[1], u, lm) for u, lm in sitemap_urls('https://www.thunderkick.com/games-sitemap.xml', r'/games/[^/]+/?$')]
@@ -277,28 +333,41 @@ class Thunderkick:
             g['skip'] = 'no public game details (client-area only)'
             return g
         parts = [p.strip() for p in t[gd + 15: t.find('| Share:', gd)].split('|') if p.strip()]
-        kv = {parts[i].lower(): parts[i + 1] for i in range(0, len(parts) - 1, 2)}
+        # "Game details" rows are label/value pairs; a few pages swap the two cells ("5 | Reels"), so pair each known
+        # label with its neighbour that is not itself a label instead of trusting the position.
+        kv = {}
+        for i, p in enumerate(parts):
+            if self.is_label(p):
+                nxt = parts[i + 1] if i + 1 < len(parts) else None
+                prv = parts[i - 1] if i > 0 else None
+                if nxt is not None and not self.is_label(nxt):
+                    kv[p.lower()] = nxt
+                elif prv is not None and not self.is_label(prv):
+                    kv[p.lower()] = prv
         r = re.findall(r'\d+[.,]\d+|\d+', kv.get('rtp', ''))
         g['rtp'] = float(r[-1].replace(',', '.')) if r else None
         g['volatilityRaw'] = kv.get('volatility')
-        g['volatility'] = VOL_WORD.get((kv.get('volatility') or '').lower())
+        g['volatility'] = VOL_WORD.get((kv.get('volatility') or '').lower())  # numeric scores ("55") stay unmapped
         g['maxWin'] = int_x(kv.get('max exposure'))
         reels = kv.get('reels') or kv.get('rees')
-        g['reels'] = f'{reels} reels' if reels and re.fullmatch(r'\d+', reels) else None
-        for k, lab in [('pay lines', 'paylines'), ('paylines', 'paylines'), ('pay ways', 'ways'), ('connecting pay ways', 'connecting ways'), ('cluster pay', 'cluster')]:
+        # "6" -> "6 reels"; an irregular layout such as "6-7-6-7-6-7-6" (rows per reel) is kept as published
+        g['reels'] = f'{reels} reels' if reels and re.fullmatch(r'\d+', reels) else (reels if reels and re.fullmatch(r'\d+(-\d+)+', reels) else None)
+        for k, lab in self.WIN_LABELS:
             if k in kv:
                 v = kv[k]
-                cm = re.match(r'^(\d+)\s*(\+|or more)$', v)
-                g['winType'] = f'Cluster pays ({cm.group(1)}+ symbols)' if cm else (f'{v} {lab}' if re.fullmatch(r'[\d ,]+', v) else v)
+                if v.lower() in ('not applicable', 'n/a', '-', '–'):
+                    break  # the provider says the concept does not apply – nothing to store
+                cm = re.match(r'^(\d+)\s*(\+|or more)', v)
+                g['winType'] = f'{lab} ({cm.group(1)}+ symbols)' if cm and lab[0].isupper() else (f'{v} {lab}' if re.fullmatch(r'[\d ,]+', v) else v)
                 break
         dm = re.search(r"data-play-game='([^']+)'", page)
         demo = json.loads(H.unescape(dm.group(1))).get('d') if dm else None
         g['demoUrl'] = H.unescape(demo) if demo and 'forfun.thunderkick.com' in demo else None
-        # og:image is often a generic company photo; use the game's own 600x450 icon (filename matches the name).
-        want = re.sub(r'[^a-z0-9]', '', g['name'].lower())
-        icons = sorted(set(re.findall(r'https://wazdan\.com/wp-content/uploads/[^"\' )]*?_icon_[^"\' )]*', page)))
-        stem = lambda u: re.sub(r'[^a-z0-9]', '', u.rsplit('/', 1)[-1].split('_icon_')[0].lower())
-        g['image'] = next((u for u in icons if stem(u) == want), None) or next((u for u in icons if want.startswith(stem(u)) and len(stem(u)) > 5), None)
+        # thunderkick.com publishes no icon files: the game's featured image (og:image = the hero cover, a 16:9 game banner)
+        # is the key art; the first gallery screenshot (<Stem>_<scene>-768x432.png) is the fallback.
+        shots = re.findall(r'<img[^>]+src="(https://www\.thunderkick\.com/wp-content/uploads/[^"]+)"', page[page.find('game-image-slider'):]) if 'game-image-slider' in page else []
+        g['image'] = meta(page, 'og:image') or (shots[0] if shots else None)
+        g['imageFallback'] = shots[0] if shots and shots[0] != g['image'] else None
         g['imageBias'] = 0.5
         g['sources'] = [url]
         pg = t.find('| Play Game | X |')
@@ -346,11 +415,12 @@ class Wazdan:
         if v:
             g['volatilityRaw'] = v
             g['volatility'] = VOL_WORD.get(v.lower())
-        rl = kv.get('reels / lines')
+        # "Reels / Lines: 9 / 0" (line games) or "Reels / Ways to Win: 6 / 46656" (ways games); 0 = no lines/ways
+        rl, unit = (kv.get('reels / lines'), 'lines') if kv.get('reels / lines') else (kv.get('reels / ways to win'), 'ways')
         if rl:
             reels, _, lines = (x.strip() for x in rl.partition('/'))
-            g['reelCount'] = int(reels) if reels.isdigit() else None  # count only; our 'reels' field is a grid like 5x3
-            g['winType'] = f'{lines} lines' if lines.isdigit() and int(lines) > 0 else None
+            g['reelCount'] = int(reels) if reels.isdigit() else None  # count only (reels_of() writes it as "<n> reels")
+            g['winType'] = f'{lines} {unit}' if lines.isdigit() and int(lines) > 0 else None
         d = re.search(r'Release date: \| (\d{4}-\d{2}-\d{2})', info)
         if d:
             g['releaseDate'], g['releaseDatePrecision'] = d.group(1), 'day'
@@ -371,3 +441,13 @@ class Wazdan:
 
 
 ADAPTERS = {a.id: a for a in (Pragmatic(), BGaming(), Hacksaw(), Nolimit(), Thunderkick(), Wazdan())}
+
+
+def reels_of(g: dict) -> str | None:
+    """The 'reels' value to store for a normalised game: the grid when the provider states one ("5x3"), else the
+    published reel count as "<n> reels" (Thunderkick's form; Wazdan publishes only "Reels / Lines: 9 / 0").
+    Never builds an NxM grid from a count."""
+    if g.get('reels'):
+        return g['reels']
+    n = g.get('reelCount')
+    return (f'{n} reel' if n == 1 else f'{n} reels') if isinstance(n, int) and n > 0 else None

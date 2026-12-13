@@ -4,7 +4,7 @@
   "provider": "pragmatic-play",
   "rtp": 96.5,
   "volatility": null,
-  "maxWin": null,
+  "maxWin": 5500,
   "releaseDate": "2020-04-01",
   "releaseDatePrecision": "month",
   "mechanics": [
@@ -45,8 +45,8 @@
     "https://www.pragmaticplay.com/en/games/john-hunter-and-the-book-of-tut-slot/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-08",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-12-08",
   "author": "editorial-team"
 }

@@ -7,6 +7,7 @@
   "maxWin": 2500,
   "releaseDate": "2024-07-03",
   "releaseDatePrecision": "day",
+  "reels": "5 reels",
   "winType": "10 lines",
   "mechanics": [
     "hold-and-win",
@@ -42,13 +43,15 @@
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/wazdan/power-of-gods-medusa-extremely-light.webp",
-  "related": [],
+  "related": [
+    "power-of-gods-valhalla-extremely-light"
+  ],
   "sources": [
     "https://wazdan.com/games/power-of-gods-medusa-extremely-light"
   ],
   "verified": true,
-  "lastVerified": "2026-11-12",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

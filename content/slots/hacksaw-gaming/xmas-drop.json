@@ -12,6 +12,7 @@
   "maxWin": 12500,
   "releaseDate": null,
   "releaseDatePrecision": "day",
+  "winType": "19 paylines",
   "mechanics": [
     "paylines",
     "expanding-wilds",
@@ -51,8 +52,8 @@
     "https://www.hacksawgaming.com/games/xmas-drop"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

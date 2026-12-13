@@ -36,19 +36,26 @@
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "No confirmed official max win figure",
+    "Max win shown is a third-party figure – Pragmatic Play does not publish one for this game",
     "Short-session results can differ widely from the RTP"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10bbrttr&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/big-bass-return-to-the-races.webp",
-  "related": [],
+  "related": [
+    "big-bass-bonanza",
+    "big-bass-bonanza-megaways",
+    "big-bass-splash",
+    "big-bass-keeping-it-reel",
+    "big-bass-hold-and-spinner",
+    "big-bass-amazon-xtreme"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/big-bass-return-to-the-races/",
     "In-game information screens (official demo)"
   ],
   "verified": true,
   "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-13",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "maxWinSource": "third-party"

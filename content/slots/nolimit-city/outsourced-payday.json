@@ -44,7 +44,10 @@
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=Payday&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/outsourced-payday.webp",
-  "related": [],
+  "related": [
+    "outsourced",
+    "outsourced-2-balkan-engineering"
+  ],
   "sources": [
     "https://nolimitcity.com/games/outsourced-payday"
   ],

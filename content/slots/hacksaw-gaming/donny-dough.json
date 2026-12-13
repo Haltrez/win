@@ -42,7 +42,10 @@
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1530/{version}/index.html?language=en&channel=desktop&gameid=1530&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/donny-dough.webp",
-  "related": [],
+  "related": [
+    "danny-dollar",
+    "donny-and-danny"
+  ],
   "sources": [
     "https://www.hacksawgaming.com/games/donny-dough",
     "In-game rules (official demo)"

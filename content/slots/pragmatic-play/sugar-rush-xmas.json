@@ -42,7 +42,11 @@
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20sugrux&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/sugar-rush-xmas.webp",
-  "related": [],
+  "related": [
+    "sugar-rush",
+    "sugar-rush-1000",
+    "sugar-rush-super-scatter"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/sugar-rush-xmas/",
     "In-game information screens (official demo)"

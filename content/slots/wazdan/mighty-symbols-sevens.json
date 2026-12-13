@@ -7,6 +7,7 @@
   "maxWin": 2000,
   "releaseDate": "2024-04-09",
   "releaseDatePrecision": "day",
+  "reels": "5 reels",
   "winType": "10 lines",
   "mechanics": [
     "paylines",
@@ -45,13 +46,15 @@
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/wazdan/mighty-symbols-sevens.webp",
-  "related": [],
+  "related": [
+    "mighty-symbols-jokers"
+  ],
   "sources": [
     "https://wazdan.com/games/mighty-symbols-sevens"
   ],
   "verified": true,
-  "lastVerified": "2026-11-12",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

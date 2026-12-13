@@ -46,7 +46,12 @@
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=TombstoneBegins&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/tombstone-begins.webp",
-  "related": [],
+  "related": [
+    "tombstone",
+    "tombstone-rip",
+    "tombstone-no-mercy",
+    "tombstone-slaughter"
+  ],
   "sources": [
     "https://nolimitcity.com/games/tombstone-begins"
   ],

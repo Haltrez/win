@@ -4,7 +4,7 @@
   "provider": "pragmatic-play",
   "rtp": 96.54,
   "volatility": null,
-  "maxWin": null,
+  "maxWin": 6242,
   "releaseDate": "2020-07-01",
   "releaseDatePrecision": "month",
   "mechanics": [
@@ -42,13 +42,16 @@
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/pragmatic-play/great-rhino-deluxe.webp",
-  "related": [],
+  "related": [
+    "great-rhino",
+    "great-rhino-megaways"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/great-rhino-deluxe-slot/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-08",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-12-08",
   "author": "editorial-team"
 }

@@ -44,7 +44,10 @@
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayskrakenmw&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/release-the-kraken-megaways.webp",
-  "related": [],
+  "related": [
+    "release-the-kraken",
+    "release-the-kraken-2"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/release-the-kraken-megaways/",
     "In-game information screens (official demo)"

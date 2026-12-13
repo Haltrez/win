@@ -45,7 +45,9 @@
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/LuckyLadyMoon/FUN?server=demo",
   "image": "/thumbs/bgaming/lady-wolf-moon.webp",
-  "related": [],
+  "related": [
+    "lady-wolf-moon-megaways"
+  ],
   "sources": [
     "https://bgaming.com/games/lady-wolf-moon"
   ],

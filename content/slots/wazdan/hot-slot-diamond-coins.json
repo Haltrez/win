@@ -7,6 +7,7 @@
   "maxWin": 3000,
   "releaseDate": "2026-04-09",
   "releaseDatePrecision": "day",
+  "reels": "15 reels",
   "winType": "2 lines",
   "mechanics": [
     "hold-and-win",
@@ -44,13 +45,20 @@
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/wazdan/hot-slot-diamond-coins.webp",
-  "related": [],
+  "related": [
+    "hot-slot-777-cash-out-grand-diamond-edition",
+    "hot-slot-777-gold-crown",
+    "hot-slot-gold-coins",
+    "hot-slot-777-hold-the-jackpot",
+    "hot-slot-777-diamond-crown",
+    "hot-slot-platinum-coins"
+  ],
   "sources": [
     "https://wazdan.com/games/hot-slot-diamond-coins"
   ],
   "verified": true,
-  "lastVerified": "2026-11-12",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

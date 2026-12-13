@@ -4,9 +4,10 @@
   "provider": "pragmatic-play",
   "rtp": 96.65,
   "volatility": null,
-  "maxWin": null,
+  "maxWin": 5000,
   "releaseDate": "2022-08-01",
   "releaseDatePrecision": "month",
+  "reels": "5x3",
   "mechanics": [
     "paylines",
     "free-spins"
@@ -39,13 +40,16 @@
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/pragmatic-play/hot-to-burn-extreme.webp",
-  "related": [],
+  "related": [
+    "hot-to-burn",
+    "hot-to-burn-7-deadly-free-spins"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/hot-to-burn-extreme/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-08",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-12-08",
   "author": "editorial-team"
 }

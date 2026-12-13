@@ -43,7 +43,9 @@
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysbblitz&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/money-stacks-megaways.webp",
-  "related": [],
+  "related": [
+    "money-stacks"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/money-stacks-megaways/",
     "In-game information screens (official demo)"

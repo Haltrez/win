@@ -24,6 +24,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 from common import CONTENT, ROOT, make_thumb, vocab  # noqa: E402
+from providers import reels_of  # noqa: E402
 
 IMPORT = os.path.join(ROOT, '.import')
 XMECH = {'xNudge®': 'xnudge', 'xWays®': 'xways', 'xBomb®': 'xbomb', 'xBet®': 'ante-bet', 'Infectious xWays®': 'infectious-wilds'}
@@ -92,7 +93,8 @@ def main():
             continue
         s.update({'volatility': rv.get('volatility', g['volatility']), 'maxWin': rv.get('maxWin', g['maxWin']), 'releaseDate': g['releaseDate']})
         if g['releaseDate']: s['releaseDatePrecision'] = g['releaseDatePrecision'] or 'day'
-        for k in ('reels', 'winType', 'hitRate', 'bonusRate'):
+        if reels_of(g): s['reels'] = reels_of(g)  # grid ("5x3") or, for Wazdan, the published count as "<n> reels"
+        for k in ('winType', 'hitRate', 'bonusRate'):
             if g.get(k): s[k] = g[k]
         s.update({'mechanics': mech, 'themes': rv.get('themes', []), 'features': rv['features'], 'review': rv['review'].strip()})
         s['demoUrl'] = g['demoUrl']

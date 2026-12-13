@@ -46,7 +46,14 @@
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1830/{version}/index.html?language=en&channel=desktop&gameid=1830&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/le-zeus.webp",
-  "related": [],
+  "related": [
+    "le-king",
+    "le-bunny",
+    "le-santa",
+    "le-cowboy",
+    "le-digger",
+    "le-viking"
+  ],
   "sources": [
     "https://www.hacksawgaming.com/games/le-zeus",
     "In-game rules (official demo)"

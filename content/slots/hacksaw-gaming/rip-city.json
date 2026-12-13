@@ -7,6 +7,7 @@
   "maxWin": 12500,
   "releaseDate": null,
   "reels": "5x5",
+  "winType": "19 paylines",
   "mechanics": [
     "paylines",
     "expanding-wilds",
@@ -51,8 +52,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-12-07",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "author": "editorial-team",
   "rtpVariants": [
     94.27,

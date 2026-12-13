@@ -5,8 +5,10 @@
   "rtp": 97.52,
   "volatility": "medium",
   "maxWin": 15000,
-  "releaseDate": null,
+  "releaseDate": "2026-07-16",
+  "releaseDatePrecision": "day",
   "reels": "6x5",
+  "winType": "Cluster",
   "mechanics": [
     "cluster-pays",
     "multipliers",
@@ -43,14 +45,21 @@
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/2413/{version}/index.html?language=en&channel=desktop&gameid=2413&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/le-prechaun.webp",
-  "related": [],
+  "related": [
+    "le-king",
+    "le-zeus",
+    "le-bunny",
+    "le-santa",
+    "le-cowboy",
+    "le-digger"
+  ],
   "sources": [
     "https://www.hacksawgaming.com/games/le-prechaun",
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "author": "editorial-team",
   "rtpVariants": [
     96.28,

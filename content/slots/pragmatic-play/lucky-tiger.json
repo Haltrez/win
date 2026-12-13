@@ -4,9 +4,10 @@
   "provider": "pragmatic-play",
   "rtp": 96.5,
   "volatility": null,
-  "maxWin": null,
+  "maxWin": 2500,
   "releaseDate": "2025-03-01",
   "releaseDatePrecision": "month",
+  "reels": "3x3",
   "mechanics": [
     "paylines",
     "respins",
@@ -41,13 +42,15 @@
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/pragmatic-play/lucky-tiger.webp",
-  "related": [],
+  "related": [
+    "lucky-tiger-1000"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/lucky-tiger/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-04",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-12-04",
   "author": "editorial-team"
 }

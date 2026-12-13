@@ -36,19 +36,21 @@
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "No confirmed official max win figure",
+    "Pragmatic Play does not publish a max win; the figure shown is from independent slot databases",
     "Short-session results can differ widely from the RTP"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysmjwl&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/mummys-jewels.webp",
-  "related": [],
+  "related": [
+    "mummys-jewels-100"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/mummys-jewels/",
     "In-game information screens (official demo)"
   ],
   "verified": true,
   "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-13",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "maxWinSource": "third-party"

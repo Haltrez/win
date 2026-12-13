@@ -7,6 +7,7 @@
   "maxWin": 500,
   "releaseDate": "2026-01-29",
   "releaseDatePrecision": "day",
+  "reels": "4 reels",
   "mechanics": [
     "hold-and-win",
     "jackpot",
@@ -47,8 +48,8 @@
     "https://wazdan.com/games/bumba-meu-boi-coin"
   ],
   "verified": true,
-  "lastVerified": "2026-11-12",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

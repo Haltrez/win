@@ -45,7 +45,9 @@
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/PlatinumLightning/FUN?server=demo",
   "image": "/thumbs/bgaming/platinum-lightning.webp",
-  "related": [],
+  "related": [
+    "platinum-lightning-deluxe"
+  ],
   "sources": [
     "https://bgaming.com/games/platinum-lightning"
   ],

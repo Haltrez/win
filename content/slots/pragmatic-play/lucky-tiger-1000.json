@@ -7,6 +7,7 @@
   "maxWin": 25000,
   "releaseDate": "2025-05-01",
   "releaseDatePrecision": "month",
+  "reels": "3x3",
   "mechanics": [
     "paylines",
     "respins",
@@ -43,13 +44,15 @@
     "Only five paylines, so ordinary spins pay small amounts"
   ],
   "image": "/thumbs/pragmatic-play/lucky-tiger-1000.webp",
-  "related": [],
+  "related": [
+    "lucky-tiger"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/lucky-tiger-1000/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-11",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-12-04",
   "author": "editorial-team"
 }

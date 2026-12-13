@@ -42,7 +42,12 @@
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g75-96&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/beat-the-beast-griffins-gold-reborn.webp",
-  "related": [],
+  "related": [
+    "beat-the-beast-krakens-lair",
+    "beat-the-beast-dragons-wrath",
+    "beat-the-beast-cerberus-inferno",
+    "beat-the-beast-quetzalcoatls-trial"
+  ],
   "sources": [
     "https://www.thunderkick.com/games/beat-the-beast-griffins-gold-reborn/"
   ],

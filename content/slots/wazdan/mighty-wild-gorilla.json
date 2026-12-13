@@ -7,6 +7,7 @@
   "maxWin": 2500,
   "releaseDate": "2026-01-07",
   "releaseDatePrecision": "day",
+  "reels": "8 reels",
   "mechanics": [
     "money-collect",
     "free-spins",
@@ -44,13 +45,17 @@
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/wazdan/mighty-wild-gorilla.webp",
-  "related": [],
+  "related": [
+    "mighty-wild-panther-grand-gold-edition",
+    "mighty-wild-panther-grand-diamond-edition",
+    "mighty-wild-jaguar"
+  ],
   "sources": [
     "https://wazdan.com/games/mighty-wild-gorilla"
   ],
   "verified": true,
-  "lastVerified": "2026-11-12",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

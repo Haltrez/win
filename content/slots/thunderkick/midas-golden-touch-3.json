@@ -43,7 +43,12 @@
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g90-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/midas-golden-touch-3.webp",
-  "related": [],
+  "related": [
+    "midas-golden-touch-2",
+    "midas-golden-touch-reborn",
+    "midas-golden-touch-thunder-pots",
+    "midas-golden-touch-christmas-edition"
+  ],
   "sources": [
     "https://www.thunderkick.com/games/midas-golden-touch-3/"
   ],

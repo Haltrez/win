@@ -7,6 +7,7 @@
   "maxWin": 25000,
   "releaseDate": "2024-03-01",
   "releaseDatePrecision": "month",
+  "reels": "7x7",
   "mechanics": [
     "cluster-pays",
     "tumble",
@@ -44,13 +45,17 @@
     "Most free spins rounds end well short of the big multipliers"
   ],
   "image": "/thumbs/pragmatic-play/sugar-rush-1000.webp",
-  "related": [],
+  "related": [
+    "sugar-rush",
+    "sugar-rush-xmas",
+    "sugar-rush-super-scatter"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/sugar-rush-1000/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-11",
-  "updatedAt": "2026-11-30",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-11",
   "author": "editorial-team",
   "maxWinSource": "third-party"

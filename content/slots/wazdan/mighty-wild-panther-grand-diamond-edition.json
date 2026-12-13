@@ -7,6 +7,7 @@
   "maxWin": 5000,
   "releaseDate": "2024-08-13",
   "releaseDatePrecision": "day",
+  "reels": "15 reels",
   "mechanics": [
     "hold-and-win",
     "jackpot",
@@ -45,13 +46,17 @@
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/wazdan/mighty-wild-panther-grand-diamond-edition.webp",
-  "related": [],
+  "related": [
+    "mighty-wild-panther-grand-gold-edition",
+    "mighty-wild-jaguar",
+    "mighty-wild-gorilla"
+  ],
   "sources": [
     "https://wazdan.com/games/mighty-wild-panther-grand-diamond-edition"
   ],
   "verified": true,
-  "lastVerified": "2026-11-12",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

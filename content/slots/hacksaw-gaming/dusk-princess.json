@@ -6,6 +6,7 @@
   "volatility": "medium",
   "maxWin": 10000,
   "releaseDate": null,
+  "reels": "6x5",
   "mechanics": [
     "cluster-pays",
     "cascades",
@@ -44,8 +45,8 @@
     "https://www.hacksawgaming.com/games/dusk-princess"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "author": "editorial-team",
   "addedAt": "2026-11-10",
   "volatilitySource": "third-party"

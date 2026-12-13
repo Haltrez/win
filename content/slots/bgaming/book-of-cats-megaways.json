@@ -49,7 +49,9 @@
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BookOfCatsMegaways/FUN?server=demo",
   "image": "/thumbs/bgaming/book-of-cats-megaways.webp",
-  "related": [],
+  "related": [
+    "book-of-cats"
+  ],
   "sources": [
     "https://bgaming.com/games/book-of-cats-megaways"
   ],

@@ -49,7 +49,11 @@
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=FireInTheHole3&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/fire-in-the-hole-3.webp",
-  "related": [],
+  "related": [
+    "fire-in-the-hole-xbomb",
+    "fire-in-the-hole-2",
+    "fire-in-the-hole-4"
+  ],
   "sources": [
     "https://nolimitcity.com/games/fire-in-the-hole-3"
   ],

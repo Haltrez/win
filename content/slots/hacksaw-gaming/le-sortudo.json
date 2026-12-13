@@ -12,7 +12,7 @@
   "maxWin": 2500,
   "releaseDate": "2026-08-04",
   "releaseDatePrecision": "day",
-  "winType": "Paylines",
+  "winType": null,
   "mechanics": [
     "paylines",
     "hold-and-win",
@@ -48,13 +48,20 @@
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/hacksaw-gaming/le-sortudo.webp",
-  "related": [],
+  "related": [
+    "le-king",
+    "le-zeus",
+    "le-bunny",
+    "le-santa",
+    "le-cowboy",
+    "le-digger"
+  ],
   "sources": [
     "https://www.hacksawgaming.com/games/le-sortudo"
   ],
   "verified": true,
   "lastVerified": "2026-11-11",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-13",
   "addedAt": "2026-11-11",
   "author": "editorial-team"
 }

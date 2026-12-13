@@ -38,19 +38,26 @@
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "No confirmed official max win figure",
+    "Pragmatic Play does not publish a max win; the figure shown is from independent slot databases",
     "Short-session results can differ widely from the RTP"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10bbxext&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/big-bass-xmas-extreme.webp",
-  "related": [],
+  "related": [
+    "big-bass-bonanza",
+    "big-bass-bonanza-megaways",
+    "big-bass-splash",
+    "big-bass-keeping-it-reel",
+    "big-bass-hold-and-spinner",
+    "big-bass-amazon-xtreme"
+  ],
   "sources": [
     "https://www.pragmaticplay.com/en/games/big-bass-xmas-extreme/",
     "In-game information screens (official demo)"
   ],
   "verified": true,
   "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-13",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party",

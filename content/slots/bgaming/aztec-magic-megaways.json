@@ -49,7 +49,9 @@
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/AztecMagicMegaways/FUN?server=demo",
   "image": "/thumbs/bgaming/aztec-magic-megaways.webp",
-  "related": [],
+  "related": [
+    "aztec-magic-deluxe"
+  ],
   "sources": [
     "https://bgaming.com/games/aztec-magic-megaways"
   ],

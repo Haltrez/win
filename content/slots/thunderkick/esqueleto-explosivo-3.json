@@ -6,6 +6,7 @@
   "volatility": "high",
   "maxWin": 7500,
   "releaseDate": null,
+  "reels": "5x5",
   "winType": "Cluster pays (5+ symbols)",
   "mechanics": [
     "cluster-pays",
@@ -43,13 +44,17 @@
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g82-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/esqueleto-explosivo-3.webp",
-  "related": [],
+  "related": [
+    "esqueleto-explosivo",
+    "esqueleto-explosivo-2-reborn",
+    "esqueleto-explosivo-feliz-navidead"
+  ],
   "sources": [
     "https://www.thunderkick.com/games/esqueleto-explosivo-3/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

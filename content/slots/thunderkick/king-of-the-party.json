@@ -7,6 +7,7 @@
   "maxWin": 5000,
   "releaseDate": null,
   "reels": "6 reels",
+  "winType": "Scatter pays (8+ symbols)",
   "mechanics": [
     "scatter-pays",
     "multipliers",
@@ -48,8 +49,8 @@
     "https://www.thunderkick.com/games/king-of-the-party/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-09",
-  "updatedAt": "2026-12-09",
+  "lastVerified": "2026-12-13",
+  "updatedAt": "2026-12-13",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }
