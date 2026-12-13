@@ -108,3 +108,23 @@ Two per week, top first. Add new decision-page topics at the bottom once the sev
 - [ ] Slot tournaments, drops and quests explained: how in-game promos work at Pragmatic Play, Wazdan, 3 Oaks, Relax, BGaming – `slot-tournaments-drops-and-quests-explained` (source: SoftSwiss 2027 Trends p.55–56)
 - [ ] Online slots in Australia and New Zealand: NZ licensed online casino from December 2026, Australia's offshore gap – `online-slots-in-australia-and-new-zealand` (source: SoftSwiss 2027 Trends p.104–107)
 - [ ] Fortune Tiger and crash games: why PG Soft and Aviator dominate Latin America – `fortune-tiger-and-crash-games-latam` (source: ENV Media via SoftSwiss 2027 Trends p.85; demo-only, we do not list PG Soft yet)
+
+## Canada and Turkey pages (keyword research, 13 Dec 2026 – see the "Backlink targets" sheet tab for outreach)
+
+Canada first: the site has no page that says "Canada" in a free-play or RTP title, while every page ranking for
+"free slots canada" / "highest rtp slots canada" does. Canada pages may carry the casino module (14 partners accept
+CA outside Ontario and Alberta; Ontario bans public bonus advertising, so say "outside Ontario" in the title and
+keep the module geo-filtered as today). Turkish pages stay demo-only and informational: never target operator terms
+("casino siteleri", "deneme bonusu"); Turkish guides need a /tr guide route first (none exists in the TR sitemap).
+
+- [ ] 📊 Free slots Canada: play 1,130+ demos, no download, no registration – `free-slots-canada` (best as a /best list page with a legality + 19/18+ FAQ, not a guide)
+- [ ] 📊 Highest RTP slots in Canada 2026: top 20, ranked by official RTP – `highest-rtp-slots-canada` (reuse /best/high-rtp-slots data; add "how to check the RTP at your casino")
+- [ ] Best online slots in Canada 2026 (outside Ontario): top games, RTP and where to play – `best-online-slots-canada`
+- [ ] Best crypto casinos in Canada 2026 (outside Ontario and Alberta) – `best-crypto-casinos-canada` (FAQ "Is crypto gambling legal in Canada?"; facts only, per docs/COMPLIANCE.md)
+- [ ] 📊 Bonus buy slots in Canada 2026: cost, RTP and where to try them free – `bonus-buy-slots-canada`
+- [ ] Slot RTP versions: how to tell which build a casino runs – `slot-rtp-versions` (also listed above; ranks in both markets)
+- [ ] TR guide: RTP nedir? Slot oyunlarında geri ödeme oranı ve RTP sürümleri – `tr/rtp-nedir` (needs a /tr guide route)
+- [ ] TR guide: Slot volatilitesi nedir? Düşük, orta ve yüksek volatilite slotlar – `tr/slot-volatilitesi-nedir` (plus a /tr high-volatility list)
+- [ ] TR guide: Slot oyunları nasıl oynanır? Slot nedir, terimler ve demo mod rehberi – `tr/slot-oyunlari-nasil-oynanir`
+- [ ] TR series pages: Gates of Olympus serisi, Sweet Bonanza serisi, Big Bass serisi, Pragmatic Play 1000 sürümleri (TR versions of the EN series categories)
+- [ ] TR provider hub: Pragmatic Play slot oyunları: ücretsiz demo – `tr/pragmatic-play` (no TR provider hub exists)
