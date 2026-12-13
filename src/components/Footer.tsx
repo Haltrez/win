@@ -39,6 +39,8 @@ export function Footer() {
               <li><Link prefetch={false} href="/widgets">Free slot widget</Link></li>
               <li><Link prefetch={false} href="/tools/slot-finder">Slot finder</Link></li>
               <li><Link prefetch={false} href="/tools/slot-cost-calculator">Slot cost calculator</Link></li>
+              <li><Link prefetch={false} href="/tools/rtp-comparison">Slot RTP comparison</Link></li>
+              <li><Link prefetch={false} href="/tools/volatility-explorer">Slot volatility explorer</Link></li>
               <li><Link prefetch={false} href="/guides/rtp-explained">RTP explained</Link></li>
               <li><Link prefetch={false} href="/glossary">Slot glossary</Link></li>
               <li><Link prefetch={false} href="/guides/slot-volatility-explained">Volatility guide</Link></li>

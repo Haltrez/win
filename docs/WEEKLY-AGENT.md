@@ -262,6 +262,8 @@ Wait until the new pages return 200 on https://www.scatterdrop.com (Vercel usual
 node scripts/indexnow.mjs /new /slot-database /slots/<provider>/<slug> /guides/<slug> ...
 ```
 
+Before the publish commit, whenever slot data changed: `npm run rtp-guide` regenerates the provider table, counts and FAQ figures in `content/guides/average-slot-rtp-by-provider.md` from `content/slots` (bumps its `updatedAt` only when a figure changed); include `/guides/average-slot-rtp-by-provider` in the IndexNow list when it did.
+
 ## 7. Report
 
 End the session with a short report (it is sent to the owner's phone): published or PR (with link); new slots (name ·

@@ -1,4 +1,16 @@
 import type { NextConfig } from 'next';
+// Resolved at config-load time by Next's TS config loader (SWC + require hook), so the header list follows the languages
+// that actually have pages (content/i18n/<lang>/slots) instead of a hard-coded copy.
+import { HREFLANG, activeLocales } from './src/lib/i18n';
+
+/**
+ * Content-Language for the translated sections (/es, /tr, …). The <html lang> is still "en" for every route (one root
+ * layout), and Bing treats the header as a stronger language signal than hreflang, so this is where /tr says "tr".
+ */
+const languageHeaders = activeLocales().flatMap((l) => [
+  { source: `/${l}`, headers: [{ key: 'Content-Language', value: HREFLANG[l] }] },
+  { source: `/${l}/:path*`, headers: [{ key: 'Content-Language', value: HREFLANG[l] }] },
+]);
 
 const securityHeaders = [
   { key: 'X-Content-Type-Options', value: 'nosniff' },
@@ -22,6 +34,7 @@ const nextConfig: NextConfig = {
       { source: '/:path*', headers: securityHeaders },
       // Affiliate redirects must never be indexed or cached by shared caches.
       { source: '/go/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }, { key: 'Cache-Control', value: 'private, no-store' }] },
+      ...languageHeaders,
     ];
   },
   async rewrites() {

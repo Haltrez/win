@@ -66,6 +66,9 @@ export const slotGame = (s: Slot, p: Provider, a: Author, url: string) => ({
   url: abs(url),
   description: `${s.name} is a ${p.name} online slot${s.rtp != null ? ` with ${s.rtp}% RTP` : ''}${s.maxWin ? `${s.rtp != null ? ' and' : ' with'} a ${fmtX(s.maxWin)} max win` : ''}.${s.demoUrl || s.demoLink ? ' Free demo available.' : ''}`,
   ...(s.releaseDate ? { datePublished: s.releaseDate } : {}),
+  // Same field as article:modified_time, the sitemap lastmod and the visible "Review updated" line.
+  dateModified: s.updatedAt,
+  inLanguage: 'en',
   image: [{ '@type': 'ImageObject', url: abs(`/og/${s.provider}/${s.slug}`), width: 1200, height: 630 }, ...(s.image ? [abs(s.image)] : [])],
   genre: ['Online slot', ...s.themes],
   gamePlatform: 'Web browser',
@@ -82,7 +85,9 @@ export const slotGame = (s: Slot, p: Provider, a: Author, url: string) => ({
           '@type': 'Review',
           author: authorNode(a),
           publisher: { '@id': `${SITE.url}/#organization` },
-          datePublished: s.updatedAt,
+          // Published when the page was added to the site; modified = the slot's updatedAt (only bumped on real content changes).
+          datePublished: s.addedAt && s.addedAt <= s.updatedAt ? s.addedAt : s.updatedAt,
+          dateModified: s.updatedAt,
           reviewBody: s.review.split('\n')[0],
           reviewRating: { '@type': 'Rating', ratingValue: s.rating, bestRating: 10, worstRating: 1 },
           positiveNotes: { '@type': 'ItemList', itemListElement: s.pros.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x })) },

@@ -32,6 +32,9 @@ function load(lang: string, provider: string, slot: string) {
   return { lang, s, p, tr, t: DICT[lang] };
 }
 
+/** "30 de noviembre de 2026" / "30 Kasım 2026": the slot's date in the page's language (dates are ISO yyyy-mm-dd). */
+const fmtDateIn = (iso: string, lang: Locale) => new Date(`${iso}T00:00:00Z`).toLocaleDateString(lang, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+
 /** Every language version of a slot page, for hreflang. */
 function languages(s: { provider: string; slug: string }) {
   const out: Record<string, string> = { en: slotUrl(s as never), 'x-default': slotUrl(s as never) };
@@ -97,7 +100,10 @@ export default async function LocalSlotPage({ params }: { params: Promise<Params
     <>
       <nav aria-label="Breadcrumb" className="crumbs"><ol>{crumbs.map((c, i) => <li key={c.path}>{i < crumbs.length - 1 ? <Link href={c.path}>{c.name}</Link> : <span aria-current="page">{c.name}</span>}</li>)}</ol></nav>
       <h1 className="slot-h1">{s.name}<span className="slot-kicker"> {t.kicker} · {p.name}</span></h1>
-      <p className="muted small"><Link href={slotUrl(s)} hrefLang="en">{t.slot.readEnglish}</Link></p>
+      {/* Same field as article:modified_time and the JSON-LD dateModified (updatedAt); the label comes from the dictionary. */}
+      <p className="muted small slot-updated">
+        {t.slot.updated.split('{x}')[0]}<time dateTime={s.updatedAt}>{fmtDateIn(s.updatedAt, d.lang)}</time>{t.slot.updated.split('{x}')[1]} · <Link href={slotUrl(s)} hrefLang="en">{t.slot.readEnglish}</Link>
+      </p>
 
       <div className="slot-hero">
         <div>
@@ -159,7 +165,7 @@ export default async function LocalSlotPage({ params }: { params: Promise<Params
         </section>
       ) : null}
 
-      <JsonLd data={[{ '@context': 'https://schema.org', '@type': 'VideoGame', name: s.name, url: abs(localeSlotUrl(d.lang, s)), inLanguage: d.lang, description: tr.description, gamePlatform: 'Web browser', author: { '@type': 'Organization', name: p.name }, ...(s.image ? { image: abs(s.image) } : {}) }]} />
+      <JsonLd data={[{ '@context': 'https://schema.org', '@type': 'VideoGame', name: s.name, url: abs(localeSlotUrl(d.lang, s)), inLanguage: HREFLANG[d.lang], description: tr.description, ...(s.releaseDate ? { datePublished: s.releaseDate } : {}), dateModified: s.updatedAt, gamePlatform: 'Web browser', author: { '@type': 'Organization', name: p.name }, ...(s.image ? { image: abs(s.image) } : {}) }]} />
     </>
   );
 }

@@ -1,6 +1,11 @@
-import { SITE } from '@/lib/config';
+import { FEATURES, SITE } from '@/lib/config';
 import { getGuides, getProviders, getSlots, getSlotsByProvider } from '@/lib/data';
 import { getCategories, getCategorySlots, isIndexable } from '@/lib/categories';
+import { DEMO_ONLY, activeLocales, translatedSlots, type Locale } from '@/lib/i18n';
+import { getLists } from '@/lib/i18n-lists';
+
+/** Section names for the translated parts of the site. */
+const LANG_NAME: Record<Locale, string> = { es: 'Spanish', pt: 'Portuguese', de: 'German', sv: 'Swedish', tr: 'Turkish' };
 
 /**
  * /llms.txt – a plain-Markdown map of the site for AI assistants and LLM crawlers (llmstxt.org).
@@ -41,9 +46,14 @@ export function GET() {
     `- [New slots and coming soon](${u('/new')})`,
     `- [Guides](${u('/guides')}): how slots, RTP, volatility, bonus buys and live game shows work`,
     `- [Free table games](${u('/table-games')}): blackjack with basic-strategy hints, European roulette, baccarat, Jacks or Better, Casino Hold'em`,
-    `- [Tools](${u('/tools')}): slot finder and slot cost calculator`,
+    `- [Tools](${u('/tools')}): free slot tools built on the same data`,
+    `  - [Slot finder](${u('/tools/slot-finder')}): three questions (volatility, feature, theme) → matching slots with free demos`,
+    `  - [Slot cost calculator](${u('/tools/slot-cost-calculator')}): expected cost of a session from RTP, bet and spins, with lower RTP versions priced`,
+    `  - [Slot RTP comparison](${u('/tools/rtp-comparison')}): up to four slots side by side – RTP, house edge, session cost, published RTP versions, percentile rank; worked cost table in the page`,
+    `  - [Slot volatility explorer](${u('/tools/volatility-explorer')}): median max win, hit rate and RTP per volatility level and per provider, computed from the database`,
     `- [Glossary](${u('/glossary')}) · [Biggest slot wins](${u('/biggest-slot-wins')})`,
     `- [Responsible gambling](${u('/responsible-gambling')})`,
+    ...(FEATURES.realMoney ? [`- [Casino reviews](${u('/casinos')}): licensed partner casinos, each with a dated fact check`, `- [Casino bonuses](${u('/bonuses')}): current welcome offers with their wagering terms; offers depend on the visitor's country`] : []),
     '',
     '## Providers',
     '',
@@ -57,6 +67,14 @@ export function GET() {
     '',
     ...guides.map((g) => `- [${g.title}](${u(`/guides/${g.slug}`)}): ${g.description}`),
     '',
+    ...activeLocales().flatMap((l) => [
+      `## ${LANG_NAME[l]} pages`,
+      '',
+      `- [${LANG_NAME[l]} home](${u(`/${l}`)}): ${translatedSlots(l).length} slot pages translated by hand, with the same provider-published figures as the English pages${DEMO_ONLY.includes(l) ? '; demo-only section with no casino offers' : ''}.`,
+      `- ${LANG_NAME[l]} slot pages follow ${u(`/${l}/slots/<provider>/<slot>`)} (same provider and slot slugs as the English page) and are listed in ${u(`/sitemap/${l}.xml`)}.`,
+      ...getLists(l).map((x) => `- [${x.title}](${u(`/${l}/${x.slug}`)})`),
+      '',
+    ]),
     '## Optional',
     '',
     `- Individual slot pages follow ${u('/slots/<provider>/<slot>')} and are listed in ${u('/sitemap/slots.xml')}. Each has a "key facts" table (provider, RTP versions, volatility, max win, release date, layout, paylines, bonus buy) followed by the review and FAQ.`,

@@ -20,7 +20,7 @@ import { ClipCard } from '@/components/ClipCard';
 import { BestCasinoButton } from '@/components/BestCasinoButton';
 import { PlayForRealLogos } from '@/components/PlayForRealLogos';
 import { getClipsForSlot } from '@/lib/wins';
-import { FAQ } from '@/components/FAQ';
+import { FAQ, type FaqItem } from '@/components/FAQ';
 import { Subscribe } from '@/components/Subscribe';
 import { FavoriteButton } from '@/components/Favorites';
 
@@ -77,6 +77,18 @@ function featureHeading(s: Slot): string {
   return `${s.name} features: ${list}`;
 }
 
+/** True when `src` is an http(s) URL on the provider's own website (same registrable host, `www.` ignored, subdomains allowed). */
+function isProviderUrl(src: string, website: string): boolean {
+  if (!/^https?:\/\//.test(src)) return false;
+  try {
+    const host = new URL(src).hostname.replace(/^www\./, '').toLowerCase();
+    const own = new URL(website).hostname.replace(/^www\./, '').toLowerCase();
+    return host === own || host.endsWith(`.${own}`);
+  } catch {
+    return false;
+  }
+}
+
 function pickGuides(s: Slot) {
   const all = getGuides();
   const want = [
@@ -87,9 +99,31 @@ function pickGuides(s: Slot) {
   return [...new Set(want)].map((slug) => all.find((g) => g.slug === slug)).filter(Boolean).slice(0, 5) as ReturnType<typeof getGuides>;
 }
 
-function autoFaq(s: Slot, providerName: string) {
-  const f = [
+/**
+ * One sibling comparison ("Is <sibling> higher RTP than <slot>?") when the series has another member on the site and both
+ * carry a provider-published RTP. States both figures and links the sibling; the FAQPage JSON-LD gets the same text.
+ */
+function siblingFaq(s: Slot, series: Slot[], providerName: string): FaqItem | null {
+  if (s.rtp == null || s.rtpSource === 'third-party') return null;
+  const sib = series.find((x) => x.rtp != null && x.rtpSource !== 'third-party');
+  if (!sib || sib.rtp == null) return null;
+  const diff = Math.round((sib.rtp - s.rtp) * 100) / 100;
+  const pts = `${Math.abs(diff).toFixed(2)} percentage points`;
+  const verdict = diff > 0
+    ? `Yes. ${sib.name} has a published default RTP of ${fmtRtp(sib.rtp)}, ${pts} above ${s.name} at ${fmtRtp(s.rtp)}.`
+    : diff < 0
+      ? `No. ${sib.name} has a published default RTP of ${fmtRtp(sib.rtp)}, ${pts} below ${s.name} at ${fmtRtp(s.rtp)}.`
+      : `No. ${sib.name} and ${s.name} share the same published default RTP of ${fmtRtp(s.rtp)}.`;
+  const body = `${verdict} Both figures are ${providerName}'s default versions; casinos may run a lower RTP setting of either game, so check the in-game info screen.`;
+  const linkText = `See the ${sib.name} review`;
+  return { q: `Is ${sib.name} higher RTP than ${s.name}?`, a: `${body} ${linkText}.`, node: <>{body} <Link href={slotUrl(sib)}>{linkText}</Link>.</> };
+}
+
+function autoFaq(s: Slot, providerName: string, series: Slot[] = []): FaqItem[] {
+  const sibling = siblingFaq(s, series, providerName);
+  const f: FaqItem[] = [
     { q: `What is the RTP of ${s.name}?`, a: s.rtp == null ? `${providerName} has not published an RTP for ${s.name}, and we don't guess. The in-game info screen shows the exact RTP of the version a casino is running.` : `The ${s.rtpSource === 'third-party' ? 'RTP reported by independent slot databases' : 'highest published RTP'} of ${s.name} is ${fmtRtp(s.rtp)}.${s.rtpSource === 'third-party' ? ` ${providerName} has not confirmed this figure, so check the in-game info screen.` : ''}${s.rtpVariants?.length ? ` ${providerName} also offers casinos versions at ${s.rtpVariants.map(fmtRtp).join(', ')}, so check the game's info screen to see which one you are playing.` : ' Casinos may be able to configure a lower RTP – always check the in-game info screen.'}` },
+    ...(sibling ? [sibling] : []),
     ...(s.maxWin ? [{ q: `What is the max win on ${s.name}?`, a: `${s.name} has a maximum win of ${fmtX(s.maxWin)} your stake. Max wins are extremely rare and should not be expected in normal play.` }] : []),
     ...(s.volatility ? [{ q: `Is ${s.name} high volatility?`, a: `${s.name} is rated ${VOLATILITY_LABEL[s.volatility].toLowerCase()} volatility ${s.volatilitySource === 'third-party' ? 'by independent slot databases' : `by ${providerName}`}. ${volScore(s.volatility) >= 5 ? 'Wins are less frequent but can be larger.' : 'Wins tend to be more frequent but smaller.'}` }] : []),
     { q: `Can I play the ${s.name} demo for free?`, a: s.demoLink ? `Yes. ${providerName} offers a free ${s.name} demo on its official website; the Play button on this page opens it. No sign-up or deposit is needed.` : s.demoUrl ? `Yes. You can play the official ${s.name} demo on this page with play money – no sign-up, download or deposit required.` : `Not yet. We only offer official demos, and ${providerName} doesn't currently provide one we can show for ${s.name}. The review and data on this page are still based on ${providerName}'s official information.` },
@@ -135,6 +169,8 @@ export default async function SlotPage({ params }: { params: Promise<Params> }) 
         {s.name}
         <span className="slot-kicker">{demo ? <> Slot demo · free play &amp; review</> : <> Slot review</>} · {p.name}</span>
       </h1>
+      {/* Same field as article:modified_time, JSON-LD dateModified and the sitemap lastmod; bumped only when the content changes. */}
+      <p className="muted small slot-updated">Review updated <time dateTime={s.updatedAt}>{fmtDate(s.updatedAt)}</time>.</p>
 
       <div className="slot-hero">
         <div>
@@ -150,6 +186,14 @@ export default async function SlotPage({ params }: { params: Promise<Params> }) 
             {FEATURES.realMoney && casinos.length > 1 ? <PlayForRealLogos casinos={casinos.filter((c) => c.logo).map((c) => ({ slug: c.slug, name: c.name, logo: c.logo!, logoLight: c.logoLight, geos: c.geos, rank: c.rank }))} slot={`${s.provider}/${s.slug}`} /> : null}
             <FavoriteButton id={`${s.provider}/${s.slug}`} name={s.name} url={url} />
           </div>
+          {/* Provenance next to the figures it backs. Only the provider's own game pages are linked (followed editorial sources);
+              any other URL (e.g. third-party RTP databases) is shown as plain text so the page never links out to affiliate sites. */}
+          <p className="muted small slot-sources" style={{ overflowWrap: 'anywhere' }}>
+            Data sources: {(s.sources ?? []).length ? (s.sources ?? []).map((src, i) => (
+              <span key={src}>{i ? '; ' : ''}{isProviderUrl(src, p.website) ? <a href={src} target="_blank" rel="noopener">{src}</a> : src}</span>
+            )) : 'provider game sheet'}.{' '}
+            {s.verified && s.lastVerified ? `Figures last verified ${fmtDate(s.lastVerified)}.` : 'Figures pending editorial verification.'} Spotted an error? <Link href="/contact">Tell us</Link>.
+          </p>
         </aside>
       </div>
 
@@ -210,7 +254,7 @@ export default async function SlotPage({ params }: { params: Promise<Params> }) 
             <>{p.name} does not publish an RTP for {s.name} outside the game, and we don&apos;t publish unconfirmed numbers. Open the info screen inside the game to see the RTP of the version you are playing.{' '}</>
           ) : (<>the {s.rtpSource === 'third-party' ? 'return to player reported by independent slot databases' : 'default return to player'} is {fmtRtp(s.rtp)}, meaning that over a very large number of spins the game is designed to
           pay back around {s.rtp.toFixed(1)} units for every 100 wagered. {s.rtpSource === 'third-party' ? `${p.name} has not published this figure itself, so treat it as unconfirmed. ` : ''}{s.rtpVariants?.length ? `It is also offered at ${s.rtpVariants.map(fmtRtp).join(', ')} – a casino running the lowest version keeps noticeably more of every bet.` : 'Some casinos may run a lower configuration; the info screen inside the game shows the exact figure.'}{' '}</>)}
-          <Link href="/guides/rtp-explained">How RTP works</Link>.{s.rtp != null && s.rtpSource !== 'third-party' ? <> <Link href={`/tools/slot-cost-calculator?slot=${s.provider}/${s.slug}`}>See what {fmtRtp(s.rtp)} RTP costs per session</Link>.</> : null}
+          <Link href="/guides/rtp-explained">How RTP works</Link>.{s.rtp != null && s.rtpSource !== 'third-party' ? <> <Link href={`/tools/slot-cost-calculator?slot=${s.provider}/${s.slug}`}>See what {fmtRtp(s.rtp)} RTP costs per session</Link>. <Link href={`/tools/rtp-comparison?slots=${s.provider}/${s.slug}`}>Compare {s.name}&apos;s RTP with other slots</Link>.</> : null}
         </p>
         {s.volatility ? <p><strong>Volatility:</strong> {volatilityNote(s)}{s.volatilitySource === 'third-party' ? ' This rating comes from independent slot databases rather than the provider.' : ''} <Link href="/guides/slot-volatility-explained">Volatility explained</Link>.</p> : null}
         {s.maxWin ? (
@@ -247,12 +291,8 @@ export default async function SlotPage({ params }: { params: Promise<Params> }) 
         </p>
       ) : null}
 
-      <FAQ items={autoFaq(s, p.name)} title={`${s.name} FAQ`} />
+      <FAQ items={autoFaq(s, p.name, series)} title={`${s.name} FAQ`} />
 
-      <p className="muted small">
-        Data sources: {(s.sources ?? []).join('; ') || 'provider game sheet'}.{' '}
-        {s.verified && s.lastVerified ? `Figures last verified ${fmtDate(s.lastVerified)}.` : 'Figures pending editorial verification.'} Spotted an error? <Link href="/contact">Tell us</Link>.
-      </p>
       <JsonLd data={[slotGame(s, p, author, url), webPage(url, `${s.name} slot demo`, abs(`/og/${s.provider}/${s.slug}`), `${s.name} by ${p.name}`)]} />
     </>
   );

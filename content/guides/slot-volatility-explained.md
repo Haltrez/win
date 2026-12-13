@@ -53,7 +53,7 @@ There's no industry-wide scale, so each studio uses its own:
 - **Nolimit City** publishes a numeric figure (standard deviation). Its own website groups these as Medium, High, Extreme and Insane – we map Extreme and Insane to "very high".
 - **Thunderkick** shows labels from Low to Very High, and some games, like [Beam Boys](/slots/hacksaw-gaming/beam-boys) from Hacksaw, even let you switch volatility modes in-game.
 
-Because the scales differ, compare volatility within the same studio where possible, and use max win and hit frequency as extra clues.
+Because the scales differ, compare volatility within the same studio where possible, and use max win and hit frequency as extra clues. Our [slot volatility explorer](/tools/volatility-explorer) shows what each label means in numbers – median max win, hit rate and RTP per level – and lets you filter the catalogue by studio and volatility.
 
 ## Volatility in our catalogue
 

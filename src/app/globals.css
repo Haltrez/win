@@ -949,3 +949,24 @@ html[data-consent="ask"] .ag-plain { display: none; }
 
 /* Review opening paragraph shown under the demo, ahead of the casino block (the rest of the review follows further down). */
 .review-lead { margin: 1rem 0 .25rem; font-size: 1.05rem; line-height: 1.6; }
+/* Data tools: /tools/rtp-comparison (.cmp-tool) and /tools/volatility-explorer (.vx). Reuse .calc-*, .db-filters, .cmp, .finder-*. */
+.cmp-tool { display: grid; gap: 20px; margin: 16px 0 32px; }
+.cmp-tool > * { min-width: 0; } /* grid items default to min-width:auto, which would let a wide table stretch the page instead of scrolling inside .table-wrap */
+.cmp-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.cmp-chip { display: inline-flex; align-items: center; gap: 8px; padding: 6px 10px; border: 1px solid var(--line2, var(--line)); border-radius: 4px; background: var(--card); font-weight: 600; font-size: .9rem; }
+.cmp-chip button { all: unset; cursor: pointer; color: var(--muted); font-weight: 800; font-size: 1.1rem; line-height: 1; padding: 0 2px; }
+.cmp-chip button:hover { color: var(--text); }
+.cmp-tool .wb-search input:disabled { opacity: .6; cursor: not-allowed; }
+.cmp-side th[scope="row"] { position: sticky; left: 0; background: var(--card); font-weight: 700; min-width: 140px; max-width: 200px; }
+.cmp-side th[scope="col"] { min-width: 150px; vertical-align: bottom; }
+.cmp-side td { vertical-align: top; }
+.cmp-best { display: inline-block; margin-left: 6px; font-size: .68rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--brand-text); }
+.cmp-vers { list-style: none; margin: 0; padding: 0; white-space: nowrap; }
+.vx { margin: 8px 0 32px; }
+.vx-check { display: inline-flex; align-items: center; gap: 6px; height: 40px; font-size: .95rem; white-space: nowrap; }
+.db-filters .vx-check input { flex: none; width: auto; height: auto; min-width: 0; margin: 0; } /* undo the .db-filters input stretch for the checkbox */
+.vx-tiles { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); margin: 10px 0 16px; }
+.vx-tiles dd.vx-n { font-family: var(--font); font-weight: 500; font-size: .74rem; color: var(--muted); }
+.vx-summary th[scope="row"] { font-weight: 700; white-space: nowrap; }
+.vx-summary td { white-space: nowrap; }
+.vx .finder-results { margin-top: 12px; }
