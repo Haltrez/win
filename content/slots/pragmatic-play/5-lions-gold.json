@@ -3,7 +3,7 @@
   "name": "5 Lions Gold",
   "provider": "pragmatic-play",
   "rtp": 96.5,
-  "volatility": null,
+  "volatility": "high",
   "maxWin": 7342,
   "releaseDate": "2019-03-01",
   "releaseDatePrecision": "month",
@@ -50,5 +50,6 @@
   "updatedAt": "2026-12-08",
   "addedAt": "2026-12-08",
   "author": "editorial-team",
-  "maxWinSource": "third-party"
+  "maxWinSource": "third-party",
+  "volatilitySource": "third-party"
 }

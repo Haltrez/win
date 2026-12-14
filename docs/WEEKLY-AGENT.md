@@ -143,7 +143,8 @@ Not a new page, so it doesn't count towards the pace.
 
 Pick slots with `volatility` or `maxWin` = null. A value may be filled only when the provider publishes it, or when
 **two independent slot databases agree exactly** (sites sharing one data feed, or owned by the same company, count as
-one; SlotsLaunch and SlotsMate share a feed). Store third-party values with `"volatilitySource": "third-party"` /
+one; SlotsLaunch and SlotsMate share a feed. SlotsLaunch's volatility labels contradict every other database and are
+not used for volatility, owner decision 14 Dec 2026; its max-win field still counts). Store third-party values with `"volatilitySource": "third-party"` /
 `"maxWinSource": "third-party"` – the page then labels them. Any disagreement → leave null (the page hides the field).
 Read individual pages only; skip any site with a bot check or 403. `scripts/apply-filled-stats.py` applies a results
 file in the format it documents.

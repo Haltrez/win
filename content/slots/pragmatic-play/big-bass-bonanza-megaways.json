@@ -3,7 +3,7 @@
   "name": "Big Bass Bonanza Megaways",
   "provider": "pragmatic-play",
   "rtp": 96.7,
-  "volatility": null,
+  "volatility": "high",
   "maxWin": 4000,
   "releaseDate": "2021-11-01",
   "releaseDatePrecision": "month",
@@ -61,5 +61,6 @@
   "updatedAt": "2026-12-07",
   "addedAt": "2026-11-11",
   "author": "editorial-team",
-  "maxWinSource": "third-party"
+  "maxWinSource": "third-party",
+  "volatilitySource": "third-party"
 }

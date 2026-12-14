@@ -3,7 +3,7 @@
   "name": "The Dog House Multihold",
   "provider": "pragmatic-play",
   "rtp": 96.06,
-  "volatility": null,
+  "volatility": "high",
   "maxWin": 9000,
   "releaseDate": "2023-02-01",
   "releaseDatePrecision": "month",
@@ -50,5 +50,6 @@
   "updatedAt": "2026-12-13",
   "addedAt": "2026-11-11",
   "author": "editorial-team",
-  "maxWinSource": "third-party"
+  "maxWinSource": "third-party",
+  "volatilitySource": "third-party"
 }

@@ -3,7 +3,7 @@
   "name": "Great Rhino Megaways",
   "provider": "pragmatic-play",
   "rtp": 96.5,
-  "volatility": null,
+  "volatility": "high",
   "maxWin": 20000,
   "releaseDate": "2020-04-01",
   "releaseDatePrecision": "month",
@@ -54,5 +54,6 @@
   "lastVerified": "2026-11-11",
   "updatedAt": "2026-12-12",
   "addedAt": "2026-11-11",
-  "author": "editorial-team"
+  "author": "editorial-team",
+  "volatilitySource": "third-party"
 }

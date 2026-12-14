@@ -3,7 +3,7 @@
   "name": "Chilli Heat Megaways",
   "provider": "pragmatic-play",
   "rtp": 96.5,
-  "volatility": null,
+  "volatility": "high",
   "maxWin": 5000,
   "releaseDate": "2021-08-01",
   "releaseDatePrecision": "month",
@@ -53,5 +53,6 @@
   "lastVerified": "2026-12-13",
   "updatedAt": "2026-12-13",
   "addedAt": "2026-12-08",
-  "author": "editorial-team"
+  "author": "editorial-team",
+  "volatilitySource": "third-party"
 }

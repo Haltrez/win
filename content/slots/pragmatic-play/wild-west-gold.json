@@ -3,7 +3,7 @@
   "name": "Wild West Gold",
   "provider": "pragmatic-play",
   "rtp": 96.51,
-  "volatility": null,
+  "volatility": "high",
   "maxWin": 10000,
   "releaseDate": "2020-03-01",
   "releaseDatePrecision": "month",
@@ -56,5 +56,6 @@
   "updatedAt": "2026-12-13",
   "addedAt": "2026-11-11",
   "author": "editorial-team",
-  "maxWinSource": "third-party"
+  "maxWinSource": "third-party",
+  "volatilitySource": "third-party"
 }

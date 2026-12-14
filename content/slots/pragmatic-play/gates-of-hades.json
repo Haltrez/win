@@ -3,7 +3,7 @@
   "name": "Gates of Hades",
   "provider": "pragmatic-play",
   "rtp": 96.52,
-  "volatility": null,
+  "volatility": "high",
   "maxWin": 10000,
   "releaseDate": "2025-05-01",
   "releaseDatePrecision": "month",
@@ -51,5 +51,6 @@
   "updatedAt": "2026-12-09",
   "addedAt": "2026-12-09",
   "author": "editorial-team",
-  "maxWinSource": "third-party"
+  "maxWinSource": "third-party",
+  "volatilitySource": "third-party"
 }
