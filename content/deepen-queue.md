@@ -6,6 +6,9 @@ Search Console; when "Next" runs out, take the most-visited slot pages that aren
 classics.
 
 ## Next
+(then the most-visited slot pages not done yet)
+
+## Done – 2026-12-14
 pragmatic-play/lucky-tiger
 pragmatic-play/dino-drop
 pragmatic-play/big-bass-trophy-catch
@@ -28,7 +31,6 @@ pragmatic-play/emerald-king-wheel-of-wealth
 pragmatic-play/fire-stampede-2
 pragmatic-play/out-of-the-woods
 pragmatic-play/wealthy-frog
-(then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-12
 advantplay/zeustrike

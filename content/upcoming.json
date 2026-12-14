@@ -1,26 +1,5 @@
 [
   {
-    "name": "Mad Santa Triple Christmas",
-    "provider": "bgaming",
-    "releaseDate": "2026-12-08",
-    "source": "https://www.bgaming.com/games/mad-santa-triple-christmas/",
-    "note": "Christmas, 3 Pots bonus games"
-  },
-  {
-    "name": "Belly Smackdown: Golden Gains",
-    "provider": "play-n-go",
-    "releaseDate": "2026-12-10",
-    "source": "https://www.playngo.com/games/belly-smackdown-golden-gains",
-    "note": "Asian theme"
-  },
-  {
-    "name": "Royal Nutcracker",
-    "provider": "bgaming",
-    "releaseDate": "2026-12-10",
-    "source": "https://www.bgaming.com/games/royal-nutcracker/",
-    "note": "Festive classic slot"
-  },
-  {
     "name": "Rowdy Rabbits: Collect & Win",
     "provider": "play-n-go",
     "releaseDate": "2026-12-15",
@@ -35,6 +14,12 @@
     "note": "Wasted sequel"
   },
   {
+    "name": "Man vs Ape",
+    "provider": "pragmatic-play",
+    "releaseDate": "2026-12-17",
+    "source": "https://www.pragmaticplay.com/en/games/man-vs-ape/"
+  },
+  {
     "name": "Mighty Hot: Congo",
     "provider": "wazdan",
     "releaseDate": "2026-12-17",
@@ -47,6 +32,13 @@
     "releaseDate": "2026-12-17",
     "source": "https://www.playngo.com/games/piggy-heist-ii",
     "note": "Hold'n Win coins, vault trail"
+  },
+  {
+    "name": "3 Howls of Madness Power Collect",
+    "provider": "play-n-go",
+    "releaseDate": "2027-01-07",
+    "source": "https://www.playngo.com/games/3-howls-of-madness-power-collect",
+    "note": "Frost Multiplier"
   },
   {
     "name": "Sands of Glory Hold and Win",

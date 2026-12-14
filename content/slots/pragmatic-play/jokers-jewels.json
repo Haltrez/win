@@ -4,7 +4,7 @@
   "provider": "pragmatic-play",
   "rtp": 96.5,
   "volatility": null,
-  "maxWin": null,
+  "maxWin": 1040,
   "releaseDate": "2018-03-01",
   "releaseDatePrecision": "month",
   "reels": "5x3",
@@ -48,5 +48,6 @@
   "lastVerified": "2026-12-13",
   "updatedAt": "2026-12-13",
   "addedAt": "2026-12-08",
-  "author": "editorial-team"
+  "author": "editorial-team",
+  "maxWinSource": "third-party"
 }

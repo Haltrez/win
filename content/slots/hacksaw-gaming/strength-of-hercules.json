@@ -4,7 +4,7 @@
   "provider": "hacksaw-gaming",
   "rtp": null,
   "volatility": "medium",
-  "maxWin": null,
+  "maxWin": 10000,
   "releaseDate": null,
   "mechanics": [
     "reel-modifiers",
@@ -46,5 +46,6 @@
   "updatedAt": "2026-11-12",
   "addedAt": "2026-11-11",
   "author": "editorial-team",
-  "volatilitySource": "third-party"
+  "volatilitySource": "third-party",
+  "maxWinSource": "third-party"
 }

@@ -3,7 +3,7 @@
   "name": "Lady Wolf Moon",
   "provider": "bgaming",
   "rtp": 97.09,
-  "volatility": "medium",
+  "volatility": "very-high",
   "maxWin": 4684,
   "releaseDate": "2020-12-21",
   "releaseDatePrecision": "day",
@@ -35,7 +35,7 @@
       "description": "Guess a colour or suit to double a win."
     }
   ],
-  "review": "A mystical moonlit wolf on a 5x3, 10-line grid. The wild doubles any win it completes, which gives the base game a bit of punch.\n\nThree scatters give 15 free spins with every win tripled, and retriggers are unlimited. There's also a card gamble after wins if you want to risk it. Medium volatility, a 4,684x max and an excellent 97.09% RTP, with free spins roughly once every 156 spins. Balanced and good for long sessions.",
+  "review": "A mystical moonlit wolf on a 5x3, 10-line grid. The wild doubles any win it completes, which gives the base game a bit of punch.\n\nThree scatters give 15 free spins with every win tripled, and retriggers are unlimited. There's also a card gamble after wins if you want to risk it. Very high volatility, a 4,684x max and an excellent 97.09% RTP, with free spins roughly once every 156 spins. Balanced and good for long sessions.",
   "pros": [
     "Excellent 97.09% RTP – among the highest published",
     "Full game playable in the official free demo"
@@ -52,8 +52,8 @@
     "https://bgaming.com/games/lady-wolf-moon"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-14",
+  "updatedAt": "2026-12-14",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

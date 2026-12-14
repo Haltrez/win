@@ -1,17 +1,17 @@
 ---
-title: "Average Slot RTP by Provider: 1,036 Games Compared (2026)"
-description: "Which slot providers publish the highest RTPs? We compared the official RTP of 1,036 slots from BGaming, Pragmatic Play, Hacksaw, Nolimit City and more."
+title: "Average Slot RTP by Provider: 1,056 Games Compared (2026)"
+description: "Which slot providers publish the highest RTPs? We compared the official RTP of 1,056 slots from BGaming, Pragmatic Play, Hacksaw, Nolimit City and more."
 category: providers
 author: editorial-team
 publishedAt: 2026-11-10
-updatedAt: 2026-12-13
+updatedAt: 2026-12-14
 relatedCategories: [high-rtp-slots, 97-rtp-slots, variable-rtp-slots]
 relatedSlots: [1429-uncharted-seas, the-catfather, cats-soup, le-prechaun, sweet-bonanza-pop, the-golden-pot-and-pints]
 faq:
   - q: "Which slot provider has the highest average RTP?"
-    a: "Among providers with at least 10 slots on our site, AdvantPlay has the highest average published RTP at 97.02% across 50 slots, followed by BGaming at 96.49% across 238 slots. Providers with fewer games on the site are left out of this ranking because a handful of titles says little about a studio."
+    a: "Among providers with at least 10 slots on our site, AdvantPlay has the highest average published RTP at 97.04% across 62 slots, followed by BGaming at 96.49% across 238 slots. Providers with fewer games on the site are left out of this ranking because a handful of titles says little about a studio."
   - q: "What is a normal RTP for an online slot?"
-    a: "Across the 1,036 slots with an official RTP on Scatter Drop (data as of 13 December 2026), the average is 96.32% and the median is 96.46%. Anything above about 96.5% is above average; below 95% is on the low side."
+    a: "Across the 1,056 slots with an official RTP on Scatter Drop (data as of 14 December 2026), the average is 96.33% and the median is 96.46%. Anything above about 96.5% is above average; below 95% is on the low side."
   - q: "Does a provider's average RTP tell me what a casino is running?"
     a: "No. Many providers, including Pragmatic Play and Hacksaw Gaming, offer the same game at several RTP settings. The figures here are the default or highest version the provider publishes. Check the game's info screen to see the version you are actually playing."
 ---
@@ -31,20 +31,20 @@ We wanted to know whether some studios are consistently cheaper or more expensiv
 <!-- rtp-table:start -->
 | Provider | Slots with official RTP | Average RTP | Median RTP | Highest | Lowest |
 |---|---|---|---|---|---|
-| [Pragmatic Play](/providers/pragmatic-play) | 386 of 388 | 96.44% | 96.50% | 98.10% | 94.00% |
+| [Pragmatic Play](/providers/pragmatic-play) | 394 of 396 | 96.45% | 96.50% | 98.10% | 94.00% |
 | [BGaming](/providers/bgaming) | 238 | 96.49% | 96.75% | 98.06% | 92.90% |
 | [Nolimit City](/providers/nolimit-city) | 131 | 96.10% | 96.07% | 96.77% | 95.91% |
 | [Thunderkick](/providers/thunderkick) | 108 | 95.55% | 96.10% | 98.60% | 94.08% |
+| [AdvantPlay](/providers/advantplay) | 62 | 97.04% | 97.04% | 97.48% | 95.94% |
 | [Wazdan](/providers/wazdan) | 57 | 96.16% | 96.15% | 96.47% | 96.04% |
-| [AdvantPlay](/providers/advantplay) | 50 | 97.02% | 97.03% | 97.48% | 95.94% |
 | [Hacksaw Gaming](/providers/hacksaw-gaming) | 48 of 140 | 96.32% | 96.27% | 98.00% | 96.00% |
-| **All 1,036 slots** | 1,036 | **96.32%** | **96.46%** | | |
+| **All 1,056 slots** | 1,056 | **96.33%** | **96.46%** | | |
 
-Across all **1,036 slots with a provider-published RTP** (1,130 slots are listed on Scatter Drop; the rest have no official figure), the average is **96.32%** and the median **96.46%**.
+Across all **1,056 slots with a provider-published RTP** (1,150 slots are listed on Scatter Drop; the rest have no official figure), the average is **96.33%** and the median **96.46%**.
 
 We also cover a few famous games from Play'n GO, Big Time Gaming, NetEnt, Push Gaming, Relax Gaming and Blueprint Gaming. With only one to six games each, their averages (all between 96.12% and 96.69%) say more about those particular hits than about the studios.
 
-*Data as of 13 December 2026, regenerated from the Scatter Drop slot database (provider-published RTPs only; third-party figures are not counted).*
+*Data as of 14 December 2026, regenerated from the Scatter Drop slot database (provider-published RTPs only; third-party figures are not counted).*
 <!-- rtp-table:end -->
 
 ## What stands out

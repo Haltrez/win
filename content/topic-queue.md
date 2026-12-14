@@ -28,8 +28,8 @@ provider pages, and runs 500–900 words. When the owner shares Search Console q
 - [x] Sweet Bonanza vs Sweet Bonanza 1000: what actually changes – `sweet-bonanza-vs-sweet-bonanza-1000`
 - [x] Le Bandit vs Le Pharaoh: which Hacksaw Le game suits you – `le-bandit-vs-le-pharaoh` (published 2026-12-07)
 - [x] 📊 Slots with the lowest RTP (official figures, and why it matters) – `lowest-rtp-slots` (published 2026-12-07)
-- [ ] 📊 Slots where the bonus triggers most often (BGaming's published bonus frequency) – `slots-with-most-frequent-bonus`
-- [ ] 📊 Every Hacksaw slot's RTP versions, from highest to lowest – `hacksaw-rtp-versions-list`
+- [x] 📊 Slots where the bonus triggers most often (BGaming's published bonus frequency) – `slots-with-most-frequent-bonus` (published 2026-12-14)
+- [x] 📊 Every Hacksaw slot's RTP versions, from highest to lowest – `hacksaw-rtp-versions-list` (published 2026-12-14)
 - [ ] Thunderkick slots with 97%+ RTP – `highest-rtp-thunderkick-slots`
 - [ ] Sugar Rush vs Sugar Rush 1000: what actually changes – `sugar-rush-vs-sugar-rush-1000`
 - [ ] Wanted Dead or a Wild vs Dead or Alive 2 – `wanted-dead-or-a-wild-vs-dead-or-alive-2`
@@ -45,7 +45,7 @@ provider pages, and runs 500–900 words. When the owner shares Search Console q
 - [x] Megaways vs cluster pays: which suits which player – `megaways-vs-cluster-pays`
 - [x] Bonus buy vs natural bonus: what changes and what doesn't – `bonus-buy-vs-natural-bonus`
 - [x] 📊 Why some new slots publish ~94% RTP (Thunderkick case study, official figures) – `why-some-slots-have-lower-rtp` (published 2026-12-07)
-- [ ] Best low-volatility slots for long sessions (data from our lists) – `best-low-volatility-slots-guide`
+- [x] Best low-volatility slots for long sessions (data from our lists) – `best-low-volatility-slots-guide` (published 2026-12-14)
 - [x] How slot jackpots work: fixed vs progressive – `how-slot-jackpots-work`
 - [x] Hacksaw's "Le" series explained: Le Bandit to Le Cowboy – `hacksaw-le-series-explained`
 - [ ] Nolimit City's Tombstone series: every game compared – `tombstone-series-compared`
@@ -99,8 +99,8 @@ Two per week, top first. Add new decision-page topics at the bottom once the sev
 - [x] Instant-withdrawal crypto casinos: how fast payouts actually work – `instant-withdrawal-crypto-casinos-explained`
 - [x] Online slots in Canada: what's legal by province, Ontario's separate market, how to check a licence – `online-slots-in-canada` (published 2026-12-07)
 - [x] Online slots in South Africa: the legal position, payment methods, checking an operator – `online-slots-in-south-africa` (published 2026-12-07)
-- [ ] Rakeback vs welcome bonus: which is worth more for a slot player – `rakeback-vs-welcome-bonus`
-- [ ] How to read bonus terms in 5 minutes – `how-to-read-bonus-terms`
+- [x] Rakeback vs welcome bonus: which is worth more for a slot player – `rakeback-vs-welcome-bonus` (published 2026-12-14)
+- [x] How to read bonus terms in 5 minutes – `how-to-read-bonus-terms` (published 2026-12-14)
 - [ ] Crypto vs card deposits at casinos: fees, speed, limits – `crypto-vs-card-casino-deposits`
 - [ ] Slot stake caps and spin-speed rules in Europe 2027 (Germany €1 stake / 5 s spin, UK £5 and £2, NL deposit checks) – `slot-stake-limits-europe` (source: SoftSwiss 2027 iGaming Trends, p.78)
 - [ ] How to judge whether a casino is trustworthy: reviews, licence, payout speed, contact methods – `how-to-check-if-a-casino-is-trustworthy` (source: SoftSwiss 2027 Trends p.65–68, Tonybet Canada survey)
