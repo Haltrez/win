@@ -8,6 +8,16 @@ classics.
 ## Next
 (then the most-visited slot pages not done yet)
 
+## Done – 2026-12-15
+pragmatic-play/madame-destiny
+pragmatic-play/buffalo-king-megaways
+pragmatic-play/fire-strike
+pragmatic-play/john-hunter-and-the-tomb-of-the-scarab-queen
+pragmatic-play/release-the-kraken
+pragmatic-play/mustang-gold
+pragmatic-play/5-lions-megaways
+pragmatic-play/the-hand-of-midas
+
 ## Done – 2026-12-14
 pragmatic-play/lucky-tiger
 pragmatic-play/dino-drop
