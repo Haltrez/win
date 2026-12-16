@@ -8,6 +8,16 @@ classics.
 ## Next
 (then the most-visited slot pages not done yet)
 
+## Done – 2026-12-16
+pragmatic-play/bigger-bass-bonanza
+pragmatic-play/sweet-bonanza-xmas
+pragmatic-play/chilli-heat
+pragmatic-play/aztec-gems
+pragmatic-play/jokers-jewels
+pragmatic-play/cleocatra
+pragmatic-play/starlight-christmas
+pragmatic-play/fruit-party-2
+
 ## Done – 2026-12-15
 pragmatic-play/madame-destiny
 pragmatic-play/buffalo-king-megaways
