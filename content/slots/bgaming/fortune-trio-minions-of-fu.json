@@ -23,8 +23,8 @@
   ],
   "features": [
     {
-      "name": "Three-pot coin engine",
-      "description": "Coins feed three pots that boost the coin round."
+      "name": "Coin Collection engine",
+      "description": "A Collect Coin takes the combined value of all coin multipliers on the reels without removing them."
     },
     {
       "name": "Two free spins styles",
@@ -35,16 +35,19 @@
       "description": "Available through the coin feature."
     }
   ],
-  "review": "An Asian-style 5x3 classic with a lot packed in: three bonus games, a three-pot coin system and three jackpots.\n\nThree or more yin-yang symbols open free spins with either a giant symbol or only high symbols in play, and extra bonus symbols extend the round. Six gold coins start a coin round where the pots and collect coins grow your wins. Medium-low volatility, 2,000x max and 95.05% RTP, with free spins about once every 206 spins. Lots of variety for a classic.",
+  "review": "Fortune Trio: Minions Of Fu is a BGaming slot with an Asian theme, three bonus games and three fixed jackpots, and the free demo on this page runs the full game, so you can see how the coin round and both free spins styles play before you stake anything.\n\nThe game uses a 5x3 grid with 25 paylines. BGaming describes it as a #Classic release built around a Coin Collection engine. The base game pays on lines, and the interest comes from two kinds of trigger symbol: Yin-Yang scatters and Gold Coins.\n\nThree or more Yin-Yang symbols start one of two free spins rounds. Giant Symbol gives 5 spins in which reels 2, 3 and 4 become one giant symbol. High Symbols gives 8 spins where only the fan, the Maneki-neko charm, the koi fish and the dragon hat appear, along with wilds and bonus symbols. Six or more Gold Coins start Hold and Win instead. Coins carry multipliers from 1x to 20x, each new coin resets the counter to 3, and a Collect Coin can land and take the combined value of every coin on the reels without removing those values. Filling one row pays the Mini jackpot at 20x the bet, two rows the Major at 100x and all three the Mega at 1,000x; BGaming notes the jackpots are not cumulative. Trigger symbols stay active inside the bonuses, so six Gold Coins during Giant Symbol spins can move you into a different bonus game.\n\nChance x2.5 raises the bet to bring more bonus symbols and Gold Coins. Buy Bonus offers either free spins round for 48x the bet or Hold and Win for 40x, where permitted.\n\nBGaming lists a 95.05% RTP, medium-low volatility and a 2,000x maximum win, all matching our data.\n\nIt suits players who want plenty of variety at a gentle risk level and like coin rounds with visible jackpot targets. It is not for anyone chasing a five-figure multiplier.\n\n[God of Wealth Hold And Win](/slots/bgaming/god-of-wealth-hold-and-win) is the closest relative: it also has giant symbols in free spins, a coin feature and Mini, Major and Mega jackpots with the same 2,000x ceiling, but it is rated very high volatility, so Fortune Trio is the calmer choice.\n\nThe honest downside is the RTP: 95.05% is on the low side for a modern slot, so all that variety comes at a long-term cost.",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Three bonus games: two free spins styles plus Hold and Win",
+    "Fixed Mini, Major and Mega jackpots at 20x, 100x and 1,000x",
+    "Collect Coin adds up coin values without removing them",
+    "Medium-low volatility suits longer sessions",
+    "Bonus buys at 40x and 48x the bet where permitted"
   ],
   "cons": [
     "Below-average 95.05% RTP",
     "Modest 2,000x max win",
-    "Short-session results can differ widely from the RTP"
+    "Chance x2.5 raises the cost of every spin",
+    "Bonus buy isn't available in every market"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/FortuneTrioMinionsOfFu/FUN?server=demo",
   "image": "/thumbs/bgaming/fortune-trio-minions-of-fu.webp",
@@ -53,8 +56,8 @@
     "https://bgaming.com/games/fortune-trio-minions-of-fu"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

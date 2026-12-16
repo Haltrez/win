@@ -35,15 +35,19 @@
       "description": "Hyper Spins, Bonus and Super Bonus where permitted."
     }
   ],
-  "review": "A retro fruit cluster game made with Perfect Position – with a few cheeky aubergines thrown in. Electric Wins and random Rush multipliers up to 100x spice up the base game.\n\nThere are three buy options, including Hyper Spins where every cell starts at a 64x multiplier, plus a mode that boosts your bonus chance by over 300%. High volatility, 10,000x max and 96.15% RTP. Free spins about once every 226 spins.",
+  "review": "Multi Rush is a BGaming slot made in collaboration with Perfect Position, mixing retro fruit symbols with a few cheeky eggplants, and the free demo on this page runs every mode, including Hyper Spins, so you can test the multiplier system without risking money.\n\nClusters of four or more matching symbols win. Winning symbols vanish, the rest fall down and new ones drop in from above until no new clusters form. Cell Multipliers progress with each win and can reach 256x in every mode; in the main game they build within a single spin. Two random features sit on top: Electric Win generates winning clusters of cells in the main and bonus games, and Rush symbols can appear on any spin with multipliers up to 100x applied to the total win.\n\nThree or more bonus symbols start 12 free spins with Multi Sync Cells. Cells where bonus symbols land before a retrigger become Multi Sync Cells, which can reach 1,024x, and before any bonus spin the highest of them may be copied to the other three. Two or more bonus symbols during the round add three more spins, and Cell Multipliers last until the bonus ends instead of resetting.\n\nThe buy menu offers three choices: the regular Bonus, Hyper Spins and a buy-only Super Bonus with 12 free spins, Multi Sync Cells and 4x starting Cell Multipliers. Hyper Spins is a mode in which every cell starts at 64x, and you stay in it until you switch it off. A separate 300% Bonus Boost raises the chance of triggering the bonus by over 300%.\n\nBGaming lists a 96.15% RTP, high volatility and a 10,000x maximum multiplier, matching our stored data.\n\nIt suits players who like cluster games where multipliers build on the grid and who enjoy choosing between several modes. It is a poor fit for anyone who wants a simple fruit game, since the cell system takes some learning.\n\n[Yommi Rush](/slots/bgaming/yommi-rush) is the lighter cluster option, rated medium-low with a 2,000x cap. [Frenzy Clusters](/slots/bgaming/frenzy-clusters) shares the high rating and 10,000x ceiling but swaps cell multipliers for hero selection and rocks, with a slightly higher RTP.\n\nThe honest downside is complexity. The game stacks Cell Multipliers, Multi Sync Cells and Rush multipliers, and the official page does not spell out how they combine, so it takes time in the demo to understand what is actually driving a win.",
   "pros": [
-    "High 10,000x win ceiling",
+    "Cell Multipliers up to 256x in every mode, Multi Sync Cells up to 1,024x in bonuses",
+    "Random Rush multipliers up to 100x on any spin",
+    "Three buy choices, including Hyper Spins with 64x on every cell",
+    "Retriggers add spins and create more Multi Sync Cells",
     "Full game playable in the official free demo"
   ],
   "cons": [
     "High volatility makes sessions swingy",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "RTP is lower than Frenzy Clusters or Alien Fruits 3",
+    "Super Bonus and Hyper Spins are buy-only",
+    "Several overlapping multiplier types make wins hard to follow"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/MultiRush/FUN?server=demo",
   "image": "/thumbs/bgaming/multi-rush.webp",
@@ -52,8 +56,8 @@
     "https://bgaming.com/games/multi-rush"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

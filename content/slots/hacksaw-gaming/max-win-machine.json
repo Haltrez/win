@@ -29,19 +29,22 @@
     },
     {
       "name": "Very high volatility",
-      "description": "Hacksaw rates it 5 out of 5, with almost all of the return in the three-Seven result."
+      "description": "Hacksaw Gaming rates the volatility 5 out of 5."
     }
   ],
-  "review": "Max Win Machine is a Hacksaw Gaming slot stripped down to a single idea: the reels only show Lucky Seven and dead symbols, and a win is made when one, two or three Lucky Sevens land in a line from the leftmost reel. One Seven pays 1x, two pay 10x and three pay the 10,000x maximum win. There are no free spins, no wilds and no bonus round.\n\nThat makes it very high volatility (5 out of 5) with a 96.22% RTP, and Hacksaw also lists 94.28% and 92.20% versions. Try the free demo to understand the rhythm, because most spins pay nothing and the whole game is a wait for three Sevens. It suits players who want the simplest possible chase at a known max win, and it's a poor fit for anyone who likes features.",
+  "review": "Max Win Machine is a Hacksaw Gaming slot reduced to a single question, will three Lucky Sevens line up, and the free demo on this page runs the complete game, so you can get a feel for its stark rhythm before you put real money on it.\n\nThe machine only ever reveals two kinds of symbol: Lucky Sevens and dead symbols. A win is created when one, two or three Lucky Sevens land in a line starting from the leftmost reel. One Seven pays 1x, which simply returns the stake, two Sevens pay 10x, and three Sevens pay the 10,000x max win. The official page lists no wilds, free spins, multipliers or bonus round, so every spin works the same way.\n\nThat simplicity is the point. There is no feature to wait for and nothing to collect; the only target is the three-Seven line. Because the pay table has just three steps, the gap between the 10x result and the top prize is enormous, and that gap is what Hacksaw's rating reflects.\n\nHacksaw rates volatility at 5 out of 5 and lists a 10,000x max win, with RTP versions of 96.22%, 94.28% and 92.20%. The game was released on 6 August 2026. It suits players who want the most transparent possible chase, where the pay table fits in one line and the max win is printed plainly. It is a poor fit for anyone who enjoys bonus rounds, building multipliers or any kind of variety from spin to spin.\n\n[Vending Machine](/slots/hacksaw-gaming/vending-machine) is the obvious Hacksaw comparison in the same retro mood, but it is a full payline game with multiplier rows and boosts, medium volatility and a 5,000x ceiling. [777 Wheel Blitz](/slots/pragmatic-play/777-wheel-blitz) from Pragmatic Play also keeps the classic look, yet adds a ladder of four prize wheels on top of its line wins.\n\nThe demo is worth using here more than in most games, since it shows how bare the experience is before any money is involved.\n\nThe honest downside is that the game has nothing else to offer: with no features at all, a session is just a series of identical spins between the 1x and 10x results and the one result that matters.",
   "demoUrl": "https://static-live.hacksawgaming.com/2356/{version}/index.html?language=en&channel=desktop&gameid=2356&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "pros": [
-    "High 10,000x win ceiling",
+    "Pay table that fits in one line: 1x, 10x or 10,000x",
+    "High 10,000x win ceiling printed plainly by the studio",
+    "No hidden features or complex rules to learn",
     "Full game playable in the official free demo"
   ],
   "cons": [
+    "Very high 5/5 volatility",
     "Casinos can run versions as low as 92.20% RTP",
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the long-term average"
+    "No free spins, wilds, multipliers or bonus round",
+    "One Seven only returns the stake"
   ],
   "image": "/thumbs/hacksaw-gaming/max-win-machine.webp",
   "related": [],
@@ -49,8 +52,8 @@
     "https://www.hacksawgaming.com/games/max-win-machine"
   ],
   "verified": true,
-  "lastVerified": "2026-11-23",
-  "updatedAt": "2026-11-23",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "addedAt": "2026-11-23",
   "author": "editorial-team"
 }

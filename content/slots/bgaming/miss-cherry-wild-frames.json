@@ -7,7 +7,6 @@
   "maxWin": 3000,
   "releaseDate": "2026-08-13",
   "releaseDatePrecision": "day",
-  "reels": "2x2",
   "winType": "20 paylines",
   "hitRate": 7.76,
   "bonusRate": 147.9,
@@ -37,15 +36,19 @@
       "description": "Including starts with 2x2 or 3x3 wild blocks."
     }
   ],
-  "review": "The fruit formula with a 10-spin cycle. Golden wild frames build up and multipliers grow during each cycle, and on the 10th spin every frame you've collected turns wild.\n\nFree spins bring sticky wilds, and you can buy starts with 2x2 or 3x3 wild blocks. Medium-low volatility, a 3,000x max and 97% RTP, with free spins about once every 148 spins. That 10th spin is always worth watching.",
+  "review": "Miss Cherry Wild Frames is a BGaming slot that brings back the Miss Cherry fruit character with a 10-spin cycle mechanic, and the free demo on this page runs the full game, so you can watch a whole cycle play out before you stake anything.\n\nIt is a fruit game on 20 paylines, labelled #Classic by BGaming, and much of the interest sits in the base game rather than only in a bonus. Special symbols create golden Wild Frames that stay on the reels for 10 spins. On the 10th spin, every frame collected during the cycle turns into a wild at once. Landing a Special symbol inside an existing frame adds +1 to the cycle multiplier, which applies to every win until the current cycle ends. The game builds toward one big spin while paying multiplied wins along the way.\n\nFree Spins start when three scatters land on reels 1, 3 and 5, and award 10 spins. During the round every wild that lands becomes sticky until the end. Wild Frames don't form in Free Spins, so the bonus runs on a different idea from the base game.\n\nChance x2 increases the bet slightly to double the chance of triggering Free Spins. Buy Bonus offers three options where permitted, including starts with 2x2 or 3x3 wild blocks dropped onto the reels.\n\nThe official page lists a 97.00% RTP, medium-low volatility and a 3,000x maximum win, matching our data.\n\nIt suits players who like a visible goal in the base game and a lower-risk profile. It is not for players who want huge multipliers or cascading reels; the ceiling is moderate and the rhythm is set by the 10-spin cycle.\n\n[Miss Cherry Fruits](/slots/bgaming/miss-cherry-fruits) is the simpler original: 20 lines paying both ways, expanding wild respins, no free spins, medium volatility and a 1,000x ceiling. [Miss Cherry Fruits Jackpot Party](/slots/bgaming/miss-cherry-fruits-jackpot-party) goes another way with disco ball respins and three jackpots. Wild Frames has the highest ceiling of the three and the most structure.\n\nThe honest downside is that a cycle can close with few frames collected, which turns the 10th spin into an anticlimax; the mechanic rewards patience more than it delivers constant action.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "Lower volatility suits longer, steadier sessions",
-    "Bonus lands relatively often (about 1 in 148 spins on average)"
+    "Strong 97.00% RTP",
+    "10-spin Wild Frames cycle gives the base game a clear goal",
+    "Cycle multiplier grows with each Special symbol inside a frame",
+    "Sticky wilds throughout the 10 free spins",
+    "Three bonus buys, including 2x2 or 3x3 wild starts"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Moderate 3,000x ceiling",
+    "A thin cycle makes the 10th spin an anticlimax",
+    "No Wild Frames during Free Spins",
+    "Bonus buy isn't available in every market"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/MissCherryWildFrames/FUN?server=demo",
   "image": "/thumbs/bgaming/miss-cherry-wild-frames.webp",
@@ -54,8 +57,8 @@
     "https://bgaming.com/games/miss-cherry-wild-frames"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -35,14 +35,19 @@
       "description": "Boosts each bonus spin by 1x, 2x, 3x or 5x."
     }
   ],
-  "review": "A 243-ways Egyptian game with falcons, scarabs and pyramids – and a different kind of free spins. The grid clears to show coins only, and a multiplier reel beside it boosts every spin by 1x, 2x, 3x or 5x.\n\nFill every position in the bonus to win the 1,000x Grand Prize. Medium volatility, 2,500x max and 97.02% RTP, with free spins about once every 120 spins. A classic look with a modern coin bonus.",
+  "review": "Reel of Ra is a BGaming slot that pairs a familiar Egyptian setting with an unusual coin-only free spins round, and the free demo on this page runs the full game, so you can see how the Multiplier Reel behaves before you play for money.\n\nThe base game is a 5x3 grid with 243 ways, dressed in falcons, scarabs and pyramids, and BGaming lists it as a #Classic release. Coin symbols carry values of 1, 2, 3, 4, 5, 8, 10, 12, 15, 20 or 100, the last being the Mega Prize coin. Three or more Coins on the reels pay and trigger the Bonus game.\n\nFree Spins consist of 7 spins in which only Coins appear. On each spin the values of all landed Coins are added in a counter below the reels, then a dedicated Multiplier Reel lands on x1, x2, x3 or x5 and applies that value to the spin total. The Mega Prize coin is not affected by the multiplier. If the whole field fills with Coins, the Grand Prize of 1,000x is paid, or the coin total times the multiplier if that is higher.\n\nChance x2 raises the bet slightly to improve the odds of triggering Free Spins, and the bonus can also be bought where permitted, at a price that depends on the bet.\n\nThe official page lists a 97.02% RTP, medium volatility and a 2,500x maximum win, matching our data.\n\nIt suits players who like Egyptian slots but are tired of the book format, and who prefer a short, readable bonus where every spin shows its own total. It does not suit players after a high ceiling or long bonus rounds: seven spins is a short feature and the top win is moderate.\n\n[Book of Hidden Tombs](/slots/bgaming/book-of-hidden-tombs) is the high-volatility Egyptian alternative, with expanding symbols, a progressive multiplier in its Super Free Spins and a 10,000x ceiling. [Treasure of Anubis](/slots/bgaming/treasure-of-anubis) stays closer to a traditional line game, with 9 paylines and a 1,939x ceiling.\n\nThe honest downside is the length of the bonus: with 7 coin spins and no retrigger mentioned on the official page, a round where the Multiplier Reel keeps landing on x1 ends quickly with a small total.",
   "pros": [
-    "Excellent 97.02% RTP – among the highest published",
-    "Bonus lands relatively often (about 1 in 120 spins on average)",
-    "Second route to big wins via respins or jackpots"
+    "Strong 97.02% RTP",
+    "Coin-only free spins with a running total on every spin",
+    "Multiplier Reel adds x1 to x5 to each bonus spin",
+    "1,000x Grand Prize for a full screen of Coins",
+    "Chance x2 and a bonus buy where permitted"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Only 7 free spins, with no retrigger listed",
+    "Moderate 2,500x ceiling",
+    "The Mega Prize coin isn't multiplied",
+    "Base game is a plain ways game"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/ReelOfRa/FUN?server=demo",
   "image": "/thumbs/bgaming/reel-of-ra.webp",
@@ -51,8 +56,8 @@
     "https://bgaming.com/games/reel-of-ra"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

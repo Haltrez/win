@@ -31,18 +31,22 @@
     },
     {
       "name": "Progressive Mega jackpot",
-      "description": "Collected scatters unlock the top jackpot."
+      "description": "Unlocked with the Collect feature, then won by filling all 48 positions with coins in the feature game."
     }
   ],
-  "review": "The USA's 250th birthday on Trueways reels. Six or more coins start Coin Respin, where only coins land and the starting coins stay put.\n\nA progressive system unlocks the Mega jackpot, so the scatters you collect over time actually matter. Very high volatility, 5,000x max and 96.7% RTP, with free spins about once every 229 spins. Same proven maths as Wild West Trueways and Olympus Trueways.",
+  "review": "Stars & Stripes Hold and Win is a BGaming slot released for the 250th anniversary of the United States, and the free demo on this page runs the full game, so you can try both the Coin Respin and the free spins first.\n\nThe reels use the TRUEWAYS mechanic, which BGaming names on the official page without explaining it there, so check the paytable in the demo to see how the ways are counted. Wilds land on reels 2 to 5 and substitute for everything except scatters.\n\nSix or more coin symbols in the main game start Coin Respin, where only coins can land. The triggering coins stay in place and every new coin sticks too. The round starts with three respins, which reset whenever a coin or dynamite lands, and ends when the respins run out or every position is filled; then all coin values are added up and paid. Dynamite splits middle and big units in two, creating more cells for coins. Mini and Major jackpots come from their matching coins. The Mega jackpot first has to be unlocked through the Collect feature, after which all 48 positions must be filled with coins.\n\nFour, five or six scatters trigger 12, 15 or 20 free spins, and three to six scatters during the round add 5, 12, 15 or 20 more. In free spins every wild carries a 2x, 3x or 5x multiplier; the multipliers on a spin are added together and applied to all of that spin's wins. A Play Feature button lets you start either free spins or Coin Respin directly at the price shown.\n\nBGaming lists a 96.70% RTP, very high volatility and a 5,000x maximum multiplier, matching our stored data.\n\nIt suits players who like hold-and-win respins with a jackpot target and want a second bonus in the same game. It is a poor fit for small bankrolls or anyone who wants a gentle game, given the very high rating.\n\n[Olympus Trueways](/slots/bgaming/olympus-trueways) and [Wild West Trueways](/slots/bgaming/wild-west-trueways) are the closest relatives on the site: both are rated very high with a 5,000x cap and combine ways pays with hold-and-win jackpots.\n\nThe honest downside is that the Mega jackpot takes two steps, unlocking it through Collect and then filling all 48 positions, so it sits behind more conditions than any other prize in the game.",
   "pros": [
-    "Above-average 96.70% RTP",
-    "Second route to big wins via respins or jackpots",
+    "Two bonus routes: Coin Respin and free spins",
+    "Free spins wilds carry 2x, 3x or 5x multipliers that add together",
+    "Generous retriggers – up to 20 extra spins inside the bonus",
+    "Play Feature lets you start either bonus directly",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility, so results swing hard",
+    "Mega jackpot needs unlocking before it can be won",
+    "Official page names TRUEWAYS without explaining how ways are counted",
+    "Mini and Major jackpot values aren't given on the official page"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/StarsAndStripesHoldAndWin/FUN?server=demo",
   "image": "/thumbs/bgaming/stars-and-stripes-hold-and-win.webp",
@@ -51,8 +55,8 @@
     "https://bgaming.com/games/stars-stripes-hold-and-win"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

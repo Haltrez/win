@@ -21,8 +21,8 @@
   ],
   "features": [
     {
-      "name": "Burning symbols",
-      "description": "Set the reel on fire above where they land."
+      "name": "Burning Wilds",
+      "description": "A Burning Wild burns the symbols above it on its reel: low-paying symbols become Wilds, high-paying ones Burnt Wild Multipliers."
     },
     {
       "name": "Burnt Multipliers",
@@ -33,15 +33,19 @@
       "description": "Progresses through levels in the top bonus."
     }
   ],
-  "review": "A caveman discovers fire, on a 5x4 paylines grid with dinosaurs. Burning symbols set their reel alight above where they land: burnt low symbols turn into another special symbol, and burnt high symbols become Burnt Multipliers that add to every win they're in.\n\nEach premium has its own burnt multiplier, so a burning reel full of high symbols is the dream. In the top bonus, the Wildfire Bar climbs through levels as the round goes on. Rated high, 10,000x max in every mode, top RTP 96.19%.",
+  "review": "Grug Make Fire is a Hacksaw Gaming slot set in a prehistoric world of cavemen, dinosaurs and wildfires, and the free demo on this page runs the complete game, so you can watch the Burning Wilds at work before risking a stake.\n\nThe game pays on paylines, and the stored data lists a 5x4 grid. Its main mechanic is the Burning Wild symbol. When one lands, it burns the symbols above it on its reel: low-paying symbols turn into Wilds, and high-paying symbols turn into Burnt Wild Multipliers, which add their values to any wins they are connected to. A Burning Wild low on a reel with premium symbols above it therefore produces a column of multiplier wilds, while one in the top row has nothing above it to burn.\n\nThe free spins count is built from the scatters themselves. Each FS symbol shows a value from 2 to 5, and the number of free spins you receive is the sum of those values. If an FS symbol is burnt, it can show a higher value of 3 to 6. Three or more FS symbols trigger one of two bonus games. Grug Find Food gives 6 to 18 free spins with a bigger chance of landing Burning Wild symbols. Grug Fight Dino gives 8 to 24 free spins with a progressive Wildfire Bar that reaches new levels as the round goes on. The official page does not describe a hidden third bonus or a bonus buy.\n\nHacksaw Gaming's game data lists volatility at 4/5, a 10,000x maximum win and RTP versions of 96.19%, 94.28%, 92.27% and 86.22%, matching the stored figures. It was released on 9 July 2026.\n\nIt suits players who like a simple-looking line game with one strong modifier and enjoy watching the free spin total add up from the scatters. It suits those who want a calm, low-variance session less, given the 4/5 rating.\n\n[Dragon's Domain](/slots/hacksaw-gaming/dragons-domain) is a fiery alternative with Charred Land multiplier wilds on a scatter-pays grid, listed at medium volatility. [Ghost Vision](/slots/hacksaw-gaming/ghost-vision) also turns paying symbols into wilds, but through respins rather than burning reels, with the same 10,000x ceiling.\n\nThe honest downside is position: a Burning Wild only affects symbols above it, so where it lands decides most of its value.",
   "pros": [
-    "High 10,000x win ceiling",
+    "Burning Wilds turn low symbols into Wilds and high symbols into multiplier wilds",
+    "Free spin count built from FS symbol values (2 to 5, or 3 to 6 when burnt)",
+    "Progressive Wildfire Bar in Grug Fight Dino",
+    "10,000x maximum win",
     "Full game playable in the official free demo"
   ],
   "cons": [
     "Casinos can run versions as low as 86.22% RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "Volatility rated 4/5 by the studio, so sessions can swing hard",
+    "A Burning Wild in the top row has nothing above it to burn",
+    "Only two bonus games, with no hidden third tier"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/2166/{version}/index.html?language=en&channel=desktop&gameid=2166&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/grug-make-fire.webp",
@@ -51,8 +55,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "rtpVariants": [
     94.28,

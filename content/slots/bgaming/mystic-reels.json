@@ -4,7 +4,7 @@
   "provider": "bgaming",
   "rtp": 96.0,
   "volatility": "medium",
-  "maxWin": 45587,
+  "maxWin": 4558.7,
   "releaseDate": "2026-08-04",
   "releaseDatePrecision": "day",
   "winType": "20 paylines",
@@ -36,15 +36,19 @@
       "description": "Leads to respins after features."
     }
   ],
-  "review": "A crystal stone-circle game on 20 lines, made with Bulletproof Games. It uses Cascade+, and wilds both complete lines and power up the bonus multipliers.\n\nFree spins bring big multipliers, and an Encore mode leads into respins. The weird part: it's rated medium volatility but lists a max of 45,587x – a huge ceiling for a steady game. 96% RTP, free spins about once every 139 spins. Interesting mix.",
+  "review": "Mystic Reels is a BGaming slot made with Bulletproof Games, set around an ancient stone circle and glowing crystals, and the free demo on this page runs the full game, so you can see how Cascade+ and the Encore stones work before you play for money.\n\nThe game pays on 20 lines, and its core is Cascade+: winning lines disappear and new symbols fall into place, and the cascades themselves can lead to respins and Free Spins. BGaming says the path to respins and Free Spins is shorter than in similar slots. Wilds substitute for all symbols in the main game and also feed the bonus multipliers.\n\nFree Spins are reached through Cascade+ with 7, 10, 12, 18 or 25 starting spins, and the round can be retriggered. Cascades continue inside the bonus. All Free Spins wins are multiplied by the active reel multipliers, and each wild that lands raises its reel's multiplier by +1, up to x5.\n\nEncore mode raises the total bet by 50%. In return it enables free respins and doubles the Free Spins potential in the base game through the stones below the grid: each time the Free Spins trail stops on an Encore stone, a respin is awarded, with a possible extra respin if another stone is activated. Buy Bonus costs 100x the bet where permitted and gives 10 Free Spins plus an extra spin that can raise the count through Cascade+.\n\nThe official page lists a 96.00% RTP, medium volatility and a maximum multiplier of 4,558.7x the bet, a figure its FAQ repeats.\n\nIt suits players who want a mid-risk line game with more going on than plain spins, and who like watching multipliers build on specific reels. It is a poor fit for anyone after a huge ceiling or a game that reads at a glance; the trail, the stones and Encore take some time to understand.\n\n[Crystal Clusters](/slots/bgaming/crystal-clusters) also uses cascades and crystals, but on a 7x7 cluster grid with very high volatility and a 5,000x ceiling. Mystic Reels keeps paylines and a gentler risk level.\n\nThe honest downside is the price of Encore: it adds half the stake again to every spin, so playing with it switched on changes your budget considerably even though it improves the route to respins and Free Spins.",
   "pros": [
-    "High 45,587x win ceiling",
-    "Bonus lands relatively often (about 1 in 139 spins on average)",
-    "Full game playable in the official free demo"
+    "Cascade+ can lead straight into respins and Free Spins",
+    "Wilds raise reel multipliers up to x5 in Free Spins",
+    "7 to 25 starting free spins, with retriggers",
+    "Medium volatility with a 96.00% RTP",
+    "Bonus buy at 100x the bet where permitted"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Encore mode adds 50% to every bet",
+    "Moderate 4,558.7x ceiling",
+    "Trail and stone system takes time to learn",
+    "Bonus buy isn't available in every market"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/MysticReels/FUN?server=demo",
   "image": "/thumbs/bgaming/mystic-reels.webp",
@@ -53,8 +57,8 @@
     "https://bgaming.com/games/mystic-reels"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

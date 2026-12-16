@@ -28,23 +28,26 @@
     },
     {
       "name": "Two bonus rounds",
-      "description": "Free Spins and Super Free Spins with progressive multipliers."
+      "description": "Free Spins, and Super Free Spins (3+ Golden Scatters) with a multiplier that doubles after every losing spin."
     },
     {
       "name": "Chance x2 and buys",
       "description": "Double the bonus odds or buy either round where permitted."
     }
   ],
-  "review": "A 10-line Egyptian book slot with two free spins rounds. The golden book is wild and scatter, as you'd expect.\n\nYou can hit regular Free Spins or the stronger Super Free Spins, both with multipliers that grow as the round goes on – a nice upgrade on the standard book formula. Chance x2 doubles your bonus odds for a slightly higher bet. High volatility, a 10,000x max and a 97% RTP. Free spins land about once every 197 spins.",
+  "review": "Book of Hidden Tombs is a BGaming slot that takes the familiar Book Of formula into an Egyptian tomb and adds a second, riskier free spins round, and the free demo on this page runs the full game, so you can try both bonuses before you play for money.\n\nThe layout follows the genre: 10 paylines, with the Book acting as both wild and scatter. It substitutes for any symbol, and three or more Books start Free Spins. Otherwise the base game is a straightforward line game.\n\nIn standard Free Spins, one random symbol other than the scatter is chosen as a Golden Expanding symbol before the round starts. When two or three of these golden symbols appear, they expand to cover their reels and pay on all 10 lines regardless of position. Three or more Books during the round retrigger it with 10 more spins.\n\nSuper Free Spins is triggered by three or more Golden Scatter symbols. It plays like the standard round but adds a progressive multiplier that starts at x1 and doubles after every spin without a win. When a win lands, the current multiplier is applied and then reset. The cap is x512, and BGaming says the 10,000x maximum is reached through this round.\n\nChance x2 raises the bet slightly to double the probability of triggering Free Spins, and it is switched off when Buy Bonus is active. Either round can be bought from the main screen where permitted, at prices shown in the game.\n\nThe official page lists a 97.00% RTP, high volatility and a 10,000x maximum win, matching our data.\n\nIt suits book-slot fans who want more upside than the standard expanding-symbol round. Anyone looking for steady returns should look elsewhere.\n\nAgainst [Book of Kemet](/slots/bgaming/book-of-kemet), which is very high volatility with a 7,500x ceiling and adds another expanding symbol on each retrigger, Hidden Tombs keeps its upside in the separate Super round and returns more in the long run. [Book Of Cats](/slots/bgaming/book-of-cats) is another sibling, with a preview of the expanding symbol in the base game and an optional card gamble.\n\nThe honest downside is that the progressive multiplier only grows on losing spins, so a Super Free Spins round full of small wins keeps resetting it and can end well short of its potential.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Strong 97.00% RTP",
+    "Super Free Spins with a doubling multiplier up to x512",
+    "Golden expanding symbol pays on all 10 lines",
+    "Three Books in the bonus retrigger 10 more spins",
+    "High 10,000x maximum win"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "High volatility makes results swing",
+    "The Super multiplier resets after every win",
+    "Base game is a plain 10-line game",
+    "Bonus buy isn't available in every market"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BookOfHiddenTombs/FUN?server=demo",
   "image": "/thumbs/bgaming/book-of-hidden-tombs.webp",
@@ -53,8 +56,8 @@
     "https://bgaming.com/games/book-of-hidden-tombs"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

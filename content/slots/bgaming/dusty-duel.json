@@ -36,14 +36,19 @@
       "description": "Scatters, Chance 300% or three buy options."
     }
   ],
-  "review": "A western pay-anywhere game with a sharpshooting heroine and a brilliant duel mechanic. VS symbols expand over a reel and fight it out: if Wild wins, the whole reel goes wild until the refill ends; if Dead wins, the reel empties and sits out the rest of the spin.\n\nCollect multiplier bullets from the reels to boost wins, and reach the bonus through scatters, a Chance 300% option or three buy choices. Every expansion is a little moment of tension. Medium-high volatility, 5,000x max, 97% RTP.",
+  "review": "Dusty Duel is a BGaming slot set in the Old West around a sharpshooting heroine, and the free demo on this page runs the whole game, so you can watch the Wild or Dead duels play out first.\n\nSymbols pay anywhere: eight or more of the same symbol on screen win. All combinations pay, the winning symbols disappear, the rest fall and new ones refill from above until no more wins form. VS symbols expand to cover a reel and play a duel animation. In a Wild or Dead duel, a Wild result fills every cell of that reel with wilds until the end of the refill, while a Dead result empties the reel, shows bullet marks and takes it out of play for the rest of the spin. A Multiplier Duel instead adds the winner's multiplier to the Multiplier reel.\n\nThat reel sits above the grid. It starts each spin at 1x, rises by +1 with every win, and its final value applies to the total win of the spin. Random multipliers of 2x to 170x can also land on the main reels and add to the Multiplier reel if a win occurs. In the main game it resets every spin; in free spins it keeps accumulating until the round ends.\n\nFour, five or six scatters, with at most one per reel, give 10, 12 or 14 free spins, and three or more during the round add five more. There are three buys: First Blood, a classic round; Dead or Alive, with at least one duel every spin; and No Mercy, which adds a 50x starting multiplier on top. Chance 300% slightly raises the bet to create more chances of free spins and is disabled while Buy Bonus is active.\n\nBGaming lists a 97.00% RTP, medium-high volatility and a 5,000x maximum multiplier, all matching our stored data.\n\nIt suits players who want a pays-anywhere game with something more interactive than plain tumbles. Players who dislike losing part of the grid mid-spin may find the Dead outcome frustrating.\n\n[Wild West Bonanza](/slots/bgaming/wild-west-bonanza) is the other western pays-anywhere game on the site, rated high with a 15,000x cap. [Train Heist Johnny Cash](/slots/bgaming/train-heist-johnny-cash) is the cluster-based alternative, rated very high with 10,000x.\n\nThe honest downside is the Dead outcome itself: a duel that goes the wrong way removes a whole reel from play for the rest of the spin.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
+    "97.00% RTP published by BGaming",
+    "Wild or Dead duels can fill a whole reel with wilds",
+    "Multiplier reel keeps accumulating through free spins",
+    "Three distinct buy rounds, up to a 50x starting multiplier in No Mercy",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "A Dead result removes a whole reel for the rest of the spin",
+    "Base-game Multiplier reel resets every spin",
+    "5,000x cap is below Wild West Bonanza and Train Heist Johnny Cash",
+    "Chance 300% can't be combined with a bonus buy"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/DustyDuel/FUN?server=demo",
   "image": "/thumbs/bgaming/dusty-duel.webp",
@@ -52,8 +57,8 @@
     "https://bgaming.com/games/dusty-duel"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -38,16 +38,19 @@
       "description": "Free Spins, Super Free Spins and the naturally-triggered Mega Free Spins."
     }
   ],
-  "review": "Johnny Cash robs a speeding train on a cluster grid. Winning clusters explode, the reels reflow, and wins turn into highlighted cells that feed a mini Coin Respin right in the base game.\n\nCoin multipliers can hit 500x, with TNT setting off Coin Boosters and Collect Coins. There are three free spins modes – Free Spins (8), Super Free Spins (12, with cells that stay active) and Mega Free Spins, which only trigger naturally. Very high volatility, 10,000x max, 97% RTP.",
+  "review": "Train Heist Johnny Cash is a BGaming slot that sends the studio's recurring outlaw after a moving train, and the free demo on this page runs the full game, so you can learn its busy rules before staking anything.\n\nWins come from clusters. When a cluster pays, its symbols explode and new ones fall into the gaps, and the cells that held the winning cluster stay highlighted for one spin. BGaming calls this the Coin Modifier: if a TNT symbol is on the reels, everything in the highlighted cells turns into Coin Multipliers, Coin Boosters or Collect Coin symbols. Bronze coins carry 0.2x to 4x, silver 5x to 20x and gold 25x to 500x. Dynamite boosters multiply adjacent coins by 2x to 10x, and money bags collect every coin on the reels and clear them so new symbols can drop in. This mini Coin Respin runs in the base game.\n\nThree scatters give 8 Free Spins, four give 12 Super Free Spins and five give 12 Mega Free Spins. In all three, scatters are replaced by highlighted cells. In Super Free Spins those cells stay active for the whole round, and Mega Free Spins add a TNT symbol on every spin and remove bronze coins. Four scatters during the feature award extra spins and upgrade ordinary Free Spins to Super. The buy menu offers only Free Spins and Super Free Spins, so Mega is reached through scatters alone. A Chance x5 option raises the chance of scatters, and Booster mode puts at least one TNT on every spin.\n\nBGaming lists a 97.00% RTP, very high volatility and a 10,000x maximum multiplier, all matching our stored data.\n\nIt suits players who enjoy cascading cluster games with a lot happening on the grid and who accept big swings. Anyone who prefers a simple payline game will find the layers of coins, boosters and modifiers hard to read at first.\n\nThe original [Johnny Cash](/slots/bgaming/johnny-cash) is a 20-payline game with sticky wilds, medium-high volatility and a 2,077x cap, so this sequel is a very different and far more volatile game. [Gold Rush – Johnny Cash](/slots/bgaming/gold-rush-johnny-cash) sits between them, with hold-and-win respins and a 5,624x ceiling.\n\nThe honest downside is that in the base game the highlighted cells only turn into coins when a TNT symbol is present, so many winning clusters never feed the coin feature at all.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "High 10,000x win ceiling",
+    "97.00% RTP published by BGaming",
+    "Coin feature with multipliers up to 500x runs in the base game, not only in the bonus",
+    "Three free spins tiers, with Mega Free Spins adding TNT on every spin",
+    "Chance x5 and Booster mode let you change how the game plays",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus is rare (about 1 in 300 spins on average)",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Very high volatility, so results swing hard",
+    "Mega Free Spins can't be bought – five scatters only",
+    "Base-game coin feature needs a TNT symbol in play",
+    "Coins, boosters, collectors and modifiers make the rules slow to learn"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/TrainHeistJohnnyCash/FUN?server=demo",
   "image": "/thumbs/bgaming/train-heist-johnny-cash.webp",
@@ -56,8 +59,8 @@
     "https://bgaming.com/games/train-heist-johnny-cash"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

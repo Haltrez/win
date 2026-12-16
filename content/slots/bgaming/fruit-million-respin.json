@@ -32,13 +32,19 @@
       "description": "Respins can add random multipliers."
     }
   ],
-  "review": "The same bright green look and 100 lines as Fruit Million, with one big change: when a wild lands on reel 2, 3 or 4, it expands over the reel, pays, and gives you a respin.\n\nThose respins can stack random multipliers across the reels, which gives this version more punch than the original. No complicated bonus – just fast classic play with expanding-wild respins. Medium volatility, 3,000x max and a 97% RTP. A good upgrade if Fruit Million felt a bit flat.",
+  "review": "Fruit Million Respin is a BGaming slot that reworks the Fruit Million formula with expanding wilds that pay and then spin again, and the free demo on this page runs the full game, so you can see how the respin multipliers add up before you play for money.\n\nIt keeps the 100 paylines and the bright green background of the original, and BGaming files it as a #Classic release. There are no free spins. Instead, every wild that lands on reels 2, 3 or 4 expands to cover the whole reel, and you win if the expanded wild completes a combination. Each dropped wild also triggers one respin, and landing more wilds during respins keeps the sequence going, up to three respins in a row.\n\nEvery expanding wild brings a random multiplier of x1, x2, x3 or x5. These multipliers are added together and applied to the win of the respin sequence, so several wilds on screen at once is where the bigger results come from.\n\nStacked symbols can cover part of a reel or all of it, with 2 to 8 stacked symbols per reel. There are two scatters: Scatter 1 can land on any reel, Scatter 2 only on reels 1, 3 and 5, and both pay in any position.\n\nThe official page lists a 97.00% RTP and medium volatility. Its specification panel shows a 3,000x maximum multiplier, but the FAQ on the same page mentions 5,000x; we use the 3,000x panel figure until BGaming clarifies.\n\nIt suits players who like quick fruit games with no bonus to wait for and a strong RTP. It is not for anyone who enjoys free spins rounds, bonus buys or long feature sequences, because everything happens in the base spins.\n\nThe original [Fruit Million](/slots/bgaming/fruit-million) has the same 100 lines and expanding wilds on reels 2 to 4, medium-high volatility and a 3,000x ceiling, with a card gamble in place of respins. [Forty Fruity Million](/slots/bgaming/forty-fruity-million) is the riskier sibling, with 40 lines, multiplier wilds, very high volatility and a 6,000x ceiling.\n\nThe honest downside is that without wilds on the middle reels the game is plain: 100 lines of fruit symbols and scatters, with nothing building up between spins.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "Full game playable in the official free demo"
+    "Strong 97.00% RTP",
+    "Expanding wilds on reels 2–4 pay and trigger respins",
+    "Wild multipliers of x1–x5 add together across a respin sequence",
+    "Two scatters that pay in any position",
+    "Simple, quick base-game play with nothing to wait for"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "No free spins or bonus round",
+    "No bonus buy",
+    "Official page lists 3,000x in the specs but 5,000x in its FAQ",
+    "Spins without middle-reel wilds are plain"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/FruitMillionRespin/FUN?server=demo",
   "image": "/thumbs/bgaming/fruit-million-respin.webp",
@@ -47,8 +53,8 @@
     "https://bgaming.com/games/fruit-million-respin"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

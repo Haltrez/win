@@ -37,15 +37,19 @@
       "description": "Five levels with multipliers from 2x to 10x."
     }
   ],
-  "review": "Part three ditches the Bonanza layout for cluster pays: five or more connected symbols win. Random spin modifiers can fire in the base game to shake things up.\n\nThe bonus, Cosmo Frenzy, has a progress bar with five levels – each one needs more points and comes with a bigger multiplier: 2x, 4x, 6x, 8x and finally 10x – and all five spin modifiers are assured at every level. Oddly for this series it's rated medium-high rather than very high, with a 10,000x cap and 97% RTP. Bonus roughly once every 196 spins. The smoothest of the three games.",
+  "review": "Alien Fruits 3 is a BGaming slot that sends the series' fruit invaders to a new planet, and the free demo on this page runs the complete game, so you can watch the progress bar and spin modifiers at work first.\n\nThis third game moves to cluster pays. Five or more matching symbols touching horizontally or vertically form a winning cluster, which pays and disappears; the gaps refill from above and the process repeats until no new clusters form. In the main game a coloured mark can appear behind a symbol, and if that symbol becomes part of a winning cluster it fires a spin modifier once all refills are done. Blue Atomic clears the field without paying, purple Wild Fruit turns every copy of a random symbol wild, yellow Cubes add 2x2 blocks of one symbol, orange Giant Symbol drops in a 3x3, 4x4 or 5x5 symbol, and green Fortune Wilds adds 5 to 15 wilds. Wilds appear only through those two wild modifiers.\n\nEvery symbol in a winning cluster adds to a progress bar, and filling it starts Cosmo Frenzy. The bar resets on every main-game spin and at each bonus level. The bonus has five levels, each needing its own number of points and carrying its own multiplier: 2x, 4x, 6x, 8x and 10x. BGaming says all five spin modifiers are assured at every level. A Chance x2 option slightly raises the bet and doubles the chance of Cosmo Frenzy, and a buy option triggers it on the next spin.\n\nBGaming lists a 97.00% RTP, medium-high volatility and a 10,000x maximum multiplier, all matching our stored data.\n\nIt suits players who like cluster games where something visible builds within a spin and who prefer a medium-high rating to a very high one. It is less suited to anyone who wants a classic free spins round with a spin count and retriggers, because Cosmo Frenzy works on levels instead.\n\n[Alien Fruits](/slots/bgaming/alien-fruits) is a pays-anywhere game rated high with a 15,000x ceiling, and [Alien Fruits 2](/slots/bgaming/alien-fruits-2) is also pays-anywhere but rated very high with a 5,000x cap. Part three is the only cluster game and the lowest-rated on paper.\n\nThe honest downside is the Atomic modifier: it clears the field without paying for what it removes, so one of the five modifiers you trigger in the base game adds nothing directly.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "High 10,000x win ceiling",
+    "97.00% RTP published by BGaming",
+    "Five distinct spin modifiers in the base game",
+    "Cosmo Frenzy multipliers climb from 2x to 10x across five levels",
+    "All five modifiers assured at every bonus level",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Atomic modifier clears symbols without paying",
+    "Progress bar resets every base-game spin, so nothing carries over",
+    "No classic free spins count or retrigger rules on the official page",
+    "Big departure from the pays-anywhere style of the first two games"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/AlienFruits3/FUN?server=demo",
   "image": "/thumbs/bgaming/alien-fruits-3.webp",
@@ -57,8 +61,8 @@
     "https://bgaming.com/games/alien-fruits-3"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -20,27 +20,31 @@
   ],
   "features": [
     {
-      "name": "Nitro Mode",
-      "description": "Adds nudges, special symbols and position multipliers."
+      "name": "Burnout Mode",
+      "description": "A landing Nitro symbol activates Burnout Mode, which awards Nudges, Wild symbols and Multipliers."
     },
     {
-      "name": "Nudge bar",
-      "description": "Holds up to ten nudges that move the grid down one row at a time."
+      "name": "Nitrous Bar",
+      "description": "Nudges continue until the Nitrous Bar outside the grid is empty; Nitro symbols landing during a Nudge add more."
     },
     {
       "name": "Position multipliers",
-      "description": "Fixed multipliers that add together inside a win."
+      "description": "Position Multipliers multiply every winning combination they are part of."
     }
   ],
-  "review": "Street racing on 5x4, with a Nitro Mode that can kick in on any spin. When it does, at least five nudges load into a bar, five special symbols drop onto the grid, and up to three position multipliers appear.\n\nOnce wins are paid, the nudges fire one at a time: every symbol drops a row and new ones fall in, while the multipliers stay put and fresh symbols slide over them. Multipliers in one win add together. A neat twist on cascades. Rated high, 15,000x max, top RTP 96.31%.",
+  "review": "Nitro Nights is a Hacksaw Gaming street-racing slot in which nudges, sticky wilds and position multipliers turn a single spin into a short chase, and the free demo on this page runs the complete game, so you can see how Burnout Mode plays before betting.\n\nThe game pays on paylines, on a 5x4 grid in the stored data. Everything revolves around the Nitro symbol. When one lands, Burnout Mode activates and awards Nudges, Wild symbols and Multipliers, and Hacksaw Gaming says each activation brings at least five Nudges along with Wild symbols. During the Nudges, Wilds and Position Multipliers stay sticky, while all other symbols move down one row and new symbols drop in to fill the gaps. Position Multipliers multiply every winning combination they are part of. Another Nitro symbol landing during a Nudge awards more Nudges, and the sequence continues until the Nitrous Bar outside the grid is empty.\n\nThree FS symbols start Seoul, eight free spins with a higher chance of Nitro symbols. Four start Tokyo, eight free spins with a progressive Global Multiplier and Epic Nitro symbols that raise that multiplier with each Nudge. Five unlock the hidden Fukushima bonus, which is a single Super Nitrous free spin: its bar can hold unlimited Nudges, and a Nitro symbol lands and awards at least 10 Nudges.\n\nHacksaw Gaming lists volatility at 4/5, a 15,000x maximum win and RTP versions of 96.31%, 94.34%, 92.22% and 86.26%, all matching the stored figures. The game was released on 23 June 2026.\n\nIt suits players who like a mechanic they can follow step by step, with sticky wilds staying put while the grid slides underneath them. It is less suited to anyone who prefers long free spin rounds, since two of the bonuses give eight spins and the top one gives a single spin.\n\n[Miami Mayhem](/slots/hacksaw-gaming/miami-mayhem) is another 5x4 crime-themed payline game from the studio with the same 15,000x ceiling, built on Crew Reels and mission respins instead of nudges. [Ghost Vision](/slots/hacksaw-gaming/ghost-vision) is a different take on respin-driven wilds, with a 10,000x top prize.\n\nThe honest downside is that the base game's value is tied to the Nitro symbol: without one, none of the nudges, sticky wilds or position multipliers come into play.",
   "pros": [
-    "Very high 15,000x win ceiling",
+    "Each Burnout Mode brings at least five Nudges plus Wild symbols",
+    "Wilds and Position Multipliers stay sticky while the grid nudges down",
+    "Tokyo bonus has a Global Multiplier that grows with each Nudge",
+    "15,000x maximum win",
     "Full game playable in the official free demo"
   ],
   "cons": [
     "Casinos can run versions as low as 86.26% RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "Volatility rated 4/5 by the studio, so sessions can swing hard",
+    "Short bonuses: eight spins, or a single spin in Fukushima",
+    "Base-game features depend on landing a Nitro symbol"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/2328/{version}/index.html?language=en&channel=desktop&gameid=2328&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/nitro-nights.webp",
@@ -50,8 +54,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "rtpVariants": [
     94.34,
