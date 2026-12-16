@@ -32,13 +32,19 @@
       "description": "Wilds in the same cluster merge and combine multipliers."
     }
   ],
-  "review": "A 7x7 cluster game with wilds that move and grow. Any win without a Fire Portal wild spawns one inside the winning area, starting at 1x.\n\nEvery time a portal wild is part of a win, its multiplier goes up by 1x and it jumps somewhere new – and if two land in the same cluster, they merge and combine. Watching them build up within a single spin is really satisfying. Up to 10,000x, 96.06% RTP.",
+  "review": "Fire Portals is a Pragmatic Play slot set among misty mountains, with potions, rings and an hourglass on a 7x7 grid, and the free demo on this page runs the complete game, so you can watch how its wandering wilds build up before you put any money on it.\n\nThere are no paylines. Pragmatic Play's page says five or more matching symbols connected horizontally or vertically form a win, and a tumble then removes them and drops new symbols from above until no further wins appear. The twist is the Fire Portal Wild, which substitutes for everything except the scatter. Any win that does not already include one spawns a wild at a random position inside the winning area. It starts at 1x, and each time it takes part in a win its multiplier rises by 1x and it moves to a new position. If two or more wilds sit in the same winning cluster, they merge and their multipliers combine.\n\nThree or more scatters on one spin start the free spins with at least 10 games. In the bonus the Fire Portal Wilds are persistent and stay on screen until the round ends, and any wilds on the spin that triggered the feature are carried in too. That persistence is the point of the game: wilds keep climbing and merging from spin to spin instead of disappearing.\n\nThe RTP is 96.06%, which the official page confirms. The high volatility rating comes from independent slot databases, not from the studio. The 10,000x maximum win is the stored figure from the in-game information; the official web page does not print a ceiling or mention a bonus buy.\n\nIt suits players who like cluster games with a multiplier system that grows through a round, and who are patient enough to wait for scatters. It is a weaker fit for anyone who wants line-based play or steady small wins.\n\n[Sugar Rush](/slots/pragmatic-play/sugar-rush) is the closest relative: also 7x7 with five-symbol clusters, but its multipliers live on marked grid spots that double up to 128x rather than on moving wilds, with a slightly higher RTP and a 5,000x ceiling. [Fruit Party](/slots/pragmatic-play/fruit-party) is the studio's earlier cluster take, again with a slightly higher RTP than this one.\n\nThe honest downside is the RTP: at 96.06% it returns a little less over the long run than most of Pragmatic Play's cluster games.",
   "pros": [
-    "High 10,000x win ceiling",
+    "Fire Portal Wilds gain +1x and move after every win they join",
+    "Wilds in the same cluster merge and combine their multipliers",
+    "Wilds stay on screen for the whole free spins round",
+    "10,000x listed ceiling, double Sugar Rush's 5,000x",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "96.06% RTP is below the 96.5% of the studio's other cluster games",
+    "Volatility rating is a third-party figure – Pragmatic Play doesn't publish one",
+    "Persistent wilds are reserved for the bonus round",
+    "No bonus buy mentioned on the official page"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20portals&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/fire-portals.webp",
@@ -48,8 +54,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

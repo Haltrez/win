@@ -32,13 +32,18 @@
       "description": "Activates all modifiers, with a 10x win multiplier at the final level."
     }
   ],
-  "review": "An 8x8 cluster game with a treasure map. Winning symbols leave coloured marks on the grid, forming a path that fills a feature meter – unlocking spin features like a Nuclear power that drops new symbols, and Lucky Wilds.\n\nReach Gold Fever and every modifier switches on at once, with a 10x multiplier at the final level. Progress comes from wins, not scatters, so long tumbles are rewarded. Up to 10,000x, 96.51% RTP.",
+  "review": "Gems Bonanza is a Pragmatic Play slot built around a treasure map on a large 8x8 grid, and the free demo on this page runs the complete game, so you can learn how the map and its modifiers fit together before you stake anything.\n\nWins come from clusters of matching gems rather than paylines, and winning symbols are cleared so that new ones cascade into the gaps. The twist is what those wins leave behind. Pragmatic Play's page explains that winning positions leave coloured markings, and the markings form a path across the grid. Following that path leads to a Spin Feature, which can bring either a Nuclear power that drops new symbols onto the screen or Lucky Wilds that land in random positions.\n\nThe top of the ladder is Gold Fever. Triggering it activates all of the spin modifiers at once, and reaching its last level adds a 10x win multiplier. Because the path is built by wins, long cascade sequences do more than pay on their own: they also move you toward the modifiers. The official page does not describe a scatter-triggered free spins round or a bonus buy, so check the in-game rules for those details.\n\nPragmatic Play lists the RTP at 96.51%, which matches the stored figure and sits above the usual 96% mark. The medium volatility rating comes from independent slot databases, not the studio. The stored maximum win is 10,000x; the official game page does not print a maximum win, so treat that figure with some caution.\n\nIt suits players who enjoy progression systems and a grid where something is always being built. It is less suited to anyone who wants a simple, readable bonus, because the map rules take a few sessions to understand.\n\nThe closest comparison on the site is [Sugar Rush](/slots/pragmatic-play/sugar-rush), another cluster game where winning positions are marked, but there the marks turn into multiplier spots that can double up to 128x, and the stored ceiling is 5,000x with a high volatility rating. Gems Bonanza spreads its value across modifiers instead of one multiplier ladder.\n\nThe honest downside is clarity: the official description of the map, the Spin Feature and Gold Fever is short, and until you have watched the demo it is hard to tell how close you are to the next modifier.",
   "pros": [
-    "Above-average 96.51% RTP",
-    "High 10,000x win ceiling",
+    "Above-average 96.51% RTP, confirmed on the official page",
+    "Wins mark a map path that unlocks Nuclear and Lucky Wilds modifiers",
+    "Gold Fever switches on every modifier and ends with a 10x win multiplier",
+    "Large 8x8 cluster grid with cascades",
     "Full game playable in the official free demo"
   ],
   "cons": [
+    "Medium volatility is a third-party rating, not a Pragmatic Play figure",
+    "The 10,000x max win is not stated on the official game page",
+    "Map progression is harder to follow than a standard free spins bonus",
     "Short-session results can differ widely from the RTP"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20goldfever&lang=en&cur=USD&jurisdiction=99",
@@ -49,8 +54,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

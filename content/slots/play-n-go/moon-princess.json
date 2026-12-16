@@ -5,7 +5,7 @@
   "rtp": 96.5,
   "volatility": "high",
   "maxWin": 5000,
-  "releaseDate": "2017-01-26",
+  "releaseDate": "2017-07-26",
   "reels": "5x5",
   "paylines": "Cluster/Grid",
   "mechanics": [
@@ -21,21 +21,35 @@
   "rating": 7.6,
   "features": [
     {
-      "name": "Princess powers",
-      "description": "Three princesses trigger random powers: diamond creation, symbol removal or grid transformation."
+      "name": "Cascades with rising multiplier",
+      "description": "Winning symbols disappear and new ones drop in; the win multiplier rises with every drop."
     },
     {
-      "name": "Trinity Reels",
-      "description": "Free spins with all three powers available."
+      "name": "Princess powers",
+      "description": "On a spin without a win, Love transforms symbols, Star adds wilds or Storm zaps symbols away."
+    },
+    {
+      "name": "Princess Trinity re-spin",
+      "description": "Wins charge a meter; when it is full, all three princesses use their powers on one re-spin."
+    },
+    {
+      "name": "Free spins",
+      "description": "Clearing all 25 symbols awards free spins with a rising multiplier; you choose the number of spins and a princess."
     }
   ],
-  "review": "An anime cascading grid with three princess powers that can trigger at random on any spin – each one changes the board in its own way, so you never quite know what's coming.\n\nThe free spins bring a multiplier that grows with every cascade. A dependable mid-2010s game whose presentation has aged pretty well. High volatility, 5,000x max and 96.5% RTP.",
+  "review": "Moon Princess is a Play'n GO slot built around three anime-style princesses and a 5x5 grid of falling symbols, and the free demo on this page runs the complete game, so you can watch the princesses at work before you play for money.\n\nThere are no paylines. Play'n GO's page says three or more matching symbols connected horizontally or vertically form a win. Winning symbols disappear, the symbols above drop into the gaps, and each new drop raises the multiplier applied to your prize, so long chains pay more. A Wild Moon can appear in place of the middle symbol of a winning combination and then substitutes for other symbols on the next drop.\n\nThe princesses give the game its character. When a spin brings no win, Love, Star or Storm can appear at random: Love transforms symbols, Star adds wilds and Storm zaps symbols away. Winning combinations also charge the Princess Trinity meter, and a full meter gives a special re-spin in which all three take turns using their powers.\n\nFree spins work differently from most grid slots. You earn them by clearing all 25 symbols from the grid, and you then choose the number of free spins along with the princess whose power helps on each one. The multiplier keeps rising, up to 20 times the ordinary prize, clearing the grid again during the feature pays 100 times your total bet, and the round can be retriggered for up to 20 free spins in a row.\n\nWe list a 96.5% RTP, high volatility and a 5,000x maximum win. Play'n GO's game page prints none of these figures, so check the info screen of the version you load.\n\nIt suits players who like busy grids where a random power can rescue a dead spin, and who enjoy picking their own bonus setup. It is a weaker fit for anyone who prefers a simple scatter count: clearing the whole grid is a demanding trigger.\n\nThe closest sibling on the site is [Rise of Olympus](/slots/play-n-go/rise-of-olympus), Play'n GO's later 5x5 grid with three gods in place of the princesses and the same listed 96.5% RTP and 5,000x ceiling. [Reactoonz](/slots/play-n-go/reactoonz) moves to a 7x7 cluster grid with no conventional free spins.\n\nThe honest downside is the clutter: princesses, meters and drops all compete for attention, and the route into free spins is harder to read than a scatter trigger.",
   "pros": [
-    "Varied random modifiers",
-    "Progressive multiplier in bonus"
+    "Multiplier rises with every drop, in the base game as well as the bonus",
+    "Love, Star and Storm can turn a losing spin into a win",
+    "You choose the number of free spins and the princess who helps",
+    "Clearing the grid during free spins pays 100x the total bet",
+    "Full game playable in the official free demo"
   ],
   "cons": [
-    "Busy presentation"
+    "Free spins need all 25 symbols cleared – a demanding trigger",
+    "RTP, volatility and max win are not printed on Play'n GO's game page",
+    "Busy presentation with several meters and characters at once",
+    "No bonus buy mentioned on the official page"
   ],
   "related": [
     "reactoonz",
@@ -44,11 +58,12 @@
   "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=moonprincess&lang=en_GB&practice=1&channel=desktop&demo=2",
   "image": "/thumbs/play-n-go/moon-princess.webp",
   "sources": [
-    "Provider game sheet / in-game info screen (verify before launch)"
+    "https://www.playngo.com/games/moon-princess"
   ],
   "verified": false,
-  "lastVerified": null,
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
-  "addedAt": "2026-11-09"
+  "addedAt": "2026-11-09",
+  "releaseDatePrecision": "day"
 }

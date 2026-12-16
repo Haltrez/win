@@ -34,15 +34,19 @@
       "description": "Start with a larger open area."
     }
   ],
-  "review": "A 7x7 mine where only the central 3x3 starts open. xBombs exploding next to a barrier push it back, gradually opening the grid and raising the multiplier.\n\nThree scatters or one or two super scatters trigger Misery FreeSpins, starting with a 3x3, 4x4 or 5x5 area, and xSize can enlarge symbols. A big, slow build. Extreme volatility, 70,000x max.",
+  "review": "Misery Mining is a Nolimit City slot in which an angry dwarf blasts his way through a 7x7 mine in search of the perfect beer, and the free demo on this page runs the complete game, which is the easiest way to understand how the board opens up.\n\nOnly the central 3x3 area is open when a spin starts; the rest of the 7x7 grid is blocked by barriers. Wins remove symbols and trigger collapses, and xBomb wilds substitute for everything except scatters and super scatters. An exploding xBomb clears neighbouring symbols, raises the win multiplier by one for the next collapse and, if it explodes next to a barrier, pushes that barrier back one step. If a spin has no wins or xBombs and fewer than three scatters, xBomb Mining turns the scatters on screen into non-wild xBombs that explode, shift barriers and add to the multiplier. xSize can enlarge symbols and features.\n\nThree scatters, or one or two super scatters, trigger Misery FreeSpins with a 3x3, 4x4 or 5x5 area open at the start. You choose between Mouse mode and Rat mode. In Rat mode the feature starts with three spins, and coin wagons or super scatters reset the count to three, while the top row reveals enhancers such as coin wagons, multipliers, bombs, bags, chests, the rat or the dwarf. The official page does not describe how Mouse mode differs. Bonus buys run from 66x to 1,000x the bet and may be removed in some regulated markets.\n\nThe RTP is 96.09%, Nolimit's volatility meter reads Extreme (very high in our data), and the max win is 70,000x. Nolimit lists free spins about once in 220 spins and a max-win chance of 1 in 60 million.\n\nIt suits patient players who like watching a board expand spin by spin. It does not suit anyone who wants a simple ruleset, because the barrier logic and two bonus modes take time to learn.\n\n[Fire in the Hole xBomb](/slots/nolimit-city/fire-in-the-hole-xbomb) is the closest relative: the same dwarf and xBomb idea, but rows open one at a time on a 6x6 board with a 60,000x cap. [Fire in the Hole 2](/slots/nolimit-city/fire-in-the-hole-2) swaps the mode choice for hold-and-win Lucky Wagon Spins.\n\nThe honest downside is that most spins happen on a small 3x3 window, so the base game can feel cramped until xBombs finally push the barriers out.",
   "pros": [
-    "Very high 70,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Barriers retreat as xBombs explode, so the 7x7 board grows during a spin",
+    "xBomb Mining turns non-winning scatters into extra explosions",
+    "Choice of Mouse or Rat mode in the bonus",
+    "Studio publishes a 28.57% hit frequency and 1-in-220 bonus frequency",
+    "70,000x max win with 96.09% RTP"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Extreme volatility on Nolimit's own meter",
+    "Base game starts on a cramped 3x3 window",
+    "Official page doesn't explain how Mouse mode differs from Rat mode",
+    "Bonus buys up to 1,000x the bet may be removed in some markets"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=MiseryMining&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/misery-mining.webp",
@@ -51,8 +55,8 @@
     "https://nolimitcity.com/games/misery-mining"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

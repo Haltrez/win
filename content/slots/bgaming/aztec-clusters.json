@@ -35,19 +35,22 @@
     },
     {
       "name": "Spin modes",
-      "description": "Regular spins, Wild Spins or a bonus buy with sticky wilds up to 100x."
+      "description": "Regular spins, Wild Spins, or a bonus buy at 100x, 200x, 400x or 800x the bet that starts free spins with 0, 1, 2 or 3 sticky wilds already placed."
     }
   ],
-  "review": "BGaming built this one with Casinolytics, using data from thousands of hours of casino streams to tune how often things happen – and you can feel it. It's a 6x8 cluster grid: five or more connected symbols win, and every win switches on cell multipliers up to 10x.\n\nAfter a win, Dig-up can throw in sticky wilds, a Booster, a Destroyer or a scatter, so the board changes mid-spin. Very high volatility, 10,000x max and a 97% RTP – one of the best we list. Free spins about once every 321 spins, so it can take a while.",
+  "review": "Aztec Clusters is a BGaming slot made with the analytics firm Casinolytics, and the free demo on this page runs the complete game, which is the easiest way to follow how its layered features interact before you play for money.\n\nBGaming says the design drew on more than 10,000 hours of casino streams. Wins come from clusters: five or more matching symbols touching vertically or horizontally pay and disappear, and new symbols fill the gaps until no more wins form. Each winning cluster marks its cells with a multiplier that starts at 2x and rises by 2x with every further win on the same cell, up to 10x, and these values combine on any win that covers them. In the base game they clear on the next spin.\n\nAfter a winning cluster disappears, the Dig-up feature can drop one of four bonus symbols into the empty cells. A scatter counts towards the bonus, a Destroyer removes every low-paying symbol without paying for it, a Booster adds 2 to activated multiplier cells and 10 to any wild, and a sticky wild substitutes for regular symbols. A wild on a marked cell gains an extra 10x, and its multiplier grows by 10x for each win it joins, up to 100x.\n\nThree, four, five or six scatters award 10, 12, 15 or 20 free spins, each reel can hold only one scatter, and the scatters turn into sticky wilds or 10x cell multipliers for the round. During free spins the wilds and marked cells stay until the end, and three more scatters retrigger. Wild Spin costs 20x the bet and starts the spin with at least one dug-up wild, and the bonus buy costs 100x, 200x, 400x or 800x for zero to three sticky wilds at the start.\n\nBGaming lists a 97% RTP, very high volatility and a 10,000x maximum, which match our data, plus a €250,000 cash cap. Its FAQ says the top win can come in the base game, Wild Spins or any buy level.\n\nIt suits patient players who enjoy layered multiplier systems. It does not suit small bankrolls or anyone who wants steady returns.\n\n[Frenzy Clusters](/slots/bgaming/frenzy-clusters) shares the 10,000x ceiling at high rather than very high volatility, while [Fiesta Clusters](/slots/bgaming/fiesta-clusters) runs a 7x7 grid with a 5,000x ceiling.\n\nThe honest downside is the swing: at very high volatility, long spells without a meaningful win are part of the design.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "High 10,000x win ceiling",
+    "97% RTP and 10,000x maximum confirmed on BGaming's page",
+    "Cell multipliers rise to 10x and stay for the whole free spins round",
+    "Sticky wilds can grow to 100x",
+    "Dig-up adds scatters, wilds, Boosters or Destroyers after wins",
     "Full game playable in the official free demo"
   ],
   "cons": [
     "Very high volatility – long dry spells are normal",
-    "Bonus is rare (about 1 in 321 spins on average)",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Bonus buy tiers cost 100x to 800x the bet and aren't available in every market",
+    "Layered systems take time to understand",
+    "Base-game multipliers vanish on the next spin"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/AztecClusters/FUN?server=demo",
   "image": "/thumbs/bgaming/aztec-clusters.webp",
@@ -56,8 +59,8 @@
     "https://bgaming.com/games/aztec-clusters"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

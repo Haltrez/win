@@ -34,15 +34,19 @@
       "description": "Gamble a win for a shot at the free spins."
     }
   ],
-  "review": "Nolimit's take on the book slot, with a twist: Shadow Rows let you pay extra to add rows and lines, so wins come more often and pay more, at a higher cost per spin.\n\nThree or more scatters (which are also wilds) give ten free spins with a golden expanding symbol – and you can redraw it if you don't like the first pick. There's a 50/50 gamble and a gamble-to-bonus option. High volatility with a 30,338x max, way above a normal book slot.",
+  "review": "Book of Shadows is a Nolimit City slot that takes the familiar book format into a dark, occult forest, and the free demo on this page runs the complete game, so you can try different Shadow Row settings and see what they do to the stake before you play for real.\n\nAt its core this is a 5x3 line game where wins pay from the left, and the book symbol acts as both wild and scatter. The twist is Shadow Rows: for an additional cost you can add rows and win lines, which Nolimit says gives more frequent wins and bigger payouts. The grid can grow beyond the standard three rows, so the same game can be played at quite different costs per spin.\n\nThree or more scatters award ten free spins with a special golden expanding symbol. If you do not like the first symbol drawn, you can redraw it once. The golden symbol expands to cover its whole reel whenever that creates extra wins. You can choose to play the free spins with more or fewer Shadow Rows, which changes the number of spins. After a base-game win there is a 50/50 double-or-nothing gamble and a gamble-to-bonus option that risks the win for a shot at the free spins. Nolimit notes that both the feature buy and the gamble to bonus may be removed in some regulated markets.\n\nThe RTP is 96.01%, Nolimit's volatility meter reads High, and the max win is 30,338x. The page lists free spins about once in 154 spins on average, with no max-win probability published.\n\nIt suits players who like book slots but want more control over the shape of each spin. It is less suited to anyone who prefers to set a stake and forget it, because the Shadow Rows and gamble options keep asking for decisions.\n\nThe comparison everyone will make is with [Book of Dead](/slots/play-n-go/book-of-dead) from Play'n GO: the same wild-scatter book and expanding symbol and a 5,000x cap, but no extra rows or redraw. [Punk Rocker](/slots/nolimit-city/punk-rocker), from the same year, shows how differently Nolimit built its ways games.\n\nThe honest downside is that Shadow Rows raise the cost of every spin, so it is easy to drift into a much higher stake than you intended.",
   "pros": [
-    "Very high 30,338x win ceiling",
-    "Full game playable in the official free demo"
+    "Shadow Rows let you add rows and lines for more frequent wins",
+    "One redraw of the golden expanding symbol before free spins",
+    "Gamble-to-bonus option can turn a base win into free spins",
+    "30,338x max win, far above a typical book slot",
+    "Studio publishes a 33.33% hit frequency and 1-in-154 bonus frequency"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Shadow Rows increase the cost of every spin",
+    "Gamble features add more risk on top of high volatility",
+    "Gamble to bonus and feature buy may be removed in some markets",
+    "Constant decisions make it a poor set-and-forget game"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=BookOfShadows&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/book-of-shadows.webp",
@@ -51,8 +55,8 @@
     "https://nolimitcity.com/games/book-of-shadows"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

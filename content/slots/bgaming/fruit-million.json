@@ -32,12 +32,18 @@
       "description": "Optional double-or-nothing on base-game wins."
     }
   ],
-  "review": "A proper classic: 100 lines of fruits, diamonds, bells and four-leaf clovers. The wild only lands on reels 2, 3 and 4, and when it does it fills the whole reel, hitting lots of lines at once.\n\nBells and diamonds are scatters, and there's a card gamble after wins if you fancy it. Medium-high volatility and a 3,000x max. The headline is the 97.34% RTP – one of the best we list. BGaming makes seasonal versions too, but this original is the one to try.",
+  "review": "Fruit Million is a BGaming slot that takes a classic fruit layout and spreads it across one hundred paylines, and the free demo on this page runs the complete game, so you can see how often the expanding wild connects before you play for money.\n\nThe structure is traditional. Wins come from matching symbols along the lines, and BGaming's page lists three features. The wild substitutes for every symbol except the scatters, which are the Bell and the Diamond, and it only appears on reels 2, 3 and 4. When it lands it expands to cover the whole reel, filling the cells above and below, and with a hundred lines running across the screen one expanded wild can complete several wins at once. After any win in the main game you can open the gamble round, where you guess the colour or the suit of a face-down card; BGaming's page says a correct guess doubles the win. The official page lists no free spins round and no bonus buy.\n\nThe numbers are the headline. BGaming lists the RTP at 97.34% and the volatility as medium-high, and it gives a maximum multiplier of 3,000x with a cash cap of €240,000. All of these match the figures we store.\n\nIt suits players who like old-school line slots and want one of the highest published RTPs on the site, with no bonus round to wait for. It is a weaker fit for anyone who wants free spins or big multipliers, because the game's ceiling depends on wilds and lines alone.\n\n[Fruit Million Respin](/slots/bgaming/fruit-million-respin) keeps the same hundred-line layout and 3,000x ceiling but has the expanding wilds trigger respins that can add random multipliers, at a listed 97% RTP and medium volatility. [Hot Chilli Bells 100](/slots/bgaming/hot-chilli-bells-100) keeps the hundred lines and expanding wilds but adds a Hold and Win round, with a listed 97% RTP and a 5,000x ceiling.\n\nThe honest downside is the lack of a feature. Everything rides on expanding wilds lining up with good symbols, and a high RTP does not stop short sessions from swinging well away from that average. The gamble round can double a win, but it can also lose it.",
   "pros": [
-    "Excellent 97.34% RTP – among the highest published",
+    "97.34% RTP confirmed on BGaming's page – among the highest on the site",
+    "Wilds on reels 2–4 expand to cover the whole reel",
+    "Hundred paylines let one expanded wild complete several wins",
+    "Optional card gamble after any base-game win",
     "Full game playable in the official free demo"
   ],
   "cons": [
+    "No free spins or bonus round on the official page",
+    "Ceiling of 3,000x depends on wilds and lines alone",
+    "Gamble round can lose a win as easily as double it",
     "Short-session results can differ widely from the RTP"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/FruitMillion/FUN?server=demo",
@@ -47,8 +53,8 @@
     "https://bgaming.com/games/fruit-million"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

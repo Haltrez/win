@@ -5,7 +5,7 @@
   "rtp": 96.15,
   "volatility": "medium",
   "maxWin": 800,
-  "releaseDate": "2016-05-26",
+  "releaseDate": "2016-06-13",
   "reels": "3x3",
   "paylines": "5",
   "mechanics": [
@@ -28,13 +28,19 @@
       "description": "A full screen of one symbol triggers a multiplier wheel up to 10x."
     }
   ],
-  "review": "A compact 3x3 classic with five lines and two simple features. Not trying to compete with modern swingy games – it's a quick, low-fuss fruit slot that's great on mobile.\n\nThe Respin of Fire kicks in when two reels stack the same symbol without a win, giving you a second shot at the last reel. Fill the grid with one symbol and the Wheel of Multipliers spins for 2x to 10x. Medium volatility, a low 800x cap. Perfect for learning the basics.",
+  "review": "Fire Joker is a Play'n GO slot in the classic fruit-machine style, and the free demo on this page runs the complete game, so you can see how the Respin of Fire behaves on a tiny 3x3 grid before you play for money.\n\nPlay'n GO calls it the third game in its Joker series. The layout is three reels and three rows with five paylines in our listing, and a win needs three matching symbols along a payline. The Fire Joker himself is the wild: he can appear in any position on all three reels and substitutes for any symbol. There are no free spins and no bonus buy on the official page.\n\nTwo features carry the game. The Respin of Fire triggers when stacked symbols show on any two reels but no payline wins. The stacked reels stay in place and the third reel gets one free re-spin, so a near miss gets a second chance. The Wheel of Multipliers starts when every position on the grid is filled with the same symbol, and Play'n GO says it can multiply your total win up to 10x.\n\nWe list a 96.15% RTP, medium volatility and an 800x maximum win. Play'n GO's game page prints none of these, so check the info screen of the version you load.\n\nIt suits players who want something quick and readable, with results that are clear the moment the reels stop, and newcomers who want to learn how paylines work. It is a poor fit for anyone after long bonus rounds, large multipliers or the swings of a modern high-volatility game, because the 800x ceiling caps what a single spin can do.\n\nFor comparison, [Starburst](/slots/netent/starburst) from NetEnt is another compact classic: a 5x3 game with ten lines that pay both ways and expanding wilds that trigger respins, listed at low volatility with a 500x ceiling. [Aztec Gems](/slots/pragmatic-play/aztec-gems) from Pragmatic Play also uses a 3x3 reel set but adds a fourth reel of multipliers that applies to every win.\n\nThe honest downside is that the big result depends on a full screen of one symbol. Until that happens the game pays small line wins and the occasional respin, so it can feel flat over a long session.",
   "pros": [
-    "Very simple",
-    "Medium volatility"
+    "Simple 3x3 layout that is easy to read",
+    "Respin of Fire gives a second chance when two reels stack without a win",
+    "Wheel of Multipliers can multiply the total win up to 10x",
+    "Wild can land anywhere on all three reels",
+    "Full game playable in the official free demo"
   ],
   "cons": [
-    "Low 800x max win"
+    "Low 800x maximum win in our listing",
+    "No free spins round",
+    "Biggest results need a full screen of one symbol",
+    "RTP, volatility and max win are not printed on Play'n GO's game page"
   ],
   "related": [
     "starburst",
@@ -43,11 +49,12 @@
   "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=firejoker&lang=en_GB&practice=1&channel=desktop&demo=2",
   "image": "/thumbs/play-n-go/fire-joker.webp",
   "sources": [
-    "Provider game sheet / in-game info screen (verify before launch)"
+    "https://www.playngo.com/games/fire-joker"
   ],
   "verified": false,
-  "lastVerified": null,
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
-  "addedAt": "2026-11-09"
+  "addedAt": "2026-11-09",
+  "releaseDatePrecision": "day"
 }

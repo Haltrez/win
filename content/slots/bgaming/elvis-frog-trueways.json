@@ -38,16 +38,19 @@
       "description": "A coin respin round with three jackpot levels; Chance x2 and bonus buy available."
     }
   ],
-  "review": "The singing frog is back on BGaming's Trueways engine – no paylines, up to 262,144 ways. A new Lightning symbol splits reel blocks in two, adding even more ways mid-spin.\n\nPretty much every BGaming feature is in here: free spins, multiplier wilds and a Coin Respin with three jackpots. Chance x2 makes the features more likely. It's far swingier than the original Elvis Frog – very high volatility with a 5,000x max – and the RTP is a strong 96.7%. Free spins about once every 229 spins.",
+  "review": "Elvis Frog Trueways is a BGaming slot that moves the studio's best-known mascot onto its Trueways engine, and the free demo on this page runs the complete game, so you can see how the free spins and the Coin Respin play out before you spend anything.\n\nInstead of fixed paylines, the reels are split into units of different sizes and the number of ways changes from spin to spin; our data lists up to 262,144 ways. The wild appears on reels 2 to 5 and substitutes for everything except bonus symbols.\n\nFour, five or six bonus symbols on any reel award 12, 15 or 20 free spins, and three or more during the round add five more. In free spins every wild carries a 2x, 3x or 5x multiplier; the multipliers on a spin are added together and the total applies to all wins on that spin.\n\nSix or more coins start the Coin Respin, where only coins worth 1x to 20x the bet can land. The triggering coins stay put, the round starts with three respins, and each new coin or Lightning symbol adds three more. The Lightning symbol splits the unit it lands in into two smaller empty ones, giving more space for coins; in the smallest unit it instead splits a filled larger unit and keeps the win on both halves. Mini and Major jackpots come from their own coins, and the Mega needs all 48 positions filled. Chance x2 and Buy Bonus are both available, though not together.\n\nThe official page lists a 96.7% RTP, very high volatility and a 5,000x maximum win, matching our data.\n\nIt suits players who want a lot of features in one game and can handle large swings. It is a poor fit for anyone who wants a relaxed session like the original 25-line game.\n\n[Elvis Frog in Vegas](/slots/bgaming/elvis-frog-in-vegas) is the calmer original, rated medium-high with a lower RTP and a 2,500x ceiling. [Wild West Trueways](/slots/bgaming/wild-west-trueways) uses the same engine with the same 96.7% RTP and 5,000x ceiling in a western setting.\n\nThe honest downside is complexity: shifting ways, splitting units and three jackpot routes make it hard to tell at a glance what a spin is worth, and the 5,000x ceiling is modest for such a volatile game.",
   "pros": [
     "Above-average 96.70% RTP",
-    "Second route to big wins via respins or jackpots",
+    "Summed 2x, 3x and 5x wild multipliers in free spins",
+    "Coin Respin with Lightning splits and three jackpots",
+    "Retriggers add five free spins at a time",
     "Full game playable in the official free demo"
   ],
   "cons": [
     "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Needs four bonus symbols to start free spins",
+    "Busy rules that take time to learn",
+    "5,000x ceiling is modest for the volatility"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/ElvisFrogTrueways/FUN?server=demo",
   "image": "/thumbs/bgaming/elvis-frog-trueways.webp",
@@ -56,8 +59,8 @@
     "https://bgaming.com/games/elvis-frog-trueways"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

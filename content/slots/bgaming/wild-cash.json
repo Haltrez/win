@@ -32,14 +32,19 @@
       "description": "Can be bought for 80x the bet where permitted."
     }
   ],
-  "review": "A shiny 3x3 with five lines and a big-money theme. It looks classic, but it's rated very high volatility.\n\nThree bonus symbols trigger a bonus game that pays between 1x and 999x your bet. You can buy it for 80x – but with that price, bought bonuses often return less than they cost. 1,059x max and 96.23% RTP. Fast and simple, with bigger swings than it looks.",
+  "review": "Wild Cash is a BGaming slot that dresses a classic 3x3 machine in gold and banknotes, and the free demo on this page runs the complete game, so you can see how the bonus multiplier is drawn before you consider the 80x bonus buy.\n\nBGaming describes it as a shiny classic 3x3 slot with just five paylines, and the base game really is that simple: three reels, three rows and a handful of lines. There are no free spins, cascades or collecting mechanics. The interest lies in one bonus game that can turn a small stake into a much larger one.\n\nThree bonus symbols, one each on reels 1, 2 and 3, trigger it. The bonus game is a separate three-reel machine that shows a random multiplier between 1x and 999x, and that multiplier is applied to your bet. Because the bonus symbols must cover all three reels at once, the round is a long-term target rather than something to expect in a short session. Buy Bonus starts the same round for 80x the bet, with BGaming stating that the result ranges from 1x to 999x the total bet.\n\nThe official page lists a 96.23% RTP, very high volatility and a 1,059x maximum win, all matching our data.\n\nIt suits players who like fast, old-school games with few rules and are comfortable with a bonus that is essentially a single draw. It is a bad match for anyone who wants long features, and the 1,059x ceiling is small for a very high volatility rating.\n\nThe series has grown since. [Wild Cash x9990](/slots/bgaming/wild-cash-x9990) moves to 10 paylines, adds 3x and 10x boosts for four and five bonus symbols, and lists a 10,490x ceiling. [Wild Cash Gold](/slots/bgaming/wild-cash-gold) adds a three-stage bonus and reaches 25,000x with a higher RTP.\n\nThe honest downside is the bonus buy: it costs 80x the bet, yet the bonus can pay as little as 1x, so a single purchase can return only a small part of what it cost.",
   "pros": [
+    "Very simple 3x3 layout with five paylines",
+    "Bonus multiplier between 1x and 999x the bet",
+    "Bonus buy price is clearly stated at 80x",
+    "96.23% RTP",
     "Full game playable in the official free demo"
   ],
   "cons": [
     "Very high volatility – long dry spells are normal",
     "Modest 1,059x max win",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "No free spins or other features beyond the single bonus",
+    "Bought bonus can pay as little as 1x against an 80x price"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/WildCash/FUN?server=demo",
   "image": "/thumbs/bgaming/wild-cash.webp",
@@ -48,8 +53,8 @@
     "https://bgaming.com/games/wild-cash"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

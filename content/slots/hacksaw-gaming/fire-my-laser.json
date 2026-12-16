@@ -30,12 +30,18 @@
       "description": "Collects the spin's winnings and pays at the end."
     }
   ],
-  "review": "No normal wins at all. Bombs and lasers blow up symbols, and every paying symbol destroyed pays from the paytable – blanks pay nothing. Destroyed symbols cause cascades, and new bombs and lasers can be set off by other explosions.\n\nEverything goes into a Total Win Bar, paid at the end of the spin, with bombs and lasers firing in a set order. A sci-fi demolition game and one of the strangest designs in the catalogue. 15,000x max.",
+  "review": "Fire my Laser is a Hacksaw Gaming slot set in a sci-fi battle against shielded aliens, and the free demo on this page runs the complete game, which you'll want, because the way it pays is unlike almost anything else on the site.\n\nThere are no line, ways or cluster wins. Our data lists a 7x6 grid. Bombs and lasers are the only way to win: when they go off they remove symbols, and every paying symbol removed pays its paytable value into a Total Win Bar that is paid at the end of the spin. Dead symbols pay nothing. Each removal causes a cascade, and landed bombs and lasers fire one at a time, bottom to top and right to left, with the grid settling between blasts. A blast that hits another bomb or laser sets it off too.\n\nSmall Bombs clear a 3x3 area and Big Bombs a 5x5 area. X-Lasers fire single-width diagonals to the edges in all four directions, and Super Lasers fire three-wide diagonals and break every Shield they hit. Once the grid settles, an Orbital Bombardment can strike 3 to 7 spots in 2x2 areas.\n\nShields protect multipliers and FS symbols. Two-hit multipliers range from 2x to 10x and three-hit ones from 15x to 500x, and every multiplier broken during a spin is added up and applied to the Total Win Bar. Breaking the Shield on an Alien Mind FS symbol starts Alien Attack with 8 free spins and a progressive multiplier applied on spins where a new multiplier is added. A Power Core FS symbol starts Extermination with 12 spins and a global multiplier that applies on every spin. Each further FS symbol broken in a bonus adds 2 spins.\n\nThe maximum win is 15,000x. Hacksaw's page prints no RTP or volatility rating, and we don't list either.\n\nIt suits players who enjoy puzzle-like chain reactions. It doesn't suit anyone who wants to read a spin at a glance.\n\n[Bouncy Bombs](/slots/hacksaw-gaming/bouncy-bombs) also collects into a Total Win Bar with bomb multipliers that add together, on a simpler 6x5 fruit grid with a 10,000x cap. [Pray for Six](/slots/hacksaw-gaming/pray-for-six) holds wins until its cascades end and then spins wheels, toward a 20,000x ceiling.\n\nThe honest downside: multipliers and bonus triggers both sit behind shields that need several hits, so a lot depends on chain reactions reaching the right spots.",
   "pros": [
-    "Very high 15,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Completely different win system: destroyed symbols pay",
+    "Chain reactions between bombs, lasers and orbital strikes",
+    "Shielded multipliers up to 500x, added together each spin",
+    "Two bonuses with progressive or always-on global multipliers",
+    "15,000x maximum win"
   ],
   "cons": [
+    "Hacksaw's page prints no RTP or volatility",
+    "Rules take time to learn",
+    "Multipliers and bonus triggers need several hits to unlock",
     "Short-session results can differ widely from the long-term average"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1640/{version}/index.html?language=en&channel=desktop&gameid=1640&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
@@ -46,8 +52,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

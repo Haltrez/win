@@ -33,15 +33,19 @@
       "description": "Roll a dice to pick one of six multipliers between 5x and 999x."
     }
   ],
-  "review": "A 19th-century London gentlemen's club with card-game reels and a dice-roll bonus. Three Big Ben cards trigger it.\n\nSix multiplier cards worth 5x to 999x are shown, flipped face down, and you roll a dice to pick one – that's your multiplier. It's wildly variable: a 5x and a 999x are very different nights. Very high volatility, a 10,490x max and 96.1% RTP. Love it or hate it, it's tense.",
+  "review": "Gold Magnate is a BGaming slot set in a 19th-century London gentlemen's club, where card-game reels lead to a dice-roll bonus, and the free demo on this page runs the complete game, so you can watch how wide the bonus multipliers swing before you play for real.\n\nThe base game runs on 5x3 reels with 10 paylines, and BGaming describes it as spinning to reveal winning card combinations. There are no free spins at all. Everything beyond line wins depends on the Big Ben bonus symbols, which can land on any reel.\n\nThree or more of them start the multiplier round. Six random multiplier cards worth between 5x and 999x are shown, turned face down, and then you roll a dice to decide which one applies to your bet before the cards are revealed again. Four bonus symbols add an extra 3x multiplier to the bonus win and five add 10x. A history panel on the right of the screen keeps the multiplier cards you have won during the main game. Buy Bonus starts the multiplier round at the price on the button, and the price adjusts when you change the bet.\n\nThe official spec panel lists a 96.1% RTP, very high volatility and a 10,490x maximum multiplier, which match our data. The FAQ further down the same page quotes 9,990x instead, so the studio's own figures are not fully consistent.\n\nIt suits players who like short, simple games where one roll decides the outcome. It will frustrate anyone who prefers building wins over a run of free spins, because the bonus is a single draw that can land on 5x as easily as on 999x.\n\nThe rules closely mirror [Wild Cash x9990](/slots/bgaming/wild-cash-x9990), which also lists a 96.1% RTP, a 10,490x ceiling and the same 3x and 10x boosts for four and five bonus symbols, only with a brighter look. The original [Wild Cash](/slots/bgaming/wild-cash) is the smaller 3x3 version with a 1,059x ceiling.\n\nThe honest downside is how lopsided the bonus is: with six cards spread from 5x to 999x, a single triggered round can be either a huge or a disappointing result, and there is nothing to influence it.",
   "pros": [
-    "High 10,490x win ceiling",
+    "Large 10,490x maximum multiplier",
+    "Bonus cards range from 5x to 999x the bet",
+    "Four and five bonus symbols add 3x and 10x boosts",
+    "Simple 10-line base game with an unusual card-club theme",
     "Full game playable in the official free demo"
   ],
   "cons": [
     "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "No free spins; everything rides on one dice roll",
+    "Official page quotes two different max wins (10,490x and 9,990x)",
+    "Bonus buy raises the stake per attempt"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/GoldMagnate/FUN?server=demo",
   "image": "/thumbs/bgaming/gold-magnate.webp",
@@ -50,8 +54,8 @@
     "https://bgaming.com/games/goldmagnate"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

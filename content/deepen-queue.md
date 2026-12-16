@@ -8,6 +8,54 @@ classics.
 ## Next
 (then the most-visited slot pages not done yet)
 
+## Done – 2026-12-17
+pragmatic-play/gems-bonanza
+pragmatic-play/wild-west-gold-megaways
+pragmatic-play/power-of-thor-megaways
+pragmatic-play/the-dog-house-multihold
+pragmatic-play/buffalo-king-untamed-megaways
+pragmatic-play/big-bass-amazon-xtreme
+pragmatic-play/rise-of-giza-powernudge
+pragmatic-play/wisdom-of-athena
+pragmatic-play/fire-portals
+pragmatic-play/mustang-gold-megaways
+pragmatic-play/the-great-chicken-escape
+pragmatic-play/john-hunter-and-the-book-of-tut
+pragmatic-play/wild-booster
+pragmatic-play/chilli-heat-megaways
+pragmatic-play/sugar-rush-xmas
+pragmatic-play/cash-patrol
+nolimit-city/fire-in-the-hole-2
+nolimit-city/punk-rocker
+nolimit-city/misery-mining
+nolimit-city/folsom-prison
+nolimit-city/book-of-shadows
+nolimit-city/blood-and-shadow
+nolimit-city/serial
+nolimit-city/dead-dead-or-deader
+hacksaw-gaming/duel-at-dawn
+hacksaw-gaming/frkn-bananas
+hacksaw-gaming/beam-boys
+hacksaw-gaming/fire-my-laser
+hacksaw-gaming/sixsixsix
+thunderkick/esqueleto-explosivo
+thunderkick/pink-elephants
+thunderkick/the-rift
+bgaming/bonanza-billion
+bgaming/aloha-king-elvis
+bgaming/book-of-cats
+bgaming/gold-magnate
+bgaming/dig-dig-digger
+bgaming/elvis-frog-trueways
+bgaming/wild-cash
+bgaming/johnny-cash
+play-n-go/moon-princess
+play-n-go/reactoonz
+play-n-go/fire-joker
+bgaming/fruit-million
+bgaming/aztec-clusters
+bgaming/west-town
+
 ## Done – 2026-12-16
 pragmatic-play/bigger-bass-bonanza
 pragmatic-play/sweet-bonanza-xmas

@@ -35,14 +35,19 @@
       "description": "2x–100x multipliers in the bonus are added together for each refill sequence."
     }
   ],
-  "review": "Where BGaming's Bonanza series started: a fruity pay-anywhere game where it's the number of matching symbols on screen that pays. Winners clear, the reels refill, and wins can chain.\n\nFour, five or six scatters give 10, 20 or 30 free spins, with five more for three scatters in the round. Multipliers from 2x to 100x only show up in free spins and add together at the end of each sequence. 15,000x max and a 95.97% RTP. The bonus is rare – about once every 395 spins – so it's one for patient players.",
+  "review": "Bonanza Billion is a BGaming slot that fills the screen with fruit and sweets and pays for how many of the same symbol land rather than where they land, and the free demo on this page runs the complete game, so you can see how the refills and bonus multipliers behave before playing for money.\n\nBGaming calls it the studio's first title with cascading reels, and that is the core of the base game. Symbols pay anywhere: at the end of a spin the total number of matching symbols on the screen decides the win. Winning symbols then disappear, the remaining ones fall down and new ones drop in from above, and the process repeats without a limit until no new win forms. All wins from one base spin are paid together once the refills stop.\n\nFour scatters anywhere start the bonus with 10 free spins, five give 20 and six give 30. Three scatters during the round add five more spins. Multiplier symbols only appear in free spins. Each one takes a random value from 2x to 100x and stays on screen until the refill sequence ends; then all multipliers on screen are added together and the whole sequence win is multiplied by that total. Outside the bonus, Chance x2 slightly raises the bet for more chances to land four or more scatters, and Buy Bonus starts the free spins at the price on the button. The two options cannot be used at the same time.\n\nThe RTP is 95.97%, as printed on the official page, and the maximum win is 15,000x the bet. Our stored high volatility rating comes from independent slot databases rather than from the studio; BGaming's own spec panel lists the game as very high.\n\nIt suits players who enjoy scatter-pay tumbling games and are happy to wait for a free spins round that can stack several multipliers. It is a weaker choice if you want steady base-game returns, because the multipliers never appear outside the bonus.\n\nWithin the series, [Bonanza Trillion](/slots/bgaming/bonanza-trillion) brings multipliers into the base game as well and carries a higher RTP with a lower 5,000x ceiling, while [Bonanza Billion Xtreme](/slots/bgaming/bonanza-billion-xtreme) pushes the maximum to 20,000x.\n\nThe honest downside is the RTP: at 95.97% it sits below the 96% level many players look for, and the newer games in the same series return more.",
   "pros": [
-    "High 15,000x win ceiling",
+    "15,000x maximum win",
+    "Bonus multipliers from 2x to 100x are added together for each refill sequence",
+    "Unlimited refills in every spin, so one bet can chain several wins",
+    "Chance x2 and Buy Bonus give two ways to reach free spins sooner",
     "Full game playable in the official free demo"
   ],
   "cons": [
     "Below-average 95.97% RTP",
-    "Bonus is rare (about 1 in 395 spins on average)"
+    "Multipliers only exist in free spins",
+    "Needs four scatters at once to start the bonus",
+    "Volatility ratings differ: independent databases say high, BGaming's page says very high"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BonanzaBillion/FUN?server=demo",
   "image": "/thumbs/bgaming/bonanza-billion.webp",
@@ -51,8 +56,8 @@
     "https://bgaming.com/games/bonanza-billion"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

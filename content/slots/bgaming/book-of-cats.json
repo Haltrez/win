@@ -35,16 +35,19 @@
       "description": "Optional card gamble after wins; bonus buy where permitted."
     }
   ],
-  "review": "A book slot for the Egyptian cat goddess Bastet, on 5x3 with 10 lines. The Golden Book is both wild and scatter.\n\nThe twist I like: during the base game, a symbol is picked at random and shown in a sixth cell, so you know which symbol will expand before the bonus even starts. Three scatters give 10 free spins with that symbol expanding across its reel. Very high volatility, an 8,202x max, an excellent 96.99% RTP, and free spins about once every 140 spins.",
+  "review": "Book Of Cats is a BGaming slot that gives the classic Egyptian book formula a feline theme, and the free demo on this page runs the complete game, so you can see how the expanding symbol and the gamble work before you risk any money.\n\nThe game uses a 5x3 grid with 10 paylines, and the Golden Book does two jobs: it is both the wild and the scatter. That makes the base game easy to follow, and the only unusual element is a sixth cell next to the reels.\n\nThat cell is the game's main twist. During the base game one symbol is picked at random and shown there, and it becomes the expanding symbol in the next free spins round. Most book slots reveal the special symbol only when the bonus starts, so here you know in advance which symbol to hope for.\n\nThree or more scatters award 10 free spins with that expanding symbol. During the round it can expand to cover all three positions on its reel, which is where the large line wins come from. Landing three or more scatters again during the bonus adds more free spins. After any base-game win there is an optional gamble: guess the colour or the suit of a face-down card to double the win. Buy Bonus starts free spins directly at the price on the button.\n\nThe official page lists a 96.99% RTP, very high volatility and an 8,202x maximum win, the same figures as our data.\n\nIt suits players who like traditional book slots and want a slightly better return than usual for the genre. It is less suited to anyone who wants regular small wins, because with 10 lines and very high volatility most of the value is held back for the bonus.\n\n[Book of Cats Megaways](/slots/bgaming/book-of-cats-megaways) is the bigger version, with up to 117,649 ways, book multipliers in free spins, a slightly higher RTP and a 10,000x ceiling. [Book of Pyramids](/slots/bgaming/book-of-pyramids) is the calmer alternative, with nine lines, medium-high volatility and a 1,939x ceiling.\n\nThe honest downside is the format itself: apart from the preview cell, this is a very familiar book slot, and long gaps between free spins are part of the deal.",
   "pros": [
     "Above-average 96.99% RTP",
-    "Bonus lands relatively often (about 1 in 140 spins on average)",
+    "Preview cell shows the expanding symbol before free spins start",
+    "Free spins can be retriggered",
+    "8,202x maximum win",
     "Full game playable in the official free demo"
   ],
   "cons": [
     "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Only 10 paylines, so base-game wins are often small",
+    "Familiar book formula with little else new",
+    "Card gamble can wipe out a win in one click"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BookOfCats/FUN?server=demo",
   "image": "/thumbs/bgaming/book-of-cats.webp",
@@ -55,8 +58,8 @@
     "https://bgaming.com/games/book-of-cats"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }
