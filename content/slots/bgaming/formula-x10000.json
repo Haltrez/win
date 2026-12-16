@@ -32,15 +32,19 @@
       "description": "Buy the race where permitted."
     }
   ],
-  "review": "A normal-looking 10-line motorsport slot hiding a crash-style racing bonus. Three or more scatters get you in: pick a racer and chase a multiplier that keeps climbing.\n\nHow many scatters you land sets the ceiling – three allow up to 999x, four up to 2,997x and five up to 9,990x. It's the racing cousin of Always Up! x10000, and that interactive bonus makes it feel very different from regular line slots. Very high volatility, 10,490x max, 96.1% RTP.",
+  "review": "Formula x10000 is a BGaming slot that puts circuit racing on the reels and hides a crash-style race behind the Scatters, and the free demo on this page runs the full game, so you can try the race before playing for money.\n\nBGaming files it under its Classic range, and the base game is deliberately simple. Our stored data lists five reels, three rows and 10 paylines. The official page lists no wilds, free spins or base-game multipliers, only Scatters, the Buy Bonus, the race itself and a Laps counter that shows how many spins have passed since the last bonus and resets to zero when one is triggered or bought.\n\nThree or more Scatters start the race, and their number sets how far it can go: three allow up to 999x, four up to 2,997x and five up to 9,990x. Five racers line up, you pick one and press Start. Every car carries a multiplier that climbs as it moves along the track, any car can stop at any point, and your car's final multiplier decides the payout. The Buy Bonus has four options, three tied to a Scatter count and a fourth with a random maximum multiplier, and the bonus starts on the next spin.\n\nBGaming lists a 96.10% RTP, very high volatility and a 10,490x maximum win from the base game and bonus combined, matching our stored figures.\n\nIt suits players who enjoy crash games and want that tension inside a slot, and those happy to wait for one feature. It doesn't suit anyone who wants base-game features or regular small wins.\n\n[Always Up! x10000](/slots/bgaming/always-up-x10000) is the direct relative: the same idea with rockets instead of cars, a Mystery Buy, very high volatility and a 10,490x maximum. [Lucky Lager x9990](/slots/bgaming/lucky-lager-x9990) shares the 10-line layout and 10,490x maximum but swaps the race for a three-reel multiplier machine.\n\nThe honest downside is that picking a car is the only choice you make, and the official page gives no reason to prefer one racer over another, so the interactive part is mostly presentation.",
   "pros": [
-    "High 10,490x win ceiling",
+    "Crash-style racing bonus with a climbing multiplier",
+    "Scatter count raises the bonus ceiling to 999x, 2,997x or 9,990x",
+    "High 10,490x maximum win",
+    "Four bonus buy options, including a random-ceiling option",
     "Full game playable in the official free demo"
   ],
   "cons": [
     "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "No wilds, free spins or multipliers in the base game",
+    "Picking a racer is the only interaction, and the page gives no edge to any car",
+    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/FormulaX10000/FUN?server=demo",
   "image": "/thumbs/bgaming/formula-x10000.webp",
@@ -49,8 +53,8 @@
     "https://bgaming.com/games/formula-x10000"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

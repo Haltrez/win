@@ -37,16 +37,19 @@
       "description": "Including Booster and Chance x5."
     }
   ],
-  "review": "A dark, high-contrast Día de los Muertos story about two souls reuniting, on a cluster grid with an on-reel Coin Respin.\n\nThe standout is Reel Deal, which squeezes 500 spins into a reveal of the three best results. You can add one of five extra features, like a candle Booster or Chance x5, and a Rebuy button repeats your last purchase. Very high volatility, 10,000x max and 97% RTP. Free spins about once every 300 spins.",
+  "review": "Noche de Almas is a BGaming slot inspired by Día de los Muertos, telling the story of two souls reuniting in a dark, high-contrast style, and the free demo on this page runs the complete game, so you can try its five optional features before deciding which, if any, are worth paying for.\n\nWins come from clusters of five or more identical symbols touching vertically or horizontally. When a cluster wins, every symbol matching those in the cluster leaves the reels, not just the winning group, and new symbols drop in. Winning cells light up, and if a Candle symbol is on the reels these highlighted cells play a Coin Respin. Bronze, Silver and Gold Coins worth 0.2x to 500x can land there, and their values are added together. A Top Hat collects all Coins and clears their positions, and a Heart multiplies adjacent Coins by 2x to 10x.\n\nThree or more Scatters trigger one of three free spins types, depending on the Scatter count: Soul Awakening, Soul Fiesta or Soul Frenzy. Two Scatters during the round add 2 spins and three add 4, and four Scatters in Soul Awakening upgrade it to Soul Fiesta for 4 spins. Soul Frenzy can only be won naturally.\n\nThe buy menu has five options. Booster keeps a Candle in play every spin, Chance x5 raises the free spins odds, Soul Awakening gives 8 spins with highlighted cells, and Soul Fiesta gives 12 spins where highlighted cells stay active. Reel Deal plays out 500 spins at once and shows only the three biggest results, from lowest to highest. A Rebuy button repeats the last purchase.\n\nBGaming lists a 97.00% RTP, very high volatility and a 10,000x maximum win, matching our data, and notes there are no jackpots.\n\nIt suits players who like layered cluster games and enjoy testing purchase options. It is a poor fit for anyone who wants a straightforward game.\n\n[Fiesta Clusters](/slots/bgaming/fiesta-clusters) covers similar Mexican ground on a 7x7 cluster grid with a Día de Muertos bonus and a 5,000x ceiling, while [Lucky Dama Muerta](/slots/bgaming/lucky-dama-muerta) is a 10-line game with high volatility and a 4,684x ceiling.\n\nThe honest downside is that the Coin Respin needs a Candle on the reels, so without one, highlighted cells from a cluster win do nothing extra.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "High 10,000x win ceiling",
-    "Second route to big wins via respins or jackpots"
+    "97.00% RTP confirmed on BGaming's page",
+    "Coin Respin with Coins up to 500x, plus Top Hat and Heart modifiers",
+    "Three free spins types with retriggers",
+    "Reel Deal condenses 500 spins into the three best results",
+    "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus is rare (about 1 in 300 spins on average)",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Very high volatility",
+    "Coin Respin only runs when a Candle is on the reels",
+    "Soul Frenzy, the third bonus type, cannot be bought",
+    "Five buy options and several modifiers make it complex to learn"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/NocheDeAlmas/FUN?server=demo",
   "image": "/thumbs/bgaming/noche-de-almas.webp",
@@ -55,8 +58,8 @@
     "https://bgaming.com/games/noche-de-almas"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

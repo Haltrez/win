@@ -33,14 +33,20 @@
       "description": "Filling the whole grid with premium symbols turns every position into a coin with a fixed value."
     }
   ],
-  "review": "Wheel of Power is a compact 3x3 slot from BGaming and Perfect Position that returns to the Temple of Power setting, with Zeus watching the reels, and the free demo on BGaming's site shows how it plays. Spartan helmets, golden harps and gems fill the nine positions, and filling the whole grid with premium symbols switches on Power Coins, which turn every position into a coin with a fixed value.\n\nThe main chase is the Bolt symbol. Three or more start a respin round, though one or two can occasionally trigger it, and every new Bolt extends the round and moves you toward the Power Wheel. The wheel climbs through Super, Mega and Ultra levels with multipliers up to the 3,000x max win, and the Max Power Wheel is a single all-or-nothing spin at that same 3,000x. A Boost option and four bonus buy options get you in faster. BGaming lists a 96.13% RTP and medium-high volatility.",
+  "review": "Wheel Of Power is a 3x3 BGaming slot made with Perfect Position, and the free demo on this page runs the full game, so you can watch how the Bolts, the wheel levels and the all-or-nothing spin play out before risking any money.\n\nIt returns to the Temple of Power universe with Zeus and a lightning-charged take on the Wheel of Fortune, and BGaming files it under its Classic range. Regular symbols fill the nine positions, and when the whole grid fills with premium symbols the Power Coins feature starts: every position becomes a coin, with values from 1x to 3,000x, and all of them are added into one win, capped at 3,000x your bet.\n\nBolt symbols don't pay. Three or more always start the Respin feature, and one or two can start it at random. During respins Bolts lock in place, every respin that lands a new Bolt gives another, and the feature ends when none land. Three or more Bolts reach the Power Wheel: 3 to 5 Bolts spin the Super wheel (5x to 25x), 6 to 8 the Mega wheel (50x to 250x) and all 9 the Ultra wheel (250x to 3,000x). Separately, a Mega Zeus symbol can land on a random base-game spin and trigger the Max Power Wheel, which pays either the 3,000x maximum or nothing.\n\nPower Wheel Boost raises the chance of the Respin feature for 3x your bet. The Buy Bonus offers Power Coins for 16x, Power Wheel for 50x, a Charged Power Wheel with better odds of Mega and Ultra for 100x, and the Max Power Wheel for 625x. BGaming lists a 96.13% RTP and medium-high volatility.\n\nIt suits players who like compact grids and transparent prize lists, since every wheel segment is printed on the official page. It doesn't suit anyone after free spins or a big ceiling.\n\n[Temple of Power](/slots/bgaming/temple-of-power) is the sibling from the same universe, a pay-anywhere grid with multipliers in free spins, very high volatility and a 15,000x maximum. [Piggy Bank Hold&Win](/slots/bgaming/piggy-bank-hold-and-win) is another 3x3 BGaming game, built around a hold and win round, at medium volatility with a 2,500x maximum.\n\nThe honest downside is the ceiling: 3,000x is modest for a medium-high volatility game, and the 625x Max Power Wheel buy can return nothing.",
   "demoUrl": "https://demo.bgaming-network.com/play/WheelOfPower/FUN?server=demo",
   "pros": [
+    "Every Power Wheel level and prize is listed on the official page",
+    "Bolts lock and extend the respins while new ones land",
+    "Four bonus buy options from 16x to 625x the bet",
+    "Power Coins can fill the grid with values up to 3,000x",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the long-term average"
+    "Low 3,000x win ceiling for medium-high volatility",
+    "Max Power Wheel is all-or-nothing",
+    "No free spins round",
+    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
   ],
   "image": "/thumbs/bgaming/wheel-of-power.webp",
   "related": [],
@@ -48,8 +54,8 @@
     "https://bgaming.com/games/wheel-of-power"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "addedAt": "2026-11-30",
   "author": "editorial-team"
 }

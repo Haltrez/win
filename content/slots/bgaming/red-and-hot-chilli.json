@@ -32,14 +32,19 @@
       "description": "Double the bonus win, or lose it all."
     }
   ],
-  "review": "A Mexican 20-liner with instant coin wins and two kinds of collect symbol.\n\nThe bonus is basically Minesweeper: pick mystery boxes to build your win while trying not to hit the bomb. Afterwards you can gamble the whole prize to double it, capped at 5,000x – but lose and it's all gone. There's a buy that starts with four Lucky Coins. Medium-low volatility, 5,000x max, 96.35% RTP.",
+  "review": "Red and Hot Chilli is a BGaming slot with a Mexican theme, line pays and a Minesweeper-style bonus, and the free demo on this page runs the complete game, so you can practise the box-picking feature and the gamble step without risking anything.\n\nOur data lists 20 paylines. Wilds substitute for paying symbols but not for Bonus symbols or Lucky Coins. When three or more Lucky Coins land in the base game, each one picks a random multiplier from 2x to 100x the bet, giving instant wins outside the bonus.\n\nThree Bonus symbols start the bonus game with 3 Lucky Coins, and four start it with 4, including at least one silver Coin. The bonus takes place on a field of closed mystery boxes the same size as the main grid. You open boxes yourself or use auto-pick, revealing Lucky Coins worth 2x to 250x, Multipliers that raise every active Coin, Chilli and Multiplier, Collect symbols, Max Win symbols, or a Bomb, which ends the feature. A Bag of Gold copies the values of active Coins, Chillies and other Bags without removing them. A Chilli collects those values, then closes every opened cell except its own so new symbols can appear; only one Chilli can be active.\n\nAfter the bonus you can gamble the whole prize to double it, capped at 5,000x the bet. Losing the gamble removes the entire bonus win.\n\nThe buy menu has Chance x2, Coin Hunt, which starts the bonus with 3 Lucky Coins, and Chilli Blast, which starts it with 4, one of them silver.\n\nBGaming lists a 96.35% RTP, medium-low volatility and a 5,000x maximum win, matching our data. The page says there are no jackpots.\n\nIt suits players who like interactive bonuses and lower volatility. It is less suited to anyone who dislikes all-or-nothing choices.\n\n[Red Hot Chilli Chickens](/slots/bgaming/red-hot-chilli-chickens) shares the chilli theme but works differently, with three pots, combined bonuses and five fixed jackpots at medium volatility, also capped at 5,000x.\n\nThe honest downside is the Bomb: it ends the bonus whenever it turns up, so how long a round lasts is out of your hands.",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "Medium-low volatility suits longer sessions",
+    "Lucky Coins give instant wins of 2x to 100x in the base game",
+    "Interactive box-picking bonus with Collect and Multiplier symbols",
+    "Optional gamble to double a bonus win, up to 5,000x",
+    "Three buy options, including a 4-Coin start"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "A Bomb can end the bonus at any pick",
+    "Losing the gamble wipes out the whole bonus win",
+    "No jackpots and no free spins",
+    "Only one Chilli collector can be active at a time"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/RedAndHotChilli/FUN?server=demo",
   "image": "/thumbs/bgaming/red-and-hot-chilli.webp",
@@ -48,8 +53,8 @@
     "https://bgaming.com/games/red-and-hot-chilli"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

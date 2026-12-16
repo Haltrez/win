@@ -35,15 +35,19 @@
       "description": "Three FS symbols give Hellcation and four give Tandemonium, each with 10 free spins."
     }
   ],
-  "review": "Hellmageddon is a Hacksaw Gaming slot built around CoinWays, and you can try it in the free demo before playing anywhere for real. Coins that land in a ways-to-win formation from the leftmost reel add their values to a Coin Bar on each reel, and those bars are then multiplied together from left to right. Up to five Dynamite symbols can land in one spin, adding up to 10x to every Coin next to them.\n\nThere are two free spins bonuses. Three FS symbols start Hellcation, 10 free spins with a higher chance of Coins and Dynamite. Four FS symbols start Tandemonium, 10 free spins where every spin is assured at least one Coin and one Dynamite. Hacksaw rates volatility 3 out of 5 and caps the max win at 10,000x. The top RTP is 96%, but casinos can run versions as low as 86%, so check the game info before you play.",
+  "review": "Hellmageddon is a Hacksaw Gaming slot set in an inferno its makers call worse than any doomsday on Earth, and the free demo on this page runs the complete game, so you can see how the CoinWays maths adds up before you put real money on it.\n\nThe game pays on ways, but its centrepiece is CoinWays. When Coin symbols land in a formation that matches one of the ways to win, starting on the leftmost reel, each Coin adds its value to a Coin Bar above its reel. The bars are then multiplied together from left to right to give the final win. A formation can be a single reel, but Hacksaw points out that the value climbs fast once several reels join in, because each extra reel multiplies rather than adds.\n\nDynamite symbols sit on top of that. Up to five can land in one spin, and a Dynamite becomes active when it lands inside the 3x3 square around any Coin. It then adds up to 10x to every Coin on the squares next to it, which feeds straight into the Coin Bars before they are multiplied.\n\nThree FS symbols start Hellcation, 10 free spins with a higher chance of Coins and Dynamite. Four FS symbols start Tandemonium, 10 free spins in which at least one Coin and one Dynamite land on every spin. The official page does not mention a bonus buy or a hidden third bonus.\n\nHacksaw rates volatility 3 out of 5, caps the max win at 10,000x and lists RTP versions of 96%, 94%, 92% and 86%. The casino picks the version, so check the game info screen.\n\nIt suits players who like coin-collect games with a middle-of-the-road risk level. Anyone who prefers plain line wins may find the multiplying bars hard to follow. [Keep'em](/slots/hacksaw-gaming/keep-em) is the gentler cousin: also rated 3/5 with a 10,000x ceiling, but its Get'Em collector simply gathers cash values on a 15,625-ways grid. [Hounds of Hell](/slots/hacksaw-gaming/hounds-of-hell) shares the underworld setting and per-reel totals, with a 20,000x ceiling and a high volatility rating that comes from independent slot databases rather than Hacksaw.\n\nThe honest downside is that the formation has to run like a ways win from the left, so a Coin that lands beyond a gap in the chain does not join the formation at all.",
   "demoUrl": "https://static-live.hacksawgaming.com/2521/{version}/index.html?language=en&channel=desktop&gameid=2521&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "pros": [
-    "High 10,000x win ceiling",
-    "Lower volatility suits longer, steadier sessions",
+    "Multiplying Coin Bars let wins grow quickly once several reels join a formation",
+    "Up to five Dynamite symbols per spin, each adding up to 10x to nearby Coins",
+    "Tandemonium puts at least one Coin and one Dynamite on every free spin",
+    "Mid-range 3/5 volatility with a 10,000x ceiling",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Casinos can run versions as low as 86.00% RTP",
+    "Casinos can run versions as low as 86% RTP",
+    "Coins outside an unbroken chain from the left reel don't count",
+    "No bonus buy listed on the official page",
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/hacksaw-gaming/hellmageddon.webp",
@@ -52,8 +56,8 @@
     "https://www.hacksawgaming.com/games/hellmageddon"
   ],
   "verified": true,
-  "lastVerified": "2026-12-10",
-  "updatedAt": "2026-12-10",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "addedAt": "2026-12-10",
   "author": "editorial-team"
 }

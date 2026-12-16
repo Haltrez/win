@@ -33,15 +33,20 @@
       "description": "A near-miss feature for horizontal matches."
     }
   ],
-  "review": "A 6x3 avalanche game with a five-level Death Meter – every third avalanche unlocks a level, upgrading all of a chosen character symbol. xNudge wilds drop to the bottom of their reel, gaining +1 for every symbol they pass.\n\nLine up three or more matching symbols horizontally without a win and Knock Knock triggers. xSplit shows up too, and the bonus is Ding Dong Spins. Extreme volatility, 14,280x max.",
+  "review": "Ding Dong Death is a Nolimit City slot set in a haunted clubhouse, and the free demo on this page runs the complete game, so you can see how the Death Meter builds before staking real money.\n\nThe game uses six reels of three rows with avalanches. A five-level Death Meter runs in every mode. Every third avalanche unlocks a level, and each level turns all instances of one character symbol into Wilds for the rest of the round. Unlocking level 5 sets a global win multiplier to 2x the first time and adds +1 each time after that, and it may also fire one of three extras: Mental Patient, which turns every instance of a low symbol into Mental Patient symbols; xSplit Wilds, which split and double every symbol in their row; or xNudge Wilds.\n\nxNudge Wilds drop to the bottom of their reel, gaining +1 to their multiplier for each symbol they pass, then expand to cover the reel. Consecutive xNudge multipliers add together. Knock Knock triggers in the base game when three or more matching symbols line up horizontally without forming a win: they are removed, Mental Patient symbols appear in the middle positions, and other symbols explode for a new collapse.\n\nThree, four or five scatters award 7, 9 or 11 Ding Dong Spins, where the Death Meter and multiplier do not reset and each scatter adds a spin. Six scatters award 13 Ding Dong Death Spins, where every meter level adds +1 to the multiplier. Boosters cost 2x the bet for a bonus three times more likely, 50x to 200x to unlock meter levels 3 to 5, and 300x for an xNudge Wild on reel 3 or 4.\n\nNolimit City lists a 96.08% RTP, extreme volatility on its meter and a 14,280x maximum win, matching our data. Its page gives a hit frequency of just over 20%, free spins about 1 in 282 spins and max-win odds of 1 in 5 million.\n\nIt suits players who enjoy watching a feature build within a round. It is less suited to anyone who wants a short rule sheet.\n\n[Dead, Dead Or Deader](/slots/nolimit-city/dead-dead-or-deader) is the leaner xNudge alternative, with a 19,349x ceiling, while [Gator Hunters 2](/slots/nolimit-city/gator-hunters-2) is another extreme-volatility tumble game, listed at 30,000x.\n\nThe honest downside is that the meter resets after each base-game round, so progress only builds within one spin.",
   "pros": [
-    "High 14,280x win ceiling",
+    "Death Meter turns whole character symbols into Wilds as avalanches continue",
+    "Global win multiplier grows with level 5 unlocks",
+    "Six scatters lead to an upgraded 13-spin bonus",
+    "Boosters let you start from Death Meter level 3, 4 or 5",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Extreme volatility – long dry spells are normal",
+    "Death Meter progress does not carry between base-game spins",
+    "Dense rules with several overlapping features",
+    "Meter boosters cost 50x to 200x the bet",
+    "Booster purchases are banned in some markets (e.g. Great Britain)"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=DingDongDeath&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/ding-dong-death.webp",
@@ -50,8 +55,8 @@
     "https://nolimitcity.com/games/ding-dong-death"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -36,16 +36,19 @@
       "description": "Raise the bonus odds five- or tenfold."
     }
   ],
-  "review": "A comic-book Egypt starring Khonsu, the moon god, on the Merge Up mechanic with 4,096 ways. Symbols merge into higher ones as they win.\n\nIn Free Spins and Super Free Spins, a progress bar gives symbols Split or Wild powers. The buy menu is huge: Chance x5 or x10 to make the bonus far more likely, regular or Super Free Spins, or a random feature. Very high volatility, 10,000x max and 97.01% RTP. Free spins about once every 162 spins.",
+  "review": "Khonsu Merge Up is a BGaming slot set in a comic-book version of ancient Egypt, where the moon god Khonsu protects night travellers from sinister creatures, and the free demo on this page runs the complete game, so you can see the merging and the progress bar in action before you stake anything.\n\nThe game pays in ways; our data lists 4,096 of them. After a win the paid symbols merge into a single higher-value symbol placed in an empty cell, then the winning symbols disappear and new ones fall in. BGaming calls this Refilling, and it continues while new wins form. Every refill raises the multiplier in Khonsu's hands by 2x, and that multiplier applies to wins after the refill. The Split symbol on reels 2 to 5 divides into up to six identical symbols, and the Wild substitutes for everything except Scatters and can complete several different combinations at once.\n\nThree Scatters give 8 free spins and four give 10. Five Scatters give 12 Super Free Spins and six give 14. In regular Free Spins each winning refill fills a quarter of a progress segment, and completing a segment adds 2 spins and gives the matching symbol Split powers. In Super Free Spins a completed segment also adds 2 spins but grants Wild powers instead. Progress carries through the whole round.\n\nThe buy menu has five options: Chance x5 and Chance x10, which raise the bonus odds fivefold or tenfold on later spins, Free Spins, Super Free Spins with a stronger starting Scatter setup, and a random pick between the two. Only one can be active at a time.\n\nBGaming lists a 97.01% RTP, very high volatility and a 10,000x maximum win, all matching our data.\n\nIt suits players who enjoy chain reactions and watching a bonus build over many spins. It is not for anyone who wants simple paylines or quick, readable results.\n\n[Merge Up 2](/slots/bgaming/merge-up-2) and [Sugar Merge Up](/slots/bgaming/sugar-merge-up) use the same merging idea on cluster grids, both with very high volatility and a 10,000x ceiling. Khonsu swaps clusters for ways and adds a running refill multiplier and Split symbols.\n\nThe honest downside is that the strongest version of the bonus, with Wild powers, needs five or more Scatters or a Super Free Spins purchase; three or four Scatters only reach the Split version.",
   "pros": [
-    "Excellent 97.01% RTP – among the highest published",
-    "High 10,000x win ceiling",
+    "97.01% RTP confirmed on BGaming's page",
+    "Refill multiplier rises by 2x with every cascade",
+    "Progress bar adds 2 spins per completed segment",
+    "Five buy options, including Chance x5 and x10",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility",
+    "Wild powers only in Super Free Spins, which need 5+ Scatters or a buy",
+    "Merging, splitting and refills make results hard to follow at first",
+    "Buy prices scale with the bet and are only shown in the game"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/KhonsuMergeUp/FUN?server=demo",
   "image": "/thumbs/bgaming/khonsu-merge-up.webp",
@@ -54,8 +57,8 @@
     "https://bgaming.com/games/khonsu-merge-up"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

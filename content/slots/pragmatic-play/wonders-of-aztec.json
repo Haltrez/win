@@ -31,14 +31,20 @@
       "description": "A super scatter in the trigger boosts the starting reel multipliers before the free spins begin."
     }
   ],
-  "review": "A tumbling Aztec game built around reel multipliers. Bombs can land on any spin or tumble – adding a 2x multiplier to their reel, or doubling it on a win, up to 128x. Super bombs upgrade every reel at once, and the final win gets the sum of all reel multipliers.\n\nFour, five or six scatters give 10, 20 or 30 free spins where reel multipliers never reset, so they keep building. A super scatter drops random bombs first. 96.55% RTP.",
+  "review": "Wonders of Aztec is a Pragmatic Play slot that builds a tumbling game around multipliers attached to each reel, and the free demo on this page runs the complete game, so you can watch those reel multipliers climb before you stake anything.\n\nThe official page describes a tumble game: winning symbols are cleared, new ones fall in, and the sequence continues while wins keep forming. It does not state the grid size or how wins are counted, but it does explain the multipliers. Bomb symbols can land on any spin or tumble, either adding a 2x multiplier to their reel or, if there is a win, doubling that reel's current multiplier up to a maximum of 128x. Super bombs that land on a winning spin or tumble upgrade the multipliers of every reel at once. When the tumbling sequence ends, the total win is boosted by the sum of all reel multipliers.\n\nFour, five or six scatters trigger 10, 20 or 30 free spins. Reel multipliers do not reset between spins during the feature, and a retrigger adds five more spins. If a super scatter is part of the triggering combination, the super bonus starts instead: a random number of bombs land on the grid first, boosting the starting reel multipliers before the free spins begin. The official page does not mention a bonus buy.\n\nPragmatic Play lists the RTP at 96.55%, which matches the stored figure. The medium volatility rating and the 10,000x maximum win come from independent slot databases, not from the studio, which publishes neither on the game page.\n\nIt suits players who like watching a multiplier build and who are happy for the free spins to carry most of the value. It is less suited to anyone who wants self-contained spins.\n\n[Fortunes of Aztec](/slots/pragmatic-play/fortunes-of-aztec) is the nearest sibling on the site: also a tumble game whose multipliers carry over in the bonus, on a 4x6 grid with the same 10,000x ceiling, but its multiplier grows when whole reels are cleared rather than from bombs. [Fortune of Aztec](/slots/pragmatic-play/fortune-of-aztec) uses a single progressive multiplier and lists a far higher 100,000x top win.\n\nThe honest downside is that high reel multipliers are worth nothing without wins to apply them to, so a long row of big multipliers on screen is not the same as a big payout.",
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20gtsparta&lang=en&cur=USD&jurisdiction=99",
   "pros": [
-    "Above-average 96.55% RTP",
-    "Full game playable in the official free demo"
+    "Bombs on a winning spin double their reel's multiplier, up to 128x",
+    "Super bombs upgrade every reel multiplier at once",
+    "Reel multipliers persist through the whole free spins round",
+    "A super scatter trigger starts the bonus with boosted reel multipliers",
+    "Above-average 96.55% RTP"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "Volatility and max win are third-party figures – Pragmatic Play doesn't publish them",
+    "Grid size and win rules aren't given on the official page",
+    "Reel multipliers are summed, not multiplied together",
+    "No bonus buy mentioned on the official page"
   ],
   "image": "/thumbs/pragmatic-play/wonders-of-aztec.webp",
   "related": [],
@@ -46,8 +52,8 @@
     "https://www.pragmaticplay.com/en/games/wonders-of-aztec/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-10",
   "volatilitySource": "third-party",

@@ -36,16 +36,20 @@
       "description": "FS and Super FS symbols trigger one of two free-spins rounds."
     }
   ],
-  "review": "A black-and-white, all-scatter coin game hosted by Boney Bill. Wicked Grin symbols can reveal multipliers up to 20x for coins, and Diamond Coins can reveal values up to 500x.\n\nExpanding at least one FS or Super FS symbol triggers one of two bonuses, with the Super version the stronger. Rated 3/5, 10,000x max, RTP versions from 96.27% down to 86.28%. The monochrome look really stands out. Great for coin-collecting fans.",
+  "review": "Wicked Grin is a Hacksaw Gaming slot drawn entirely in black and white, where Boney Bill hides coins beneath a sinister smile, and the free demo on this page runs the complete game, so you can work out its layered rules before you play for money.\n\nHacksaw lists the win type as All-Scatter, so regular symbols are not tied to lines. The coins come from Wicked Grin symbols. When one lands on the bottom row it expands up its reel and turns every symbol on that reel into Coins or Multipliers. A Multiplier, worth up to x20, applies to all Coins above it and to Coins on the neighbouring reels in the rows above. A Super Wicked Grin goes further: when it expands, any Wicked Grin on an adjacent reel expands from where it sits. Diamond Coins can reveal values up to 500x.\n\nThe bonuses work the same way. An FS or Super FS symbol on the bottom row expands to fill its reel, and the number of free spins is the sum of the numbers on the positions next to each FS symbol, from 5 to 30. A regular FS starts Stash N Stack, with a Stash above each reel that multiplies Coin values on that reel. A Super FS starts Coin Craze, where Coin Collectors save every Coin value until the end of the bonus. The official page does not list a bonus buy.\n\nHacksaw rates volatility 3 out of 5 and sets the max win at 10,000x. The RTP versions are 96.27%, 94.32%, 92.28% and 86.28%.\n\nIt suits players who enjoy coin games and do not mind learning how multipliers spread across the grid. Anyone who wants a game they can read at a glance may find it fiddly.\n\n[Hounds of Hell](/slots/hacksaw-gaming/hounds-of-hell) uses similar bottom-up reel logic, with hounds stretching up reels into per-reel totals, a 20,000x ceiling and a high volatility rating taken from independent slot databases. [Keep'em](/slots/hacksaw-gaming/keep-em) matches the 3/5 rating and 10,000x ceiling with a simpler collect mechanic.\n\nThe honest downside is that bonus length swings from 5 to 30 free spins depending on the numbers beside the FS symbols, so two bonuses of the same type can be very different in size.",
   "demoUrl": "https://static-live.hacksawgaming.com/2347/{version}/index.html?language=en&channel=desktop&gameid=2347&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "pros": [
-    "High 10,000x win ceiling",
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "Multipliers up to x20 spread to Coins above and on neighbouring reels",
+    "Diamond Coins can reveal up to 500x",
+    "Two distinct bonuses, with Coin Collectors saving values in Coin Craze",
+    "Mid-range 3/5 volatility with a 10,000x ceiling",
+    "Striking black-and-white art style"
   ],
   "cons": [
+    "Bonus length varies from 5 to 30 free spins",
+    "Multiplier spread rules take time to read",
     "Casinos can run versions as low as 86.28% RTP",
-    "Short-session results can differ widely from the long-term average"
+    "No bonus buy listed on the official page"
   ],
   "image": "/thumbs/hacksaw-gaming/wicked-grin.webp",
   "related": [],
@@ -53,8 +57,8 @@
     "https://www.hacksawgaming.com/games/wicked-grin"
   ],
   "verified": true,
-  "lastVerified": "2026-11-11",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "addedAt": "2026-11-11",
   "author": "editorial-team"
 }

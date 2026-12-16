@@ -23,7 +23,7 @@
   "features": [
     {
       "name": "Wheel of Fortune",
-      "description": "Adds bonus outcomes and prizes."
+      "description": "Before free spins start, a wheel decides how many free spins you get, up to 19."
     },
     {
       "name": "Sticky wilds",
@@ -34,15 +34,19 @@
       "description": "Purchase the bonus where permitted."
     }
   ],
-  "review": "Two flashy Vegas players, Wincent Wolf and Scarlett Fox, on 20 lines – with cheeky W-marked aces.\n\nFree spins bring sticky wilds that give the bonus real staying power, and a Wheel of Fortune adds extra outcomes. Medium-high volatility, a 10,000x max and 97% RTP, with free spins about once every 150 spins. Full of character and nicely balanced.",
+  "review": "Wincent Wolf is a BGaming slot about two flashy Vegas players, Wincent Wolf and Scarlett Fox, and the free demo on this page runs the complete game, so you can see how the sticky wilds and the wheel shape the bonus before you play for money.\n\nThe base game runs on 20 paylines. Wild symbols can land only on reels 2, 3 and 4, substitute for everything except scatters and carry a 2x or 3x multiplier, so the base game has some multiplied wins as well as regular line pays.\n\nThree or more scatters trigger free spins. Before the round starts, a Wheel of Fortune decides how many spins you get, up to 19. During free spins every wild becomes sticky and stays on the reels until the bonus ends. Each wild also fills a Retrigger Counter: collecting three awards three more free spins and increases all wild multipliers by 2x. A retrigger can happen up to three times, so a bonus that keeps finding wilds grows both longer and more valuable.\n\nA Buy Bonus button sells the free spins at a price shown above it, which adjusts with the stake, and Chance x2 makes the round more likely to trigger for a slightly higher bet.\n\nBGaming lists a 97% RTP, medium-high volatility and a 10,000x maximum win, which match our data.\n\nIt suits players who like a traditional line slot with one clearly built bonus and multiplier wilds that carry real weight. It is less suited to anyone who wants cascades or a busy base game, since outside the wilds the reels behave like a classic slot.\n\n[Johnny Cash](/slots/bgaming/johnny-cash) uses the same 20-line, sticky-wilds-in-free-spins idea without multipliers, and its ceiling is 2,077x. [Lady Wolf Moon](/slots/bgaming/lady-wolf-moon) is a 10-line wolf slot with 2x wilds and tripled free spins wins, rated very high with a 4,684x cap.\n\nThe honest downside is the wheel: the number of free spins is random and can be well below 19, and a short round leaves little time for sticky wilds to collect retriggers.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
+    "Excellent 97% RTP",
     "High 10,000x win ceiling",
-    "Bonus lands relatively often (about 1 in 150 spins on average)"
+    "Sticky wilds in free spins, with multipliers raised on each retrigger",
+    "2x and 3x multiplier wilds in the base game too",
+    "Full game playable in the official free demo"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Number of free spins is set by a random wheel",
+    "Retriggers are capped at three",
+    "Wilds only land on reels 2, 3 and 4",
+    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/WincentWolf/FUN?server=demo",
   "image": "/thumbs/bgaming/wincent-wolf.webp",
@@ -51,8 +55,8 @@
     "https://bgaming.com/games/wincent-wolf"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

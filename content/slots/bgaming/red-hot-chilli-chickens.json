@@ -7,7 +7,6 @@
   "maxWin": 5000,
   "releaseDate": "2026-09-17",
   "releaseDatePrecision": "day",
-  "reels": "3x3",
   "winType": "20 paylines",
   "hitRate": 2.99,
   "mechanics": [
@@ -34,12 +33,18 @@
       "description": "Fixed jackpots up to the 5,000x maximum."
     }
   ],
-  "review": "A three-pots game made with Electric Elephant Games, with three very nervous chickens above the reels. Mystery symbols reveal hidden chillies, and each chilli feeds a pot.\n\nFill a pot and you get its bonus – and up to three can trigger in one spin, combining their features. Five fixed jackpots too. Medium volatility, 5,000x max and 96.22% RTP. You can always see how close each feature is.",
+  "review": "Red Hot Chilli Chickens is a BGaming slot made with Electric Elephant Games, with three nervous chickens above the reels, and the free demo on this page runs the full game, so you can see how the Chillis feed the bonuses before you play for money.\n\nThe base game pays across win lines. Mystery symbols land on all reels and all turn into the same regular paying symbol. In the base game they can also reveal one of three Chillis, each linked to a bonus game. A Chilli covers a regular symbol, and once it is collected the symbol beneath stays on the reels and works as normal. Wilds land on all reels and substitute for regular paying symbols, but not for Mystery, Instant Win or Collector symbols or for Bonus and Jackpot Tokens.\n\nEach Chilli leads to a different bonus. Hold & Win only uses Prize symbols, worth up to 1,000x, and Collector symbols, which gather every Prize value in view and award one, two or three extra spins. In Jackpot Free Spins you collect Chillis in five colours, and the more of one colour you collect, the better the chance of its fixed jackpot: three Blue for the Mini (10x), four Green for the Minor (20x), five Purple for the Major (50x), six Yellow for the Mega (1,000x) and seven Red for the Max Jackpot (5,000x). Colossal Free Spins drop a 3x3 colossal symbol on reels 2 to 4 on every spin. Up to three bonuses can trigger on the same spin and play as one. The official page lists no Buy Bonus or Chance option.\n\nBGaming lists a 96.22% RTP, medium volatility and a 5,000x maximum win, which match our data. The 5,000x figure equals the Max Jackpot.\n\nIt suits players who like visible progress and several smaller features rather than one all-or-nothing bonus. It is less suited to anyone who wants a feature buy or large stacking multipliers.\n\n[Red and Hot Chilli](/slots/bgaming/red-and-hot-chilli) shares the chilli theme but is a collect game with a pick-a-box bonus and a gamble, at medium-low volatility and the same 5,000x cap. [3 Lucky Monkeys Hold & Win](/slots/bgaming/3-lucky-monkeys-hold-and-win) also charges counters above the reels, but feeds a single respin bonus instead of three.\n\nThe honest downside is complexity: three bonuses, five jackpot colours and several special symbols mean the paytable needs reading before the screen makes sense.",
   "pros": [
-    "Second route to big wins via respins or jackpots",
+    "Three different bonuses that can trigger together on one spin",
+    "Five fixed jackpots from 10x up to the 5,000x Max Jackpot",
+    "Chilli reveals leave the paying symbol underneath in place",
+    "Hold & Win Prize symbols worth up to 1,000x",
     "Full game playable in the official free demo"
   ],
   "cons": [
+    "No Buy Bonus or Chance option listed",
+    "Lots of special symbols and rules to learn",
+    "5,000x ceiling is modest next to high-volatility games",
     "Short-session results can differ widely from the RTP"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/RedHotChilliChickens/FUN?server=demo",
@@ -49,8 +54,8 @@
     "https://bgaming.com/games/red-hot-chilli-chickens"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

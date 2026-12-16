@@ -36,16 +36,20 @@
       "description": "Three Hot 100 symbols start one spin where nudges continue until 100 wins are awarded."
     }
   ],
-  "review": "A western duel game built on DuelRows: VS symbols stretch sideways into wild rows (longer depending on the reel), stage a duel, and the winner's multiplier hits every win it touches.\n\nThree FS symbols give 10 free spins with more VS symbols; four give 8 with a DuelSpin Bar that adds spins, VS symbols and nudges. Three Hot 100 symbols start a single spin that keeps nudging until 100 wins are paid. Rated 4/5, 15,000x max, with RTP versions of 96%, 94%, 92% and 86%.",
+  "review": "Buried by Night is a Hacksaw Gaming slot that settles an outlaw's last score on the plains after dark, and the free demo on this page runs the complete game, so you can watch the duels play out before deciding whether the swings suit you.\n\nHacksaw's tagline, \"It started at Dawn; it ends by Night\", ties it to the studio's earlier western, and the core idea is familiar. Wins pay on paylines, and the key symbol is VS. When it lands it can expand sideways into a horizontal Wild DuelRow, and how long that row gets depends on which reel the VS landed on. Each DuelRow stages a duel, and the multiplier of the duelist left standing applies to every win connected to that row. The official page does not publish the range of duel multipliers.\n\nThree FS symbols start Trigger Warning, 10 free spins with a higher chance of landing VS symbols. Four FS symbols start Shoot to Kill, 8 free spins with a DuelSpin Bar that hands out extra free spins, extra VS symbols and Nudges. The third bonus is separate: three Hot 100 symbols start Six Feet Under, a single free spin in which Nudges keep firing until 100 wins have been paid. No bonus buy is mentioned on the official page.\n\nHacksaw rates volatility 4 out of 5 and sets the max win at 15,000x. The RTP versions listed are 96%, 94%, 92% and 86%, so check which one the casino runs.\n\nIt suits players who enjoy duel mechanics and accept long gaps for a high ceiling. Anyone who wants steady small wins should look elsewhere. [Duel at Dawn](/slots/hacksaw-gaming/duel-at-dawn) is the direct comparison: its duels happen on full vertical reels, with multipliers of 2x to 200x that add together, and it shares the 15,000x ceiling, though its high volatility rating comes from independent slot databases rather than Hacksaw. [Phoenix DuelReels](/slots/hacksaw-gaming/phoenix-duelreels) uses the same duel idea in a calmer package, with a 10,000x ceiling.\n\nThe honest downside is the Hot 100 bonus: 100 wins sounds like a lot, but the official page says nothing about how large those wins are, so the spin can pay far less than the number suggests.",
   "demoUrl": "https://static-live.hacksawgaming.com/2577/{version}/index.html?language=en&channel=desktop&gameid=2577&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "pros": [
-    "Very high 15,000x win ceiling",
+    "Official 15,000x max win",
+    "DuelRows put the winning duelist's multiplier on every connected win",
+    "Shoot to Kill's DuelSpin Bar adds spins, VS symbols and Nudges",
+    "Separate Hot 100 spin keeps nudging until 100 wins are paid",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Casinos can run versions as low as 86.00% RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "Hacksaw rates it 4/5 for volatility, so sessions swing hard",
+    "Duel multiplier range isn't published on the official page",
+    "Casinos can run versions as low as 86% RTP",
+    "Hot 100's 100 wins can add up to little"
   ],
   "image": "/thumbs/hacksaw-gaming/buried-by-night.webp",
   "related": [],
@@ -53,8 +57,8 @@
     "https://www.hacksawgaming.com/games/buried-by-night"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
   "author": "editorial-team",
   "addedAt": "2026-11-10"
 }
