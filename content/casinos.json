@@ -41,13 +41,12 @@
       "wazdan",
       "yggdrasil"
     ],
-    "rating": 1,
+    "rating": 0.295,
     "pros": [
       "No deposit needed: a free spin every day for 7 days",
       "Each daily spin can pay up to $100, with no wagering on the winnings (per KoalaBet)",
       "Large slot library from major studios"
     ],
-    "badge": "Top pick",
     "offer": {
       "default": {
         "title": "Up to $700 no deposit",
@@ -159,6 +158,10 @@
     "trust": {
       "payout": "Payouts under 5 min",
       "checked": "2026-11-25"
+    },
+    "rank": {
+      "CA": 1,
+      "NO": 1
     }
   },
   {
@@ -2142,7 +2145,10 @@
       "kyc": "Not needed to play, deposit or withdraw unless requested",
       "checked": "2026-12-08"
     },
-    "cta": "Get 15% rakeback"
+    "cta": "Get 15% rakeback",
+    "rank": {
+      "TR": 1
+    }
   },
   {
     "slug": "maxxed",
@@ -2295,7 +2301,7 @@
     },
     "terms": "18+. New players only. Enter the welcome code within 24 hours of registering. T&Cs apply.",
     "providers": [],
-    "rating": 0.275,
+    "rating": 0.4,
     "pros": [
       "Lifetime rakeback when you register with the welcome code SCATTERDROP",
       "Forgot the code? You can still add it within 24 hours in Settings > Offers > Welcome Code",
