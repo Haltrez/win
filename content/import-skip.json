@@ -18,6 +18,10 @@
   }
  },
  "bgaming": {
+  "3-kings-scratch": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Scratch)"
+  },
   "3-lucky-monkeys-hold-win": {
    "checked": "2026-12-10",
    "reason": "already on site (same official demo)"
@@ -26,9 +30,21 @@
    "checked": "2026-11-30",
    "reason": "already on site (same official demo)"
   },
+  "alchemist-bonanza": {
+   "checked": "2026-12-17",
+   "reason": "no demo ID"
+  },
+  "all-lucky-clover": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
+  },
   "aloha-king-elvis-xmas": {
    "checked": "2026-11-30",
    "reason": "already on site (same official demo)"
+  },
+  "american-roulette": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Roulette)"
   },
   "astromaster": {
    "checked": "2026-11-30",
@@ -82,13 +98,29 @@
    "checked": "2026-11-10",
    "reason": "already on site (same official demo)"
   },
+  "book-of-panda-megaways-tm": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
+  },
   "candy-monsta-halloween": {
    "checked": "2026-11-30",
+   "reason": "already on site (same official demo)"
+  },
+  "candy-monsta-st-valentines": {
+   "checked": "2026-12-17",
    "reason": "already on site (same official demo)"
   },
   "candy-monsta-xmas": {
    "checked": "2026-11-30",
    "reason": "already on site (same official demo)"
+  },
+  "capymania-green": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Scratch)"
+  },
+  "capymania-orange": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Scratch)"
   },
   "capymania-yellow": {
    "checked": "2026-11-30",
@@ -110,17 +142,49 @@
    "checked": "2026-12-10",
    "reason": "not a slot (Cards)"
   },
+  "classic-multihand-blackjack": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Cards)"
+  },
+  "clusters-fiesta": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
+  },
   "de-train-heist-johnny-coin": {
    "checked": "2026-11-30",
+   "reason": "already on site (name match)"
+  },
+  "dice-clash": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Dice)"
+  },
+  "dice-million": {
+   "checked": "2026-12-17",
    "reason": "already on site (name match)"
   },
   "divine-queen-heart-of-ice-2": {
    "checked": "2026-11-23",
    "reason": "already on site (same official demo)"
   },
+  "dragon-age-hold-win": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
+  },
   "dragon-queen-megaways-tm": {
    "checked": "2026-12-10",
    "reason": "already on site (same official demo)"
+  },
+  "dragons-crash": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Casual)"
+  },
+  "easter-heist": {
+   "checked": "2026-12-17",
+   "reason": "already on site (name match)"
+  },
+  "easter-plinko": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Casual)"
   },
   "elden-ring": {
    "checked": "2026-12-10",
@@ -129,6 +193,10 @@
   "elements-of-power": {
    "checked": "2026-11-23",
    "reason": "not a slot (Casual)"
+  },
+  "elvis-frog-in-playamo": {
+   "checked": "2026-12-17",
+   "reason": "no demo ID"
   },
   "european-roulette": {
    "checked": "2026-12-14",
@@ -150,16 +218,48 @@
    "checked": "2026-11-23",
    "reason": "not a slot (Casual)"
   },
+  "football-plinko": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Casual)"
+  },
   "fortune-red-packets": {
    "checked": "2026-11-10",
+   "reason": "not a slot (Casual)"
+  },
+  "fortune-spin": {
+   "checked": "2026-12-17",
    "reason": "not a slot (Casual)"
   },
   "french-roulette": {
    "checked": "2026-12-14",
    "reason": "not a slot (Roulette)"
   },
+  "frozen-fruite": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
+  },
+  "fruit-million-easter": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
+  },
   "fruit-million-halloween": {
    "checked": "2026-11-30",
+   "reason": "already on site (same official demo)"
+  },
+  "fruit-million-oktoberfest": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
+  },
+  "fruit-million-st-patricks": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
+  },
+  "fruit-million-st-valentines": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
+  },
+  "fruit-million-summer": {
+   "checked": "2026-12-17",
    "reason": "already on site (same official demo)"
   },
   "fruit-million-xmas": {
@@ -174,9 +274,21 @@
    "checked": "2026-11-10",
    "reason": "already on site (same official demo)"
   },
+  "gemza-xmas": {
+   "checked": "2026-12-17",
+   "reason": "no demo ID"
+  },
   "gift-rush-merge-up": {
    "checked": "2026-11-23",
    "reason": "already on site (name match)"
+  },
+  "gift-x": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Casual)"
+  },
+  "gold-rush-frog": {
+   "checked": "2026-12-17",
+   "reason": "no demo ID"
   },
   "gold-rush-with-johnny-cash": {
    "checked": "2026-11-10",
@@ -186,6 +298,10 @@
    "checked": "2026-11-23",
    "reason": "already on site (same official demo)"
   },
+  "golden-pinata-hold-and-win": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Casual)"
+  },
   "grand-bufallo-hold-and-win": {
    "checked": "2026-12-10",
    "reason": "already on site (same official demo)"
@@ -193,6 +309,10 @@
   "grand-buffalo-hold-and-win-2": {
    "checked": "2026-12-14",
    "reason": "already on site (same official demo)"
+  },
+  "heads-and-tails": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Casual)"
   },
   "heads-and-tails-xy": {
    "checked": "2026-11-10",
@@ -206,21 +326,45 @@
    "checked": "2026-11-10",
    "reason": "not a slot (Scratch)"
   },
+  "ice-scratch-gold": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Scratch)"
+  },
   "ice-scratch-silver": {
    "checked": "2026-11-10",
    "reason": "not a slot (Scratch)"
+  },
+  "infinity-pull": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Casual)"
+  },
+  "jogo-do-bicho": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Lottery)"
   },
   "kicker-mania": {
    "checked": "2026-11-10",
    "reason": "not a slot (Casual)"
   },
+  "king-of-cash": {
+   "checked": "2026-12-17",
+   "reason": "no demo ID"
+  },
   "lady-wolf-moon-branded": {
    "checked": "2026-11-10",
    "reason": "robots.txt disallows"
   },
+  "limbo-xy": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Casual)"
+  },
   "luck-magic": {
    "checked": "2026-11-10",
    "reason": "already on site (same official demo)"
+  },
+  "luck-magic-scratch": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Scratch)"
   },
   "lucky-8-merge-up-tm": {
    "checked": "2026-11-10",
@@ -236,6 +380,10 @@
   },
   "lucky-ducky-x-mas-edition": {
    "checked": "2026-11-10",
+   "reason": "already on site (same official demo)"
+  },
+  "lucky-farm-bonanza-easter": {
+   "checked": "2026-12-17",
    "reason": "already on site (same official demo)"
   },
   "lucky-lady-clover": {
@@ -270,6 +418,10 @@
    "checked": "2026-11-10",
    "reason": "already on site (same official demo)"
   },
+  "mice-magic-wonder-spin": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
+  },
   "mine-gems": {
    "checked": "2026-11-10",
    "reason": "not a slot (Casual)"
@@ -294,6 +446,18 @@
    "checked": "2026-12-14",
    "reason": "not a slot (Cards)"
   },
+  "multihand-blackjack-pro": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Cards)"
+  },
+  "multihand-blackjack-pro-2": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Cards)"
+  },
+  "oof": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
+  },
   "open-it": {
    "checked": "2026-11-10",
    "reason": "not a slot (Casual)"
@@ -305,6 +469,10 @@
   "pandas-wealth": {
    "checked": "2026-12-10",
    "reason": "not a slot (Exclusive)"
+  },
+  "pavo-con-suerte": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
   },
   "penalty-duel": {
    "checked": "2026-12-10",
@@ -318,9 +486,21 @@
    "checked": "2026-11-30",
    "reason": "already on site (same official demo)"
   },
+  "plinko": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Casual)"
+  },
   "plinko-2": {
    "checked": "2026-11-10",
    "reason": "not a slot (Casual)"
+  },
+  "plinko-2-halloween": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Casual)"
+  },
+  "plinko-sugar": {
+   "checked": "2026-12-17",
+   "reason": "no demo ID"
   },
   "plinko-xy": {
    "checked": "2026-12-14",
@@ -337,6 +517,14 @@
   "robospin": {
    "checked": "2026-12-10",
    "reason": "not a slot (Casual)"
+  },
+  "rocket-dice": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Dice)"
+  },
+  "rocket-dice-xy": {
+   "checked": "2026-12-17",
+   "reason": "game details block not found (page layout changed?)"
   },
   "roda-do-poder": {
    "checked": "2026-11-30",
@@ -358,9 +546,29 @@
    "checked": "2026-11-10",
    "reason": "already on site (same official demo)"
   },
+  "scratch-alpaca-bronze": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Scratch)"
+  },
+  "scratch-alpaca-gold": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Scratch)"
+  },
   "scratch-alpaca-silver": {
    "checked": "2026-12-14",
    "reason": "not a slot (Scratch)"
+  },
+  "scratch-dice": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Scratch)"
+  },
+  "scroll-of-adventure": {
+   "checked": "2026-12-17",
+   "reason": "already on site (name match)"
+  },
+  "secret-bar-multidice-x": {
+   "checked": "2026-12-17",
+   "reason": "already on site (name match)"
   },
   "shark-e-spark-hold-win": {
    "checked": "2026-12-10",
@@ -374,6 +582,18 @@
    "checked": "2026-12-10",
    "reason": "already on site (same official demo)"
   },
+  "slot-machine-2": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
+  },
+  "slot-machine-st-patrick": {
+   "checked": "2026-12-17",
+   "reason": "no demo ID"
+  },
+  "slot-machine-st-valentine": {
+   "checked": "2026-12-17",
+   "reason": "no demo ID"
+  },
   "space-xy": {
    "checked": "2026-11-10",
    "reason": "not a slot (Casual)"
@@ -386,6 +606,14 @@
    "checked": "2026-11-30",
    "reason": "already on site (name match)"
   },
+  "stars-stripes-hold-and-win": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
+  },
+  "street-power": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Casual)"
+  },
   "sugar-plinko": {
    "checked": "2026-12-10",
    "reason": "not a slot (Casual)"
@@ -394,8 +622,24 @@
    "checked": "2026-12-10",
    "reason": "not a slot (Cards)"
   },
+  "tile-master": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Casual)"
+  },
+  "top-eagle": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Casual)"
+  },
   "totally-hot-2": {
    "checked": "2026-11-10",
+   "reason": "already on site (same official demo)"
+  },
+  "totally-hot-xmas": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
+  },
+  "totally-hot1": {
+   "checked": "2026-12-17",
    "reason": "already on site (same official demo)"
   },
   "train-heist-johnny-coin": {
@@ -410,12 +654,20 @@
    "checked": "2026-12-10",
    "reason": "not a slot (Casual)"
   },
+  "vave-crash": {
+   "checked": "2026-12-17",
+   "reason": "not a slot (Casual Exclusive)"
+  },
   "wheel-of-gods": {
    "checked": "2026-12-10",
    "reason": "not a slot (Casual)"
   },
   "wheel-of-power": {
    "checked": "2026-11-30",
+   "reason": "already on site (name match)"
+  },
+  "wild-cash-dice": {
+   "checked": "2026-12-17",
    "reason": "already on site (name match)"
   },
   "wild-coin-gold": {
@@ -425,6 +677,10 @@
   "wild-in-the-box": {
    "checked": "2026-11-30",
    "reason": "already on site (name match)"
+  },
+  "wild-millon": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
   },
   "wild-moon-thieves-x-mas": {
    "checked": "2026-11-23",
@@ -436,6 +692,10 @@
   },
   "witchcraft-riches": {
    "checked": "2026-11-10",
+   "reason": "no demo ID"
+  },
+  "zeus-sanctuary": {
+   "checked": "2026-12-17",
    "reason": "no demo ID"
   }
  },
@@ -620,17 +880,37 @@
    "checked": "2026-12-03",
    "reason": "no demo symbol (not a slot or not released)"
   },
+  "big-bass-crash": {
+   "checked": "2026-12-17",
+   "reason": "no demo symbol (not a slot or not released)"
+  },
   "big-bass-double-down-deluxe": {
    "checked": "2026-12-03",
+   "reason": "already on site (same official demo)"
+  },
+  "big-bass-hold-spinner": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
+  },
+  "big-bass-hold-spinner-megaways": {
+   "checked": "2026-12-17",
    "reason": "already on site (same official demo)"
   },
   "bigger-bass-splash": {
    "checked": "2026-12-03",
    "reason": "official data looks broken: page text describes Big Bass Splash, not Bigger Bass Splash"
   },
+  "da-vincis-treasure-slot": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
+  },
   "dragon-tiger": {
    "checked": "2026-12-03",
    "reason": "not a slot – two-card table game (baccarat variant)"
+  },
+  "duel-of-night-day": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
   },
   "dwarf-dragon": {
    "checked": "2026-12-03",
@@ -640,9 +920,25 @@
    "checked": "2026-12-03",
    "reason": "already on site (same official demo)"
   },
+  "floating-dragon-new-year-festival-ultra-megaways-hold-spin": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
+  },
+  "gem-horde": {
+   "checked": "2026-12-17",
+   "reason": "no demo symbol (not a slot or not released)"
+  },
+  "gems-bonanza-1000": {
+   "checked": "2026-12-17",
+   "reason": "no demo symbol (not a slot or not released)"
+  },
   "genie-triple-wish": {
    "checked": "2026-12-03",
    "reason": "no demo symbol (not a slot or not released)"
+  },
+  "good-luck-good-fortune": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
   },
   "great-great-ghosts": {
    "checked": "2026-12-10",
@@ -659,6 +955,10 @@
   "jewels-of-ra": {
    "checked": "2026-11-10",
    "reason": "no demo symbol (not a slot or not released)"
+  },
+  "jokers-jewels-hold-spin": {
+   "checked": "2026-12-17",
+   "reason": "already on site (same official demo)"
   },
   "lobster-bobs-sea-food-and-win-it": {
    "checked": "2026-12-03",
@@ -767,6 +1067,10 @@
   "9-coins-platinum-burning-board": {
    "checked": "2026-11-12",
    "reason": "not a slot (Reels / Lines:)"
+  },
+  "burning-sun-extremely-light": {
+   "checked": "2026-12-17",
+   "reason": "no official image"
   },
   "hot-slot-777-cash-out-burning-board": {
    "checked": "2026-11-12",

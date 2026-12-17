@@ -1,0 +1,66 @@
+{
+  "slug": "hacked-hand-of-anubis",
+  "name": "HACKED Hand of Anubis",
+  "provider": "hacksaw-gaming",
+  "rtp": 96.0,
+  "rtpVariants": [
+    94.0
+  ],
+  "volatility": "very-high",
+  "maxWin": 10000,
+  "releaseDate": "2026-12-11",
+  "releaseDatePrecision": "day",
+  "winType": "Cluster",
+  "mechanics": [
+    "cluster-pays",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins"
+  ],
+  "themes": [
+    "egypt",
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Hacked Mode",
+      "description": "Pressed on the Hacked Sign outside the grid; you pick which features and wins to show, then the game runs at extreme speed."
+    },
+    {
+      "name": "Soul Orbs",
+      "description": "Red and blue wilds that gain multipliers: red adds 1x per symbol in each cluster win, blue adds 1x per winning cluster."
+    },
+    {
+      "name": "Two free spins bonuses",
+      "description": "Three FS give Underworld, 10 spins with a progressive Global Multiplier under each reel; four FS give Judgment, 3 refilling spins with Crusher Blocks."
+    }
+  ],
+  "review": "HACKED Hand of Anubis is a Hacksaw Gaming slot that returns to the Egyptian afterlife with cluster wins and an optional speed mode, and the free demo on this page runs the full game, so you can try both before any money is involved.\n\nWins are paid in clusters. The headline addition is Hacked Mode, switched on with the button on the Hacked Sign outside the grid. Before activating it you choose which features and wins you want shown, and the game then runs at what Hacksaw calls extreme speed. The page presents it as a pace setting and says nothing about it changing the maths.\n\nSoul Orbs act as wilds and substitute for every symbol in the paytable. A red Soul Orb on the grid during a regular win gets a multiplier that increases by 1x for every symbol in each cluster win. A blue Soul Orb increases by 1x per winning cluster instead, so red Orbs favour big clusters and blue Orbs favour several separate ones.\n\nThree or more FS symbols trigger one of two bonuses. Three start Underworld, 10 free spins with a progressive Global Multiplier below each reel. Four start Judgment, 3 refilling free spins in which Crusher Blocks collect the values of Multiplier Blocks, and the count resets to 3 whenever a Multiplier Block, Multiplier Modifier Block or Crusher Block lands. The official page does not mention a bonus buy.\n\nHacksaw rates volatility 5 out of 5, its top level, caps the max win at 10,000x and lists two RTP versions, 96% and 94%. The casino picks the version, so check the info screen.\n\nIt suits experienced players who accept the studio's highest volatility rating. Newcomers to cluster games may prefer something rated in the middle of the scale.\n\n[Hand of Anubis](/slots/hacksaw-gaming/hand-of-anubis) is the original: our stored data has it at very high volatility with the same 10,000x ceiling, built on multiplier spots that persist through free spins rather than Soul Orbs. [Wings of Horus](/slots/hacksaw-gaming/wings-of-horus) stays in Egypt with a high volatility rating and a 15,000x cap.\n\nThe honest downside is Hacked Mode itself. Faster rounds make it easier to lose track of time and spend, so pair it with a session limit. The page also gives no grid size or minimum cluster size.",
+  "demoUrl": "https://static-live.hacksawgaming.com/3068/{version}/index.html?language=en&channel=desktop&gameid=3068&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
+  "pros": [
+    "Hacked Mode lets you choose what is shown and speed the game up",
+    "Red and blue Soul Orbs are wilds that build multipliers in two different ways",
+    "Underworld's Global Multiplier under each reel is progressive",
+    "Judgment's spin count resets to 3 when key blocks land",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Top 5/5 volatility on Hacksaw's own scale",
+    "Faster play in Hacked Mode makes spend harder to track",
+    "Official page gives no grid size or minimum cluster size",
+    "No bonus buy listed on the official page"
+  ],
+  "image": "/thumbs/hacksaw-gaming/hacked-hand-of-anubis.webp",
+  "related": [
+    "hand-of-anubis",
+    "wings-of-horus"
+  ],
+  "sources": [
+    "https://www.hacksawgaming.com/games/hacked-hand-of-anubis"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "addedAt": "2026-12-17",
+  "author": "editorial-team"
+}

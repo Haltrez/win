@@ -1,0 +1,64 @@
+{
+  "slug": "donny-dough-og",
+  "name": "Donny Dough OG",
+  "provider": "hacksaw-gaming",
+  "rtp": 96.0,
+  "rtpVariants": [
+    94.0,
+    92.0
+  ],
+  "volatility": "medium",
+  "maxWin": 2500,
+  "releaseDate": "2026-12-16",
+  "releaseDatePrecision": "day",
+  "winType": "Paylines",
+  "mechanics": [
+    "paylines",
+    "money-collect",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "LootLines",
+      "description": "Multi-Dough symbols are additive or multiplicative; on a win their values apply left to right and the total is multiplied by your bet."
+    },
+    {
+      "name": "Sticky Dough",
+      "description": "Three FS symbols give 10 free spins packed with Multi-Dough symbols that stay sticky until they are part of a win."
+    },
+    {
+      "name": "Strike Gold",
+      "description": "Four FS symbols give 10 free spins with Light Bulbs that light up and distribute more Multi-Dough symbols."
+    }
+  ],
+  "review": "Donny Dough OG is a Hacksaw Gaming slot that takes Donny back to what the studio calls his OG circus, and the free demo on this page runs the full game, so you can see how LootLines pay before you put real money in.\n\nWins are paid on paylines, and the core mechanic is LootLines. Multi-Dough symbols come in additive and multiplicative forms. When a win contains Multi-Dough symbols, their values are applied from left to right to determine the payout, and the final value is multiplied by your bet. Because the values are applied in order, where a multiplying symbol sits on the line changes the result.\n\nThree or more FS symbols landing at the same time trigger one of two bonus games. Three FS start Sticky Dough, 10 free spins packed with Multi-Dough symbols that stay sticky until they are part of a win. Four FS start Strike Gold, 10 free spins in which Light Bulbs light up and distribute more Multi-Dough symbols. The official page does not list the individual Multi-Dough values, retriggers or a bonus buy, so we do not quote any.\n\nHacksaw rates volatility 3 out of 5, caps the max win at 2,500x and lists RTP versions of 96%, 94% and 92%. The casino chooses which version it runs, so check the game's info screen before you play. The release date was 16 December 2026.\n\nIt suits players who liked the LootLines idea and want a mid-risk game with a lower ceiling. Anyone chasing very large multiples should look elsewhere, because 2,500x is a modest cap for this studio.\n\n[Donny Dough](/slots/hacksaw-gaming/donny-dough) is the game that introduced LootLines: our stored data lists it at medium volatility on a 5x4 grid with 14 paylines and a 10,000x max win, four times the OG ceiling. [Donny and Danny](/slots/hacksaw-gaming/donny-and-danny) also uses LootLines, adds Dollar-Reels and Booster symbols, and reaches 12,500x at medium volatility.\n\nThe honest downside is that cap. With 2,500x as the most a round can pay, the OG version trades the upside of its predecessors for a simpler two-bonus structure, and the official page gives no grid size or payline count to judge it by.",
+  "demoUrl": "https://static-live.hacksawgaming.com/2375/{version}/index.html?language=en&channel=desktop&gameid=2375&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
+  "pros": [
+    "LootLines apply Multi-Dough values left to right, so line position matters",
+    "Sticky Dough keeps Multi-Dough symbols in place until they are part of a win",
+    "Strike Gold's Light Bulbs add more Multi-Dough symbols during free spins",
+    "Mid-range 3/5 volatility on Hacksaw's own scale",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "2,500x cap is a quarter of the original Donny Dough's 10,000x",
+    "Casinos can run the 92% RTP version",
+    "Official page gives no grid size, payline count or Multi-Dough values",
+    "No bonus buy listed on the official page"
+  ],
+  "image": "/thumbs/hacksaw-gaming/donny-dough-og.webp",
+  "related": [
+    "donny-dough",
+    "donny-and-danny"
+  ],
+  "sources": [
+    "https://www.hacksawgaming.com/games/donny.dough-og"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "addedAt": "2026-12-17",
+  "author": "editorial-team"
+}

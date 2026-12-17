@@ -1,0 +1,66 @@
+{
+  "slug": "wasted-community-service",
+  "name": "Wasted - Community Service",
+  "provider": "nolimit-city",
+  "rtp": 96.04,
+  "volatility": "very-high",
+  "maxWin": 25187,
+  "releaseDate": "2026-12-15",
+  "releaseDatePrecision": "day",
+  "reels": "3-4-5-4-3-2",
+  "hitRate": 4.58,
+  "mechanics": [
+    "cascades",
+    "multipliers",
+    "free-spins",
+    "xbomb",
+    "xways",
+    "bonus-buy"
+  ],
+  "themes": [
+    "crime"
+  ],
+  "features": [
+    {
+      "name": "Total multiplier",
+      "description": "Every position has a value from 1 to 1,000; positions in a win add their values to a total multiplier used on the next avalanche."
+    },
+    {
+      "name": "xBomb",
+      "description": "Explodes when there are no wins, clearing its column and diagonals and adding each hit position's value to the total multiplier."
+    },
+    {
+      "name": "Three Nolimit Bonus rounds",
+      "description": "Three, four or five Bonus symbols give 6 Block Clean, 7 Truck Dump or 9 Trench Bury Spins, with the total multiplier kept."
+    }
+  ],
+  "review": "Wasted - Community Service is a Nolimit City slot about a fictional crew of offenders on garbage duty who treat their sentence as a chance to make evidence disappear, and the free demo on this page runs the full game, so you can judge the theme and the multiplier maths before playing for money.\n\nThe reels run 3-4-5-4-3-2, with the sixth reel locked. At the start of every spin each position gets a value of 1, 2, 3, 5, 10, 25, 100 or 1,000. Winning symbols explode and new ones fall in, and the values of positions that took part in a win are added to a total multiplier that applies to wins on the next avalanche. Some +1 positions are upgraded on the first drop, and another after each avalanche.\n\nxBombs explode when there are no wins, clearing their column and diagonals and adding every hit position's value to the total. Each Wild removed by a win or an xBomb doubles the total multiplier, and Spray Cans add a random 3-8 multiplier times their position value. xWays symbols reveal a paying symbol of size 2-4.\n\nThree, four or five Bonus symbols trigger 6 Block Clean Spins, 7 Truck Dump Spins or 9 Trench Bury Spins, with the total multiplier kept throughout. Optional extras include xRip, which unlocks the sixth reel but pays nothing below a threshold, Side Hustle add-on bets, xTra extra spins and boosters costing from 3x to 1,600x the bet.\n\nThe page lists 96.04% RTP, a 21.82% hit frequency, free spins once in 197 spins on average, a 25,187x max win and a 1 in 10.6 million chance of reaching it. Nolimit's volatility meter reads Extreme, very high in our data.\n\nIt suits experienced players who want one multiplier to build through a round. It is not for anyone uncomfortable with a crime theme or with volatility at this level.\n\n[The Cage](/slots/nolimit-city/the-cage) also pairs cascades with xBombs at high volatility and a 25,000x cap, while [Stockholm Syndrome](/slots/nolimit-city/stockholm-syndrome) is a very high volatility heist game reaching 28,873x.\n\nThe honest downside is how many optional costs sit around the base game; the demo is the place to learn which ones change the price of a spin.",
+  "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=Wasted&language=en&device=desktop",
+  "pros": [
+    "Position values from 1 to 1,000 feed one total multiplier",
+    "Each removed Wild doubles the total multiplier",
+    "Three bonus rounds keep the total multiplier for every spin",
+    "Studio publishes hit frequency (21.82%) and free spins frequency (1 in 197)",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Extreme volatility on Nolimit's own meter",
+    "1 in 10.6 million chance of the 25,187x max win",
+    "xRip pays nothing below its threshold",
+    "Boosters, Side Hustle and xTra add many ways to raise the cost",
+    "Crime theme about disposing of evidence will put some players off"
+  ],
+  "image": "/thumbs/nolimit-city/wasted-community-service.webp",
+  "related": [
+    "the-cage",
+    "stockholm-syndrome"
+  ],
+  "sources": [
+    "https://nolimitcity.com/games/wasted-community-service"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "addedAt": "2026-12-17",
+  "author": "editorial-team"
+}

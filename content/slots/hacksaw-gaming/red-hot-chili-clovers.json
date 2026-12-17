@@ -1,0 +1,65 @@
+{
+  "slug": "red-hot-chili-clovers",
+  "name": "Red Hot Chili Clovers",
+  "provider": "hacksaw-gaming",
+  "rtp": 96.0,
+  "rtpVariants": [
+    94.0,
+    92.0,
+    86.0
+  ],
+  "volatility": "medium",
+  "maxWin": 5000,
+  "releaseDate": "2026-12-10",
+  "releaseDatePrecision": "day",
+  "winType": "Paylines",
+  "mechanics": [
+    "paylines",
+    "reel-modifiers",
+    "money-collect",
+    "jackpot",
+    "free-spins"
+  ],
+  "themes": [],
+  "features": [
+    {
+      "name": "Chili Reels",
+      "description": "Chili Chambers can reveal Hot Chilis before a spin lands, turning reels into Chili Reels of Wilds, one paying symbol or Clovers."
+    },
+    {
+      "name": "Clover symbols",
+      "description": "Red Clovers show cash values up to 25x; each Gold Clover awards a unique Jackpot Board value as a multiple of your bet."
+    },
+    {
+      "name": "Two free spins bonuses",
+      "description": "Three FS give Blame the Flame, 10 spins with a higher chance of Chili Reels; four FS give Take It Chili, 10 spins with a progressive Jackpot Board."
+    }
+  ],
+  "review": "Red Hot Chili Clovers is a Hacksaw Gaming slot set in an inferno of flames, where red and gold clovers hide behind fuming Chili Reels, and the free demo on this page runs the full game, so you can learn the clover rules before playing for money.\n\nWins are paid on paylines. At the start of every spin, the Chili Chambers outside the grid can randomly reveal Hot Chilis and turn their reels into Chili Reels before any symbols land. A Chili Reel reveals a full reel of Wilds, a full reel of one regular paying symbol, or Clover symbols.\n\nClovers come in two colours. Red Clovers display cash values of up to 25x the bet. Each revealed Gold Clover is assigned one unique Jackpot value from the Jackpot Board, paid as a multiple of your bet. Clovers pay when they are revealed on a Chili Reel, and also when they sit outside a Chili Reel at the moment any Chili Reel reveals Clovers. The page does not list the Jackpot Board values.\n\nThree FS symbols trigger Blame the Flame, 10 free spins with a higher chance of activating Chili Reels. Four trigger Take It Chili, 10 free spins in which the Jackpot Board is progressive. Retriggers and a bonus buy are not mentioned.\n\nHacksaw rates volatility 3 out of 5, caps the max win at 5,000x and lists RTP versions of 96%, 94%, 92% and 86%. The casino chooses the version, so check the game info screen before you play.\n\nIt suits players who like cash-collect and jackpot features at a medium risk level. Anyone who wants every result to come from ordinary line wins may find the Chili Reel rules busy.\n\n[Croco Clover](/slots/hacksaw-gaming/croco-clover) is the closest relative: also rated medium in our data, with Jackpot Clovers paying one of five prizes from a Jackpot Sign, but a lower 2,500x cap and sticky multiplier wilds in its bonuses. Red Hot Chili Clovers doubles that ceiling and swaps wild multipliers for reel-wide reveals.\n\nThe honest downside is the RTP range. The lowest listed version is 86%, ten points below the top one, and the casino rather than the player decides which version is loaded.",
+  "demoUrl": "https://static-live.hacksawgaming.com/2876/{version}/index.html?language=en&channel=desktop&gameid=2876&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
+  "pros": [
+    "Chili Reels can turn whole reels into Wilds, one paying symbol or Clovers",
+    "Red Clovers carry cash values up to 25x",
+    "Gold Clovers each award a unique Jackpot Board value",
+    "Take It Chili makes the Jackpot Board progressive",
+    "Mid-range 3/5 volatility with a 5,000x ceiling"
+  ],
+  "cons": [
+    "Casinos can run versions as low as 86% RTP",
+    "Official page does not list the Jackpot Board values",
+    "Clover payout rules take a while to follow",
+    "No bonus buy listed on the official page"
+  ],
+  "image": "/thumbs/hacksaw-gaming/red-hot-chili-clovers.webp",
+  "related": [
+    "croco-clover"
+  ],
+  "sources": [
+    "https://www.hacksawgaming.com/games/red-hot-chili-clovers"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "addedAt": "2026-12-17",
+  "author": "editorial-team"
+}
