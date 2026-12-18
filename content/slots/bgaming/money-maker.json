@@ -31,14 +31,18 @@
       "description": "Double a win and keep the streak going."
     }
   ],
-  "review": "Three reels, one line, and banknotes instead of fruit. Each reel shows part of a bill, and completing a note across all three pays its value – the top note pays 1,000x.\n\nAfter any win you can flip a coin to double it and keep a streak going. Low volatility, a 1,000x cap and 97% RTP. Fast, bright and simple – perfect for a few quick demo spins.",
+  "review": "Money Maker is a BGaming slot that swaps fruit for banknotes on a three-reel, one-line machine, and the free demo on this page runs the complete game, so you can see how the bill fragments line up and try the heads-or-tails gamble before you play for money.\n\nBGaming's page describes a pay-on-line game with 3 reels and 1 win line. Each reel shows a fragment of a banknote, and completing a note across all three reels pays. Every note has its own colour, character and multiplier, and the top-value banknote pays 1,000x. The official feature list has no free spins, wilds, cascades or bonus round, so each spin is settled the moment the reels stop.\n\nAfter any win in the main game, a Gamble button next to Spin opens the Gamble round. Your current win becomes the stake, a coin is flipped, and you guess heads or tails. A correct guess lets you cash out or keep betting, and BGaming says the round can be played until the win reaches a quarter of the maximum win. Because the win itself is the stake, a wrong call costs it. Autoplay and a Quick Spin mode are also available.\n\nBGaming lists the RTP at 97.00%, low volatility and a maximum multiplier of 1,000x, all matching the stored data, with a release date of 10 June 2026. The page also lists a €250,000 cash limit on the maximum win.\n\nIt suits players who like old-style slots with nothing to learn and who value a high published return. It is a poor fit for anyone who wants features: apart from the optional gamble, nothing happens between spins.\n\n[Wild Cash](/slots/bgaming/wild-cash) is the closest relative on the site, another BGaming classic with a money theme, but it runs five paylines on a 3x3 grid and adds a bonus game that draws a random multiplier, with a listed 1,059x ceiling and very high volatility. [Fruit Million](/slots/bgaming/fruit-million) goes the other way, with 100 paylines, expanding wilds and a card gamble.\n\nThe honest downside is how little there is to the game: with one line and no bonus round, its appeal rests entirely on the banknote combinations and the gamble, and the 1,000x ceiling is modest.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "Lower volatility suits longer, steadier sessions",
+    "High 97.00% RTP published by BGaming",
+    "Low volatility rating from the studio",
+    "One line and three reels – nothing to learn",
+    "Heads-or-tails gamble after any win, up to a quarter of the max win",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Modest 1,000x max win",
+    "Modest 1,000x maximum multiplier",
+    "No free spins, wilds or bonus game",
+    "A single wrong call in the gamble loses the whole win",
     "Short-session results can differ widely from the RTP"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/MoneyMaker/FUN?server=demo",
@@ -48,8 +52,8 @@
     "https://bgaming.com/games/money-maker"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

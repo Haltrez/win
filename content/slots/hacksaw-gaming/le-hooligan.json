@@ -22,8 +22,8 @@
   ],
   "features": [
     {
-      "name": "Marked Squares",
-      "description": "Winning positions turn into squares that reveal Coins, Clovers and Buckets of Gold."
+      "name": "Golden Squares",
+      "description": "Winning positions become Golden Squares, which Rainbow symbols reveal as Coins, Clovers, Buckets or Global Buckets."
     },
     {
       "name": "Three bonus games",
@@ -34,15 +34,19 @@
       "description": "A higher max win than its 2,500x sister game, Le Football Fan."
     }
   ],
-  "review": "The swingier twin of Le Football Fan – same stadium, same Smokey rallying the crowd, but a much bigger ceiling. Cluster wins become Marked Squares that turn into Coins, Clovers and Buckets of Gold.\n\nThree, four or five FS symbols trigger one of three bonuses. Rated 3/5 with a 10,000x max – four times Le Football Fan's – and RTP versions of 96.34%, 94.23% and 92.17%. Pick this one if you love the theme but want a bigger top prize.",
+  "review": "Le Hooligan is a Hacksaw Gaming slot that puts Smokey, the Le series mascot, in the stands on match day, and the free demo on this page runs the complete game, so you can see how the Marked Squares and Rainbow reveals work before you put money on it.\n\nWins come from clusters, and the official page does not give a grid size. Every winning combination turns its positions into Golden Squares, which the page also calls Marked Squares. When a Rainbow symbol appears, it reveals Coins, Clovers, Buckets or Global Buckets in those squares. Hacksaw Gaming's summary is short: Coins pay prizes, Clovers boost values and Buckets collect rewards.\n\nThree, four or five FS symbols each trigger a different bonus. Luck of the Fan gives 8 free spins in which Marked Squares remain highlighted until they are activated. All That Glitters Is Gold gives 12 free spins in which the squares stay highlighted for the whole bonus. Treasure at the End of the Rainbow also gives 12 spins with the squares held throughout, and adds one Rainbow on every spin. The official page does not mention retriggers or a bonus buy.\n\nHacksaw Gaming's game data rates volatility at 3/5, lists a 10,000x maximum win and gives RTP versions of 96.34%, 94.23% and 92.17%, matching the stored figures. It was released on 8 June 2026.\n\nIts twin is [Le Football Fan](/slots/hacksaw-gaming/le-football-fan), released the same day with the same story, features and bonus rounds on the official page. The difference is the maths: Le Football Fan is rated 2/5 with a 2,500x ceiling, so Le Hooligan is the version to pick if you want the same game with a ceiling four times higher and more swing to match. [Le Bandit](/slots/hacksaw-gaming/le-bandit), the game that started the series, uses a similar golden-square and rainbow system and also lists a 10,000x ceiling.\n\nIt suits players who already enjoy the Le series and want a mid-volatility cluster game with a sizeable top prize. It is less suitable for anyone who wants a self-explanatory game: the official description is brief, and the interplay of Clovers and Buckets is easiest to learn in the demo.\n\nThe honest downside is the RTP range: the lowest version returns about four percentage points less than the top one, so check the game info for the version in use before playing for money.",
   "demoUrl": "https://static-live.hacksawgaming.com/2470/{version}/index.html?language=en&channel=desktop&gameid=2470&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "pros": [
-    "High 10,000x win ceiling",
-    "Lower volatility suits longer, steadier sessions",
+    "10,000x maximum win in Hacksaw Gaming's game data",
+    "Three bonus rounds, chosen by how many FS symbols land",
+    "Top bonus holds Marked Squares all round and adds a Rainbow every spin",
+    "Volatility rated 3/5 – a middle-ground option for the series",
     "Full game playable in the official free demo"
   ],
   "cons": [
     "Casinos can run versions as low as 92.17% RTP",
+    "Official page gives no grid size and only a brief feature description",
+    "No retriggers or bonus buy described on the official page",
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/hacksaw-gaming/le-hooligan.webp",
@@ -58,8 +62,8 @@
     "https://www.hacksawgaming.com/games/le-hooligan"
   ],
   "verified": true,
-  "lastVerified": "2026-11-11",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-11",
   "author": "editorial-team"
 }

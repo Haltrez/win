@@ -21,21 +21,26 @@
     },
     {
       "name": "Vault Meter",
-      "description": "The vault starts at 20x and grows by up to 12,500x from wild multipliers and up to 250x from scatters."
+      "description": "The vault starts at 20x, gains up to 12,500x when six wild multipliers land at once, and up to 250x from 3-5 scatters."
     },
     {
       "name": "Key Positions",
       "description": "Cleopatra symbols mark positions with keys, and marking all 20 pays the vault value at the end of the feature."
     }
   ],
-  "review": "Luxor of Cleopatra, from Pragmatic Play, puts the queen of Egypt at the centre of a free spins round with two goals running at once. Three to five lotus scatters award 10 free spins, where wild multipliers worth 2x can land.\n\nA vault beside the grid starts at 20x, and every landing of 1-6 wild multipliers adds a random value, with six at once able to add up to 12,500x; three or more scatters can add up to 250x as well. Meanwhile, the first free spin marks eight random positions on reels 2-4 with a key, and Cleopatra symbols mark more as the feature goes on. If all 20 positions are marked when the spins end, the vault is paid on top of the bonus win. RTP is 96.51%. The Luxor of Cleopatra slot suits players who enjoy a clear target to chase, and the free demo shows how close the keys get.",
+  "review": "Luxor of Cleopatra is a Pragmatic Play slot that puts the queen of Egypt at the centre of a free spins round with a vault to unlock, and the free demo on this page runs the complete game, so you can see how close the keys get before you play for money.\n\nThe official page concentrates almost entirely on the bonus. It does not describe the grid size, how base-game wins are formed or any base-game feature, so the demo's paytable is the place to check those. What it does confirm is that three to five lotus scatters trigger the bonus game with 10 free spins.\n\nDuring the free spins, wilds can carry a 2x multiplier. A vault sits to the left of the grid with a starting value of 20x. Landing one to six wild multipliers adds a random value to it, and six at once can add up to 12,500x; three to five scatters can also raise it by up to 250x. On the first free spin, eight random positions on reels 2-4 are marked with a key, and Cleopatra symbols that land mark more positions as the feature goes on. If all 20 positions are marked when the feature ends, the vault is paid in addition to the total bonus win. The page describes no vault payout otherwise.\n\nPragmatic Play lists the RTP at 96.51%, matching the stored figure. It publishes no volatility rating and no maximum win, so neither is listed here; the 12,500x on the official page is the most six wild multipliers can add to the vault, not a ceiling for the game.\n\nIt suits players who like a bonus round with a visible goal and enjoy tracking progress across a whole feature. It is a weaker fit for anyone who wants the base game to hold their interest, since everything the official page describes happens in the free spins.\n\n[Heart of Cleopatra](/slots/pragmatic-play/heart-of-cleopatra) takes the same queen to a 7x7 cluster grid with Money Spots that double with each win and hold through its free spins, with a listed 10,000x ceiling. [Eye of Cleopatra](/slots/pragmatic-play/eye-of-cleopatra) is a more traditional 5x4 Egyptian game.\n\nThe honest downside is the all-or-nothing vault: its value builds up in the meter, but it is paid only if all 20 key positions are marked, so a feature that ends one key short leaves the vault behind.",
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysladythf&lang=en&cur=USD&jurisdiction=99",
   "pros": [
+    "Vault starts at 20x and grows with every wild multiplier landing",
+    "Six wild multipliers at once can add up to 12,500x to the vault",
+    "Eight key positions are marked on the first free spin",
     "Above-average 96.51% RTP",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Vault pays only if all 20 positions are marked",
+    "Pragmatic Play doesn't publish volatility or a maximum win",
+    "Official page doesn't describe the grid or the base game",
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/pragmatic-play/luxor-of-cleopatra.webp",
@@ -44,8 +49,8 @@
     "https://www.pragmaticplay.com/en/games/luxor-of-cleopatra/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-04",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-12-04",
   "author": "editorial-team"
 }

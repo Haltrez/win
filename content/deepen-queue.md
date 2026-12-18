@@ -8,6 +8,17 @@ classics.
 ## Next
 (then the most-visited slot pages not done yet)
 
+## Done – 2026-12-18
+
+- hacksaw-gaming/great-game-rockies
+- hacksaw-gaming/le-hooligan
+- hacksaw-gaming/le-football-fan
+- bgaming/money-maker
+- bgaming/gemhalla-xtreme
+- pragmatic-play/the-dog-house-megaways-1000
+- pragmatic-play/mahjong-wins-triple-pot
+- pragmatic-play/luxor-of-cleopatra
+
 ## Done – 2026-12-17
 bgaming/fortune-trio-minions-of-fu
 bgaming/book-of-hidden-tombs
