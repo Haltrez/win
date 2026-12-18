@@ -32,13 +32,19 @@
       "description": "Frames stay highlighted throughout the bonus."
     }
   ],
-  "review": "Respins plus a coin reveal. Any win triggers a Goddess Respin and marks its symbols with Flaming Frames, and the respins continue while wins grow. If a Fortune symbol is on the grid when they end, every frame flips.\n\nFrames reveal bronze, silver or gold coins, shields that boost nearby or all coins, or amphoras that collect everything. In the Omen of War bonus, frames stay active after they're used, so the board fills up. A richer take on the Le Pharaoh idea. 15,000x max.",
+  "review": "Spear of Athena is a Hacksaw Gaming slot built around Athena, a respin chain and a coin reveal, and the free demo on this page runs the complete game, so you can see how the two features feed each other before you play for money.\n\nThe game uses a 6x5 grid with paylines. Any winning combination triggers a Goddess Respin, and the symbols in that win are marked with a Flaming Frame. As long as existing wins are extended or new ones appear, the respins continue and more frames are added. When the respins stop, a Fortune symbol on the grid activates every Flaming Frame. Frames reveal bronze, silver or gold coins, which pay instant cash prizes, Green or Red Shields, which boost the value of nearby coins or of all coins on the grid, or Amphoras, which collect and store the total value of all visible coins and other Amphoras.\n\nThere are three bonus games. Three FS scatters trigger Omen of War, 10 free spins in which Flaming Frames stay highlighted even after they have been activated. Four scatters trigger Siege of Troy, 10 free spins where at least one Shield is revealed whenever a Fortune symbol activates. Five scatters trigger the Hidden Epic Bonus, Athena Ascends, with 10 free spins and a Fortune symbol on every spin. The official page does not mention a bonus buy.\n\nHacksaw's page prints no RTP, volatility or maximum win. Our medium volatility rating comes from independent slot databases, not from the studio, and the 15,000x maximum win is our stored figure from the in-game rules.\n\nIt suits players who enjoy a grid that builds up and pays out in one reveal, and is a poor fit for anyone who prefers quick spins.\n\n[Le Pharaoh](/slots/hacksaw-gaming/le-pharaoh) is the clear template: Smokey's Egyptian game also turns wins into marked squares and reveals coins and clovers when a Rainbow lands, on the same 6x5 layout and with the same 15,000x ceiling. Spear of Athena swaps clovers for shields and amphoras.\n\nThe honest downside is that the frames are worthless without a Fortune symbol at the end of the respins, so a long chain can still finish with no reveal at all.",
   "pros": [
-    "Very high 15,000x win ceiling",
+    "Every win starts a Goddess Respin that can keep extending",
+    "Shields and Amphoras boost or collect coin values",
+    "Omen of War keeps frames active for the whole bonus",
+    "Athena Ascends puts a Fortune symbol on every spin",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP, volatility or max win printed on the official page",
+    "Medium volatility is a third-party figure",
+    "Frames only pay if a Fortune symbol is on the grid",
+    "Respins and reveals make each spin slow to resolve"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1938/{version}/index.html?language=en&channel=desktop&gameid=1938&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/spear-of-athena.webp",
@@ -48,8 +54,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

@@ -17,7 +17,7 @@
   "features": [
     {
       "name": "RotoGrid",
-      "description": "The grid rotates a quarter turn, up to three times per spin, creating new wins."
+      "description": "Each RotoGrid symbol turns the grid a quarter turn clockwise, paying new wins after each turn; up to 3 RotoGrid symbols can land on one spin."
     },
     {
       "name": "Connecting wilds",
@@ -28,13 +28,20 @@
       "description": "Turns every instance of a random low-paying symbol into wilds."
     }
   ],
-  "review": "Hacksaw's RotoGrid: every RotoGrid symbol turns the whole grid a quarter turn clockwise – up to three times a spin – which can create brand-new wins.\n\nAfter each turn, wilds on the same reel connect and fill everything between them, so repeated rotations can spread wilds all over. Might of Hercules can also strike once the grid settles, turning every copy of a random low symbol wild. Great if you like weird grids.",
+  "review": "Strength of Hercules is a Hacksaw Gaming slot built around a grid that turns on its side, and the free demo on this page runs the complete game, so you can watch the rotations play out before you play for money.\n\nIn the base game, each RotoGrid rotation turns the board a quarter turn clockwise, and new wins are paid before the next rotation starts. Up to three RotoGrid symbols can land on the same spin, and they activate one after another. After every rotation, wilds that share a reel connect and fill all the positions between them, and old and new wilds can link again after the next turn. Once the grid settles, Might of Hercules can turn every copy of one randomly chosen low-paying symbol into a wild.\n\nThree or four FS scatters open a Bonus Choice menu. With three you pick Labors, 10 free spins with a higher chance of RotoGrid and wild symbols and two or four extra spins for two or three more scatters, or Labyrinth, 8 free spins of a very different game. In Labyrinth, coins and FS symbols break through Cracked Stones and get stopped by Skull Blocks on their way down to a Treasure Chest under each reel. Adding coins from 1x to 100x and multiplying coins from x2 to x20 build each chest's value, collected FS symbols add a spin, and the grid can rotate to open new routes. Four scatters offer the Godly versions of both, with more RotoGrid and wild symbols in Godly Labors and higher coin values in Godly Labyrinth. The official page does not mention a bonus buy.\n\nHacksaw's page prints no RTP, volatility or maximum win. Our medium volatility rating and the 10,000x maximum win come from independent slot databases, not from the studio.\n\nIt suits players who like mechanics that reshape the board and a bonus menu with two genuinely different modes. It is a poor fit for anyone who wants a line game they can read at a glance.\n\n[Twisted Lab](/slots/hacksaw-gaming/twisted-lab) uses the same RotoGrid idea on a 5x5 grid with a 15,000x ceiling; Strength of Hercules adds connecting wilds and the Labyrinth chest bonus. [Army of Ares](/slots/hacksaw-gaming/army-of-ares) is the more direct Greek-myth alternative, built on expanding wild reels.\n\nThe honest downside is that none of the headline numbers come from Hacksaw itself, so the real risk level is uncertain.",
   "demoUrl": "https://static-live.hacksawgaming.com/1697/{version}/index.html?language=en&channel=desktop&gameid=1697&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "pros": [
+    "Each RotoGrid rotation can create brand-new wins on the same spin",
+    "Wilds on the same reel connect and fill the gap after every rotation",
+    "Bonus Choice between Labors free spins and the coin-collecting Labyrinth",
+    "Might of Hercules can turn every copy of a low symbol wild at once",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP, volatility or max win printed on the official page",
+    "Medium volatility and the 10,000x max win are third-party figures",
+    "Labyrinth chests only pay out at the end of the bonus",
+    "Rotating grid takes a few spins to follow"
   ],
   "image": "/thumbs/hacksaw-gaming/strength-of-hercules.webp",
   "related": [],
@@ -42,8 +49,8 @@
     "https://www.hacksawgaming.com/games/strength-of-hercules"
   ],
   "verified": true,
-  "lastVerified": "2026-11-11",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-11",
   "author": "editorial-team",
   "volatilitySource": "third-party",

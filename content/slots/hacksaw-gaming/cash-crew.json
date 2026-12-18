@@ -30,13 +30,19 @@
       "description": "x4 and higher reveal only when cash is collected."
     }
   ],
-  "review": "A 5x5 heist where multiplier wilds multiply each other on a line – x2 up to x25 – instead of adding. They have a second job too: when a Grab 'Em symbol lands, every cash symbol in the 3x3 around a multiplier gets that multiplier.\n\nMultipliers of x4 and above land as question marks and only reveal when cash is collected, so there's always a moment of suspense. Two bonus modes build on the collect system. 10,000x max.",
+  "review": "Cash Crew is a Hacksaw Gaming slot about planning and pulling off a heist, and the free demo on this page runs the complete game, so you can see how the multipliers and cash collect fit together before you play for money.\n\nIt is a 5-reel, 5-row game with payline wins. Multiplier symbols are wilds that substitute for any paying symbol, with values from x2 to x10, x15, x20 or x25. If two or more sit on the same payline, their values are multiplied together rather than added. Any Multiplier of x4 or higher lands showing a question mark and only reveals its value when Cash is collected.\n\nCash symbols carry values from 1x up to 500x and are collected when a Grab 'em scatter lands at the same time as at least one of them. That is where the Multipliers do their second job: every collected Cash symbol in the 3x3 area around a Multiplier is multiplied, and a Cash symbol next to more than one Multiplier is multiplied by each of them.\n\nThree FS scatters start The Vault with 6 free spins and better odds of more Cash and Multiplier symbols at higher values. Every position where a Multiplier lands becomes activated, and a random Multiplier lands there on every remaining spin. Stopwatch symbols add 1 to 6 extra spins. Four FS scatters start The High-Security Vault with 9 free spins, the same rules and a minimum Cash value of 5x.\n\nHacksaw gives a 10,000x max win, reachable in all game modes. The page prints no RTP or volatility, and our data has neither.\n\nIt suits players who like collect mechanics with a multiplier twist, since one well-placed x25 can affect both a payline and the cash around it. Players who prefer a single, simple win type may find the two jobs of each Multiplier hard to track.\n\n[Chaos Crew](/slots/hacksaw-gaming/chaos-crew) uses the same idea of line multipliers that multiply each other on a 5x5 grid, without the cash collect, and [Donny Dough](/slots/hacksaw-gaming/donny-dough) builds its wins from valued symbols on LootLines.\n\nThe honest downside is that Cash symbols pay nothing unless a Grab 'em scatter lands on the same spin, so a grid full of cash without one is wasted.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Multiplier wilds multiply each other on the same payline",
+    "Multipliers also boost collected Cash in a 3x3 area",
+    "Activated Multiplier positions stay live for the whole bonus",
+    "High-Security Vault sets a 5x minimum on every Cash symbol",
+    "10,000x max win reachable in all game modes"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP or volatility printed on Hacksaw's page",
+    "Cash pays nothing without a Grab 'em scatter",
+    "The Vault starts with only 6 free spins",
+    "Two roles for each Multiplier take time to follow"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1456/{version}/index.html?language=en&channel=desktop&gameid=1456&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/cash-crew.webp",
@@ -46,8 +52,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

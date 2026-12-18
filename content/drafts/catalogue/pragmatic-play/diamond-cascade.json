@@ -1,0 +1,62 @@
+{
+  "slug": "diamond-cascade",
+  "name": "Diamond Cascade",
+  "provider": "pragmatic-play",
+  "rtp": 96.06,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-07-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "cluster-pays",
+    "tumble",
+    "progressive-multiplier",
+    "free-spins"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Colour Clusters",
+      "description": "Five or more jewels with the same background colour in a cluster explode and trigger a cascade."
+    },
+    {
+      "name": "Colour Tumble Multiplier",
+      "description": "For every 20 symbols collected, a 1x multiplier is added to the reels until no more clusters form."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more diamond Scatter symbols trigger free spins, where the Colour Tumble multiplier also applies."
+    }
+  ],
+  "review": "Diamond Cascade is a Pragmatic Play slot built around clusters of precious gems, and the free demo on this page runs the complete game, so you can see how its colour-based multiplier builds before you play for money.\n\nWins come from clusters rather than paylines. At least five jewels with the same background colour have to connect in a cluster to pay, and when they do the symbols explode and trigger a cascade that brings new symbols onto the grid. Matching is framed by background colour, so watch the colour behind each gem. The page doesn't state the grid size.\n\nThe multiplier is tied to those cascades. For every 20 symbols collected, a 1x multiplier is added to the reels, and it keeps building until no more clusters form. Pragmatic Play calls this the Colour Tumble multiplier. The page doesn't say what value the multiplier starts from, whether it has a ceiling or exactly how it is applied to wins.\n\nHitting three or more diamond Scatter symbols triggers the free spins feature, where the Colour Tumble multiplier also applies. The official page gives no number of free spins, no retrigger rule and no bonus buy.\n\nPragmatic Play lists the RTP at 96.06%. The studio doesn't give a volatility rating for Diamond Cascade and publishes no maximum win on its page, so neither is listed here.\n\nIt suits players who enjoy cluster games where long cascade chains build toward a reward. It is a weaker fit for anyone who wants a bonus round that plays differently from the base game.\n\n[Gems Bonanza](/slots/pragmatic-play/gems-bonanza) is the more elaborate gem cluster game on the site, with a map of winning positions on an 8x8 grid that unlocks spin features. [Cosmic Clusters!](/slots/pragmatic-play/cosmic-clusters) is another cluster game where tumbles do more than refill the grid, adding money symbols and wilds as the chain goes on.\n\nThe honest downside is how little the official page says. A multiplier that grows by 1x for every 20 symbols collected needs long cascade chains to reach a meaningful size, and with no free spins count or multiplier ceiling published, the demo has to fill in almost every number.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs50dmdcascade&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Clusters of five or more matching colours explode and cascade",
+    "A 1x multiplier is added for every 20 symbols collected",
+    "Colour Tumble multiplier also applies during free spins",
+    "Single, easy-to-follow mechanic",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Multiplier grows slowly, by 1x per 20 symbols",
+    "Official page gives no free spins count, grid size or multiplier ceiling",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win",
+    "No bonus buy mentioned on the official page"
+  ],
+  "image": "/thumbs/pragmatic-play/diamond-cascade.webp",
+  "related": [
+    "gems-bonanza",
+    "cosmic-clusters",
+    "gem-elevator"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/diamond-cascade/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

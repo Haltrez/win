@@ -28,16 +28,21 @@
     },
     {
       "name": "Booster symbols",
-      "description": "Increase values in the higher bonus tiers."
+      "description": "Each Booster that lands removes the lowest value from the Cash Board."
     }
   ],
-  "review": "Both Cash Kings in one game. Donny symbols build LootLines – three or more on a winning line each pick a value from the Cash Board, and the line pays their total. Danny symbols expand into Dollar-Reels after regular wins.\n\nEvery spot on a Dollar-Reel shows a multiplier and can join a LootLine, so the two characters make each other stronger. Booster symbols push values higher in the Make It Reign and Cash Kings Forever bonuses. 12,500x max.",
+  "review": "Donny and Danny is a Hacksaw Gaming slot that puts both Cash Kings in one game, and the free demo on this page runs the full game, so you can see how the two characters work together before you play for money.\n\nHacksaw's page describes two core mechanics. LootLines come from Donny: a LootLine forms when a winning payline holds at least three Donny symbols, or at least three symbols made up of Donny and Danny. Each Donny symbol picks a random value from the Cash Board, and the LootLine pays according to the values of the symbols in the win, as multiples of the bet.\n\nDollar-Reels come from Danny. After all regular wins are collected, Danny symbols expand upward to the top of the grid. Every position a Dollar-Reel covers reveals a multiplier, up to x10, and the whole Dollar-Reel can be part of a LootLine. That is where the two characters combine: Donny symbols bring Cash Board values, and a Dollar-Reel on the same line brings its multipliers into the same win.\n\nLanding three or more FS symbols at the same time triggers one of three bonus games. The official page names two of them, Make It Reign and Cash Kings Forever, and says that in both, a Booster symbol removes the lowest value from the Cash Board when it lands, which leaves only higher values for Donny symbols to pick. The page doesn't list how many free spins each bonus gives or which scatter count leads to which bonus, so the demo's rules screen is the place to check.\n\nHacksaw's page prints no RTP, volatility, grid size or max win. The 5x5 grid and 12,500x max win in our data aren't stated on the official page, and the medium volatility rating comes from independent slot databases rather than the studio.\n\nIt suits players who already know LootLines and want an extra layer on top. It is a harder start for newcomers, since Cash Board values and Dollar-Reel multipliers both feed into one line.\n\n[Donny Dough](/slots/hacksaw-gaming/donny-dough) is the original LootLines game with fixed Multi-Dough values, and [Danny Dollar](/slots/hacksaw-gaming/danny-dollar) is Danny's own game, built on Dollar-Reels and a global multiplier that climbs through its bonus.\n\nThe honest downside is that the official page is thin on detail, so the bonus rules have to be learned from the game itself.",
   "pros": [
-    "High 12,500x win ceiling",
-    "Full game playable in the official free demo"
+    "LootLines and Dollar-Reels combine on the same payline",
+    "Dollar-Reels show a multiplier of up to x10 on every position",
+    "Booster symbols strip the lowest Cash Board values in two bonuses",
+    "Three bonus games to work towards"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP, volatility, grid size or max win on Hacksaw's page",
+    "12,500x max and medium volatility aren't confirmed by the studio",
+    "Official page doesn't explain the bonus triggers in detail",
+    "Two value systems on one line make wins harder to read"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/2004/{version}/index.html?language=en&channel=desktop&gameid=2004&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/donny-and-danny.webp",
@@ -50,8 +55,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

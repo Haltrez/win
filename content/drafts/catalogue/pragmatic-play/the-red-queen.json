@@ -1,0 +1,62 @@
+{
+  "slug": "the-red-queen",
+  "name": "The Red Queen",
+  "provider": "pragmatic-play",
+  "rtp": 96.06,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-03-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "free-spins",
+    "respins",
+    "grid-expansion"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Queen Respin",
+      "description": "A queen respin can grant wilds across the reels in the base game and free spins."
+    },
+    {
+      "name": "Sixth Reel",
+      "description": "A sixth reel can be unlocked, adding to the 5x3 grid."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three scatters award five free spins with an extra row on top, turning the grid into 5x4."
+    }
+  ],
+  "review": "The Red Queen is a Pragmatic Play slot that borrows familiar literary characters, the white rabbit, the kooky hatter and the queen herself, and the free demo on this page runs the complete game, so you can see how its base-game features combine before you play for money.\n\nIt plays on 5×3 reels. The character symbols are joined by a wild that substitutes for every symbol except the scatters. The official page mentions winning ways but does not give a number, and it does not list symbol pays, so check the demo's paytable for those.\n\nThe base game carries several features of its own. Stacked symbols can boost the winning ways, a queen respin can grant wilds across the reels, and a sixth reel can be unlocked, widening the grid. The page does not explain what triggers the queen respin or the sixth reel, so the demo's game rules are the best place to see how they work.\n\nThree scatters award five free spins. In the bonus an extra row is added on top of the board, turning the game into a 5×4 slot with more room for winning combinations. The base-game features, stacked symbols, the queen respin and the sixth reel, are all present in the free spins as well.\n\nPragmatic Play lists the RTP at 96.06%. It gives no volatility rating and publishes no maximum win.\n\nThe game suits players who like a base game with several ways to change the grid, rather than waiting on a single bonus. It is a weaker fit for players who want a long bonus round, since five free spins is a short feature and the page mentions no retriggers or multipliers.\n\n[Aladdin and the Sorcerer](/slots/pragmatic-play/aladdin-and-the-sorcerer) is a similar fantasy game where two rival wizards add random wilds during play. [Madame Destiny](/slots/pragmatic-play/madame-destiny) keeps to a simpler 5x3 format, with a free spins round built on fixed multipliers.\n\nThe honest downside is the short bonus: five free spins with no multiplier mentioned leaves the round relying on the extra row and the base-game features landing together, and the official page gives no detail on what sets those features off.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysredqueen&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Queen respin can grant wilds across the reels",
+    "A sixth reel can be unlocked",
+    "Extra row turns free spins into a 5x4 game",
+    "Base-game features carry into the free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Only five free spins from three scatters",
+    "No multipliers mentioned on the official page",
+    "Triggers for the respin and sixth reel aren't explained officially",
+    "No volatility rating or maximum win published"
+  ],
+  "image": "/thumbs/pragmatic-play/the-red-queen.webp",
+  "related": [
+    "aladdin-and-the-sorcerer",
+    "madame-destiny",
+    "twilight-princess"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/the-red-queen/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

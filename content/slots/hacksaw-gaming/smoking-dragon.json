@@ -31,13 +31,19 @@
       "description": "Double their multiplier on every row cascade."
     }
   ],
-  "review": "Instead of a normal tumble, this has a Row Cascade: after a win, the bottom row disappears, everything drops down one row, and a fresh row falls in at the top. It keeps going while the win stays, grows, or new ones appear.\n\nWilds land with 2x to 100x adding multipliers, and Epic Wilds double their multiplier on every row cascade – so one landing near the top can grow a lot on the way down. Easy to follow. 10,000x max.",
+  "review": "Smoking Dragon is a Hacksaw Gaming slot about a dragon waking from a long sleep, and the free demo on this page runs the complete game, so you can watch its row-by-row cascade before you play for money.\n\nOn its 5x4 payline grid, after a win the whole bottom row is removed, every other symbol moves down one row and new symbols fill the top row. A new Row Cascade follows whenever the same win is still on the grid, the same win grows or new wins appear. Wilds and Epic Wilds can land plain or with an additive multiplier of 2x to 100x, and several in one win add together. Epic Wilds are the key piece: their multiplier doubles on every Row Cascade they are part of. Three Dragon Eggs landing together pay an instant 500x, then go inactive until the cascades clear them.\n\nThere are three bonus games. Three FS scatters trigger Puff of Luck, 10 free spins with a higher chance of wilds, Epic Wilds and Dragon Eggs. Four scatters trigger Smoldering Riches, which adds a Multiplier Bar setting the lowest multiplier any landing wild can have; it starts at 1x and moves up a level every 10 Row Cascades, through 2x, 5x, 10x and 15x to 25x. In both rounds two or three more scatters add two or four spins. Five scatters trigger the epic bonus, Fire and Fortune, with the Smoldering Riches rules, a win and a wild on every spin, and the bar starting at 5x. The official page does not mention a bonus buy.\n\nHacksaw's page prints no RTP, volatility or maximum win. Our data holds no volatility rating, and the 10,000x maximum win is our stored figure from the in-game rules.\n\nIt suits players who like cascades but want something easier to follow than cluster tumbles, and is a poor fit for anyone who wants a published risk rating.\n\n[Dragon's Domain](/slots/hacksaw-gaming/dragons-domain) is the natural comparison: a 6x5 scatter-pays cascade game whose wild multipliers grow with each cascade but burn out after a few wins. [Eye of Medusa](/slots/hacksaw-gaming/eye-of-medusa) is another cascade twist.\n\nThe honest downside is that the Epic Wild doubling only works while the cascade keeps going, so one that lands when the chain is about to end adds little.",
   "pros": [
-    "High 10,000x win ceiling",
+    "Epic Wild multipliers double on every Row Cascade they join",
+    "Three Dragon Eggs pay an instant 500x",
+    "Smoldering Riches bar lifts the minimum wild multiplier as high as 25x",
+    "Fire and Fortune gives a win and a wild on every spin",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No volatility rating published or stored",
+    "No RTP or max win printed on the official page",
+    "Wild multipliers stop growing as soon as the cascade ends",
+    "Multiplier Bar needs 10 Row Cascades per level"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1981/{version}/index.html?language=en&channel=desktop&gameid=1981&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/smoking-dragon.webp",
@@ -47,8 +53,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

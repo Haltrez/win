@@ -1,0 +1,64 @@
+{
+  "slug": "fat-panda",
+  "name": "Fat Panda",
+  "provider": "pragmatic-play",
+  "rtp": 96.07,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-06-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "free-spins",
+    "reel-modifiers",
+    "expanding-wilds",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "asian",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Feature Reel",
+      "description": "A special reel at the top can award different features during gameplay, including expanding wilds."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more scatter symbols unlock the free spins bonus round."
+    },
+    {
+      "name": "Bonus Awards",
+      "description": "In the bonus, the special reel can award more free spins and sticky wilds."
+    }
+  ],
+  "review": "Fat Panda is a Pragmatic Play slot with an Asian theme, and the free demo on this page runs the complete game, so you can see what its special reel awards before you play for money.\n\nThe 5x3 reels carry traditional lanterns, decorative fans and drums, along with scatter symbols. The official page doesn't say whether wins are paid on paylines or by ways, or how many there are, so check the demo's paytable for the pay structure.\n\nThe game's main feature is a special reel at the top of the grid. According to the official text, it can award different features during gameplay, and expanding wilds are the one it names for the base game. The page doesn't list the full set of possible features or explain how the reel decides which one to give.\n\nThree or more scatters unlock the free spins bonus round. Inside the bonus, the special reel can also award more free spins and sticky wilds, which stay in place to boost win potential for the rest of the round. The page doesn't give the starting number of free spins or how many extra spins can be added, and no bonus buy is mentioned.\n\nPragmatic Play lists the RTP at 96.07%. The studio doesn't give a volatility rating and doesn't publish a maximum win for this game, so neither is listed here.\n\nIt suits players who like a classic five-reel layout with one extra element to watch, since the top reel adds something on top of ordinary spins. It is a weaker fit for anyone who wants bonus maths spelled out, because the official page gives no figures beyond the three-scatter trigger.\n\n[Lucky Panda](/slots/pragmatic-play/lucky-panda) is the other panda game from Pragmatic Play on the site, and it leans on a multiplier symbol rather than a feature reel. [Happy Dragon](/slots/pragmatic-play/happy-dragon) is closer in structure, with extra multiplier reels below the grid working alongside expanding dragon wilds.\n\nThe honest downside is the vague feature reel. It is the centrepiece of the game, yet the official text names only expanding wilds, more free spins and sticky wilds, without saying how the outcomes are chosen or how much each one is worth to a spin.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20beefed&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Special top reel can award features during gameplay",
+    "Expanding wilds among the top-reel awards",
+    "Three or more scatters trigger free spins",
+    "Extra free spins and sticky wilds possible in the bonus",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't list every feature the top reel can award",
+    "No starting free spins count given",
+    "Pay structure (lines or ways) isn't stated",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/fat-panda.webp",
+  "related": [
+    "lucky-panda",
+    "happy-dragon",
+    "3-dancing-monkeys"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/fat-panda/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

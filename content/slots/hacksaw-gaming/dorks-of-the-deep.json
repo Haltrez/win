@@ -31,13 +31,19 @@
       "description": "Several wild reels in one win add together."
     }
   ],
-  "review": "An underwater cartoon where treasure chests expand into full wild reels when that completes a win. Each reel shows one of three characters with its own multiplier range: the Octopus (2x–9x), the Mermaid (10x–20x) and the Ocean King (25x–200x).\n\nSeveral wild reels in one win add together, so an Ocean King next to a Mermaid is a great result. You always know what each character is worth. Cheerful and easy to follow, with a 10,000x max.",
+  "review": "Dorks of the Deep is a Hacksaw Gaming slot set in a cartoon underwater world, and the free demo on this page runs the full game, so you can watch the treasure chests turn into wild reels before you play for money.\n\nOur data lists a 5x4 paylines grid. When a Treasure Chest lands, it expands into a Wild Reel if that expansion would make it part of a win. Only one chest can land per reel at a time. Each expanded reel shows one of three characters with its own multiplier tier: the Octopus at 2x to 9x, the Mermaid at 10x, 15x or 20x, and the Ocean King at 25x, 50x, 100x or 200x. Every position on the reel counts as wild, and if two or more Wild Reels are in the same win, their multipliers are added together.\n\nThree FS scatters trigger Deep Blue, 10 free spins in which every chest expands whether or not it makes a win. Expanded reels reveal zero to three lives and stay sticky while they have lives, losing one at the start of each spin and taking a new random multiplier from any tier. If a sticky reel still has lives after the last free spin, Last Chance keeps the round going with respins until none are left. Four scatters trigger Down Under, where a sticky reel never drops below the tier it first revealed. Five trigger Hidden Treasures, which keeps two expanded Wild Reels on the grid at all times until the bonus ends. In every bonus, two more scatters add 2 spins and three add 4.\n\nHacksaw's page prints no RTP, volatility or max win for this game. The 10,000x max win in our data isn't stated on the official page, and the medium volatility rating comes from independent slot databases, not the studio.\n\nIt suits players who like plain line wins with clear multiplier tiers and a bonus that builds through sticky reels. It is less suited to anyone who wants cascades or cluster pays.\n\n[Densho](/slots/hacksaw-gaming/densho) uses the same expanding wild reel idea with three grades of symbol and upgrade trackers in free spins, while [Octo Attack](/slots/hacksaw-gaming/octo-attack) swaps the reels for ink stains on a cascading grid.\n\nThe honest downside is that in the base game a chest only expands when it completes a win, so a chest that lands without a matching line does nothing.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Three clear multiplier tiers, up to 200x on the Ocean King",
+    "Several Wild Reels in one win add their multipliers together",
+    "Sticky Wild Reels with lives in every bonus",
+    "Last Chance respins keep the bonus alive while reels have lives",
+    "Hidden Treasures keeps two Wild Reels on the grid throughout"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP, volatility or max win on Hacksaw's page",
+    "10,000x max and medium volatility aren't confirmed by the studio",
+    "Base game chests do nothing unless they complete a win",
+    "Sticky reels take a new random multiplier each spin, which can drop"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1430/{version}/index.html?language=en&channel=desktop&gameid=1430&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/dorks-of-the-deep.webp",
@@ -47,8 +53,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

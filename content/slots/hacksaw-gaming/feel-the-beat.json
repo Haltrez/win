@@ -29,13 +29,19 @@
       "description": "Bonus rounds with improved Speaker chances."
     }
   ],
-  "review": "A 5x5 party game where the Speaker does the heavy lifting. When speakers land on at least two different reels, every winning line connecting them lights up, and every symbol on those lines – wilds, FS symbols, the speakers – flips into the same paying symbol.\n\nTwo speakers on the same reel do nothing, so position matters. One flip can turn a small connection into several full lines. Bright visuals, pumping soundtrack, 10,000x max in every mode. Worth a few spins just to watch it work.",
+  "review": "Feel the Beat is a Hacksaw Gaming slot set at a neon dance party, and the free demo on this page runs the complete game, so you can see how the Speakers rewrite the grid before you play for real money.\n\nHacksaw describes it as a 5x5 game, and our data lists payline wins. The main feature is the Speaker symbol. When Speakers land on at least two different reels, every winning payline that connects them is identified and the Speaker Mechanic activates: every symbol on those lines, including Wilds, FS symbols and the Speakers themselves, flips into the same paying symbol. If two Speakers land on the same reel during a spin that activates the mechanic, they fill the gap between them with more Speakers, which opens up extra lines. An FS symbol that gets flipped still counts towards a bonus.\n\nThe X Symbol adds a Global Multiplier. It activates when there is a win on the grid and reveals 2x up to 200x, which is applied to the total win for that spin.\n\nThree FS scatters trigger Pump Up the Jam! with 10 free spins, where the base game mechanics are more likely to activate and the Speaker Mechanic can also flip symbols into wilds. Four trigger Get Your Booty on the Floor! with 10 free spins: every X Symbol that lands adds its value to the Global Multiplier, which multiplies a spin's total win whenever a win and an X Symbol are on the grid together. Two or three extra FS symbols add two or four spins.\n\nHacksaw's page confirms a 10,000x maximum win in all game modes but prints no RTP or volatility. The high volatility rating in our data comes from independent slot databases, not from the studio.\n\nIt suits players who like features that transform the whole grid in one go. It is a weaker fit for anyone who prefers plain lines they can follow without stopping to see what flipped.\n\n[Evil Eyes](/slots/hacksaw-gaming/evil-eyes) also rewrites the grid, by spreading a winning symbol to the edge, but uses ways instead of paylines.\n\nThe honest downside is that in the base game the X Symbol's multiplier only applies to the spin it lands on, and the Global Multiplier only grows in the four-scatter bonus.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Speaker Mechanic flips whole winning lines into one symbol",
+    "X Symbol multipliers of up to 200x on a spin's total win",
+    "Flipped FS symbols still count towards a bonus",
+    "Growing Global Multiplier in Get Your Booty on the Floor!",
+    "10,000x max win confirmed by Hacksaw in all game modes"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP or volatility printed on Hacksaw's page",
+    "High volatility rating comes from third-party databases",
+    "Speakers need to land on at least two different reels",
+    "Base game multipliers don't carry over between spins"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1372/{version}/index.html?language=en&channel=desktop&gameid=1372&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/feel-the-beat.webp",
@@ -45,8 +51,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

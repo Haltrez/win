@@ -1,0 +1,56 @@
+{
+  "slug": "the-knight-king",
+  "name": "The Knight King",
+  "provider": "pragmatic-play",
+  "rtp": 96.05,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-03-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Full-Screen Symbol",
+      "description": "During any base-game spin, one symbol can be chosen randomly to fill the entire screen."
+    },
+    {
+      "name": "Special Symbol Free Spins",
+      "description": "Three or more scatters award seven free spins, where a randomly chosen special symbol increases in value with every win."
+    }
+  ],
+  "review": "The Knight King is a Pragmatic Play slot set on a mythical quest of heroes, dragons and shields, and the free demo on this page runs the complete game, so you can see its symbol-boosting bonus before you play for real money.\n\nIt plays on 5×3 reels, with a wild joining the hero, dragon and shield symbols. The official page does not give the number of paylines or the symbol pays, so the demo's paytable is where to check those.\n\nThe base game has one surprise feature: on any spin, one symbol can be chosen at random to fill the entire screen. A full screen of a single symbol covers every position on the grid, so the result depends on which symbol the game picks. The page does not say how this feature is triggered or which symbols can be chosen.\n\nAt least three scatters award seven free spins. At the start of the round, one symbol is randomly chosen as a special symbol for the whole bonus, and every win made increases its value, so prizes can grow sharply as the feature goes on. The official page does not say how much the value rises with each win or whether the round can be retriggered.\n\nPragmatic Play lists the RTP at 96.05%. It gives no volatility rating and publishes no maximum win.\n\nIt suits players who like a short, focused bonus where one symbol becomes the star, and a base game with a single big surprise rather than a list of small modifiers. It is a weaker fit for anyone who wants a longer feature, since seven free spins is a compact round and the page describes no way to add more.\n\n[Excalibur Unleashed](/slots/pragmatic-play/excalibur-unleashed) is a fellow fantasy quest where wild reels stick through the free spins and their multiplier climbs with each win they are part of. [Dwarf & Dragon](/slots/pragmatic-play/dwarf-and-dragon) also mixes fantasy and dragons, on a 5x4 grid with splitting symbols and wild multipliers.\n\nThe honest downside is how much rests on the random choice of special symbol in the free spins: the official page gives no figures for how its value grows, so it is impossible to judge from the description alone what a strong round looks like.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20sknights&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Random full-screen symbol feature in the base game",
+    "Special symbol's value increases with every win in free spins",
+    "Seven free spins from three or more scatters",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Only seven free spins",
+    "Official page gives no figures for the special symbol's growth",
+    "No volatility rating or maximum win published",
+    "Paylines aren't stated officially"
+  ],
+  "image": "/thumbs/pragmatic-play/the-knight-king.webp",
+  "related": [
+    "excalibur-unleashed",
+    "dwarf-and-dragon",
+    "power-of-merlin-megaways"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/the-knight-king/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

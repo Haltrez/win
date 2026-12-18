@@ -1,0 +1,57 @@
+{
+  "slug": "mochimon",
+  "name": "Mochimon",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-02-01",
+  "releaseDatePrecision": "month",
+  "reels": "7x7",
+  "mechanics": [
+    "cluster-pays",
+    "tumble",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Cluster Tumble",
+      "description": "Five or more adjacent matching monsters win, and each win triggers a tumble that brings in new symbols."
+    },
+    {
+      "name": "Increasing Multipliers",
+      "description": "Each win awards an increasing multiplier, and the multipliers are held throughout the free spins round."
+    }
+  ],
+  "review": "Mochimon is a Pragmatic Play slot full of cute monsters, with cluster wins and climbing multipliers, and the free demo on this page runs the complete game, which matters here because the official page explains the bonus in very little detail.\n\nIt plays on a 7×7 grid. At least five adjacent matching monsters form a winning combination, and additional symbols in a cluster increase the win. Each win triggers a tumble: the winning symbols are replaced by new ones, allowing further wins from the same spin. The official page does not list symbol pays or say how much each extra symbol adds, so the demo's paytable is the place to check.\n\nMultipliers are the heart of the game. According to the official page, each win also awards an increasing multiplier, and these multipliers are held throughout the free spins round, so they can keep building as the bonus goes on rather than starting again on each spin. The page does not say where the multipliers sit or how high they can climb, and it does not say how the free spins are triggered or how many are awarded.\n\nPragmatic Play lists the RTP at 96.50%. It gives no volatility rating and publishes no maximum win.\n\nIt suits players who like cluster tumbles and a bonus where multipliers carry over from spin to spin. It is a weaker fit for anyone who wants a clear picture of the feature before playing, because the official page leaves out the trigger, the spin count and the multiplier limits.\n\n[Sugar Rush](/slots/pragmatic-play/sugar-rush) is the closest relative, another 7x7 cluster game where multipliers build up on grid positions and are kept for the whole of its free spins. [Fruit Party](/slots/pragmatic-play/fruit-party) uses the same 7x7 cluster format with tumbles, but its multipliers land at random instead of building up.\n\nThe honest downside is the official description itself: it is short, with no stated free spins trigger, spin count or multiplier cap, so the demo is the only way to learn how the bonus actually plays before you risk money on it.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20mochimon&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Tumbles allow several wins from one spin",
+    "Each win awards an increasing multiplier",
+    "Multipliers are held throughout the free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spins trigger and spin count aren't stated officially",
+    "No multiplier cap published",
+    "No volatility rating or maximum win published"
+  ],
+  "image": "/thumbs/pragmatic-play/mochimon.webp",
+  "related": [
+    "sugar-rush",
+    "fruit-party",
+    "candy-corner"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/mochimon/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

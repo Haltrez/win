@@ -31,13 +31,19 @@
       "description": "Additive values from 1x to 10x."
     }
   ],
-  "review": "Otto the Octopus and his Tenta-Grab. Winning symbols vanish and new ones drop in, but each winning spot gets marked with an Ink Stain. When the Eye of Otto lands, he grabs one random symbol and copies it into every stain – and his own spot.\n\nWilds can carry 1x to 10x multipliers, so Otto copying a wild across all the stains is the dream. Stains reset between spins, so the cascade itself builds the setup. 10,000x max.",
+  "review": "Octo Attack is a Hacksaw Gaming slot starring Otto the Octopus, and the free demo on this page runs the full game, so you can see how his Tenta-Grab works before you put real money on it.\n\nThe stored data lists a 6x5 grid with cascades. When a win lands, the winning symbols are removed, new ones drop in to replace them, and every winning position is marked with an Ink Stain. In the base game the stains are reset between spins, so whatever setup you build only lasts for the current spin.\n\nThe key symbol is the Eye of Otto. If it lands while there are Ink Stains on the grid, the Tenta-Grab mechanic picks one random symbol and copies it into every stained position and into the Eye's own spot. It can grab low symbols, high symbols, FS scatters, Wilds or Wild Multipliers, and if it grabs a Wild there is a chance the replaced symbols become Wild Multipliers. Wilds substitute for every symbol in the paytable and can land with adding multipliers from 1x to 10x.\n\nThree or more normal FS scatters landing together trigger Eighth Arm Is the Charm. The number of free spins equals the number of scatters that triggered it, so three scatters give three spins. The big change in the bonus is that Ink Stains stay on the grid between spins until the Tenta-Grab uses them. Every three normal FS symbols that land together during the round add one extra spin.\n\nHacksaw's page doesn't print an RTP, volatility or max win. The stored maximum is 10,000x, and the medium volatility rating comes from independent slot databases, not the studio.\n\nIt suits players who like a mechanic that builds up within a spin and pays off in one moment. It is less suited to anyone who wants a long free spins round, since the opening count is tied directly to the number of trigger scatters.\n\n[Munchy Milo](/slots/hacksaw-gaming/munchy-milo) also converts symbols, using spreading Jolt Frames instead of a grab, while [Hand of Anubis](/slots/hacksaw-gaming/hand-of-anubis) marks winning positions too but turns them into multiplier spots.\n\nThe honest downside is that the whole game leans on the Eye of Otto: without it, the stains collected in a base game spin do nothing and disappear when the spin ends.",
   "pros": [
-    "High 10,000x win ceiling",
+    "Tenta-Grab copies one symbol into every Ink Stained position",
+    "Wild Multipliers with adding values from 1x to 10x",
+    "Ink Stains stay on the grid between free spins until they are used",
+    "One extra free spin for every three FS symbols landing together",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "Free spins equal the trigger scatters, so three scatters give only three spins",
+    "Base game stains reset at the end of every spin",
+    "Volatility is a third-party figure – Hacksaw's page doesn't publish one",
+    "No RTP or max win printed on the official page"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1584/{version}/index.html?language=en&channel=desktop&gameid=1584&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/octo-attack.webp",
@@ -47,8 +53,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

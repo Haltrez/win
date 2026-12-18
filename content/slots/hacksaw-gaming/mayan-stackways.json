@@ -30,14 +30,20 @@
       "description": "A rare Mayan Gold variant that always pays at least 500x."
     }
   ],
-  "review": "Jungle ruins on a 5x4 grid with Stackways – symbols stack up to 10 high per reel, for up to 100,000 ways. Medium-high volatility, 10,000x max.\n\nIn Stack Spins, landing a special symbol powers up a reel so a Stackways symbol always lands there for the rest of the round. Mayan Gold collects ancient coins, and its rare Golden Opportunity version always pays at least 500x. Great if you like ways games where the reels build up.",
+  "review": "Mayan Stackways is a Hacksaw Gaming slot that sends you into the ruins of a lost Mayan city, and the free demo on this page runs the full game, so you can watch the reels stack up before you commit any money.\n\nHacksaw describes it as a 5-reel, 4-row ways-win slot. The headline mechanic is Stackways: symbols can stack up to 10 high on each reel, which raises the number of winning ways to a maximum of 100,000. The more a reel stacks, the more ways the spin has, so the effective size of the grid changes from one spin to the next.\n\nThere are two bonus features. In Stack Spins, landing a special symbol empowers a reel, and from then on a Stackways symbol lands on that reel for the remainder of the feature. Mayan Gold works differently, offering ancient coins that stack and are then collected. Hacksaw also mentions a variant of Mayan Gold called Golden Opportunity, which it describes as elusive and which always awards at least 500 times your bet. The official page does not say how either feature is triggered or how many spins it gives, so the paytable in the demo is the place to check that.\n\nThe numbers come straight from the studio's description: medium-high volatility and a maximum win of 10,000x. The page doesn't print an RTP.\n\nIt suits players who like ways games where the grid grows during play and a bonus that improves reel by reel. It is less suited to anyone who prefers fixed lines, or who wants clear trigger rules on the studio page before playing.\n\n[Ronin Stackways](/slots/hacksaw-gaming/ronin-stackways) uses the same Stackways mechanic with a lower 5,000x ceiling and a medium-low rating, while [Jelly Slice](/slots/hacksaw-gaming/jelly-slice) is another ways game whose ways count changes, but it slices symbols into pieces rather than stacking them.\n\nThe honest downside is how little the official page explains: it names the bonus features but leaves the trigger rules and spin counts to the in-game rules.",
   "demoUrl": "https://static-live.hacksawgaming.com/1275/{version}/index.html?language=en&channel=desktop&gameid=1275&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "pros": [
-    "High 10,000x win ceiling",
+    "Stackways can stack up to 10 symbols per reel for up to 100,000 ways",
+    "Empowered reels land a Stackways symbol on every remaining bonus spin",
+    "Golden Opportunity always pays at least 500x",
+    "Volatility and 10,000x max win confirmed by Hacksaw",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "Medium-high volatility",
+    "No RTP printed on the official page",
+    "Official page doesn't explain how the bonuses trigger",
+    "Golden Opportunity is described by Hacksaw as elusive"
   ],
   "image": "/thumbs/hacksaw-gaming/mayan-stackways.webp",
   "related": [],
@@ -45,8 +51,8 @@
     "https://www.hacksawgaming.com/games/mayan-stackways"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-11",
   "author": "editorial-team"
 }

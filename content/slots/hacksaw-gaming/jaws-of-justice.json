@@ -31,13 +31,19 @@
       "description": "Lasers hitting existing wilds add multipliers."
     }
   ],
-  "review": "Sharks with lasers. In space. When a Laser Shark activates, it fires up or diagonally, turning every paying symbol in its path wild, then becomes a wild itself.\n\nForce Fields on three edges of the grid bounce the beams back, so one laser can zig-zag across the board – and hitting an existing wild adds a multiplier to it. The Killer Cosmos and Chompocalypse bonuses bring more sharks. 10,000x max, and the rebounds are great to watch.",
+  "review": "Jaws of Justice is a Hacksaw Gaming slot about sharks with lasers fighting their way across the cosmos, and the free demo on this page runs the complete game, so you can see how the beams bounce before you play for money.\n\nOur data lists a 5x4 paylines grid. The key symbol is the Laser Shark. When it activates, it fires a laser in one of three directions, if there is room: straight up, diagonally left or diagonally right. Every paying symbol in the beam's path turns into a Wild, and at the end of the spin the shark becomes a Wild as well.\n\nForce Fields sit on the left, top and right edges of the grid. A laser that hits one bounces off and carries on in a new direction, turning more symbols wild as it goes. If a beam crosses an existing Wild or another Laser Shark, it adds a multiplier to that Wild, so several sharks firing on the same spin can build multiplied wilds in the overlap.\n\nThree FS scatters start Killer Cosmos, 10 free spins with a better chance of Laser Sharks. Four start Chompocalypse, 10 free spins in which the sharks fire in two directions at once. Five trigger the hidden Nuclear Nebula, 10 free spins with at least one Laser Shark on every spin. The official page doesn't mention a bonus buy.\n\nHacksaw's page prints no RTP, volatility or max win for this game. Our data stores a 10,000x maximum but has no volatility rating at all, so treat the swinginess as unknown and check the game's info screen.\n\nIt suits players who enjoy watching a single feature play out across the board, with beams that ricochet in different directions. It is less suitable if you want hard numbers before playing, since very little is published.\n\n[Fire my Laser](/slots/hacksaw-gaming/fire-my-laser) also uses lasers, though there they destroy symbols for payouts instead of turning them wild. [The Count](/slots/hacksaw-gaming/the-count) is a closer match on the multiplier side, with Wild Bats carrying their own multipliers.\n\nThe honest downside is that the whole game hangs on Laser Sharks, and a spin without one is a plain line spin with nothing else to look at.",
   "pros": [
-    "High 10,000x win ceiling",
+    "Laser Sharks turn every paying symbol in their path wild",
+    "Force Fields bounce beams back across the grid",
+    "Beams crossing wilds add multipliers to them",
+    "Nuclear Nebula lands at least one Laser Shark every spin",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP, volatility or max win printed on Hacksaw's page",
+    "No volatility rating available at all",
+    "Spins without a Laser Shark have little going on",
+    "No bonus buy mentioned on the official page"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1946/{version}/index.html?language=en&channel=desktop&gameid=1946&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/jaws-of-justice.webp",
@@ -47,8 +53,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

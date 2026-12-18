@@ -1,0 +1,64 @@
+{
+  "slug": "rabbit-garden",
+  "name": "Rabbit Garden",
+  "provider": "pragmatic-play",
+  "rtp": 96.05,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-03-01",
+  "releaseDatePrecision": "month",
+  "reels": "7x7",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "multipliers",
+    "free-spins",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Cluster Cascades",
+      "description": "Five adjacent matching symbols form a win, and winning symbols are replaced by new ones falling from the top of the grid."
+    },
+    {
+      "name": "Coin Multipliers",
+      "description": "Wins created adjacent to the coin patterns award the coin's displayed multiplier."
+    },
+    {
+      "name": "Level-Up Free Spins",
+      "description": "Hitting all the coins upgrades the bonus through five levels, each adding five spins and growing the multiplier up to 10x."
+    }
+  ],
+  "review": "Rabbit Garden is a Pragmatic Play slot that grows cluster wins in a garden full of rabbits, foxes and wheelbarrows, and the free demo on this page runs the complete game, so you can see how its coin patterns work before you play for real money.\n\nIt plays on a 7×7 grid. Five matching symbols adjacent to each other form a winning cluster, and winning symbols are removed from play, with new symbols cascading from the top of the grid to fill their positions. The official page does not list symbol pays or say how larger clusters scale, so the demo's paytable is the place to check.\n\nThe base game's twist is the coins. Varying patterns of coins appear across the reels, and wins created next to them award the coin's displayed multiplier. Pragmatic calls these the key to the game's big win potential, and they are the thing to watch on every cascade, since a cluster that lands beside a coin collects its multiplier.\n\nThe free spins round is built on levels. There are five levels to unlock, and each level awards a retrigger of five additional spins. To move up a level you need to hit all the coins, and each upgrade also grows the bonus multiplier, which can climb as high as 10x. The official page does not say how the round is triggered or how many spins it starts with, so check the demo's game rules for both.\n\nPragmatic Play lists the RTP at 96.05%. It gives no volatility rating and publishes no maximum win.\n\nIt suits players who like cluster grids with a progress system, where each level visibly changes the bonus. It is a weaker fit for anyone who prefers a simple trigger-and-spin bonus without targets to chase.\n\n[Sugar Rush](/slots/pragmatic-play/sugar-rush) is the obvious comparison, another 7x7 cluster game where multipliers are tied to grid positions and kept through the free spins. [Heart of Cleopatra](/slots/pragmatic-play/heart-of-cleopatra) uses the same 7x7 size but builds its wins around Money Spots left behind by the Cleopatra wild.\n\nThe honest downside is the gap in the official description: there is no stated free spins trigger, no starting spin count and no maximum win, so the bonus structure is clear but the numbers behind it are not.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20goldclust&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Coin multipliers apply to wins created next to them",
+    "Five free spins levels, each adding five more spins",
+    "Bonus multiplier can climb as high as 10x",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say how free spins are triggered",
+    "Every coin must be hit to reach the next level",
+    "Starting free spins count isn't stated",
+    "No volatility rating or maximum win published"
+  ],
+  "image": "/thumbs/pragmatic-play/rabbit-garden.webp",
+  "related": [
+    "sugar-rush",
+    "heart-of-cleopatra",
+    "fruit-party",
+    "candy-corner"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/rabbit-garden/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

@@ -32,14 +32,19 @@
       "description": "Collected values can be multiplied up to x20."
     }
   ],
-  "review": "Fishing-collect goes underwater. Marlins carry cash values and Jackpot Marlins reveal one of four jackpots – the top one is the max win. Win them through a LootLine of three or more, or a Fisherman who collects everything with a multiplier of up to x20.\n\nTwo bonus games, starting with Sunken Empire, keep the Fishermen coming. A familiar formula, but the LootLine route gives you a second way to cash in without a collector. 10,000x max.",
+  "review": "Marlin Masters Atlantis is a Hacksaw Gaming slot that takes the fishing series under the sea, and the free demo on this page runs the full game, so you can try its Jackpot Marlins before you play for real.\n\nThe stored data lists a 5x4 grid with paylines. Marlin symbols show cash values, which are paid when the symbol is part of a LootLine or when a Fisherman collects it. Jackpot Marlins work through the same two routes: when one is part of a LootLine or is collected, one of four jackpot prizes is revealed on a sign beside the grid, and Hacksaw says the max win is among the possibilities.\n\nWhen a Fisherman lands, it collects every Marlin and Jackpot Marlin on the grid. A Fisherman can also land with a multiplier of up to x20, which is applied to the cash value of the Marlins it collects.\n\nThere are two bonus games. Three FS scatters trigger Sunken Empire, 10 free spins with a progressive Trident Bar and upgrade levels. Four scatters trigger Pose for Poseidon, 15 free spins with a higher chance of reaching those upgrade levels. The official page doesn't spell out what each upgrade does, so the in-game rules are the place to look.\n\nHacksaw's page doesn't print an RTP, volatility or max win figure. The stored maximum is 10,000x, and the medium volatility rating comes from independent slot databases rather than the studio.\n\nIt suits players who like collect mechanics with an extra jackpot layer on top. It's a poorer fit for anyone who wants every upgrade rule laid out on the studio page, or a hidden five-scatter bonus like the original has.\n\n[Marlin Masters](/slots/hacksaw-gaming/marlin-masters) is the original, with a stored 7,500x top win and three bonus games, while [Marlin Masters: The Big Haul](/slots/hacksaw-gaming/marlin-masters-the-big-haul) adds Golden Marlins and a Golden Fisherman instead of jackpots.\n\nThe honest downside is that the jackpot side is described only loosely on the official page: it names four jackpots but doesn't say what each one pays.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Second route to big wins via respins or jackpots",
+    "Jackpot Marlins reveal one of four jackpots, including the max win",
+    "Fisherman multipliers of up to x20 on collected Marlins",
+    "Pose for Poseidon starts with 15 free spins",
+    "Marlins can pay through a LootLine or a Fisherman",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "Volatility is a third-party figure – Hacksaw doesn't publish one",
+    "No RTP or max win printed on the official page",
+    "Jackpot values aren't listed on the official page",
+    "Only two bonus games, with no hidden third round"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/2108/{version}/index.html?language=en&channel=desktop&gameid=2108&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/marlin-masters-atlantis.webp",
@@ -49,8 +54,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

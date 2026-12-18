@@ -20,7 +20,7 @@
   "features": [
     {
       "name": "Magic Frame Multipliers",
-      "description": "Frames on the grid multiply any cluster that passes through them."
+      "description": "Frames of 2x–100x multiply clusters that pass through them and double after each new win."
     },
     {
       "name": "Additive frames",
@@ -31,13 +31,19 @@
       "description": "Remove every symbol of the winning type."
     }
   ],
-  "review": "A sparkly cluster game with Super Cascades and Magic Frame Multipliers. Whenever there's a winning cluster, frames can appear at random during the spin or cascade, each with an adding multiplier for any cluster that passes through it.\n\nSeveral frames in one cluster add together before multiplying the win, so a big cluster crossing two or three frames is the goal. Values start at 2x and climb. 10,000x max, and the gem-and-stardust art is beautiful.",
+  "review": "Rainbow Princess is a Hacksaw Gaming slot about a princess born from stardust and empowered by gems, and the free demo on this page shows how its multiplier frames grow before you decide whether to play it for real.\n\nThe stored data lists a 6x5 cluster-pays grid. Wins use Super Cascades: when a cluster wins, every regular symbol of that type is removed from the grid, not just the winning ones, and new symbols drop in. If there is at least one winning cluster, Magic Frame Multipliers can be added to random positions during a spin or cascade. Each frame shows an adding multiplier starting at 2x, 3x, 4x, 5x, 10x, 15x, 20x, 25x, 50x or 100x, and it applies when its position is part of a winning cluster. Several frames in one cluster add together before multiplying the win. Frames stay put during cascades and double each time they are part of a new win, then all frames clear when the spin ends. Aurora Gems can land during cascades and multiply every frame on the grid by x2 to x10, one gem at a time.\n\nThree FS scatters start Tiara Treasure, 10 free spins in which frames become sticky and keep their values for the whole bonus. Four start Make It Rainbow, which adds a Rainbow Rush Bar that fills with each winning cluster and, when full, drops 3 to 5 wilds onto the grid. Two FS add 2 spins and three add 4 in both. Five FS start the Hidden Epic Bonus, Throne of Starlight, where every position holds a sticky frame from the start, each at least 4x.\n\nThe official page prints no RTP and none is stored, so check the game's info screen. The stored max win is 10,000x, and the medium volatility rating comes from independent slot databases, not from Hacksaw.\n\nIt suits players who like cluster games where a multiplier can build within one spin. It does not suit anyone who wants every feature explained by numbers on the official page.\n\n[Dusk Princess](/slots/hacksaw-gaming/dusk-princess) shares the Super Cascades but drops wilds from a Blessing Bar instead, and [Sun Princess](/slots/hacksaw-gaming/sun-princess) uses spreading Sun Ray Frames on a 7x7 grid.\n\nThe honest downside is the base game: every frame is cleared once the spin ends, so the doubling only pays off inside a single cascade chain.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Magic Frames double each time they are part of a new win",
+    "Aurora Gems multiply every frame on the grid by up to x10",
+    "Frames turn sticky and keep their values in every bonus",
+    "Throne of Starlight fills every position with a frame of at least 4x",
+    "Super Cascades clear every symbol of the winning type"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP published on the official page",
+    "Medium volatility rating comes from independent databases, not Hacksaw",
+    "Base-game frames are cleared after every spin",
+    "Frames only appear once there is already a winning cluster"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1817/{version}/index.html?language=en&channel=desktop&gameid=1817&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/rainbow-princess.webp",
@@ -47,8 +53,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

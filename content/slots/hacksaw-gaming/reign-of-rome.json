@@ -24,20 +24,26 @@
     },
     {
       "name": "Four Tribute types",
-      "description": "Adding, revealing adding, multiplying and revealing multiplying values."
+      "description": "Adding 1x–10x, revealing adding 15x–500x, multiplying x2–x5 and revealing multiplying x6–x25 values."
     },
     {
       "name": "Left-to-right maths",
       "description": "Multipliers apply to the total built up to their left."
     }
   ],
-  "review": "LootLines in ancient Rome. Tribute symbols on a winning line form a LootLine, and their values combine left to right before being multiplied by your bet: adders give 1x to 10x, revealing ones 15x to 500x, and multiplying ones double to quintuple the running total.\n\nMultipliers act on whatever's built up before them, so where they sit on the line really matters – a row of small adders followed by an x5 can turn into something decent. Takes a few spins to learn. 15,000x max.",
+  "review": "Reign of Rome is a Hacksaw Gaming slot set in ancient Rome, where Tribute symbols turn winning lines into cash prizes, and the free demo on this page is the best way to learn its left-to-right maths before you play for money.\n\nThe stored data lists a 5x5 grid with paylines. Its core idea is the LootLine. Tribute symbols carry multiplier values, and when they form a winning payline the values are combined one by one from left to right, then multiplied by your bet. Adding Tributes carry 1x to 10x, Revealing Adding ones 15x to 500x, Multiplying ones x2 to x5 and Revealing Multiplying ones x6 to x25. Adders add to the running total and multipliers multiply it, but a multiplying value in the left-most position counts as an adding one. Hacksaw's own example: x3, 4x, 1x and x2 on one LootLine pay (3+4+1) times 2, which is 16x. Position matters, because a multiplier near the end of a line acts on everything before it.\n\nThree FS scatters start Path to Power, 10 free spins with a better chance of high-value Tributes. Four start This Is Rome, which adds a five-slot LootBar below the grid: non-winning Tributes that land on a spin with at least one Tribute win are stored in the slot for their reel, and when all five slots are filled, they pay out by LootLine rules and clear. Five FS start the Hidden Epic Bonus, Fight for Glory, where every LootBar slot starts at 20x, stored Tributes add to it, and the whole bar is paid as one prize at the end. In all three bonuses, two FS add 2 spins and three add 4.\n\nThe official page prints no RTP or volatility rating and none is stored here, so check the game's info screen. The stored max win is 15,000x, though the studio page does not print a figure.\n\nIt suits players who enjoy working out how a line adds up. It does not suit anyone who wants to spin without thinking.\n\n[Pray for Three](/slots/hacksaw-gaming/pray-for-three) also combines adding and multiplying values from left to right, but on a wheel beside the grid, and is stored with a 13,333x max.\n\nThe honest downside is that the LootBar, which rescues non-winning Tributes, exists only in the two upper bonuses, and those need four or five FS symbols at once.",
   "pros": [
-    "Very high 15,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Clear LootLine rules with a worked example on the official page",
+    "Revealing Tributes reach 500x adding and x25 multiplying values",
+    "The LootBar pays out non-winning Tributes in the upper bonuses",
+    "Fight for Glory starts every LootBar slot at 20x and pays it all at the end",
+    "Retriggers in all three bonuses"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP or volatility published on the official page",
+    "Multiplying values in the left-most position only add",
+    "The LootBar needs four or five FS symbols to unlock",
+    "Left-to-right maths takes time to learn"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1728/{version}/index.html?language=en&channel=desktop&gameid=1728&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/reign-of-rome.webp",
@@ -47,8 +53,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

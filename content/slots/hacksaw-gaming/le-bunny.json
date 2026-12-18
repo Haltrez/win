@@ -23,21 +23,26 @@
     },
     {
       "name": "Super Cascades",
-      "description": "Remove every symbol of the winning type."
+      "description": "Winning regular symbols are removed and new ones drop down to fill the empty spaces."
     },
     {
       "name": "Jackpot Eggs",
       "description": "Award fixed jackpot prizes."
     }
   ],
-  "review": "Smokey dressed as the Easter bunny. Wins leave Golden Squares behind, and a Rainbow turns them into bronze, silver or gold coins, basket collectors, green or gold clovers, or Jackpot Eggs.\n\nSuper Cascades clear every winning symbol type so new ones drop in – so one spin can build several squares before the rainbow arrives. That makes it play a little differently from the other Le games. Three bonuses boost the reveals. 20,000x max.",
+  "review": "Le Bunny is a Hacksaw Gaming slot that dresses Smokey, the master of disguise, as an Easter bunny, and the free demo on this page runs the complete game, so you can see how the Golden Squares fill before you play for money.\n\nOur data lists a 6x5 grid. When a winning combination lands, the squares behind the winning symbols are highlighted as Golden Squares. Hacksaw's page says the regular paying symbols that were part of the win are then removed and new ones drop down to fill the gaps, which it calls Super Cascades. Every cascade that wins adds more Golden Squares, so one spin can mark several positions.\n\nThose squares only matter if a Rainbow symbol is on the grid. A Rainbow activates every Golden Square, and each one can reveal a Bronze, Silver or Gold Coin, a Basket symbol, a Green or Gold Clover, or a Jackpot Egg. Our data treats the Baskets as collectors and the Eggs as jackpot prizes, but the official page lists these symbols without spelling out their values or exact roles.\n\nHacksaw says the game has three bonus games with upgraded mechanics, but the web page doesn't describe them, so we won't guess at what they do. The in-game rules in the demo are the place to read the details.\n\nThere is no RTP, volatility or max win printed on Hacksaw's page. Our data stores a 20,000x maximum, and the medium volatility rating comes from independent slot databases rather than the studio.\n\nIt suits players who like the Le formula and enjoy watching squares build up before a payoff. It is a weaker choice if you want every spin to pay on its own, since the reveals sit idle until a Rainbow arrives.\n\n[Le King](/slots/hacksaw-gaming/le-king) also pairs Golden Squares with jackpots, but collects coins in Treasure Pots instead of Baskets. [Le Santa](/slots/hacksaw-gaming/le-santa) goes further by letting its squares reactivate after each reveal.\n\nThe honest downside is that Golden Squares need a Rainbow to pay anything extra, so a spin that marks plenty of squares without one ends with just the regular wins.",
   "pros": [
-    "Very high 20,000x win ceiling",
-    "Second route to big wins via respins or jackpots",
+    "Every winning cascade adds Golden Squares for the Rainbow to reveal",
+    "Jackpot Eggs add a jackpot route on top of Coin prizes",
+    "Squares can reveal Coins, Baskets, Clovers or Jackpot Eggs",
+    "Three bonus games, per Hacksaw",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP, volatility or max win printed on Hacksaw's page",
+    "Medium volatility is a third-party figure",
+    "Golden Squares pay nothing extra without a Rainbow",
+    "The official page doesn't explain the three bonus games"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/2195/{version}/index.html?language=en&channel=desktop&gameid=2195&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/le-bunny.webp",
@@ -54,8 +59,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

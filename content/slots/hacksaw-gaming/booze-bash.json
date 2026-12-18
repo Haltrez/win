@@ -29,13 +29,19 @@
       "description": "Triggered by FS pairs, starting with Guilty As Gin."
     }
   ],
-  "review": "No paylines – every symbol arrives as a left or right half, and you win by matching a pair across connected reels 1–2, 3–4 or 5–6. It takes a few spins to read, then it clicks.\n\nMultiplier pairs work the same way, with an 'x' on one half and a number on the other, and a completed pair boosts every win on the spin, up to 20x. A single FS pair is enough to trigger the Guilty As Gin free spins, with three bonus tiers up to the 12,500x max. Fresh and different.",
+  "review": "Booze Bash is a Hacksaw Gaming slot full of mischievous drinks, and the free demo on this page runs the complete game, which helps, because its Match-2-Win system takes a few spins to read.\n\nThere are no paylines. Our data lists a 6x4 grid, and every symbol arrives as either a left half or a right half. A win needs a matching left and right half side by side on the same row, and matches can only form on connected reel pairs: reels 1 and 2, 3 and 4, or 5 and 6. Multiplier symbols follow the same rule, with an x on the left half and a number on the right. A complete Multiplier Pair acts as a Global Multiplier on every win that spin, with values up to x20.\n\nBonuses are triggered by FS Pairs, and each extra FS Pair during a bonus adds 2 free spins. One FS Pair starts Guilty As Gin, 10 free spins with a higher chance of high-paying symbols, Multipliers and Wilds. Two start Top-Shelf Trouble, 10 free spins with a Bash Bar added as an extra row above the grid. After each spin's regular wins, the Bash Bar reveals a symbol for each reel, left to right. If it reveals a paying symbol and a matching half sits on the connected reel, those positions convert into a winning Pair, and converted symbols revert after winning, so the same positions can win twice. Dead symbols in the bar do nothing. Three FS Pairs start the hidden Hell's Happy Hour, where Wilds, FS and Multipliers can also appear in the Bash Bar, and a Wild there turns its reel wild.\n\nHacksaw's page prints no RTP, volatility or max win. The 12,500x maximum is the figure in our data, and we have no volatility rating for it.\n\nIt suits players who want something genuinely different from lines, ways and clusters. Anyone who likes to understand a spin at a glance should spend time in the demo first.\n\n[Freds Food Truck](/slots/hacksaw-gaming/freds-food-truck) is another food-themed Hacksaw game, with chilli multipliers that add up across a round, and [Benny the Beer](/slots/hacksaw-gaming/benny-the-beer) pairs a beer keg with Stackways and a book-style bonus.\n\nThe honest downside is that a half without its partner on the connected reel pays nothing, however many of the same symbol sit elsewhere on the grid.",
   "pros": [
-    "High 12,500x win ceiling",
-    "Full game playable in the official free demo"
+    "Match-2-Win pairs feel genuinely new",
+    "A single FS Pair is enough to start the free spins",
+    "Global Multiplier Pairs of up to x20 boost every win on the spin",
+    "Bash Bar can convert positions into extra winning Pairs",
+    "Hidden Hell's Happy Hour adds Wilds and Multipliers to the Bash Bar"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP, volatility or max win printed on Hacksaw's page",
+    "Takes several spins to learn how pairs connect",
+    "Halves on the wrong reel pair never connect",
+    "No volatility rating available from any source we use"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1783/{version}/index.html?language=en&channel=desktop&gameid=1783&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/booze-bash.webp",
@@ -45,8 +51,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

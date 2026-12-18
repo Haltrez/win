@@ -31,13 +31,19 @@
       "description": "Winning symbols clear and new ones drop in."
     }
   ],
-  "review": "A demonic nursery with cascades and a Total Win Bar that holds every win until the cascades finish. '6' symbols only activate after at least one win, and each one spins a Wailing Wheel where it landed.\n\nWheels can stop on a bronze, silver or gold cash prize, an adding multiplier, a multiplying one, or an instant max win. Because they resolve after the cascades, a couple of multiplying results can blow up a modest total. The Pray for Three sequel, with the cap lifted to 20,000x.",
+  "review": "Pray for Six is a Hacksaw Gaming slot set in a hellish nursery whose gates have been left open, and the free demo on this page lets you watch its Wailing Wheels resolve before you decide whether the game suits you.\n\nThe stored data lists a 6x5 grid with cascades. All wins during a spin collect in the Total Win Bar outside the grid, which pays out once the cascades have ended. '6' symbols are the heart of the game. A '6' that lands activates only if there is at least one win on the grid, after all cascades are complete; a '6' that drops in during a cascade lands already active. Each active '6' triggers a Wailing Wheel on its position, which lands on a cash prize, an additive multiplier, a multiplicative multiplier or an instant max win. Cash prizes come in Bronze (1x to 4x), Silver (5x to 20x) and Gold (25x to 666x) brackets, paid as multiples of your bet. Multipliers gather beside the Total Win Bar: additive values from 2x to 333x add to the total, while multiplicative values from x2 to x33 multiply it. The bar's win is then multiplied by that final value, and everything resets for the next spin.\n\nThree FS scatters start Unholy Offspring, 10 free spins with a better chance of '6' symbols. Four start Cradle of Chaos, where the Total Win Bar keeps its wins and multipliers until the bonus ends. Five start the Hidden Epic Bonus, Playtime in Purgatory, with at least two '6' symbols on every spin. In all three, two FS add 2 spins and three add 4.\n\nThe official page prints no RTP or volatility rating and none is stored, so check the game's info screen. The stored max win is 20,000x, though the studio page does not print a figure.\n\nIt suits players who like big swings decided at the end of a spin. It does not suit anyone who wants wins paid as they land.\n\n[Pray for Three](/slots/hacksaw-gaming/pray-for-three) uses a single Wheel of Sin on a 5x5 grid with a stored 13,333x max, and [Epic SixSixSix](/slots/hacksaw-gaming/epic-sixsixsix) is stored as very-high volatility with a 20,666x max.\n\nThe honest downside is that a '6' landing on a spin with no win does nothing at all in the base game.",
   "pros": [
-    "Very high 20,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Wailing Wheels can land on an instant max win",
+    "Gold cash prizes reach 666x the bet",
+    "Cradle of Chaos keeps the Total Win Bar and its multiplier for the whole bonus",
+    "Playtime in Purgatory lands at least two '6' symbols on every spin",
+    "Retriggers in all three bonuses"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP or volatility published on the official page",
+    "'6' symbols do nothing on base-game spins without a win",
+    "Only one '6' can land per reel",
+    "The strongest bonus needs five FS symbols at once"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/2115/{version}/index.html?language=en&channel=desktop&gameid=2115&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/pray-for-six.webp",
@@ -47,8 +53,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

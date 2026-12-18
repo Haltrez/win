@@ -27,17 +27,22 @@
     },
     {
       "name": "Free spins",
-      "description": "Bonus rounds with more frequent Slicers."
+      "description": "The Razor-Sharp bonus game, with an increased chance to activate Slicers."
     }
   ],
-  "review": "A sweet factory on a 5x4 ways grid, built around the Slicer. Before the drop, a reel can get a Slicer that cuts every symbol passing through into two, three or four pieces – pushing the ways up to 1,204.\n\nMore pieces means more ways for matches to connect. It's rated 3/5, so it plays steadier than a lot of Hacksaw, with a 10,000x max in every mode. Jenny and Jinny's candy factory looks bright and cheerful.",
+  "review": "Jelly Slice is a Hacksaw Gaming slot set in Jenny and Jinny's jelly factory, and the free demo on this page runs the full game, so you can watch the Slicer cut the reels up before you play for money.\n\nHacksaw describes it as a 5-reel, 4-row game with ways wins. On its own the grid is a standard ways layout, but before the drop starts each reel can get one Slicer. Every symbol that passes through a Slicer is cut into two, three or four pieces, depending on the Slicer's value, and each piece counts as a symbol in its own right. More pieces on a reel means more ways for matches to connect, up to 1,204 in total. A Wild substitutes for all paying symbols.\n\nThe bonus is Razor-Sharp, and its trigger is unusual. Landing 5 to 20 FS scatters starts it, and you get one free spin for each FS symbol, so a sliced scatter can be worth more spins. During the bonus the chance of Slicers is higher. Extra FS symbols retrigger it, with the spins counted after slicing: one FS adds one spin, and four add four.\n\nHacksaw's own data lists the volatility as 3 out of 5 and the max win as 10,000x, reachable in all game modes. There is no RTP printed on the page.\n\nIt suits players who want something steadier than Hacksaw's high-volatility games and enjoy a ways count that changes from spin to spin. It is less appealing if you like features stacked on features, because the Slicer is essentially the only modifier.\n\n[Drop'em](/slots/hacksaw-gaming/dropem) is another ways game with a single headline mechanic, its Drop symbol, across up to 7,776 ways. [Mayan Stackways](/slots/hacksaw-gaming/mayan-stackways) takes the growing-ways idea further, stacking symbols up to 10 high per reel.\n\nThe honest downside is that there is only one bonus and no feature buy is mentioned on the official page, so there is less variety than in games with several bonus tiers, and spins without a Slicer are plain ways spins.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Moderate volatility by Hacksaw's standards",
+    "Official game data: 3/5 volatility and 10,000x max win",
+    "Slicers cut symbols into up to four pieces, for up to 1,204 ways",
+    "Sliced FS scatters can award more free spins",
+    "Retriggers counted after slicing in the bonus",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP printed on Hacksaw's page",
+    "Only one bonus game",
+    "Spins without a Slicer are plain ways spins",
+    "No bonus buy mentioned on the official page"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1452/{version}/index.html?language=en&channel=desktop&gameid=1452&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/jelly-slice.webp",
@@ -47,8 +52,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

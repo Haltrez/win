@@ -23,20 +23,26 @@
     },
     {
       "name": "Dragonfire",
-      "description": "Dragons create extra Charred Land wilds."
+      "description": "Dragons breathe fire in a cross pattern, removing regular paying symbols and refilling the charges of any Charred Land they hit."
     },
     {
       "name": "All-scatter wins",
       "description": "Matching symbols anywhere on the 6x5 grid pay."
     }
   ],
-  "review": "A 6x5 scatter-pays cascade game with knights, treasure and Charred Land wild multipliers. Each lands with three charges and a 2x to 10x value – it loses a charge after every win it's part of, but gains +1x every cascade, so it can grow a lot in a long chain.\n\nSeveral Charred Lands in one win add together, and dragons breathe fire across the board to make more. A clever way to make wilds both grow and burn out. Two bonus games, 10,000x max.",
+  "review": "Dragon's Domain is a Hacksaw Gaming slot that sends a knight into a dragon's treasure hoard, and the free demo on this page runs the full game, so you can follow the Charred Land multipliers before you play for money.\n\nIt is a 6-reel, 5-row game with all-scatter wins, so matching symbols pay wherever they land, and winning symbols cascade away. The wilds here are Charred Land symbols. Each lands with three charges and a multiplier of 2x, 3x, 4x, 5x or 10x. After it is part of one or more wins it loses a charge before the next cascade, but every cascade also raises the multiplier of every Charred Land on the grid by 1. If several are part of one win, their values are added together.\n\nDragons activate once the grid has settled and no more wins occur. They breathe Dragonfire in a cross pattern, removing the regular paying symbols they hit and refilling the charges of any Charred Land caught in it. Dragons come in Red and Gold, and Gold Dragons carry a x2 to x10 value that multiplies any Charred Land their fire hits.\n\nThree FS scatters start Dragon's Lair, 10 free spins in which Charred Land multipliers persist between spins as long as they have charges. Two more scatters add 2 spins and three add 4. Four scatters start The Hatchery, where only blank symbols, Dragon Eggs and Dragons appear. Dragonfire collects the eggs as cash prizes: Green Eggs pay 1x to 10x the bet, Red 20x to 40x and Golden 50x to 200x, and a Gold Dragon multiplies any egg it hits.\n\nHacksaw's page states the 10,000x max win but prints no RTP or volatility. The medium volatility in our data comes from independent slot databases rather than the studio.\n\nIt suits players who like wilds that grow during a cascade chain and want two different bonus styles. It is less suited to anyone after a fixed payline game.\n\n[Smoking Dragon](/slots/hacksaw-gaming/smoking-dragon) is the other dragon game on the site, with a row-by-row cascade on paylines instead of all-scatter wins, and [Octo Attack](/slots/hacksaw-gaming/octo-attack) is another 6x5 cascade game built around one central feature.\n\nThe honest downside is that a Charred Land spends a charge each time it wins, so its growing multiplier can burn out mid-chain unless a Dragon refills it.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Charred Land wilds gain +1 multiplier on every cascade",
+    "Dragonfire refills wild charges and clears paying symbols",
+    "Gold Dragons multiply Charred Land and egg values by up to x10",
+    "Two distinct bonuses: persistent wilds or a cash-egg hunt",
+    "10,000x max win stated on the official page"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP printed on Hacksaw's page",
+    "Medium volatility rating is a third-party figure",
+    "Charred Land wilds lose charges as they win",
+    "The Hatchery has no regular paying symbols at all"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1360/{version}/index.html?language=en&channel=desktop&gameid=1360&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/dragons-domain.webp",
@@ -46,8 +52,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

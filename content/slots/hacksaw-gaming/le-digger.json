@@ -31,13 +31,20 @@
       "description": "FS symbols trigger bonuses, the first with a gamble option."
     }
   ],
-  "review": "Smokey goes treasure hunting through layers of ground. When symbols win, every symbol of that type disappears along with one layer behind it, and Smokey's dynamite blasts away more – Wild Dynamite clears a 3×3 area.\n\nDig down to the third layer and Golden Reveals show coins, green and gold clovers and collectors. Three bonus games build on it, starting with a gamble or 10 free spins with a Dynamite Collector.",
+  "review": "Le Digger is a Hacksaw Gaming slot that sends Smokey digging for treasure, and the free demo on this page runs the full game, so you can see how the layers and the dynamite work before you play for money.\n\nThe grid has three layers: the first two hold paying symbols, FS scatters and Wild Dynamite, and the third holds only Golden Reveals. When a win lands, every regular paying symbol of the winning type is removed from the grid, along with one layer behind each of those symbols. After the reveal, Smokey may throw Dynamite onto the grid. Dynamite removes the symbols it hits and one layer beneath them, and if it hits a Wild Dynamite, everything in a 3x3 square around that wild goes too.\n\nPositions dug down to the third layer become Golden Reveals: Coins that pay instant cash prizes, Green and Gold Clovers that boost the value of nearby Coins or of every Coin on the grid, and Collectors that gather the Coins and any other activated Collectors. Three FS scatters trigger Tomb Service, where you choose between a gamble and 10 free spins with a Dynamite Collector that activates at the end of the round. Four trigger Dig It, with the same choice and a Blast Bar that, once full, upgrades the lowest Coin type that can appear on reveals. Five trigger the hidden Gold Digger bonus: 10 free spins in which Smokey throws five Dynamites onto the grid on every spin. Hacksaw's page doesn't say what the gamble can award.\n\nHacksaw's page prints no RTP, volatility or max win for this game. The 15,000x maximum and the medium volatility rating in our data both come from independent slot databases rather than the studio.\n\nIt suits players who like a grid that changes as they dig. It is a poorer fit for anyone who wants plain line or cluster wins, since most of the value sits in the Golden Reveals.\n\n[Le Bunny](/slots/hacksaw-gaming/le-bunny) also turns winning positions into prize reveals, but through Golden Squares and a Rainbow instead of layers, while [Le Cowboy](/slots/hacksaw-gaming/le-cowboy) hands the reveals to revolver shots.\n\nThe honest downside is that Coins and Collectors only exist on the third layer, so a spin that doesn't dig deep enough pays nothing beyond the regular wins.",
   "demoUrl": "https://static-live.hacksawgaming.com/2229/{version}/index.html?language=en&channel=desktop&gameid=2229&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "pros": [
+    "Layered grid that changes with every win and Dynamite blast",
+    "Wild Dynamite clears a whole 3x3 square around it",
+    "Gold Clovers boost every Coin on the grid at once",
+    "Hidden Gold Digger bonus throws five Dynamites on every spin",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP, volatility or max win printed on Hacksaw's page",
+    "15,000x max and medium volatility are third-party figures",
+    "Cash prizes only appear once the third layer is reached",
+    "The official page doesn't explain what the bonus gamble pays"
   ],
   "image": "/thumbs/hacksaw-gaming/le-digger.webp",
   "related": [
@@ -52,8 +59,8 @@
     "https://www.hacksawgaming.com/games/le-digger"
   ],
   "verified": true,
-  "lastVerified": "2026-11-11",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-11",
   "author": "editorial-team",
   "volatilitySource": "third-party",

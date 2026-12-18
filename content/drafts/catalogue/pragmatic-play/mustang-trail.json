@@ -1,0 +1,63 @@
+{
+  "slug": "mustang-trail",
+  "name": "Mustang Trail",
+  "provider": "pragmatic-play",
+  "rtp": 96.04,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-08-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x4",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "western",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Three Scatters on a single spin trigger the free spins feature with eight free games to start."
+    },
+    {
+      "name": "Scatter Meter",
+      "description": "Each Scatter landing in the round is collected in a meter, and every third Scatter re-triggers the feature with five more free games."
+    },
+    {
+      "name": "Fixed Wilds",
+      "description": "Each re-trigger adds a random Wild to a fixed position on the reels until the round ends."
+    }
+  ],
+  "review": "Mustang Trail is a Pragmatic Play slot that heads out onto the open plains, and the free demo on this page runs the complete game, so you can follow the Scatter meter through a full bonus before you play for money.\n\nIt is a 5x4 slot with 10 paylines. Buffalo, rams and the high-paying horses make up the symbol set, and a winning combination has to form along one of those lines to pay. Wilds substitute for all symbols except Scatters. The official page describes no base-game modifiers, no multipliers and no bonus buy, so normal play is simple line spinning with the free spins as the target.\n\nThree Scatters on a single spin trigger the free spins feature, which starts with eight free games. During the round, each additional Scatter is collected in a meter, and every third Scatter collected re-triggers the feature. Each re-trigger awards five more free games and adds a random Wild to a fixed position on the reels, where it stays until the round ends. Because those Wilds stay put, a round that keeps finding Scatters ends up with more Wilds on the reels with each re-trigger.\n\nPragmatic Play lists the RTP at 96.04%. The studio doesn't give a volatility rating for Mustang Trail and publishes no maximum win on its page, so neither is listed here.\n\nIt suits players who like a classic line game with a bonus that builds as it goes, and who prefer a feature they can follow at a glance. It is a weaker fit for anyone who wants multipliers, money symbols or a buy option, none of which the official page mentions.\n\n[Mustang Gold](/slots/pragmatic-play/mustang-gold) shares the horse theme but plays very differently, with money symbols paid out by a Collect symbol on reel five. [Wild West Gold](/slots/pragmatic-play/wild-west-gold) is the closer match for the bonus style, since its free spins also leave Wilds on the reels for the rest of the round, in that case carrying multipliers.\n\nThe honest downside is that the bonus only grows if Scatters keep arriving. Eight free games is a short start, and a round that collects fewer than three extra Scatters adds no fixed Wilds and no extra spins, leaving a plain 10-line game for the whole feature.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10trail&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Scatter meter re-triggers the free spins with every third Scatter",
+    "Each re-trigger adds five free games",
+    "Re-triggers add a Wild that stays in a fixed position until the round ends",
+    "Simple 10-line layout that is easy to follow",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spins start with only eight games",
+    "No multipliers or bonus buy mentioned on the official page",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win",
+    "The round adds nothing unless three more Scatters are collected"
+  ],
+  "image": "/thumbs/pragmatic-play/mustang-trail.webp",
+  "related": [
+    "mustang-gold",
+    "wild-west-gold",
+    "buffalo-king"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/mustang-trail/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

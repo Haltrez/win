@@ -32,13 +32,18 @@
       "description": "Several DuelReels in one win add together."
     }
   ],
-  "review": "An East Asian fantasy duel game: a Phoenix faces a Water Dragon on every expanded reel. VS symbols expand into wild reels when they'd join a win, the survivor's multiplier covers the reel, and several reels add together.\n\nThe twist is Resurrection Spins – if the Phoenix loses at least one duel, you get a respin with at least one more duel. So losing isn't quite the end. 10,000x max, and some of the most polished art in the DuelReels series.",
+  "review": "Phoenix DuelReels is a Hacksaw Gaming slot in which a Phoenix and a Water Dragon fight over every expanded reel, and the free demo on this page lets you watch a few duels before you decide whether the game suits you.\n\nThe stored data lists a 5x4 grid with paylines. When a VS symbol lands and would be part of, or create, a winning combination, it expands into a wild DuelReel covering its whole reel. Each DuelReel holds two multipliers, one for the Phoenix and one for the Water Dragon, and the surviving duelist's multiplier applies to any win that includes that reel. If more than one DuelReel is part of the same win, their multipliers are added together. Only one VS symbol can land on a reel at a time.\n\nThe twist is the Resurrection Spin. When the Phoenix loses on at least one DuelReel, you get a respin in which at least one VS symbol will land, and this repeats until no DuelReel shows a losing Phoenix.\n\nThree FS scatters start Fire and Water, 10 free spins with a better chance of VS symbols. Four start Rise of the Phoenix, also 10 free spins, where each Resurrection Spin lands as many VS symbols as there were DuelReels with losing Phoenixes on the triggering spin. In both, two FS add 2 spins and three add 4. On entering either bonus, you can take it as it is or gamble: pick up to three of five Phoenix Eggs, each holding 2 to 10 free spins or, in Fire and Water, an upgrade to Rise of the Phoenix with 10 free spins.\n\nNo RTP is printed on the page or stored here, so check the game's info screen. The stored max win is 10,000x, and the medium volatility rating comes from independent slot databases, not from Hacksaw.\n\nIt suits players who like a feature that turns a loss into another chance. It does not suit anyone who wants to know the multiplier ranges in advance.\n\n[Duel at Dawn](/slots/hacksaw-gaming/duel-at-dawn) uses the same DuelReels on a 5x5 western grid with a stored 15,000x max, and [Death Becomes You](/slots/hacksaw-gaming/death-becomes-you) adds a duel against Death himself.\n\nThe honest downside is that the official page never lists the duel multiplier values, so you cannot judge how big a DuelReel can get without playing the demo.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Resurrection Spins follow any lost Phoenix duel, each with at least one VS symbol",
+    "Several DuelReels in one win add their multipliers",
+    "Bonus Gamble can upgrade Fire and Water to Rise of the Phoenix",
+    "Rise of the Phoenix lands as many VS symbols as there were losing Phoenixes"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "Duel multiplier values are not listed on the official page",
+    "No RTP published by the studio",
+    "Medium volatility rating comes from independent databases, not Hacksaw",
+    "Only two bonus rounds, with no five-scatter tier"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1675/{version}/index.html?language=en&channel=desktop&gameid=1675&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/phoenix-duelreels.webp",
@@ -48,8 +53,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

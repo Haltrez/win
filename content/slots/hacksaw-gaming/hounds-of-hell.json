@@ -32,13 +32,19 @@
       "description": "Added together and multiplied by your bet."
     }
   ],
-  "review": "An underworld game where Hellhounds are cash multipliers, not wilds. At the end of each spin, hounds stretch to the top of their reel and their values are collected bottom-up, left to right, into a running total above each reel.\n\nAdding hounds give 1x to 50x, multiplying hounds multiply that reel's total by x2 to x10 – so the order they land in matters. Reel totals add up and get multiplied by your bet. Only one hound per reel. 20,000x max.",
+  "review": "Hounds of Hell is a Hacksaw Gaming slot set in the underworld, and the free demo on this page runs the complete game, so you can watch the Hellhound totals build before you play for money.\n\nOur data lists a 5x5 grid; Hacksaw's page doesn't state the layout. The real engine is the Hellhound symbol. At the end of each spin, every landed Hellhound spreads to the top of its reel and shows a multiplier. The values are collected bottom to top and left to right into a running total above each reel. Adding hounds carry 1x to 50x, while Multiplying hounds multiply that reel's total by x2 to x10, so collection order matters. Only one Hellhound can land per reel, and the reel totals are added together and multiplied by your bet.\n\nWhen two or more hounds land next to each other on the same row, they form a Roaring Pack, and their possible values rise to 5x to 100x for Adding hounds and x3 to x20 for Multiplying ones. Hounds are Loose can strike at random once the grid settles, removing every low-paying symbol and dropping in new ones with a better chance of Hellhounds.\n\nThree FS scatters trigger What the Hell! with 10 free spins, where the reel totals stay above the reels until the round ends and can keep growing. Four trigger Who Let the Hounds Out?!? with 10 free spins and Hell Reels: once a hound lands on a reel, one lands there on every remaining spin, but the totals pay out and reset to zero after each spin. Two or three extra FS symbols add two or four spins. Before either bonus you can gamble on up to three of five Hellfire Orbs, worth 2 to 10 free spins each or, from the lower bonus, an upgrade.\n\nHacksaw's page prints no RTP, volatility or max win. Our data gives a 20,000x maximum, and the high volatility rating comes from independent slot databases, not the studio.\n\nIt suits players who enjoy watching totals stack up, not those after steady line wins.\n\n[Evil Eyes](/slots/hacksaw-gaming/evil-eyes) uses similar adding and multiplying reel totals in its Wicked Night bonus, while [SixSixSix](/slots/hacksaw-gaming/sixsixsix) builds its multipliers with spinning wheels instead.\n\nThe honest downside is that the bigger bonus resets its reel totals after every spin, so nothing carries over the way it does in What the Hell!.",
   "pros": [
-    "Very high 20,000x win ceiling",
+    "Adding and Multiplying Hellhounds make the collection order matter",
+    "Roaring Packs raise hound values to as much as 100x or x20",
+    "Hounds are Loose clears all low-paying symbols mid-spin",
+    "Reel totals keep growing through the What the Hell! bonus",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP, volatility or max win printed on Hacksaw's page",
+    "High volatility rating comes from third-party databases",
+    "Who Let the Hounds Out?!? resets its reel totals after every spin",
+    "Only one Hellhound can land on each reel at a time"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1666/{version}/index.html?language=en&channel=desktop&gameid=1666&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/hounds-of-hell.webp",
@@ -48,8 +54,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

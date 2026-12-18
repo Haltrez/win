@@ -39,15 +39,19 @@
       "description": "Three FS symbols award 10 free spins with more sirens and special pink sirens."
     }
   ],
-  "review": "A deep-sea 5x4, 14-liner where the sirens are the stars. These wilds expand to the top of the grid when that makes a win, carrying multipliers up to 200x, and several on one line add together.\n\nOnly yellow sirens appear in the base game, and they vanish after each spin. Three FS symbols give 10 Sirens' Call free spins with more sirens, special pink ones that stick around, and divers hunting the Beast. Rated 4/5 for volatility, 10,000x max. Top RTP 96.29%, but versions go down to 88.28% – check the info screen.",
+  "review": "Beast Below is a Hacksaw Gaming slot set in the murky depths of the ocean, and the free demo on this page runs the complete game, so you can see how the Sirens and Divers behave before you put money on it.\n\nThe grid is five reels by four rows with 14 paylines. The stars of the base game are the Sirens, wild symbols that expand upwards to the top of the grid whenever doing so would make them part of a win. Each Siren carries a multiplier of up to 200x, applied to any win it passes through, and if several Sirens share a winline their multipliers are added together before the payout is multiplied. Only Yellow Sirens appear in the base game, and they disappear after each spin.\n\nThree FS symbols trigger the Sirens' Call bonus with 10 free spins and better odds of Sirens. Pink Sirens can also appear here: they stay on the reels where they expanded, nudging off one row at a time, with the same 2x to 200x range. Two FS symbols add two spins and three add three. Four FS symbols trigger the Down Below bonus instead, with 10 free spins and Wild Divers that always expand to cover a whole reel. Each Diver has three Oxygen Charges, may move to a neighbouring reel at the start of a spin at the cost of one charge, and carries a multiplier of up to 200x. Up to three Divers can be on the reels at once. The official page also lists a bonus buy, a BonusHunt FeatureSpins option and a Siren FeatureSpins mode with at least two Sirens on every spin.\n\nHacksaw rates volatility at 4 out of 5 and lists a 10,000x max win. The top RTP is 96.29%, with versions at 94.27%, 92.25% and 88.28%.\n\nIt suits players who like big additive wild multipliers on a classic line layout. It is a poor fit for anyone wanting steady small returns, because the value sits in the Sirens and Divers.\n\n[Dorks of the Deep](/slots/hacksaw-gaming/dorks-of-the-deep) is the lighter undersea alternative, with Treasure Chest wild reels whose multipliers also add together and the same 10,000x ceiling. [Wanted Dead or a Wild](/slots/hacksaw-gaming/wanted-dead-or-a-wild) uses full-reel VS wilds up to 100x and lists 12,500x.\n\nThe honest downside is that base-game Sirens vanish after every spin, so nothing carries over until a bonus lands.",
   "pros": [
-    "High 10,000x win ceiling",
+    "Siren multipliers up to 200x that add together on a shared line",
+    "Two distinct bonuses: sticky Pink Sirens or roaming Wild Divers",
+    "Max win of 10,000x",
+    "Siren FeatureSpins mode puts at least two Sirens on every spin",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Casinos can run versions as low as 88.28% RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "Hacksaw rates volatility 4 out of 5, so sessions can swing hard",
+    "Lowest published RTP version is 88.28%",
+    "Base-game Sirens disappear after each spin",
+    "Short-session results can differ widely from the long-term average"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1279/{version}/index.html?language=en&channel=desktop&gameid=1279&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/beast-below.webp",
@@ -56,8 +60,8 @@
     "https://www.hacksawgaming.com/games/beast-below"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

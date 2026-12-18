@@ -1,0 +1,63 @@
+{
+  "slug": "hellvis-wild",
+  "name": "Hellvis Wild",
+  "provider": "pragmatic-play",
+  "rtp": 96.01,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-06-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "ways",
+    "respins",
+    "multipliers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Golden Wilds",
+      "description": "Golden Wilds nudge down the reels each spin and award an incrementally increasing multiplier."
+    },
+    {
+      "name": "Two Wild Variants",
+      "description": "Wilds come in two variants, both substituting for all base game symbols."
+    },
+    {
+      "name": "Held Reel Multipliers",
+      "description": "In the bonus, each reel's cumulative multiplier is held between spins."
+    }
+  ],
+  "review": "Hellvis Wild is a Pragmatic Play slot that turns the reels into a rock and roll show, and the free demo on this page runs the complete game, so you can watch the golden Wilds move down the reels before you play for money.\n\nThe layout is 5x3 with 243 ways to win. Music-themed symbols such as microphones and guitar picks pay when they form a matching combination across those ways, so there are no fixed lines to track.\n\nWilds come in two variants, and both substitute for all base game symbols. The golden Wilds are the ones to watch: they nudge down the reels on each spin and award a multiplier that increases step by step as they go. The official page's headline ties the game to golden discs that award respins and multipliers, but the body text doesn't say how many respins are given, what the multiplier starts at or how high it can climb.\n\nIn the bonus, those multiplier-awarding Wilds take on a bigger role, with each reel's cumulative multiplier held between spins rather than starting over. That is where the game's upside is concentrated. The official text doesn't name what triggers the bonus, how long it lasts or whether it can be bought, so the demo is the only way to see those details.\n\nPragmatic Play lists the RTP at 96.01%. The studio doesn't give a volatility rating for Hellvis Wild and publishes no maximum win on its page, so neither is listed here.\n\nIt suits players who like ways-to-win games and enjoy multipliers that build up across a feature, with a bit of tongue-in-cheek theming. It is a weaker fit for anyone who wants clear bonus triggers and published feature values before they play.\n\n[Devilicious](/slots/pragmatic-play/devilicious) shares the infernal flavour on a 5x3 grid, with wild respins and a wheel that sets up its free spins. [Idol Pop Fever](/slots/pragmatic-play/idol-pop-fever) is the other music game on the site built around multiplier Wilds, with spotlights turning reel positions into Wilds that carry multipliers.\n\nThe honest downside is the vague bonus description. Pragmatic Play explains that reel multipliers are held between spins in the bonus, but not how to get there, how long it runs or how large the multipliers can grow, so most of the useful numbers have to come from the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs243nudge4gold&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "243 ways to win on a 5x3 layout",
+    "Golden Wilds nudge down each spin and award an increasing multiplier",
+    "Each reel's cumulative multiplier is held between spins in the bonus",
+    "Two Wild variants that substitute for all base game symbols",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't state the bonus trigger or length",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win",
+    "No multiplier values given on the official page",
+    "No bonus buy mentioned on the official page"
+  ],
+  "image": "/thumbs/pragmatic-play/hellvis-wild.webp",
+  "related": [
+    "devilicious",
+    "idol-pop-fever",
+    "dj-neko"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/hellvis-wild/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

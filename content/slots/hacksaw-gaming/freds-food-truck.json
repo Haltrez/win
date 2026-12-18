@@ -29,13 +29,18 @@
       "description": "Ten free spins from three scatters."
     }
   ],
-  "review": "Green chillies are the multiplier here. When they land with a win, they reveal values that add up into a multiplier for the whole round: one chilli gives 1x–5x, two give 10x–20x and three give 25x–100x.\n\nIn the base game it resets each round, but in the Big Menu free spins every chilli adds to a total that keeps growing. Small Menu gives ten spins, Big Menu fifteen. Simple, cheerful, clear payoff. 10,000x max.",
+  "review": "Freds Food Truck is a Hacksaw Gaming slot about a street kitchen with a multiplier menu, and the free demo on this page runs the complete game, so you can see how the chillies stack up before you spend any money.\n\nOur data lists a 5x5 grid, and Hacksaw's page doesn't describe the layout or win type. What it does explain is the Global Multiplier. Multipliers arrive as Green Chilies, and when they land together with a winning combination they reveal a value that is added to the Global Multiplier, working left to right and top to bottom. Every win in that round is then multiplied by the total. One Chili can show 1x, 2x or 5x, two Chilies 10x, 15x or 20x, and three Chilies 25x, 50x or 100x. In the base game the Global Multiplier resets to 1x between rounds. A regular Wild substitutes for all paying symbols.\n\nThree FS scatters at the same time trigger Small Menu with 10 free spins. Four trigger Big Menu with 15 free spins, and this is where the game changes: every Green Chili that lands is added to the Global Multiplier, and it doesn't reset between spins, so it can only grow as the round goes on. The FS symbol doesn't appear during free spins. Hacksaw's page doesn't mention a bonus buy for this title.\n\nThe official page prints no RTP, volatility or max win. Our data gives a 10,000x maximum and has no volatility rating at all, so there is no number here to judge the swings by.\n\nIt suits players who like one simple rule they can follow at a glance: chillies plus wins equal a bigger multiplier. It is a weaker fit for anyone who wants several layers of features, because apart from the two menus there isn't much else going on.\n\n[Red Hot Chili Clovers](/slots/hacksaw-gaming/red-hot-chili-clovers) shares the chilli theme but swaps the multiplier for clovers hidden behind Chili Reels and a lower 5,000x ceiling in our data. [Dark Summoning](/slots/hacksaw-gaming/dark-summoning) is a darker alternative with multiplier wilds.\n\nThe honest downside is that the FS symbol can't land during free spins, so neither Small Menu nor Big Menu can be extended once it starts.",
   "pros": [
-    "High 10,000x win ceiling",
+    "One clear mechanic: Green Chilies feed a Global Multiplier",
+    "Three Chilies can add 25x, 50x or 100x at once",
+    "Big Menu keeps the Global Multiplier growing for 15 spins",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP, volatility or max win printed on Hacksaw's page",
+    "No volatility rating in our data either",
+    "Free spins can't be retriggered because FS symbols don't land in them",
+    "Small Menu gets no progressive multiplier"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1229/{version}/index.html?language=en&channel=desktop&gameid=1229&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/freds-food-truck.webp",
@@ -45,8 +50,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

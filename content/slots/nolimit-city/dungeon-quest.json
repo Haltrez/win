@@ -26,7 +26,7 @@
     },
     {
       "name": "Gem Forge",
-      "description": "Swaps every ore for a single chosen type."
+      "description": "One random Ore replaces all other Ores, and Ores that land turn into their Gem symbol."
     },
     {
       "name": "Alchemy Spins",

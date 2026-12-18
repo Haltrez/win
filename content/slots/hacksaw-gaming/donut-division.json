@@ -31,13 +31,18 @@
       "description": "Lines can collect multipliers from several rows."
     }
   ],
-  "review": "Cops in a doughnut shop with Gooey Guns. When a gun lands, it fires gooey wilds to the left across its row, then turns wild itself – and guns can land with multipliers from 1x to 100x that every wild on that row shares.\n\nIf a winning line passes through gooey rows from several guns, all their multipliers count, so two decent guns on different rows can make a very big hit. 12,500x max. Sources disagree on its RTP, so we don't list one.",
+  "review": "Donut Division is a Hacksaw Gaming slot about cops on a doughnut-fuelled stakeout, and the free demo on this page runs the full game, so you can try both bonus styles before you play for money.\n\nOur data lists it as a 6x5 paylines game. When a Gooey Gun lands, it fires Gooey Wilds to the left along its row as far as the edge of the grid, then turns into a Gooey Wild itself. Guns can land with a multiplier from 1x to 100x that every wild they fire shares, and connected wilds on a row combine into one value. If a winning line passes through gooey rows from more than one gun, those values are added together, though each row counts only once per win. Guns never land on reel 1.\n\nThree or four FS scatters open a Bonus Choice menu: Warehouse or Stakeout with three, Super Warehouse or Super Stakeout with four. Warehouse is a dark grid of dead symbols searched by two flashlights. Revealed multipliers, adding 1x to 100x or multiplying x2 to x10, go into a Total Multiplier; Batteries widen a beam to a 3x3 area; a Light-Switch reveals the whole grid. You have three lives, refilled whenever a special symbol appears, and the total is paid as a multiple of your bet. Super Warehouse sets every adding multiplier at 5x or more. Stakeout is regular free spins with a better chance of guns and high multipliers, plus 2 or 4 extra spins for two or three scatters. Super Stakeout adds a rule that once a gun lands on a row, one lands on that row on every later spin.\n\nHacksaw's page prints no RTP, volatility or max win. The 12,500x max win in our data isn't on the official page, and the medium volatility rating comes from independent slot databases rather than the studio.\n\nIt suits players who like choosing between a reveal-style bonus and classic free spins. It is less suited to anyone who wants a short rules page.\n\n[Rip City](/slots/hacksaw-gaming/rip-city) is the closest cartoon sibling, also built on expanding multiplier wilds over paylines, and [Danny Dollar](/slots/hacksaw-gaming/danny-dollar) uses wilds that expand into whole reels instead of rows.\n\nThe honest downside is that Warehouse has no regular paying symbols, so its result rests on the flashlights finding special symbols before the lives run out.",
   "pros": [
-    "High 12,500x win ceiling",
-    "Full game playable in the official free demo"
+    "Gooey Guns fire a whole row of wilds sharing one multiplier",
+    "Multipliers from several gooey rows add together on one line",
+    "Choice between a flashlight reveal bonus and regular free spins",
+    "Super Stakeout keeps a gun landing on every row it has hit"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP, volatility or max win on Hacksaw's page",
+    "12,500x max and medium volatility aren't confirmed by the studio",
+    "Warehouse has no regular paying symbols",
+    "Long, detailed rules for two pairs of bonuses"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1608/{version}/index.html?language=en&channel=desktop&gameid=1608&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/donut-division.webp",
@@ -47,8 +52,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

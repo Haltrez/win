@@ -31,14 +31,19 @@
       "description": "Different canister and wild upgrades in each tier."
     }
   ],
-  "review": "Steampunk airships and floating cities on a 5x4 paylines grid. It's rated medium volatility – one of Hacksaw's gentler games. Green gas canisters upgrade themselves and nearby low symbols or wilds into something better, and other canisters feed explosive wilds.\n\nThe three bonus rounds add sticky wild multipliers, so a wild that lands early keeps paying all round. 10,000x max in every mode. A great pick for longer demo sessions if you want Hacksaw's style without the extreme swings.",
+  "review": "Steamrunners is a Hacksaw Gaming slot set among steam-powered airships and floating cities, and the free demo on this page runs the complete game, so you can watch the gas canisters at work before you play for money.\n\nHacksaw describes it as a 5-reel, 4-row payline game. The features come from two kinds of Gas Canister. A Green Gas Canister turns itself and adjacent low-paying or wild symbols into wilds, spreading horizontally and vertically if part of a win and carrying on through connected symbols. A Purple Gas Canister is wider in reach: when it lands, it turns itself and all low-paying and wild symbols into wilds if they are part of a win, and those transformed wilds can gain a random multiplier of up to 200x. Any wild touched by a canister always gets at least a 2x multiplier.\n\nThere are three bonus games. Three FS scatters trigger Sky City, 8 free spins with sticky wild multipliers. Four scatters trigger Gaslight District, 10 free spins with sticky wild multipliers and a wild on every spin. Five scatters trigger the Hidden Epic Bonus, Court of the High Steam, with 10 free spins and a Gas Canister on every spin. The official page does not mention a bonus buy.\n\nHere Hacksaw's page states the risk level: the studio calls it a medium volatility game, matching our data, and gives a 10,000x maximum win that can be reached in all game modes. No RTP is printed on the page, so check the game's info screen for the version you play.\n\nSteamrunners suits players who like Hacksaw's wild-multiplier style but want a calmer ride than the studio's 5/5 games. It is a poor fit for anyone chasing the studio's biggest ceilings.\n\n[Divine Drop](/slots/hacksaw-gaming/divine-drop) is a good comparison: another 5x4 medium-volatility game with a 10,000x maximum, but its sticky wilds are kept alive by hearts rather than created by canisters. [Jaws of Justice](/slots/hacksaw-gaming/jaws-of-justice) also turns paying symbols into wilds, using bouncing laser beams instead of gas.\n\nThe honest downside is that the canisters depend on a win being present to spread, so a canister landing away from any win does little for that spin.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Moderate volatility by Hacksaw's standards",
+    "Official medium volatility rating from Hacksaw",
+    "10,000x max win reachable in all game modes",
+    "Canister wilds always carry at least 2x, and Purple ones up to 200x",
+    "Sticky wild multipliers in all three bonus games",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP printed on the official page",
+    "Canisters need a win on the grid to spread",
+    "Hidden Epic Bonus needs five scatters at once",
+    "Lower ceiling than many Hacksaw games"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1871/{version}/index.html?language=en&channel=desktop&gameid=1871&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/steamrunners.webp",
@@ -48,8 +53,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

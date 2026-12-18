@@ -31,14 +31,19 @@
       "description": "A 6x5 ways grid with drop mechanics."
     }
   ],
-  "review": "Canny the Can is back, now with Bob the Bird, on a 6x5 drop grid with 15,625 ways and a retro pixel look. Cash symbols worth 1x to 1,000x land across the reels and get collected whenever a Get 'Em scatter shows up.\n\nRated 3/5, so it's steadier than Hacksaw's flagship games, with lots of small cash pickups between bigger moments. The free spins build on Get 'Em collection. 10,000x max in every mode.",
+  "review": "Keep'em is a Hacksaw Gaming slot that brings back Canny the Can with his friend Bob the Bird, and the free demo on this page runs the whole game, so you can try the collect mechanics before you play for money.\n\nHacksaw describes a 6-reel, 5-row drop game with 15,625 ways and the same retro style as the earlier Canny games. Cash symbols land with values of 1x, 2x, 3x, 4x, 5x, 10x, 25x, 50x, 100x, 250x, 500x or 1,000x. They pay when a GET'EM scatter lands at the same time as at least one Cash symbol, and each GET'EM collects every Cash symbol on the grid once, so two of them collect twice. Collected prizes go into a Total Win bar and are multiplied by your bet at the end of the round.\n\nReels 3 and 4 are the KEEP'EM reels. A GET'EM, FS or Cash symbol landing there starts three re-spins, holding that symbol and any further GET'EM, FS or Cash symbols that land, and Cash and GET'EM symbols activate on every re-spin. A Heart symbol refills the re-spin counter.\n\nThree FS scatters start Keep'em Comin', 10 free spins with a better chance of GET'EM, FS and Cash symbols. Four start Keep Your Friends Close, where Cash prizes stay until a GET'EM collects them and a full row or reel collects itself. Five start Keep Your Canny Closer, which adds at least three Cash prizes and one GET'EM on every spin. Where markets allow, bonus buys cost 3x, 40x, 100x and 200x the bet; the 3x option makes each spin five times more likely to trigger a bonus.\n\nHacksaw's own game data gives 3/5 volatility and a 10,000x max win, reachable in all modes. No RTP is printed on the page.\n\nIt suits players who like collect mechanics and a middle-of-the-road volatility. Anyone after cascading line wins will find most of the action in the Cash symbols instead.\n\n[Le Fisherman](/slots/hacksaw-gaming/le-fisherman) also collects coins, using buckets that cover a 3x3 area or the whole grid. [Drop'em](/slots/hacksaw-gaming/dropem) is another ways game built around a drop mechanic, without the cash collection.\n\nThe honest downside is that Cash symbols pay nothing until a GET'EM lands with them, so a grid full of high values can spin out empty.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Moderate volatility by Hacksaw's standards",
+    "Official game data: 3/5 volatility and 10,000x max win",
+    "Cash symbols worth up to 1,000x the bet",
+    "KEEP'EM re-spins hold symbols on reels 3 and 4",
+    "Four bonus buy options from 3x to 200x, where permitted",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP printed on Hacksaw's page",
+    "Cash symbols pay nothing without a GET'EM",
+    "Bonus buys aren't available in every market",
+    "Retro pixel style won't appeal to everyone"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1494/{version}/index.html?language=en&channel=desktop&gameid=1494&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/keep-em.webp",
@@ -48,8 +53,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

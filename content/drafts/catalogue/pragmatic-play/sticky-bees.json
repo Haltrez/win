@@ -1,0 +1,64 @@
+{
+  "slug": "sticky-bees",
+  "name": "Sticky Bees",
+  "provider": "pragmatic-play",
+  "rtp": 96.06,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-05-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "free-spins",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "fruit",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Marked Circles",
+      "description": "At every spin, between 12 and 19 positions are randomly marked, and a bee landing on one turns all other circles into wilds."
+    },
+    {
+      "name": "Cascading Clusters",
+      "description": "Matching fruit clusters pay and trigger a cascade of new fruits from the top of the board."
+    },
+    {
+      "name": "Sticky Bonus Wilds",
+      "description": "In seven free spins up to three bees can trigger per spin, and the wilds they create stay active for all later spins."
+    }
+  ],
+  "review": "Sticky Bees is a Pragmatic Play slot that mixes a fruit cluster game with busy bees, and the free demo on this page runs the complete game, so you can watch the circles turn wild before you play for money.\n\nThe paying symbols are sweet fruits, from cherries and plums to strawberries and watermelons. Matching fruits have to form clusters to pay, and each win triggers a cascade of new fruits from the top of the board, which can lead to further wins on the same spin. The official page doesn't state the grid size or the minimum cluster, so check those in the demo.\n\nThe base game twist is a set of marked spots. At every spin, between 12 and 19 positions are randomly marked with circles. If a bee symbol lands on one of these circle spots, it transforms all the other circles on the board into wilds, which can create additional wins.\n\nThe bonus gives seven free spins. Up to three bees can be triggered on each spin, and once a bee activates a circle and creates a wild, those wilds remain active throughout all the following spins, so more wild positions can become available as the round goes on. The page doesn't say how the bonus is triggered or whether it can be extended, and no bonus buy is mentioned.\n\nPragmatic Play lists the RTP at 96.06%. The studio doesn't give a volatility rating and doesn't publish a maximum win for this game, so neither is listed here.\n\nIt suits players who like cluster games with a visible board feature, since the marked circles show where wilds could appear before a bee lands. It is a weaker fit for anyone who wants a long bonus, as the official description awards seven spins.\n\n[Fruit Party](/slots/pragmatic-play/fruit-party) is the Pragmatic Play fruit cluster game to compare it with, using random multipliers on winning symbols on a 7x7 grid. [Bee Keeper](/slots/pragmatic-play/bee-keeper) keeps the bee theme but builds its free spins around wilds collecting money symbols.\n\nThe honest downside is the dependence on the bee. The marked circles do nothing on their own, so a spin with circles but no bee landing on one plays like an ordinary cluster spin.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20clustwild&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "12 to 19 positions are marked as circles on every spin",
+    "A bee on a circle turns all other circles wild",
+    "Up to three bees can trigger on each free spin",
+    "Wilds created in the bonus stay active for the rest of the round",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Marked circles need a bee to do anything",
+    "Bonus awards only seven free spins",
+    "Official page doesn't explain how the bonus is triggered",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/sticky-bees.webp",
+  "related": [
+    "fruit-party",
+    "bee-keeper",
+    "fruity-treats",
+    "honey-honey-honey"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/sticky-bees/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

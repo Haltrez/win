@@ -28,15 +28,20 @@
       "description": "Only Power Arrows land, aiming at the max win."
     }
   ],
-  "review": "A salon-themed paylines game built around Power Wheels. After line wins pay, each wheel spins for 10x, 100x, 1,000x or the max win, and several wheels add together.\n\nFive Power Wheels in a row on one line upgrade every wheel to 100x, 1,000x or the max win – and hitting the max ends the round instantly. The High-Roller FeatureSpins mode lands only Power Arrows for a direct shot at the 10,000x max.",
+  "review": "Power of Ten is a Hacksaw Gaming slot set in an upmarket salon and built around prize wheels, and the free demo on this page lets you see how its all-or-nothing wheel values play out before you stake real money.\n\nWins pay on paylines, and the Power Wheel is the feature that matters. When one lands, it stays inactive until payline wins have been handled, then spins to award 10x, 100x, 1,000x or the max win as a cash prize based on your bet. Several wheels landing together add their values. Five Power Wheels in a line on the same row raise the floor: each wheel can then only land on 100x, 1,000x or the max win. If any wheel reveals the max win, it is paid at once and the round ends.\n\nHigh-Roller FeatureSpins are a separate mode in which only Power Arrow symbols land, five on reel 1, four on reel 2, three on reel 3, two on reel 4 and one on reel 5. Five arrows in a line on the same row award the 10,000x max win. The official page does not list a price for this mode.\n\nThere are three bonuses. Three FS scatters start Deck of Fortune, 10 free spins with a better chance of Power Wheels. Four start Whopping Wheels, which gives three lives that refill whenever a Power Wheel lands; wheels stick in place and all pay together when the last life is used, or at once if the grid fills. Five start the Hidden Epic Bonus, On the House, with at least one Power Wheel on every reel on every spin. Two FS add 2 spins and three add 4 in Deck of Fortune and On the House.\n\nNo RTP is printed on the page or stored here, so check the game's info screen. The page confirms the 10,000x max win, while the high volatility rating comes from independent slot databases, not from Hacksaw.\n\nIt suits players who like simple, lumpy prize wheels. It does not suit anyone who wants a smooth spread of mid-sized wins.\n\n[Max Win Machine](/slots/hacksaw-gaming/max-win-machine) strips the idea down even further to Lucky Sevens lines and is stored as very-high volatility with the same 10,000x max.\n\nThe honest downside is the steep jump in wheel values: a wheel pays 10x or 100x with nothing in between.",
   "demoUrl": "https://static-live.hacksawgaming.com/2234/{version}/index.html?language=en&channel=desktop&gameid=2234&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "pros": [
-    "High 10,000x win ceiling",
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Power Wheels pay 10x, 100x, 1,000x or the max win, adding together",
+    "Five wheels on one row lift every wheel to 100x or more",
+    "Whopping Wheels refills its three lives whenever a Power Wheel lands",
+    "On the House puts at least one Power Wheel on every reel on every spin",
+    "Official page confirms the 10,000x max win"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "No RTP published on the official page",
+    "High volatility rating comes from independent databases, not Hacksaw",
+    "High-Roller FeatureSpins price is not listed on the official page",
+    "Wheel values jump from 10x straight to 100x"
   ],
   "image": "/thumbs/hacksaw-gaming/power-of-ten.webp",
   "related": [],
@@ -44,8 +49,8 @@
     "https://www.hacksawgaming.com/games/power-of-ten"
   ],
   "verified": true,
-  "lastVerified": "2026-11-11",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-11",
   "author": "editorial-team",
   "volatilitySource": "third-party"

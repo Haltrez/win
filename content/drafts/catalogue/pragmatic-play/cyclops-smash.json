@@ -1,0 +1,70 @@
+{
+  "slug": "cyclops-smash",
+  "name": "Cyclops Smash",
+  "provider": "pragmatic-play",
+  "rtp": 96.06,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-08-01",
+  "releaseDatePrecision": "month",
+  "reels": "7x7",
+  "mechanics": [
+    "cluster-pays",
+    "tumble",
+    "reel-modifiers",
+    "free-spins",
+    "progressive-multiplier",
+    "bonus-buy"
+  ],
+  "themes": [
+    "mythology",
+    "fruit"
+  ],
+  "features": [
+    {
+      "name": "Smash Feature",
+      "description": "The smash feature can randomly trigger on any spin, activating between five and 12 symbols and rearranging them to new positions based on their pay value."
+    },
+    {
+      "name": "Cluster Tumbles",
+      "description": "Clusters of five or more identical symbols on the 7x7 grid win and are replaced from above, which can trigger consecutive wins."
+    },
+    {
+      "name": "Free Spins Multiplier",
+      "description": "At least four Scatters trigger free spins, where an increasing multiplier applies whenever a smash is followed by a win."
+    },
+    {
+      "name": "Bonus Buy",
+      "description": "The free spins round can be bought for 100x the bet, with up to seven Scatters landing."
+    }
+  ],
+  "review": "Cyclops Smash is a Pragmatic Play slot that throws fruit, gems and ancient helmets onto a big cluster grid, and the free demo on this page runs the complete game, so you can watch the smash feature reshuffle the board before you play for money.\n\nThe game is played on a 7x7 grid. Wins are awarded when a cluster of five or more identical symbols forms, and the tumble mechanic removes every winning combination and drops new symbols in from above, so a single spin can produce a chain of consecutive wins. The symbols are fruit, gems and galeae, the crested helmets of ancient soldiers.\n\nThe signature mechanic is the smash feature. It can trigger at random on any spin, activating between five and 12 symbols and rearranging them to new positions based on their pay value. If the rearranged board produces a win, the tumbles continue, and once no more wins land there is a chance to trigger another smash.\n\nAt least four Scatters trigger the free spins round. Inside it, an increasing multiplier applies whenever a smash is followed by a win, which ties the bonus directly to the base-game feature. Players who don't want to wait can buy the round for 100x their bet, and the page notes that up to seven Scatters can land when they do.\n\nPragmatic Play lists the RTP at 96.06%. The studio doesn't give a volatility rating for Cyclops Smash and publishes no maximum win on its page, so neither is listed here.\n\nIt suits players who like cluster grids with a random base-game modifier. It is a weaker fit for anyone who prefers paylines.\n\n[Aztec Smash](/slots/pragmatic-play/aztec-smash) is the closest relative on the site: another 7x7 tumble game with smash in the name, but there marked positions multiply wins instead of symbols being rearranged. [Fruit Party](/slots/pragmatic-play/fruit-party) is the plainer 7x7 fruit cluster game, with random multipliers on winning symbols and no smash.\n\nThe honest downside is the gap in the official numbers. The page gives no starting value or ceiling for the free spins multiplier and doesn't say how many free spins the round awards, so the 100x buy price is the only firm figure attached to the bonus.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20earthquake&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Random smash feature rearranges five to 12 symbols on any spin",
+    "Tumbles continue after a smash, with a chance of another smash",
+    "Free spins multiplier increases whenever a smash is followed by a win",
+    "Free spins can be bought for 100x the bet",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page gives no free spins count or multiplier values",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win",
+    "Four Scatters are needed to reach the bonus",
+    "Smash rearrangement rules are only described in outline"
+  ],
+  "image": "/thumbs/pragmatic-play/cyclops-smash.webp",
+  "related": [
+    "aztec-smash",
+    "fruit-party",
+    "fruity-treats"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/cyclops-smash/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

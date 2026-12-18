@@ -1,0 +1,62 @@
+{
+  "slug": "cash-box",
+  "name": "Cash Box",
+  "provider": "pragmatic-play",
+  "rtp": 96.02,
+  "volatility": null,
+  "maxWin": 5000,
+  "releaseDate": "2023-06-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "money-collect",
+    "jackpot",
+    "free-spins"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Cash Box Reveal",
+      "description": "At the end of a spin, Cash Box symbols can open to reveal money values, and three or more pay their total as a win."
+    },
+    {
+      "name": "Jackpot Symbols",
+      "description": "Boxes can also reveal Mini, Major or Grand jackpot symbols, which hold the key to the 5,000x max win."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Free Spins symbols trigger 10 free games, and further Free Spins symbols can add more."
+    }
+  ],
+  "review": "Cash Box is a Pragmatic Play slot built around a wall of locked safes, and the free demo on this page runs the complete game, so you can watch the boxes open before you play for money.\n\nThe game is played on 5x3 reels filled with Cash Box symbols. The official page doesn't list paylines or a paytable for regular symbols, so the demo's info screens are the place to check how ordinary wins are formed. What it does describe is the reveal. When a spin ends, any of the Cash Box symbols may open to show a money value, and if three or more money values appear at the end of a spin, their total is paid as a win.\n\nThe boxes can also open to reveal Mini, Major or Grand jackpot symbols, and the official text links these jackpots to the game's top prize of 5,000x. It does not say how many jackpot symbols are needed, what the Mini and Major are worth or what decides whether a box opens.\n\nThree or more Free Spins symbols appearing after any spin trigger the bonus round, which begins with 10 free games. Further Free Spins symbols landing during the round can add more, although the page doesn't say how many each one gives or whether anything else changes inside the bonus. No bonus buy is mentioned.\n\nPragmatic Play lists the RTP at 96.02% and the maximum win at 5,000x the bet. The studio doesn't give a volatility rating, so none is listed here.\n\nIt suits players who like a simple reveal mechanic, where every spin ends with the chance of boxes opening, and who prefer a clear jackpot ladder to complicated modifiers. It is a weaker fit for anyone who wants detail up front, because the official description leaves out how the free spins pay.\n\n[Money Stacks](/slots/pragmatic-play/money-stacks) is the closer relative on the site for cash symbols and named jackpots, with collect symbols on its edge reels gathering the cash on a 6x4 grid. [Joker’s Jewels Cash](/slots/pragmatic-play/jokers-jewels-cash) offers a more classic 5x3 take with a coin-pick jackpot game.\n\nThe honest downside is the three-value threshold: boxes that open with only one or two money values pay nothing from the reveal, and the official page doesn't describe anything that keeps those values for later spins.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20cashmachine&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Any Cash Box can open to reveal a money value at the end of a spin",
+    "Three or more money values pay their total as a win",
+    "Mini, Major and Grand jackpot symbols, with a 5,000x top prize",
+    "Free spins start at 10 and can be extended by more Free Spins symbols",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "One or two money values pay nothing from the reveal",
+    "Official page gives no values for the Mini and Major jackpots",
+    "Pragmatic Play doesn't publish a volatility rating",
+    "Free spins round is described only briefly"
+  ],
+  "image": "/thumbs/pragmatic-play/cash-box.webp",
+  "related": [
+    "money-stacks",
+    "jokers-jewels-cash",
+    "you-can-piggy-bank-on-it"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/cash-box/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

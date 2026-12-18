@@ -1,0 +1,62 @@
+{
+  "slug": "spellbinding-mystery",
+  "name": "Spellbinding Mystery",
+  "provider": "pragmatic-play",
+  "rtp": 96.04,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-06-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "cluster-pays",
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Cluster Wins",
+      "description": "Matching potions, wizard hats, runes and scrolls pay when they form clusters of adjacent symbols."
+    },
+    {
+      "name": "Sticky Mystery Symbols",
+      "description": "In free spins, held mystery symbols become sticky and are increased by 1x for each spin they are part of."
+    },
+    {
+      "name": "Multiplier Coins",
+      "description": "Multiplier coins appear in the free spins round to help build bigger rewards."
+    }
+  ],
+  "review": "Spellbinding Mystery is a Pragmatic Play slot set in a wizard's workshop, and the free demo on this page runs the complete game, so you can see how its mystery symbols behave before you play for money.\n\nThe symbols are potions, wizard hats, runes and scrolls, joined by mystery symbols. Wins come from clusters: matching symbols have to sit adjacent to each other to pay. The official page doesn't give the grid size, the minimum cluster size or whether winning symbols are removed afterwards, so the demo's paytable is the place to check those details.\n\nThe official text says little about what mystery symbols do in the base game beyond their presence on the reels. Its focus is the free spins round. There, held mystery symbols become sticky and are increased by 1x for each spin they are part of, and multiplier coins also appear to help build bigger rewards. The page doesn't say how the round is triggered, how many free spins it gives, how a mystery symbol becomes held or what the multiplier coins are worth.\n\nPragmatic Play lists the RTP at 96.04%. The studio doesn't give a volatility rating and doesn't publish a maximum win for this game, so neither is listed here.\n\nIt suits players who enjoy cluster games and bonus rounds where something builds over time, since a sticky mystery symbol grows by 1x for each spin it stays involved. It is a weaker fit for anyone who wants clear numbers before playing, because the official description skips the trigger, the spin count and the coin values.\n\n[Coven Rising](/slots/pragmatic-play/coven-rising) is the closest magical cluster game on the site, with respins of winning positions and modifier symbols in the centre of the grid. [Mystery Mice](/slots/pragmatic-play/mystery-mice) also mixes clusters with sticky symbols, though its Power Wilds work on levels rather than growing values.\n\nThe honest downside is the thin official description. Mystery symbols are the headline feature, yet the page never explains what they turn into or how they become held, so you need the demo to understand how the game's main mechanic actually works.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20splmystery&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Cluster wins from adjacent matching symbols",
+    "Held mystery symbols turn sticky in the free spins",
+    "Sticky mystery symbols grow by 1x for each spin they are part of",
+    "Multiplier coins add to bonus rewards",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't explain the free spins trigger or spin count",
+    "Grid size and minimum cluster size aren't stated",
+    "Multiplier coin values aren't given",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/spellbinding-mystery.webp",
+  "related": [
+    "coven-rising",
+    "mystery-mice",
+    "spellmaster"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/spellbinding-mystery/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

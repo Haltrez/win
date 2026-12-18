@@ -31,13 +31,19 @@
       "description": "Reel Heroes can only be triggered naturally."
     }
   ],
-  "review": "A superhero on paylines: Spinman's symbol expands into a full Justice Reel wild whenever it would complete a win. Each expansion spins a Booster Wheel for one of six multipliers between 2x and 500x – or an instant max win – and several Justice Reels add together.\n\nBeyond the three normal bonuses there's a Hidden Epic Bonus, Reel Heroes, that can't be bought and only triggers naturally. That makes ordinary spins a bit more exciting. 10,000x max.",
+  "review": "Spinman is a Hacksaw Gaming slot about a superhero taking back the reels from the Villains of Misfortune, and the free demo on this page runs the complete game, so you can see how the Booster Wheel behaves before you spend anything.\n\nThe game plays on a 5x4 grid with paylines. Its main feature is the Justice Reel: when a Spinman symbol lands and would form at least one winning combination, it expands into a full wild reel. Every expansion triggers the Booster Wheel, which awards one of six multipliers between 2x and 500x or an instant max win. If more than one Justice Reel contributes to a win, their multipliers combine before they are applied.\n\nLanding three or more FS symbols at the same time triggers one of three bonus games. One of them is the Hidden Epic Bonus, Reel Heroes, which Hacksaw says cannot be purchased and can only be triggered by chance in the base game. Where the market allows, the official page lists four buy options: BonusHunt FeatureSpins at 3x the bet, making each spin five times more likely to trigger a bonus; Heroic FeatureSpins at 50x, with two Spinman symbols on every spin; Power Surge at 90x, 10 free spins with enhanced base game features and extra Spinman symbols; and Spinfinity at 200x, 10 free spins with at least one Spinman symbol on each spin.\n\nHacksaw's page prints no RTP, volatility or maximum win figure, only the instant max win on the wheel. Our data holds no volatility rating for this game, and the 10,000x maximum win is our stored figure from the in-game rules.\n\nSpinman suits players who like expanding wild reels with big multipliers and want the choice of buying straight into the action. It is a poor fit for anyone who wants a published risk rating before playing.\n\n[Army of Ares](/slots/hacksaw-gaming/army-of-ares) works in a similar way, with Wrath Reels that expand into multiplier wilds, and lists a higher 15,000x ceiling. [Densho](/slots/hacksaw-gaming/densho) is the calmer-looking alternative, with three grades of expanding wild multiplier reels on 10 lines.\n\nThe honest downside is that everything hangs on the Spinman symbol joining a win: one that lands without completing a combination does not expand or spin the wheel.",
   "pros": [
-    "High 10,000x win ceiling",
+    "Booster Wheel multipliers from 2x to 500x, or an instant max win",
+    "Multipliers from several Justice Reels combine in one win",
+    "Four bonus buy options listed, from 3x to 200x the bet",
+    "Reel Heroes Hidden Epic Bonus can only be triggered by chance",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No volatility rating published or stored",
+    "No RTP or max win figure printed on the official page",
+    "Spinman symbols only expand when they complete a win",
+    "Top buy option costs 200x the bet"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1752/{version}/index.html?language=en&channel=desktop&gameid=1752&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/spinman.webp",
@@ -47,8 +53,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

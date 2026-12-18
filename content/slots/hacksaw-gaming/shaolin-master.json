@@ -31,13 +31,19 @@
       "description": "Orbs grow as cascade chains continue."
     }
   ],
-  "review": "A kung-fu dojo cluster game with three kinds of Chi Orb wild multipliers. Blue orbs start at 1x and gain +1 every time they join a win. Red orbs gain +1 for every symbol in the winning cluster, so they grow much faster.\n\nThe third type, the Balance orb, has its own rule, and all of them stay through cascades – so a long chain lets their values really build. A smart progressive-multiplier design. 10,000x max.",
+  "review": "Shaolin Master is a Hacksaw Gaming slot set inside a kung-fu dojo, and the free demo on this page runs the complete game, so you can see how its Chi Orb multipliers grow before you play for money.\n\nIt is a cluster game with cascades: winning clusters are removed after they pay, and new symbols drop in to fill the gaps. Chi Orbs are wild multipliers that multiply any cluster win they join. A Blue Chi Orb lands at 1x and gains +1 each time it is part of a win. A Red Chi Orb starts at 1x but gains +1 for every symbol in the winning cluster. Blue and Red orbs are not removed with the winning symbols and stay until the round ends. The Balance Chi Orb appears only on cascades and lands worth the product of the Red and Blue orbs on the grid. If several orbs join the same win, their values multiply each other.\n\nThree or four FS scatters trigger The Student with 10 or 12 free spins. Each reel has a multiplier below it that grows by 1x for every winning symbol on that reel, and Green Gems can multiply it by x2 to x10. A reel's multiplier only counts once a Green Chi Orb lands on it; activated multipliers are added together, applied to every win, and each activation adds three spins. Five scatters trigger The Master, a block-dropping game with three refilling lives: gem modifiers raise the multipliers above each reel, Multiplier Blocks stack up from the bottom, and the sum of all blocks is paid at the end. Each multiplier is capped at 9,999x. The official page does not mention a bonus buy.\n\nHacksaw's page prints no RTP, volatility or maximum win. Our medium volatility rating comes from independent slot databases, not from the studio, and the 10,000x maximum win is our stored figure from the in-game rules.\n\nIt suits players who enjoy cascade chains and compounding multipliers, and is a poor fit for anyone who wants simple rules.\n\n[Hand of Anubis](/slots/hacksaw-gaming/hand-of-anubis) is the darker cluster alternative, with multiplier spots and a very high volatility rating. [Tiger Legends](/slots/hacksaw-gaming/tiger-legends) shares the martial-arts theme on a simpler 5x4 payline grid.\n\nThe honest downside is that all Chi Orbs are cleared at the end of each round, so no orb value carries over to the next spin.",
   "pros": [
-    "High 10,000x win ceiling",
+    "Blue and Red Chi Orbs keep growing through a cascade",
+    "Several orbs in one win multiply each other",
+    "The Student adds three spins for every reel multiplier activated",
+    "The Master offers a second, block-stacking bonus style",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP, volatility or max win printed on the official page",
+    "Medium volatility is a third-party figure",
+    "Chi Orbs are cleared at the end of every round",
+    "Three orb types and two bonus styles take time to learn"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1554/{version}/index.html?language=en&channel=desktop&gameid=1554&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/shaolin-master.webp",
@@ -47,8 +53,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

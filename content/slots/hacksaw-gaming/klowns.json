@@ -30,14 +30,20 @@
       "description": "Winning symbols are removed and new ones fall in."
     }
   ],
-  "review": "A horror carnival hosted by Lester and Jester, on a 6x5 grid with drop cascades and all-scatter wins.\n\nEvery win in a round goes into a Total Win Bar, and any activated Klown Multipliers hit that total at the end. Needle Boxes clear symbols once the grid settles – low boxes remove every low symbol and pay 0.1x the bet for each, high boxes do the same for premiums. 10,000x max in every mode.",
+  "review": "Klowns is a Hacksaw Gaming slot set in a horror carnival run by Lester and Jester, and the free demo on this page runs the complete game, so you can see how the multipliers stack up before you play for money.\n\nHacksaw describes a 6-reel, 5-row drop cascades game with all-scatter wins. Every win in a spin goes into a Total Win Bar outside the grid rather than being paid straight away. Klown Multiplier symbols activate at the end of the spin, but only if at least one win happened. Adding Klowns land with values from 2x up to 500x and add to the multiplier in the bar, while Multiplying Klowns, from x2 to x20, multiply whatever the bar already holds. Once they have all fired, the result applies to the collected win.\n\nNeedle Boxes add a second way to score. They activate once the grid has settled and all wins are paid. A low-symbol box removes every low-paying symbol and pays 0.1x the bet for each one, and a high-symbol box removes every premium for 0.5x the bet each.\n\nThree FS scatters start Lester's Cash Carousel, 10 free spins with a better chance of high multipliers. Every multiplier added to the bar is also stored in a Bounty Balloon, which grows until an Epic Needle Box pops it, clearing all low and high symbols and adding the Balloon to the bar. Here the Balloon respawns empty. Four scatters start Jester's Jackpot, where it respawns with its previous value intact. Two FS in either bonus add two spins and three add four.\n\nHacksaw says the 10,000x max win is reachable in all game modes. The page prints no RTP or volatility, and the medium rating in our data comes from independent slot databases.\n\nIt suits players who like multiplier maths and the tension of a total that only resolves at the end of the spin. Anyone squeamish about creepy clowns, or who wants wins paid instantly, should look elsewhere.\n\n[Wicked Grin](/slots/hacksaw-gaming/wicked-grin) is another all-scatter game with multipliers, built around coins instead. [Fire my Laser](/slots/hacksaw-gaming/fire-my-laser) also gathers each spin's winnings in a Total Win Bar.\n\nThe honest downside is that Klown Multipliers do nothing on a spin without a win, so a big multiplier can land and go to waste.",
   "demoUrl": "https://static-live.hacksawgaming.com/1438/{version}/index.html?language=en&channel=desktop&gameid=1438&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Adding and Multiplying Klowns combine in the Total Win Bar",
+    "Klown Multipliers can land at up to 500x",
+    "Needle Boxes pay for every symbol they clear",
+    "Jester's Jackpot keeps the Bounty Balloon value between pops",
+    "10,000x max reachable in all game modes, per Hacksaw"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP printed on Hacksaw's page",
+    "Medium volatility is a third-party figure",
+    "Multipliers are wasted on spins without a win",
+    "Horror-clown theme won't suit everyone"
   ],
   "image": "/thumbs/hacksaw-gaming/klowns.webp",
   "related": [],
@@ -45,8 +51,8 @@
     "https://www.hacksawgaming.com/games/klowns"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-11",
   "author": "editorial-team",
   "volatilitySource": "third-party"

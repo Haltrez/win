@@ -1,0 +1,62 @@
+{
+  "slug": "pirates-pub",
+  "name": "Pirates Pub",
+  "provider": "pragmatic-play",
+  "rtp": 96.03,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-05-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "pirates"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Three scatter wild symbols trigger the bonus with five free spins."
+    },
+    {
+      "name": "Wild Frames",
+      "description": "Wilds landing in the bonus leave a frame on the reels."
+    },
+    {
+      "name": "Wild Multipliers",
+      "description": "A wild landing in the same place as the previous wild awards a wild multiplier of up to 5x."
+    }
+  ],
+  "review": "Pirates Pub is a Pragmatic Play slot with a seafaring pirate theme, and the free demo on this page runs the complete game, so you can see how the bonus wild frames work before you play for money.\n\nIt is a 5x3 game with 20 paylines. Swords, pirate hats and gold coins are among the symbols, and a win needs a matching combination along one of the lines. The official page doesn't describe any base-game feature beyond that, so the line game carries the regular spins.\n\nThe bonus is triggered by three scatter wild symbols, a symbol that does both jobs, and it gives five free spins. During those spins, any wild that lands leaves a frame on its position. If a later wild lands in the same place as the previous wild, it awards a wild multiplier of up to 5x. The page doesn't give the lower multiplier values, say how the multiplier grows or mention retriggers, and no bonus buy is listed.\n\nPragmatic Play lists the RTP at 96.03%. The studio doesn't give a volatility rating and doesn't publish a maximum win for this game, so neither is listed here.\n\nIt suits players who like a compact line game with a short, focused bonus where position matters, since every frame is a target for the next wild. It is a weaker fit for anyone who prefers long free spins rounds, because five spins leave little time for frames to line up with new wilds.\n\n[Pirate Gold](/slots/pragmatic-play/pirate-gold) is the bigger pirate game on the site, with 40 paylines on a 5x4 grid and a money bag respin round. [Wild West Gold](/slots/pragmatic-play/wild-west-gold) is worth a look for its free spins, where multiplier wilds stay in place for the whole round instead of needing to land twice on the same spot.\n\nThe honest downside is the size of the bonus. Five free spins is a short round, and a wild multiplier only appears when a wild lands exactly where the previous one landed, so a round can pass without any multiplier at all.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs9outlaw&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "20 paylines on a 5x3 layout",
+    "Scatter wild symbols trigger the bonus",
+    "Wilds leave frames on the reels during free spins",
+    "Repeat wilds award multipliers of up to 5x",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Bonus gives only five free spins",
+    "Multipliers need a wild to land on the same spot as the previous one",
+    "No retrigger mentioned on the official page",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/pirates-pub.webp",
+  "related": [
+    "pirate-gold",
+    "captain-kraken-megaways",
+    "the-dog-house-muttley-crew"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/pirates-pub/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

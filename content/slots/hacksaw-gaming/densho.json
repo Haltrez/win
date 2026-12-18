@@ -37,15 +37,19 @@
       "description": "In free spins, filling a reel's tracker raises its minimum Densho grade."
     }
   ],
-  "review": "A watercolour Asian adventure on 10 lines. Densho symbols expand into wild multiplier reels when they'd pass through a win.\n\nThere are three grades of Densho with different multiplier ranges, and several in one win add together. In free spins, trackers above each reel show the minimum grade that can land there – and landing Densho symbols raises it, so the bonus gets better as it goes. Rated 4/5, 10,000x max, top RTP 96.4%.",
+  "review": "Densho is a Hacksaw Gaming slot set in a watercolour Far Eastern world, and the free demo on this page runs the full game, so you can try the wild multiplier reels before you play for money.\n\nIt is a 5-reel, 4-row game with 10 paylines. Densho symbols expand into Wild Multiplier Reels when the expanded reel would pass through one or more winning lines. They come in three grades: Common at 2x to 10x, Rare at 5x to 50x, and Legendary at up to 100x. If more than one Densho reel is part of the same win, their values are added together before the payout.\n\nFree Spins add Progression Trackers above each reel. The level on a tracker shows the lowest grade of Densho that can land on that reel, and landing an Upgrade symbol fills the tracker and raises that minimum. Two FS symbols during the round add 2 spins and three add 4. Super Free Spins start with every tracker at level 2, so Rare is the lowest Densho grade that can land, and they can be retriggered the same way. Hacksaw's page doesn't say how many free spins either round starts with, or how many scatters trigger each one.\n\nWhere it is offered, the Bonus Buy enters Free Spins directly for a fee. BonusHunt FeatureSpins cost 3x the stake for five times the chance of a bonus, and a 50x-the-bet option lands at least two Densho symbols on each base game spin.\n\nHacksaw's game data lists volatility at 4 out of 5, a 10,000x max win and four RTP versions: 96.40%, 94.38%, 92.33% and 88.34%. A casino can run any of these, so check the info screen of the version in front of you.\n\nIt suits players who like a short paytable and one central feature. It is a poorer fit for anyone who wants a gentle game, given the 4 out of 5 rating.\n\n[Dorks of the Deep](/slots/hacksaw-gaming/dorks-of-the-deep) uses the same expanding wild reel with three multiplier tiers, while [Ronin Stackways](/slots/hacksaw-gaming/ronin-stackways) is another East Asian themed game, built on Stackways and up to 100,000 ways.\n\nThe honest downside is that with only 10 paylines the base game leans almost entirely on the Densho reels, and those only expand when they complete a win.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Three Densho grades, up to 100x on Legendary",
+    "Several Densho reels in one win add their values together",
+    "Progression Trackers raise the minimum grade during free spins",
+    "Super Free Spins start with Rare as the lowest grade",
+    "Volatility, max win and every RTP version printed by Hacksaw"
   ],
   "cons": [
-    "Casinos can run versions as low as 88.34% RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "Three lower RTP versions exist besides the top one",
+    "Rated 4 out of 5 for volatility",
+    "Only 10 paylines in the base game",
+    "Official page doesn't give the starting number of free spins"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1348/{version}/index.html?language=en&channel=desktop&gameid=1348&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/densho.webp",
@@ -54,8 +58,8 @@
     "https://www.hacksawgaming.com/games/densho"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

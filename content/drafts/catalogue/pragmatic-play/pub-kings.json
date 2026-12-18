@@ -1,0 +1,62 @@
+{
+  "slug": "pub-kings",
+  "name": "Pub Kings",
+  "provider": "pragmatic-play",
+  "rtp": 96.08,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-08-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x4",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "money-collect"
+  ],
+  "themes": [
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Scatter Award",
+      "description": "Landing two Scatters on a spin triggers a random award of up to 5,000x, with Scatters landing on reels one, three and five."
+    },
+    {
+      "name": "Linked Reels",
+      "description": "In the free spins round each high-paying symbol becomes linked to a reel, and all instances of these symbols are collected after each spin."
+    },
+    {
+      "name": "End-of-Round Payout",
+      "description": "The collected symbols pay out cash prizes when the free spins round ends."
+    }
+  ],
+  "review": "Pub Kings is a Pragmatic Play slot that sends a group of Norse kings to the tavern, and the free demo on this page runs the complete game, so you can see how the reel-linked free spins pay out before you play for money.\n\nThe kings themselves are the main symbols on this 5x4 slot, and wins come from matching combinations across 20 paylines. Scatters can only land on the first, third and fifth reels.\n\nEven two Scatters matter here. Landing two of them on a single spin triggers a random award of up to 5,000x. That figure is the ceiling for this scatter award, not a maximum win for the game, and the official page doesn't say how the award is picked.\n\nThe free spins round is built around collection. Each of the game's high-paying symbols becomes linked to a reel, and after each spin all instances of those symbols are collected. The collected symbols pay out cash prizes at the end of the round, so the bonus is a build-up rather than a spin-by-spin payout. The page doesn't state how many Scatters trigger the round, how many free spins it gives or what each collected symbol is worth, and it mentions no bonus buy.\n\nPragmatic Play lists the RTP at 96.08%. The studio doesn't give a volatility rating for Pub Kings and publishes no maximum win on its page, so neither is listed here.\n\nIt suits players who like a standard 20-line game with a bonus that collects toward a payout at the end. It is a weaker fit for anyone who wants to see each free spin pay on its own, or who wants clear figures before deciding how to play.\n\n[Book of Vikings](/slots/pragmatic-play/book-of-vikings) is the other Norse-themed line game on the site, built on the classic expanding-symbol book format rather than a collection bonus. [Lucky’s Wild Pub](/slots/pragmatic-play/luckys-wild-pub) keeps the pub setting but moves to Ireland, with a respin feature built on sticky money symbols.\n\nThe honest downside is the thin official description of the bonus. Pragmatic Play explains what the free spins do but not how to reach them, how long they last or how the cash prizes are valued, so the demo has to answer most of the practical questions.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20lvlup&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Two Scatters trigger a random award of up to 5,000x",
+    "High-paying symbols are linked to reels and collected in free spins",
+    "Collected symbols pay cash prizes at the end of the round",
+    "Familiar 5x4 layout with 20 paylines",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't state the free spins trigger or spin count",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win",
+    "Free spins prizes are only paid at the end of the round",
+    "Scatters are limited to reels one, three and five"
+  ],
+  "image": "/thumbs/pragmatic-play/pub-kings.webp",
+  "related": [
+    "book-of-vikings",
+    "luckys-wild-pub",
+    "gates-of-valhalla"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/pub-kings/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

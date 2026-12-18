@@ -31,13 +31,19 @@
       "description": "Collects every win from the round."
     }
   ],
-  "review": "A 6x5 fruit scatter-pays game where wins go into a Total Win Bar and the bombs go off at the end of the round. Normal bombs show 2x to 4x, revealing bombs hide 5x and up, and every bomb on the grid adds together before multiplying the total.\n\nThe catch: bombs only count if there was at least one win that round, so a board full of bombs with no win is a painful near miss. Very easy to follow. 10,000x max in every mode.",
+  "review": "Bouncy Bombs is a Hacksaw Gaming slot set in a ripe fruit forest, and the free demo on this page runs the full game, so you can see how the bombs explode before you play for money.\n\nIt uses a 6x5 grid with all-scatter wins, so matching symbols pay wherever they land, and our data lists cascades. Every win in a round goes into a Total Win Bar outside the grid. Bomb Multipliers explode at the end of the round, but only if there has been at least one win; their values are first added together, and the total then multiplies the Total Win Bar.\n\nThere are three bomb types. Normal Bombs show 2x, 3x or 4x. Revealing Bombs land with a question mark and turn out to be 5x, 10x, 25x, 50x or 100x when they explode. Cascading Dynamite Bombs land showing 5x, 10x, 15x, 20x or 25x, and their value doubles on every new cascade, which makes a long chain of cascades the route to the biggest totals.\n\nThree FS scatters start the Bombastic Bonus with 10 free spins and a higher chance of the base game mechanics activating. Four start Bombastic Fantastic, also 10 free spins, with a Bomb Multiplier landing on every spin. In both, two FS symbols landing together add 2 spins and three add 4.\n\nHacksaw gives a 10,000x max win, reachable in all game modes, but no RTP or volatility. The medium volatility rating in our data comes from independent slot databases rather than the studio.\n\nIt suits players who like simple scatter pays with a clear payoff at the end of each round, and fans of the Total Win Bar format. Anyone who wants features that reshape the grid will find little here beyond the bombs.\n\n[Klowns](/slots/hacksaw-gaming/klowns) uses the same 6x5 scatter-pays layout and Total Win Bar with a horror carnival theme and Needle Boxes, and [Dragon's Domain](/slots/hacksaw-gaming/dragons-domain) puts its multipliers on wilds that grow and burn out through cascades.\n\nThe honest downside is the rule that bombs need a win to count: a grid full of bombs in a round with no win pays nothing.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Bomb values add together before multiplying the whole round",
+    "Cascading Dynamite Bombs double on every new cascade",
+    "Bombastic Fantastic lands a Bomb Multiplier on every spin",
+    "10,000x max win reachable in all game modes",
+    "Simple all-scatter pays that are easy to read"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP or volatility printed on Hacksaw's page",
+    "Medium volatility is a third-party figure",
+    "Bombs pay nothing in a round without a win",
+    "Only two bonus rounds and few base-game extras"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1422/{version}/index.html?language=en&channel=desktop&gameid=1422&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/bouncy-bombs.webp",
@@ -47,8 +53,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

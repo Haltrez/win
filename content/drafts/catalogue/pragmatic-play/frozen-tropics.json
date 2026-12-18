@@ -1,0 +1,66 @@
+{
+  "slug": "frozen-tropics",
+  "name": "Frozen Tropics",
+  "provider": "pragmatic-play",
+  "rtp": 96.15,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-08-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "tumble",
+    "multipliers",
+    "free-spins",
+    "bonus-buy"
+  ],
+  "themes": [
+    "fruit"
+  ],
+  "features": [
+    {
+      "name": "Frozen Symbols",
+      "description": "Symbols can be frozen in cubes of ice that break whenever they form part of a tumble win."
+    },
+    {
+      "name": "Tumble Multipliers",
+      "description": "Unfrozen symbols that disappear in a tumble win leave a multiplier, 1x for non-wild symbols and up to 100x for wilds, that applies to all subsequent wins in the sequence."
+    },
+    {
+      "name": "Free Spins",
+      "description": "At least three Scatters trigger 10 free spins and award a payout of up to 100x the bet."
+    },
+    {
+      "name": "Bonus Buy",
+      "description": "Free spins can be bought from the base game for 100x the bet."
+    }
+  ],
+  "review": "Frozen Tropics is a Pragmatic Play slot that puts tropical fruit on ice, and the free demo on this page runs the complete game, so you can see how the frozen symbols turn into multipliers before you play for money.\n\nThe reels have an unusual shape: six reels in a 3-4-4-4-4-3 formation, filled with juicy fruits and card ranks. Winning symbols tumble away so one spin can become a sequence of wins, but the page doesn't say whether wins pay on lines or ways.\n\nThe ice is the key mechanic. Some symbols land frozen inside cubes of ice, and a cube breaks whenever its symbol forms part of a tumble win. Once an unfrozen symbol then disappears from the reels as part of a tumble win, it leaves a multiplier behind. That multiplier is added to the total win and applies to all subsequent wins in the tumbling sequence. Non-wild symbols leave a 1x multiplier, while wild symbols leave multipliers of up to 100x.\n\nHitting at least three Scatters triggers 10 free spins and also awards a payout of up to 100x the bet. That figure is the ceiling for the scatter payout, not a maximum win for the game. The free spins can also be bought from the base game for 100x the bet.\n\nPragmatic Play lists the RTP at 96.15%. The studio doesn't give a volatility rating for Frozen Tropics and publishes no maximum win on its page, so neither is listed here.\n\nIt suits players who enjoy tumble chains and watching multipliers stack up. It is a weaker fit for anyone who wants a bonus with its own distinct mechanic, since the page describes none.\n\n[Fruit Party 2](/slots/pragmatic-play/fruit-party-2) works on a related idea, with winning clusters able to leave multiplier wilds behind during a tumble chain. [Mermaid’s Treasure Trove](/slots/pragmatic-play/mermaids-treasure-trove) also leaves a wild multiplier behind after wins, on an underwater cluster grid.\n\nThe honest downside is how much the multipliers depend on long tumble chains. As the official page describes it, a frozen symbol has to be part of a win to break its ice, and the freed symbol then has to vanish in a tumble win before it leaves a multiplier, and that multiplier only helps the wins that follow in the same sequence.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysftropics&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Frozen symbols leave multipliers behind after tumble wins",
+    "Wild symbols leave multipliers of up to 100x",
+    "Three or more Scatters award 10 free spins plus a payout of up to 100x the bet",
+    "Free spins can be bought for 100x the bet",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Non-wild symbols only leave a 1x multiplier",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win",
+    "Official page doesn't say whether wins pay on lines or ways",
+    "Multipliers apply only within the tumbling sequence they came from"
+  ],
+  "image": "/thumbs/pragmatic-play/frozen-tropics.webp",
+  "related": [
+    "fruit-party-2",
+    "mermaids-treasure-trove",
+    "fruity-treats"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/frozen-tropics/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

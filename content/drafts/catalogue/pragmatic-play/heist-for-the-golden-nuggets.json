@@ -1,0 +1,63 @@
+{
+  "slug": "heist-for-the-golden-nuggets",
+  "name": "Heist for the Golden Nuggets",
+  "provider": "pragmatic-play",
+  "rtp": 96.0,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-06-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "free-spins",
+    "money-collect"
+  ],
+  "themes": [
+    "western",
+    "crime"
+  ],
+  "features": [
+    {
+      "name": "Golden Nuggets",
+      "description": "Landing Golden Nuggets can randomly trigger instant cash prizes in the base game."
+    },
+    {
+      "name": "Most Wanted Symbol",
+      "description": "In free spins one special symbol is declared most wanted and awards wins each time it appears."
+    },
+    {
+      "name": "Nugget Collection",
+      "description": "Golden nuggets that land during the free spins are collected automatically."
+    }
+  ],
+  "review": "Heist for the Golden Nuggets is a Pragmatic Play slot set in the Wild West, and the free demo on this page runs the complete game, so you can see the nugget prizes and the most wanted feature before you play for money.\n\nThe game uses 5x3 reels filled with cowboy character symbols, and wins come from landing matching combinations of those symbols. The official page doesn't say whether they pay along paylines or by ways, or how many lines there are, so the demo's paytable is the place to check the pay structure.\n\nIn the base game, the Golden Nuggets are the main attraction. The official text says landing them can randomly trigger instant cash prizes, without giving their values or explaining how the random award is decided.\n\nThe free spins round adds two things. One special symbol is declared the most wanted, and it awards wins each time it appears on the reels. Golden nuggets that land during the round are automatically collected, which the page presents as several extra ways to win. It doesn't say how the bonus is triggered, how many free spins it gives, how the most wanted symbol is chosen or what it pays. No bonus buy is mentioned.\n\nPragmatic Play lists the RTP at 96%. The studio doesn't give a volatility rating and doesn't publish a maximum win for this game, so neither is listed here.\n\nIt suits players who like a straightforward Western game with instant prizes in the base game and a bonus where one symbol becomes the target. It is a weaker fit for anyone who wants to know the numbers first, since the official page gives none for the nuggets or the free spins.\n\n[Wild West Gold](/slots/pragmatic-play/wild-west-gold) covers the same frontier setting with multiplier wilds that turn sticky in its free spins. [Bounty Hunter](/slots/pragmatic-play/bounty-hunter) is the other Western collector game on the site, where an expanding Collector symbol duels money symbols and builds a multiplier.\n\nThe honest downside is how much the official page leaves out. There is no trigger, no spin count and no prize value anywhere in the description, so it tells you what happens in the game but not what any of it is worth.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20hstgldngt&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Golden Nuggets can randomly trigger instant cash prizes",
+    "A most wanted symbol awards wins each time it appears in free spins",
+    "Golden nuggets are collected automatically during the bonus",
+    "Compact 5x3 layout with a Western cast",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins trigger or spin count on the official page",
+    "No values given for the Golden Nugget prizes",
+    "Pay structure (lines or ways) isn't stated",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/heist-for-the-golden-nuggets.webp",
+  "related": [
+    "wild-west-gold",
+    "bounty-hunter",
+    "the-great-stick-up",
+    "badge-blitz"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/heist-for-the-golden-nuggets/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "knight-hot-spotz",
+  "name": "Knight Hot Spotz",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-04-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x4",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier",
+    "money-collect"
+  ],
+  "themes": [
+    "fantasy",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Six or more scatters trigger up to 15 free spins, and four more scatters award four extra spins."
+    },
+    {
+      "name": "Multiplier Wilds",
+      "description": "During the bonus, special multiplier wilds upgrade by x1 for every win."
+    },
+    {
+      "name": "Dragon Finale",
+      "description": "At the end of the bonus, marked positions become money symbols as the knight turns the dragons into rewards."
+    }
+  ],
+  "review": "Knight Hot Spotz is a Pragmatic Play slot about a butcher who becomes a knight, and the free demo on this page runs the complete game, so you can see the dragon finale before you play for money.\n\nIt is played on 5x4 reels with 25 paylines, following the butcher-turned-knight and his trusty pig sidekick. Wins come from matching combinations along the lines, and wild symbols can land on all reels to help complete them.\n\nSix or more scatters trigger the free spins bonus round with up to 15 free spins. The official text says up to, so the award can be lower, and it doesn't explain how the number is set. During the bonus, special multiplier wilds upgrade by x1 for every win. Landing four more scatters awards four extra free spins.\n\nThe round ends with a twist. At the end of the bonus, marked positions are transformed into money symbols, and the knight shoots fiery projectiles at the dragons to turn them into rewards. The page doesn't say how positions get marked or what the money symbols are worth, and no bonus buy is mentioned.\n\nPragmatic Play lists the RTP at 96.50%. The studio doesn't give a volatility rating and doesn't publish a maximum win for this game, so neither is listed here.\n\nIt suits players who like line games with a story and a bonus that builds towards a payout at the end. It is a weaker fit for players who want quick access to features, since the bonus needs six or more scatters to land at once.\n\n[Excalibur Unleashed](/slots/pragmatic-play/excalibur-unleashed) is the closest knightly match on the site, where sticky wild reel multipliers also grow by 1x with each win during the free spins. [Knights vs Barbarians](/slots/pragmatic-play/knights-vs-barbarians) is the other medieval option, built around centre scatters and a battle multiplier.\n\nThe honest downside is the gap in the description of the finale. The money symbol payout is the round's big moment, yet the official page doesn't explain how positions become marked or what values they can carry.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25spotz&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "25 paylines on a 5x4 layout",
+    "Multiplier wilds upgrade by x1 for every win in free spins",
+    "Four more scatters add four extra free spins",
+    "Marked positions turn into money symbols at the end of the bonus",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Bonus needs six or more scatters",
+    "Up to 15 free spins is a ceiling, not a fixed award",
+    "Money symbol values aren't given",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/knight-hot-spotz.webp",
+  "related": [
+    "excalibur-unleashed",
+    "knights-vs-barbarians"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/knight-hot-spotz/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

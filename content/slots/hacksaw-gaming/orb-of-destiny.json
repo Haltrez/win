@@ -31,14 +31,19 @@
       "description": "Several Lady Fortune reels in one win add their values together."
     }
   ],
-  "review": "A fortune teller on a 6x4, 14-line grid, built around Lady Fortune – an expanding wild reel that lands with one to three multipliers at its foot. Orbs that land next to her add more, up to five per reel, and several Lady Fortune reels in one win add together.\n\nIt's less about single huge hits and more about stacking two or three expanded reels on the same spin. Rated 3/5 – moderate for Hacksaw – with a 10,000x max. A good starting point if Hacksaw usually feels too punishing.",
+  "review": "Orb of Destiny is a Hacksaw Gaming slot about Lady Fortune, a fortune teller surrounded by palm reading and tarot cards, and the free demo on this page lets you see how her multiplier reels work before you play for real.\n\nThe grid has 6 reels and 4 rows with 14 paylines. Lady Fortune is an expanded wild reel that lands with 1 to 3 multipliers shown at its foot, and she substitutes for other paying symbols. A win that includes her is multiplied by the bottom multiplier, and several Lady Fortune reels in one win add their values first. After each round of wins, the bottom multiplier is removed from every Lady Fortune reel, used or not. If any still has multipliers left, you get a respin in which those reels stay put, and this repeats until all of them are gone. Orb symbols reveal a number from 1 to 3 and add that many random multipliers to every Lady Fortune on the grid, up to 5 on each reel.\n\nThree FS scatters start Lady Luck Free Spins, 10 spins where every Lady Fortune starts with at least 2 multipliers. Four start Future Fortunes Free Spins, 10 spins where she starts with the maximum of 3. In both, two FS add 2 spins and three add 4. Where permitted, the page lists four buy options: BonusHunt FeatureSpins at 3x the bet for five times the bonus chance, Fortune's Favor FeatureSpins at 50x with at least one Lady Fortune on every spin, Lady Luck at 100x and Future Fortunes at 200x.\n\nHacksaw rates the volatility 3 out of 5 and prints a 10,000x max win, both matching our stored data. No RTP is printed or stored, so check the game's info screen.\n\nIt suits players who like respins that carry a multiplier forward. It does not suit anyone after the studio's harshest swings.\n\n[Wishbringer](/slots/hacksaw-gaming/wishbringer) is another 6x4 Hacksaw game, using genies that turn rows wild, with the same stored 10,000x max.\n\nThe honest downside is how the multipliers drain: the bottom one is removed after every win check even if it was not part of a win, and the page does not list the multiplier values themselves.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Moderate volatility by Hacksaw's standards",
-    "Full game playable in the official free demo"
+    "Lady Fortune respins keep her reel until its multipliers run out",
+    "Orbs add 1 to 3 multipliers to every Lady Fortune on the grid",
+    "Volatility 3 out of 5 and a 10,000x max printed by Hacksaw",
+    "Four buy options from 3x to 200x the bet, where permitted",
+    "Future Fortunes starts every Lady Fortune with 3 multipliers"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP printed on the official page",
+    "Multipliers are removed after each win check even if unused",
+    "Multiplier values are not listed on the official page",
+    "Only two free-spins bonuses"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1474/{version}/index.html?language=en&channel=desktop&gameid=1474&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/orb-of-destiny.webp",
@@ -48,8 +53,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

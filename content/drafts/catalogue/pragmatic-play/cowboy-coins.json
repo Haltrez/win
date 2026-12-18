@@ -1,0 +1,60 @@
+{
+  "slug": "cowboy-coins",
+  "name": "Cowboy Coins",
+  "provider": "pragmatic-play",
+  "rtp": 96.08,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "respins",
+    "hold-and-win",
+    "money-collect",
+    "multipliers"
+  ],
+  "themes": [
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Respins Bonus",
+      "description": "The bonus awards three respins that reset every time a new symbol lands, with wins landing on a central board."
+    },
+    {
+      "name": "Board Upgrades",
+      "description": "Four features around the board upgrade wins: Dynamite gives random symbols, Money Bags add cash prizes, Safes collect prizes and Badges multiply all wins so far."
+    }
+  ],
+  "review": "Cowboy Coins is a Pragmatic Play slot about collecting bounties in the Wild West, and the free demo on this page runs the complete game, so you can see how its four-sided bonus board works before you play for money.\n\nIt plays on six reels with 20 paylines, and western-themed symbols must form matching combinations across those lines to award a win. The official page does not give the number of rows, the symbol pays or any base-game feature, so the demo's paytable is the place to check them. It also does not say what triggers the bonus.\n\nThe bonus is where the game's ideas are. Pragmatic calls it a free spins round, but it works as a respins feature: you get three respins, and the count resets every time a new symbol lands. A central board holds the wins, and four different features sit around the outside, each offering upgrades that increase the size of those wins.\n\nDynamite gives random symbols, Money Bags award more cash prizes, Safes collect prizes, and Badges multiply all wins gained so far. The page uses the phrase \"dynamite multipliers\" but describes the dynamite as giving random symbols, so check the demo's rules for exactly what it does. None of the four features comes with a published value or limit.\n\nPragmatic Play lists the RTP at 96.08%. It gives no volatility rating and publishes no maximum win.\n\nIt suits players who enjoy hold-and-win style bonuses with several modifiers to watch, especially a Badge multiplier that applies to everything collected so far. It is a weaker fit for anyone who wants a described base game, since the official page offers almost nothing on it.\n\n[Badge Blitz](/slots/pragmatic-play/badge-blitz) is the closest western sibling, with a Hold & Spin bonus that also starts with three respins that reset when new symbols land, plus jackpot symbols. [Bounty Hunter](/slots/pragmatic-play/bounty-hunter) takes the same bounty theme into a collect game with money symbols and a Collector.\n\nThe honest downside is the missing detail: no bonus trigger, no row count and no values for any of the four features are given officially, so the demo is the only source for how the round is reached and what it can pay.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysultrcoin&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Three respins reset each time a new symbol lands",
+    "Four upgrade features around the bonus board",
+    "Badges multiply all wins gained so far",
+    "Six reels with 20 paylines",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Bonus trigger isn't stated officially",
+    "No values given for any of the four features",
+    "No volatility rating or maximum win published",
+    "No base-game features described"
+  ],
+  "image": "/thumbs/pragmatic-play/cowboy-coins.webp",
+  "related": [
+    "badge-blitz",
+    "bounty-hunter",
+    "wild-west-gold",
+    "mustang-gold"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/cowboy-coins/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

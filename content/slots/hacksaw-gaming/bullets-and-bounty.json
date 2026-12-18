@@ -30,13 +30,19 @@
       "description": "The first of three free spins tiers."
     }
   ],
-  "review": "Quick Draw Kate on a 5x5 western grid with DuelReels: when a VS symbol would join a win, it expands into a wild reel and two duelists fight – the winner's 2x to 100x multiplier covers the reel.\n\nThe twist is Bounty DuelReels: a bounty hunter faces an outlaw, and if she wins she takes his multiplier and duels again, up to three times, adding as she goes. That chain is how the 20,000x max happens. Three bonus rounds, starting with True Grit, bring more duels.",
+  "review": "Bullets and Bounty is a Hacksaw Gaming slot that rides out with Quick Draw Kate, and the free demo on this page runs the full game, so you can watch the duels play out before you put money on it.\n\nIt is a 5-reel, 5-row game with payline wins and DuelReels. When a VS symbol is part of a win, it expands to cover the whole reel as a Wild DuelReel and starts a duel between two duelists. The winner's multiplier, from 2x up to 100x, applies to all wins on that reel. A Bounty VS symbol works differently: the duel is between a Bounty Hunter and an Outlaw, and if the Bounty Hunter wins, she collects the Outlaw's multiplier and duels again, up to three times. The combined multiplier then applies to the whole reel.\n\nThree FS scatters lead to a Bonus Gamble. You can take True Grit, 10 free spins with Progressive Bounty Hunter Multipliers, where the last winning Bounty Hunter's multiplier becomes the starting value for the next, or gamble for one of six outcomes, which include entry to the next bonus and cash prizes of 5x, 10x or 20x. Four FS scatters start Four Shots to Freedom, 10 free spins where only Bounty VS symbols appear in regular spins and each duel the Bounty Hunter wins fills a Bullets & Bounty Bar. Two, three, four and five wins unlock levels that each award 3 extra spins and a DuelSpin with at least two, three, four or five VS symbols. Five FS scatters start the hidden Go Ahead, Make Her Day, which begins at DuelSpin Level 1 and adds progressive Bounty Hunter multipliers.\n\nHacksaw gives a max win of 20,000x, reachable in every game mode. The page prints no RTP or volatility, and our data has neither.\n\nIt suits players who like big wild-reel multipliers and don't mind that most of the value sits in the duels. Anyone who wants steady small line wins is better served elsewhere.\n\n[Epic Bullets and Bounty](/slots/hacksaw-gaming/epic-bullets-and-bounty) is the turned-up version with the same 20,000x max, and [Duel at Dawn](/slots/hacksaw-gaming/duel-at-dawn) builds its DuelReels around an Outlaw and a Sheriff.\n\nThe honest downside is the gamble: the page names only some of the six outcomes, so you can't see exactly what you are trading the True Grit spins for.",
   "pros": [
-    "Very high 20,000x win ceiling",
-    "Full game playable in the official free demo"
+    "DuelReels turn into full wild reels with 2x to 100x multipliers",
+    "Bounty Hunter can win up to three duels and combine multipliers",
+    "Four Shots to Freedom unlocks DuelSpins with extra VS symbols",
+    "20,000x max win reachable in every game mode",
+    "Hidden fifth-scatter bonus starts at DuelSpin Level 1"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP or volatility printed on Hacksaw's page",
+    "Bonus Gamble outcomes are only partly listed",
+    "Most of the value depends on VS symbols joining wins",
+    "Bonus rules take some reading to follow"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1799/{version}/index.html?language=en&channel=desktop&gameid=1799&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/bullets-and-bounty.webp",
@@ -44,12 +50,12 @@
     "epic-bullets-and-bounty"
   ],
   "sources": [
-    "https://www.hacksawgaming.com/games/Bullets-and-bounty",
+    "https://www.hacksawgaming.com/games/bullets-and-bounty",
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

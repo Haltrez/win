@@ -32,14 +32,19 @@
       "description": "Bonus rounds with more frequent VS symbols."
     }
   ],
-  "review": "A cyberpunk 5x4, 14-liner and one of the original DuelReels games. When a VS symbol would join a win, it expands over its reel and two masked slayers with different multipliers fight – the survivor's multiplier covers the whole wild reel.\n\nIt's rated 5/5, Hacksaw's highest, so expect long dry spells between duels that actually matter. 15,000x max in every mode. If you've played Duel at Dawn or Phoenix DuelReels, this is the darker, nastier version.",
+  "review": "Slayers Inc is a Hacksaw Gaming slot set in a dystopian cyberpunk city, and the free demo on this page runs the complete game, so you can watch the duels before you decide whether the swings suit you.\n\nHacksaw describes it as a 5-reel, 4-row game with 14 paylines. The core feature is the Slayer DuelReel. When a VS symbol lands and would form part of a win once expanded, it covers its whole reel and shows two slayers with different multipliers. The reel turns wild and the surviving slayer's multiplier applies across it. Possible values run from 2x to 500x, and if more than one duel is part of the same win their values are added before being applied. Each reel can hold only one VS symbol, and a VS symbol on every reel turns the whole grid wild.\n\nThree FS scatters trigger Rise of the Syndicate, 10 free spins with a higher chance of landing VS symbols. Four scatters trigger Wild Slayers, 10 free spins in which a landing VS symbol can also activate the Slicer, adding a full row of wilds on a random row. In both, two or three more scatters award two or four extra spins. Five scatters trigger One Slayer to Slay Them All, 10 free spins where the DuelReels and the Slicer activate on every spin. If a Best of Bonus symbol lands alongside the scatters, the bonus is played three times in a row and you receive the highest of the three results. The official page does not mention a bonus buy.\n\nThe official game data lists volatility as 5/5, matching our very high rating, and a maximum win of 15,000x the bet that can be reached in all game modes. No RTP is printed on the page.\n\nSlayers Inc suits players who want the full DuelReels experience and accept that the top rating means wide swings. It is a poor fit for small bankrolls.\n\n[Duel at Dawn](/slots/hacksaw-gaming/duel-at-dawn) uses the same duel mechanic in a western town on a 5x5 grid, with an extra Outlaw feature. [Phoenix DuelReels](/slots/hacksaw-gaming/phoenix-duelreels) is the gentler branch of the family, with a stored medium volatility rating from third-party databases and a 10,000x ceiling.\n\nThe honest downside is that the base game depends heavily on VS symbols, and one that would not complete a win does not expand at all.",
   "pros": [
-    "Very high 15,000x win ceiling",
+    "DuelReel multipliers run from 2x to 500x and add together",
+    "Official 5/5 volatility and 15,000x max win in all game modes",
+    "Slicer adds a full row of wilds in the upper bonuses",
+    "Best of Bonus plays the round three times and pays the highest result",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the long-term average"
+    "Top 5/5 volatility means wide swings between sessions",
+    "No RTP printed on the official page",
+    "VS symbols only expand when they would join a win",
+    "Only 14 paylines on a 5x4 grid"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1482/{version}/index.html?language=en&channel=desktop&gameid=1482&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/slayers-inc.webp",
@@ -49,8 +54,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

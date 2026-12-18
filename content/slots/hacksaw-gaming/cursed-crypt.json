@@ -30,13 +30,19 @@
       "description": "The upgraded four-scatter bonus."
     }
   ],
-  "review": "A 5x4 ways game in an Egyptian tomb with one main trick: when a Curse symbol lands, it spreads up to the top of its reel and every cursed spot re-rolls into a random symbol – basically a second chance at a connection.\n\nThe Wrath of Sobek bonus gives 10 free spins with more curses, and four scatters unlock the Tomb of Tutankhamun round with extra spins to win. Simpler than most recent Hacksaw games. 10,000x max in every mode.",
+  "review": "Cursed Crypt is a Hacksaw Gaming slot set in a cursed Egyptian tomb, and the free demo on this page runs the complete game, so you can see how the Cursed Reels behave before you risk real money.\n\nIt is a 5-reel, 4-row game with ways wins and one main mechanic. When a Curse symbol lands, it spreads the curse upward to the top of its reel, and every cursed position is replaced with a random symbol. In practice, that gives part of a reel a second roll at a connection. A standard Wild substitutes for all paying symbols, and Hacksaw's page describes no multipliers.\n\nThree FS scatters landing together start Wrath of Sobek with 10 free spins and a higher chance of Curse symbols. Four start Tomb of Tutankhamun, also 10 free spins, where the curse can only fill cursed positions with high-paying symbols or Wilds. That single change is what separates the two rounds, and it makes every curse in the upper bonus far more useful. In both bonuses, two FS symbols landing together add 2 spins and three add 4.\n\nHacksaw gives a 10,000x max win, reachable in all game modes. The page prints no RTP or volatility, and our data has neither, so we won't guess at either.\n\nIt suits players who like a simple ways game with one clear feature to watch for, and newcomers who find Hacksaw's layered bonuses hard to follow. It is a poor fit for anyone who wants multipliers, cascades or collect features, because none of them are here.\n\n[Dawn of Kings](/slots/hacksaw-gaming/dawn-of-kings) is another tomb adventure from the studio, built on the classic Book mechanic with spreading Special symbols, while [Jelly Slice](/slots/hacksaw-gaming/jelly-slice) also modifies reels on a 5x4 ways grid, with a Slicer that splits symbols to add ways.\n\nThe honest downside is how thin the feature set is: with no multipliers on the official page, every win rests on plain symbol payouts across the ways, and the bonuses only change how often curses land and what they can fill in.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Curse symbols re-roll every position up to the top of the reel",
+    "Tomb of Tutankhamun fills cursed spots only with premiums or Wilds",
+    "Retriggers in both bonuses: 2 FS add 2 spins, 3 add 4",
+    "10,000x max win reachable in all game modes",
+    "Easy to follow compared with most Hacksaw releases"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP or volatility printed on Hacksaw's page",
+    "No multipliers anywhere in the official feature list",
+    "Only two bonus rounds, differing in one rule",
+    "Base game relies on a single mechanic"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1434/{version}/index.html?language=en&channel=desktop&gameid=1434&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/cursed-crypt.webp",
@@ -46,8 +52,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

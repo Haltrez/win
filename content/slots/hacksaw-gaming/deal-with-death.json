@@ -30,13 +30,18 @@
       "description": "A standard payline base game."
     }
   ],
-  "review": "A slot with two personalities. Classic Mode is normal paylines, but Joker symbols switch it to Poker Mode – every paying symbol becomes a card, and each row plays as its own five-card poker hand.\n\nThe jokers do more than complete hands: Hand Multiplier Jokers boost their row, Global Multiplier Jokers boost everything, and Triple Trouble Jokers reshuffle to deal the three best hands possible. Really fun if you know your poker. 20,000x max.",
+  "review": "Deal With Death is a Hacksaw Gaming slot in which you play cards against Death, and the free demo on this page runs the full game, so you can learn how Poker Mode works before you play for money.\n\nThe game has two modes. Classic Mode is the base: reels and paylines, like a typical slot. When a Joker symbol lands, the game switches to Poker Mode, and every paying symbol on the grid turns into a poker card. Each row becomes one five-card poker hand, and the game builds the best winning combination it can from that row, paid from the Poker Hand Paytable.\n\nThe Jokers do the heavy lifting. Any Joker becomes the best possible card for its row. The Hand Multiplier Joker adds a multiplier to its row, the Global Multiplier Joker boosts all wins, and the Triple Trouble Joker reshuffles all the cards after wins and deals the three best possible hands, which are then paid.\n\nThree FS scatters trigger Deal With It, 10 free spins with an increased chance of landing a Joker. Four trigger Dealbreaker, 10 free spins with a Poker Hand paytable that progresses through the round. Five trigger the hidden epic bonus, Fool's Gold, 10 free spins in which one Joker lands on every spin. Hacksaw's page doesn't describe retriggers or a bonus buy, so check the demo's rules screen for those.\n\nHacksaw's page prints no RTP, volatility, grid size or max win. The 5x4 grid and 20,000x max win in our data aren't stated on the official page, and the high volatility rating comes from independent slot databases, not the studio.\n\nIt suits players who know poker hands and enjoy watching a row turn into one. It is a poorer fit for anyone who doesn't want to learn a second paytable, since Poker Mode pays by hand ranking rather than by symbol.\n\n[Death Becomes You](/slots/hacksaw-gaming/death-becomes-you) is another Hacksaw game with Death as the opponent, built on DuelReels, and [Superstar Sevens](/slots/hacksaw-gaming/superstar-sevens) is a different take on a classic theme, with sevens in a cascading game.\n\nThe honest downside is that Poker Mode only starts when a Joker lands, so spins without one play as a plain payline game.",
   "pros": [
-    "Very high 20,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Poker Mode turns every row into its own five-card hand",
+    "Three Joker types: row multiplier, global multiplier and Triple Trouble",
+    "Dealbreaker bonus has a progressive Poker Hand paytable",
+    "Fool's Gold lands a Joker on every free spin"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP, volatility, grid size or max win on Hacksaw's page",
+    "20,000x max and high volatility aren't confirmed by the studio",
+    "Spins without a Joker play as a plain payline game",
+    "A second, poker-based paytable to learn"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/2000/{version}/index.html?language=en&channel=desktop&gameid=2000&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/deal-with-death.webp",
@@ -46,8 +51,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

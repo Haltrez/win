@@ -30,13 +30,19 @@
       "description": "Free spins with more frequent frames."
     }
   ],
-  "review": "A space-themed cluster game with Jolt Frames that work a lot like Sun Princess's Sun Rays: a frame lands on a symbol at the start of a spin, then spreads in straight lines once wins are paid, turning everything it touches into that symbol.\n\nThe twist is the Chain Reaction – if a spread crosses a symbol of the same type, a new frame pops up there and spreads again, which in theory can fill the board. The Lift Off Luck bonus improves the frame odds. 10,000x max.",
+  "review": "Munchy Milo is a Hacksaw Gaming slot set in outer space, and the free demo on this page lets you try the complete game, which helps, because its Jolt Frames are easier to understand by watching them than by reading about them.\n\nThe stored data lists a 7x7 cluster pays grid. At the start of a spin a Jolt Frame can land on a low-paying, high-paying or Wild symbol. Once all wins have been handled, the frame activates and spreads out in straight lines, turning every symbol it touches into the same type as the one it landed on. That can create new winning clusters on a grid that paid nothing on the drop.\n\nThe Chain Reaction is what makes it interesting. If a spreading frame crosses a symbol of the same type as the one it landed on, a new Jolt Frame appears on that second symbol and spreads again. Hacksaw says the reaction can continue until the grid is full.\n\nThere are three bonus games, each building on the last. Lift Off Luck keeps the base mechanics with an increased chance of landing Jolt Frames. Gravity Groove adds stickiness: Wild symbols with multipliers stay in place until the end of the bonus. Going Bananas keeps all of that and lands one Jolt Frame on every spin. The official page does not say how each round is triggered or how many free spins it awards, so check the paytable in the demo.\n\nHacksaw's page prints no RTP, volatility or max win. The stored maximum is 10,000x, and the medium volatility rating comes from independent slot databases rather than the studio.\n\nIt suits players who like transformation mechanics on a big grid. It is less suited to anyone who prefers a simple line game, because the payouts depend on how far the frames spread.\n\n[Sun Princess](/slots/hacksaw-gaming/sun-princess) is built on a very similar idea with Sun Ray Frames, and [Octo Attack](/slots/hacksaw-gaming/octo-attack) converts symbols too, copying one grabbed symbol into every winning spot.\n\nThe honest downside is that the official page explains the bonuses only in outline, so the trigger rules and spin counts have to be read in the game itself.",
   "pros": [
-    "High 10,000x win ceiling",
+    "Jolt Frames turn whole lines of the grid into one symbol type",
+    "Chain Reactions can keep spreading until the grid is full",
+    "Sticky multiplier Wilds in Gravity Groove and Going Bananas",
+    "Going Bananas lands one Jolt Frame on every spin",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "Volatility is a third-party figure – Hacksaw doesn't publish one",
+    "No RTP or max win printed on the official page",
+    "Official page doesn't explain bonus triggers or spin counts",
+    "Very close in design to Sun Princess"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/2219/{version}/index.html?language=en&channel=desktop&gameid=2219&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/munchy-milo.webp",
@@ -46,8 +52,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

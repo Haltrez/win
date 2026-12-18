@@ -29,13 +29,19 @@
       "description": "More Evil Eyes in the bonus."
     }
   ],
-  "review": "A 5x5 ways game where the Shade stares out at you. If the Evil Eye lands under a winning symbol, it marks the whole win, then turns right or down and spreads it to the edge of the grid, replacing everything in its path with the winning symbol.\n\nA downward spread through a high-paying win can fill a whole column. If the spread passes over the Eye itself, the Eye gets replaced too. The bonuses make Evil Eyes more frequent. 12,500x max.",
+  "review": "Evil Eyes is a Hacksaw Gaming slot in which the Shade traps you in its gaze, and the free demo on this page runs the complete game, so you can see how the Evil Spread works before you play for real money.\n\nHacksaw describes it as a 5-reel, 5-row game with ways wins. The Evil Eye can only land on reel 3, never on row 1, and only one at a time. If it lands under a winning symbol, it marks every symbol of that win, turns right or down, and the Evil Spread extends the win to the edge of the grid by replacing everything in that direction with the winning symbol, including the Eye itself if it is in the way. A spread to the right has a chance to fire again downward. The Wicked Epic Drop can also strike at random, turning one base spin into a Wicked Night spin with at least three Evil Eyes and four multipliers.\n\nThree or more FS scatters trigger Wicked Night, a lives bonus. Only blanks, Evil Eyes and multiplier symbols land. Each Eye glances up, down, left or right and collects the multipliers in its gaze into a total above each reel. Adding multipliers run from 1x to 100x, and multiplying ones from x2 to x10. If an Eye's gaze crosses another Eye, it reveals a multiplier that is added to every reel. Three lives reset whenever a multiplier is collected; when they run out, the totals are added and multiplied by your bet. Four or more FS scatters trigger The Graveyard with 10 free spins, where low symbols that win and get spread are removed for the rest of the round.\n\nWhere permitted, BonusHunt FeatureSpins cost 3x the bet, two FeatureSpins modes cost 50x, and the bonuses cost 100x and 200x.\n\nHacksaw's page confirms a 12,500x maximum win in all game modes. The high volatility rating in our data comes from independent slot databases.\n\nIt suits players who like one dramatic mechanic per spin. It is a poorer fit for anyone who dislikes bonuses that only pay out at the end.\n\n[Hounds of Hell](/slots/hacksaw-gaming/hounds-of-hell) builds similar reel totals from Hellhounds, and [Feel the Beat](/slots/hacksaw-gaming/feel-the-beat) also rewrites whole lines.\n\nThe honest downside is that the Evil Eye only lands on reel 3, so the spread needs a win that reaches the middle reel.",
   "pros": [
-    "High 12,500x win ceiling",
-    "Full game playable in the official free demo"
+    "Evil Spread can fill a row or column with the winning symbol",
+    "Wicked Night lives bonus with adding and multiplying reel totals",
+    "The Graveyard removes spread low symbols for the rest of the round",
+    "Random Wicked Epic Drop in the base game",
+    "12,500x max win confirmed by Hacksaw in all game modes"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP or volatility printed on Hacksaw's page",
+    "High volatility rating comes from third-party databases",
+    "Evil Eye is limited to reel 3 and one at a time in the base game",
+    "Wicked Night pays nothing until its lives run out"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1570/{version}/index.html?language=en&channel=desktop&gameid=1570&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/evil-eyes.webp",
@@ -45,8 +51,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

@@ -1,0 +1,63 @@
+{
+  "slug": "piggy-bankers",
+  "name": "Piggy Bankers",
+  "provider": "pragmatic-play",
+  "rtp": 96.05,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-07-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x4",
+  "mechanics": [
+    "respins",
+    "walking-wilds",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Banknote Reel",
+      "description": "An extra reel at the top holds banknotes, and a full vertical stack of Wilds under one awards its value of up to 100x."
+    },
+    {
+      "name": "Wild Respin",
+      "description": "A full stack of Wilds can trigger a Wild respin, with the full Piggy Banker Wilds moving to the left or the right of the reels."
+    },
+    {
+      "name": "Free Games",
+      "description": "A free spins banknote or two stacked Wilds on one spin unlock free games, where the Wilds can also be multiplied."
+    }
+  ],
+  "review": "Piggy Bankers is a Pragmatic Play slot set in a bank staffed by pigs, and the free demo on this page runs the complete game, so you can watch the stacked Wilds and banknotes interact before you play for money.\n\nIt is a 5x4 slot with banknotes, piggy banks and the bankers themselves on the reels. The bankers act as Wilds and can substitute for all other symbols. An extra reel sits at the top of the grid, and if a full vertical stack of Wilds appears under one of the banknotes on it, that banknote's value is awarded. The official page puts those values at up to 100x. It doesn't say how ordinary wins are formed, so check the demo's paytable for lines or ways.\n\nA full stack of Wilds can also trigger a Wild respin. During the respin, the full Piggy Banker Wilds move either to the left or to the right of the reels, so the stack shifts position before the next result.\n\nFree games are unlocked in two ways: by landing a free spins banknote, or by landing two stacked Wilds on one spin. During the round the Wilds can also be multiplied. Pragmatic Play gives no multiplier values, no number of free spins and no bonus buy on the official page.\n\nPragmatic Play lists the RTP at 96.05%. The studio doesn't give a volatility rating for Piggy Bankers and publishes no maximum win on its page, so neither is listed here.\n\nIt suits players who like a game where one symbol drives everything, since the stacked Wilds pay banknotes, start respins and open the bonus. It is a weaker fit for anyone who wants clearly stated feature values.\n\n[You Can Piggy Bank On It](/slots/pragmatic-play/you-can-piggy-bank-on-it) is the obvious theme match, though its bonus revolves around a vault of money symbols paid by a TNT wild. [Greedy Fortune Pig](/slots/pragmatic-play/greedy-fortune-pig) is closer in mechanics, with Wilds that trigger respins and move across the reels.\n\nThe honest downside is how much rests on full stacks. The banknote prizes, the respin and one of the two bonus triggers all need Wilds to fill a reel, and the official page gives no figures for the free spins multiplier that is meant to be the main payoff.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20piggybank&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Full Wild stacks under a banknote award its value of up to 100x",
+    "Wild respins move full Wild stacks left or right",
+    "Two ways into the free games: a free spins banknote or two stacked Wilds",
+    "Wilds can be multiplied during the free games",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No multiplier values or free spins count on the official page",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win",
+    "Most features depend on full vertical Wild stacks",
+    "No bonus buy mentioned on the official page"
+  ],
+  "image": "/thumbs/pragmatic-play/piggy-bankers.webp",
+  "related": [
+    "you-can-piggy-bank-on-it",
+    "greedy-fortune-pig",
+    "pig-farm"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/piggy-bankers/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

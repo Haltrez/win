@@ -29,14 +29,20 @@
       "description": "Hacksaw's stated top prize for the game."
     }
   ],
-  "review": "Big Bob and his boat Bettsy the Beaut chase a marlin on a 5x4 grid that pays on both paylines and LootLines.\n\nIt's a relaxed beach-fishing theme, but in the bonus it's all about collecting values across the grid, like most Hacksaw fishing games. Max win is 10,000x. Hacksaw's take on the Big Bass style.",
+  "review": "Marlin Masters: The Big Haul is a Hacksaw Gaming slot about Big Bob and his boat Bettsy the Beaut, and the free demo on this page runs the complete game, so you can see how its LootLines and Fishermen fit together without spending anything.\n\nIt's a 5-reel, 4-row game with paylines and LootLine wins. Marlin symbols carry cash values from 1x to 1000x the bet and come in normal and Golden versions. A LootLine forms when Marlins make a winning payline, and it pays the values on those Marlins. When a Golden Marlin is part of a LootLine, it spreads its value to every normal Marlin on the grid before the win is paid.\n\nFisherman symbols collect every Marlin on the grid once line and LootLine wins are done. Normal Fishermen can land with multipliers from x1 to x20, applied to everything they collect. A Golden Fisherman acts last and collects the Marlins plus the totals gathered by the other Fishermen, and only one can be on the grid at a time.\n\nThree FS scatters trigger Don't Be Koi with 8 free spins. A Big Haul Bar moves one step for each Fisherman that lands, and every fourth Fisherman reaches an upgrade that adds 8 spins and raises the minimum Fisherman multiplier to x2, then x4, then x10. Four scatters start Catch Me If You Can with 10 spins, a x2 minimum from the start and stronger upgrades up to x15. Five scatters trigger the hidden Hooked on Paradise, where Sticky Fishermen stay on the grid all round and one is there from the first spin.\n\nHacksaw states the max win as 10,000x, reachable in all game modes. No RTP is printed, and the medium volatility rating comes from independent slot databases, not the studio.\n\nIt suits fans of collect games with a progression bar. It is less suited to players who want the action in the base game, since the upgrades only exist in the bonuses.\n\nCompared with the original [Marlin Masters](/slots/hacksaw-gaming/marlin-masters), it adds Golden Marlins and a Golden Fisherman and lifts the stored ceiling from 7,500x. [Le Fisherman](/slots/hacksaw-gaming/le-fisherman) takes a different route with Golden Squares and buckets.\n\nThe honest downside is that Marlins pay nothing without a Fisherman or a LootLine, so a spin can show big values that are never collected.",
   "demoUrl": "https://static-live.hacksawgaming.com/1811/{version}/index.html?language=en&channel=desktop&gameid=1811&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "pros": [
-    "High 10,000x win ceiling",
+    "Golden Marlins spread their value to every normal Marlin",
+    "Golden Fisherman collects the other Fishermen's totals",
+    "Upgrade levels raise the minimum Fisherman multiplier up to x15",
+    "10,000x max win confirmed by Hacksaw for all game modes",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "Volatility is a third-party figure – Hacksaw doesn't publish one",
+    "No RTP printed on the official page",
+    "Marlins pay nothing unless a Fisherman or LootLine collects them",
+    "Don't Be Koi starts with only 8 free spins"
   ],
   "image": "/thumbs/hacksaw-gaming/marlin-masters-the-big-haul.webp",
   "related": [
@@ -46,8 +52,8 @@
     "https://www.hacksawgaming.com/games/marlin-masters-the-big-haul"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-11",
   "author": "editorial-team",
   "volatilitySource": "third-party"

@@ -30,12 +30,19 @@
       "description": "Three or more Marlins on a line also pay."
     }
   ],
-  "review": "The original deep-sea collect game that led to Atlantis. Marlins show cash prizes from 1x to 1,000x, and you win them through a Fisherman – who collects every marlin and can add a multiplier of up to 20x – or a LootLine of three or more.\n\nNice detail: big values are shortened on screen, but Hacksaw says the amount shown is the minimum you'll get. The 7,500x max is lower than the sequel's, making this the gentler of the two.",
+  "review": "Marlin Masters is a Hacksaw Gaming slot that started the studio's deep-sea fishing series, and the free demo on this page runs the full game, so you can learn how the Fisherman works before you play with money.\n\nThe stored data lists a 5x4 grid with paylines. Marlin symbols each show a cash prize from 1x to 1,000x your bet. You win them in two ways: through a LootLine, where three or more Marlins form a winning line, or through a Fisherman, who collects every Marlin cash prize on the grid with a multiplier of up to 20x. Several Fishermen can collect together, though they don't collect each other's values. When a value is too large to show, it is shortened, and Hacksaw says the displayed amount is always the minimum you are paid. A Wild substitutes for every symbol in the paytable.\n\nThree FS symbols trigger Reel It In with 10 free spins. A Marlin Progress Bar moves one step each time a Fisherman lands, whether or not he collects anything. Every four Fishermen reach an upgrade worth 10 more spins and a higher minimum Fisherman multiplier: x2, then x4, then x10. Four FS symbols trigger Off the Hook with 15 spins, a x2 minimum from the first spin and 15-spin upgrades that lift it to x4, x10 and x15. Five FS symbols start Plenty of Fish in the Sea, 10 spins where every Marlin is worth at least 5x and every spin lands at least one Marlin and one Fisherman.\n\nHacksaw's page doesn't print an RTP, volatility or max win. The stored maximum is 7,500x, and no volatility rating is stored for this game.\n\nIt suits players who like a clear collect mechanic and a bonus that improves as it goes. It is less suited to anyone chasing the highest ceilings in the series.\n\n[Marlin Masters: The Big Haul](/slots/hacksaw-gaming/marlin-masters-the-big-haul) adds Golden Marlins and a Golden Fisherman with a stored 10,000x top win, and [Marlin Masters Atlantis](/slots/hacksaw-gaming/marlin-masters-atlantis) brings in four jackpots.\n\nThe honest downside is that each upgrade needs four more Fishermen, so a bonus that never reaches the first level plays out at the starting multipliers.",
   "pros": [
+    "Marlin cash prizes from 1x to 1,000x the bet",
+    "Fisherman multipliers of up to 20x on collected Marlins",
+    "Off the Hook upgrades add 15 spins each and reach a x15 minimum",
+    "Plenty of Fish in the Sea lands a Marlin and a Fisherman on every spin",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP, volatility or max win printed on the official page",
+    "7,500x ceiling is lower than later Marlin Masters games",
+    "Marlins pay nothing unless a Fisherman or LootLine collects them",
+    "Upgrades need four more Fishermen each"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1681/{version}/index.html?language=en&channel=desktop&gameid=1681&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/marlin-masters.webp",
@@ -47,8 +54,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

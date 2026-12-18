@@ -1,0 +1,64 @@
+{
+  "slug": "sky-bounty",
+  "name": "Sky Bounty",
+  "provider": "pragmatic-play",
+  "rtp": 96.05,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-07-01",
+  "releaseDatePrecision": "month",
+  "reels": "6x6",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-wilds",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "pirates",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Kraken Wild",
+      "description": "The Kraken Wild substitutes for all symbols except the Bonus."
+    },
+    {
+      "name": "Moving Square Free Spins",
+      "description": "Three or more Bonus symbols trigger six free spins with a square that moves each spin and expands with each extra Bonus symbol landing inside it."
+    },
+    {
+      "name": "Random Expanding Wild",
+      "description": "In the base game a random expanding Wild feature uses the square, and Wilds landing inside it add to an increasing multiplier."
+    }
+  ],
+  "review": "Sky Bounty is a Pragmatic Play slot about pirates sailing through the clouds, and the free demo on this page runs the complete game, so you can watch its moving square at work before you play for money.\n\nThe board is a 6x6 grid with 50 paylines, filled with swashbuckling symbols such as swords, cannons and vibrant gems. Winning combinations have to land across those lines to pay. The Kraken appears as the Wild and substitutes for all symbols except the Bonus, adding extra winning chances.\n\nThe base game has its own feature. A random expanding Wild feature uses the same square mechanic as the bonus, and Wilds that land inside the square add to an increasing multiplier. The official page doesn't give a starting value or ceiling for that multiplier.\n\nThree or more Bonus symbols trigger the free spins feature, which starts with six free spins and places a square mark on the grid. The square moves to a random position on each spin, and it expands with every extra Bonus symbol that lands inside it, which increases the chances to win as the round goes on. The page doesn't say exactly what the square does to the symbols inside it, whether extra Bonus symbols add spins, or whether the round can be bought.\n\nPragmatic Play lists the RTP at 96.05%. The studio doesn't give a volatility rating for Sky Bounty and publishes no maximum win on its page, so neither is listed here.\n\nIt suits players who like a wide line game with a visible target on the grid. It is a weaker fit for anyone who wants a long bonus from the start, or who prefers features with clearly published values.\n\n[Captain Kraken Megaways](/slots/pragmatic-play/captain-kraken-megaways) shares the Kraken and the pirate crew, but plays as a Megaways game with money symbols and a respins bonus. [Pirate Gold](/slots/pragmatic-play/pirate-gold) is the more traditional pirate line game, with 40 paylines on a 5x4 grid and a money bag respin round.\n\nThe honest downside is the short start to the bonus. Six free spins is not much time for the square to grow, and since it only expands when extra Bonus symbols land inside it, a round without them stays small for its whole length.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs50jucier&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Large 6x6 grid with 50 paylines",
+    "Free spins square expands with every Bonus symbol landing inside it",
+    "Random expanding Wild feature also appears in the base game",
+    "Wilds inside the square add to an increasing multiplier",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spins start with only six spins",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win",
+    "Official page gives no multiplier values",
+    "No bonus buy mentioned on the official page"
+  ],
+  "image": "/thumbs/pragmatic-play/sky-bounty.webp",
+  "related": [
+    "captain-kraken-megaways",
+    "pirate-gold",
+    "release-the-kraken"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/sky-bounty/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

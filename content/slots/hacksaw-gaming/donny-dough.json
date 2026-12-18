@@ -32,13 +32,19 @@
       "description": "A 5x4 grid."
     }
   ],
-  "review": "The game that introduced LootLines. Multi-Dough symbols with Donny's grin come in four types – adding (1x–10x), revealing adding (15x–500x), multiplying (x2–x5) and revealing multiplying (x6–x25) – and a winning line of them pays their combined value.\n\nMultiplying symbols act on everything to their left, so a line that ends on a x25 is a big moment. A gold-and-jewels game show on 5x4 with 14 lines and a 10,000x max. Danny Dollar and Donny and Danny followed.",
+  "review": "Donny Dough is a Hacksaw Gaming slot set in a gold-and-jewels game show, and the free demo on this page runs the full game, so you can learn how LootLines pay before you play for money.\n\nIt is a 5-reel, 4-row game with 14 paylines, and it introduced the LootLines mechanic. Multi-Dough symbols come in four versions: adding symbols worth 1x to 10x, revealing adding symbols worth 15x to 500x, multiplying symbols worth x2 to x5, and revealing multiplying symbols worth x6 to x25. Revealing ones land with a question mark first. A winning payline of Multi-Dough symbols pays by applying the values from left to right, so a multiplier acts on what comes before it, while a multiplier at the start of a line counts as an adding value. Hacksaw's example is x3, 4x, 1x and x2, which pays (3+4+1) times 2, or 16x the bet.\n\nThree FS scatters trigger Sticky Dough, 10 free spins in which every Multi-Dough symbol stays on the grid until it is part of a winning line, then leaves on the next spin. Four trigger Strike Gold, 10 free spins in which each Multi-Dough symbol in a win lights a bulb above its reel, up to four at once. When Donny's Hat lands with bulbs lit, it gives a respin that drops that many Multi-Dough symbols onto those reels, and a Hat always lands on the last spin. Two more scatters add 2 spins and three add 4 in either bonus.\n\nWhere allowed, the bonus buy menu has BonusHunt FeatureSpins at 3x the bet, Ka-ching FeatureSpins at 50x for spins with at least five Multi-Dough symbols, Sticky Dough at 90x and Strike Gold at 200x.\n\nHacksaw's page says the max win can be reached in all game modes but doesn't give the number, an RTP or volatility. The 10,000x maximum in our data isn't stated on the official page, and the medium volatility rating comes from independent slot databases.\n\nIt suits players who like working out a line's value symbol by symbol. It is a weaker fit for anyone after cascades or big grids.\n\n[Donny Dough OG](/slots/hacksaw-gaming/donny-dough-og) takes Donny back to what Hacksaw calls his OG circus, and [Donny and Danny](/slots/hacksaw-gaming/donny-and-danny) adds Danny's Dollar-Reels to LootLines.\n\nThe honest downside is that the big values need a whole winning line of Multi-Dough symbols, so a spin without one pays only regular line wins.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "LootLines pay the combined values of Multi-Dough symbols",
+    "Revealing symbols reach 500x adding or x25 multiplying",
+    "Sticky Dough keeps Multi-Dough symbols until they win",
+    "Strike Gold ends with a Donny's Hat respin on the last spin",
+    "Four bonus buy options, from 3x to 200x the bet"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP, volatility or max win number on Hacksaw's page",
+    "10,000x max and medium volatility aren't confirmed by the studio",
+    "Left-to-right value rules take a while to learn",
+    "Big values need a full winning line of Multi-Dough symbols"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1530/{version}/index.html?language=en&channel=desktop&gameid=1530&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/donny-dough.webp",
@@ -51,8 +57,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

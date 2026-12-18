@@ -30,14 +30,20 @@
       "description": "Each activation can add another wild or raise the multiplier by values from 1x to 500x."
     }
   ],
-  "review": "A night-sky, gem-filled cluster game on 6x5 with Super Cascades – when a symbol wins, every symbol of that type leaves the grid, not just the winning ones.\n\nWinning symbols also fill the Blessing Bar. The first fill needs an 8-symbol win, and each later fill needs two more. When it's full, it drops wilds with a multiplier, and each activation can add another wild or raise the multiplier – anywhere from 1x up to 500x. 10,000x max in every mode.",
+  "review": "Dusk Princess is a Hacksaw Gaming slot about Princess Luna, keeper of shadows, and the free demo on this page runs the full game, so you can watch the Blessing Bar fill before you play for money.\n\nIt is a 6-reel, 5-row game that pays in clusters, and it uses Super Cascades: when a cluster wins, every regular paying symbol of that type is removed from the grid, not only the winning ones, and new symbols drop in. Winning symbols also fill the Blessing Bar. The first fill needs an 8-symbol win, and each later fill needs two more symbols than the last. A partly filled bar resets between spins.\n\nWhen the bar is full, it activates and awards Wild symbols that each carry a multiplier, starting with three wilds on the first activation. Each later activation adds either one more wild or a random extra amount to the multiplier, from 1x up to 500x. Wilds substitute for every paying symbol, and if several are in one winning cluster, their multipliers are added together before they apply.\n\nThree FS scatters start The Dusk Court: 10 free spins in which the bar, the number of wilds and the multiplier carry over from spin to spin, starting at three wilds and 2x. Four start The Lunar Court, which begins at four wilds and 5x but needs a 15-symbol win for the first fill and three more symbols each time after. Five start the hidden Night Court, where the bar stays full and activates on every free spin, starting at six wilds and 10x. FS symbols can't land in any of the bonuses, so scatters can't extend them.\n\nHacksaw's page states a 10,000x max win, reachable in all game modes, but gives no RTP or volatility. The medium volatility in our data comes from independent slot databases, not the studio.\n\nIt suits players who like a feature that builds within a spin. It is a weaker fit for anyone who wants simple cluster pays, since the multipliers only come through the bar.\n\n[Rainbow Princess](/slots/hacksaw-gaming/rainbow-princess) is the closest sibling, another 6x5 cluster game with Super Cascades but with Magic Frame multipliers instead of a bar, while [Sun Princess](/slots/hacksaw-gaming/sun-princess) moves to a bigger 7x7 grid.\n\nThe honest downside is that a partly filled base game bar resets between spins, so a cascade sequence that stops just short of a fill leaves nothing behind.",
   "demoUrl": "https://static-live.hacksawgaming.com/2190/{version}/index.html?language=en&channel=desktop&gameid=2190&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Super Cascades clear every symbol of the winning type, not just the cluster",
+    "Blessing Bar multipliers can grow by up to 500x per activation",
+    "Free spins keep the bar, wild count and multiplier between spins",
+    "Hidden Night Court activates the bar on every free spin",
+    "10,000x max win reachable in all game modes, per Hacksaw"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP printed on Hacksaw's page",
+    "Medium volatility rating is a third-party figure",
+    "Partly filled bar resets between base game spins",
+    "Scatters can't land in the bonuses, so free spins can't be extended"
   ],
   "image": "/thumbs/hacksaw-gaming/dusk-princess.webp",
   "related": [],
@@ -45,8 +51,8 @@
     "https://www.hacksawgaming.com/games/dusk-princess"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-10",
   "volatilitySource": "third-party"

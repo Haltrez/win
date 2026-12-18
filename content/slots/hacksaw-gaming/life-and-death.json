@@ -28,16 +28,22 @@
     },
     {
       "name": "Expanding wild reels",
-      "description": "Horsemen grow into full reels in the bonus."
+      "description": "Horsemen expand into full Wild Reels on their connected reel when that would form a win, in the base game as well as the bonus."
     }
   ],
-  "review": "The Four Horsemen ride reels 2 to 5, each as its own wild multiplier: Pestilence on reel 2 (2x–4x), War on reel 3 (5x–9x), then Famine and Death with bigger values on reels 4 and 5. Several in one win add together.\n\nIn the bonus rounds, the horsemen become expanding wild reels, so a full line-up can light up the middle of the grid. Because each one lives on its own reel, you always know what a spin is building towards. 15,000x max.",
+  "review": "Life and Death is a Hacksaw Gaming slot built around the Four Horsemen, and the free demo on this page runs the complete game, which makes it easy to learn which horseman belongs to which reel before you play for money.\n\nThe stored data lists a 6x5 grid with paylines. There are four Wild Multiplier symbols, each connected to one of reels 2 to 5. Blue Pestilence belongs to reel 2 with 2x to 4x, Red War to reel 3 with 5x to 9x, Yellow Famine to reel 4 with 10x to 25x, and Green Death to reel 5 with values from 30x up to 200x. Any of them can land on any of the four central reels, but only one Wild Multiplier can land on a reel in a spin. When several are in the same win, their multipliers are added together before they apply.\n\nIf a Horseman lands on its own connected reel and expanding would make it part of at least one win, it grows into a full Wild Reel that keeps its multiplier. Expanded reels in the same win also add together.\n\nThree FS scatters in the base game start Devastation, 10 free spins with the base mechanics and an increased chance of Wild Multipliers. Four scatters start Reckoning, which adds persistent Death Reels: when a Horseman lands on its connected reel, that reel is activated, and from then on that Horseman expands on whichever central reel it lands, as long as it is part of a win. In both rounds, two more FS symbols add 2 spins and three add 4.\n\nHacksaw's page prints no RTP, volatility or max win. The stored maximum is 15,000x, and no volatility rating is stored for this game.\n\nIt suits players who like wild multipliers that are easy to read, since every Horseman has a known range. It is less suited to anyone after collect features or cascades.\n\n[Dorks of the Deep](/slots/hacksaw-gaming/dorks-of-the-deep) also uses expanding wild reels with tiered characters, and [Beast Below](/slots/hacksaw-gaming/beast-below) has siren wilds whose additive multipliers go up to 200x.\n\nThe honest downside is that the biggest values belong to Green Death, and in the base game a Horseman only expands on its own reel, so the top multipliers depend heavily on reel 5.",
   "pros": [
-    "Very high 15,000x win ceiling",
+    "Each Horseman has a clear multiplier range, up to 200x for Green Death",
+    "Multipliers add together when several wilds share a win",
+    "Wild Multipliers expand into full Wild Reels on their own reel",
+    "Reckoning's Death Reels let Horsemen expand on any central reel",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No RTP, volatility or max win printed on the official page",
+    "Base game expansion only happens on a Horseman's connected reel",
+    "Top multipliers depend on Green Death and reel 5",
+    "Retriggers add only 2 or 4 spins"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1460/{version}/index.html?language=en&channel=desktop&gameid=1460&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/life-and-death.webp",
@@ -47,8 +53,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

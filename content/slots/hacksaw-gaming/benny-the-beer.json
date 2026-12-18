@@ -37,14 +37,19 @@
       "description": "10 free spins with two special symbols that stack up to 10 rows."
     }
   ],
-  "review": "A cheerful beer keg and his woodland friends on a 5x4 grid with up to 100,000 ways, mixing Hacksaw's Stackways with a book-style bonus.\n\nStackways symbols can fill a reel with one symbol – normal ones stack up to four high, revealing ones fill a full reel of 10 – but only when that makes a win. The Book of Stackways bonus starts with 10 free spins and picks two special symbols that stack up to 10 rows on three or more reels. Rated 3/5, 10,000x max (in the base game too), top RTP 96.17%.",
+  "review": "Benny the Beer is a Hacksaw Gaming slot that mixes the studio's Stackways mechanic with a book-style bonus, and the free demo on this page runs the full game, so you can see how the stacks and Special symbols work before you play for money.\n\nThe setting is a Biergarten in the forest, with a cheerful beer keg and his friends on a grid of five reels and four rows that pays in ways, up to 100,000 of them. The key symbols are the two kinds of Stackways symbol. When one lands, that reel fills with identical symbols: the Normal type stacks up to four rows high, while the Revealing type can fill the whole reel, ten symbols long. The stacked symbol is chosen from the longest win on screen, and stacking only happens if a win is possible after it.\n\nThree FS symbols start the Book of Stackways with 10 free spins. Two pay symbols are picked at random as Special symbols, and whenever either lands across three or more reels it stacks up to ten rows high, following the numbers shown under each reel. Two FS symbols add two spins and three add four. Four FS symbols, in the base game or the bonus, lead to the Super Book of Stackways, which picks four Special symbols instead of two. Where available, a bonus buy skips straight to free spins, and BonusHunt FeatureSpins cost three times the stake for five times the chance of a bonus. Other FeatureSpins options promise at least two or three Stackways per spin.\n\nHacksaw rates volatility at 3 out of 5, which our data records as medium, and lists the max win at 10,000x, reachable in the base game and both book bonuses. The top RTP is 96.17%, with versions at 94.17%, 92.28% and 88.26%.\n\nIt suits players who like book bonuses but want ways wins and reel-filling stacks in the base game too. It is less suitable for anyone who wants the very top end of Hacksaw's volatility scale.\n\n[Ronin Stackways](/slots/hacksaw-gaming/ronin-stackways) uses the same win-based stacking with a Stack Spins bonus and a 5,000x ceiling, while [Mayan Stackways](/slots/hacksaw-gaming/mayan-stackways) matches Benny's 10,000x.\n\nThe honest downside is that the RTP depends on the build, and the lowest version sits well below the top one, so check the info screen before playing for money.",
   "pros": [
-    "High 10,000x win ceiling",
+    "Max win of 10,000x, reachable in the base game as well as the bonuses",
+    "Stackways can fill an entire reel, ten symbols long",
+    "Super Book of Stackways picks four Special symbols instead of two",
+    "Mid-range 3 out of 5 volatility rating from the studio",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Casinos can run versions as low as 88.26% RTP",
-    "Short-session results can differ widely from the RTP"
+    "Lowest published RTP version is 88.26%",
+    "Stacks only trigger when they can create a win, so many spins stay plain",
+    "Super Book needs four FS symbols at once",
+    "Short-session results can differ widely from the long-term average"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1356/{version}/index.html?language=en&channel=desktop&gameid=1356&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/benny-the-beer.webp",
@@ -53,8 +58,8 @@
     "https://www.hacksawgaming.com/games/benny-the-beer"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }
