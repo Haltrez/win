@@ -1,0 +1,61 @@
+{
+  "slug": "santas-wonderland",
+  "name": "Santa's Wonderland",
+  "provider": "pragmatic-play",
+  "rtp": 96.23,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-11-01",
+  "releaseDatePrecision": "month",
+  "reels": "8x8",
+  "mechanics": [
+    "cluster-pays",
+    "tumble",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "8×8 Connected Wins",
+      "description": "Five matching symbols connected horizontally or vertically on the 8×8 grid form a win."
+    },
+    {
+      "name": "Tumble Feature",
+      "description": "Winning symbols are removed and replaced with new ones, which can create further wins."
+    },
+    {
+      "name": "Spin Features",
+      "description": "Coloured markings sit behind symbols in base play, and a win on top of a marking triggers special features."
+    }
+  ],
+  "review": "Santa's Wonderland is a Christmas-themed Pragmatic Play slot played on a big grid of presents and coloured baubles, and the free demo on this page lets you see how its spin features work before you play for money.\n\nThe grid is 8×8, and wins need five matching symbols connected horizontally or vertically, so this is a cluster-style game rather than a payline one. Wild symbols substitute for all symbols, and the same wild can join several winning combinations made of different symbols at the same time.\n\nEvery win sets off a tumble: winning symbols are removed and new ones fall into their places, which can add further wins to the same spin.\n\nThe standout idea is the Spin Features. In base play, some positions have coloured markings behind the symbols, and whenever a win lands on top of a marking, it triggers one of several special features. The official page doesn't list those features or explain what each colour does, so the demo is the place to find out. The page also doesn't mention a free spins round, an ante bet or a buy feature.\n\nPragmatic lists the RTP at 96.23%. It publishes no volatility rating and no maximum win, so neither is given here.\n\nIt suits players who enjoy large cluster grids and like features tied to where wins land rather than to scatters. It is a weaker fit for anyone looking for a classic free spins bonus, since the official text describes none.\n\nThe closest relative on the site is [Gems Bonanza](/slots/pragmatic-play/gems-bonanza), another 8x8 cluster game where winning positions mark a path that unlocks spin features, listed with medium volatility and a 10,000x maximum. For a different festive option, [Santa's Xmas Rush](/slots/pragmatic-play/santas-xmas-rush) uses snowflake-marked positions that a visible Santa can reveal as cash or respin prizes.\n\nThe honest downside is that the official page leaves the game's main hook almost entirely unexplained. You are told that coloured markings trigger special features, but not which features exist or how they help, so you only learn what the markings do by playing.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20santawonder&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Large 8×8 grid where five connected symbols form a win",
+    "Wilds can count in several winning combinations at once",
+    "Tumbles can add wins to the same spin",
+    "Wins over coloured markings trigger special Spin Features",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't explain what the Spin Features do",
+    "No free spins round described",
+    "No volatility rating or maximum win published"
+  ],
+  "image": "/thumbs/pragmatic-play/santas-wonderland.webp",
+  "related": [
+    "gems-bonanza",
+    "santas-xmas-rush",
+    "starlight-christmas"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/santas-wonderland/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

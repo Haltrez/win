@@ -1,0 +1,59 @@
+{
+  "slug": "queenie",
+  "name": "Queenie",
+  "provider": "pragmatic-play",
+  "rtp": 96.51,
+  "volatility": null,
+  "maxWin": 4200,
+  "releaseDate": "2022-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "multipliers",
+    "jackpot"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "243 Ways",
+      "description": "Wonderland symbols such as the White Rabbit and the Mad Hatter's hat pay across 243 winning ways."
+    },
+    {
+      "name": "Bonus Wheel",
+      "description": "The bonus wheel unlocks cash prizes, multipliers, free spins and the game's jackpots."
+    },
+    {
+      "name": "Jackpots",
+      "description": "The jackpots on the wheel are the route to Queenie's 4,200x max win."
+    }
+  ],
+  "review": "Queenie is a Pragmatic Play slot that follows the Queen of Hearts through Wonderland, and the free demo on this page runs the complete game, so you can see what the bonus wheel hands out before you play for money.\n\nThe setting borrows from Alice's Adventures in Wonderland, with recognisable symbols and characters such as the White Rabbit and the Mad Hatter's hat. Wins are formed across 243 ways, so matching symbols pay when they land on adjacent reels in any position rather than along fixed paylines. The official page doesn't state the grid size, so check the layout in the demo.\n\nThe main feature is a bonus wheel. According to Pragmatic Play, it can unlock cash prizes, multipliers, free spins and the game's jackpots, and the page ties the jackpots to the 4,200x max win. It does not say how the wheel is triggered, how many segments it has, how many free spins it can award or how large the multipliers are, so those details are for the demo's paytable. The number of jackpot tiers is not given either.\n\nThe RTP is 96.51%. Pragmatic Play doesn't give a volatility rating for Queenie, so none is listed here. The 4,200x figure is the official max win, and the official text links it to the jackpots on the wheel rather than to regular ways wins.\n\nIt suits players who enjoy a recognisable storybook theme and a wheel bonus where one trigger can lead to several different kinds of award. It is a weaker fit for players who want a simple, fully explained free spins round, because the wheel sits between the trigger and the prize and its odds are not published.\n\n[Wheel of Happiness](/slots/pragmatic-play/wheel-of-happiness) also sends its bonus through a wheel, which chooses between wild wins and free spins, with or without a multiplier. [Emerald King – Wheel of Wealth](/slots/pragmatic-play/emerald-king-wheel-of-wealth) combines free spins with a bonus wheel that spins when money symbols are collected, in an Irish setting.\n\nThe honest downside is the ceiling: 4,200x is modest next to many newer Pragmatic Play releases, and the official page connects it to the jackpots, so the top prize depends on the wheel landing in the right place rather than on what the ways deliver.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs243queenie&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Wonderland theme with the White Rabbit and the Mad Hatter's hat",
+    "243 ways to win instead of fixed paylines",
+    "Bonus wheel can award cash prizes, multipliers, free spins or jackpots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "4,200x max win is modest and tied to the jackpots",
+    "Wheel trigger and segment odds are not published",
+    "Pragmatic Play doesn't publish a volatility rating"
+  ],
+  "image": "/thumbs/pragmatic-play/queenie.webp",
+  "related": [
+    "wheel-of-happiness",
+    "emerald-king-wheel-of-wealth"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/queenie/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

@@ -31,12 +31,18 @@
       "description": "Every third wild pair adds four spins."
     }
   ],
-  "review": "Money collecting that pays both ways. Wilds on reels one and two with money symbols on reels 3–5 (or the mirror image) win every connected money value.\n\nWilds on reels one and five can turn into Boost Wilds (raising money values) or Respin Wilds (respinning every reel without a wild). A pair of wilds plus a Free Spins symbol on reel three starts eight free spins, and every third wild pair adds four more. Up to 5,000x, 96.49% RTP.",
+  "review": "Wild Wild Joker is a Pragmatic Play slot that mixes a classic joker-and-fruit look with money collection in both directions, and the free demo on this page runs the complete game, so you can see how the wild pairs collect before you play for real.\n\nSymbols pay left to right and right to left. The core mechanic uses wilds on the outer reels: wilds on reels one and two with money symbols on reels three to five win the values of all connected money symbols, and the same works in mirror image, with wilds on reels four and five collecting money on reels three to one. At random, a wild on reel one or five can transform into a Boost Wild, which increases the values of visible money symbols, or a Respin Wild, which respins every reel without a wild.\n\nWilds on reels one and two, or four and five, together with a Free Spins symbol on reel three trigger eight free spins. In the bonus, every third pair of wilds on those reels retriggers four more spins, up to four retriggers. Landing wilds on reels one, two, four and five plus the Free Spins symbol launches Super Free Spins instead: ten spins, where each retrigger raises the win multiplier to 2x, 3x, 5x and finally 10x. The official page mentions no bonus buy.\n\nPragmatic Play prints a 96.49% RTP and a maximum win of 5,000x, both matching our data. The high volatility rating in our data comes from independent slot databases, not from the studio.\n\nIt suits players who like money-collect games and the extra chances that both-ways collection brings. It is a weaker fit for those who want a plain line game without symbols to track.\n\n[Wild Wild Riches](/slots/pragmatic-play/wild-wild-riches) uses a similar layout, with wilds on reels one and two collecting money on reels three to five and a bonus symbol on reel three, but it collects in one direction only. [Big Bass Bonanza](/slots/pragmatic-play/big-bass-bonanza) is another collect game, though its fish values only pay out through fisherman wilds in free spins.\n\nThe honest downside is that every route to money, in the base game and both bonuses, depends on wilds landing in pairs on the edge reels, so money symbols without that pairing pay nothing.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Money collection works from both sides of the grid",
+    "Boost Wilds and Respin Wilds can appear at random on reels one and five",
+    "Super Free Spins raise the win multiplier up to 10x with retriggers",
+    "5,000x max win stated by Pragmatic Play"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Money symbols need a wild pair on the edge reels to pay",
+    "Regular free spins stop at four retriggers",
+    "Super Free Spins need wilds on four reels plus the Free Spins symbol",
+    "High volatility rating comes from third-party databases, not the studio"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayswwjoker&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/wild-wild-joker.webp",
@@ -46,8 +52,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

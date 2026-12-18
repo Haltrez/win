@@ -1,0 +1,57 @@
+{
+  "slug": "snakes-and-ladders-megadice",
+  "name": "Snakes and Ladders Megadice",
+  "provider": "pragmatic-play",
+  "rtp": 96.68,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "multipliers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Wild Multiplier Dice",
+      "description": "Wild multiplier dice can turn line wins from bananas, gorillas, snakes and ladders into bigger wins."
+    },
+    {
+      "name": "12×12 Board Bonus",
+      "description": "The bonus moves players across a 12×12 board of cash prizes, multipliers, banana cash upgrades, hidden shortcuts and ladders while avoiding snakes."
+    },
+    {
+      "name": "Top of the Board",
+      "description": "Reaching the top of the board awards a 1,000x instant prize."
+    }
+  ],
+  "review": "Snakes and Ladders Megadice is a Pragmatic Play slot that turns the classic board game into a bonus round, and the free demo on this page runs the complete game, so you can climb the board a few times before you play for money.\n\nThe base game is a straightforward line slot. Pragmatic Play's wording is a \"3×5 game grid\" with 10 winning paylines, and the symbols are bananas, gorillas and the snakes and ladders themselves. Wins come from matching symbols across those lines. The twist is the wild multiplier dice: when they land as part of a win, they can grow it, although the official page doesn't list the dice values or say which reels they appear on.\n\nThe bonus round moves the action to a 12×12 game board. Players advance across it collecting cash prizes, multipliers and banana cash upgrades, with hidden shortcuts and the traditional ladders skipping them ahead, while the snakes are there to be avoided. Reaching the top of the board awards a 1,000x instant prize. That figure is the reward for finishing the board, not a published max win for the game; Pragmatic Play doesn't list a maximum on the official page.\n\nThe page also leaves the trigger out: it doesn't say what starts the board bonus, how moves are decided or exactly what a snake costs you. The RTP is 96.68%, and Pragmatic Play doesn't give a volatility rating, so none is listed here.\n\nIt suits players who like a bonus with a visible goal and a bit of board-game nostalgia, and who enjoy watching a token make progress. It is a weaker fit for players who want tumbling reels or big multiplier chains, since the base game is a plain 10-line setup.\n\n[Lucky Dice](/slots/pragmatic-play/lucky-dice) is the other dice-themed Pragmatic Play game on the site, a small classic slot with a multiplying wild and a scatter respin feature. [Mighty Kong](/slots/pragmatic-play/mighty-kong) shares the gorilla, with an expanding middle-reel wild and a free spins choice between more spins and bigger multipliers.\n\nThe honest downside is the missing rules: the board bonus is clearly the main event, but without a published trigger or an explanation of the snakes, you only learn how it really works by playing it in the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10snakeladd&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Board-game bonus on a 12×12 board with cash prizes, multipliers and shortcuts",
+    "Wild multiplier dice can grow base-game wins",
+    "Reaching the top of the board awards a 1,000x instant prize",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say how the board bonus is triggered",
+    "No max win or dice multiplier values published",
+    "Pragmatic Play doesn't publish a volatility rating"
+  ],
+  "image": "/thumbs/pragmatic-play/snakes-and-ladders-megadice.webp",
+  "related": [
+    "lucky-dice",
+    "mighty-kong"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/snakes-and-ladders-megadice/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

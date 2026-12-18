@@ -31,13 +31,18 @@
       "description": "Higher reel multipliers of 3x and 5x."
     }
   ],
-  "review": "An underwater collect game. Wilds on reels one and two collect money symbols on reels 3 to 6, and reel six can hold jackpots up to 100x.\n\nFill a whole reel with money and the total is multiplied by the value above it – 2x over reels three and four, 4x over five and six. Wilds plus a Bonus symbol on reel three trigger 10 free spins with more money; Super Free Spins raise the reel multipliers to 3x and 5x. Up to 5,000x, 96.46% RTP.",
+  "review": "Wild Wild Pearls is a Pragmatic Play slot set at the bottom of the ocean, and the free demo on this page runs the complete game, so you can see how wilds and money symbols line up across the reels before you play for money.\n\nThe game spreads its roles across six reels. Wilds land on reels one and two, and when they do, they collect adjacent money symbols on reels three to six. Reel six can also show four jackpots worth up to 100x. If money symbols fill an entire reel, the total win is boosted by the multiplier shown above it: x2 above reels three and four, and x4 above reels five and six.\n\nFree spins need the same wild setup plus a bonus symbol. Wilds on reels one and two together with a Bonus symbol on reel three trigger Free Spins, while a Super Bonus symbol in that spot triggers Super Free Spins. Both start with 10 spins and put more money symbols on the reels, and Super Free Spins raises the reel multipliers to x3 and x5. Either round can be retriggered up to two more times for five extra spins each, and in Super Free Spins each retrigger doubles the win multipliers. The official page doesn't mention a bonus buy.\n\nPragmatic Play lists the RTP at 96.46%, which matches our data. Our data lists a 5,000x maximum win, but the official page doesn't print a ceiling, so that figure isn't confirmed by the studio. Our high volatility rating comes from independent slot databases, not from Pragmatic Play.\n\nIt suits players who like collect mechanics and reel multipliers they can see before the spin lands. It is a poor fit for anyone who wants a simple trigger, since money wins and both bonuses depend on wilds landing on the first two reels.\n\n[Wild Wild Riches](/slots/pragmatic-play/wild-wild-riches) is the earlier game in the same style, with wilds on reels one and two collecting money on reels three to five, a higher top jackpot on reel five and free spins that can be retriggered endlessly, against two retriggers here.\n\nThe honest downside is the dependency on reels one and two: without a wild there, money symbols on reels three to six aren't collected, however many land.",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Wilds on reels one and two collect money symbols across reels three to six",
+    "Full reels of money apply x2 or x4 multipliers in the base game",
+    "Super Free Spins raise reel multipliers to x3 and x5, doubling on retriggers",
+    "Four jackpots worth up to 100x can land on reel six"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Money wins and both bonuses need wilds on reels one and two",
+    "Retriggers are capped at two, five spins each",
+    "Official page prints no max win, so the 5,000x is unconfirmed",
+    "Volatility rating comes from independent databases, not the studio"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayspearls&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/wild-wild-pearls.webp",
@@ -47,8 +52,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

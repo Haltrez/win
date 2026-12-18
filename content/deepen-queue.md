@@ -9,6 +9,36 @@ classics.
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-18
+- pragmatic-play/fonzos-feline-fortunes
+- pragmatic-play/escape-the-pyramid-fire-and-ice
+- pragmatic-play/big-bass-return-to-the-races
+- pragmatic-play/aztec-gems-megaways
+- pragmatic-play/ancient-island-megaways
+- pragmatic-play/money-stacks-megaways
+- pragmatic-play/irish-crown
+- pragmatic-play/floating-dragon-year-of-the-snake
+- pragmatic-play/big-bass-bonanza-3-reeler
+- pragmatic-play/aztec-smash
+- pragmatic-play/peppes-pepperoni-pizza-plaza
+- pragmatic-play/luckys-wild-pub
+- pragmatic-play/greedy-fortune-pig
+- pragmatic-play/book-of-monsters
+- pragmatic-play/blitz-super-wheel
+- pragmatic-play/5-lions-megaways-2
+- pragmatic-play/wild-wildebeest-wins
+- pragmatic-play/wild-wild-pearls
+- pragmatic-play/savannah-legend
+- pragmatic-play/john-hunter-and-galileos-secrets
+- pragmatic-play/jokers-jewels-cash
+- pragmatic-play/emotiwins
+- pragmatic-play/cash-surge
+- pragmatic-play/bandit-megaways
+- pragmatic-play/5-lions-reborn
+- pragmatic-play/wild-wild-joker
+- pragmatic-play/volcano-goddess
+- pragmatic-play/triple-pot-gold
+- pragmatic-play/the-dog-house-royal-hunt
+- pragmatic-play/raging-waterfall-megaways
 - pragmatic-play/big-bass-reel-repeat
 - pragmatic-play/argonauts
 - pragmatic-play/waves-of-poseidon

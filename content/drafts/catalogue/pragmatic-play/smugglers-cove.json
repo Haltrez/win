@@ -1,0 +1,57 @@
+{
+  "slug": "smugglers-cove",
+  "name": "Smugglers Cove",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-11-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "pirates"
+  ],
+  "features": [
+    {
+      "name": "Treasure Bonus",
+      "description": "Five or more coin symbols open the treasure bonus, and the number of coins sets the multiplier, up to 1000x the total bet for 15 coins."
+    },
+    {
+      "name": "Super Coins",
+      "description": "A Super Wild Coin and a Super Coin add random multipliers of up to 10x."
+    },
+    {
+      "name": "Skull Free Spins",
+      "description": "Three skull-shaped bonus symbols trigger the free spins feature."
+    }
+  ],
+  "review": "Smugglers Cove is a pirate-themed Pragmatic Play slot about cracking open a treasure trove, and the free demo on this page lets you try its coin bonus and free spins before you play for money.\n\nPragmatic describes it as a \"3×5 slot\". The studio's grid notation doesn't always say which number is the reels and which is the rows, so check the demo for the exact layout; either way the grid holds 15 symbol positions, which matches the 15-coin top prize described below.\n\nWild symbols shaped like a ship's steering wheel substitute for all symbols except the bonus symbol, and they can appear on all reels.\n\nThree skull-shaped bonus symbols trigger the free spins feature. The official page calls it a wild ride but gives no details on the number of spins or any modifiers, so the demo is where to see how it plays.\n\nThe treasure bonus is the more clearly explained feature. Landing five or more coin symbols cracks it open, and the number of coins decides the multiplier applied to the total bet, with 15 coins worth 1000x. That 1000x is the top coin prize, not a published maximum win for the game. A Super Wild Coin and a Super Coin also appear, adding random multipliers of up to 10x.\n\nPragmatic lists the RTP at 96.50% and publishes no volatility rating and no maximum win, so neither is given here.\n\nIt suits players who like coin-count bonuses where the prize scales clearly with each extra symbol, and a pirate setting with a light touch. It is a weaker fit for anyone who wants every feature explained up front, since the free spins round is barely described.\n\nFor other pirate games on the site, [Pirate Gold](/slots/pragmatic-play/pirate-gold) mixes 40 paylines, money bag respins and free spins where the crew turns wild, while [Captain Kraken Megaways](/slots/pragmatic-play/captain-kraken-megaways) moves the theme to a Megaways grid with money collect and respin modifiers.\n\nThe honest downside is the unexplained free spins: the official page names the round and its skull trigger but says nothing about what happens inside it, which leaves the coin bonus as the only feature you can judge before loading the game.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20smugcove&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Five or more coins open the treasure bonus, with 15 coins worth 1000x the total bet",
+    "Super Coin and Super Wild Coin bring random multipliers up to 10x",
+    "Three skull bonus symbols trigger free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page gives no details on the free spins round",
+    "Grid wording is ambiguous and no payline count is published",
+    "No volatility rating or maximum win published"
+  ],
+  "image": "/thumbs/pragmatic-play/smugglers-cove.webp",
+  "related": [
+    "pirate-gold",
+    "captain-kraken-megaways"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/smugglers-cove/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "barn-festival",
+  "name": "Barn Festival",
+  "provider": "pragmatic-play",
+  "rtp": 96.45,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-03-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "tumble",
+    "pay-anywhere",
+    "multipliers",
+    "free-spins",
+    "respins"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Tumble and Pay Anywhere",
+      "description": "Tumbling reels combine with pays-anywhere wins, so winning symbols clear and new ones can extend a sequence."
+    },
+    {
+      "name": "Money Symbol Multiplier",
+      "description": "Three money symbols landing on the grid unlock a multiplier that is added to any win gained so far."
+    },
+    {
+      "name": "Free Spins with Respins",
+      "description": "Four money symbols start the bonus, where three respins can unlock more reels and seven extra feature symbols come into play."
+    }
+  ],
+  "review": "Barn Festival is a Pragmatic Play slot that throws a farmyard party on tumbling, pay-anywhere reels, and the free demo on this page runs the complete game, which helps because the official description of its bonus is brief and a little tangled.\n\nThe base game follows the pay-anywhere model: matching symbols pay wherever they land rather than along lines, and tumbling reels clear winning symbols so new ones can drop in and extend a sequence. The official page does not give the grid size or how many matching symbols a win needs, so check the paytable in the demo before relying on either.\n\nMoney symbols drive both features. When three of them land on the grid, they unlock a multiplier that is added to any win gained so far. Landing four opens the free spins round. Despite the name, Pragmatic Play describes it in respin terms: players get three respins to unlock more reels, land additional wins and collect as many wins as possible, with seven additional feature-triggering symbols now in play. The page credits these new symbols with powering the game's top prizes, but it does not explain what each of the seven does, how more reels are unlocked or whether the respin count resets.\n\nThe numbers are short. The RTP is 96.45%, and the official page quotes a 20,000x max win. Pragmatic Play doesn't give a volatility rating for the game, so none is listed here, and the page gives no trigger rate for the money symbols.\n\nIt suits players who like pay-anywhere tumbles but want a collect-style bonus rather than another free spins round built on multiplier symbols. It is a weaker fit for anyone who wants to understand a bonus fully before playing, because the seven feature symbols are left for the demo to explain.\n\n[Sweet Bonanza](/slots/pragmatic-play/sweet-bonanza) is the reference point for pay-anywhere tumbles, with free spins built around multipliers instead of reel unlocks. [Pig Farm](/slots/pragmatic-play/pig-farm) keeps the farmyard theme but puts its money symbols into a Money Respin triggered by six of them, which also starts with three respins.\n\nThe honest downside is the documentation: the bonus is the heart of the game, yet the official page covers it in a single sentence and names seven feature symbols without saying what any of them do.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20farmfest&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Pay-anywhere wins with tumbling reels in the base game",
+    "Three money symbols add a multiplier to the wins gained so far",
+    "Official page quotes a 20,000x max win",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "The seven bonus feature symbols are not explained on the official page",
+    "Grid size and minimum win size are not published",
+    "Pragmatic Play doesn't publish a volatility rating"
+  ],
+  "image": "/thumbs/pragmatic-play/barn-festival.webp",
+  "related": [
+    "sweet-bonanza",
+    "pig-farm",
+    "barnyard-megahays-megaways"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/barn-festival/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

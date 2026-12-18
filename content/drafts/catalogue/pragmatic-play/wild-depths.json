@@ -1,0 +1,58 @@
+{
+  "slug": "wild-depths",
+  "name": "Wild Depths",
+  "provider": "pragmatic-play",
+  "rtp": 96.48,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-12-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "free-spins"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Three scatter symbols trigger the free spins round with 6, 9 or 12 free spins."
+    },
+    {
+      "name": "Unlimited Retriggers",
+      "description": "Three or more scatters during free spins add 5 more spins, with no limit on retriggers."
+    },
+    {
+      "name": "Wild Symbols",
+      "description": "Wild symbols help complete winning paylines."
+    }
+  ],
+  "review": "Wild Depths is an underwater Pragmatic Play slot that the studio describes as a fishy and friendly adventure full of free spins, and the free demo on this page lets you try the whole game without spending anything.\n\nThis is a deliberately simple design. Wins are formed on paylines, and wild symbols substitute to help complete them. The official page doesn't give the grid size, the number of paylines or the paytable, so check the demo's information screens for those details.\n\nThe one bonus is the free spins round. Three scatter symbols trigger it with 6, 9 or 12 free spins; the page doesn't say what decides which of the three you get. During the round, three or more scatters retrigger the feature for 5 more spins, and Pragmatic says there is no limit on retriggers, so a steady supply of scatters can keep the round going. The page mentions no multipliers, sticky wilds or other modifiers inside the free spins, and no buy feature or ante bet.\n\nPragmatic lists the RTP at 96.48%. It gives no volatility rating and no maximum win, so neither appears here.\n\nIt suits players who prefer an uncluttered slot where the only thing to watch for is the scatter count, and who like the idea of a bonus that can extend itself. It is a weaker fit for anyone who wants multipliers, collection mechanics or a way to buy straight into the bonus, none of which the official page mentions.\n\nFor a busier underwater game, [Deep Sea Frenzy](/slots/pragmatic-play/deep-sea-frenzy) uses shark money symbols and a collector, with money values that climb spin by spin through its free spins; the site lists it as medium volatility. [Release the Kraken](/slots/pragmatic-play/release-the-kraken) adds roaming wilds and a progressive multiplier to its bonus, with a listed 10,000x maximum.\n\nThe honest downside is how little happens outside the scatters. According to the official page the base game offers only wilds, and the free spins add nothing beyond extra spins and retriggers, so the experience rests almost entirely on landing three scatters.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs40wanderw&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Three scatters award 6, 9 or 12 free spins",
+    "Retriggers add 5 more spins with no limit",
+    "Simple payline game with wilds and no extra rules to learn",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No multipliers or modifiers described in the free spins",
+    "No grid size, payline count, volatility rating or maximum win published",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/wild-depths.webp",
+  "related": [
+    "deep-sea-frenzy",
+    "release-the-kraken",
+    "wild-wild-pearls"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/wild-depths/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

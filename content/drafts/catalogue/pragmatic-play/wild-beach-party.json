@@ -1,0 +1,61 @@
+{
+  "slug": "wild-beach-party",
+  "name": "Wild Beach Party",
+  "provider": "pragmatic-play",
+  "rtp": 96.53,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-02-01",
+  "releaseDatePrecision": "month",
+  "reels": "7x7",
+  "mechanics": [
+    "cluster-pays",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "fruit"
+  ],
+  "features": [
+    {
+      "name": "Cluster Pays",
+      "description": "Fruit symbols pay in clusters on a 7x7 grid, with apples, grapes and pineapples paying the most."
+    },
+    {
+      "name": "Wild Multipliers",
+      "description": "Wild symbols carrying multipliers help form cluster wins."
+    },
+    {
+      "name": "Pearl Free Spins",
+      "description": "Landing three pearls unlocks the free spins round, which can go on to award the 5,000x max win."
+    }
+  ],
+  "review": "Wild Beach Party is a Pragmatic Play slot that swaps the office for a seaside holiday on a 7x7 cluster grid, and the free demo on this page runs the complete game, so you can watch the beach scene change from day to night before you play for money.\n\nWins pay in clusters rather than along lines, so matching fruit symbols need to connect on the grid to pay. Apples, grapes and pineapples are the high-paying symbols. The official page doesn't state the minimum cluster size or whether winning symbols are removed and replaced, so the paytable in the demo is where to confirm both.\n\nWild multipliers are the base-game feature Pragmatic Play names. They can help connect clusters, but the page does not list their values or explain how several of them combine in one win. The background shifts from a tranquil day scene to a wilder night setting; the official text presents this as atmosphere rather than as a separate feature with its own rules.\n\nThree pearls unlock the free spins round. The page doesn't say how many spins are awarded or what changes during them, only that the round can go on to award the game's 5,000x max win. The RTP is 96.53%. Pragmatic Play doesn't give a volatility rating, and none is guessed here.\n\nIt suits players who like the cluster format and a relaxed, colourful theme, and who are happy to learn the details in the demo. It is a weaker fit for anyone who wants a fully documented bonus, since the official description stops at the trigger.\n\n[Fruit Party](/slots/pragmatic-play/fruit-party) is the closest relative: also a 7x7 cluster grid with fruit symbols and a listed 5,000x maximum, with tumbles and multipliers that Pragmatic Play documents in more detail. [Moleionaire](/slots/pragmatic-play/moleionaire) uses the same 7x7 cluster layout with garden produce and a React Pair twist, where two chosen symbols turn wild when they land next to each other.\n\nThe honest downside is how little the official page says about the free spins: the trigger is clear, but the spin count and any multiplier behaviour inside the round are left out, so you cannot judge the bonus until you have played it in the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20bchprty&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "7x7 cluster grid with apples, grapes and pineapples as top symbols",
+    "Wild multipliers can help connect clusters",
+    "Simple free spins trigger with three pearls",
+    "Official page quotes a 5,000x max win",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spins count and round rules are not on the official page",
+    "Wild multiplier values are not published",
+    "Pragmatic Play doesn't publish a volatility rating"
+  ],
+  "image": "/thumbs/pragmatic-play/wild-beach-party.webp",
+  "related": [
+    "fruit-party",
+    "fruit-party-2",
+    "moleionaire"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/wild-beach-party/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "might-of-ra",
+  "name": "Might of Ra",
+  "provider": "pragmatic-play",
+  "rtp": 96.49,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "reel-modifiers"
+  ],
+  "themes": [
+    "egypt",
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Ra Wilds",
+      "description": "Ra is the wild symbol, while the Phoenix, stallions, scorpions and serpents pay up to 15x the bet."
+    },
+    {
+      "name": "Scarab Scatters",
+      "description": "Sacred scarabs appear as the bonus scatters."
+    },
+    {
+      "name": "Ankh Collection",
+      "description": "Collecting ankhs can add anything up to 24 wild symbols."
+    }
+  ],
+  "review": "Might of Ra is a Pragmatic Play slot built around the Egyptian god of the sun, and the free demo on this page runs the complete game, which is useful because the official page leaves several of its mechanics for the paytable to explain.\n\nThe game uses six reels, and a win needs three matching symbols on adjacent reels. Pragmatic Play doesn't give the number of rows or say whether wins are counted on lines or ways, so check the layout in the demo. The premium symbols are a menacing Phoenix, red-eyed stallions, scorpions and serpents, and they pay up to 15x your bet. That 15x is the top symbol payout, not a ceiling for the game.\n\nRa himself is the wild, standing in for other symbols to help complete wins, and sacred scarabs are the bonus scatters. The page does not say how many scarabs are needed or what they trigger. The other named feature involves ankhs: collecting them can add anything up to 24 wild symbols to the reels. The official text doesn't explain whether ankhs are collected in the base game or in a bonus, how many are needed, or where the extra wilds land.\n\nThe RTP is 96.49%. Pragmatic Play doesn't publish a volatility rating or a max win for Might of Ra, so neither is listed here.\n\nIt suits players who like Egyptian themes and features that can flood the reels with wilds, and who are comfortable learning the bonus rules in the demo. It is a weaker fit for anyone who wants every trigger documented in advance, since the official text names the scatters without explaining what they do.\n\n[Ra vs Osiris](/slots/pragmatic-play/ra-vs-osiris) also puts the sun god on the reels, but lets you choose between two volatility modes and uses expanding wilds. [Treasures of Osiris](/slots/pragmatic-play/treasures-of-osiris) stays in ancient Egypt on a 5x4 line grid, with golden frames and jackpot meters in its free spins.\n\nThe honest downside is the missing bonus description: scarab scatters are named, yet the official page never says what they unlock, so the feature most likely to matter is the one you know least about before playing.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs50mightra&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Six-reel layout where three adjacent matching symbols win",
+    "Collecting ankhs can add up to 24 wild symbols",
+    "Ra acts as the wild symbol",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say what the scarab scatters trigger",
+    "No max win or row count published",
+    "Pragmatic Play doesn't publish a volatility rating"
+  ],
+  "image": "/thumbs/pragmatic-play/might-of-ra.webp",
+  "related": [
+    "ra-vs-osiris",
+    "treasures-of-osiris",
+    "fury-of-anubis"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/might-of-ra/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

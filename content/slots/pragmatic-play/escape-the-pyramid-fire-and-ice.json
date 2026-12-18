@@ -11,7 +11,8 @@
     "paylines",
     "respins",
     "sticky-wilds",
-    "reel-modifiers"
+    "reel-modifiers",
+    "tumble"
   ],
   "themes": [
     "egypt"
@@ -30,13 +31,17 @@
       "description": "Both scatters together turn all marks wild with respins."
     }
   ],
-  "review": "A smart, original design: every spin marks random spots with fire or ice. A fire scatter on reel one turns the fire spots wild; an ice scatter on reel six turns ice spots into a random symbol and starts three respins, where Upgrade improves that symbol and +1 adds a respin.\n\nLand both scatters at once for Ice and Fire: every marked spot turns wild and three respins begin with only blanks, sticky wilds and +1s. Up to 5,000x, 96.5% RTP.",
+  "review": "Escape the Pyramid – Fire & Ice is a Pragmatic Play slot set inside an Egyptian tomb, and the free demo on this page lets you watch its fire and ice marks at work before you decide whether the idea appeals to you.\n\nEvery spin starts by marking random positions on the grid with either fire or ice. What happens next depends on which scatter turns up. A fire scatter on reel one turns all the fire-marked positions into wilds. An ice scatter on reel six turns the marked positions into one random paying symbol and awards three respins; during those respins an Upgrade symbol changes the chosen symbol into a higher-paying one, while a +1 symbol adds another respin.\n\nIf both scatters land at the same time, the Ice and Fire feature starts. All marked positions become wilds, three respins are awarded, and only blanks, sticky wilds and +1 spin symbols can land during them, so the respins are spent adding wilds and extra spins rather than regular symbols.\n\nThere is also a tumble element. Each tumble before a feature triggers adds 1x to a win multiplier, which then applies to all wins that use that feature's mechanic. The official page mentions no separate free spins round and no bonus buy.\n\nOn the numbers, Pragmatic Play prints a 96.50% RTP. The studio publishes no volatility rating and we hold none. Our stored maximum win is 5,000x, but that figure does not appear on the official page, so treat it as unconfirmed by the studio.\n\nThis suits players who like features that land in the base game rather than in a separate bonus round, and anyone curious about a structure that differs from the usual scatters-into-free-spins pattern. Players who want a classic free spins round with retriggers should look elsewhere.\n\n[Rise of Pyramids](/slots/pragmatic-play/rise-of-pyramids) keeps the Egyptian setting but uses an octagonal cluster grid with exploding wilds and money respins. [Pyramid King](/slots/pragmatic-play/pyramid-king) is the more traditional option, with 25 paylines, a money respin round and expanding symbols in free spins.\n\nThe honest downside is that the marks only matter when a fire or ice scatter lands, so on a spin without a scatter the marked positions do nothing and the game plays as a plain spin.",
   "pros": [
-    "Above-average 96.50% RTP",
-    "Full game playable in the official free demo"
+    "Every spin marks random positions with fire or ice",
+    "Three different features depending on which scatter lands",
+    "Ice and Fire respins only land blanks, sticky wilds and +1 spin symbols",
+    "Tumbles before a feature build a win multiplier of 1x per tumble"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Marked positions do nothing unless a fire or ice scatter lands",
+    "No volatility rating published, and the 5,000x max win is not printed on the official page",
+    "No free spins round or bonus buy mentioned on the official page"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10fireice&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/escape-the-pyramid-fire-and-ice.webp",
@@ -46,8 +51,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

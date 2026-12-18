@@ -1,0 +1,61 @@
+{
+  "slug": "crystal-caverns-megaways",
+  "name": "Crystal Caverns Megaways",
+  "provider": "pragmatic-play",
+  "rtp": 96.46,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-12-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "megaways",
+    "tumble",
+    "expanding-wilds",
+    "progressive-multiplier",
+    "free-spins"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Expanding Gold Wilds",
+      "description": "Gold wilds land on reels 2 to 6, substitute for all symbols except the scatter and expand to cover the whole reel."
+    },
+    {
+      "name": "Tumble Multiplier",
+      "description": "Winning symbols are replaced by new ones, and an increasing multiplier applies to the total win of the tumble."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Scatters can award up to 20 free spins in which the multiplier increases with every tumble."
+    }
+  ],
+  "review": "Crystal Caverns Megaways is a Pragmatic Play slot set in an icy cave full of icicles and precious gems, and the free demo on this page lets you try its expanding wilds and tumble multipliers before you play for real money.\n\nIt runs on a Megaways grid, so the number of symbols on each reel changes from spin to spin. The official page doesn't state the maximum number of ways, so check the demo's information screen for that and for the paytable.\n\nGold wild symbols land on reels 2, 3, 4, 5 and 6 and replace every symbol except the scatter. A wild that lands expands to cover its whole reel, helping to build more combinations; the official wording leaves the top row out of this rule.\n\nThe Tumble Feature removes the symbols from a winning combination and drops new ones into their places, so one spin can produce a chain of wins. The twist here is an increasing multiplier that applies to the total win of the tumble sequence.\n\nScatters pay up to 100x the total bet on their own, which is a scatter payout rather than a maximum win for the game, and they can award up to 20 free spins. In the free spins the multiplier increases with every tumble. Pragmatic lists the RTP at 96.46% and publishes no volatility rating and no maximum win, so neither is given here.\n\nIt suits players who like Megaways games with multipliers built into ordinary play rather than locked behind a bonus buy, which the official page doesn't mention. It is a weaker fit for anyone who prefers fixed paylines and a grid that stays the same size.\n\n[Aztec Gems Megaways](/slots/pragmatic-play/aztec-gems-megaways) is the closest gem-themed Megaways relative on the site, using a multiplier reel that lands a value on every spin instead of a tumble multiplier, with a listed 10,000x maximum. [Gems Bonanza](/slots/pragmatic-play/gems-bonanza) swaps Megaways for an 8x8 cluster grid with cascades and map-based spin features.\n\nThe honest downside is that the official page leaves out the numbers that matter most for the multiplier: it doesn't say how much it grows per tumble or whether it resets between base-game spins, so the demo is needed to judge how far a chain can build.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayscryscav&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Wilds on reels 2-6 expand to cover the whole reel",
+    "Tumble multiplier increases with each tumble and applies to the total tumble win",
+    "Scatters pay up to 100x the total bet and award up to 20 free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't give the multiplier step or the maximum number of ways",
+    "No volatility rating or maximum win published",
+    "The 100x figure is a scatter payout, not a game maximum"
+  ],
+  "image": "/thumbs/pragmatic-play/crystal-caverns-megaways.webp",
+  "related": [
+    "aztec-gems-megaways",
+    "gems-bonanza",
+    "master-gems"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/crystal-caverns-megaways/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

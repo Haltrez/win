@@ -1,0 +1,61 @@
+{
+  "slug": "super-x",
+  "name": "Super X",
+  "provider": "pragmatic-play",
+  "rtp": 96.51,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-11-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "respins",
+    "ante-bet",
+    "free-spins"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "X Bet Respin",
+      "description": "Landing two X symbols triggers a respin in which the numbers that appear determine the total win of the round."
+    },
+    {
+      "name": "Super Spins Ante Bet",
+      "description": "For 10x the current total bet per spin, each base-game spin plays like a free spins round."
+    },
+    {
+      "name": "Wilds on Reels 2-4",
+      "description": "Wilds substitute for all symbols except the scatter, the X symbol and symbols with digits."
+    }
+  ],
+  "review": "Super X is a luxury-styled Pragmatic Play slot with an X respin feature and an optional ante bet that makes every spin play like a free spins round, and the free demo on this page lets you try both modes before you play for money.\n\nPragmatic calls it a \"3×5 slot\", and with wilds on reels 2, 3 and 4 that works out as five reels of three rows. Wins are formed by matching symbols from left to right. The wilds substitute for every symbol except the scatter, the X symbol and the symbols with digits.\n\nLanding two X symbols triggers the X bet respin. During the respin, the numbers that appear decide the total win for the round. The official page doesn't explain how the numbers combine or what range they cover, so the demo's paytable is the place to check.\n\nThe game also has a regular free spins round, though the page doesn't give its trigger or the number of spins.\n\nThe most unusual option is the Super Spins Ante Bet. In the base game you can choose to pay 10x the current total bet for every spin, and with it switched on, each spin plays like a free spins round. That is a big jump in cost per spin, so it is worth trying in the demo first.\n\nPragmatic lists the RTP at 96.51%. It gives no volatility rating and no maximum win, and the page doesn't say whether the RTP changes with Super Spins switched on.\n\nIt suits players who want a compact, classic-looking game with a twist and like the option of moving straight to bonus-style spins. It is a weaker fit for anyone playing on a small budget, since the Super Spins mode multiplies the cost of every spin by ten.\n\n[Fire Strike](/slots/pragmatic-play/fire-strike) is a similarly compact classic, with ten fixed lines and a full-screen jackpot of up to 25,000x, and [Super Golden Spins](/slots/pragmatic-play/super-golden-spins) pairs a nine-line 3x3 grid with twin prize wheels.\n\nThe honest downside is the thin explanation of the X respin: the feature that gives the game its name is described in a single sentence, so you will need the demo to understand what the numbers can be worth.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20superx&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Two X symbols trigger the X bet respin",
+    "Super Spins Ante Bet makes every spin play like a free spins round",
+    "Wilds on reels 2, 3 and 4",
+    "Above-average 96.51% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Super Spins costs 10x the current total bet per spin",
+    "Official page doesn't explain the X respin numbers or the free spins trigger",
+    "No volatility rating or maximum win published"
+  ],
+  "image": "/thumbs/pragmatic-play/super-x.webp",
+  "related": [
+    "fire-strike",
+    "super-golden-spins",
+    "777-rush"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/super-x/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}
