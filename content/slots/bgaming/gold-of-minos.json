@@ -34,14 +34,18 @@
       "description": "Different ways to start the respins where permitted."
     }
   ],
-  "review": "A 243-ways game where the Minotaur is an expanding wild that covers his whole reel. If he doesn't make a win, he starts a respin bonus instead – so a dud wild still sets something up.\n\nThe respins keep going until a win lands, and every empty respin raises the multiplier, up to 1,024x. A long run of misses builds towards one big multiplied hit. Medium-high volatility with a 15,360x max and 96% RTP. Same respin idea as Golden Pride, with a Greek-myth theme.",
+  "review": "Gold Of Minos is a BGaming slot built around one expanding Minotaur wild and a respin bonus with a doubling multiplier, and the free demo on this page runs the complete game, so you can watch the multiplier climb before you stake anything.\n\nThe game is played on a 5×3 grid, which our data lists as 243 ways. The Minotaur is the Expanded Wild: it substitutes for all other symbols, appears in the main game and stretches to cover its whole reel when it drops. Landing it also triggers the bonus game of respins, and during that round the wild stays sticky until the round ends.\n\nThe respins work differently from ordinary free spins. The round keeps going until a winning combination appears. Each spin that does not produce a win pushes the multiplier on the progress bar up, starting from x1 and doubling each time to x2, x4, x8 and onward, up to x1,024. When a win finally lands, that final multiplier is applied to the winning sum and the round is over. In other words, a run of empty respins is what builds the payout, while a quick win closes the round on a small multiplier.\n\nBuy Bonus starts the respin round directly, and there are three versions. The price depends on which reel the Expanded Wild will drop on: reels 1 to 3, reel 4 or reel 5.\n\nBGaming's spec table lists a 96% RTP, medium-high volatility and a maximum multiplier of 15,360x, all matching our data, and the FAQ repeats the 15,360x figure.\n\nIt suits players who enjoy one clear, tense feature and don't mind that the rest of the base game is ordinary ways play. Anyone who wants free spins, cascades or several layers of bonus will find it thin.\n\nThe direct comparison is [Golden Pride](/slots/bgaming/golden-pride), which uses the same expanding wild and doubling respin idea with a lion theme, the same medium-high volatility rating and the same 15,360x top win. They are essentially the same core game in different costumes.\n\nThe honest downside is that everything rests on the Minotaur landing. Until he drops, the only other way into the feature is to pay for it.",
   "pros": [
-    "High 15,360x win ceiling",
-    "Full game playable in the official free demo"
+    "Respin multiplier doubles from x1 all the way to x1,024",
+    "Expanded Wild stays sticky for the whole respin round",
+    "15,360x maximum multiplier on BGaming's spec table",
+    "Three Buy Bonus versions priced by the reel the wild drops on"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Only one feature, and it depends on the Minotaur landing",
+    "A quick win in the respins ends the round on a low multiplier",
+    "No free spins or cascades",
+    "Core game is practically the same as Golden Pride"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/GoldOfMinos/FUN?server=demo",
   "image": "/thumbs/bgaming/gold-of-minos.webp",
@@ -50,8 +54,8 @@
     "https://bgaming.com/games/goldofminos"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

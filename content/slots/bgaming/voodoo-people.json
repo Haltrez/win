@@ -37,15 +37,19 @@
       "description": "Raises the chance of triggering bonuses by 2.5x."
     }
   ],
-  "review": "A mystical voodoo shop on 25 lines, where the shopkeeper wild can land in several places at once.\n\nThe main bonus is a Mega Jackpot Hold & Win with sticky Voodoo symbols – the more you collect, the bigger the win, and full lines of them get multipliers at the end. The other bonus gives eight free spins with only high symbols. You can light enchanted candles for 2.5 times the bonus chance. Medium-high volatility, 7,500x max, 96.88% RTP.",
+  "review": "Voodoo People is a BGaming slot with a Halloween-style voodoo theme, two separate bonuses and a Mega Jackpot, and the free demo on this page runs the full game, so you can see both features before you decide whether to play for real.\n\nOur data lists 25 paylines for the base game. The Wild substitutes for everything in a winning line except Scatters and Voodoo symbols, which are the two routes into the bonuses.\n\nVoodoo Respin is the main feature. Six or more Voodoo symbols in the base game or during free spins start a Hold and Win round with three respins in which only sticky Voodoo symbols land, each worth x1 to x20 of the bet, and every new symbol resets the respins. A Collect Voodoo takes the values of all Voodoos on screen. When the round ends, any row or column completely filled with Voodoos gets a random multiplier of x1–x10, x12, x15 or x20, and filling every cell wins the Mega Jackpot of x1,000 of the stake.\n\nThe second bonus is simpler: three Scatters on reels 1, 3 and 5 give eight free spins with only high-paying symbols, and another three Scatters during the round retrigger it. Because Voodoo Respin can also start inside free spins, the two features can chain together.\n\nBGaming's spec table shows a 96.88% RTP, medium-high volatility and a 7,500x maximum multiplier, matching our data. Chance x2.5 slightly raises the bet to improve the odds of either bonus, and the Buy Bonus sells free spins or Voodoo Respin directly; you cannot use both at once.\n\nIt suits players who like Hold and Win rounds with a little extra depth, thanks to the line multipliers. It is less suited to players who want cascades, scatter pays or a long free spins round.\n\n[Beast Band](/slots/bgaming/beast-band) is a close relative: also medium-high with a 7,500x ceiling, on 25 lines, with eight high-symbol free spins and a separate six-symbol bonus. [Catdiana](/slots/bgaming/catdiana) uses a similar Coin Respin with three jackpots but tops out at 2,500x.\n\nThe honest downside is that the big multipliers need full rows or columns of Voodoos, so a respin round that ends with scattered symbols pays only their face values.",
   "pros": [
     "Above-average 96.88% RTP",
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Full rows or columns of Voodoos get multipliers up to x20",
+    "Voodoo Respin can trigger inside free spins",
+    "Eight free spins with only high-paying symbols, retriggerable",
+    "Choice of Chance x2.5 or a Buy Bonus for either feature"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Mega Jackpot needs every cell filled",
+    "Free spins are short at eight spins",
+    "Scattered Voodoos without full lines pay only face value",
+    "Bonus buy can be costly and is not offered in every market"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/VoodooPeople/FUN?server=demo",
   "image": "/thumbs/bgaming/voodoo-people.webp",
@@ -54,8 +58,8 @@
     "https://bgaming.com/games/voodoo-people"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

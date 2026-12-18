@@ -13,7 +13,6 @@
   "mechanics": [
     "ways",
     "multipliers",
-    "sticky-wilds",
     "free-spins",
     "bonus-buy"
   ],
@@ -35,15 +34,18 @@
       "description": "Several options to purchase the bonus where permitted."
     }
   ],
-  "review": "A western 243-ways game with multiplier wilds – and one of the weirdest bonuses around. Three bonus symbols start free spins.\n\nAt the start, the game picks one sticky symbol and turns every position into a wooden box. Each spin cracks some boxes open, revealing that symbol, a multiplier or +1 spin – but nothing pays until the end. Your win depends on how many sticky symbols you uncovered, and five multipliers boost it further. Medium-high volatility, 5,000x max, 97% RTP, bonus about once every 123 spins.",
+  "review": "Chicken Rush is a BGaming slot with a Western theme, multiplier wilds in the base game and one of the studio's most unusual bonus rounds, and the free demo on this page runs the complete game, so you can see how the box-opening free spins work before you stake anything.\n\nThe base game is classic, played across 243 ways according to our data. The Wild appears only in the main game and substitutes for any symbol except the Bonus symbol. Every Wild carries a random multiplier of x2, x3, x5 or x10, applied to the win it helps complete. Bonus symbols can land on any reel.\n\nThree, four or five Bonus symbols in one spin trigger the bonus round with 5, 7 or 10 free spins respectively. At the start, the game picks one random symbol and turns every position into a box. Each spin opens some boxes, revealing the selected symbol, which becomes sticky, a multiplier or +1 free spin. The aim is to collect as many of the chosen symbols as possible plus five multipliers to activate them, and the payout is worked out only once the round is finished.\n\nBuy Bonus comes in three tiers with different prices. Bronze is the standard round with a randomly selected symbol. Silver picks the symbol only from the high-paying ones. Gold works like Silver and also doubles the number of multipliers.\n\nBGaming's spec table lists a 97% RTP, medium-high volatility and a maximum multiplier of 5,000x, matching our data, and the FAQ repeats 5,000x.\n\nIt suits players who enjoy a bonus that builds visibly over several spins and who like choosing how much to pay for a better starting position. It is less suited to anyone who wants wins paid as they happen during the bonus, since nothing is settled until the end.\n\n[Johnny vs Chicken](/slots/bgaming/johnny-vs-chicken) brings the same outlaw chicken back on 15 paylines with expanding duel wilds, also medium-high with a 5,000x top win. [Diamond of Jungle](/slots/bgaming/diamond-of-jungle) is another 243-ways BGaming game, but with conventional free spins and multipliers on random wins.\n\nThe honest downside is that the value of a triggered bonus depends on which symbol gets chosen at the start, and on the natural route that choice is random.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "Bonus lands relatively often (about 1 in 123 spins on average)",
-    "Full game playable in the official free demo"
+    "Strong 97% RTP on BGaming's spec table",
+    "Base-game wilds carry x2, x3, x5 or x10 multipliers",
+    "Distinctive box-reveal bonus with 5, 7 or 10 free spins",
+    "Three Buy Bonus tiers, with Gold doubling the number of multipliers"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "The bonus pays nothing until the round ends",
+    "Five multipliers must be found to activate the collected symbols",
+    "Multiplier wilds only appear in the main game",
+    "Naturally triggered bonus picks its sticky symbol at random"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/ChickenRush/FUN?server=demo",
   "image": "/thumbs/bgaming/chicken-rush.webp",
@@ -52,8 +54,8 @@
     "https://bgaming.com/games/chicken-rush"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

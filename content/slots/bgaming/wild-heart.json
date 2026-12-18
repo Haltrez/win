@@ -15,7 +15,8 @@
     "paylines",
     "sticky-wilds",
     "free-spins",
-    "bonus-buy"
+    "bonus-buy",
+    "multipliers"
   ],
   "themes": [
     "animals"
@@ -23,7 +24,7 @@
   "features": [
     {
       "name": "10-spin wild cycle",
-      "description": "Wilds mark cells and reappear there."
+      "description": "Special hearts frame their cells, and framed cells turn wild at the end of the cycle."
     },
     {
       "name": "Sticky starts",
@@ -34,15 +35,19 @@
       "description": "Twenty lines across four rows."
     }
   ],
-  "review": "A sneaky raccoon's trip through Mexico on 5x4 and 20 lines. In the base game a 10-spin cycle runs: wilds mark the cells they land on, then come back to those cells later in the cycle.\n\nThree scatters give 10 free spins starting with 0, 4 or 9 sticky wilds. Very high volatility, 2,820x max and 96.92% RTP, with free spins about once every 166 spins. Same cycle idea as Mice & Magic Wonder Spin, with a better RTP.",
+  "review": "Wild Heart is a BGaming slot that follows a sneaky raccoon through Mexico on a 10-spin cycle of building wilds, and the free demo on this page runs the complete game, so you can watch a full cycle play out before you stake anything.\n\nThe game uses a 5×4 grid with 20 paylines in our data. In the base game, the Wild Frames feature runs in cycles of 10 spins. Whenever the Special heart symbol lands, its cell gets framed with golden lines. Framed cells stay marked for the rest of the cycle, and at the end of it they turn into Wild symbols to complete more winning combinations.\n\nThere is a second layer. If a heart lands on a cell that is already framed, it raises the spin multiplier by 1. That extra multiplier applies to every win during the 10-spin cycle and in the free spins round, and it returns to 1 when a new cycle begins.\n\nThree Scatters on reels 1, 3 and 5 trigger 10 free spins, and BGaming describes the round as coming with 0, 4 or 9 Sticky Wilds. Any Wild that lands during the round becomes sticky until the bonus ends, and the round cannot be retriggered. Buy Bonus sells the free spins with 0, 4 or 9 Sticky Wilds, with the price adjusting to your bet.\n\nBGaming's spec table lists a 96.92% RTP, very high volatility and a 2,820x maximum multiplier, all matching our data, and the FAQ repeats 2,820x.\n\nIt suits players who like a base game with a visible build-up and are comfortable with high variance. It doesn't suit anyone after a large top prize, since 2,820x is moderate for a game with this volatility rating.\n\n[Mice & Magic Wonder Spin](/slots/bgaming/mice-and-magic-wonder-spin) uses the same Wild Frames idea on 20 lines with the same 2,820x top win, rated medium-high. [Miss Cherry Wild Frames](/slots/bgaming/miss-cherry-wild-frames) brings the cycle to a fruit game rated medium-low with a 3,000x maximum.\n\nThe honest downside is that free spins cannot be retriggered, so the 10 spins you start with are the whole round, however well it begins.",
   "pros": [
-    "Above-average 96.92% RTP",
-    "Full game playable in the official free demo"
+    "Wild Frames build toward a wild-heavy end of each 10-spin cycle",
+    "Hearts on framed cells raise a spin multiplier",
+    "Every Wild in free spins becomes sticky",
+    "Buy Bonus offers 0, 4 or 9 Sticky Wild starts",
+    "Above-average 96.92% RTP on the spec table"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Free spins cannot be retriggered",
+    "Scatters only count on reels 1, 3 and 5",
+    "Very high volatility with a moderate 2,820x ceiling",
+    "The extra multiplier resets at the start of every new cycle"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/WildHeart/FUN?server=demo",
   "image": "/thumbs/bgaming/wild-heart.webp",
@@ -51,8 +56,8 @@
     "https://bgaming.com/games/wild-heart"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

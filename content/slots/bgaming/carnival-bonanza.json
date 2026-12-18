@@ -36,15 +36,19 @@
       "description": "Depending on the number of scatters."
     }
   ],
-  "review": "The Bonanza engine at a medieval fair: pay-anywhere wins and scatters that can land on any reel.\n\nWhat's new is the free spins progress bar. Rounds come in 10, 20 or 30 spins, you start with 2x–5x multipliers, and as the bar fills, bigger ones unlock – right up to 100x – and start landing at random. It gives the bonus a proper build-up the original Bonanza Billion doesn't have. High volatility, a 14,134x max and 96% RTP. Free spins about once every 332 spins.",
+  "review": "Carnival Bonanza is a BGaming slot that moves the studio's pay-anywhere Bonanza formula to a medieval fair, and the free demo on this page runs the full game, so you can watch the free spins progress bar work before you put any money in.\n\nThere are no paylines. The final payout depends on how many of the same symbol are on the screen at the end of a spin, and every win triggers refilling: winning symbols disappear, new ones drop in from above, and the chain continues until no more wins form. Winnings are credited once all refills from a spin have played out. Scatters can land on any reel and pay anywhere as well.\n\nFour, five or six scatters in the base game start 10, 20 or 30 free spins, and three or more scatters in one spin during the round add five more. The round is built around a progress bar. It starts with x2–x5 multipliers in play, and the level rises each time a win involves symbols that have not won before: by one step for low symbols and by two for high ones. As the bar fills, bigger multipliers unlock, up to x100, and then land at random on the reels. Multiplier symbols appear only in free spins, stay sticky through the refilling sequence, and if several drop in one spin their values are added together before they apply to that spin's win.\n\nBGaming's spec table lists a 96% RTP, high volatility and a maximum multiplier of 14,134x, all matching our data. Chance x2 slightly alters the bet to raise the odds of free spins, and a Buy Bonus sells the round outright; the two cannot be active together.\n\nIt suits players who enjoy the Bonanza style but want the bonus to build rather than reset. Players who prefer steady line wins or a low-variance session will find it hard work.\n\nThe closest relative is [Bone Bonanza](/slots/bgaming/bone-bonanza), which also uses a level-based free spins round, is rated high volatility and shares the 14,134x ceiling. [Bonanza Billion](/slots/bgaming/bonanza-billion) is the plainer original, with x2–x100 multipliers summed for each refill sequence and no progress bar.\n\nThe honest downside is that the progress bar starts from scratch each round, so a short bonus with few fresh symbol wins does not climb far enough to unlock the big multipliers.",
   "pros": [
-    "High 14,134x win ceiling",
-    "Full game playable in the official free demo"
+    "Progress bar unlocks multipliers from x2–x5 up to x100 during free spins",
+    "Scatters retrigger five extra spins inside the bonus",
+    "High-symbol wins move the multiplier level up two steps at once",
+    "14,134x maximum multiplier confirmed on BGaming's spec table",
+    "Chance x2 and Buy Bonus both offered"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Bonus is rare (about 1 in 332 spins on average)",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "High volatility means long gaps between meaningful wins",
+    "Multipliers do not exist in the base game at all",
+    "Progress resets every round, so short bonuses stay small",
+    "Bonus buy can be costly and is not offered in every market"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/CarnivalBonanza/FUN?server=demo",
   "image": "/thumbs/bgaming/carnival-bonanza.webp",
@@ -53,8 +57,8 @@
     "https://bgaming.com/games/carnival-bonanza"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

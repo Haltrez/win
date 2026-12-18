@@ -10,11 +10,11 @@
   "winType": "Cluster Pays",
   "hitRate": 2.38,
   "mechanics": [
-    "pay-anywhere",
     "cascades",
     "respins",
     "multipliers",
-    "bonus-buy"
+    "bonus-buy",
+    "cluster-pays"
   ],
   "themes": [
     "fantasy",
@@ -34,15 +34,19 @@
       "description": "Four heroes with unique symbols and abilities."
     }
   ],
-  "review": "Adventures takes BGaming's Bonanza engine and turns it into a little anime RPG. Four heroes bring their own symbols, and every 10 spins you face a random monster – each winning combo knocks off some of its health. It sounds gimmicky, but it gives base-game wins an actual purpose.\n\nBeat the monster before the cycle runs out and you get its bonus: the Goblin gives a coin respin, Cerberus spins a three-reel machine for a multiplier up to 999x, and the Dragon lets you pick. Medium-low volatility and a 2,100x cap, 96.1% RTP. A relaxed one to play for a while.",
+  "review": "Adventures is a BGaming slot that dresses a cluster-pays game up as an anime role-playing quest, and the free demo on this page runs the complete game, so you can see how the monster fights work before you play for money.\n\nWins come from clusters: five or more matching symbols touching vertically or horizontally form a winning cluster, pay and disappear. The empty spaces fill with new symbols from above, and this repeats within the same spin until no new wins form. BGaming describes the engine as its Bonanza mechanics with a cycle system added on top.\n\nThat cycle is the hook. There are four heroes, each with their own low and high symbols, and three bosses that appear at random. You get a cycle of 10 spins, and every winning combination damages the current monster. Bring its HP down to zero within those 10 spins and you unlock the bonus game tied to that boss.\n\nEach boss leads to a different bonus. Goblin Coin Respin gives three respins to land as many coins as possible. Cerberus Cash spins a three-reel machine that produces a random multiplier of up to x999 on the bet. Dragon's Chest shows six chests; you pick one and receive a random multiplier on the bet. Buy Bonus lets you start any of the three bonus games directly, with the price adjusting to your bet.\n\nOn BGaming's spec table, Adventures has a 96.1% RTP, medium-low volatility and a 2,100x maximum multiplier, matching our data, and the FAQ repeats the 2,100x figure.\n\nIt suits players who like a goal in the base game and a steadier, lower-volatility profile. Players chasing a five-figure top win should look elsewhere, because 2,100x is modest.\n\n[Wild Heart](/slots/bgaming/wild-heart) also runs on a 10-spin cycle, but it is a line game with very high volatility and a 2,820x top win, and its cycle builds wilds rather than boss damage. [Aztec Clusters](/slots/bgaming/aztec-clusters) is the pick for a cluster game with far more upside, listed at very high volatility and 10,000x.\n\nThe honest downside is that two of the three bonuses are single multiplier draws, so the reward for beating a boss is short compared with a full free spins round.",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "Monster HP cycle gives base-game wins a purpose",
+    "Three different bonus games tied to three bosses",
+    "Cerberus Cash can roll a multiplier of up to x999",
+    "Buy Bonus can start any of the three bonus games",
+    "Medium-low volatility suits longer sessions"
   ],
   "cons": [
-    "Modest 2,100x max win",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Modest 2,100x maximum multiplier",
+    "A bonus only triggers if the boss is beaten within its 10-spin cycle",
+    "Dragon's Chest and Cerberus Cash are one-shot multiplier draws",
+    "No free spins round"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/Adventures/FUN?server=demo",
   "image": "/thumbs/bgaming/adventures.webp",
@@ -51,8 +55,8 @@
     "https://bgaming.com/games/adventures"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

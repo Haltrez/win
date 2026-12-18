@@ -14,7 +14,8 @@
   "mechanics": [
     "hold-and-win",
     "respins",
-    "multipliers"
+    "multipliers",
+    "bonus-buy"
   ],
   "themes": [
     "asian",
@@ -34,16 +35,19 @@
       "description": "More pandas mean a higher multiplier on the bet."
     }
   ],
-  "review": "A 3x3 grid with a smiling panda as the bonus symbol. Land three or more and they stick, giving you three respins that reset every time another panda turns up.\n\nEach panda adds to a multiplier on your bet, so the more you collect, the bigger the payout. Don't be fooled by the cute look – it's rated very high volatility, with a 2,124x max. The 97% RTP is excellent and the bonus comes round about once every 95 spins. Quick and fun.",
+  "review": "Panda Luck is a BGaming slot on a small 3×3 grid with a single feature, a sticky respin round started by panda Bonus symbols, and the free demo on this page runs the complete game, so you can try the respins before you stake anything.\n\nThe base game is compact: a 3×3 layout of Asian symbols, which our data lists with five paylines. The panda hero is the Bonus symbol, and that is where the game's interest lies.\n\nWhen three or more pandas land, they become sticky and trigger the bonus game with three respins. Each new Bonus symbol that drops resets the respins to three, and the round carries on until they run out. The more Bonus symbols you collect, the higher the multiplier, and BGaming's feature text gives a range starting at x3. That multiplier is applied to the bet and paid at the end of the round, so nothing is paid along the way; you simply watch the count grow.\n\nA Buy Bonus button lets you start the respin round directly at the price shown, and the price adjusts if you change your bet.\n\nBGaming's spec table lists a 97% RTP, very high volatility and a maximum multiplier of 2,124x, and the FAQ repeats 2,124x, matching our data. The feature text, however, puts the top of the multiplier range at x2024, which differs from the table. We use the table's figure and have flagged the mismatch.\n\nThe game suits players who like a short, simple loop and a strong RTP, and who are fine with a top win in the low thousands. It does not suit anyone who wants free spins, cascading wins or a variety of features, because there is only the one bonus.\n\nFor a similar compact grid, [Chicken Fire](/slots/bgaming/chicken-fire) also uses 3×3 and five paylines but builds its bonus around Coin and Collect symbols, with medium-high volatility and a 5,000x top win. [God of Wealth Hold And Win](/slots/bgaming/god-of-wealth-hold-and-win) offers a fuller coin game with jackpots and free spins.\n\nThe honest downside is the pairing of very high volatility with a 2,124x ceiling: you take on the swings of a high-variance game, but the top prize stays modest.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "Bonus lands relatively often (about 1 in 95 spins on average)",
-    "Second route to big wins via respins or jackpots"
+    "Strong 97% RTP on BGaming's spec table",
+    "Sticky pandas with respins that reset on every new Bonus symbol",
+    "Multiplier grows with every panda collected",
+    "Buy Bonus starts the respin round directly",
+    "Simple 3×3 layout that is quick to learn"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Modest 2,124x max win",
-    "Short-session results can differ widely from the RTP"
+    "Only one feature and no free spins",
+    "Very high volatility with a modest 2,124x top win",
+    "The bonus win is paid only when the round ends",
+    "Official page gives two different top multipliers (x2024 and x2124)"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/PandaLuck/FUN?server=demo",
   "image": "/thumbs/bgaming/panda-luck.webp",
@@ -52,8 +56,8 @@
     "https://bgaming.com/games/panda-luck"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -34,19 +34,22 @@
     },
     {
       "name": "Two bonus buys",
-      "description": "Any expanding symbol or a assured high-paying one."
+      "description": "Free spins with any expanding symbol, or only a high-paying one."
     }
   ],
-  "review": "Megaways meets the book mechanic, with a panda and an oriental theme. One scroll symbol is wild and scatter, and in free spins it turns into multipliers worth 2x to 10x.\n\nThe bonus picks a random expanding symbol to cover its reel. You can buy free spins with any expanding symbol, or pay more to make sure it's a high-paying one. Very high volatility, 10,000x max and a 97.07% RTP. Free spins about once every 189 spins. It's essentially Book of Cats Megaways with pandas.",
+  "review": "Book of Panda Megaways is a BGaming slot that combines the Megaways reel system with Book-style free spins in an oriental setting, and the free demo on this page runs the full game, so you can see how the expanding symbol and multipliers combine before you play for money.\n\nThe reels use the MEGAWAYS™ mechanic, so the number of ways to win changes from spin to spin; BGaming's page doesn't print a maximum ways count. A single symbol serves as both Wild and Scatter. It substitutes for any other symbol and pays according to the paytable wherever it lands.\n\nThree or more of those symbols anywhere trigger 12 free spins. At the start, one random Expanding symbol is chosen, never the Wild/Scatter. It expands over its whole reel when that produces a win, and it pays even on non-adjacent reels, which matters in a ways game where wins normally need neighbouring reels. During free spins, the Wild/Scatter can carry a random x2 to x10 multiplier applied to that spin's wins, and if several land together their values are added up. Three or more Scatters during the round add 12 more free spins.\n\nBuy Bonus comes in two versions: free spins with any Expanding symbol, or with only the high-paying one, each at its own price. Buy Chance x2 slightly raises the bet for more chances at free spins, and it can't run alongside Buy Bonus.\n\nBGaming's spec table prints an RTP of 97.07%, very high volatility and a maximum multiplier of x10000, matching our stored 10,000x max win and the FAQ's 10,000 times your stake.\n\nIt suits players who already like Book games and want more variety on each spin. It's a weaker fit for anyone who prefers fixed lines and an easily read base game.\n\n[Book of Cats Megaways](/slots/bgaming/book-of-cats-megaways) is the closest relative, with the same Book-on-Megaways idea, two bonus buys, very high volatility and a 10,000x max. [Book of Hidden Tombs](/slots/bgaming/book-of-hidden-tombs) keeps the Book format on 10 fixed paylines and adds a second, Super Free Spins round.\n\nThe honest downside is that the free spins hinge on the randomly chosen symbol: a low payer expands for much smaller wins, which is why BGaming also offers a buy that rules them out.",
   "pros": [
-    "Excellent 97.07% RTP – among the highest published",
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "97.07% RTP printed on BGaming's spec table",
+    "Expanding symbol pays even on non-adjacent reels",
+    "x2 to x10 multipliers on the Wild/Scatter in free spins, added together",
+    "12-spin retriggers in the bonus",
+    "Two Buy Bonus versions, including a high-paying symbol only option"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility rating",
+    "A low-paying expanding symbol weakens the bonus",
+    "Multipliers appear only in free spins",
+    "Buy Chance x2 and Buy Bonus can't be combined"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BookOfPanda/FUN?server=demo",
   "image": "/thumbs/bgaming/book-of-panda-megaways.webp",
@@ -55,8 +58,8 @@
     "https://bgaming.com/games/book-of-panda-megaways-tm"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

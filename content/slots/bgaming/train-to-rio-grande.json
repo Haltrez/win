@@ -31,15 +31,18 @@
       "description": "Buy the bonus game where permitted."
     }
   ],
-  "review": "A 10-line western with a dead-simple bonus. Three, four or five bonus symbols trigger it – and four add a 3x multiplier, five add 10x.\n\nIt's the same structure and ceiling as Wild Cash x9990 with a different look: very high volatility, a 10,490x max and 96.1% RTP. Most of the upside lives in rare five-symbol triggers, so expect big swings.",
+  "review": "Train to Rio Grande is a BGaming slot set on a speeding western train, built around a single bonus where you crack a safe for a multiplier, and the free demo on this page runs the complete game so you can see how much of the action sits in that one feature.\n\nThe setup is minimal. Our data lists it as a 10-line game, though BGaming's page does not print the line count. The official description is all about the bonus: land three or more Bonus symbols, pull the emergency brake and head for the car with the giant safe, then crack a three-digit code. The resulting number is the multiplier applied to your bet.\n\nThe size of the trigger matters. Three, four or five Bonus symbols start the bonus game, but four add an extra x3 multiplier and five multiply the result by x10. That makes the five-symbol trigger the real target, and it is where the top end of the game lives. Beyond that, the official page lists no free spins, cascades or wild features, so the base game is mostly a wait for Bonus symbols.\n\nBGaming's spec table shows a 96.1% RTP, very high volatility and a 10,490x maximum multiplier, all matching our data, and the FAQ repeats the 10,490x figure. A Buy Bonus is available, with the price adjusting to your bet.\n\nIt suits players who like simple rules and are comfortable with all-or-nothing sessions. It suits anyone who enjoys bonus buys, since the whole game is effectively one feature. It is a poor fit for players who want regular small wins, variety, or several bonus rounds to aim for.\n\n[Wild Cash x9990](/slots/bgaming/wild-cash-x9990) is practically the same structure with a different look: 10 lines, very high volatility, the same 10,490x ceiling and the same x3 and x10 boosts for four and five Bonus symbols. [Gold Magnate](/slots/bgaming/gold-magnate) also tops out at 10,490x with very high volatility, but picks its multiplier from a dice roll.\n\nThe honest downside is that the safe code is the game: a low three-digit result on a three-symbol trigger is a small payout, and there is little else to fall back on.",
   "pros": [
-    "High 10,490x win ceiling",
-    "Full game playable in the official free demo"
+    "Simple rules with one clear bonus",
+    "Four Bonus symbols add x3 and five add x10 to the safe multiplier",
+    "10,490x maximum multiplier confirmed on the spec table",
+    "Buy Bonus available"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility",
+    "Base game has no other features listed on the official page",
+    "A low safe code on a three-symbol trigger pays little",
+    "Bonus buy can be costly and is not offered in every market"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/TrainToRioGrande/FUN?server=demo",
   "image": "/thumbs/bgaming/train-to-rio-grande.webp",
@@ -48,8 +51,8 @@
     "https://bgaming.com/games/train-to-rio-grande"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

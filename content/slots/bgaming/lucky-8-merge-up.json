@@ -16,7 +16,8 @@
     "cascades",
     "multipliers",
     "free-spins",
-    "bonus-buy"
+    "bonus-buy",
+    "ante-bet"
   ],
   "themes": [
     "asian"
@@ -35,15 +36,19 @@
       "description": "Wins mark cells with increasing multipliers."
     }
   ],
-  "review": "Merge Up on a 6x6 grid of lucky numbers. Winning clusters pay and merge into higher numbers, and BGaming built the base game to be the exciting part – not just a wait for the bonus.\n\nIn free spins, every win marks cells with growing multipliers, and symbols around the biggest ones spin to build the tension. Very high volatility, 5,000x max and an excellent 97.25% RTP. Free spins about once every 276 spins. Basically Merge Up with an Asian lucky-numbers theme.",
+  "review": "Lucky 8 Merge Up is a BGaming slot that applies the studio's Merge Up mechanic to a 6×6 grid of lucky number symbols, and the free demo on this page runs the complete game, so you can watch clusters level up before you stake anything.\n\nBGaming built this one to make the base game the main attraction. When four or more identical symbols touch vertically or horizontally, they form a cluster and pay. Some symbols in the cluster then disappear and the rest level up into the next symbol tier. There are nine levels, and the win depends on the level of the merging symbols and how many there are. BGaming calls it a cascade slot, so the merged symbols can feed further clusters within the same spin.\n\nFour, five or six Scatters anywhere on the screen trigger 15, 18 or 20 free spins. During the round, every winning cluster leaves sticky Cell Multipliers that remain on the reels until the bonus ends. Each repeated win on those cells doubles the multiplier, up to x128, and the multipliers apply to later wins. Four, five or six Scatters in the round add 5, 8 or 10 extra spins.\n\nTwo optional extras exist, and they cannot be used together. Chance x2 slightly raises the bet to give more chances of hitting free spins. Buy Bonus starts the free spins directly at the price shown on the button.\n\nBGaming's spec table lists a 97.25% RTP, very high volatility and a maximum multiplier of 5,000x, all matching our data, and the FAQ repeats 5,000x.\n\nIt suits players who like cluster games and want something happening on ordinary spins rather than only in the bonus. It is not for players who prefer low risk, given the very high volatility rating.\n\nThe original [Merge Up](/slots/bgaming/merge-up) uses the same levelling mechanic with gems and shares the very high volatility and 5,000x top win. [Gift Rush Merge Up](/slots/bgaming/gift-rush-merge-up) is a Christmas-themed take on the series with a 10,000x maximum.\n\nThe honest downside is that this is very close to Merge Up with a new theme, so anyone who already knows that game will find the core loop familiar.",
   "pros": [
-    "Excellent 97.25% RTP – among the highest published",
-    "Full game playable in the official free demo"
+    "High 97.25% RTP on BGaming's spec table",
+    "Nine-level merge system keeps the base game active",
+    "Sticky Cell Multipliers in free spins double up to x128",
+    "Free spins retrigger with 5, 8 or 10 extra spins",
+    "Choice of Chance x2 or Buy Bonus"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility",
+    "Core loop closely mirrors the original Merge Up",
+    "Needs at least four Scatters to trigger free spins",
+    "Chance x2 and Buy Bonus cannot be combined"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/Lucky8MergeUp/FUN?server=demo",
   "image": "/thumbs/bgaming/lucky-8-merge-up.webp",
@@ -52,8 +57,8 @@
     "https://bgaming.com/games/lucky-8-merge-up-tm"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

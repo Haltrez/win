@@ -7,7 +7,6 @@
   "maxWin": 2000,
   "releaseDate": "2024-08-13",
   "releaseDatePrecision": "day",
-  "reels": "3x3",
   "winType": "25 paylines",
   "hitRate": 2.22,
   "bonusRate": 209.0,
@@ -16,7 +15,11 @@
     "free-spins",
     "expanding-symbols",
     "hold-and-win",
-    "jackpot"
+    "jackpot",
+    "bonus-buy",
+    "ante-bet",
+    "respins",
+    "money-collect"
   ],
   "themes": [
     "adventure"
@@ -35,15 +38,19 @@
       "description": "A respin feature with three jackpots."
     }
   ],
-  "review": "A luxury cruise on 25 lines with a ship-captain wild and scatter tickets. Three tickets open one of two free spins events, and they play very differently.\n\nBig Catch fills reels 2 to 4 with the same symbol for five spins, while the VIP Only party gives eight spins with only mid and high symbols. On top of that there's a Hold and Win with three jackpots, triggered by filling a 3x3 grid. Medium-high volatility, 2,000x max, bonus about once every 209 spins. RTP is lower at 94.98%.",
+  "review": "Catch the Gold Hold and Win is a BGaming slot set on a luxury cruise, with a jackpot Hold & Win round and a choice of two free spins modes, and the free demo on this page runs the full game, so you can compare both modes before you stake anything.\n\nOur data lists 25 paylines for the base game. The Wild substitutes for everything except Scatters and Coins, and Scatters only appear on reels 1, 3 and 5.\n\nThree Scatters start the free spins and let you pick one of two rounds, both of which can retrigger. Big Catch gives five free spins with a 3×3 area on reels 2 to 4 that fills with the same symbol. VIP Only gives eight free spins with only high and mid-paying symbols plus Coins.\n\nHold & Win starts when six or more Coins are on screen. You get three respins with only Coins in play; each Coin is sticky and resets the respins, and a Collect symbol sums the values of all Coins on screen. Filling one, two or three horizontal lines with Coins wins the Mini (x20), Major (x100) or Mega (x1,000) jackpot.\n\nBGaming's spec table lists a 94.98% RTP, medium-high volatility and a 2,000x maximum multiplier, which is the figure we use. The FAQ on the same page gives 1,532x instead, so the ceiling is not stated consistently. Buy +250% Chance slightly raises the bet to improve the odds of both bonuses, and the Buy Bonus sells either feature; only one can be on at a time.\n\nIt suits players who like choosing their bonus and want jackpots on a clear ladder. The below-average RTP makes it a weaker pick for anyone who cares about long-run return.\n\n[Domnitor’s Treasure](/slots/bgaming/domnitors-treasure) is the closest relative, with a giant 3×3 symbol on reels 2 to 4 in free spins, Hold and Win jackpots, medium-high volatility and the same 2,000x ceiling. [Elvis Frog in Vegas](/slots/bgaming/elvis-frog-in-vegas) runs a similar Coin Respin with three jackpots, medium-high, up to 2,500x.\n\nThe honest downside is the RTP: at 94.98% it sits below most of BGaming's catalogue, and the modest ceiling does not make up for it.",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Choice between Big Catch and VIP Only free spins",
+    "Big Catch fills a 3×3 area on reels 2–4 with one symbol",
+    "Clear jackpot ladder of x20, x100 and x1,000 in Hold & Win",
+    "Both free spins modes can retrigger",
+    "Buy Bonus or Buy +250% Chance available"
   ],
   "cons": [
     "Below-average 94.98% RTP",
-    "Modest 2,000x max win",
-    "Short-session results can differ widely from the RTP"
+    "Modest 2,000x ceiling, and the official FAQ quotes a lower 1,532x",
+    "Big Catch lasts only five spins",
+    "Bonus buy can be costly and is not offered in every market"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/CatchTheGoldHoldAndWin/FUN?server=demo",
   "image": "/thumbs/bgaming/catch-the-gold-hold-and-win.webp",
@@ -52,8 +59,8 @@
     "https://bgaming.com/games/catch-the-gold-hold-and-win"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

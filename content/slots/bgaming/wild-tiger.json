@@ -8,11 +8,10 @@
   "releaseDate": "2024-01-04",
   "releaseDatePrecision": "day",
   "reels": "5x4",
-  "winType": "100 paylines",
+  "winType": "20–100 paylines (selectable)",
   "hitRate": 5.4,
   "mechanics": [
-    "paylines",
-    "free-spins"
+    "paylines"
   ],
   "themes": [
     "asian",
@@ -29,17 +28,22 @@
     },
     {
       "name": "Yin and yang scatter",
-      "description": "Triggers the game's bonus feature."
+      "description": "Pays on any position."
     }
   ],
-  "review": "An easy-going Asian 5x4 game where you pick your lines: 20, 40, 60, 80 or 100.\n\nThe tiger is wild for everything except the yin-yang scatter. Medium-low volatility is rare in BGaming's modern games, and paired with an excellent 97.16% RTP and a 3,000x cap, this is one of the gentlest games we list. Great for long demo sessions or careful players.",
+  "review": "Wild Tiger is a BGaming slot with an Asian theme, graceful animal symbols and a choice of how many lines you play, and the free demo on this page runs the full game, so you can try different line settings before you play for money.\n\nBGaming describes it as a 5×4 slot. The Lines Change feature lets you switch between 20, 40, 60, 80 or 100 paying lines, and using more lines requires a higher bet. The tiger Wild substitutes for every symbol except the Scatter to complete winning combinations. The Scatter pays on any position, so it can pay without sitting on a line.\n\nThat is the whole feature list on the official page. There is no free spins round, no hold-and-win and no bonus buy described there, so everything happens in the base game, line by line. It is a deliberately plain design, closer to a traditional video slot than to the feature-heavy releases BGaming is better known for, and it takes only a few spins to understand.\n\nBGaming's spec table prints an RTP of 97.16%, medium-low volatility and a maximum multiplier of x3000. That matches our stored 3,000x max win and the FAQ on the same page, which gives the biggest win as 3,000 times your stake. The game was released on January 4, 2024.\n\nIt suits players who want a low-key line game, those who like to control their stake through the line count, and anyone who finds bonus-chasing tiring. It is a poor fit for players who want a feature to build towards, because there isn't one, and for anyone hunting a large top prize.\n\n[Wild Tiger 2](/slots/bgaming/wild-tiger-2) keeps the selectable 20 to 100 lines and the medium-low volatility rating, but adds a Hold and Win bonus and raises the max win to 5,000x. [Miss Cherry Wild Frames](/slots/bgaming/miss-cherry-wild-frames) is another medium-low volatility game with a 3,000x max, but it adds a 10-spin wild-frame cycle and sticky-wild free spins, so there is more going on between wins.\n\nThe honest downside is the lack of any bonus round: with only a Wild and a paying Scatter on the feature list, the 3,000x ceiling has to come from line wins alone, and long sessions can feel repetitive.",
   "pros": [
-    "Excellent 97.16% RTP – among the highest published",
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "97.16% RTP printed on BGaming's spec table",
+    "Medium-low volatility rating from BGaming",
+    "Choose 20, 40, 60, 80 or 100 paying lines",
+    "Scatter pays on any position",
+    "Very simple rules that take seconds to learn"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "No free spins or other bonus round on the official feature list",
+    "Modest 3,000x max multiplier",
+    "Playing more lines requires a higher bet",
+    "Few features to break up long sessions"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/WildTiger/FUN?server=demo",
   "image": "/thumbs/bgaming/wild-tiger.webp",
@@ -50,8 +54,8 @@
     "https://bgaming.com/games/wild-tiger"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -16,7 +16,6 @@
     "cascades",
     "reel-modifiers",
     "respins",
-    "free-spins",
     "bonus-buy"
   ],
   "themes": [
@@ -36,15 +35,19 @@
       "description": "Emptying the bar sends three waves of wilds onto the reels."
     }
   ],
-  "review": "A 7x7 cluster game inspired by Pop It fidget toys, with refills, match-3 elements, big symbols and backlit symbols.\n\nA 100-point progress bar sits under the reels: every win knocks off a point, every 25 points fires a random feature, and when it hits zero, three waves of wilds crash onto the reels. It gives you a long-term goal, and makes the base game the main event. Very high volatility, 12,000x max and 96.3% RTP. Free spins about once every 380 spins.",
+  "review": "Pop Zen is a BGaming slot inspired by Pop It fidget toys, a 7×7 cluster game with refilling reels and match-3 style features, and the free demo on this page runs the complete game, which helps because there is a lot to take in.\n\nWinning combinations disappear, the remaining symbols move down and new ones drop in, repeating within the spin until no more wins form. Several modifiers sit on top. Four identical symbols in a square merge into a 2×2 Big symbol that doubles the payout of any win it joins, and several Big symbols in one combination add their multipliers together. If a spin produces no win, the Re-spin feature can turn a random number of symbols into Wilds and recalculate the result. After each spin some low symbols light up as Backlit symbols, and if they win they are replaced by two Wilds.\n\nThe heart of the game is a 100-point Progress Bar. Every symbol in a winning combination knocks one point off. Each 25 points triggers a random feature: Wild Blast turns three to six symbols into Wilds that destroy their neighbours, Smash removes all low symbols, X-lines places a central Wild and converts its diagonals, and Clone changes a random symbol and all its copies into another symbol. When the bar reaches zero, the Pot fires: a 3×3 Wild lands, splits into two 2×2 Wilds on the second refill and into nine single Wilds on the third. There is no free spins round; Buy Bonus purchases the Pot directly.\n\nBGaming's spec table lists a 96.3% RTP, very high volatility and a 12,000x maximum multiplier, matching our data, and the FAQ repeats 12,000x.\n\nIt suits players who enjoy puzzle-style cluster games with lots of moving parts. It is a poor fit for anyone who wants a quick, readable slot.\n\n[Aztec Clusters](/slots/bgaming/aztec-clusters) is another feature-heavy BGaming cluster game, rated very high with a 10,000x top win. [Lucky 8 Merge Up](/slots/bgaming/lucky-8-merge-up) is a simpler cluster alternative in which symbols level up instead.\n\nThe honest downside is the complexity: eight separate features interact, and it takes a while before the bar and its random modifiers feel predictable.",
   "pros": [
-    "High 12,000x win ceiling",
-    "Full game playable in the official free demo"
+    "High 12,000x maximum multiplier",
+    "Progress bar gives every win a longer-term purpose",
+    "A random modifier fires every 25 points of the bar",
+    "The Pot drops a 3×3 Wild that splits across three refills",
+    "Big symbols double the wins they are part of"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus is rare (about 1 in 380 spins on average)",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Very high volatility",
+    "No free spins round",
+    "Many interacting features make it hard to follow",
+    "Buy Bonus only buys the Pot, a single feature"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/PopZen/FUN?server=demo",
   "image": "/thumbs/bgaming/pop-zen.webp",
@@ -53,8 +56,8 @@
     "https://bgaming.com/games/pop-zen"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

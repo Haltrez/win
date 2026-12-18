@@ -29,23 +29,27 @@
       "description": "A separate reel under the 5x5 grid adds more chances to win."
     },
     {
-      "name": "Chest trigger",
-      "description": "Four treasure chests start the bonus."
+      "name": "Scatter trigger",
+      "description": "4+ Scatters anywhere trigger 15 free spins."
     },
     {
-      "name": "Key multipliers",
-      "description": "The bonus uses key multipliers to boost wins."
+      "name": "Multiplier symbols",
+      "description": "x2–x500 multiplier symbols land in the base game and free spins."
     }
   ],
-  "review": "A 5x5 gem hunt with pay-anywhere wins and an extra reel underneath the main grid that adds more chances on every spin. That extra reel is what makes the base game feel different from a plain 5x5.\n\nDig up four treasure chests full of diamonds to start the bonus, which uses key multipliers. Very high volatility, 5,000x max, and a 97.17% RTP – as good as anything BGaming makes. Free spins roughly once every 163 spins.",
+  "review": "Gemza is a BGaming slot that takes the Bonanza-style pay-anywhere formula to a 5×5 adventure grid and adds a separate extra reel, and the free demo on this page runs the full game, so you can see how the extra reel and accumulating multipliers work before you play for money.\n\nThere are no paylines. Symbols pay anywhere: the total number of the same symbol at the end of a spin sets the win. After each win, winning symbols are removed and the empty cells refill from above, and refills continue without limit until no new wins appear. Beneath the main 5×5 field sits an extra reel that shows five more symbols on every spin, completing or enhancing winning combinations.\n\nMultiplier symbols from x2 to x500 can land in both the base game and free spins. In the base game they stay until the refill sequence ends, then their values are summed and multiply the total win. Four or more Scatters anywhere trigger 15 free spins, and three or more Scatters during the round add five more. In free spins the multipliers accumulate: every multiplier from a winning spin joins one common multiplier that applies to later winning spins in the round. Chance x2 slightly raises the bet for more chances at free spins, and Buy Bonus purchases the round outright; only one of the two can be active.\n\nBGaming's spec table shows an RTP of 97.17%, very high volatility and a maximum multiplier of x5000, matching our stored 5,000x max win. The page also lists an X-mas edition alongside the basic game.\n\nIt suits players who like cascades and a bonus that can build momentum, and who are comfortable with very high volatility. Players who want a gentle session should look elsewhere.\n\n[Tramp Day](/slots/bgaming/tramp-day) uses the same multiplier and free-spin rules with the same 5,000x max, but on a 6×5 grid without the extra reel. [Gemhalla](/slots/bgaming/gemhalla) shares the gem theme and very high volatility, with a 5,000x max and a running multiplier in its free spins.\n\nThe honest downside is the ceiling: with x500 multiplier symbols and an accumulating bonus multiplier, the 5,000x cap limits what a strong free spins round can pay.",
   "pros": [
-    "Excellent 97.17% RTP – among the highest published",
-    "Full game playable in the official free demo"
+    "97.17% RTP printed on BGaming's spec table",
+    "Extra reel adds five symbols under the 5×5 grid on every spin",
+    "x2 to x500 multipliers in the base game as well as free spins",
+    "Free spins multiplier accumulates across the round",
+    "Retrigger adds five spins for three or more Scatters"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility rating",
+    "5,000x cap is low next to the x500 multiplier symbols",
+    "Chance x2 and Buy Bonus can't be used together",
+    "Four Scatters needed to trigger free spins"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/Gemza/FUN?server=demo",
   "image": "/thumbs/bgaming/gemza.webp",
@@ -54,8 +58,8 @@
     "https://bgaming.com/games/gemza"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

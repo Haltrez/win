@@ -7,7 +7,7 @@
   "maxWin": 5000,
   "releaseDate": "2024-07-30",
   "releaseDatePrecision": "day",
-  "winType": "1 paylines",
+  "winType": "Trueways",
   "hitRate": 4.33,
   "bonusRate": 229.47,
   "mechanics": [
@@ -16,7 +16,9 @@
     "free-spins",
     "progressive-multiplier",
     "hold-and-win",
-    "jackpot"
+    "jackpot",
+    "bonus-buy",
+    "respins"
   ],
   "themes": [
     "western"
@@ -27,23 +29,27 @@
       "description": "Variable ways to win."
     },
     {
-      "name": "Stacking wild multipliers",
-      "description": "Wilds carry 2x–5x that stack across the free spins."
+      "name": "Wild multipliers",
+      "description": "Each wild carries x2, x3 or x5; the multipliers on a spin add up and apply to all its wins."
     },
     {
       "name": "Hold and Win jackpots",
       "description": "Mini and Major jackpots, plus the Mega jackpot via the Sheriff's Badge."
     }
   ],
-  "review": "Two outlaw rascals on BGaming's Trueways engine, mixing Hold and Win jackpots with multiplier free spins.\n\nFour, five or six scatters give 12, 15 or 20 spins. In the bonus, wilds carry 2x, 3x or 5x multipliers that add up – and they stack and carry on to every later win. Hold and Win has Mini and Major jackpots, and filling the Sheriff's Badge with scatters can win the Mega. Very high volatility, 5,000x max, 96.7% RTP.",
+  "review": "Wild West Trueways is a BGaming slot about two outlaw rascals, mixing the studio's Trueways reels with multiplier free spins and a three-jackpot Coin Respin, and the free demo on this page runs the full game, so you can see both bonuses before you play for money.\n\nOn Trueways reels the cells vary in size, so the number of ways to win changes from spin to spin. The Wild lands on reels 2 to 5 and substitutes for all symbols. Every Scatter that lands also fills the Sheriff's Badge to the left of the reels; once it is full it changes colour, meaning the Mega Jackpot is now in play in the Coin Respin. BGaming's FAQ says this progress can be built up over several sessions.\n\nFour, five or six Scatters give 12, 15 or 20 free spins, and three to six Scatters during the round add 5, 12, 15 or 20 more. In free spins every Wild carries an x2, x3 or x5 multiplier; the multipliers are added together and the total applies to all winning combinations.\n\nSix or more Coins start the Coin Respin with three respins. The cell layout stays as it was on the triggering spin, Coins are sticky, and a Coin or Dynamite symbol resets the respins. Dynamite splits middle and big units in two, creating more cells for Coins. Mini and Major are won by their own Coins, while the Mega needs a full Badge and all 48 positions filled. At the end, all Coin values are added up and paid.\n\nBGaming's spec table lists a 96.7% RTP, very high volatility and a 5,000x maximum multiplier, matching our data. A Buy Bonus sells free spins or the Coin Respin.\n\nIt suits players who like long-term goals such as the Badge and two quite different bonuses. Players who want calm sessions should skip it.\n\n[Elvis Frog Trueways](/slots/bgaming/elvis-frog-trueways) and [Tramp Day Trueways](/slots/bgaming/tramp-day-trueways) use the same blend of Trueways reels, free spins and Coin Respin, both rated very high with a 5,000x ceiling, so the choice mostly comes down to theme and the Badge mechanic here.\n\nThe honest downside is that the Mega Jackpot is locked until the Badge is full, so early sessions can only reach the Mini and Major.",
   "pros": [
-    "Above-average 96.70% RTP",
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Two different bonuses: multiplier free spins and a jackpot Coin Respin",
+    "Free spins Wilds carry x2, x3 or x5 multipliers that are added together",
+    "Generous retriggers of 5 to 20 extra spins",
+    "Dynamite splits cells to make room for more Coins",
+    "Above-average 96.7% RTP"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility",
+    "Mega Jackpot stays locked until the Sheriff's Badge is full",
+    "Mega Jackpot also needs all 48 positions filled",
+    "Bonus buy can be costly and is not offered in every market"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/WildWestTrueways/FUN?server=demo",
   "image": "/thumbs/bgaming/wild-west-trueways.webp",
@@ -52,8 +58,8 @@
     "https://bgaming.com/games/wild-west-trueways"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -33,14 +33,18 @@
       "description": "Extra-reel cells open one by one during the bonus."
     }
   ],
-  "review": "A cartel-movie slot with an extra reel above the grid and another below it. Each lands just one symbol per spin, but those symbols mess with the main reels – spawning symbols, turning them wild, blowing them up, multiplying them, or even getting them 'arrested'.\n\nTwo badge scatters can trigger one of three free spins types, where the extra reels open cell by cell. One of the most inventive games BGaming has made. 10,000x max, 96.67% RTP, no published volatility. Free spins about once every 277 spins.",
+  "review": "Grand Patron is a BGaming slot set in a cartel underworld, with an extra horizontal reel above and below the main grid that changes what happens on every spin, and the free demo on this page runs the full game, which is the easiest way to learn how those extra reels interact.\n\nThe main game has five reels and 20 paylines. In the base game each additional reel shows one random symbol per spin, and the pair decides the effect. A Wild on one extra reel with a regular symbol on the other turns that symbol into a Wild for the spin. A Multiplier with a paytable symbol multiplies every win with that symbol, and two Multipliers add their values and apply to all wins. A Bomb blows up the matching symbol and refills the gaps, while two Bombs clear the reels for a respin. Matching symbols on both extra reels spawn three more of them on the main reels. A Prison locks a symbol for a respin, and two Prisons arrest everything and fill the screen with one random symbol, paying on all 20 lines.\n\nTwo Scatters on the additional reels start 12 free spins. A Prison at the start of the round adds three spins; two add three spins and lock the reels with one random symbol for a respin. During free spins the extra reels unlock cell by cell, and BGaming describes three variations of the round.\n\nThe spec table shows a 96.67% RTP and a 10,000x maximum multiplier, both matching our data, and the FAQ repeats x10,000. The high volatility rating in our data comes from independent slot databases; BGaming's own table lists the volatility as Low-High.\n\nIt suits players who enjoy puzzle-like modifiers driven by the extra reels. It is not for anyone who wants to understand a game at a glance.\n\n[The Godfather: 3 Pillars of Power](/slots/bgaming/the-godfather-3-pillars-of-power) shares the crime theme and 20 lines, but relies on token-driven Hold & Win bonuses and tops out at 5,000x. [Gangsterz](/slots/bgaming/gangsterz) takes the same theme to refilling cluster pays.\n\nThe honest downside is complexity: with so many pairings to track, it takes a while in the demo before the effects feel readable, and the official page mentions no bonus buy to skip ahead.",
   "pros": [
-    "Above-average 96.67% RTP",
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Two extra reels create a different modifier on almost every spin",
+    "Double Prison fills the screen with one symbol and pays on all 20 lines",
+    "Free spins unlock the extra reels cell by cell",
+    "Above-average 96.67% RTP and a 10,000x ceiling"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Many symbol pairings take time to learn",
+    "Volatility is only published as a Low-High range by BGaming",
+    "No bonus buy mentioned on the official page",
+    "Free spins need both Scatters to land on the extra reels"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/GrandPatron7rst/FUN?server=demo",
   "image": "/thumbs/bgaming/grand-patron.webp",
@@ -49,8 +53,8 @@
     "https://bgaming.com/games/grand-patron"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

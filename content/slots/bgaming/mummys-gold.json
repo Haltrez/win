@@ -33,14 +33,19 @@
       "description": "Three or more scatters start free spins."
     }
   ],
-  "review": "A straightforward 15-line Egyptian game where wilds triple any win they're part of – a nice boost in the base game.\n\nAfter a win you can gamble on a card's colour (double) or suit (quadruple). Three scatters open free spins in the mummy's tomb, with retriggers. Low volatility, a 5,000x max and 96.96% RTP – one of the gentlest games here, much like Aztec Magic Deluxe.",
+  "review": "Mummy’s Gold is a BGaming slot that keeps things simple on an Egyptian 5×3 grid with tripling wilds, a card gamble and retriggering free spins, and the free demo on this page runs the full game, so you can try the gamble round without risking any money.\n\nOur data lists 15 paylines. The reels carry treasure symbols, a Wild and a Scatter. The Wild substitutes for every symbol except the Scatter, and BGaming says it triples the final payout of a win it completes. That is the main source of extra value in the base game, and it is the feature that sets this game apart from a bare line slot.\n\nAfter any win in the main game you can open the Gamble round: guess the colour of a hidden card to double the win, or its suit to quadruple it. It is optional, and you can simply collect instead. Three or more Scatters trigger 10 free spins inside the mummy's tomb, and three more Scatters during the round retrigger the feature. The official page mentions no bonus buy and no ante bet, so the bonus only arrives through Scatters.\n\nBGaming prints an RTP of 96.96%, low volatility and a maximum multiplier of x5000, which matches our stored 5,000x max win and the FAQ's figure of 5,000 times your stake.\n\nIt suits players who want a calm, classic-style line game with a familiar structure, and those who like having a gamble option after a win. It is less suitable for players who want modern mechanics such as cascades, building multipliers or bonus buys.\n\n[Aztec Magic Deluxe](/slots/bgaming/aztec-magic-deluxe) is close to a twin in structure, with 15 lines, 10 retriggerable free spins, a card gamble, low volatility and a 5,000x max, in an Aztec setting. [Treasure of Anubis](/slots/bgaming/treasure-of-anubis) stays in Egypt but is rated medium-high volatility, with a 1,939x cap and a scatter counter beside the reels.\n\nThe honest downside is how little happens beyond the wild: the official page lists no multiplier or special symbol for the free spins, so the bonus relies on the same tripling wilds as the base game.",
   "pros": [
-    "Above-average 96.96% RTP",
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "96.96% RTP printed on BGaming's spec table",
+    "Low volatility rating from BGaming",
+    "Wilds triple the payout of wins they complete",
+    "10 free spins that can retrigger",
+    "Optional colour or suit gamble after any base-game win"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Free spins have no extra modifier on the official page",
+    "No bonus buy for players who want direct access",
+    "Gamble round can lose the win it puts at stake",
+    "Plain 5×3 presentation with few features"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/MummysGold/FUN?server=demo",
   "image": "/thumbs/bgaming/mummys-gold.webp",
@@ -49,8 +54,8 @@
     "https://bgaming.com/games/mummys-gold"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

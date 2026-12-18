@@ -7,7 +7,7 @@
   "maxWin": 2000,
   "releaseDate": "2024-01-18",
   "releaseDatePrecision": "day",
-  "reels": "3x3",
+  "reels": "5x3",
   "winType": "25 paylines",
   "hitRate": 2.21,
   "bonusRate": 207.82,
@@ -16,7 +16,8 @@
     "free-spins",
     "hold-and-win",
     "respins",
-    "jackpot"
+    "jackpot",
+    "bonus-buy"
   ],
   "themes": [
     "asian"
@@ -35,15 +36,19 @@
       "description": "Mini, Major and Mega jackpots."
     }
   ],
-  "review": "Caishen, the Chinese god of wealth, on 25 lines. Three scatters on reels 1, 3 and 5 give five free spins, where a giant 3x3 symbol can land (worth nine of that symbol) and a giant scatter adds three more spins.\n\nSix or more coins – each worth 1x to 100x – start Hold & Win, in the base game or free spins, with Mini, Major and Mega jackpots. The listed max multiplier is 2,000x, though the game notes the jackpot can reach 10,000x the bet. Very high volatility, 95.24% RTP.",
+  "review": "God of Wealth Hold And Win is a BGaming slot built around Caishen, the Chinese god of money and wealth, with free spins, a coin feature and three jackpots, and the free demo on this page runs the complete game, so you can see both bonuses before you stake anything.\n\nOur data lists 25 paylines. The Wild substitutes for all symbols on a winning line except Scatters and Coin symbols. Three Scatters on reels 1, 3 and 5 in the main game trigger five free spins. During that round, the Blazing Reels feature joins reels 2, 3 and 4 into one spinning 3×3 Giant Symbol, which pays as if nine of that symbol had landed. The Giant Scatter can add three more free spins, and BGaming says this can happen an unlimited number of times.\n\nSix or more Coin symbols trigger the Hold & Win feature, in the main game or during free spins. Only Coins land in this round, each carrying a multiplier from x1 to x100 of the bet, and the more Coins you collect, the bigger the win. There are three jackpots: Mini and Major need their matching coins to appear, while the Mega Jackpot requires all 15 cells filled with Coins. Buy Bonus can start either the free spins or the Hold & Win round.\n\nThe numbers need a note. BGaming's spec table lists a 95.24% RTP, very high volatility and a maximum multiplier of 2,000x, and the FAQ repeats 2,000x, all matching our data. However, the Hold & Win description says the Jackpot can reach x10,000 of the bet with 15 Coins, which conflicts with the table. We use the table's figure and have flagged the difference.\n\nIt suits players who like Asian-themed coin games with two separate routes into a feature. It is a weaker choice for anyone who puts RTP first.\n\n[Dragon Age Hold & Win](/slots/bgaming/dragon-age-hold-and-win) has a very similar structure, with Scatters on reels 1, 3 and 5, a coin respin from six coins and a 5,624x top win. [Fortune Trio: Minions Of Fu](/slots/bgaming/fortune-trio-minions-of-fu) is another Asian-themed BGaming game with jackpots, rated medium-low with a 2,000x maximum.\n\nThe honest downside is the combination of a below-average RTP and very high volatility, with a free spins round that starts with only five spins.",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Two routes to a feature: free spins and Hold & Win",
+    "Hold & Win can also trigger during free spins",
+    "Blazing Reels Giant Symbol pays as nine symbols",
+    "Giant Scatter can add 3 free spins an unlimited number of times",
+    "Buy Bonus for either feature"
   ],
   "cons": [
     "Below-average 95.24% RTP",
-    "Very high volatility – long dry spells are normal",
-    "Modest 2,000x max win"
+    "Free spins start with only five spins",
+    "Very high volatility with a 2,000x table maximum",
+    "Official page gives conflicting top-win figures (x2,000 and x10,000)"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/GodOfWealthHoldAndWin/FUN?server=demo",
   "image": "/thumbs/bgaming/god-of-wealth-hold-and-win.webp",
@@ -52,8 +57,8 @@
     "https://bgaming.com/games/god-of-wealth-hold-and-win"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

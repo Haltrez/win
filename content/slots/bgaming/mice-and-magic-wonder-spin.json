@@ -12,9 +12,10 @@
   "bonusRate": 166.0,
   "mechanics": [
     "paylines",
-    "expanding-wilds",
     "free-spins",
-    "bonus-buy"
+    "bonus-buy",
+    "sticky-wilds",
+    "multipliers"
   ],
   "themes": [
     "animals",
@@ -26,22 +27,26 @@
       "description": "Wild Frames turn into wilds on every 10th spin."
     },
     {
-      "name": "Cat wild",
-      "description": "Graf Cat Marquis III substitutes for symbols."
+      "name": "Extra multiplier",
+      "description": "A special symbol on a framed cell raises the spin multiplier by 1."
     },
     {
       "name": "Bonus buy",
-      "description": "Buy the bonus where permitted."
+      "description": "Buy free spins starting with 0, 4 or 9 sticky wilds."
     }
   ],
-  "review": "A fairy tale on 20 lines: brave mice defend their cheese from the sneaky Graf Cat Marquis III, who's the wild.\n\nThe signature feature is Wild Frames – every 10th spin, framed positions turn wild, so you always have a little highlight coming up. Medium-high volatility, a 2,820x max and free spins about once every 166 spins. The RTP is below average at 94.96%.",
+  "review": "Mice & Magic Wonder Spin is a BGaming slot built around a 10-spin cycle that ends with a burst of wilds, and the free demo on this page runs the full game, so you can watch a whole cycle play out before you play for money.\n\nOur data lists 20 paylines and a fairy-tale setting of mice and magic. The headline feature is Wild Frames, which is active in the base game in cycles of 10 spins. Whenever the Special symbol lands, the cell it lands on is framed with golden lines. Framed cells stay sticky for the rest of the cycle, and at the end of it they all turn into Wild symbols to complete more winning combinations. BGaming's own blurb describes every 10th spin as a flurry of wilds.\n\nThere is a second layer. If a Special symbol drops on a cell that is already framed, the spin multiplier rises by 1. That extra multiplier applies to every win during the 10-spin cycle and during the Free Spins round, and it returns to 1 when a new cycle begins.\n\nThree Scatters trigger 10 free spins, which can't be retriggered. In the round, any Wild that appears becomes sticky and stays until the bonus ends. Buy Bonus offers the Free Spins round with 0, 4 or 9 Sticky Wilds already in place, each at its own price, and the price adjusts when you change the bet.\n\nBGaming prints an RTP of 94.96%, medium-high volatility and a maximum multiplier of x2820, matching our stored 2,820x max win and the FAQ's 2,820 times your stake.\n\nIt suits players who like a base game with a visible goal, since you can watch the frames pile up before the 10th spin. It suits RTP-focused players less, and the ceiling is moderate for a medium-high volatility game.\n\n[Miss Cherry Wild Frames](/slots/bgaming/miss-cherry-wild-frames) uses the same 10-spin frame cycle on a fruit theme, with sticky-wild free spins, medium-low volatility and a 3,000x max.\n\nThe honest downside is the return: 94.96% is below average, and the free spins can't be retriggered.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Wild Frames build over a 10-spin cycle and turn wild together",
+    "Framed cells hit again raise the spin multiplier by 1",
+    "All Wilds stick during free spins",
+    "Buy Bonus with 0, 4 or 9 Sticky Wilds"
   ],
   "cons": [
     "Below-average 94.96% RTP",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Free spins can't be retriggered",
+    "Moderate 2,820x max multiplier",
+    "Medium-high volatility rating"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/MiceAndMagic/FUN?server=demo",
   "image": "/thumbs/bgaming/mice-and-magic-wonder-spin.webp",
@@ -50,8 +55,8 @@
     "https://bgaming.com/games/mice-magic-wonder-spin"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

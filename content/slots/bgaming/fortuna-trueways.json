@@ -14,7 +14,9 @@
     "expanding-wilds",
     "hold-and-win",
     "respins",
-    "reel-modifiers"
+    "reel-modifiers",
+    "bonus-buy",
+    "ante-bet"
   ],
   "themes": [
     "mythology"
@@ -33,15 +35,19 @@
       "description": "Hold and Win pays a dynamic prize for 12 to 48 coins."
     }
   ],
-  "review": "Mount Olympus, where Fortuna spins her wheel. When she lands on reels 3 and 4 she becomes an expanded wild, and Mystery symbols turn into a random character before paying.\n\nThe Wheel of Fortune can split cells into smaller ones to add ways, and the Hold and Win bonus pays a Dynamic Prize based on how many coins you hold – anywhere from 12 to 48. There's a lot going on for a Trueways game, so the demo is the best way to learn it. Very high volatility, 10,000x max, 97.07% RTP.",
+  "review": "Fortuna Trueways is a BGaming slot set on Mount Olympus that combines the studio's Trueways reels with a coin-based Hold and Win round, and the free demo on this page runs the full game, which helps because there is a lot to learn.\n\nTrueways means the reels split into cells of different sizes, so the number of ways changes from spin to spin. The Wild lands on reels 2 to 5. Mystery symbols turn into a random paytable character before the payout. The Wheel of Fortune can play out on the main reels, where it splits one symbol in a random winning combination into eighth-size symbols before the win is paid. Fortuna Favors the Brave is a random base-game event: after a win, an animated Expanded Wild may appear on reels 3 and 4 and then break down into eighth-size Wilds.\n\nThere are no free spins. The bonus is the Coin Respin, started by six or more Coins and played with three respins that reset each time a Coin drops. Regular Coins are worth x1 to x25 of the stake, a Boost adds its value to every other Coin, and a Collect gathers all the values on screen. The Wheel of Fortune can also split coin cells here. If every cell is filled, the Dynamic Prize pays from x30 to x5,000 of the stake, depending on how many cells the screen holds, from 12 to 48.\n\nThe spec table lists a 97.07% RTP, very high volatility and a 10,000x maximum multiplier, all matching our data. Fortuna SpinUp slightly raises the bet to bring more Mystery, Coin and Wild symbols, gives every Wild an x2–x8 multiplier and, according to BGaming, makes the Wheel appear more often. It is disabled while the Buy Bonus is active.\n\nIt suits patient players who like reels that keep changing shape and a coin round with several moving parts. Anyone who wants a classic free spins round should look elsewhere.\n\n[Olympus Trueways](/slots/bgaming/olympus-trueways) keeps the Greek theme and the very high rating with a 5,000x ceiling, and adds free spins with wild multipliers. [Elvis Frog Trueways](/slots/bgaming/elvis-frog-trueways) is the studio's other cell-splitting Trueways game with a coin round.\n\nThe honest downside is the lack of free spins: everything beyond base-game wins depends on six Coins.",
   "pros": [
-    "Excellent 97.07% RTP – among the highest published",
-    "High 10,000x win ceiling",
-    "Second route to big wins via respins or jackpots"
+    "Strong 97.07% RTP on the official spec table",
+    "Dynamic Prize of x30 to x5,000 for filling the Coin Respin screen",
+    "Boost and Collect coins make the respin round more than a simple tally",
+    "Fortuna SpinUp gives every Wild an x2–x8 multiplier",
+    "10,000x maximum multiplier"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility",
+    "No free spins round at all",
+    "Several overlapping mechanics take time to learn",
+    "Wild multipliers only exist with the paid SpinUp option switched on"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/FortunaTrueways/FUN?server=demo",
   "image": "/thumbs/bgaming/fortuna-trueways.webp",
@@ -50,8 +56,8 @@
     "https://bgaming.com/games/fortuna-trueways"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

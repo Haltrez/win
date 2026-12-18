@@ -36,15 +36,19 @@
       "description": "Improve your odds or buy the bonus where permitted."
     }
   ],
-  "review": "A cheerful tramp digging through doughnuts, cans, pizza and – with luck – cash, on a 6x5 pay-anywhere grid with refills.\n\nRandom multipliers land in the base game as well as free spins, so ordinary spins have more upside than in Bonanza Billion. Very high volatility, a 5,000x max and an excellent 97.17% RTP. Free spins about once every 163 spins – more often than most Bonanza games.",
+  "review": "Tramp Day is a BGaming slot that sets the classic Bonanza 6×5 formula in an offbeat world of tramp life on the streets, and the free demo on this page runs the full game, so you can see how its multipliers behave in both modes before you play for money.\n\nThere are no paylines. Symbols pay anywhere: the total number of the same symbol at the end of a spin decides the win. After each win, the winning symbols are removed and the empty cells fill with symbols from above, and the refills continue without limit until no new wins appear. Wins are credited after all refills from a base spin have played out.\n\nThe point of difference is that Multiplier symbols from x2 to x500 can land in both the base game and the Free Spins round. In the base game they stay until the refill sequence ends, then their values are summed and multiply the total win. Four or more Scatters anywhere trigger 15 free spins, and three or more Scatters during the round add five more. In free spins the dropped multipliers accumulate into one common multiplier that applies to later winning spins in the bonus. Chance x2 slightly increases the bet for more chances at free spins, and Buy Bonus buys the round; only one of them can be active at a time.\n\nBGaming's spec table prints an RTP of 97.17%, very high volatility and a maximum multiplier of x5000, matching our stored 5,000x max win and the FAQ's 5,000 times your stake.\n\nIt suits players who like cascades with multipliers that can matter outside the bonus, and who accept very high volatility. It is less suited to players who want a steady, low-variance session.\n\n[Gemza](/slots/bgaming/gemza) runs the same multiplier and free-spin rules with the same 5,000x max, on a 5×5 grid with an extra reel underneath. [Bonanza Billion](/slots/bgaming/bonanza-billion) is the studio's original pay-anywhere fruit game, with 2x to 100x multipliers in its bonus and a 15,000x max.\n\nThe honest downside is the cap: with multipliers that can reach x500 and keep adding up in free spins, the 5,000x limit stops a big round well short of what the multipliers alone suggest.",
   "pros": [
-    "Excellent 97.17% RTP – among the highest published",
-    "Full game playable in the official free demo"
+    "97.17% RTP printed on BGaming's spec table",
+    "x2 to x500 multipliers land in the base game too",
+    "Free spins multiplier accumulates across the round",
+    "15 free spins with a five-spin retrigger",
+    "Chance x2 or Buy Bonus options"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility rating",
+    "5,000x max is modest for a multiplier-driven game",
+    "Four Scatters needed to start free spins",
+    "Chance x2 and Buy Bonus can't run together"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/TrampDay/FUN?server=demo",
   "image": "/thumbs/bgaming/tramp-day.webp",
@@ -53,8 +57,8 @@
     "https://bgaming.com/games/tramp-day"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

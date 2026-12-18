@@ -9,6 +9,36 @@ classics.
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-18
+- bgaming/carnival-bonanza
+- bgaming/fortuna-trueways
+- bgaming/voodoo-people
+- bgaming/train-to-rio-grande
+- bgaming/krakens-hunger
+- bgaming/catch-the-gold-hold-and-win
+- bgaming/wild-west-trueways
+- bgaming/grand-patron
+- bgaming/alien-fruits-2
+- bgaming/dragon-age-hold-and-win
+- bgaming/gold-of-minos
+- bgaming/adventures
+- bgaming/panda-luck
+- bgaming/chicken-rush
+- bgaming/oof-the-goldmine-planet
+- bgaming/diamond-of-jungle
+- bgaming/lucky-8-merge-up
+- bgaming/pop-zen
+- bgaming/wild-heart
+- bgaming/god-of-wealth-hold-and-win
+- bgaming/keepers-of-the-secret
+- bgaming/wild-tiger
+- bgaming/hottest-666
+- bgaming/gemza
+- bgaming/tramp-day
+- bgaming/book-of-panda-megaways
+- bgaming/mummys-gold
+- bgaming/monster-hunt
+- bgaming/mice-and-magic-wonder-spin
+- bgaming/bone-bonanza
 - bgaming/tramp-day-trueways
 - bgaming/dragon-queen-megaways
 - bgaming/backyard-grill

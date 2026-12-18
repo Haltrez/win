@@ -33,18 +33,22 @@
     },
     {
       "name": "Collection goal",
-      "description": "Wins with new low-paying symbols advance the level."
+      "description": "New low-symbol wins add 1 level, new high-symbol wins add 2, up to level 15."
     }
   ],
-  "review": "Skeletons on the Bonanza engine, with a clever twist in free spins: levels. The higher your level, the bigger your multiplier.\n\nYou level up by landing wins with low-paying symbols that haven't paid yet that round – so you end up watching every symbol and ticking them off like a collection. It gives the bonus a real goal. High volatility, a 14,134x max and 96% RTP. Free spins about once every 332 spins.",
+  "review": "Bone Bonanza is a BGaming slot that puts skeletons on the studio's Bonanza-style pay-anywhere engine and adds a level system to the free spins, and the free demo on this page runs the full game, so you can see how the progress bar works before you play for money.\n\nThere are no paylines: the total number of the same symbol on screen at the end of a spin sets the win. After each win the winning symbols disappear, the rest fall to the bottom, and new symbols fill from above, with no limit on refills. All wins from a base spin are credited once the refills finish. Scatters can appear on any reel and pay in any position.\n\nFour Scatters give 10 free spins, five give 20 and six give 30. Three or more Scatters in one spin during the round add 5 more. Multiplier symbols appear only in free spins, worth x2 to x100, and if several drop in one spin their values are added and applied to that spin's win.\n\nThe twist is the Progress Bar. Levels start at 0 and top out at 15. Every win with a low-paying symbol that hasn't appeared yet in the current round adds 1 level, and every win with a new high-paying symbol adds 2. The level decides the multiplier values, so the higher the level, the bigger the multipliers. Chance x2 slightly raises the bet for more chances at free spins, and Buy Bonus buys the round outright; the two can't be active together.\n\nBGaming's spec table prints an RTP of 96%, high volatility and a maximum multiplier of x14134, matching our stored 14,134x max win. The page's FAQ section appears to have been copied from Mice & Magic Wonder Spin, so we rely on the spec table.\n\nIt suits players who like a bonus with a goal to chase and who are fine with high volatility. It suits players who want action in the base game less.\n\n[Carnival Bonanza](/slots/bgaming/carnival-bonanza) uses a similar progress-bar idea with the same 14,134x max and high volatility. [Halloween Bonanza](/slots/bgaming/halloween-bonanza) keeps the spooky theme without levels, rated very high volatility with a 10,197x max.\n\nThe honest downside is that multipliers appear only in free spins, so the base game relies on refills alone.",
   "pros": [
-    "High 14,134x win ceiling",
-    "Full game playable in the official free demo"
+    "Progress Bar raises free spins multipliers through 15 levels",
+    "New high-paying symbol wins add two levels",
+    "10, 20 or 30 free spins depending on Scatter count",
+    "High 14,134x max multiplier",
+    "Chance x2 or Buy Bonus options"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Bonus is rare (about 1 in 332 spins on average)",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Multipliers appear only in free spins",
+    "High volatility rating",
+    "Four Scatters needed to start free spins",
+    "Official page's FAQ describes a different game"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BoneBonanza/FUN?server=demo",
   "image": "/thumbs/bgaming/bone-bonanza.webp",
@@ -53,8 +57,8 @@
     "https://bgaming.com/games/bone-bonanza"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

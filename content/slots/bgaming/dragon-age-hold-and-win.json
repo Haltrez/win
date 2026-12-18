@@ -17,7 +17,8 @@
     "hold-and-win",
     "respins",
     "money-collect",
-    "jackpot"
+    "jackpot",
+    "bonus-buy"
   ],
   "themes": [
     "asian",
@@ -37,13 +38,19 @@
       "description": "Up to 5,000x the bet in the coin feature."
     }
   ],
-  "review": "A shape-shifting heroine who turns into an amber dragon, on 5x3 and 25 lines. Two bonuses: free spins from three scatters on reels 1, 3 and 5, and a Gold Respin from six or more coins.\n\nThe Gold Respin can trigger in the base game or during free spins, and uses Plus Spin and Collect symbols, with a Mega jackpot of 5,000x the bet. 5,624x max and 96.14% RTP. Free spins about once every 182 spins.",
+  "review": "Dragon Age Hold & Win is a BGaming slot with an Asian fantasy theme, a heroine who turns into a dragon and two separate bonus games, and the free demo on this page runs the full game, so you can try both features before you spend anything.\n\nIt uses a 5×3 grid, and our data lists 25 paylines. The Dragon Head Wild substitutes for every symbol in a winning line except Scatters and Coins, which are the triggers for the two bonuses.\n\nThree or more Scatters on reels 1, 3 and 5 give 10 free spins with high-paying symbols, and three or more Scatters during the round retrigger them. Gold Respin starts with six or more Coins and can trigger in the base game or during free spins. The round starts with six respins and contains only Coins worth x1 to x20 of the bet; they stay on the reels until the end. A Plus Spin symbol adds one respin, and several in a spin add up. A random Collect symbol sums the values of all Coins on screen. Collecting 15 Coins wins the Mega Jackpot of up to x5,000 of the bet.\n\nBGaming's spec table lists a 96.14% RTP and a 5,624x maximum multiplier, both matching our data, and the FAQ repeats the 5,624x figure. The page does not publish a volatility rating, and we do not have one either. A Buy Bonus lets you purchase either bonus game.\n\nIt suits players who like a traditional 25-line layout with two clear routes to a big win, and who enjoy Hold and Win rounds that start with more respins than usual. It is less suited to players who want cascades, pay-anywhere wins or a large free spins multiplier.\n\n[Gold Rush – Johnny Cash](/slots/bgaming/gold-rush-johnny-cash) follows nearly the same recipe: a Gold Respin with six starting respins, Plus Spin symbols and a 15-coin jackpot up to 5,000x, on 25 lines, rated very high with a 5,624x ceiling. [Winter Trophy Hold and Win](/slots/bgaming/winter-trophy-hold-and-win) also shares the 5,624x ceiling with its own Medal Respin.\n\nThe honest downside is that the official page gives no volatility, so you have to judge the risk from the demo yourself.",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Two bonuses: free spins and Gold Respin",
+    "Gold Respin starts with six respins, and Plus Spin symbols add more",
+    "Gold Respin can trigger inside free spins",
+    "Mega Jackpot of up to x5,000 for 15 Coins",
+    "Buy Bonus available for either feature"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "No volatility rating published by BGaming",
+    "Free spins list no multipliers, only high-paying symbols",
+    "Mega Jackpot needs 15 Coins on a 15-cell grid",
+    "Bonus buy can be costly and is not offered in every market"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/DragonAge/FUN?server=demo",
   "image": "/thumbs/bgaming/dragon-age-hold-and-win.webp",
@@ -52,8 +59,8 @@
     "https://bgaming.com/games/dragon-age-hold-win"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

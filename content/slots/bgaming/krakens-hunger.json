@@ -8,13 +8,16 @@
   "releaseDate": "2024-08-22",
   "releaseDatePrecision": "day",
   "reels": "5x3",
-  "winType": "5 paylines",
+  "winType": "5–20 paylines (by grid size)",
   "hitRate": 4.8,
   "bonusRate": 257.8,
   "mechanics": [
     "paylines",
     "grid-expansion",
-    "free-spins"
+    "free-spins",
+    "bonus-buy",
+    "ante-bet",
+    "multipliers"
   ],
   "themes": [
     "animals",
@@ -31,18 +34,23 @@
       "description": "3–5 compasses award 10–20 free spins."
     },
     {
-      "name": "Squid retriggers",
-      "description": "Every four squid wilds add 10 spins, up to three times."
+      "name": "Wild retriggers",
+      "description": "Every 4th Wild adds 10 free spins and raises the multiplier to x2, x3, then x10."
     }
   ],
-  "review": "A deep-sea treasure hunt on a grid that changes size: 5x3, 5x4 or 5x5, with 5, 10 or 20 lines to match.\n\nThree, four or five compass scatters give 10, 15 or 20 free spins, and in the bonus, collecting four squid wilds adds 10 more – up to three times a round, so it can run for a long time. Medium-low volatility, 5,000x max and a 97.2% RTP – one of the best here. Free spins about once every 258 spins. Calm and surprisingly good value.",
+  "review": "Kraken’s Hunger is a BGaming slot about salvaging treasure from a sea monster, played on a grid whose size you pick yourself, and the free demo on this page runs the full game, so you can try each grid before staking real money.\n\nYou choose between a 5×3, 5×4 or 5×5 playing area, with 5, 10 or 20 paylines to match. Ship symbols show a random sum, and three or more Ships on a winning line pay the amounts shown on them. Three or more Bonus symbols, shown as compasses, can land on any reel and start the free spins.\n\nThree, four or five Bonus symbols give 10, 15 or 20 free spins. In the round the squid Wild can appear on any reel and replaces everything except Bonus and Ship symbols, and Ships move to reels 2 to 5, where they only pay if a Wild drops. Every fourth Wild adds 10 extra free spins together with a multiplier on the total win of each spin: first x2, then x3 and finally x10. The extra spins play out after the initial ones, so a strong round can last much longer than it started.\n\nBGaming's spec table lists a 97.2% RTP, medium-low volatility and a 5,000x maximum multiplier, all matching our data. Chance x2 raises the bet to boost the odds of free spins, and a Buy Bonus sells the round directly; the two cannot be combined.\n\nIt suits players who want a strong return-to-player figure and a calmer volatility profile, with a bonus that still has a multiplier ladder to climb. It will feel slow to anyone after cascades, base-game multipliers or a 10,000x-plus ceiling.\n\n[Big Boat Big Catch](/slots/bgaming/big-boat-big-catch) uses the same every-fourth-Wild ladder of x2, x3 and x10, also with a 5,000x top win, but is rated very high volatility. [Deep Sea](/slots/bgaming/deep-sea) is a gentler underwater game, rated medium, with a 2,692x ceiling.\n\nThe honest downside is that the multipliers depend entirely on collecting Wilds in the bonus, so a round that ends with fewer than four Wilds pays at face value only.",
   "pros": [
-    "Excellent 97.20% RTP – among the highest published",
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "Strong 97.2% RTP confirmed on the official spec table",
+    "Choose a 5×3, 5×4 or 5×5 grid",
+    "Every fourth Wild adds 10 spins and raises the multiplier to x2, x3 and x10",
+    "Medium-low volatility suits longer sessions",
+    "Chance x2 or Buy Bonus available"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Fewer than four Wilds in the bonus means no multiplier",
+    "5,000x ceiling is modest next to the studio's bigger games",
+    "Smallest grid has only five paylines",
+    "Bonus buy can be costly and is not offered in every market"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/KrakensHunger/FUN?server=demo",
   "image": "/thumbs/bgaming/krakens-hunger.webp",
@@ -51,8 +59,8 @@
     "https://bgaming.com/games/krakens-hunger"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }
