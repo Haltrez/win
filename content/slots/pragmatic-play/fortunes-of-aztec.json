@@ -33,13 +33,18 @@
       "description": "Up to 25 free spins with multipliers that carry over between spins."
     }
   ],
-  "review": "A 4x6 tumble game with a clever multiplier: if every symbol on a reel gets cleared during a spin, the total win gains 1x – and that can happen several times in one spin, so long cascades get rewarded twice.\n\nThree or more scatters give free spins, up to 25, and in the bonus your multipliers carry over between spins, so the round builds towards the end. Up to 10,000x. The RTP is 96%, a bit below Pragmatic's usual top. Feels different from the orb games.",
+  "review": "Fortunes of Aztec is a Pragmatic Play slot that ties a growing win multiplier to clearing whole reels, and the free demo on this page runs the full game, so you can watch reels empty and the multiplier climb before you play for money.\n\nPragmatic Play describes the board as 4×6 reels filled with Aztec symbols, and our data lists the game as a ways slot. Matching symbols across the reels form a win, the winning symbols are removed, and new ones cascade down from the top, which can lead to another win on the same spin.\n\nThe feature that defines the game is the reel-clear multiplier. If every symbol on a reel is removed from play, a 1x multiplier is added to the total win, and this can happen more than once within a single spin. That makes long tumble chains matter more than in a plain cascade slot, because each emptied reel pushes the multiplier up.\n\nThree or more scatters open the bonus round, and extra scatters can raise the award to as many as 25 free spins. Multipliers won during free spins persist from one spin to the next instead of resetting, so the multiplier can keep building through the round. Retriggers are possible in free spins and can add up to 12 more spins. The official page does not mention a bonus buy.\n\nPragmatic Play lists the RTP at 96.00%. The studio does not publish a volatility rating, and the 10,000x max win in our data is not printed on the official page, though nothing there contradicts it.\n\nIt suits players who enjoy cascades with a clear goal on every spin, here emptying a reel. Anyone who wants line pays or simple rules may find the reel-clearing logic slow to read at first.\n\nWatch the name: [Fortune of Aztec](/slots/pragmatic-play/fortune-of-aztec) is a different Pragmatic Play game, where each tumble adds to the multiplier and the bonus multiplier grows in larger steps. [Wonders of Aztec](/slots/pragmatic-play/wonders-of-aztec) takes another route, with bombs building separate reel multipliers that carry through free spins.\n\nThe honest downside is that the multiplier only rises when an entire reel is cleared, so a spin with several wins that leaves every reel partly filled adds nothing to it.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Clearing a whole reel adds 1x to the total win multiplier, several times per spin if possible",
+    "Free spins multipliers persist between spins instead of resetting",
+    "Up to 25 free spins from the trigger, with retriggers worth up to 12 more",
+    "Only three scatters needed to reach the bonus"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "The multiplier only moves when an entire reel is emptied",
+    "Name is easy to confuse with the separate Fortune of Aztec",
+    "No volatility rating from Pragmatic Play",
+    "The 10,000x max win is not printed on the official page"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysstrlght&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/fortunes-of-aztec.webp",
@@ -49,8 +54,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

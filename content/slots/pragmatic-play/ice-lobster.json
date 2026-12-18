@@ -3,7 +3,7 @@
   "name": "Ice Lobster",
   "provider": "pragmatic-play",
   "rtp": 96.06,
-  "volatility": null,
+  "volatility": "high",
   "maxWin": null,
   "releaseDate": "2024-03-01",
   "releaseDatePrecision": "month",
@@ -31,14 +31,20 @@
       "description": "Money symbols worth up to 1,000x the total bet are cashed with a multiplier that grows as positions are marked."
     }
   ],
-  "review": "Ice Lobster is a high volatility fishing game on a 5×3 grid with 20 paylines, stocked with sea creatures, hooks and rods. A golden fish acts as the wild, substituting for everything except scatter and money symbols.\n\nThree, four or five anchor scatters trigger eight, twelve or fifteen free spins. During the round, scatter positions are locked in place to catch high-paying lobsters, and money symbols worth up to 1,000x the total bet can be cashed with a multiplier that rises as more positions are marked on the reels. Pragmatic Play lists the RTP at 96.06%. The Ice Lobster slot suits players who accept bigger swings for a shot at the money symbols, and the free demo is the safest place to judge that volatility.",
+  "review": "Ice Lobster is a Pragmatic Play fishing slot that the studio itself describes as high volatility, and the free demo on this page runs the complete game, so you can judge those swings before you play for money.\n\nThe game sits on a 5×3 grid with 20 paylines, stocked with sea creatures, fishing hooks and rods. A golden fish is the wild and substitutes for every symbol except the scatter and the money symbols, so it helps line wins but can't stand in for the cash icons.\n\nThree, four or five anchor scatters trigger eight, twelve or fifteen free spins. During the round the positions where scatters landed are locked to catch high-paying lobsters. Money symbols can carry values of up to 1,000x the total bet, and they are cashed with a multiplier that increases as more positions get marked on the reels. That ties the bonus together: the more of the board is marked, the more each money symbol is worth when it pays. The official page does not mention retriggers or a bonus buy.\n\nPragmatic Play prints an RTP of 96.06% and calls the game high volatility. The studio does not print a max win; the 1,000x figure on the official page is the top value of a single money symbol, not the game's ceiling.\n\nIt suits players who accept bigger swings for a bonus where marked positions and money values combine. It is a weaker fit for anyone who wants base game features, because the official page describes nothing beyond the wild and the paylines outside free spins.\n\n[Big Bass Bonanza](/slots/pragmatic-play/big-bass-bonanza) is the obvious fishing comparison: also 5×3 with money symbols, but in its free spins a fisherman wild collects the fish values, and it lists a 2,100x max win. [Lobster House](/slots/pragmatic-play/lobster-house) shares the seafood theme but swaps money symbols for sticky multiplier wilds and a clam reveal that sets the spin count.\n\nThe honest downside is that the official description is vague about the core mechanic: it does not explain how positions get marked or how far the multiplier can rise, so you need the demo's paytable to understand what drives the bonus.",
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20stickypos&lang=en&cur=USD&jurisdiction=99",
   "pros": [
+    "Pragmatic Play states the volatility (high) on its own page",
+    "Locked scatter positions in free spins raise the money multiplier",
+    "Money symbols can be worth up to 1,000x the total bet",
+    "Up to fifteen free spins from five anchor scatters",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Pragmatic Play doesn't publish a volatility rating for this game",
-    "Short-session results can differ widely from the long-term average"
+    "No max win printed by the studio",
+    "Official page doesn't explain how positions are marked or how high the multiplier goes",
+    "The wild can't substitute for money symbols",
+    "Little happens in the base game beyond the wild and 20 paylines"
   ],
   "image": "/thumbs/pragmatic-play/ice-lobster.webp",
   "related": [],
@@ -46,8 +52,8 @@
     "https://www.pragmaticplay.com/en/games/ice-lobster/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-15",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-12-15",
   "author": "editorial-team",
   "publishedAt": "2026-12-15"

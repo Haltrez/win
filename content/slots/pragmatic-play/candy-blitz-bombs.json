@@ -32,13 +32,19 @@
       "description": "10–14 free spins where multipliers keep building for the whole round."
     }
   ],
-  "review": "The Candy Blitz sequel, with reworked multipliers. A side reel's multiplier rises by 1x with each tumble and resets when they stop, and multiplier bombs worth 1x to 500x get added to it on cascades.\n\nFour, five or six scatters give 10, 12 or 14 free spins, where bombs start at 2x and nothing resets for the whole round – that's where the 10,000x max comes into reach. 96.49% RTP, better than the original. A real upgrade, not a reskin.",
+  "review": "Candy Blitz Bombs is a Pragmatic Play slot that follows up Candy Blitz with a bigger board and multiplier bombs, and the free demo on this page runs the complete game, so you can watch the multiplier reel at work before you play for money.\n\nThe 6×5 grid is filled with popping candy, and wins are paid anywhere: at least eight matching symbols on the board count, with no lines or clusters needed. Winning symbols vanish and new ones cascade into their place. Alongside the grid sits an extra reel holding a multiplier, which rises by 1x with each successful tumble. Multiplier bombs can also land with values from 1x to 500x, and when a cascade takes place their value is added to the multiplier reel. In the base game the reel resets once there are no more tumbles left.\n\nFour, five or six scatters trigger 10, 12 or 14 free spins. In the bonus the smallest multiplier bomb is 2x, and the multipliers pile up without resetting for the whole round, so the bonus is where the multiplier reel can climb highest. The official page does not mention a bonus buy or retriggers.\n\nPragmatic Play prints an RTP of 96.49%. Our data lists a 10,000x max win, a figure the official page does not print. The studio publishes no volatility rating, so we don't list one.\n\nIt suits players who like pay-anywhere tumbling grids and want a multiplier that grows in plain view with each cascade. It is a weaker fit for anyone who wants line wins or a feature that can be bought straight away.\n\nCompared with [Candy Blitz](/slots/pragmatic-play/candy-blitz), the original game on the same 6×5 grid with the same listed 10,000x max win, the sequel adds the bombs that feed the multiplier reel and lists a higher RTP. [Sweet Bonanza](/slots/pragmatic-play/sweet-bonanza) uses the same pay-anywhere rule, but its bombs land only in free spins and are not tied to a separate reel.\n\nThe honest downside is that the official page contradicts itself on the bonus, listing 10, 12 or 14 free spins in one line and up to 10 in another, so check the paytable in the demo before relying on either figure.",
   "pros": [
-    "High 10,000x win ceiling",
+    "Multiplier reel rises by 1x with every tumble",
+    "Bombs worth 1x to 500x are added to the multiplier reel",
+    "In free spins bombs start at 2x and the multiplier never resets during the round",
+    "10,000x max win listed in our data",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Base game multiplier reel resets when the tumbles end",
+    "Official page gives conflicting free spins counts",
+    "No volatility rating from Pragmatic Play",
+    "Max win is not printed on the official page"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20candybltz2&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/candy-blitz-bombs.webp",
@@ -48,8 +54,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

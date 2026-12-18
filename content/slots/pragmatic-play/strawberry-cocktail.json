@@ -2,7 +2,7 @@
   "slug": "strawberry-cocktail",
   "name": "Strawberry Cocktail",
   "provider": "pragmatic-play",
-  "rtp": null,
+  "rtp": 96.0,
   "volatility": null,
   "maxWin": null,
   "releaseDate": "2024-02-01",
@@ -28,15 +28,19 @@
       "description": "Matching several symbols between the two games builds a multiplier of up to 10x."
     }
   ],
-  "review": "Strawberry Cocktail serves up a beach-bar setting, with cocktails as symbols on reels that pay across 10 paylines. Wilds substitute for all base game symbols, and three or more scatters open the bonus round.\n\nThe bonus is unusual for Pragmatic Play: two mini-games run together, a mini slot in the middle and a border game around it filled with in-game symbols. When a symbol on the mini slot matches one on the border, you win, and matching several symbols builds a multiplier of up to 10x. The base game stays simple, so the bonus carries most of the interest. The Strawberry Cocktail slot suits players who like a novelty bonus, and the free demo is a relaxed way to learn how the two games link.",
+  "review": "Strawberry Cocktail is a Pragmatic Play slot set at a beach bar in front of an ocean paradise, and the free demo on this page lets you try its two-part bonus without spending anything.\n\nThe base game is simple. Cocktail symbols have to form matched combinations across 10 paylines, and a wild substitutes for all base game symbols to help complete lines. Landing at least three scatters opens the bonus round. The official page doesn't print the reel layout, so we leave it out here.\n\nThe bonus is where the game differs from most Pragmatic Play line slots. Two mini-games run at once: a small slot in the middle and a border game around it, filled with the same in-game symbols. A win comes when a symbol on the mini slot matches one that lands on the border. Matching several symbols at once builds a multiplier that rises up to 10x. The page does not mention free spins counts, retriggers or a bonus buy, so the round stands on that matching mechanic alone.\n\nOn the numbers, the official page prints an RTP of 96.00%. Our stored data didn't hold an RTP for this game, so that figure comes straight from the studio's page. Pragmatic Play publishes no volatility rating and no maximum win, and the 10x match multiplier is a feature value, not a ceiling for the game.\n\nIt suits players who like a relaxed line game with a novelty bonus, and anyone curious about a bonus that isn't built around free spins. It is less suited to players who want multipliers in the base game, cascades or a stated top prize, because none of those appear on the page.\n\n[Mighty Munching Melons](/slots/pragmatic-play/mighty-munching-melons) is a close relative with 10 paylines and a respin-based bonus, while [Fruit Rainbow](/slots/pragmatic-play/fruit-rainbow) keeps things plain on paylines and lists a 2,000x max win.\n\nThe honest downside is that the base game has nothing beyond wilds on the official page, so almost all of the interest sits in reaching the mini slot round.",
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10strawberry&lang=en&cur=USD&jurisdiction=99",
   "pros": [
-    "Full game playable in the official free demo"
+    "Unusual bonus that pairs a mini slot with a surrounding border game",
+    "Matching several symbols builds a multiplier of up to 10x",
+    "Only 10 paylines, so wins are easy to follow",
+    "Official page prints a 96.00% RTP"
   ],
   "cons": [
-    "Pragmatic Play doesn't publish the RTP outside the game – check the info screen",
-    "Pragmatic Play doesn't publish a volatility rating for this game",
-    "Short-session results can differ widely from the long-term average"
+    "Base game offers only wilds on the official page",
+    "Pragmatic Play publishes no volatility rating or max win",
+    "Reel layout and bonus length aren't stated on the official page",
+    "No multipliers outside the bonus round"
   ],
   "image": "/thumbs/pragmatic-play/strawberry-cocktail.webp",
   "related": [],
@@ -44,7 +48,7 @@
     "https://www.pragmaticplay.com/en/games/strawberry-cocktail/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
+  "lastVerified": "2026-12-18",
   "updatedAt": "2026-12-18",
   "addedAt": "2026-12-18",
   "author": "editorial-team"

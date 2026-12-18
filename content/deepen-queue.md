@@ -9,6 +9,46 @@ classics.
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-18
+- pragmatic-play/gods-of-giza
+- pragmatic-play/big-bass-hold-and-spinner
+- pragmatic-play/wild-wild-riches-megaways
+- pragmatic-play/mystery-of-the-orient
+- pragmatic-play/sweet-powernudge
+- pragmatic-play/shield-of-sparta
+- pragmatic-play/fury-of-odin-megaways
+- pragmatic-play/bigger-bass-blizzard-christmas-catch
+- pragmatic-play/release-the-kraken-2
+- pragmatic-play/big-bass-keeping-it-reel
+- pragmatic-play/fruity-treats
+- pragmatic-play/candy-blitz-bombs
+- pragmatic-play/the-dog-house-dog-or-alive
+- pragmatic-play/ripe-rewards
+- pragmatic-play/release-the-bison
+- pragmatic-play/pot-of-fortune
+- pragmatic-play/ice-lobster
+- pragmatic-play/big-burger-load-it-up-with-xtra-cheese
+- pragmatic-play/big-bass-secrets-of-the-golden-lake
+- pragmatic-play/barnyard-megahays-megaways
+- pragmatic-play/aztec-powernudge
+- pragmatic-play/strawberry-cocktail
+- pragmatic-play/mighty-munching-melons
+- pragmatic-play/gears-of-horus
+- pragmatic-play/big-bass-day-at-the-races
+- pragmatic-play/beware-the-deep-megaways
+- pragmatic-play/the-alter-ego
+- pragmatic-play/red-hot-luck
+- pragmatic-play/lokis-riches
+- pragmatic-play/blazing-wilds-megaways
+- pragmatic-play/gravity-bonanza
+- pragmatic-play/fortunes-of-aztec
+- pragmatic-play/forge-of-olympus
+- pragmatic-play/candy-blitz
+- pragmatic-play/rocket-blast-megaways
+- pragmatic-play/power-of-merlin-megaways
+- pragmatic-play/floating-dragon-dragon-boat-festival
+- pragmatic-play/jane-hunter-and-the-mask-of-montezuma
+- pragmatic-play/excalibur-unleashed
+- pragmatic-play/3-dancing-monkeys
 - pragmatic-play/big-bass-halloween-2
 - pragmatic-play/7-clovers-of-fortune
 - pragmatic-play/wisdom-of-athena-1000
