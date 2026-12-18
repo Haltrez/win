@@ -12,7 +12,8 @@
   "mechanics": [
     "paylines",
     "jackpot",
-    "ante-bet"
+    "ante-bet",
+    "gamble"
   ],
   "themes": [
     "classic",
@@ -32,17 +33,20 @@
       "description": "Three bet multiplier options that raise jackpot odds."
     }
   ],
-  "review": "Hot Slot: 777 Gold Crown is a retro sevens slot from Wazdan with a jackpot ladder on top. A retro sevens game with one simple idea: land Scatters, win jackpots. The more Scatters you get, the bigger the jackpot, and five of them pay the Grand at 1,500x your bet.\n\nThere's no respin bonus and no collect symbols, just quick classic spins with a jackpot ladder on top. Chance Level gives three options that multiply your bet to make jackpot combinations more likely. Wazdan rates it medium-low volatility with a 96.14% RTP, which makes it one of the calmer jackpot games in their catalogue. A good pick if Diamond Crown felt too swingy and you want the same retro feel at a lower top prize. The free demo is a quick way to see how often the Scatters line up.",
+  "review": "Hot Slot: 777 Gold Crown is a Wazdan slot that keeps retro sevens on five reels and adds a Scatter jackpot ladder, and the free demo on this page lets you see how the Scatters line up before you spend anything.\n\nThe base game is classic fruit-machine play on five reels and ten paylines. There is no respin round and there are no collect symbols. Instead, the Scatter symbol does the heavy lifting: land the required number of Scatters and the game awards the matching jackpot, with five Scatters paying the Grand Jackpot of 1,500x the bet. The official page doesn't list how many Scatters each lower jackpot needs or what those jackpots pay, so check the paytable in the demo.\n\nChance Level offers three options that multiply your bet and, according to Wazdan, increase the chances of landing jackpot wins. The feature list also names a Gamble Feature, Ultra Fast Mode and Volatility Levels. Buy Feature, which appears on the pages of Hot Slot: 777 Hold the Jackpot and Hot Slot: Gold Coins, is not on this game's list, and there is no separate bonus round to buy.\n\nWazdan's info box lists a 96.14% RTP, Low-Medium volatility and a 1,500x maximum win, all matching the stored data (we file the volatility as medium-low).\n\nIt suits players who want short, simple sessions with a jackpot on top and don't want to learn collector rules or bonus modifiers. It is a weaker choice for anyone who enjoys feature rounds, because everything beyond line wins comes from Scatters landing on a single spin.\n\nThe closest relative is [Hot Slot: 777 Diamond Crown](/slots/wazdan/hot-slot-777-diamond-crown), which also pays jackpots for Scatters, is rated medium-high volatility and goes up to 5,000x. [Hot Slot: 777 Hold the Jackpot](/slots/wazdan/hot-slot-777-hold-the-jackpot) shares the 1,500x Grand but adds a full respin bonus and is rated high volatility. Gold Crown has the lowest volatility rating of the three.\n\nThe honest downside is how one-dimensional it is: without a bonus round, the game is line wins plus waiting for five Scatters, and the 1,500x Grand is modest next to Diamond Crown's ceiling.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/hot-slot-777-gold-crown",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Scatter jackpots up to a 1,500x Grand without a separate bonus round",
+    "Low-Medium volatility rating from Wazdan",
+    "Simple five-reel, ten-line retro play",
+    "Chance Level offers three bet multipliers for better jackpot odds"
   ],
   "cons": [
-    "Modest 1,500x max win",
-    "Short-session results can differ widely from the long-term average"
+    "No respin bonus or free spins",
+    "No Buy Feature on the official feature list",
+    "Lower jackpot values and Scatter counts aren't on the official page",
+    "1,500x ceiling is modest next to Hot Slot: 777 Diamond Crown"
   ],
   "image": "/thumbs/wazdan/hot-slot-777-gold-crown.webp",
   "related": [
@@ -57,8 +61,8 @@
     "https://wazdan.com/games/hot-slot-777-gold-crown"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

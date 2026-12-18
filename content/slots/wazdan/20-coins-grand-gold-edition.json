@@ -13,7 +13,9 @@
     "jackpot",
     "respins",
     "money-collect",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "gems"
@@ -21,7 +23,7 @@
   "features": [
     {
       "name": "Hold the Jackpot",
-      "description": "Symbols lock on the 20 reels while respins reset after each new landing, with a 2,000x Grand Jackpot at the top."
+      "description": "The respin bonus round, amplified in this edition; the max win is 2,000x."
     },
     {
       "name": "Sticky to Infinity",
@@ -32,17 +34,20 @@
       "description": "Choosing a 2x, 5x or 10x stake raises the chance of the bonus by the same multiple."
     }
   ],
-  "review": "20 Coins Grand Gold Edition is a Wazdan slot that gives the 20-reel Coins game a refined math model and a 2,000x Grand Jackpot, and you can play the free demo on the Wazdan site. Each of the 20 positions is its own reel, and the goal is the Hold the Jackpot round, where symbols lock and respins reset with every new landing until the grid fills or the respins run out.\n\nThe edition's new element is Sticky to Infinity, which keeps Mystery and Jackpot Mystery symbols locked in place until the next bonus game rather than clearing them. Cash Infinity symbols sit in the base game and feed the bonus, and Chance Level offers 2x, 5x or 10x bet multipliers that raise the odds of triggering Hold the Jackpot by the same amount. Wazdan lists a 96.15% RTP and high volatility. It suits players who want a mid-sized Coins grid rather than the bigger 36-reel editions.",
+  "review": "20 Coins Grand Gold Edition is a Wazdan slot in the Coins series, and the free demo on this page lets you see how its upgraded features play before you put money on it.\n\nWazdan's info box lists 20 reels and 0 lines, so this is a jackpot-grid game rather than a payline slot. The studio describes the edition as having a refined math model and amplified versions of Cash Infinity, Chance Level and Hold the Jackpot, but it does not publish a breakdown of what changed in each.\n\nHold the Jackpot is the bonus round where the jackpot prizes sit, and Cash Infinity is presented as the gateway to it. The feature that sets this edition apart is Sticky to Infinity: Mystery and Jackpot Mystery symbols stay locked in place until the next bonus game, so what lands in one round can carry forward into the next. The official page does not give the trigger rule, the number of respins or the values of the smaller jackpots, so check the in-game paytable in the demo for those.\n\nThis page spells out Chance Level clearly. You choose a 2x, 5x or 10x multiplier, and Wazdan says that raises your chance of unlocking Hold the Jackpot by the same amount. The feature list also names Buy Feature, a Gamble Feature, Ultra Fast Mode and Volatility Levels, without describing them.\n\nThe numbers on Wazdan's page match the stored data: a 96.15% RTP, high volatility and a 2,000x maximum win.\n\nIt suits players who want the Coins jackpot chase with some carry-over between bonuses, and who like deciding how much extra to pay for better bonus odds. It is a poor fit for anyone who wants free spins, wilds or a very large top prize.\n\nCompared with the original [20 Coins](/slots/wazdan/20-coins), which is also high volatility but tops out at 1,500x, this edition raises the ceiling on the same reel count. [36 Coins Grand Gold Edition](/slots/wazdan/36-coins-grand-gold-edition) goes further on a 36-reel layout, rated very high volatility with a 2,500x top prize.\n\nThe honest downside: the 10x Chance Level multiplies the cost of every spin by ten, and better bonus odds do not stop a session from ending before Hold the Jackpot lands.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/20-coins-grand-gold-edition",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Sticky to Infinity keeps Mystery and Jackpot Mystery symbols locked until the next bonus game",
+    "Chance Level is clearly defined: 2x, 5x or 10x stake for a matching boost to bonus chances",
+    "2,000x max win, higher than the original 20 Coins",
+    "Buy Feature listed for players who would rather skip the wait"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Modest 2,000x max win",
-    "Short-session results can differ widely from the long-term average"
+    "High volatility, with the bonus round carrying most of the value",
+    "Official page gives no trigger rule, respin count or lower jackpot values",
+    "Higher Chance Level settings multiply the cost of each spin",
+    "No free spins or wild features in the listed feature set"
   ],
   "image": "/thumbs/wazdan/20-coins-grand-gold-edition.webp",
   "related": [],
@@ -50,8 +55,8 @@
     "https://wazdan.com/games/20-coins-grand-gold-edition"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-30",
   "author": "editorial-team"
 }

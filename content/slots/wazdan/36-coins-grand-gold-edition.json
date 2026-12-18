@@ -13,7 +13,9 @@
     "jackpot",
     "respins",
     "money-collect",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "gems"
@@ -32,16 +34,20 @@
       "description": "Keeps some Mystery and Jackpot Mystery symbols fixed in place across spins until the bonus concludes."
     }
   ],
-  "review": "36 Coins Grand Gold Edition is Wazdan's reworked version of its 36-reel Coins slot, and the free demo runs on the Wazdan site. The grid is the same 36 independent reels, but this edition raises the Hold the Jackpot ceiling to 2,500x and leans much harder on the Cluster Collector. Collectors gather values from the symbols around them, and new upgrade symbols increase how much they pull in.\n\nCollect to Infinity sets nearby collectors to an unlimited countdown so they keep collecting until the bonus ends, while Sticky to Infinity holds some Mystery and Jackpot Mystery symbols in place across spins. Chance Level lets you pay 2x, 5x or 10x for the same boost to bonus odds, and Cash Infinity builds toward the round in the base game. Wazdan lists a 96.14% RTP and very high volatility, so bonuses are rare but the collector chains can be large. Worth a look if the original 36 Coins felt plain.",
+  "review": "36 Coins Grand Gold Edition is a Wazdan slot that reworks the studio's largest Coins grid, and the free demo on this page lets you test its stacked collector features before you play with real money.\n\nThe layout is 36 single-symbol reels, listed by Wazdan as 36 reels and 0 lines, so there are no paylines to track. Wazdan describes it as a reimagining of the original 36 Coins with refined features, and the changes centre on the Cluster Collector. Collectors gather values from the symbols around them, and new upgrade symbols raise how much they can pull in. The headline upgrade is Collect to Infinity: it sets the countdown on nearby Collectors to unlimited, so they keep collecting until the bonus round ends. Sticky to Infinity activates with some Mystery and Jackpot Mystery symbols and keeps them fixed in place across spins until the bonus game is over.\n\nThe bonus itself is Hold the Jackpot, with a Grand Jackpot of 2,500x the bet. Cash Infinity is there to build momentum toward that round, and Chance Level offers three multiplier levels, x2, x5 and x10, that raise your stake to improve the bonus activation odds. Buy Feature, a Gamble Feature, Ultra Fast Mode and Volatility Levels are also on the feature list, without details, and the page gives no trigger conditions, respin counts or lower jackpot values.\n\nWazdan's figures match the stored data: a 96.14% RTP, very high volatility and a 2,500x maximum win.\n\nIt suits players who enjoy watching collectors chain values across a big grid and accept very high variance. It doesn't suit anyone who wants simple, readable play: with three overlapping modifiers on 36 reels, it takes some time in the demo to follow what each symbol is doing.\n\nAgainst the original [36 Coins](/slots/wazdan/36-coins), rated high volatility with a 2,000x top prize, this edition raises both the ceiling and the risk. [25 Coins Grand Gold Edition](/slots/wazdan/25-coins-grand-gold-edition) uses the same Gold Edition toolkit and the same 2,500x Grand on a smaller 25-reel grid, also at very high volatility.\n\nThe honest downside is that most of the upgrades pay off only inside Hold the Jackpot, so Collect to Infinity and Sticky to Infinity are worth little until you reach a bonus that very high volatility makes hard to predict.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/36-coins-grand-gold-edition",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "2,500x Grand Jackpot in Hold the Jackpot",
+    "Collect to Infinity keeps nearby Collectors collecting until the bonus ends",
+    "Sticky to Infinity holds Mystery and Jackpot Mystery symbols across spins",
+    "Chance Level offers x2, x5 and x10 options"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the long-term average"
+    "Very high volatility, a step up from the original 36 Coins",
+    "Three overlapping modifiers take time to learn",
+    "Official page gives no trigger rule, respin count or lower jackpot values",
+    "Chance Level raises the cost of every spin"
   ],
   "image": "/thumbs/wazdan/36-coins-grand-gold-edition.webp",
   "related": [],
@@ -49,8 +55,8 @@
     "https://wazdan.com/games/36-coins-grand-gold-edition"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-30",
   "author": "editorial-team"
 }

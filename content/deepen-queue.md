@@ -9,6 +9,35 @@ classics.
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-18
+- wazdan/15-coins-grand-diamond-edition
+- wazdan/eggs-of-fortune
+- wazdan/36-coins-grand-gold-edition
+- wazdan/sizzling-eggs-grand-platinum-edition
+- wazdan/hot-slot-777-hold-the-jackpot
+- wazdan/hot-slot-gold-coins
+- wazdan/hot-slot-777-gold-crown
+- wazdan/16-coins-grand-platinum-edition
+- wazdan/25-coins-grand-gold-edition
+- wazdan/12-coins-grand-diamond-edition
+- wazdan/20-coins-grand-gold-edition
+- wazdan/hot-slot-777-cash-out-grand-diamond-edition
+- wazdan/12-bells
+- wazdan/12-coins-grand-platinum-edition
+- wazdan/one-coin
+- wazdan/mighty-symbols-jokers
+- wazdan/24-coins
+- wazdan/prosperity-reels
+- wazdan/mighty-wild-panther-grand-diamond-edition
+- wazdan/9-lions-hold-the-jackpot
+- wazdan/power-of-gods-medusa-extremely-light
+- wazdan/power-of-gods-valhalla-extremely-light
+- wazdan/30-coins
+- wazdan/mighty-wild-panther-grand-gold-edition
+- wazdan/mighty-symbols-sevens
+- wazdan/mighty-fish-blue-marlin
+- wazdan/20-coins
+- wazdan/book-of-faith
+- wazdan/magic-of-the-ring
 - thunderkick/frog-grog
 - thunderkick/fortune-cats-golden-stacks
 - thunderkick/flux

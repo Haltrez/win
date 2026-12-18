@@ -13,7 +13,9 @@
     "jackpot",
     "respins",
     "money-collect",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "gems"
@@ -25,23 +27,27 @@
     },
     {
       "name": "Hold the Jackpot",
-      "description": "Symbols lock on the 16 reels while respins reset after each new landing, up to the 2,500x Grand Jackpot."
+      "description": "The bonus round, with a chance at the 2,500x Grand Jackpot."
     },
     {
       "name": "Chance Level",
       "description": "Three stake options raise the odds of reaching the bonus round."
     }
   ],
-  "review": "16 Coins Grand Platinum Edition is a Wazdan slot in the Coins series with a 16-reel grid, and the free demo lives on Wazdan's own site. The Platinum editions are the ones with Cash Out, a feature that pays prizes in the base game rather than making you wait for the bonus. The bonus itself is Hold the Jackpot: symbols lock, respins reset as new ones land, and the Grand Jackpot pays 2,500x.\n\nChance Level gives three options for raising the stake to improve the bonus odds, and Cash Infinity symbols keep adding value toward the round. Wazdan lists a 96.16% RTP and high volatility. Compared with the 12-reel Grand Platinum edition, the extra positions give the collector symbols more room, while the jackpot ceiling stays the same. A sensible pick if you want the Cash Out base game on a slightly larger grid.",
+  "review": "16 Coins Grand Platinum Edition is a Wazdan slot from the Coins series that adds the Platinum Editions' Cash Out feature to a 16-reel grid, and the free demo on this page lets you try that combination without staking anything.\n\nThe grid is 16 single-symbol reels, listed by Wazdan as 16 reels and 0 lines, so there are no paylines. Wazdan calls Cash Out a staple of its Platinum versions and says it provides new possibilities for wins in the base game. The page doesn't describe the mechanics in more detail than that, so the demo is the place to see how it pays. Cash Infinity, a regular in the series, rounds out the base game.\n\nThe bonus is Hold the Jackpot, with a Grand Jackpot of 2,500x the bet at the top. Chance Level gives three options that raise the stake and boost the odds of unlocking the bonus round. The official page doesn't say how many symbols trigger the round, how many respins you get or what the lower jackpots pay, so check the paytable in the demo. Buy Feature, a Gamble Feature, Ultra Fast Mode and Volatility Levels are also on the feature list, without explanation.\n\nWazdan's info box confirms the stored figures: a 96.16% RTP, high volatility and a 2,500x maximum win.\n\nIt suits players who like the Coins format and want something happening in the base game as well as in the respin bonus. It's less suitable for anyone who prefers a clear rulebook up front, because the official page names Cash Out and Cash Infinity but says little about how they pay here.\n\n[12 Coins Grand Platinum Edition](/slots/wazdan/12-coins-grand-platinum-edition) is the same Platinum recipe on 12 reels, also rated high volatility with a 2,500x top prize, so the choice between them is mainly grid size. [16 Coins x5000](/slots/wazdan/16-coins-x5000) keeps 16 reels and high volatility but raises the ceiling to 5,000x, which makes it the pick if the top prize matters most to you.\n\nThe honest downside is the information gap: Wazdan's page describes Cash Out only in general terms, so you'll need the demo to judge whether this edition's base game earns its place over the alternatives.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/16-coins-grand-platinum-edition",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "2,500x Grand Jackpot in Hold the Jackpot",
+    "Cash Out adds prize chances in the base game",
+    "Chance Level with three options to improve bonus odds",
+    "Buy Feature listed on the official page"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "High volatility, so the bonus may not land in a short session",
+    "Official page describes Cash Out only in general terms",
+    "Official page gives no trigger rule, respin count or lower jackpot values",
+    "Half the top prize of 16 Coins x5000"
   ],
   "image": "/thumbs/wazdan/16-coins-grand-platinum-edition.webp",
   "related": [],
@@ -49,8 +55,8 @@
     "https://wazdan.com/games/16-coins-grand-platinum-edition"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-30",
   "author": "editorial-team"
 }

@@ -13,7 +13,9 @@
     "jackpot",
     "respins",
     "money-collect",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "gems"
@@ -21,28 +23,31 @@
   "features": [
     {
       "name": "Cash Out",
-      "description": "A label stays on a reel for up to 20 spins, collecting Bonus values and paying up to 300%."
+      "description": "A label stays on a reel for up to 20 spins, collecting Bonus values and paying out a percentage of them, with dynamic multipliers up to 300%."
     },
     {
-      "name": "5,000x Grand Jackpot",
-      "description": "The top prize in Hold the Jackpot."
+      "name": "5,000x top prize",
+      "description": "A top prize of 5,000x the bet."
     },
     {
       "name": "Cash Infinity",
       "description": "Bigger cash prizes and easier access to the bonus."
     }
   ],
-  "review": "15 Coins Grand Diamond Edition is another Diamond Edition Wazdan slot with a 5,000x Grand, this time on 15 reels. The Coins basics are all here: Cash Infinity for bigger prizes and easier bonus entry, Chance Level to multiply your bet, and Hold the Jackpot as the main event.\n\nWhat sets it apart is how Cash Out is spelled out. A label sticks to a reel for up to 20 spins, collects the values of Bonus symbols that land there, and pays a percentage of them, with multipliers of up to 300%. That gives the base game a slow-building side quest while you wait for the bonus. High volatility, 96.15% RTP. Try the 15 Coins Grand Diamond Edition demo free before playing for real.",
+  "review": "15 Coins Grand Diamond Edition is a Wazdan slot from the Coins series that pairs a 15-reel grid with a 5,000x top prize, and the free demo on this page lets you watch its Cash Out labels at work before you put money on it.\n\nLike the rest of the Coins games, it uses separate single-symbol reels rather than paylines; Wazdan's info box lists 15 reels and 0 lines. The studio describes it as building on the Coins series with bigger win potential, and the most visible upgrade is an enhanced Cash Out. A label sticks to a reel for up to 20 spins, collects the values of Bonus symbols that land there and pays out a percentage of them, with what Wazdan calls dynamic multipliers of up to 300%. That gives the base game something to follow between bonus attempts.\n\nThe main event is Hold the Jackpot, Wazdan's respin bonus. Cash Infinity is there to pay bigger cash prizes and make the bonus easier to reach, and Chance Level multiplies your bet in return for better odds of triggering the round. The official page doesn't say how many symbols trigger the round, how many respins you get or what the lower jackpots pay, so check the paytable in the demo. The feature list also names Buy Feature, a Gamble Feature, Ultra Fast Mode and Volatility Levels, without describing how they work here.\n\nThe numbers all come from Wazdan's page and match the stored data: a 96.15% RTP, high volatility and a maximum win of 5,000x the bet.\n\nIt suits players who like the Coins format and want both a large ceiling and a base-game feature to watch. It is a poor fit for anyone who wants free spins, wilds or line wins, because almost everything points toward the one respin round.\n\n[12 Coins Grand Diamond Edition](/slots/wazdan/12-coins-grand-diamond-edition) is the closest relative: also high volatility with a 5,000x top prize and the Diamond Edition's Cash Out, but on 12 reels. [16 Coins Grand Platinum Edition](/slots/wazdan/16-coins-grand-platinum-edition) has a similar grid size and its own Cash Out but stops at 2,500x.\n\nThe honest downside is that Cash Infinity, Chance Level and Cash Out all lead back to the same bonus, and with high volatility a session can end before Hold the Jackpot pays anything meaningful.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/15-coins-grand-diamond-edition",
   "pros": [
-    "Solid 5,000x win ceiling",
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "5,000x maximum win printed on Wazdan's page",
+    "Cash Out label collects Bonus values on a reel for up to 20 spins, with multipliers up to 300%",
+    "Chance Level trades a higher bet for better bonus odds",
+    "Buy Feature listed on the official page"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "High volatility, so the bonus may not land in a short session",
+    "Official page gives no trigger rule, respin count or lower jackpot values",
+    "No free spins or wilds; everything leads to one respin round",
+    "Chance Level raises the cost of every spin"
   ],
   "image": "/thumbs/wazdan/15-coins-grand-diamond-edition.webp",
   "related": [],
@@ -50,8 +55,8 @@
     "https://wazdan.com/games/15-coins-grand-diamond-edition"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

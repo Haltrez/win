@@ -13,7 +13,9 @@
     "jackpot",
     "respins",
     "money-collect",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "gems"
@@ -32,17 +34,20 @@
       "description": "Raise your bet to get into the bonus more often."
     }
   ],
-  "review": "12 Coins Grand Diamond Edition is a 12-reel Wazdan slot from the Coins series. The Diamond Edition of 12 Coins pushes the Grand Jackpot up to 5,000x, one of the biggest prizes in the Coins series. It plays on 12 reels, and the Hold the Jackpot round is still the heart of it.\n\nThe other upgrade is Cash Out. Wazdan calls this the most rewarding version of the feature, built to give you more prizes during the base game, so you're not just waiting for the bonus. Cash Infinity and Chance Level are both here as usual. High volatility, 96.14% RTP. If you like the Coins idea but want a huge top prize on a smaller grid, this is the one. The free demo is the easiest way to see how often Cash Out pays.",
+  "review": "12 Coins Grand Diamond Edition is a Wazdan slot that gives the 12-reel Coins game a 5,000x Grand Jackpot and a stronger Cash Out, and the free demo on this page lets you test both before you put money on it.\n\nThe grid is 12 single-symbol reels with no paylines; Wazdan's info box lists 12 reels and 0 lines. Wazdan says the Diamond Edition carries the most rewarding version of Cash Out, built to give you more opportunities for rewards during the base game. The page doesn't spell out how this version of Cash Out works, so the demo is where to see it in action.\n\nThe bonus is Hold the Jackpot, and here the Grand Jackpot reaches up to 5,000x the bet. Cash Infinity, which Wazdan calls a staple of the series, is included, and Chance Level lets you raise the stake to increase your chances of entering the bonus round. The official page doesn't give the trigger rule, the respin count or the smaller jackpot values. Buy Feature, a Gamble Feature, Ultra Fast Mode and Volatility Levels also appear on the feature list without description.\n\nWazdan's figures match the stored data: a 96.14% RTP, high volatility and a 5,000x maximum win.\n\nIt suits players who want a big ceiling on a compact grid and something to watch in the base game. It isn't a good match for small bankrolls, since high volatility paired with a 5,000x top prize means the large results sit in a small share of outcomes.\n\n[12 Coins Grand Platinum Edition](/slots/wazdan/12-coins-grand-platinum-edition) uses the same grid with the Platinum Cash Out and a 2,500x top prize, also at high volatility, so the Diamond Edition doubles the ceiling. [15 Coins Grand Diamond Edition](/slots/wazdan/15-coins-grand-diamond-edition) takes the Diamond formula to 15 reels with the same 5,000x top prize and high volatility, and its official page explains its Cash Out in more detail.\n\nThe honest downside is that Wazdan's page sells the boosted Cash Out without explaining it, so you can't judge from the official description alone how much it adds to the base game.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/12-coins-grand-diamond-edition",
   "pros": [
-    "Solid 5,000x win ceiling",
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "5,000x Grand Jackpot in Hold the Jackpot",
+    "Diamond Edition Cash Out aimed at more base-game prizes",
+    "Chance Level lets you trade a higher stake for better bonus odds",
+    "Buy Feature listed on the official page"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "High volatility, so the bonus may not land in a short session",
+    "Official page doesn't explain how the boosted Cash Out works",
+    "Official page gives no trigger rule, respin count or lower jackpot values",
+    "Chance Level raises the cost of every spin"
   ],
   "image": "/thumbs/wazdan/12-coins-grand-diamond-edition.webp",
   "related": [],
@@ -50,8 +55,8 @@
     "https://wazdan.com/games/12-coins-grand-diamond-edition"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

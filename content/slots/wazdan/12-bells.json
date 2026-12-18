@@ -12,7 +12,9 @@
     "hold-and-win",
     "jackpot",
     "respins",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "classic"
@@ -31,17 +33,20 @@
       "description": "Raises the chance of entering either bonus round."
     }
   ],
-  "review": "The sequel to Wazdan's bell jackpot game, on 12 reels with two bonus rounds instead of one. Hold the Jackpot is still here, with sticky Cash Infinity symbols adding to its value.\n\nThe new part is the 12 Bells Bonus Game, where one click can award several prizes, and One Click 2 Grand can hand you the Grand Jackpot directly. Chance Level makes both bonuses more likely. The Grand is a modest 750x, with high volatility and a 96.15% RTP. Better for frequent small bonus moments than chasing a huge prize.",
+  "review": "12 Bells is a Wazdan slot that the studio presents as a sequel to one of its successful titles, and the free demo on this page lets you try both of its bonus rounds without staking anything.\n\nThe info box lists 12 reels and 0 lines, in the same jackpot-grid style as Wazdan's Coins games, with a Treasure theme tag. The page does not name the game it follows on from.\n\nThere are two bonus rounds. Hold the Jackpot is Wazdan's familiar respin bonus, and Cash Infinity is described as a sticky symbol that adds to the game's rewards. The second round is the 12 Bells Bonus Game, where Wazdan says you can win many rewards with just a click, including the Grand Jackpot through the One Click 2 Grand feature. The page does not explain what triggers either round, how many respins Hold the Jackpot starts with, or what the lower prizes are worth, so the in-game rules in the demo are the place to check.\n\nAccording to Wazdan, Chance Level gives a better opportunity to enter either of the bonus rounds, which matters here because there are two to aim for. The feature list also includes Bonus Matrix, Buy Feature, a Gamble Feature, Ultra Fast Mode and Volatility Levels, none of which are explained.\n\nWazdan prints a 96.15% RTP, high volatility and a Grand Jackpot of 750x the bet, which is also the listed max win. Those figures match the stored data.\n\nIt suits players who like a click-style bonus alongside the usual respins, and who don't need a big ceiling to enjoy a session. It is a weak choice for anyone chasing large multiples, since 750x is modest for a high-volatility game.\n\n[Bells of Fortune](/slots/wazdan/bells-of-fortune) is the closest relative on this site: also high volatility, with its own bells bonus and a 1,000x top prize. [9 Lions Hold the Jackpot](/slots/wazdan/9-lions-hold-the-jackpot) uses the same pairing of Hold the Jackpot with a second bonus game and One Click 2 Grand, on 9 reels with the same 750x ceiling.\n\nThe honest downside is the risk-reward balance: high volatility means dry spells are possible, yet the most you can win is 750x.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/12-bells",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Two separate bonus rounds: Hold the Jackpot and the 12 Bells Bonus Game",
+    "One Click 2 Grand can award the Grand Jackpot from the 12 Bells Bonus Game",
+    "Chance Level improves the chance of entering either bonus round",
+    "Buy Feature listed on the official page"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Modest 750x max win",
-    "Short-session results can differ widely from the long-term average"
+    "Max win capped at 750x despite high volatility",
+    "No trigger rules, respin counts or lower prize values on the official page",
+    "Bonus Matrix is listed but not explained",
+    "Chance Level raises the stake on every spin"
   ],
   "image": "/thumbs/wazdan/12-bells.webp",
   "related": [],
@@ -49,8 +54,8 @@
     "https://wazdan.com/games/12-bells"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-10",
   "author": "editorial-team"
 }

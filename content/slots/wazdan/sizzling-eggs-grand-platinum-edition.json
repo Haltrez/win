@@ -12,7 +12,9 @@
   "mechanics": [
     "free-spins",
     "money-collect",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "food"
@@ -31,15 +33,20 @@
       "description": "Extra ways to win prizes in the base game."
     }
   ],
-  "review": "Sizzling Eggs Grand Platinum Edition is a Wazdan slot built around free spins rather than respins. That makes it a nice change in Wazdan's line-up. The Collector symbol is the star: it gathers values from Bonus symbols throughout Free Spins and pays the total at the end.\n\nCollect to Infinity upgrades a Collector so it keeps collecting for the rest of the round, and that's where the 4,000x max win comes from. Cash Out adds more chances to win in the base game, and Chance Level's three options make Free Spins easier to trigger. Very high volatility, 96.11% RTP. Expect long quiet spells, then a bonus that can snowball. The free demo shows how Collectors build up during the bonus.",
+  "review": "Sizzling Eggs Grand Platinum Edition is a Wazdan slot that builds its biggest wins in a Free Spins round rather than a respin bonus, and the free demo on this page shows how its Collector symbols add up before you commit any money.\n\nIt plays on five reels and five paylines. Wazdan calls it a sequel and says this edition adds the Cash Out mechanic, described as a staple of the Platinum Editions that gives more chances to win in the base game, along with an upgraded maximum win of 4,000x the bet.\n\nFree Spins is the core of the game. Bonus symbols land during the round, and the Collector symbol gathers their values throughout the free spins and pays the total at the end. Collect to Infinity upgrades the Collector it lands below, so that Collector keeps gathering prizes for the rest of the round. Wazdan says only certain Collectors get this treatment. The official page doesn't say how the free spins are triggered, how many you get or whether they retrigger, so check the rules in the demo.\n\nChance Level gives three options that make the Free Spins round easier to activate, at a higher cost per spin. The feature list also names Buy Feature, a Gamble Feature, Ultra Fast Mode and Volatility Levels, without describing them.\n\nWazdan prints a 96.11% RTP and a 4,000x maximum win, both matching the stored data. The info box rates the volatility as Extreme; we list it as very high, the top of this site's scale.\n\nIt suits players who like collect mechanics and are happy to stake a session on one bonus. It isn't for anyone who wants steady base-game returns, because five lines leave little to do outside Cash Out and the hunt for free spins.\n\n[Eggs of Fortune](/slots/wazdan/eggs-of-fortune) is the obvious comparison: the same five-line egg setup with Collectors in Free Spins, plus two Cash Out features, Countdown Boosters and a 5,000x top prize. That game has more going on in the base game; this one is the simpler of the two.\n\nThe honest downside is how much rides on Collect to Infinity: Wazdan says only certain Collectors receive it, and the round's top-end potential depends on it showing up.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/sizzling-eggs-grand-platinum-edition",
   "pros": [
-    "Free demo available on the Wazdan website"
+    "Collector symbols gather Bonus values throughout Free Spins",
+    "Collect to Infinity keeps an upgraded Collector going for the rest of the round",
+    "Cash Out adds prize chances in the base game",
+    "4,000x maximum win on Wazdan's page"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the long-term average"
+    "Wazdan rates the volatility Extreme",
+    "Only five paylines in the base game",
+    "No trigger rule or spin count on the official page",
+    "Top-end potential depends on Collect to Infinity appearing"
   ],
   "image": "/thumbs/wazdan/sizzling-eggs-grand-platinum-edition.webp",
   "related": [],
@@ -47,8 +54,8 @@
     "https://wazdan.com/games/sizzling-eggs-grand-platinum-edition"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

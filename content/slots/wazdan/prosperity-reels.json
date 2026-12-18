@@ -12,7 +12,10 @@
   "mechanics": [
     "hold-and-win",
     "jackpot",
-    "respins"
+    "respins",
+    "gamble",
+    "bonus-buy",
+    "expanding-wilds"
   ],
   "themes": [
     "asian"
@@ -20,7 +23,7 @@
   "features": [
     {
       "name": "Hold the Jackpot",
-      "description": "Bonus symbols lock in place and respins reset with each new one, up to the 2,100x Grand Jackpot."
+      "description": "Wazdan's respin bonus round; the max win is 2,100x."
     },
     {
       "name": "Sack symbol",
@@ -31,17 +34,20 @@
       "description": "A classic East Asian prosperity setting with Wazdan's usual jackpot-style gameplay."
     }
   ],
-  "review": "Prosperity Reels is a Wazdan slot with an oriental theme, built around the Hold the Jackpot bonus, and the free demo is on Wazdan's site. The twist in this one is the Sack symbol, which Wazdan describes as a separate source of prizes that keeps paying before the bonus round is activated, so the base game is not just a wait for the respins.\n\nHold the Jackpot works the way it does across the Wazdan catalogue: bonus symbols lock in place, respins reset with each new one, and the top prize is the Grand Jackpot. Wazdan publishes a 96.12% RTP, high volatility and a 2,100x max win. It released in September 2024, and it suits players who like the Coins-style jackpot chase but want a different look from the fruit and gem editions.",
+  "review": "Prosperity Reels is a Wazdan slot with an oriental theme, and the free demo on this page lets you see how its Sack symbol and Hold the Jackpot bonus work together before you play for money.\n\nUnlike Wazdan's Coins-style games, this one uses a ways layout: the info box lists 6 reels and 46,656 ways to win. The theme tag is Oriental, and Wazdan pitches it as a game inspired by the popularity of that theme combined with a handful of its own mechanics.\n\nHold the Jackpot is the bonus round, which Wazdan calls its most popular. Alongside it sits the Sack symbol, which the page says diversifies the sources of awards and keeps players focused until the Bonus Game is activated, so the base game has its own reason to watch. The page does not explain the Sack symbol's payout rules, what triggers Hold the Jackpot, how many respins it starts with or what the lower jackpots pay.\n\nThe feature list is longer than the description. It names an Expanding Wild, Cash Rain, Buy Feature, a Unique Gamble Feature, Ultra Fast Mode, Energy Saving Mode and Volatility Levels. None are described on the page, so don't assume how Cash Rain or the Expanding Wild behave until you have seen them in the demo. There is no Chance Level in the list.\n\nWazdan prints a 96.12% RTP, high volatility and a 2,100x maximum win, all matching the stored data.\n\nIt suits players who like a ways-to-win base game with a jackpot bonus on top, and those drawn to the oriental look. It is less suited to players who want a Chance Level option or a precise rulebook from the studio's own page.\n\n[9 Lions Hold the Jackpot](/slots/wazdan/9-lions-hold-the-jackpot) shares the Oriental theme tag and high volatility but uses a 9-reel jackpot layout with a 750x top prize. [Ox Coin](/slots/wazdan/ox-coin) is another Asian-themed Wazdan jackpot game, rated high volatility with a 2,500x ceiling.\n\nThe honest downside is that most of the listed features are only names on the official page, so the game's actual rules can only be learned by playing the demo, and high volatility means a short session may not show much of them.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/prosperity-reels",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "46,656 ways to win, a fuller base game than Wazdan's jackpot grids",
+    "Sack symbol adds a separate source of awards before the bonus",
+    "Expanding Wild and Cash Rain listed on top of Hold the Jackpot",
+    "2,100x max win"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Modest 2,100x max win",
-    "Short-session results can differ widely from the long-term average"
+    "High volatility",
+    "Most listed features, including Cash Rain and the Expanding Wild, are not explained on the official page",
+    "No Chance Level option",
+    "No trigger rule, respin count or lower jackpot values published"
   ],
   "image": "/thumbs/wazdan/prosperity-reels.webp",
   "related": [],
@@ -49,8 +55,8 @@
     "https://wazdan.com/games/prosperity-reels"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-30",
   "author": "editorial-team"
 }

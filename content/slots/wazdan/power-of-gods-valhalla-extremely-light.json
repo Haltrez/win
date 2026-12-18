@@ -11,7 +11,9 @@
   "mechanics": [
     "hold-and-win",
     "jackpot",
-    "respins"
+    "respins",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "mythology"
@@ -19,7 +21,7 @@
   "features": [
     {
       "name": "Sticky Bonus symbols",
-      "description": "Stick to the reels to help you trigger the bonus."
+      "description": "Sticky Bonus symbols that boost the number of spins per game."
     },
     {
       "name": "Hold the Jackpot",
@@ -27,20 +29,23 @@
     },
     {
       "name": "Extremely Light",
-      "description": "Quick loading and battery-friendly on mobile."
+      "description": "The Extremely Light edition of Power of Gods: Valhalla."
     }
   ],
-  "review": "Power of Gods: Valhalla Extremely Light is a Norse slot in Wazdan's light, mobile-first format. Norse gods in Wazdan's light, mobile-first format. It's built for quick loading and less battery drain, so it's a good fit if you mostly play on your phone.\n\nThe gameplay is simple: Sticky Bonus symbols help you into Hold the Jackpot, where the Grand Jackpot is worth 1,000x and the overall max win is 2,145x. High volatility, and a 96.23% RTP that's on the high side for Wazdan. There isn't much more to it than that, which is the point. Compare it with Medusa Extremely Light for a version with a higher ceiling. The free demo loads quickly even on a slow connection.",
+  "review": "Power of Gods: Valhalla Extremely Light is a Wazdan slot that takes the Power of Gods series to the halls of the Norse gods, and the free demo on this page is a quick way to see how the light build runs on your own device.\n\nWazdan's info box lists 16 reels and no line count, and the page doesn't describe how base-game wins are formed, so the paytable in the demo is worth a look before you play. The feature list names a Wild symbol without explaining its role.\n\nThe page mentions Sticky Bonus symbols as part of the package, saying they boost the number of spins per game. Unlike the Medusa light version, it doesn't say how many re-spins they stay for or exactly how they lead into the bonus, so it's best not to assume either.\n\nThe bonus is Hold the Jackpot, the familiar Wazdan respin round, and Wazdan puts its Grand Jackpot at 1,000x the bet. The overall maximum win is higher, at 2,145x, but the page doesn't break down how wins beyond the Grand are made up, nor does it list the lower jackpots, the trigger rule or the starting respin count.\n\nThe \"Extremely Light\" part is about delivery. Wazdan describes a mobile-oriented approach with much quicker loading times and battery-saving features, and the feature list includes Energy Saving Mode and Ultra Fast Mode. A Buy Feature and a Gamble Feature are listed too. Notably, this page doesn't list Volatility Levels or Chance Level.\n\nThe figures are a 96.23% RTP, high volatility and a 2,145x maximum win, all printed on Wazdan's page and matching the stored data.\n\nIt suits phone players who want a short, uncomplicated hold-and-win game that loads fast. It is less suited to anyone after free spins, multipliers or detailed control over volatility, since none of those appear here.\n\nThe closest relative is [Power of Gods: Medusa Extremely Light](/slots/wazdan/power-of-gods-medusa-extremely-light), also high volatility, which uses 5 reels and 10 lines and goes up to 2,500x. If you want a bigger jackpot ladder in a 16-position game, [16 Coins x5000](/slots/wazdan/16-coins-x5000) is rated high volatility with a 5,000x ceiling.\n\nThe honest downside is the top prize: a 1,000x Grand is modest for a high-volatility game, so the risk-to-reward balance is less generous than the series' heavier hitters.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/power-of-gods-valhalla-extremely-light",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Built for quick loading and battery saving on mobile, per Wazdan",
+    "Hold the Jackpot with a 1,000x Grand Jackpot",
+    "Max win of 2,145x goes beyond the Grand",
+    "Buy Feature and Gamble Feature listed"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Modest 2,145x max win",
-    "Short-session results can differ widely from the long-term average"
+    "1,000x Grand is modest for high volatility",
+    "Page doesn't explain the Sticky Bonus symbols, trigger rule or respin count",
+    "No Volatility Levels or Chance Level on this title's feature list",
+    "No free spins or multipliers"
   ],
   "image": "/thumbs/wazdan/power-of-gods-valhalla-extremely-light.webp",
   "related": [
@@ -50,8 +55,8 @@
     "https://wazdan.com/games/power-of-gods-valhalla-extremely-light"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

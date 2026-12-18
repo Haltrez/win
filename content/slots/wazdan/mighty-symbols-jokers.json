@@ -12,7 +12,9 @@
     "hold-and-win",
     "jackpot",
     "respins",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "multipliers"
   ],
   "themes": [
     "classic"
@@ -24,24 +26,27 @@
     },
     {
       "name": "Hold the Jackpot",
-      "description": "The respin bonus with a 750x top prize."
+      "description": "The respin bonus round; the max win is 750x."
     },
     {
       "name": "Chance Level",
-      "description": "Raise your bet to reach the bonus more often."
+      "description": "An optional Chance Level setting."
     }
   ],
-  "review": "Mighty Symbols: Jokers is a Wazdan slot where the joker joins the Mighty Symbols series. The joker joins Wazdan's Mighty Symbols series, with two bonus rounds: the usual Hold the Jackpot and Jokers Rampage, a separate bonus game.\n\nCash Infinity and Chance Level both help you reach the bonus. The top prize is 750x, with high volatility and a 96.14% RTP, so it's a modest ceiling for the risk. Wazdan's description is mostly marketing and doesn't explain how Jokers Rampage actually plays, so the demo is the best way to find out what it does. Pair it with Mighty Symbols: Sevens if you want the lower-volatility version of the series. Try the Mighty Symbols: Jokers demo free to see what Jokers Rampage does.",
+  "review": "Mighty Symbols: Jokers is a Wazdan slot that adds a joker character to the Mighty Symbols series, and the free demo on this page is worth using because Wazdan's own description says very little about how the game plays.\n\nThe info box lists 15 reels and 0 lines, a Retro theme and the Mighty Symbols series tag. Wazdan introduces Mighty Joker as the new resident of the series, with \"hidden aces and unusual strategies\", but that is flavour text rather than rules.\n\nThere are two bonus rounds. Hold the Jackpot is Wazdan's standard respin bonus, and Jokers Rampage is a separate special Bonus Game. The page does not say what triggers either round or how Jokers Rampage works, so the demo and its paytable are the only official place to learn that. The feature list also includes Cash Infinity, Sticky to Infinity and Mystery Multiplier, names that appear across Wazdan's catalogue, but this page explains none of them for this title.\n\nChance Level is listed too, described only as a booster to the game's performance. Buy Feature, Ultra Fast Mode and Volatility Levels round out the list.\n\nThe figures are a 96.14% RTP, high volatility and a 750x maximum win, matching the stored data.\n\nIt suits players who enjoy Wazdan's jackpot format and want two different bonus rounds to aim for. It is a poor match for anyone who wants a large ceiling or who likes knowing the rules before they play, since the official page reads more like a pitch to casino operators than a game guide.\n\nThe series sibling [Mighty Symbols: Sevens](/slots/wazdan/mighty-symbols-sevens) is the lower-risk option on paper, rated medium-low volatility with a 2,000x top prize on a 5-reel layout. [Mighty Wild: Jaguar](/slots/wazdan/mighty-wild-jaguar) is closer in shape: also 15 reels, high volatility and a 750x cap.\n\nThe honest downside: a high-volatility game capped at 750x asks you to accept big swings for a fairly small maximum, and with Jokers Rampage left unexplained on the official page, you won't know what the second bonus offers until you have spent time in the demo.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/mighty-symbols-jokers",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Two bonus rounds: Hold the Jackpot and Jokers Rampage",
+    "Feature list adds Sticky to Infinity and Mystery Multiplier on top of the series basics",
+    "Buy Feature listed on the official page",
+    "15-reel layout in the Mighty Symbols series"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Modest 750x max win",
-    "Short-session results can differ widely from the long-term average"
+    "Max win capped at 750x despite high volatility",
+    "Official page does not explain how Jokers Rampage works",
+    "No trigger rules or respin counts published",
+    "Chance Level's effect is not described on this page"
   ],
   "image": "/thumbs/wazdan/mighty-symbols-jokers.webp",
   "related": [
@@ -51,8 +56,8 @@
     "https://wazdan.com/games/mighty-symbols-jokers"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

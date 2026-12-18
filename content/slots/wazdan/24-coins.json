@@ -13,7 +13,9 @@
     "jackpot",
     "respins",
     "money-collect",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "gems"
@@ -32,17 +34,20 @@
       "description": "Helps you work towards the bonus round."
     }
   ],
-  "review": "24 Coins is the Wazdan slot where Moving Cash Out made its debut. On 24 reels, it keeps the Coins formula of Cash Infinity and Hold the Jackpot, but adds a feature that moves as you spin and gets more exciting as it goes.\n\nHold the Jackpot gives you 24 reels to fill and a 1,200x Grand. Cash Infinity helps you get to the bonus, and Chance Level lets you raise your bet for better odds. High volatility, 96.15% RTP. If you've played Cash Grotto, you'll recognise Moving Cash Out; this is where it started. Play the 24 Coins demo free to watch the feature move.",
+  "review": "24 Coins is a Wazdan slot in the Coins series and the game where Moving Cash Out made its debut, and the free demo on this page lets you watch that feature before deciding whether the game is for you.\n\nWazdan's info box lists 24 reels and 0 lines. Like the rest of the series, the main goal is the Hold the Jackpot bonus, which Wazdan says comes back here with 24 reels to fill and 1,200x the player's bet to be won.\n\nMoving Cash Out is the headline. Wazdan says the feature premiered with 24 Coins and makes spins more exciting as time goes on, but the page does not describe its mechanics: how it moves, what it collects or how its prizes are calculated. Cash Infinity is presented as a feature that helps players aim for the bonus round entry. The feature list also names Sticky to Infinity and Cluster Collector, neither explained on this page, plus Buy Feature, a Gamble Feature and Volatility Levels. Trigger rules, respin counts and lower jackpot values are not published, so check the demo's paytable.\n\nChance Level is listed as well, but the page only calls it an innovative mechanic that lets players \"invent their strategies\" and gives no multiplier steps.\n\nThe figures are a 96.15% RTP, high volatility and a 1,200x maximum win, matching the stored data.\n\nIt suits players who want a large grid to fill and a base-game feature with some movement to it. It is less suited to anyone who wants a big ceiling, as 1,200x is on the low side for a high-volatility jackpot game.\n\n[Cash Grotto](/slots/wazdan/cash-grotto) also features Moving Cash Out on 24 reels, rated high volatility with a 1,500x top prize, so it is the natural next step if you like the feature. [30 Coins](/slots/wazdan/30-coins) offers a bigger Coins grid at high volatility with a 1,500x cap.\n\nThe honest downside is how little the official page explains: you'll have to work out Moving Cash Out and Cluster Collector from the demo, and the 1,200x ceiling is lower than both of those related games.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/24-coins",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Debut game for Wazdan's Moving Cash Out feature",
+    "24 reels to fill in Hold the Jackpot",
+    "Feature list adds Sticky to Infinity and Cluster Collector",
+    "Buy Feature listed on the official page"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Modest 1,200x max win",
-    "Short-session results can differ widely from the long-term average"
+    "Max win of 1,200x is low for a high-volatility jackpot game",
+    "Official page does not explain how Moving Cash Out works",
+    "Cluster Collector and Sticky to Infinity are named but not described",
+    "No trigger rules or respin counts published"
   ],
   "image": "/thumbs/wazdan/24-coins.webp",
   "related": [],
@@ -50,8 +55,8 @@
     "https://wazdan.com/games/24-coins"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

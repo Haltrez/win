@@ -13,7 +13,8 @@
     "paylines",
     "jackpot",
     "money-collect",
-    "ante-bet"
+    "ante-bet",
+    "gamble"
   ],
   "themes": [
     "classic",
@@ -22,7 +23,7 @@
   "features": [
     {
       "name": "Sticky Cash Out",
-      "description": "A boosted Cash Out that stays on the reels to build prizes."
+      "description": "A boosted version of the Cash Out feature, which Wazdan calls its most rewarding yet."
     },
     {
       "name": "3,500x Grand Jackpot",
@@ -30,19 +31,23 @@
     },
     {
       "name": "Chance Level",
-      "description": "Multiply your bet for better odds."
+      "description": "An optional Chance Level setting."
     }
   ],
-  "review": "Hot Slot: 777 Cash Out Grand Diamond Edition is a retro Wazdan slot built around one feature. A retro Hot Slot game built around Sticky Cash Out, in what Wazdan calls its most rewarding version of the feature. Rather than waiting for a separate bonus, the action stays in the base game, with Cash Out labels sticking around to build up prizes.\n\nThe Grand Jackpot is 3,500x, a big number for a retro sevens game, and Chance Level lets you multiply your bet to improve your odds. High volatility, 96.15% RTP. Wazdan's page is light on exact rules, so spin the demo first to see how often Cash Out comes into play. The free demo is the best way to see how often Cash Out comes into play.",
+  "review": "Hot Slot: 777 Cash Out Grand Diamond Edition is a retro Wazdan slot, and the free demo on this page is the simplest way to learn how its main feature behaves, because the official description stays very general.\n\nWazdan's info box lists 5 reels and 20 lines, which makes this a traditional line game rather than one of the studio's one-symbol-per-reel jackpot grids. It belongs to the Hot Slot series and keeps the classic sevens look, though Wazdan's own theme tag for it is Treasure.\n\nThe centrepiece is Sticky Cash Out, which Wazdan calls the most rewarding version of the feature yet and says is used here in a boosted form. Beyond the word \"sticky\", the page does not explain what the feature does, how it triggers or how its prizes are worked out, so watch it in the demo before drawing conclusions. The feature list also includes Jackpot Coins, again without detail, and the description sets the Grand Jackpot at 3,500x the player's bet.\n\nChance Level is in the feature list too, but this page only calls it a way to control your gameplay; it does not say what it improves in this game or which multiplier steps are available. The other listed extras are Volatility Levels, Ultra Fast Mode and a Gamble Feature. No Buy Feature appears in the list.\n\nOn the numbers, Wazdan prints a 96.15% RTP, high volatility and a 3,500x maximum win, matching the stored data.\n\nThis suits players who like retro fruit-and-sevens slots but want a bigger ceiling than a plain classic game. It is less suited to anyone who wants to know exactly how a feature works before playing, since the studio's page leaves the mechanics vague.\n\nInside the series, [Hot Slot: 777 Hold the Jackpot](/slots/wazdan/hot-slot-777-hold-the-jackpot) is also high volatility but runs on 10 lines with a 1,500x top prize and a Hold the Jackpot respin round instead of Sticky Cash Out. [Hot Slot: 777 Diamond Crown](/slots/wazdan/hot-slot-777-diamond-crown) is rated medium-high volatility and reaches 5,000x.\n\nThe honest downside is the lack of published rules: without a clear explanation of Sticky Cash Out or Jackpot Coins, you have to learn the game by spinning it, and high volatility means a short demo session may not show the feature at its best.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/hot-slot-777-cash-out-grand-diamond-edition",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "3,500x Grand Jackpot, a high ceiling for a retro sevens game",
+    "Sticky Cash Out in what Wazdan calls its most rewarding version yet",
+    "Plain 5-reel, 20-line layout that is quick to read",
+    "Gamble Feature and Ultra Fast Mode listed as extras"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "Official page does not explain how Sticky Cash Out or Jackpot Coins work",
+    "High volatility",
+    "No Buy Feature in the listed features",
+    "Chance Level's effect and multiplier steps are not stated for this game"
   ],
   "image": "/thumbs/wazdan/hot-slot-777-cash-out-grand-diamond-edition.webp",
   "related": [
@@ -57,8 +62,8 @@
     "https://wazdan.com/games/hot-slot-777-cash-out-grand-diamond-edition"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

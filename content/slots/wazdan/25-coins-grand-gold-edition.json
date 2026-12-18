@@ -13,7 +13,9 @@
     "jackpot",
     "respins",
     "money-collect",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "gems"
@@ -32,16 +34,20 @@
       "description": "Mystery and Jackpot Mystery symbols stay on the reels until the next bonus ends."
     }
   ],
-  "review": "The biggest grid in Wazdan's Grand Gold Coins run, with 25 separate reels. Cash Infinity symbols stay on to make the bonus easier to reach, and Sticky to Infinity keeps Mystery and Jackpot Mystery symbols locked until the next bonus ends.\n\nThe bonus is Hold the Jackpot with a 2,500x Grand. Cluster Collectors gather values, and with Collect to Infinity they stay active through the next bonus. Very high volatility and a 96.13% RTP, so expect long gaps between bonuses.",
+  "review": "25 Coins Grand Gold Edition is a Wazdan slot that brings the Gold Edition upgrades to the Coins series on a 25-reel grid, and the free demo on this page is a good way to learn its layered collector features before playing for real.\n\nThere are 25 single-symbol reels and no paylines; Wazdan's info box lists 25 reels and 0 lines. Cash Infinity offers, in Wazdan's words, generous cash prizes and easier access to the bonus round. Sticky to Infinity lets Mystery and Jackpot Mystery symbols stay on the reels until the next bonus round ends, so what lands before the bonus can still matter inside it.\n\nThe bonus is Hold the Jackpot, which Wazdan says now has an increased maximum win of 2,500x the bet. The Cluster Collector gathers values, and in this edition it can be modified by special symbols. The main one is Collect to Infinity, which Wazdan calls a new addition to the series and which keeps Cluster Collectors active until the end of the next bonus round. Chance Level boosts your bet to increase the odds of triggering the bonus. The feature list also names Buy Feature, a Gamble Feature and Volatility Levels, without detail, and the page doesn't give trigger rules, respin counts or lower jackpot values.\n\nWazdan's page and the stored data agree: a 96.13% RTP, very high volatility and a 2,500x maximum win.\n\nIt suits players who enjoy building toward a bonus over several spins and like seeing collectors and sticky symbols carry over. It doesn't suit anyone looking for a steady base game, because the upgrades are aimed at the next Hold the Jackpot round rather than at immediate wins.\n\n[25 Coins x3000](/slots/wazdan/25-coins-x3000) uses the same 25-reel grid at high volatility with a 3,000x top prize, so it's the pick if you want a bigger ceiling with a lower volatility rating. [36 Coins Grand Gold Edition](/slots/wazdan/36-coins-grand-gold-edition) carries the same Gold Edition toolkit and 2,500x Grand onto 36 reels, also at very high volatility.\n\nThe honest downside is that this edition pairs a lower ceiling than 25 Coins x3000 with a higher volatility rating, so you take on more swing for less top-end potential.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/25-coins-grand-gold-edition",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Collect to Infinity keeps Cluster Collectors active until the next bonus ends",
+    "Sticky to Infinity carries Mystery and Jackpot Mystery symbols into the bonus",
+    "2,500x Grand Jackpot in Hold the Jackpot",
+    "Chance Level and a listed Buy Feature give some control over bonus access"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the long-term average"
+    "Very high volatility",
+    "Lower ceiling than 25 Coins x3000 despite a higher volatility rating",
+    "Official page gives no trigger rule, respin count or lower jackpot values",
+    "Base game mostly sets up the next bonus"
   ],
   "image": "/thumbs/wazdan/25-coins-grand-gold-edition.webp",
   "related": [],
@@ -49,8 +55,8 @@
     "https://wazdan.com/games/25-coins-grand-gold-edition"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

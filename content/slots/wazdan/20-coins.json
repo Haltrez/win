@@ -12,7 +12,9 @@
     "hold-and-win",
     "jackpot",
     "respins",
-    "ante-bet"
+    "ante-bet",
+    "gamble",
+    "bonus-buy"
   ],
   "themes": [
     "gems"
@@ -27,21 +29,24 @@
       "description": "Three levels (2x, 4x, 6x) for easier bonus access."
     },
     {
-      "name": "1,500x Grand Jackpot",
-      "description": "The top prize in Hold the Jackpot."
+      "name": "1,500x max win",
+      "description": "Max win as listed on the official page."
     }
   ],
-  "review": "20 Coins is an award-nominated slot from Wazdan's Coins series. It picked up Game of the Year and Rising Star nominations at the SlotsCalendar Awards 2024. It has 20 positions and a 1,500x Grand Jackpot.\n\nSticky to Infinity lets Mystery and Jackpot Mystery symbols stay until the end of the next bonus, so the base game slowly sets up a better Hold the Jackpot round. Cash Infinity does its usual job, and Chance Level comes in three levels, 2x, 4x and 6x, making the bonus easier to reach. High volatility, 96.18% RTP. A solid entry point into the Coins series. Play the 20 Coins demo free to see how Sticky to Infinity sets up the bonus.",
+  "review": "20 Coins is a Wazdan slot from the Coins series with 20 positions to fill, and the free demo on this page is a good way to see how its sticky symbols build up before you put money in.\n\nWazdan's info box lists 20 reels and no paylines, and the theme is Treasure. Like the rest of the series, the game revolves around Hold the Jackpot, Wazdan's respin bonus round, and the base game is mostly about getting there.\n\nThe feature that sets it apart is Sticky to Infinity. Mystery and Jackpot Mystery symbols can appear with it, and they stay until the end of the next bonus game, so the base game can set up a stronger start to the round that follows. Cash Infinity is listed as another source of big wins, though the page doesn't describe its mechanics in this title. Chance Level comes in three levels, labelled 2x, 4x and 6x, which Wazdan says make it a lot easier to access Hold the Jackpot. The page doesn't spell out the trigger rule, respin count or the lower jackpot values. The feature list also includes Buy Feature, a Unique Gamble Feature, Volatility Levels, Ultra Fast Mode and Energy Saving Mode.\n\nThe numbers are a 96.18% RTP, high volatility and a 1,500x maximum win, all printed on Wazdan's page and matching the stored data. The studio notes that 20 Coins earned nominations for Game of the Year and Rising Star Slot at the SlotsCalendar Awards 2024, and that the Coins series was nominated for Game Mechanic and Game Feature of the Year at the CasinoBeats Game Developer Awards 2024.\n\nIt suits players new to the Coins format who want the core loop without many extra symbol types. It is less suited to jackpot hunters, because 1,500x is a modest cap for high volatility.\n\n[30 Coins](/slots/wazdan/30-coins) is the larger follow-up: same high volatility and 1,500x ceiling, with Cluster Collectors added. [20 Coins Grand Gold Edition](/slots/wazdan/20-coins-grand-gold-edition) keeps the 20-position board, stays at high volatility and lifts the maximum to 2,000x, so check it if the ceiling matters to you.\n\nThe honest downside is the trade-off between risk and reward: high volatility and a single bonus route, capped at 1,500x.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/20-coins",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Sticky to Infinity keeps Mystery symbols until the end of the next bonus",
+    "Chance Level offers three clear levels: 2x, 4x and 6x",
+    "Simple Coins loop that is easy to learn",
+    "Buy Feature and Volatility Levels listed"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Modest 1,500x max win",
-    "Short-session results can differ widely from the long-term average"
+    "1,500x cap is modest for high volatility",
+    "Official page gives no trigger rule, respin count or lower jackpot values",
+    "No free spins; Hold the Jackpot is the only bonus",
+    "Page doesn't explain how Cash Infinity works in this title"
   ],
   "image": "/thumbs/wazdan/20-coins.webp",
   "related": [],
@@ -49,8 +54,8 @@
     "https://wazdan.com/games/20-coins"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

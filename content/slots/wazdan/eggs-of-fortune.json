@@ -13,7 +13,9 @@
     "paylines",
     "free-spins",
     "money-collect",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "gems"
@@ -32,16 +34,20 @@
       "description": "x2, x5 or x10 bet options increase the odds of features."
     }
   ],
-  "review": "Jewelled eggs on five lines, with a 5,000x max win and Wazdan's highest volatility rating: Extreme. Two Cash Out features in the base game give you two routes to bonus prizes on any spin.\n\nCollector symbols and Countdown Boosters build towards Free Spins, where the collected values pay. Chance Level has three settings (x2, x5 and x10 the bet) that make features more likely at a higher cost. 96.12% RTP. Very swingy, so take plenty of demo spins first.",
+  "review": "Eggs of Fortune is a Wazdan slot with jewelled eggs on five reels and five paylines, and the free demo on this page is the simplest way to see how its two Cash Out features and Collector-driven free spins fit together.\n\nThe base game pays on five lines, a small number by modern standards, so line wins alone are not the attraction. What Wazdan adds is a pair of Cash Out features. The studio says having two of them doubles the chances of winning bonus prizes in the base game, which gives ordinary spins a second job besides setting up the bonus.\n\nThe bonus is a Free Spins round. Wazdan says Countdown Boosters and Collector symbols work together to build momentum toward it, and the feature list also names Collect to Infinity and a Scatter symbol. The official page doesn't explain how many Scatters start the round, how many spins you get or whether it retriggers, so the in-game rules in the demo are the place to check. Chance Level lets you double your stake, multiply it by five or go tenfold, and Buy Feature and a Gamble Feature appear in the feature list without further detail.\n\nThe numbers: Wazdan prints a 96.12% RTP and a maximum win of 5,000x the bet. Its info box rates the volatility as Extreme; this site has no level above very high, so that is how we file it.\n\nThis is for players who are comfortable staking a session on one big round and who like collector mechanics. It is wrong for anyone on a small bankroll or anyone who wants steady small hits, because an Extreme rating means results swing hard from spin to spin.\n\n[Sizzling Eggs Grand Platinum Edition](/slots/wazdan/sizzling-eggs-grand-platinum-edition) is the clear sibling: the same five-line layout, Collector symbols in Free Spins and a Cash Out in the base game, with a 4,000x ceiling. Eggs of Fortune's page adds a second Cash Out and Countdown Boosters, and its top prize goes to 5,000x.\n\nThe honest downside is the volatility itself: with an Extreme rating, a session can run its whole length without the Free Spins round ever arriving, and five lines don't give the base game much to fall back on.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/eggs-of-fortune",
   "pros": [
-    "Solid 5,000x win ceiling",
-    "Free demo available on the Wazdan website"
+    "5,000x maximum win on Wazdan's page",
+    "Two separate Cash Out features in the base game",
+    "Collectors and Countdown Boosters build toward the Free Spins round",
+    "Chance Level options at 2x, 5x and 10x the stake"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the long-term average"
+    "Wazdan rates the volatility Extreme",
+    "Only five paylines in the base game",
+    "Official page gives no scatter count, spin count or retrigger rule",
+    "Chance Level multiplies the cost of every spin"
   ],
   "image": "/thumbs/wazdan/eggs-of-fortune.webp",
   "related": [],
@@ -49,8 +55,8 @@
     "https://wazdan.com/games/eggs-of-fortune"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

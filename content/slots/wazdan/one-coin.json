@@ -13,7 +13,8 @@
     "jackpot",
     "respins",
     "multipliers",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy"
   ],
   "themes": [
     "gems"
@@ -32,17 +33,20 @@
       "description": "The top prize in Hold the Jackpot."
     }
   ],
-  "review": "One Coin is the strangest slot in Wazdan's Coins series. The whole thing plays on a single reel. It sounds limiting, but everything still revolves around Hold the Jackpot, with the series' usual build-up squeezed into one column.\n\nThe extra twist is the Mystery Multiplier, a Bonus symbol that can multiply your bonus round wins by up to 10x. The Grand Jackpot is 500x, and Chance Level helps you get into the bonus more easily. Medium volatility, 96.17% RTP. It picked up three industry award nominations, and it's worth a look just to see how different it feels from the bigger-grid Coins games. Play the One Coin demo free just to see how a one-reel game works.",
+  "review": "One Coin is a Wazdan slot that squeezes the Coins series onto a single reel, and the free demo on this page is the quickest way to see how a one-reel jackpot game actually plays.\n\nWazdan's info box lists 1 reel and 0 lines, and the page says the game is played entirely on that single reel, with Hold the Jackpot, the series' signature bonus, still at its heart. Wazdan calls it the most extraordinary gameplay since the first Coins game, and the page notes three industry award nominations without naming them.\n\nHold the Jackpot is the respin bonus where the Grand Jackpot of 500x the bet sits. The extra twist is the Mystery Multiplier, a Bonus symbol included in the bonus round that can multiply your bonus round wins by up to 10x. The page does not say how the multiplier value is picked, what triggers the bonus or how many respins you get, so check those in the demo's rules.\n\nWazdan says the Chance Level options make it easier to get into the bonus round and aim for the Grand Jackpot; the multiplier steps aren't listed on the page. Buy Feature, Ultra Fast Mode and Volatility Levels are also in the feature list.\n\nThe published figures are a 96.17% RTP, medium volatility and a 500x maximum win, all matching the stored data. That medium rating sits below the high rating of 20 Coins, linked further down.\n\nIt suits players who want a quick, unusual jackpot game with a less aggressive volatility rating than 20 Coins, and who like the idea of a multiplier inside the bonus. It does not suit anyone after a big top prize.\n\n[Bumba Meu Boi Coin](/slots/wazdan/bumba-meu-boi-coin) shares the 500x ceiling but is rated medium-high volatility and uses a two-layer reel layout. [20 Coins](/slots/wazdan/20-coins) is a more conventional take on the series, rated high volatility with a 1,500x top prize.\n\nThe honest downside is the ceiling: even with the Mystery Multiplier, the most One Coin can pay is 500x, which is small next to the larger Coins grids. A single reel also gives the base game very little to look at between bonus attempts.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/one-coin",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Single-reel layout unlike anything else in the Coins series",
+    "Mystery Multiplier can multiply bonus round wins by up to 10x",
+    "Medium volatility rating, lower than the high-rated 20 Coins",
+    "Buy Feature and Chance Level listed for easier bonus access"
   ],
   "cons": [
-    "Modest 500x max win",
-    "Short-session results can differ widely from the long-term average"
+    "Max win capped at 500x",
+    "One reel leaves little going on in the base game",
+    "No trigger rule or respin count on the official page",
+    "Chance Level multiplier steps are not published"
   ],
   "image": "/thumbs/wazdan/one-coin.webp",
   "related": [],
@@ -50,8 +54,8 @@
     "https://wazdan.com/games/one-coin"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

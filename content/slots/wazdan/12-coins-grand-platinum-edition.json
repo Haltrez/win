@@ -12,7 +12,8 @@
     "hold-and-win",
     "respins",
     "jackpot",
-    "ante-bet"
+    "ante-bet",
+    "gamble"
   ],
   "themes": [
     "classic"
@@ -31,16 +32,20 @@
       "description": "Bet multiplication options that make the Hold the Jackpot round easier to trigger."
     }
   ],
-  "review": "12 Coins Grand Platinum Edition is a Wazdan slot in the Coins series with a compact grid and a Hold the Jackpot bonus paying up to 2500x. Wazdan lists a 96.15% RTP and high volatility. The Chance Level mechanic has been strengthened in this edition so the bonus round is easier to reach, and Cash Infinity symbols add value spin by spin.\n\nThe new element is Cash Out, a way to take prizes in the base game without waiting for the bonus. The Hold the Jackpot round itself works like the rest of the series: symbols lock, respins reset with each new symbol, and filling the grid pays the Grand Jackpot. Wazdan's demo runs on its own site, so the free demo link opens there. It suits players who want a shorter, smaller-grid Coins game with the same jackpot ceiling as the bigger editions.",
+  "review": "12 Coins Grand Platinum Edition is a Wazdan slot from the Coins series, and the free demo on this page shows how this edition's added base-game feature fits around the familiar jackpot bonus.\n\nWazdan's info box lists 12 reels and 0 lines. The page describes this release as building on the series and its previous versions with new elements, and it names two specific changes: a Cash Out feature added to the base game, and a Hold the Jackpot round whose win potential has been raised to a Grand Jackpot of up to 2,500x the bet.\n\nHold the Jackpot is the respin bonus at the centre of the Coins games, and Cash Infinity sits alongside it as a feature Wazdan says delivers rewards and injects more energy into the game. Cash Out is described as a way to gain prizes outside of the bonus round, but the page does not explain how it triggers or how its prizes are set. There is also no trigger rule, respin count or lower jackpot value on the page, so look at the demo's paytable for those details.\n\nWazdan says Chance Level has been amplified in this edition, making Hold the Jackpot even easier to trigger, though the multiplier steps aren't printed here. Volatility Levels and a Gamble Feature also appear in the feature list; no Buy Feature is listed.\n\nThe figures are a 96.15% RTP, high volatility and a 2,500x maximum win, all printed by Wazdan and matching the stored data.\n\nIt suits players who like a compact grid and want something to watch for between bonuses through Cash Out. It is less suited to anyone who wants detailed rules up front, or a game with free spins.\n\nWithin the 12-reel family, [12 Coins Grand Diamond Edition](/slots/wazdan/12-coins-grand-diamond-edition) is also high volatility but lifts the ceiling to 5,000x. [16 Coins Grand Platinum Edition](/slots/wazdan/16-coins-grand-platinum-edition) shares the Platinum label and the 2,500x top prize on a 16-reel layout.\n\nThe honest downside: an amplified Chance Level still means paying more per spin for better bonus odds, and with high volatility nothing ensures the bonus arrives within a short session. The page also leaves Cash Out unexplained, so its real contribution to the base game is something you can only judge in the demo.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/12-coins-grand-platinum-edition",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Grand Jackpot raised to 2,500x the bet in this edition",
+    "Cash Out adds a prize route outside the bonus round",
+    "Amplified Chance Level, which Wazdan says makes Hold the Jackpot easier to trigger",
+    "Compact 12-reel grid that is quick to follow"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "High volatility",
+    "Cash Out is named but its rules are not explained on the official page",
+    "No Buy Feature in the listed features",
+    "Smaller ceiling than the 5,000x Grand Diamond Edition of the same game"
   ],
   "image": "/thumbs/wazdan/12-coins-grand-platinum-edition.webp",
   "related": [],
@@ -48,8 +53,8 @@
     "https://wazdan.com/games/12-coins-grand-platinum-edition"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-23",
   "author": "editorial-team"
 }

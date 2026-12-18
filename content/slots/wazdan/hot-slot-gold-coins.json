@@ -13,7 +13,9 @@
     "hold-and-win",
     "jackpot",
     "respins",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "classic",
@@ -33,17 +35,20 @@
       "description": "Extra symbols aimed at more frequent base-game wins."
     }
   ],
-  "review": "Hot Slot: Gold Coins is a Wazdan slot that mixes two of its series. Two Wazdan series rolled into one: the retro Hot Slot reels and the Coins bonus. Special red Cash Infinity symbols lock onto the reels and keep you close to Hold the Jackpot, while new Hot Slot symbols are there to give the base game more frequent wins.\n\nThe Grand Jackpot is 750x, which is low for a Coins game, and Wazdan rates it medium volatility with a 96.15% RTP. That makes it a softer entry point than the high-volatility Coins titles. Chance Level lets you raise your bet for a better shot at the bonus. If Hot Slot: Diamond Coins feels like too much, this is the gentler version. Play the Hot Slot: Gold Coins demo free to get a feel for the bonus.",
+  "review": "Hot Slot: Gold Coins is a Wazdan slot that blends the retro Hot Slot series with the Coins hold-and-win format, and the free demo on this page gives you a feel for this medium-volatility take on the mix before you play for real.\n\nWazdan's info box lists 15 reels and 10 lines. The studio says brand-new Hot Slot symbols were added so the base game produces frequent wins, which is the main thing that stops it from being a pure wait for the bonus. Special red Cash Infinity symbols lock onto the reels and, in Wazdan's words, keep you closer to the Hold the Jackpot bonus round.\n\nHold the Jackpot is where the larger prizes sit, with a Grand Jackpot of 750x the bet at the top. The official page doesn't describe how many symbols trigger the round, how many respins it starts with or what the smaller jackpots pay, so look at the demo's paytable for those. Chance Level lets you customise the game by raising your bet for a better chance of triggering the bonus. Buy Feature, a Gamble Feature, Ultra Fast Mode and Volatility Levels are also on the feature list, without explanation.\n\nThe numbers printed by Wazdan match the stored data: a 96.15% RTP, medium volatility and a 750x maximum win.\n\nIt suits players who want the Coins bonus without the steeper swings of the high-volatility Coins games, and who accept a lower ceiling in exchange. It is a poor fit for anyone chasing big multiples of the stake, since 750x is low for a jackpot game.\n\nIts two series siblings make the trade-off clear. [Hot Slot: Platinum Coins](/slots/wazdan/hot-slot-platinum-coins) is rated high volatility with a 2,500x top prize, and [Hot Slot: Diamond Coins](/slots/wazdan/hot-slot-diamond-coins) is also high volatility with a 3,000x ceiling. Gold Coins is the calmer, lower-ceiling entry of the three.\n\nThe honest downside is that 750x cap: even a perfect run in Hold the Jackpot can't pay what the other Coins and Hot Slot games can, so the medium volatility comes with a hard limit on upside.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/hot-slot-gold-coins",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Medium volatility, the lowest of the Hot Slot Coins trio",
+    "New Hot Slot symbols aimed at frequent base-game wins, per Wazdan",
+    "Red Cash Infinity symbols lock on the reels and push toward the bonus",
+    "Chance Level and a listed Buy Feature give some control over bonus access"
   ],
   "cons": [
-    "Modest 750x max win",
-    "Short-session results can differ widely from the long-term average"
+    "750x Grand Jackpot is a low ceiling",
+    "Official page gives no trigger rule, respin count or lower jackpot values",
+    "No free spins; the respin round is the only feature route",
+    "Chance Level raises the cost of every spin"
   ],
   "image": "/thumbs/wazdan/hot-slot-gold-coins.webp",
   "related": [
@@ -58,8 +63,8 @@
     "https://wazdan.com/games/hot-slot-gold-coins"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

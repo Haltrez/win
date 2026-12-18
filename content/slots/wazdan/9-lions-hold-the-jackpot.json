@@ -12,7 +12,8 @@
     "hold-and-win",
     "jackpot",
     "respins",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy"
   ],
   "themes": [
     "asian",
@@ -29,20 +30,23 @@
     },
     {
       "name": "Chance Level",
-      "description": "Raise your bet to reach the bonus more often."
+      "description": "An optional Chance Level setting."
     }
   ],
-  "review": "9 Lions Hold the Jackpot is a Wazdan slot with lions, a starlit savannah and two bonus rounds. Hold the Jackpot is the familiar respin round where you chase the Grand, and the 9 Lions Bonus Game adds One Click 2 Grand, a direct shot at the top prize.\n\nCash Infinity and Chance Level are here as usual. The top prize is 750x, with high volatility and a 96.14% RTP. Its soundtrack earned a SiGMA East Europe Awards 2024 nomination, so it's worth playing with the sound on. Having two separate bonuses gives it more variety than most Wazdan jackpot games. Play the 9 Lions demo free with the sound on.",
+  "review": "9 Lions Hold the Jackpot is a Wazdan slot set under starlit skies, and the free demo on this page lets you try both of its bonus rounds without staking money.\n\nWazdan's info box lists 9 reels and 0 lines with an Oriental theme tag, while the description talks about a savannah adventure with mighty lions. The page also notes that the game's music and sound effects earned a nomination in the Best Game Sound Track 2024 category at the SiGMA East Europe Awards 2024.\n\nThere are two bonus rounds. In Hold the Jackpot, Wazdan says you spin Bonus symbols in pursuit of the Grand Jackpot. The 9 Lions Bonus Game is the second round and comes with the One Click 2 Grand mechanic. On its 12 Bells page Wazdan describes One Click 2 Grand as a way to win the Grand Jackpot with a click, but this page does not repeat or confirm the rules. Cash Infinity is pitched as a prize feature, again without rules. Trigger conditions, respin counts and lower jackpot values are not listed, so check the demo's paytable.\n\nChance Level is described only as the feature that guides players toward winnings. Bonus Matrix, Buy Feature, Ultra Fast Mode and Volatility Levels are also listed, without explanation.\n\nWazdan prints a 96.14% RTP, high volatility and a 750x maximum win, matching the stored data.\n\nIt suits players who like having two distinct bonus rounds and who care about sound design. It is a weak fit for anyone chasing big multiples, since 750x is a low cap for a high-volatility game.\n\n[12 Bells](/slots/wazdan/12-bells) is the closest match: also high volatility with a 750x top prize, Hold the Jackpot and a second bonus game with One Click 2 Grand, on 12 reels instead of 9. [Prosperity Reels](/slots/wazdan/prosperity-reels) shares the Oriental tag but uses 46,656 ways to win and reaches 2,100x.\n\nThe honest downside is the ceiling: high volatility means swings are part of the deal, yet the most either bonus round can pay is 750x. The thin rules on the official page also mean the 9 Lions Bonus Game has to be learned in the demo rather than read about first.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/9-lions-hold-the-jackpot",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Two bonus rounds: Hold the Jackpot and the 9 Lions Bonus Game",
+    "One Click 2 Grand mechanic in the second bonus round",
+    "Soundtrack nominated at the SiGMA East Europe Awards 2024",
+    "Buy Feature listed on the official page"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Modest 750x max win",
-    "Short-session results can differ widely from the long-term average"
+    "Max win capped at 750x despite high volatility",
+    "Official page does not explain the 9 Lions Bonus Game or Bonus Matrix",
+    "No trigger rules or respin counts published",
+    "Chance Level raises the stake on each spin"
   ],
   "image": "/thumbs/wazdan/9-lions-hold-the-jackpot.webp",
   "related": [],
@@ -50,8 +54,8 @@
     "https://wazdan.com/games/9-lions-hold-the-jackpot"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

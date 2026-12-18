@@ -12,7 +12,8 @@
   "mechanics": [
     "hold-and-win",
     "jackpot",
-    "respins"
+    "respins",
+    "bonus-buy"
   ],
   "themes": [
     "mythology"
@@ -28,19 +29,23 @@
     },
     {
       "name": "Extremely Light",
-      "description": "A lighter version that loads faster and runs smoothly on mobile."
+      "description": "A smoother, eco-friendly version aimed at mobile play."
     }
   ],
-  "review": "Power of Gods: Medusa Extremely Light is a phone-friendly Wazdan slot. A lighter, faster-loading version of Wazdan's Power of Gods: Medusa, made with mobile in mind. The gameplay is built around Sticky Bonus symbols that stay on the reels for up to 9 respins, raising your chance of triggering Hold the Jackpot.\n\nThat bonus can pay up to 2,500x your bet. High volatility, 96.18% RTP. The \"Extremely Light\" label is about the tech, not the maths: Wazdan made it smoother and less demanding on your phone. A good one if the full-size Wazdan games feel slow on your device, and the sticky symbols give the base game a bit of build-up between bonuses. Try the free demo on your phone to see how light it runs.",
+  "review": "Power of Gods: Medusa Extremely Light is a Wazdan slot built around one respin bonus, and the free demo on this page lets you try it before you stake anything.\n\nThe game belongs to Wazdan's long-running Power of Gods series and takes the Gorgon myth as its setting. Wazdan's info box lists 5 reels and 10 lines, so the layout is compact and familiar. The feature list names a Wild symbol, but the page doesn't explain how it behaves in this game.\n\nThe core mechanic is the Sticky Bonus symbol. According to Wazdan, these symbols stick to the reels for up to 9 re-spins, increasing your chances of activating the Hold the Jackpot bonus round. That gives the base game a short build-up: Bonus symbols hang around for a few spins while you wait to see whether enough of them gather to open the bonus. The page doesn't say how many Bonus symbols are needed, how many respins the bonus itself starts with or what the lower jackpots pay, so the in-game paytable is the place to check those details.\n\nHold the Jackpot is where the top prize sits, with wins of up to 2,500x the bet according to Wazdan. The feature list also names Buy Feature, Volatility Levels, Ultra Fast Mode and Energy Saving Mode, without describing them for this title.\n\n\"Extremely Light\" is Wazdan's label for a lighter build. The studio calls it an elegant, eco-friendly and smoother version and pitches the game as mobile-friendly, but the page doesn't say whether anything about the maths differs from the standard Medusa game.\n\nThe numbers are a 96.18% RTP, high volatility and a 2,500x maximum win, all printed on Wazdan's page and matching the stored data.\n\nIt suits players on phones who like a simple hold-and-win loop on a classic line layout. It is a poor fit for anyone who wants free spins or multipliers, since neither appears in the feature list.\n\nThe natural comparison is [Power of Gods: Valhalla Extremely Light](/slots/wazdan/power-of-gods-valhalla-extremely-light), the other light Power of Gods game on the site. It is also rated high volatility but tops out at 2,145x and uses a 16-reel layout instead of 10 lines.\n\nThe honest downside is that everything funnels into one bonus, and with high volatility a session can end before Hold the Jackpot lands.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/power-of-gods-medusa-extremely-light",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Sticky Bonus symbols stay for up to 9 re-spins to help open the bonus",
+    "Hold the Jackpot pays up to 2,500x the bet",
+    "Extremely Light build is pitched as smoother and mobile-friendly",
+    "Buy Feature and Volatility Levels appear in the feature list"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "High volatility, and the respin round is the only big-win route",
+    "Official page gives no trigger count, respin count or lower jackpot values",
+    "No free spins or multipliers listed",
+    "Page doesn't explain how this version differs from the standard Medusa game"
   ],
   "image": "/thumbs/wazdan/power-of-gods-medusa-extremely-light.webp",
   "related": [
@@ -50,8 +55,8 @@
     "https://wazdan.com/games/power-of-gods-medusa-extremely-light"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

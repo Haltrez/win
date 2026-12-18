@@ -13,7 +13,9 @@
     "free-spins",
     "expanding-symbols",
     "money-collect",
-    "ante-bet"
+    "ante-bet",
+    "gamble",
+    "bonus-buy"
   ],
   "themes": [
     "fantasy",
@@ -33,16 +35,21 @@
       "description": "Keeps a Collector active for the whole bonus."
     }
   ],
-  "review": "Book of Faith is a Wazdan book slot with a twist. In Free Spins, the expanding symbol fills whole reels like you'd expect, but then it shape-shifts into Bonus Cash symbols that Collectors above the reels can pick up.\n\nCollect to Infinity is the big one: land it below a Collector and that Collector keeps gathering prizes for the rest of the bonus. Together, those features take the max win to 5,000x. Chance Level lets you multiply your bet up to 6x to reach Free Spins more often. High volatility, 96.13% RTP. Its soundtrack won silver at the CasinoBeats Game Developer Awards 2024, so keep the sound on. Try the Book of Faith demo free to see the expanded symbols turn into cash.",
+  "review": "Book of Faith is a Wazdan slot that takes the classic book format and bolts collectors onto it, and the free demo on this page lets you see the shapeshifting symbols in action before you stake anything.\n\nWazdan's info box lists 5 reels and 10 lines, with the theme simply listed as Book. The base game is a standard line game, and the interesting part is Free Spins.\n\nDuring Free Spins an Expanding Bonus symbol works like the book feature you'd expect, filling whole reels. The twist is what happens next: once expanded, it shape-shifts into Bonus Cash symbols. Collector symbols sit above the reels and accumulate those values, paying them out after the Free Spins bonus. Each Collector runs on a countdown, but landing Collect to Infinity below a Collector raises its countdown to infinity, so it keeps gathering prizes as long as Free Spins is active. Wazdan says these features together allow wins of up to 5,000x the bet.\n\nChance Level lets you multiply your bet up to 6x to increase your chances of entering Free Spins. The feature list also includes a Scatter, Sticky to Infinity, Buy Feature, a Unique Gamble Feature, Volatility Levels and Ultra Fast Mode. The page doesn't say how many scatters trigger Free Spins, how many spins you get, or what Sticky to Infinity does here.\n\nThe numbers are a 96.13% RTP, high volatility and a 5,000x maximum win, all printed on Wazdan's page and matching the stored data. The game's soundtrack also won silver for Game Music/Soundtrack at the CasinoBeats Game Developer Awards 2024.\n\nIt suits book-slot fans who want something more involved than a single expanding symbol. It suits less well if you prefer straightforward rules, because the interplay between expanding symbols, Bonus Cash and Collectors takes a few bonus rounds to follow.\n\nThe cleanest comparison is [Magic Of The Ring](/slots/wazdan/magic-of-the-ring), Wazdan's older book game: also high volatility, with a 5,150x ceiling and a pure expanding-symbol free spins round without collectors. Book of Faith is the more modern take, with more moving parts and a similar top prize.\n\nThe honest downside is that nearly everything distinctive happens inside Free Spins, so with high volatility the base game can feel like a long wait for the part you came for.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/book-of-faith",
   "pros": [
-    "Solid 5,000x win ceiling",
-    "Free demo available on the Wazdan website"
+    "Expanding symbols shape-shift into Bonus Cash symbols in Free Spins",
+    "Collect to Infinity keeps a Collector working for the whole bonus",
+    "5,000x max win",
+    "Chance Level multiplies the bet up to 6x for better Free Spins odds",
+    "Soundtrack won silver at the CasinoBeats Game Developer Awards 2024"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "Almost all the action is locked inside Free Spins",
+    "Page doesn't give the scatter count or number of free spins",
+    "Feature interplay takes a while to understand",
+    "High volatility means long waits for the bonus are possible"
   ],
   "image": "/thumbs/wazdan/book-of-faith.webp",
   "related": [],
@@ -50,8 +57,8 @@
     "https://wazdan.com/games/book-of-faith"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

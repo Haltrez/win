@@ -13,7 +13,9 @@
     "jackpot",
     "respins",
     "money-collect",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "gems"
@@ -32,17 +34,20 @@
       "description": "The top prize in Hold the Jackpot."
     }
   ],
-  "review": "30 Coins is a Wazdan Coins slot with 30 positions to fill. The Grand Jackpot is 1,500x. Sticky to Infinity brings Mystery and Jackpot Mystery symbols that stay on the reels until the end of the next bonus, so the board fills up over time.\n\nCluster Collectors gather the values of neighbouring symbols, Cash Infinity keeps you working towards the bonus, and Chance Level lets you raise your bet for better odds. High volatility, 96.18% RTP. The Coins series was nominated for Game Mechanic and Game Feature of the Year at the CasinoBeats awards in 2024. A middle step between 20 Coins and 36 Coins. Try the 30 Coins demo free before choosing a Chance Level.",
+  "review": "30 Coins is a Wazdan slot from the Coins series with 30 positions on its board, and the free demo on this page is the easiest way to watch the board fill before you put any money in.\n\nWazdan's info box lists 30 reels and no paylines, because the game is built around symbols landing and sticking rather than lines. The theme is listed as Treasure. Everything points toward Hold the Jackpot, Wazdan's respin bonus, where the Grand Jackpot is worth 1,500x the bet.\n\nSeveral features feed that bonus. Sticky to Infinity introduces Mystery and Jackpot Mystery symbols that stay on the reels until the end of the next bonus round, so what lands during the base game can carry into the round that follows. Cluster Collector symbols collect the values of neighbouring symbols and add them together into one prize. Cash Infinity is described as helping you aim for the bonus round, and Chance Level lets you change your odds of reaching it, though the page doesn't list the levels or what they cost for this title.\n\nThe feature list also includes Buy Feature, a Gamble Feature, Ultra Fast Mode and Volatility Levels. The page doesn't give the trigger rule, the starting respin count or the lower jackpot values.\n\nWazdan prints a 96.18% RTP, high volatility and a 1,500x maximum win, matching the stored data. The studio also notes that the Coins series was nominated in two categories, Game Mechanic of the Year and Game Feature of the Year, at the CasinoBeats Game Developer Awards 2024.\n\nIt suits players who enjoy the slow build of a sticky board and like seeing collectors and mystery symbols interact. It is a poor match for anyone wanting free spins or a quick, simple game, and the 1,500x cap won't satisfy jackpot hunters.\n\n[20 Coins](/slots/wazdan/20-coins) is the smaller sibling, with the same high volatility and the same 1,500x ceiling on a 20-position board. [30 Coins Grand Gold Edition](/slots/wazdan/30-coins-grand-gold-edition) keeps the 30-position board and raises the ceiling to 2,500x at very high volatility.\n\nThe honest downside is that a bigger board doesn't mean a bigger top prize: 30 Coins caps out at the same 1,500x as 20 Coins, while still carrying high volatility.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/30-coins",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Sticky to Infinity carries Mystery symbols into the next bonus",
+    "Cluster Collectors add the values of neighbouring symbols together",
+    "1,500x Grand Jackpot in Hold the Jackpot",
+    "Buy Feature, Volatility Levels and Chance Level listed"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Modest 1,500x max win",
-    "Short-session results can differ widely from the long-term average"
+    "Same 1,500x cap as 20 Coins despite the larger board",
+    "High volatility, and the respin round is the main route to big wins",
+    "Page gives no trigger rule, respin count or Chance Level options",
+    "No free spins round"
   ],
   "image": "/thumbs/wazdan/30-coins.webp",
   "related": [],
@@ -50,8 +55,8 @@
     "https://wazdan.com/games/30-coins"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }
