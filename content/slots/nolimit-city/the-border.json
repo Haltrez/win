@@ -37,15 +37,18 @@
       "description": "A paid assured scatter."
     }
   ],
-  "review": "A 6x6 cluster game with nearly every xMechanic. Clusters of five or more win and are destroyed, and xBomb wilds clear their neighbours and add +1 to the multiplier for the next collapse. Boosted xRip guarantees a scatter on reel 1 for 50% extra.\n\nxWays, xSplit, xNudge and xCluster all show up. Extreme volatility, 44,288x max.",
+  "review": "The Border is a Nolimit City slot about cartel kingpins and trigger-happy patrol agents on either side of a wall, and the free demo on this page runs the complete game, so you can try it before deciding.\n\nThe game uses a 6x6 grid with cluster pays: five or more matching symbols touching horizontally or vertically form a win, the winning symbols are destroyed and new ones drop in. xBomb Wilds explode and remove adjacent symbols except Scatters and xNudge symbols, raising the win multiplier for the next collapse by one, or more if it has been split. The xNudge Cluster Wild nudges up and down while it is part of a winning cluster and adds +1 to the win multiplier for every symbol it moves over. Boosted xRip costs an extra 50% per spin and puts a Scatter on reel 1, but while it is active, wins below the base bet pay nothing.\n\nSix Scatters trigger 10 Mule Spins, where an xWays in a cluster win infects the cluster symbols on the same reel, splitting them into two or four. Extra Scatters upgrade the round to Coyote Spins and add two spins each. Seven or more Scatters go straight to Coyote Spins, 12 spins plus two per extra Scatter, where xWays infect every cluster symbol, xBombs add value to surviving symbols with an xX indicator, and the win multiplier never resets. In both rounds xCluster adds +1 for each unique cluster after the first in one avalanche. Bonus buys range from 98x to 914x the bet and may be removed in some regulated markets.\n\nThe RTP is 96.17%, Nolimit's volatility meter reads Extreme (very high in our data) and the max win is 44,288x. The studio prints a hit frequency of 29.58 per cent, free spins about once in 260 spins on average and a max-win probability of 1 in 44 million.\n\nIt suits players who enjoy a busy grid and a multiplier built through collapses, not anyone who wants simple line wins or has a small bankroll.\n\n[Pearl Harbor](/slots/nolimit-city/pearl-harbor) is another cluster game with xBombs, on a bigger 7x7 grid with a 41,127x cap, while [Tsar Wars](/slots/nolimit-city/tsar-wars) is a 6x6 cluster alternative rated high rather than very high volatility in our data.\n\nThe honest downside is how much rule-reading it takes: with five xMechanics interacting, it is hard to tell why a collapse paid what it did.",
   "pros": [
-    "Very high 44,288x win ceiling",
-    "Full game playable in the official free demo"
+    "Studio-printed hit frequency of 29.58 per cent and a max-win probability of 1 in 44 million",
+    "Coyote Spins keep the win multiplier from resetting for the whole round",
+    "xNudge Cluster Wilds and xBombs both feed the same win multiplier",
+    "44,288x max win with 96.17% RTP"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Extreme volatility on Nolimit's own meter",
+    "Boosted xRip adds 50% to the stake and voids wins below the base bet",
+    "Five interacting xMechanics make results hard to follow",
+    "Bonus buys cost up to 914x and may be removed in some regulated markets"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=TheBorder&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/the-border.webp",
@@ -54,8 +57,8 @@
     "https://nolimitcity.com/games/the-border"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -31,14 +31,19 @@
       "description": "A classic layout."
     }
   ],
-  "review": "An early, Asian-themed Nolimit game. Land three matching symbols on one reel and Dragon Nudge reveals a stacked dragon wild there and respins the rest.\n\nThree or more scatters start Lucky Respins, where scatters walk left each spin and get collected as they leave the reels. Medium volatility, 6,015x max and 96.48% RTP. Gentle and easy to read – good for a calm session.",
+  "review": "Coins of Fortune is a Nolimit City slot set in a neon-lit south-east Asian city full of mythical creatures, and the free demo on this page lets you try its two respin features without spending anything.\n\nThe official page lists five reels of three rows, and there's no conventional free spins round in the rules. Everything runs through respins. Dragon Nudge triggers when the same three symbols land on one reel. That reel reveals a stacked Dragon Wild overlay and the game respins. The Dragon Wild moves downward with each respin, and any additional Dragon Nudge prolongs the respin mode, so one reel of matching symbols can turn into a short chain.\n\nThree or more scatters award Lucky Respins. During these, every scatter walks left and is collected once it moves outside the reel area. The win multiplier increases for every third scatter collected, and any Dragon Nudge that triggers during Lucky Respins turns into coins for what the page calls one massive multiplier bump.\n\nThe official page lists a 96.48% RTP, a hit frequency of about 28 per cent and a 6,015x max win. Its data block also gives a \"Free Spins\" figure of 1 in 19 spins; the rules describe only respins, so it isn't clear which feature that number covers. No max win probability is printed. The medium volatility rating is the site's stored figure, since Nolimit City shows volatility only as a graphic.\n\nIt suits players who like features that start from the base game and a multiplier that climbs as scatters are collected. Players who want a proper bonus round with a set number of free spins won't get one.\n\n[Hot Nudge](/slots/nolimit-city/hot-nudge) came out a month later and also leans on nudging, with Hot Wilds that grow a multiplier and a 2,413x cap, while [Casino Win Spin](/slots/nolimit-city/casino-win-spin) is another respin-driven 5x3, with a 2,000x ceiling.\n\nThe honest downside is that the rules give no numbers for the multiplier steps or the coin bump, so only the demo shows what a collected scatter or a converted Dragon Nudge is actually worth.",
   "pros": [
-    "Solid 6,015x win ceiling",
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "Dragon Nudge respins from three matching symbols on one reel",
+    "Additional Dragon Nudges prolong the respins",
+    "Lucky Respins multiplier rises with every third collected scatter",
+    "Dragon Nudges turn into coins for a multiplier bump during Lucky Respins",
+    "6,015x max win on the official page"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "No conventional free spins round",
+    "Multiplier steps and the coin bump aren't quantified on the official page",
+    "The data block's 1 in 19 free spins figure doesn't match a named feature",
+    "Plain 5x3 layout with no base game modifiers beyond Dragon Nudge"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=CoinsOfFortune&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/coins-of-fortune.webp",
@@ -47,8 +52,8 @@
     "https://nolimitcity.com/games/coins-of-fortune"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

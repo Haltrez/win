@@ -34,15 +34,19 @@
       "description": "Filling a row upgrades the collected symbols."
     }
   ],
-  "review": "A 6x6 jungle with xPays: when symbols land next to each other on the first three reels, non-winners vanish and drop again, and wins grow as more symbols connect.\n\nColossal 2x2 and 3x3 symbols can carry multipliers up to 500x, with wilds filling the gaps beneath them, and filling a whole row upgrades the collected symbols. Medium volatility, 12,683x max.",
+  "review": "Monkey's Gold xPays is a Nolimit City slot set in a jungle temple on a 6x6 grid, and the free demo on this page runs the complete game, which is the easiest way to understand its unusual xPays win system before you play for money.\n\nThere are no ordinary paylines to follow. xPays is triggered when symbols land adjacent on the first three reels. Non-winning symbols then disappear and new ones drop in, and the win grows whenever the new symbols connect. The payout is the number of collected symbols multiplied by the symbol value. Colossal 2x2 and 3x3 symbols carry multipliers of up to 500x and count as several symbols, and any empty space underneath a colossal symbol is filled with wilds, which inherit symbol multipliers. When an entire row is filled, all collected symbols are upgraded to a higher-paying symbol, while top-value symbols get a bigger symbol multiplier instead.\n\nThree bonus symbols start Monkey's Gold Free Spins with 10 spins, and every extra bonus symbol adds 3 more. The round brings in the Vine Multiplier, a sticky multiplier that grows for every row that is filled. Before the round starts, a dice roll sets its starting value and the step it climbs by: x1, x2 or x3. The free spins can also be bought through the Nolimit Bonus, which the studio says may be removed in some regulated markets.\n\nNolimit City prints a 96.02% RTP, a maximum payout of 12,683x the bet, a hit frequency of about 23 per cent and free spins at 1 in 188 spins. Volatility is medium.\n\nIt suits players who enjoy cascading, collection-style mechanics and like watching a single spin build over several drops. Anyone who wants simple line wins they can read at a glance may find xPays confusing at first.\n\n[Milky Ways](/slots/nolimit-city/milky-ways), released the same year, is also medium volatility but uses classic ways on a 5x3 grid with respins in the bonus and a lower 5,664x cap. [Space Donkey](/slots/nolimit-city/space-donkey) is a later 6x6 cascading game with high volatility and a 14,649x max.\n\nThe honest downside is that the bonus depends heavily on the dice: a round whose Vine Multiplier steps up by x1 climbs in much smaller increments than one that steps up by x3.",
   "pros": [
-    "High 12,683x win ceiling",
-    "Lower volatility suits longer, steadier sessions",
+    "Distinctive xPays system that keeps a win growing over several drops",
+    "Colossal symbols with multipliers up to 500x, with wilds filled in underneath",
+    "Sticky Vine Multiplier in free spins grows with every filled row",
+    "High 12,683x ceiling for a medium-volatility game",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "xPays takes a while to understand compared with line or ways games",
+    "Vine Multiplier step is set by a dice roll you cannot influence",
+    "Feature buy may be removed in some regulated markets",
+    "Only 10 starting free spins"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=MonkeysGold&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/monkeys-gold.webp",
@@ -51,8 +55,8 @@
     "https://nolimitcity.com/games/monkeys-gold"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

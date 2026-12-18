@@ -28,13 +28,20 @@
       "description": "More FS symbols give free spins with more frequent Lightning."
     }
   ],
-  "review": "Classic sevens with Hacksaw's cascade treatment. Land a Lightning symbol with a win and the Cascade Counter switches on: every removed non-winning symbol adds to a multiplier, and the final win gets multiplied once the cascades finish. Epic Lightning adds another multiplier on top.\n\nThree FS give 10 spins with more Lightning, four give 10 with Lightning every spin, five unlock the top bonus. Old-school symbols, modern maths.",
+  "review": "Superstar Sevens is a Hacksaw Gaming slot that puts classic sevens into a cascading game, and the free demo on this page runs the complete game, so you can learn how the Cascade Counter works before you play for money.\n\nThe stored data lists cascades, multipliers and free spins, and the official page does not state a grid size or win type. The central feature is the Cascade Counter. It switches on when a Lightning symbol lands on the same spin as a win. Once active, every removed non-winning symbol is converted into a multiplier value, and each removed symbol also adds to an additive multiplier. When all wins and Super Cascades are finished, the final win is multiplied by that value. An Epic Lightning symbol goes further: if it lands while there is a win in the Total Win Bar, an extra multiplier is activated on top.\n\nThere are three bonus games, all with 10 free spins. Three FS scatters start Reel Charge, with an increased chance of Lightning symbols. Four start Lucky Strike, where a Lightning symbol lands on every spin. Five start the hidden Juicy Joltz, which has a Lightning symbol on every spin as well as a progressive Total Win Bar. The official page does not describe retriggers or a bonus buy.\n\nHacksaw's page prints no RTP, volatility or maximum win, and the site has no stored max win for this game, so check the in-game information screen for the current figures. The medium volatility rating shown here comes from independent slot databases, not from the studio.\n\nIt suits players who like classic symbols but want more going on than a three-reel fruit game. It is a weaker fit for anyone who wants to know the ceiling before they start.\n\n[Max Win Machine](/slots/hacksaw-gaming/max-win-machine) goes the other way, with Lucky Sevens, no features at all and a 10,000x top prize. [Vending Machine](/slots/hacksaw-gaming/vending-machine) is closer in spirit, using lightning bolts to switch on multiplier rows.\n\nThe honest downside is that the Cascade Counter needs a Lightning symbol and a win on the same spin; without that pair, cascading wins are paid without the counter's multiplier, and the official page gives no figure for how high that multiplier can climb.",
   "demoUrl": "https://static-live.hacksawgaming.com/2138/{version}/index.html?language=en&channel=desktop&gameid=2138&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "pros": [
+    "Cascade Counter turns removed symbols into a win multiplier",
+    "Epic Lightning adds an extra multiplier on top",
+    "Lucky Strike lands a Lightning symbol on every free spin",
+    "Juicy Joltz adds a progressive Total Win Bar",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "No max win, RTP or volatility published on the official page",
+    "Volatility shown is a third-party figure",
+    "Counter needs a Lightning symbol and a win on the same spin",
+    "Grid size and win type not stated on the official page"
   ],
   "image": "/thumbs/hacksaw-gaming/superstar-sevens.webp",
   "related": [],
@@ -42,8 +49,8 @@
     "https://www.hacksawgaming.com/games/superstar-sevens"
   ],
   "verified": true,
-  "lastVerified": "2026-11-11",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-11",
   "author": "editorial-team",
   "volatilitySource": "third-party"

@@ -29,13 +29,19 @@
       "description": "Bonus rounds with more Sun Ray activity."
     }
   ],
-  "review": "A bright, pastel cluster-style game where Sun Ray Frames reshape the grid. A frame lands on a low, high or wild symbol at the start of a spin, then spreads up and down, sideways, or in all four directions, turning everything in its path into that symbol.\n\nA four-way frame on a wild is the dream – it can paint a cross of wilds right through the grid. Free spins push the odds towards more and stronger frames. 10,000x max, and a nice change from Hacksaw's grittier games.",
+  "review": "Sun Princess is a Hacksaw Gaming slot with a bright, sunlit fantasy look, and the free demo on this page runs the complete game, so you can watch the Sun Ray Frames spread before you play for money.\n\nIt pays in clusters on a 7x7 grid, according to the stored data. A Sun Ray Frame can land on a low-paying, high-paying or Wild symbol at the start of a spin, and only one can land per spin. It activates after that spin's wins are paid and spreads in straight lines to the edges of the grid: a vertical frame goes up and down, a horizontal one left and right, and a four-way frame in all four directions. Every symbol along the way turns into the framed symbol, and the new clusters then pay. When a ray crosses a Wild, that Wild gains an additive 2x multiplier, rising by 2x each time it is hit, and several Wild multipliers add together before applying to the whole win.\n\nThe Chain Reaction keeps it going. If a ray passes over a symbol of the same type it landed on, a new frame appears there and spreads again, and this can continue until the grid is full.\n\nThree FS scatters start Solaris Grove, 10 free spins with better chances of Sun Ray Frames. Four start Sunfire Palace, where any Wild hit by a ray gets a 2x multiplier and becomes sticky until the bonus ends, growing by 2x with every further hit. Five start the hidden Golden Eclipse, which keeps those rules and lands at least one Sun Ray Frame on every spin. Two FS during a bonus add two spins and three add four.\n\nHacksaw's page prints no RTP, volatility or maximum win. The stored max win is 10,000x, and the medium volatility rating comes from independent slot databases rather than the studio.\n\nIt suits players who like transforming grids and visible chain reactions. It is a poor fit for anyone who prefers a plain cluster game where symbols simply fall.\n\n[Munchy Milo](/slots/hacksaw-gaming/munchy-milo) uses almost the same frame-and-chain idea in a space setting on a 7x7 grid, and [Rainbow Princess](/slots/hacksaw-gaming/rainbow-princess) is another princess-themed cluster game, built on cascades and multiplier frames.\n\nThe honest downside is that only one Sun Ray Frame can land per spin, so a spin without a frame is a plain cluster spin.",
   "pros": [
-    "High 10,000x win ceiling",
+    "Sun Ray Frames can repaint whole rows and columns",
+    "Chain Reactions can keep spreading until the grid is full",
+    "Wild multipliers grow by 2x every time a ray hits them",
+    "Sticky multiplier Wilds in Sunfire Palace and Golden Eclipse",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "Volatility is a third-party figure – Hacksaw doesn't publish one",
+    "No RTP or max win printed on the official page",
+    "Only one Sun Ray Frame can land per spin",
+    "Very close in design to Munchy Milo"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1914/{version}/index.html?language=en&channel=desktop&gameid=1914&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/sun-princess.webp",
@@ -45,8 +51,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

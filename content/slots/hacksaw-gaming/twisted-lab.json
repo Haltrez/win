@@ -31,13 +31,19 @@
       "description": "More RotoGrid activity in the bonus."
     }
   ],
-  "review": "A 5x5, 19-line mad lab where the whole grid rotates. A RotoGrid symbol lands with one to four charges, each turning the grid 90 degrees clockwise, with paylines recalculated after every turn – so a spin that looked dead can suddenly win.\n\nMr. Melker and Pat the Rat run the lab, with nods to other Hacksaw characters like Canny and the Chaos Crew. Rated 4/5 with a 15,000x max. One of the studio's most original ideas.",
+  "review": "Twisted Lab is a Hacksaw Gaming slot set in a mad scientist's laboratory, and the free demo on this page runs the complete game, which is the best way to understand a grid that keeps turning on its side.\n\nThe hosts are Mr Melker and his helper Pat the Rat, and the rhyme on the official page nods to Canny and the Chaos Crew. It plays on 5 reels and 5 rows with 19 paylines. The signature RotoGrid symbol lands with one to four charges, and each charge rotates the whole grid 90 degrees clockwise. Wins from the first drop are paid before the rotation, and the lines are checked again after every turn.\n\nRotations also break Oozing Beakers. Their ooze spills to the bottom of the grid and every covered position becomes wild. Purple beakers carry no multiplier, Blue ones add values from 2x to 100x, and Pink ones multiply by x2 to x10. When ooze spills over earlier ooze on the same reel the values combine, and Blue mixed with Pink makes a Green ooze whose multiplier becomes multiplying.\n\nThree FS scatters start Unleash the Ooze!, 10 free spins with an increased chance of RotoGrid symbols, FS symbols and beakers. The second bonus, The Twist of the Twisted!, transforms the game: only Blue and Pink Twisters, Collector symbols, RotoGrids and non-paying symbols appear. Each Twister shows four values up to 1000x and the one at the top counts, so every rotation changes them. Collectors gather the Twister values, the round runs on three lives that refill whenever Twisters or Collectors land, and at the end everything is added up and multiplied by the bet.\n\nHacksaw rates the volatility 4/5, which matches the stored high rating, and says the 15,000x maximum can be reached in all game modes. The official page does not print an RTP.\n\nIt suits players who want something genuinely different from a standard line game. It is a poor match for anyone who likes to read a result at a glance.\n\n[Chaos Crew](/slots/hacksaw-gaming/chaos-crew) shares the 5x5, 19-line layout without any rotation, while [Dr Zappo](/slots/hacksaw-gaming/dr-zappo) is another mad-scientist game that turns symbols wild with beams instead of ooze.\n\nThe honest downside is readability: with rotations, combining ooze and shifting Twister values, it can take a while to work out why a spin paid what it did.",
   "pros": [
-    "Very high 15,000x win ceiling",
+    "RotoGrid rotations re-check all 19 paylines after each turn",
+    "Oozing Beakers turn whole reel sections wild, with multipliers",
+    "Twister values up to 1000x in The Twist of the Twisted! bonus",
+    "15,000x maximum reachable in all game modes",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "Hacksaw rates the volatility 4/5",
+    "Hard to follow how a payout was built",
+    "No RTP printed on the official page",
+    "The Twist of the Twisted! ends once three lives pass without new Twisters or Collectors"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1514/{version}/index.html?language=en&channel=desktop&gameid=1514&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/twisted-lab.webp",
@@ -47,8 +53,8 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

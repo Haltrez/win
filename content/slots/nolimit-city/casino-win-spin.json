@@ -31,15 +31,19 @@
       "description": "Respins that get boosted until a win lands."
     }
   ],
-  "review": "An early, old-school Nolimit game on 5x3, with two features triggered by Hot Zones on reels 2 and 4. Matching symbols in both zones can trigger expanding wilds that cover whole reels.\n\nThe other feature is Spin 'til You Win: respins that keep going until a win lands, each failed spin boosting the next. Medium volatility, a 2,000x cap and 96.74% RTP. Gentle – nothing like what Nolimit's known for today.",
+  "review": "Casino Win Spin is a Nolimit City slot inspired by retro jukeboxes and classic fruit and 7 symbols, and the free demo on this page is the quickest way to learn how its two Hot Zones decide which feature you get.\n\nThe official page lists five reels of three rows. Both features are triggered through the WinSpin Hot Zones on reels 2 and 4. If the same type of symbol lands in both zones, the WinSpin feature, Spin 'til You Win, starts. If a Wild lands in a Hot Zone, Hot Zone Expanding Wilds starts instead.\n\nThere are two types of Wild, and both substitute for any other symbol. The Expanding Wild covers its whole reel after landing. A Wild in any Hot Zone turns all regular Wilds into Expanding Wilds, and Wilds in both Hot Zones also create an Expanding Wild on reel 3, which the page describes as a massive win.\n\nSpin 'til You Win awards respins that don't stop until there is a win, and each non-winning respin gives a bigger boost to the next one. At the first level the triggering symbols become Wild. The second level adds a random multiplier between x2 and x5. The third level adds a spreading Wild on reel 3.\n\nThe official page lists a 96.74% RTP, a hit frequency of about 28 per cent and a 2,000x max win. Its data block also gives a \"Free Spins\" figure of 1 in 26 spins, although the rules describe no free spins round, only these two Hot Zone features. No max win probability is printed. The medium volatility rating is the site's stored figure, since Nolimit City shows volatility only as a graphic.\n\nIt suits players who like old-school symbols and features that land straight from the base game. Anyone who wants a long bonus round or big multipliers will find it short on both.\n\n[Oktoberfest](/slots/nolimit-city/oktoberfest) uses a similar idea, with stacked wilds on reels 2 and 4 starting respins that always produce a win, and a 500x cap, while [Wixx](/slots/nolimit-city/wixx) is another respin-driven 5x3 where each crystal booster changes a single spin.\n\nThe honest downside is that Spin 'til You Win ends at the first win, however small, and the x2 to x5 multiplier only arrives after a respin has already missed.",
   "pros": [
-    "Above-average 96.74% RTP",
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "Two Hot Zones on reels 2 and 4 decide which feature starts",
+    "Expanding Wilds cover full reels",
+    "Wilds in both Hot Zones add an Expanding Wild on reel 3",
+    "Spin 'til You Win boosts each respin after a miss, up to a spreading Wild",
+    "Respins continue until a win lands"
   ],
   "cons": [
-    "Modest 2,000x max win",
-    "Short-session results can differ widely from the RTP"
+    "Spin 'til You Win ends at the first win, however small",
+    "2,000x max win",
+    "No free spins round, despite a free spins figure in the data block",
+    "The x2 to x5 multiplier only appears after a non-winning respin"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=CasinoWinSpin&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/casino-win-spin.webp",
@@ -48,8 +52,8 @@
     "https://nolimitcity.com/games/casino-win-spin"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

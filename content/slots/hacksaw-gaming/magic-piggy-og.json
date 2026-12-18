@@ -33,13 +33,19 @@
       "description": "Multiply one to five Bill Stacks by 2x–5x."
     }
   ],
-  "review": "The original 5x3 Magic Piggy, on a magic-show stage. Piggies are mystery symbols, and when a Magic Hat activates them, they all turn into the same thing – either wilds or Bill Stack cash prizes worth 1x to 500x, which add together.\n\nSometimes a piggy reveals a Multiplier Coin instead, multiplying one to five Bill Stacks by 2x to 5x. With a modest 2,500x cap and medium volatility, it's gentler than most Hacksaw games. 96.2% RTP. A nice relaxed demo.",
+  "review": "Magic Piggy OG is a Hacksaw Gaming slot that puts the studio's mystery pig on a classic 5x3 grid, and the free demo on this page runs the complete game, so you can see what a Magic Hat does to a screen of piggies before you play for money.\n\nWins pay on paylines. Magic Piggy symbols are mystery symbols that wait for a Magic Hat. When a Magic Hat lands, it decides what every Magic Piggy on the grid turns into and then becomes the same symbol itself. The piggies reveal either Wilds or Bill Stacks. Bill Stacks are cash prizes; in our data they range from 1x to 500x, and they are added together and multiplied by your bet. Sometimes a piggy reveals a Multiplier Coin instead, which multiplies one or more Bill Stacks; in our data that is one to five stacks at 2x to 5x.\n\nThree FS symbols start the Pig Bonus with 10 free spins. You collect Piggy Points, and landing the Magic Hat fills the reels with Magic Piggy symbols. Four FS start the Epig Bonus, also 10 free spins, where Piggy Points are progressive and do not reset when the Magic Hat triggers. In both bonuses, maxing out all the Piggy Point meters unlocks 10 extra free spins. Hacksaw's page does not mention a bonus buy.\n\nHacksaw rates the volatility 3 out of 5 and lists a 2,500x maximum win. The RTP is 96.20%, and the official page also lists a 94.18% version, so check the info screen wherever you play.\n\nIt suits players who want a lighter Hacksaw game with a small grid and one easy-to-follow mechanic. It does not suit anyone chasing the five-figure ceilings found elsewhere in the studio's catalogue.\n\n[Croco Clover](/slots/hacksaw-gaming/croco-clover) shares the 2,500x cap and a gentle pace but uses multiplier wilds and jackpot clovers, while [Le Bandit Hold & Win](/slots/hacksaw-gaming/le-bandit-hold-and-win) also stops at 2,500x with coin collection in Hold & Win rounds.\n\nThe honest downside is that everything hinges on the Magic Hat: piggies that land without one do nothing at all, and the 2,500x ceiling limits how far a strong reveal can go.",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "Magic Hat turns every Magic Piggy into the same symbol at once",
+    "Bill Stacks add together, and Multiplier Coins can boost several of them",
+    "Epig Bonus keeps Piggy Points between Magic Hat triggers",
+    "Maxing the Piggy Point meters unlocks 10 extra free spins",
+    "Volatility rated 3 out of 5 by Hacksaw"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "2,500x max win is low for Hacksaw",
+    "Piggies without a Magic Hat pay nothing",
+    "A 94.18% RTP version also exists",
+    "No bonus buy listed on the official page"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/2258/{version}/index.html?language=en&channel=desktop&gameid=2258&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/magic-piggy-og.webp",
@@ -49,8 +55,11 @@
     "In-game rules (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
-  "addedAt": "2026-11-09"
+  "addedAt": "2026-11-09",
+  "rtpVariants": [
+    94.18
+  ]
 }

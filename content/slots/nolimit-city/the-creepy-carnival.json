@@ -30,14 +30,19 @@
       "description": "The Star Spin adds wilds."
     }
   ],
-  "review": "A spooky fairground on 5x3 that's gentler than it looks. Three or more scatters start free spins that can retrigger up to 50 spins.\n\nThe clever bit is the Star Spin bar: every base-game win on high symbols gets stored, and later it awards a free spin with extra wilds using those symbols. Medium volatility, 1,595x max. Dark look, easy ride.",
+  "review": "The Creepy Carnival is a Nolimit City slot set in a sinister travelling fair, and the free demo on this page shows how its respin-on-every-win system works before you stake anything.\n\nThe official page lists five reels of three rows, and all symbols spin individually. In the studio's description, any win lets the winning symbols respin up to twice, a multiplier increases with each respin, and every wild symbol is sticky during the respins. That turns an ordinary line hit into a short sequence with a chance to grow.\n\nThe second base game feature is the Star Spin bar. Each base game win on a high symbol is stored in the bar, and when it is filled you get one free spin with extra wilds, using the symbols you have previously won on.\n\nThree or more scatters start the free spins. Scatters can retrigger the round, up to a total of 50 free spins. During free spins the game enables an extra 20 fixed betlines, applies an x5 multiplier to all wins, and keeps the same respin behaviour on every win.\n\nThe official page lists a 96.07% RTP, a hit frequency of about 24 per cent (1 in 4.11 spins) and a 1,595x max win; no max-win probability or free spins frequency is printed. The medium volatility rating is the site's stored figure, since Nolimit City shows volatility only as a graphic. No feature buy is listed.\n\nIt suits players who like features that grow out of ordinary wins rather than one rare trigger, and who want a horror theme in a gentler package. Players chasing large multipliers should note the 1,595x ceiling.\n\n[Tomb of Nefertiti](/slots/nolimit-city/tomb-of-nefertiti) uses a similar respin-on-win idea with sticky wilds and reaches 3,768x, while [Harlequin Carnival](/slots/nolimit-city/harlequin-carnival) keeps a carnival theme but adds xNudge wilds, a high volatility rating and a 5,861x cap.\n\nThe honest downside is the ceiling: even with an x5 multiplier on every free spins win and rising multipliers on respins, the official maximum is 1,595x the bet, so the features add momentum rather than a large top prize.",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
+    "Every win respins the winning symbols up to twice with a rising multiplier",
+    "Wilds stay sticky during respins",
+    "Star Spin bar turns stored high-symbol wins into a free spin with extra wilds",
+    "Free spins add 20 betlines, an x5 multiplier and retriggers up to 50 spins",
     "Full game playable in the official free demo"
   ],
   "cons": [
     "Modest 1,595x max win",
-    "Short-session results can differ widely from the RTP"
+    "No max-win probability or free spins frequency printed on the official page",
+    "Respin multiplier steps are not spelled out in the feature rules",
+    "Star Spin bar length is not stated on the official page"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=TheCreepyCarnival&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/the-creepy-carnival.webp",
@@ -46,8 +51,8 @@
     "https://nolimitcity.com/games/the-creepy-carnival"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

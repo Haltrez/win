@@ -36,13 +36,19 @@
       "description": "Double one row or all rows' multipliers."
     }
   ],
-  "review": "A lo-fi urban 35-liner with multiplier lights. Landing the lightning bolt switches on a multiplier row, which starts each spin at a random 2x to 10x.\n\nWins on an active row raise its multiplier by one for each winning symbol, a Multiplier Boost doubles a row, and the Epic Boost doubles every row. Wins across several active rows add their multipliers together. Rated 3/5, 5,000x max, top RTP 96.28%. Original idea, calmer mood than most Hacksaw.",
+  "review": "Vending Machine is a Hacksaw Gaming slot with a lo-fi, late-night city mood and a machine full of multiplier lights, and the free demo on this page runs the complete game, so you can watch the rows light up and go dark before playing for money.\n\nWins pay on 35 paylines, and the game revolves around Multiplier Lights. Landing a Lightning Bolt activates the matching multiplier row, and on each spin that row's multiplier starts at a random value from 2x to 10x. When a win includes symbols on an active row, the row multiplier is applied to it and rises by 1 for each winning symbol on that row. If a win uses symbols from several active rows, their multipliers are added together.\n\nBoost symbols push the values further. A Multiplier Boost doubles its row's multiplier, and the Epic Multiplier Boost doubles every row. A Blackout Skull does the opposite, switching off the row it lands on until another Lightning Bolt turns it back on. If a spin ends with no win, Remove & Cascade may trigger an extra cascade that clears all low-paying symbols for a second chance.\n\nThree FS symbols start Lo-Fi Spins with three active rows of Multiplier Lights, and the round lasts until every active light has gone out. Four FS start Spin & Chill with all five lights on, again ending only when they are all off. A Bonus Buy is available for either bonus, and BonusHunt FeatureSpins give five times the odds of triggering a bonus for 3x the stake.\n\nHacksaw rates the volatility 3 out of 5 and lists a 5,000x maximum win. The top RTP is 96.28%, with versions at 94.26%, 92.32% and 88.28%.\n\nIt suits players who like building multipliers on lines and a calm presentation. It does not suit anyone chasing a five-figure ceiling.\n\n[Max Win Machine](/slots/hacksaw-gaming/max-win-machine) is the studio's stripped-down line game with no bonus features, very high volatility and a 10,000x cap, while [Freds Food Truck](/slots/hacksaw-gaming/freds-food-truck) also builds multipliers through its bonus, with a 10,000x ceiling.\n\nThe honest downside is the Blackout Skull: it can shut down a row that has built a high multiplier, and the value is lost until a new Lightning Bolt lands.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Row multipliers grow by 1 for every winning symbol on that row",
+    "Multipliers from several active rows add together",
+    "Epic Multiplier Boost doubles every row at once",
+    "Both bonuses run until all the lights go out rather than for a fixed count",
+    "Remove & Cascade can give a dead spin a second chance"
   ],
   "cons": [
-    "Casinos can run versions as low as 88.28% RTP",
-    "Short-session results can differ widely from the RTP"
+    "5,000x max win is modest for Hacksaw",
+    "Blackout Skulls can switch off a built-up row",
+    "Lower RTP versions go down to 88.28%",
+    "Bonus length depends on how fast the lights go out"
   ],
   "demoUrl": "https://static-live.hacksawgaming.com/1340/{version}/index.html?language=en&channel=desktop&gameid=1340&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "image": "/thumbs/hacksaw-gaming/vending-machine.webp",
@@ -51,8 +57,8 @@
     "https://www.hacksawgaming.com/games/vending-machine"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

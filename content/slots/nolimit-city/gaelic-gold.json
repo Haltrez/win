@@ -33,15 +33,19 @@
       "description": "A compact layout."
     }
   ],
-  "review": "A compact 3x3 Irish game, and a tidy introduction to how xNudge works. A three-row xNudge wild can land on any reel and always nudges into view, +1 per nudge, and several wilds in one win add together.\n\nA Pot of Gold in the centre spot starts Rainbow Spins – five to begin with, with chances to extend. Medium volatility, but a 9,837x max is a lot for such a small grid.",
+  "review": "Gaelic Gold is a Nolimit City slot with an Irish theme on a compact 3x3 grid, and the free demo on this page runs the complete game, which makes it a simple way to learn how the studio's xNudge wild works before playing for money.\n\nWins pay on lines across three reels of three rows. The main base-game feature is the xNudge wild: a three-row wild that can land on any reel and always nudges until fully visible. Each nudge adds 1 to its multiplier, and when several wilds take part in the same line win their multipliers are added together. On a grid this small a single full-height wild covers a third of the board, so it touches every line that runs through its reel.\n\nRainbow Spins are triggered by the Pot of Gold bonus symbol landing on the middle position of the middle reel. The round starts with five spins and can add further modifiers along the way: an increased win multiplier, extra spins and added rainbow lines. A Nolimit Bonus feature buy is available, though the studio notes it may be removed in some regulated markets.\n\nNolimit City lists a 96.15% RTP, a maximum payout of 9,837x the bet, a hit frequency of about 18 per cent and free spins at 1 in 127 spins. Volatility is medium, and the minimum bet on the official page is €0.05.\n\nIt suits beginners and players who like small, readable grids where every symbol is easy to follow. Players who want a lot happening on each spin may find a 3x3 grid with one main base-game feature thin.\n\n[Starstruck](/slots/nolimit-city/starstruck) is an earlier 3x3 medium-volatility game capped at 1,635x, so Gaelic Gold offers a much higher ceiling on the same footprint. [Harlequin Carnival](/slots/nolimit-city/harlequin-carnival) takes the same kind of xNudge wild to a 5x3 grid and adds walking respins.\n\nThe honest downside is that the official page describes the Rainbow Spins modifiers only in general terms, without saying how they are awarded, so the details have to be learned in the demo.",
   "pros": [
-    "Solid 9,837x win ceiling",
-    "Lower volatility suits longer, steadier sessions",
+    "Clear introduction to xNudge on a 3x3 grid",
+    "Wild multipliers add together on shared line wins",
+    "Rainbow Spins can add multipliers, spins and extra lines",
+    "9,837x ceiling is high for such a small grid",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Rainbow Spins need the Pot of Gold on one exact position",
+    "Only five starting spins in the bonus",
+    "Little variety in the base game",
+    "Feature buy may be removed in some regulated markets"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=GaelicGold&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/gaelic-gold.webp",
@@ -50,8 +54,8 @@
     "https://nolimitcity.com/games/gaelic-gold"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

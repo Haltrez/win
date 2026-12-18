@@ -32,13 +32,19 @@
       "description": "Five spins of collecting bolts."
     }
   ],
-  "review": "An early, colourful Nolimit fruit game. Mystery Wrappers randomly cover four to nine positions and all reveal the same symbol, and four matching symbols on the first two reels trigger Sticky Fruit Spins, which keep going while more winning symbols land.\n\nThree or more lightning bolts start the Lightning Rounds – five spins of collecting bolts. Medium volatility and a 2,910x cap. Low-stress fruit fun, nothing like modern Nolimit.",
+  "review": "Fruits is a Nolimit City slot that gives the old fruit machine a portrait-friendly layout, and the free demo on this page is the easiest way to get used to its unusual reel setup before staking anything.\n\nThe studio's intro describes a \"nonordinary reel setup\" designed to fit portrait mode on mobile, and the data block lists it as 3-6 for reels and rows. The game rules don't spell out how wins are counted, so check the paytable in the demo before assuming lines or ways. Three features sit on top of that. Mystery Wrappers can trigger on any base game spin: four to nine positions get a wrapper overlay, and they reveal one symbol before the reels stop. Sticky Fruit Spins start when four of the same symbol land on the first two reels. That starts a respin where all symbols stick, and it keeps going as long as additional winning symbols land. The page notes that Mystery Wrappers can set this feature up.\n\nThree or more Lightning Bolt symbols start the Lightning Rounds, the game's bonus. You get five spins in a separate 4x3 reel area to collect as many Lightning Bolts as possible, and upgrade symbols and extra spins can land to raise the payout or extend the round. The payout is counted as a multiple of your bet, and the page says there is no cap on the number of upgrades.\n\nThe official page lists a 96.23% RTP, a hit frequency of about 18 per cent and a 2,910x max win. Its data block gives a free spins figure of 1 in 187 spins; the Lightning Rounds are the only spins bonus in the rules. No max win probability is printed. The medium volatility rating is the site's stored figure, since Nolimit City shows volatility only as a graphic.\n\nFruits suits players who like a simple theme with a collect bonus and respins that build on themselves. It is less suited to anyone who wants classic free spins with multipliers.\n\n[Wixx](/slots/nolimit-city/wixx) is an older crystal game where 4-hits also start respins, each with a different booster, and [Owls](/slots/nolimit-city/owls) has a more conventional five-spin bonus with a 1,374x ceiling.\n\nThe honest downside is that the rules leave the payout structure and the upgrade values vague, so you need the in-game paytable to see what Lightning Bolts and upgrades are worth.",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "Mystery Wrappers reveal one symbol across four to nine positions",
+    "Sticky Fruit Spins keep going while new winning symbols land",
+    "Lightning Rounds collect bonus with no cap on upgrades",
+    "Layout designed for portrait play on mobile",
+    "Bonus frequency of 1 in 187 spins printed on the official page"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "The rules don't say whether it pays on lines or ways",
+    "Lightning Rounds last five spins unless extra spins land",
+    "2,910x max win is modest",
+    "No multipliers or classic free spins round"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=Fruits&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/fruits.webp",
@@ -47,8 +53,8 @@
     "https://nolimitcity.com/games/fruits"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

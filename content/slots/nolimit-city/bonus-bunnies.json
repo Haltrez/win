@@ -33,15 +33,19 @@
       "description": "Upgrade the values during the link round."
     }
   ],
-  "review": "A cartoon 4x4 with an unusually soft maths model for Nolimit. When a bunny lands with a wild, the wild explodes vertically – and horizontally too if two bunnies land – turning one wild into a whole cross.\n\nThree bonus bunnies start Carrot Link Spins: three spins that reset whenever a carrot or an enhancing bunny lands, while values build up. Medium volatility, 6,950x max and an 18% hit rate. Cheerful and slightly odd.",
+  "review": "Bonus Bunnies is a Nolimit City slot with a cartoon rabbit theme on a small 4x4 grid, and the free demo on this page runs the complete game, so you can see how the wild explosions and the link-style bonus work before you put any money in.\n\nWins pay on lines across four reels of four rows. The base-game feature is Wild Expansion: whenever a bunny lands together with a wild, the wild explodes vertically, and if two bonus bunnies land it explodes horizontally as well. A single wild can therefore turn into a full cross through the grid, which matters a lot on a board this small.\n\nThree bonus bunnies activate Carrot Link Spins. You get three spins and try to collect either a carrot or an enhancing bunny; each one harvests your winnings and resets the spin meter, so the round carries on for as long as new carrots or bunnies keep landing. The official rules describe no traditional free spins round. A Nolimit Bonus feature buy is offered, with the studio's note that it may be removed in some regulated markets.\n\nNolimit City lists a 96.14% RTP, a maximum payout of 6,950x the bet and a hit frequency of about 18 per cent, and it puts the bonus at 1 in 179 spins under its free spins figure. Volatility is medium.\n\nIt suits players who like hold-and-win style rounds with a resetting spin counter and a lighter, playful theme. Players who want growing multipliers should look elsewhere, as the official rules do not mention any win multipliers in either feature.\n\n[Fruits](/slots/nolimit-city/fruits) is an earlier medium-volatility game built around respins and money collection with a 2,910x max, while [Milky Ways](/slots/nolimit-city/milky-ways), released two weeks later, offers a more conventional free spins round with multiplying wilds and a 5,664x cap.\n\nThe honest downside is that the official page explains the link round only briefly and does not say exactly what enhancing bunnies do to the values, so the demo is the only way to learn the details.",
   "pros": [
+    "Wild Expansion can turn one wild into a full cross on the 4x4 grid",
+    "Carrot Link Spins reset to three whenever a carrot or enhancing bunny lands",
+    "Unusual format for Nolimit City, with medium volatility",
     "Solid 6,950x win ceiling",
-    "Lower volatility suits longer, steadier sessions",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Small 4x4 grid limits the number of lines in play",
+    "No win multipliers mentioned in the official rules",
+    "Official page gives few details about the link round",
+    "Feature buy may be removed in some regulated markets"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=BonusBunnies&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/bonus-bunnies.webp",
@@ -50,8 +54,8 @@
     "https://nolimitcity.com/games/bonus-bunnies"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

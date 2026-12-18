@@ -11,7 +11,7 @@
   "volatility": "medium",
   "maxWin": 10000,
   "releaseDate": null,
-  "winType": "14 PaylinesMax Win: 10,000x",
+  "winType": "14 Paylines",
   "mechanics": [
     "paylines",
     "expanding-wilds",
@@ -36,16 +36,20 @@
       "description": "A compact line layout with a 10,000x ceiling."
     }
   ],
-  "review": "Ra vs Anubis on 14 lines. Golden Scarab wilds that join a win expand up or down depending on which god wins, creating big wild areas; ones that don't expand count as single wilds.\n\nWhen a scarab expands over a WILD symbol, a multiplier of up to 200x applies to the whole area, and several in one win add together. Three to five FS trigger the bonus games. Rated 3/5, 10,000x max, RTP versions from 96.20% down to 88.24%.",
+  "review": "Temple of Torment is a Hacksaw Gaming slot that sets Ra against Anubis in ancient Egypt, and the free demo on this page runs the complete game, so you can pick a side and see how the scarab wilds behave before you play for money.\n\nIt pays on 14 paylines. The Golden Scarab is a wild that matters most when it expands: if a scarab forms part of a winning line after expanding, every scarab in view expands up or down, depending on which god prevails, creating large wild areas. Scarabs that do not expand count as a single wild, and only one scarab can be on a reel at a time. When a scarab expands over a WILD symbol, a multiplier worth up to 200x applies to the whole area, and several multipliers in one win are added together.\n\nThe bonuses split by god. Three to five matching FS symbols start Anguish of Anubis, with greater odds of Golden Scarabs and Wilds, and every landed Wild stays sticky, up to three per reel. Three or more Ra FS symbols start Reign of Ra, with up to 14 free spins; here every activated Wild Multiplier is added to a total multiplier above the reels, which applies to the win on any spin where it receives a new value. Both rounds can be retriggered by landing two or three matching symbols. Where permitted, a Bonus Buy menu sells direct entry to the features, and FeatureSpins offer more feature action for a higher wager.\n\nHacksaw's game data lists volatility at 3/5, matching the stored medium rating, and a 10,000x maximum win. Four RTP versions are printed: 96.20%, 94.09%, 92.19% and 88.24%. The operator chooses the version, so check the game's information screen.\n\nIt suits players who want Hacksaw mechanics with a more moderate volatility rating than the studio's harsher titles. It is less suited to anyone who dislikes not knowing which RTP version is running.\n\n[Wings of Horus](/slots/hacksaw-gaming/wings-of-horus) is another Egyptian game, but its orbs upgrade symbol types rather than spreading wilds, and [Hand of Anubis](/slots/hacksaw-gaming/hand-of-anubis) turns the jackal god into a cluster game with a very high volatility rating.\n\nThe honest downside is the RTP range: the lowest version at 88.24% is far below the top one, and the game looks identical either way.",
   "demoUrl": "https://static-live.hacksawgaming.com/1237/{version}/index.html?language=en&channel=desktop&gameid=1237&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "pros": [
-    "High 10,000x win ceiling",
-    "Lower volatility suits longer, steadier sessions",
+    "96.20% top RTP version",
+    "Scarab wild areas with multipliers up to 200x that add together",
+    "Two distinct bonuses: sticky Wilds for Anubis or a growing total multiplier for Ra",
+    "Moderate 3/5 volatility rating from Hacksaw",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Casinos can run versions as low as 88.24% RTP",
-    "Short-session results can differ widely from the long-term average"
+    "RTP versions run as low as 88.24%",
+    "Scarabs that don't expand act only as single wilds",
+    "Only one scarab can sit on each reel at a time",
+    "Bonus Buy and FeatureSpins are not available in every market"
   ],
   "image": "/thumbs/hacksaw-gaming/temple-of-torment.webp",
   "related": [],
@@ -53,8 +57,8 @@
     "https://www.hacksawgaming.com/games/temple-of-torment"
   ],
   "verified": true,
-  "lastVerified": "2026-11-11",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-11",
   "author": "editorial-team"
 }

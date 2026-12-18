@@ -28,13 +28,20 @@
       "description": "Three FS symbols award 10 free spins."
     }
   ],
-  "review": "An 80s retro-gaming ways slot built on Flash Frames. Winning spots get framed and stay, the symbols inside reveal new ones, and further wins add more frames until nothing new wins.\n\nA Swap scatter landing with Flash Frames reveals one paying symbol and turns every frame into it, which can create one big combined win. Three FS trigger the Retro Reboot bonus with 10 free spins.",
+  "review": "Toshi Ways Club is a Hacksaw Gaming slot with an 80s arcade look, and the free demo on this page runs the complete game, so you can see how its Flash Frames chain together before you play for real.\n\nIt pays in ways, according to the stored data, and the official page does not state a grid size. Every win starts the Flash Frames mechanic: the winning positions are framed, the frames stick, and the symbols inside reveal new symbols. If those form fresh wins, the new positions are framed too, and the process repeats until nothing new wins.\n\nThe Swap scatter adds a finishing move. If one lands while Flash Frames are on the grid, it activates after the wins are settled and reveals one paying symbol. Every framed position, including the Swap itself, turns into that symbol, which can produce one large combined win. Wins created by a Swap do not reveal new symbols, only one Swap can land at a time, and all frames clear before the next spin.\n\nThree FS scatters start Retro Reboot, 10 free spins with an increased chance of Swap symbols. Four start Suckr Punch, which adds the Slicing Swap: it replaces every framed position with one paying symbol and then cuts each into the smallest possible symbol size, creating extra winning symbols. Five start the hidden Tokyo Data Drift, where every free spin has a Swap or Slicing Swap and FS symbols cannot land. In the first two bonuses, two FS add two spins and three add four.\n\nHacksaw's page prints no RTP, volatility or maximum win. The stored 10,000x max win comes from independent slot databases, not from the studio, and the site holds no volatility rating for the game, so check the in-game information screen before playing for money.\n\nIt suits players who like wins that grow step by step towards a single payoff moment. It is less suited to anyone who wants to know the risk level up front.\n\n[Jelly Slice](/slots/hacksaw-gaming/jelly-slice) also cuts symbols into pieces to raise the number of ways, and [Evil Eyes](/slots/hacksaw-gaming/evil-eyes) spreads one winning symbol across the grid in a similar spirit.\n\nThe honest downside is that the Swap only works when it lands together with Flash Frames, so on a spin without an earlier win it adds nothing.",
   "demoUrl": "https://static-live.hacksawgaming.com/1971/{version}/index.html?language=en&channel=desktop&gameid=1971&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
   "pros": [
+    "Flash Frames keep revealing new symbols while wins continue",
+    "Swap symbol turns every framed position into one paying symbol",
+    "Slicing Swap in Suckr Punch splits symbols into smaller pieces for extra wins",
+    "A Swap or Slicing Swap on every spin of Tokyo Data Drift",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "Max win is a third-party figure and no volatility rating is published",
+    "No RTP printed on the official page",
+    "Swaps do nothing unless Flash Frames are on the grid",
+    "Wins formed by a Swap don't reveal new symbols, so the chain stops there"
   ],
   "image": "/thumbs/hacksaw-gaming/toshi-ways-club.webp",
   "related": [],
@@ -42,8 +49,8 @@
     "https://www.hacksawgaming.com/games/toshi-ways-club"
   ],
   "verified": true,
-  "lastVerified": "2026-11-11",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-11",
   "author": "editorial-team",
   "maxWinSource": "third-party"
