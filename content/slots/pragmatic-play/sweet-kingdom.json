@@ -32,14 +32,19 @@
       "description": "In the bonus, cash symbols last 1–5 spins or until collected."
     }
   ],
-  "review": "A royal candy land on a 7x7 cluster grid – cakes, doughnuts and chocolates pay in clusters of five or more and tumble.\n\nTreasure chest cash symbols stick through tumbles, but only pay when a key-shaped Collector lands at the same time. Three scatters give 10 free spins where cash symbols get a lifespan of one to five spins, giving them more chances to be collected. Up to 10,000x, 96.53% RTP.",
+  "review": "Sweet Kingdom is a Pragmatic Play slot set in a candy realm of cakes, doughnuts and chocolates, and the free demo on this page runs the complete game, so you can see how the cash chests and the key collector interact before you play for real money.\n\nThe game uses a 7x7 grid and pays in clusters: five or more matching symbols connected together form a win. Every win triggers a tumble that removes the winning symbols and lets new ones drop in, so one spin can produce several wins in a row. Treasure chest cash symbols add a second layer. When they appear they stay sticky through each tumble, and they are paid out only if a key Collector symbol lands on the board at the same time, after which they disappear from play. Without a key, the chests pay nothing.\n\nThree scatter symbols award 10 free spins. In the bonus each cash symbol is given a life span of one to five spins, so a chest can stay on the grid across several spins until its time runs out or a Collector key appears. Three more scatters during the round add another 10 free spins. The official page does not mention a bonus buy or an ante bet.\n\nPragmatic Play lists the RTP at 96.53%, matching our data. Our data puts the maximum win at 10,000x; the studio's page does not print a ceiling or a volatility rating, so check the paytable in the demo if those matter to you.\n\nIt suits players who like cluster tumblers and want a collection mechanic on top of the usual chain reactions. It is a weaker choice for anyone who dislikes waiting on one specific symbol, because chest values only count when a key turns up.\n\n[Sugar Rush](/slots/pragmatic-play/sugar-rush) is the obvious sibling on the same 7x7 cluster layout, but it builds value through grid spots whose multipliers double on repeat wins rather than through cash chests. [Candy Jar Clusters](/slots/pragmatic-play/candy-jar-clusters) also pays in clusters, with a random multiplier and jackpots instead of a collector key.\n\nThe honest downside is the key dependency: a grid full of chests can end with nothing extra if the Collector never lands, and outside free spins the chests have no life span to keep them waiting for a later spin.",
   "pros": [
-    "Above-average 96.53% RTP",
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Clusters of five or more with tumbles on a 7x7 grid",
+    "Sticky cash chests hold through every tumble of a spin",
+    "Bonus cash symbols last one to five spins, giving the key more time to collect them",
+    "Three scatters in free spins add another 10 spins",
+    "96.53% RTP confirmed on the official page"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Cash chests pay nothing unless a key Collector lands",
+    "Pragmatic Play's page prints no volatility rating or maximum win",
+    "No bonus buy or ante bet mentioned on the official page",
+    "Close in layout to Sugar Rush and other candy cluster games"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20clustcol&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/sweet-kingdom.webp",
@@ -49,8 +54,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

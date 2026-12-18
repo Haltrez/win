@@ -9,6 +9,36 @@ classics.
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-18
+- pragmatic-play/big-bass-halloween-2
+- pragmatic-play/7-clovers-of-fortune
+- pragmatic-play/wisdom-of-athena-1000
+- pragmatic-play/oodles-of-noodles
+- pragmatic-play/mystery-mice
+- pragmatic-play/congo-cash-xl
+- pragmatic-play/big-bass-vegas-double-down-deluxe
+- pragmatic-play/badge-blitz
+- pragmatic-play/angel-vs-sinner
+- pragmatic-play/yeti-quest
+- pragmatic-play/aztec-treasure-hunt
+- pragmatic-play/sweet-kingdom
+- pragmatic-play/samurai-code
+- pragmatic-play/hot-to-burn-multiplier
+- pragmatic-play/hand-of-midas-2
+- pragmatic-play/crank-it-up
+- pragmatic-play/big-bass-mission-fishin
+- pragmatic-play/6-jokers
+- pragmatic-play/wildies
+- pragmatic-play/starlight-princess-pachi
+- pragmatic-play/rise-of-pyramids
+- pragmatic-play/revenge-of-loki-megaways
+- pragmatic-play/odds-on-winner
+- pragmatic-play/medusas-stone
+- pragmatic-play/dwarf-and-dragon
+- pragmatic-play/devilicious
+- pragmatic-play/big-bass-bonanza-reel-action
+- pragmatic-play/jokers-jewels-wild
+- pragmatic-play/heroic-spins
+- pragmatic-play/heart-of-cleopatra
 - pragmatic-play/sumo-supreme-megaways
 - pragmatic-play/running-sushi
 - pragmatic-play/money-stacks

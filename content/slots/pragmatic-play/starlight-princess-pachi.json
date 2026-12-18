@@ -11,7 +11,8 @@
   "mechanics": [
     "ways",
     "respins",
-    "free-spins"
+    "free-spins",
+    "multipliers"
   ],
   "themes": [
     "fantasy",
@@ -31,13 +32,18 @@
       "description": "Decides your starting free spins."
     }
   ],
-  "review": "A fast 3x3 Starlight Princess with 27 ways and a pachinko feel. The blue star is the top symbol.\n\nIf a princess scatter lands only on the middle reel, a Scatter Respin holds it while the other reels spin. Three scatters launch free spins, starting with a respin mini-game that sets how many you get, and scatters keep being collected during the bonus. 96.04% RTP.",
+  "review": "Starlight Princess Pachi is a Pragmatic Play slot that shrinks the Starlight Princess series down to a fast 3x3 reel set, and the free demo on this page runs the complete game, so you can try the Scatter Respin and the route to Super Free Spins before you play for money.\n\nThe grid is 3x3 with 27 ways to win, and the blue star is the most valuable symbol. If a princess scatter lands only on the middle reel, the Scatter Respin feature triggers: the scatter is held in place while the other reels spin again. Three scatters launch the free spins round, which begins with a respin mini game that sets how many spins the bonus starts with.\n\nAll scatters that land during free spins are collected, and reaching 12 awards the Super Free Spins. Before that stage a Super Mini Game takes place and awards multipliers of up to 91x. In the Super Free Spins, Pragmatic Play says every spin ends in a win, and all the multipliers collected apply to every successful combination. The official page does not mention a bonus buy or an ante bet.\n\nPragmatic Play lists the RTP at 96.04%, which matches our data. The high volatility rating and the 5,000x maximum win both come from independent slot databases, not from Pragmatic Play. The 91x on the official page is the top Super Mini Game multiplier, not a ceiling for the game.\n\nIt suits players who like compact, quick-spinning games with a pachinko flavour and a clear target inside the bonus. It is a poor fit for fans of the main series who expect tumbles and multiplier symbols on a large grid, because this edition shares the theme rather than the mechanics.\n\nThe original [Starlight Princess](/slots/pragmatic-play/starlight-princess) is a 6x5 pay-anywhere tumbling game with multiplier symbols of up to 500x and a bonus buy, while [Starlight Princess 1000](/slots/pragmatic-play/starlight-princess-1000) pushes its multipliers up to 1,000x. Both play very differently from the 27-ways Pachi edition.\n\nThe honest downside is that the strongest part of the game sits two steps away: you need free spins first and then 12 collected scatters to reach the Super Free Spins, and the official page describes no multipliers in the ordinary free spins round.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Compact 3x3 grid with 27 ways",
+    "Scatter Respin holds a middle-reel scatter while the other reels spin",
+    "12 collected scatters unlock Super Free Spins where every spin wins",
+    "Super Mini Game multipliers of up to 91x apply to every win in the super round"
   ],
   "cons": [
-    "Pragmatic Play does not publish a max win; the figure shown is from independent slot databases",
-    "Short-session results can differ widely from the RTP"
+    "Super Free Spins need free spins first and then 12 collected scatters",
+    "No multipliers described for the ordinary free spins round",
+    "Volatility and 5,000x max win are third-party figures, not Pragmatic Play's",
+    "Shares only the theme with the main Starlight Princess games"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysjapan&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/starlight-princess-pachi.webp",
@@ -47,8 +53,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party",

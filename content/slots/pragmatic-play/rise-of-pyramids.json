@@ -11,7 +11,9 @@
     "cluster-pays",
     "tumble",
     "money-collect",
-    "respins"
+    "respins",
+    "free-spins",
+    "progressive-multiplier"
   ],
   "themes": [
     "egypt",
@@ -31,14 +33,18 @@
       "description": "Four money symbols start three respins."
     }
   ],
-  "review": "Egyptian gods in shimmering sci-fi armour on an unusual octagonal cluster grid. Wins tumble, and wilds can blow up every symbol around them when they set off a tumble – even ones that aren't in the win.\n\nMoney symbols from 0.5x to 1,000x can land, and four or more start three respins where only money and blanks land. Up to 10,000x. Note the 95.97% RTP. A distinctive look.",
+  "review": "Rise of Pyramids is a Pragmatic Play slot that gives Egyptian mythology a sci-fi makeover on an octagonal cluster-pays board, and the free demo on this page runs the full game, so you can see how the exploding wilds and money respins behave before you play for money.\n\nInstead of reels and paylines, the board is an eight-sided grid filled with Egyptian gods dressed in shimmering armour. Wins come from clusters of matching symbols, and every win sets off a tumble: the winning symbols disappear and new ones drop into the gaps. Wilds add a destructive twist. Each time a wild triggers a tumble it can detonate all the symbols next to it, including ones that were not part of the winning cluster, which clears extra space for fresh symbols.\n\nMoney symbols worth 0.5x to 1,000x the base bet can also land. Four or more of them start the Respin feature with three respins, during which only money symbols and blanks fill the board. Every money symbol that lands stays in place and resets the count to three, and the feature ends when the respins run out or the board is completely filled with money symbols.\n\nFree spins are a separate route. Four or more scatters award at least 10 free spins, plus two more for each additional scatter. In the bonus, a multiplier starting at 1x applies to all wins and increases with each tumble, and four or more scatters during the round retrigger it. The official page does not mention a bonus buy.\n\nPragmatic Play lists the RTP at 95.97%. The studio does not publish a volatility rating, and the 10,000x max win in our data is not printed on the official page, which only gives the 1,000x top money symbol value.\n\nIt suits players who like cluster games with an unusual board and two separate features to chase. Anyone who prefers simple line play, or who puts RTP first, will find better fits.\n\n[Heart of Cleopatra](/slots/pragmatic-play/heart-of-cleopatra) is the closest Egyptian relative, swapping the octagon for a square 7x7 grid with Money Spots that grow during tumbles, while [Sugar Rush](/slots/pragmatic-play/sugar-rush) uses a 7x7 cluster grid with multiplier spots and lists a 5,000x max win.\n\nThe honest downside is the RTP, which is lower than both of those siblings, with no volatility figure from the studio to judge the risk by.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Wilds can blow up neighbouring symbols that are not part of the win",
+    "Money respins reset to three with every new money symbol, up to a full board",
+    "Free spins multiplier starts at 1x and climbs with every tumble",
+    "Two separate features: money respins and scatter-triggered free spins"
   ],
   "cons": [
-    "Below-average 95.97% RTP",
-    "Short-session results can differ widely from the RTP"
+    "95.97% RTP is lower than that of Heart of Cleopatra",
+    "Pragmatic Play publishes no volatility rating",
+    "The 10,000x max win in our data is not printed on the official page",
+    "Free spins need four or more scatters to trigger"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayshexhaus&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/rise-of-pyramids.webp",
@@ -48,8 +54,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -1,0 +1,62 @@
+{
+  "slug": "temujin-treasures",
+  "name": "Temujin Treasures",
+  "provider": "pragmatic-play",
+  "rtp": 96.55,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-03-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x4",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "multipliers",
+    "jackpot"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "1024 Ways",
+      "description": "Wins are counted across 1024 ways on a grid of five reels with four rows."
+    },
+    {
+      "name": "Wheel of Fortune",
+      "description": "Three Bonus Symbols bring a wheel packed with multipliers, jackpots and free spins onto the screen."
+    },
+    {
+      "name": "Firecrackers",
+      "description": "Firecrackers can award more free games, multipliers, jackpots or wilds with multipliers."
+    }
+  ],
+  "review": "Temujin Treasures is a Pragmatic Play slot built around an emperor's treasure, a Wheel of Fortune and bursting firecrackers, and the free demo on this page lets you spin the wheel yourself before you play for money.\n\nPragmatic describes it as a \"4×5 videoslot with 1024 ways to win\". Its grid notation can be read either way round, but 1024 ways only works out as four positions on each of five reels, so the layout is five reels of four rows, and wins are counted in ways rather than on fixed paylines. The paytable in the demo shows the symbol values.\n\nThree Bonus Symbols bring the Wheel of Fortune onto the screen. The wheel is packed with multipliers, jackpots and free spins, so it decides which kind of reward the feature turns into. The official page doesn't list the wheel's segments, how many jackpots there are or how large the multipliers can be.\n\nFirecrackers add a second layer. They can award more free games, multipliers, jackpots, or wilds with multipliers, so a single firecracker can extend a round or raise its value. The text doesn't say whether firecrackers appear only in the free spins or in the base game too, or what makes them go off.\n\nPragmatic Play lists the RTP at 96.55%. It publishes no volatility rating and no maximum win, so neither is given here.\n\nIt suits players who like a ways grid with a wheel bonus, where part of the excitement is seeing which reward comes up. It is a weaker fit for anyone who wants to know exact jackpot or multiplier values before playing, because the official page leaves them out.\n\n[Wheel of Happiness](/slots/pragmatic-play/wheel-of-happiness) also starts its bonus with a wheel after three scatters, choosing between wild-based and free spins awards. [Caishen's Cash Pots](/slots/pragmatic-play/caishens-cash-pots) suits players who want an Asian setting with rules spelled out in more detail, with collect symbols in the base game and pots that can randomly trigger six free spins.\n\nThe honest downside is the missing numbers: the wheel and the firecrackers can both award jackpots and multipliers, but the official page gives no values for any of them, so there's no way to size up the bonus from the published rules before trying the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs1024temuj&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "5x4 grid with 1024 ways to win",
+    "Three Bonus Symbols bring a Wheel of Fortune with multipliers, jackpots and free spins",
+    "Firecrackers can add free games, multipliers, jackpots or wilds with multipliers",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No jackpot, multiplier or free spins values are published",
+    "Official page doesn't say when firecrackers appear",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/temujin-treasures.webp",
+  "related": [
+    "wheel-of-happiness",
+    "caishens-cash-pots",
+    "mystery-of-the-orient",
+    "emerald-king-wheel-of-wealth"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/temujin-treasures/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

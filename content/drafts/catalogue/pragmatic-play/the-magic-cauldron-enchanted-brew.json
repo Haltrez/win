@@ -1,0 +1,65 @@
+{
+  "slug": "the-magic-cauldron-enchanted-brew",
+  "name": "The Magic Cauldron - Enchanted Brew",
+  "provider": "pragmatic-play",
+  "rtp": 96.44,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-05-01",
+  "releaseDatePrecision": "month",
+  "reels": "7x7",
+  "mechanics": [
+    "cluster-pays",
+    "reel-modifiers",
+    "multipliers"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Cluster Pays",
+      "description": "The 7x7 grid pays for clusters of at least five matching symbols."
+    },
+    {
+      "name": "Enchanted Brew",
+      "description": "Winning symbols fill the cauldron and create a brew that comes in the shape of a modifier."
+    },
+    {
+      "name": "Marked Symbols",
+      "description": "Marked symbols leave wilds on the grid after forming winning combinations."
+    },
+    {
+      "name": "Potion of Darkness and Unicorn Dust",
+      "description": "Filling the cauldron five times on one spin brings these brews into play, with multipliers of up to 20x."
+    }
+  ],
+  "review": "The Magic Cauldron - Enchanted Brew is a Pragmatic Play slot set in a world of enchanted potions and mysterious books, and the free demo on this page lets you watch the cauldron fill up before you play for money.\n\nThe game plays on a 7x7 grid and pays in clusters, so a win needs at least five matching symbols grouped together. The official page doesn't say whether winning symbols are removed and replaced after a win, so check the demo's information screens for that and for symbol values.\n\nWhat sets the game apart is the brewing. Winning symbols double as ingredients: each win feeds the cauldron, and the brew it produces arrives in the shape of a modifier. Some symbols are also marked, and once a marked symbol is part of a winning combination it leaves a wild on the grid.\n\nFill the cauldron with symbols five times on a single spin and the stronger brews come into play: the Potion of Darkness or the Unicorn Dust. The official wording ties multipliers of up to 20x to the Unicorn Dust. It doesn't list what the other modifiers do, how many symbols fill the cauldron once, or what the Potion of Darkness does, and it mentions no free spins round or buy feature.\n\nPragmatic Play lists the RTP at 96.44%. It publishes no volatility rating and no maximum win, so neither is given here, and the 20x is a modifier multiplier rather than a ceiling for the game.\n\nIt suits players who like cluster grids where something builds up within a single spin, since everything the page describes, from marked-symbol wilds to the cauldron count, happens during ordinary spins. It is a weaker fit for anyone who wants a free spins round to aim for, because the official page doesn't mention one.\n\n[Heart of Cleopatra](/slots/pragmatic-play/heart-of-cleopatra) uses the same 7x7 layout and five-symbol clusters, but builds its wins through Money Spots that double with each win and hold through its free spins. [Coven Rising](/slots/pragmatic-play/coven-rising) keeps the witchcraft mood with five-symbol clusters that respin and a centre position that triggers modifiers.\n\nThe honest downside is how little the official page explains: it names two potions and a modifier system but doesn't list the modifiers or the fill rules, so you'll be learning the game's main hook from the demo rather than from published rules.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20magicpot&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Clusters of five or more matching symbols pay on a 7x7 grid",
+    "Marked symbols leave wilds on the grid after a win",
+    "Filling the cauldron five times on one spin unlocks the Potion of Darkness or Unicorn Dust",
+    "Unicorn Dust brings multipliers of up to 20x",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page mentions no free spins round or buy feature",
+    "The individual modifiers and cauldron fill rules aren't explained",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/the-magic-cauldron-enchanted-brew.webp",
+  "related": [
+    "heart-of-cleopatra",
+    "coven-rising",
+    "cosmic-clusters"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/the-magic-cauldron-enchanted-brew/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

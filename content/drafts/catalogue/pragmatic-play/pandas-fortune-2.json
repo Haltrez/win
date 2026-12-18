@@ -1,0 +1,54 @@
+{
+  "slug": "pandas-fortune-2",
+  "name": "Panda's Fortune 2",
+  "provider": "pragmatic-play",
+  "rtp": 95.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-05-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "free-spins"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Golden Symbols",
+      "description": "Every symbol except the Bonus has a golden version that can award prizes of up to 4,998x the bet."
+    },
+    {
+      "name": "Golden Free Spins",
+      "description": "In free spins, golden symbols mark their cells so only golden symbols can land there until the round ends."
+    }
+  ],
+  "review": "Panda's Fortune 2 is a 25-payline Pragmatic Play slot starring a panda and a full set of golden symbols, and the free demo on this page lets you see how those golden symbols take over the reels before you play for money.\n\nThe official page gives the payline count but not the grid size, so check the demo for the layout and the paytable. Its central idea is simple: every symbol except the Bonus symbol has a golden version of itself, and these golden symbols can award prizes of up to 4,998x the bet. That figure is the top prize Pragmatic attaches to the golden symbols, not a published maximum win for the game.\n\nThe golden symbols matter most in the free spins mode. There, a golden symbol marks the cell it lands on, and from then until the end of the round only golden symbols can land in that cell. Each new mark reserves another part of the grid for golden symbols, so the round changes as it goes on.\n\nThe page names the Bonus symbol but doesn't spell out how many are needed to start the free spins, how many spins are awarded or whether the round can be retriggered. The demo's information screens are worth a look before you rely on any of that.\n\nPragmatic Play lists the RTP at 95.50%. It gives no volatility rating and no maximum win, so neither appears here.\n\nIt suits players who like a bonus round with a clear visual goal, watching the grid turn gold cell by cell. It is a weaker fit for anyone who wants detailed rules before loading a game, since the page explains the golden-cell idea but little else.\n\n[Lucky Panda](/slots/pragmatic-play/lucky-panda) is the other panda game on the site, built instead around a multiplier symbol that boosts wins on every spin and a panda wild that can randomly trigger eight free spins. For another take on golden symbols, [Oracle of Gold](/slots/pragmatic-play/oracle-of-gold) has golden paying symbols that leave a wild behind for the next tumble.\n\nThe honest downside is the missing route into the bonus: the official page explains what golden symbols do in the free spins but not how to get there, so the trigger, spin count and retrigger rules are left for the demo to show.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25pandatemple&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Every symbol except the Bonus has a golden version",
+    "Golden symbols can award prizes of up to 4,998x the bet",
+    "Free spins mark cells so only golden symbols can land there for the rest of the round",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spins trigger, spin count and retriggers aren't described",
+    "No grid size, volatility rating or maximum win published",
+    "The 4,998x figure is a golden symbol prize, not a game maximum"
+  ],
+  "image": "/thumbs/pragmatic-play/pandas-fortune-2.webp",
+  "related": [
+    "lucky-panda",
+    "oracle-of-gold",
+    "starlight-wins"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/panda-fortune-2/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

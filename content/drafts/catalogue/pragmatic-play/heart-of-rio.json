@@ -1,0 +1,60 @@
+{
+  "slug": "heart-of-rio",
+  "name": "Heart of Rio",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-05-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "money-collect",
+    "respins",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Dancer Prizes",
+      "description": "Exotic dancers land with prizes of up to 32x."
+    },
+    {
+      "name": "Collect Symbols",
+      "description": "Five Collect Symbols can make all Money Symbols on the reels expand or multiply their values."
+    },
+    {
+      "name": "Giant Money Symbol",
+      "description": "In free spins, all Money and Collect symbols that hit return as a giant Money Symbol in an extra respin."
+    }
+  ],
+  "review": "Heart of Rio is a carnival-themed Pragmatic Play slot with 25 paylines, samba dancers and a set of Collect Symbols, and the free demo on this page lets you try its respins and free spins before you play for money.\n\nThe official page gives the payline count but not the grid size or the paytable, so the demo is where to check both. What it does say is that the exotic dancers land with prizes of up to 32x, which gives the base game its cash-on-reels feel.\n\nThe Respins are where wins are built. The page ties them to five Collect Symbols that can make all Money Symbols present on the reels either expand or multiply their values. The page doesn't say how the Respins start, how many you get, or what each of the five Collect Symbols does on its own.\n\nThe Free Spins add one more step. All Money and Collect symbols that hit are brought back onto the grid as one giant Money Symbol in an extra respin. The official text doesn't give the trigger, the number of free spins, or how the giant symbol's value is set.\n\nPragmatic Play lists the RTP at 96.50%. It publishes no volatility rating and no maximum win, so neither is given here, and the 32x refers to the dancers' prizes rather than a ceiling for the game.\n\nIt suits players who enjoy money-symbol games where collectors change the values on screen instead of simply adding them up. It is a weaker fit for anyone who prefers plain line wins or wants a complete rule set before playing.\n\n[Fiesta Fortune](/slots/pragmatic-play/fiesta-fortune) is another party-themed money game, with Skull Money symbols in the base game and free spins where money symbols stay sticky until they trigger its Money Respin feature. [Club Tropicana Happy Hour](/slots/pragmatic-play/club-tropicana-happy-hour) swaps collect symbols for wilds that collect the money symbols during its free spins.\n\nThe honest downside is that the official page names three linked features without a single trigger, so you can't tell from the published rules how the game moves from base play into the Respins or the Free Spins.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25rio&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Dancers land with prizes of up to 32x",
+    "Five Collect Symbols can expand Money Symbols or multiply their values",
+    "Free spins bring Money and Collect symbols back as a giant Money Symbol in an extra respin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No trigger is given for the Respins or the Free Spins",
+    "Grid size and the individual Collect Symbols aren't described",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/heart-of-rio.webp",
+  "related": [
+    "fiesta-fortune",
+    "club-tropicana-happy-hour"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/heart-of-rio/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}
