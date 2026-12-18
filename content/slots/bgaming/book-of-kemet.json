@@ -34,14 +34,19 @@
       "description": "Increase trigger odds or buy the bonus where permitted."
     }
   ],
-  "review": "An Egyptian book slot with a great retrigger twist. Ten lines, and the book substitutes for anything and pays anywhere.\n\nThree or more scatters give 10 free spins with a random expanding symbol. Every retrigger adds another expanding symbol, up to nine, and retriggers are unlimited – so a long bonus gets more and more stacked as it goes. Very high volatility and a 7,500x max. The downside is a lower 94.94% RTP, so it's best enjoyed in demo.",
+  "review": "Book of Kemet is a BGaming slot set in Ancient Egypt, where the secrets of a hidden treasure sit inside a magic book, and the free demo on this page lets you try its expanding-symbol free spins before you play for money.\n\nOur data lists 10 paylines. The book is both Wild and Scatter: it substitutes for any symbol and also pays according to the paytable wherever it lands. Three or more books in one spin start a free spins round of 10 spins.\n\nAt the start of the round you receive a random Expanding symbol, which can be any symbol except the Scatter. When it lands it expands to cover the whole reel and pays even on non-adjacent positions. Three or more Scatters in a single free spin retrigger the round, and BGaming says this can happen an unlimited number of times. Each retrigger also adds one more Expanding symbol, up to a maximum of nine, so a long bonus can end up with most of the symbol set expanding.\n\nTwo options sit around that trigger. Chance x2 slightly raises the bet to double your chance of getting free spins, and Buy Bonus starts the round with a certain number of Expanding symbols at the price displayed, adjusting automatically when you change the bet. The two cannot be active at the same time.\n\nBGaming's spec table gives an RTP of 94.94%, very high volatility and a maximum multiplier of x7500, matching our stored 7,500x max win and the page's FAQ, which also says up to 7,500 times the stake. The release date is March 9, 2023.\n\nIt suits players who like the classic book format and want a bonus that can grow through retriggers. It is a poor fit for players who care most about the long-run return, because the RTP sits below 95%.\n\n[Book Of Cats](/slots/bgaming/book-of-cats) keeps the 10-line book idea with a preview of the expanding symbol, a gamble option and an 8,202x max. [Book of Hidden Tombs](/slots/bgaming/book-of-hidden-tombs) is rated high rather than very high and offers two bonus rounds with a 10,000x ceiling. Both have a higher RTP than Book of Kemet.\n\nThe honest downside is that 94.94% RTP: you pay for the stacking Expanding symbols with a lower long-run return than either of the sibling games above.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Every retrigger adds another Expanding symbol, up to nine",
+    "Free spins can be retriggered an unlimited number of times",
+    "Book Wild/Scatter pays regardless of position",
+    "Chance x2 and Buy Bonus both available",
+    "7,500x max confirmed by spec table and FAQ"
   ],
   "cons": [
-    "Below-average 94.94% RTP",
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Low 94.94% RTP",
+    "Very high volatility rating from BGaming",
+    "Base game is a plain 10-line book slot",
+    "Chance x2 and Buy Bonus cannot be combined"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BookOfKemet/FUN?server=demo",
   "image": "/thumbs/bgaming/book-of-kemet.webp",
@@ -50,8 +55,8 @@
     "https://bgaming.com/games/book-of-kemet"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -24,20 +24,25 @@
     },
     {
       "name": "Expanding wilds",
-      "description": "Wilds expand to fill reels."
+      "description": "Wilds on reels 2, 3 and 4 can expand over the whole reel."
     },
     {
       "name": "Gamble round",
       "description": "Optional card gamble after base-game wins."
     }
   ],
-  "review": "A classic 100-line slot that swaps fruit for crypto coins. Under the theme it's a very familiar layout: wilds, scatters and lots of lines.\n\nExpanding wilds can fill whole reels and complete wins across loads of lines at once, and there's an optional card gamble after base-game wins. No complicated bonus round – the action is all line hits and expanding wilds. Medium-high volatility, a 3,000x cap and a high 97.1% RTP. Simple, modern-looking, no fuss.",
+  "review": "Bitcoin Million is a BGaming slot with a crypto theme, expanding wilds and a card gamble, and the free demo on this page lets you try every part of it before you stake real money.\n\nBGaming files it under Exclusive Slots and dates its release to 5 January 2022. Our data records 100 paylines; the official page does not print the line count, so treat that figure as ours rather than the studio's. The Wild substitutes for all symbols except the two Scatters, the Bell and the Diamond, and it appears only on reels 2, 3 and 4. When a Wild lands it can expand over the whole reel, filling the cells above and below it, and you win if the expanded Wilds complete a winning combination.\n\nThe official page describes no free-spins round, bonus buy or jackpot. The only extra is the optional Gamble round: after a win you can guess the colour or the suit of a face-down card to try to increase the payout. That leaves the expanding Wild on the middle three reels as the one feature in the base game.\n\nThe spec table lists an RTP of 97.1%, medium-high volatility and a maximum multiplier of x3000, which matches our stored 3,000x max win. BGaming also prints a €150 000 maximum win figure in the same table.\n\nIt suits players who like old-school line slots with one clear feature and an optional gamble, and who value a return figure above 97%. It is a poor fit for anyone looking for free spins, bonus buys or multipliers, because none of those appear on the page.\n\n[Fruit Million](/slots/bgaming/fruit-million) is the closest relative: the same 100-line structure with expanding wilds and a card gamble, a fruit look instead of coins, and the same 3,000x cap at medium-high volatility. [Dragon’s Gold 100](/slots/bgaming/dragons-gold-100) uses the same formula with an Asian theme, and BGaming rates it high volatility, a step riskier than this one.\n\nThe honest downside is how little happens beyond the Wild. With no bonus round at all, every session rests on expanding Wilds lining up across the lines, and the gamble only adds risk to wins you already have.",
   "pros": [
-    "Excellent 97.10% RTP – among the highest published",
-    "Straightforward feature set"
+    "97.1% RTP printed on BGaming's spec table",
+    "Wilds on reels 2, 3 and 4 can expand over the whole reel",
+    "Two Scatter symbols, the Bell and the Diamond",
+    "Optional colour-or-suit card gamble after wins"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "No free spins, bonus buy or jackpot on the official page",
+    "Max multiplier capped at 3,000x",
+    "The Wild never lands on reels 1 or 5",
+    "The official page does not print the payline count"
   ],
   "demoUrl": null,
   "image": "/thumbs/bgaming/bitcoin-million.webp",
@@ -46,8 +51,8 @@
     "https://bgaming.com/games/bitcoin-million"
   ],
   "verified": true,
-  "lastVerified": "2026-11-23",
-  "updatedAt": "2026-11-23",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

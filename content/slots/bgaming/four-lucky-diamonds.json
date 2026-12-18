@@ -11,9 +11,7 @@
   "winType": "10 paylines",
   "hitRate": 6.2,
   "mechanics": [
-    "paylines",
-    "expanding-wilds",
-    "free-spins"
+    "paylines"
   ],
   "themes": [
     "gems",
@@ -26,20 +24,29 @@
     },
     {
       "name": "Stacked wilds",
-      "description": "Stacked wilds can land on the third reel."
+      "description": "In the bonus round, a stacked wild can appear on the 3rd reel."
     },
     {
       "name": "Wild duplication",
       "description": "Stacked wilds on bonus reels are copied to the following reels."
+    },
+    {
+      "name": "Lucky spins",
+      "description": "Four extra reels with Lucky spins open when a base-game win reaches 4x the bet or more."
     }
   ],
-  "review": "A simple 10-line classic with gems, bells, stars and sevens. The features are Lucky Spins and stacked wilds.\n\nThe fun bit: in the bonus, a stacked wild on reel 3 gets copied onto the reels after it, so the screen can fill with wilds very quickly. Medium-high volatility with a 2,500x max. The 94.03% RTP is on the low side, so it's best for short, casual demo sessions.",
+  "review": "Four Lucky Diamonds is a BGaming slot with a gems-and-sevens look, a Lucky spins round on four extra reels and stacked wilds that copy across those reels, and the free demo on this page is the easiest way to see how that unusual bonus works.\n\nOur data records a 5x3 grid and 10 paylines; the official page doesn't print either. The base game is plain: according to BGaming, the Wild is available during the Bonus round, not in normal spins. The bonus is reached through the main game itself. When a win in the main game reaches four times the bet or more, four playable reels with Lucky spins become available.\n\nIn that Bonus round the Wild comes into play and substitutes for any symbol in a line. A Stacked Wild can appear on the third reel, and if Stacked Wilds appear on one of the bonus reels they are duplicated on the subsequent reels, so one stack can spread across several reels. The official page does not say how many Lucky spins are played, and it mentions no bonus buy or gamble.\n\nThe spec table shows an RTP of 94.03%, medium-high volatility and a maximum multiplier of x2500, matching our stored 2,500x max win and the FAQ's 2,500 times the stake. It was released on 25 February 2021.\n\nThe trigger is the interesting part. Instead of waiting for Scatters, the bonus is tied to the size of a base-game win, so a decent line hit is what opens the Lucky spins. Players who like a classic layout with a twist will find it easy to read in the demo.\n\n[Four Lucky Clover](/slots/bgaming/four-lucky-clover) is the clover-themed twin, with 10 paylines, a stacked wild on reel 3 and Lucky Spins, the same 2,500x max and a low volatility rating. [All Lucky Clovers](/slots/bgaming/all-lucky-clovers) moves to 100 lines with two scatters, an expanding wild and a gamble, at very high volatility.\n\nIt is not for players who rank games by return. The honest downside is the 94.03% RTP, below 95%, combined with a base game that has no Wild of its own, so normal spins rely entirely on plain line hits.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Lucky spins unlock from any main-game win of 4x the bet or more",
+    "Stacked Wilds on a bonus reel are copied to the following reels",
+    "Stacked Wild can land on the third reel in the Bonus round",
+    "2,500x max multiplier confirmed by the spec table and FAQ"
   ],
   "cons": [
-    "Below-average 94.03% RTP",
-    "Short-session results can differ widely from the RTP"
+    "94.03% RTP is below 95%",
+    "No Wild in the base game",
+    "The official page doesn't say how many Lucky spins you get",
+    "No bonus buy or gamble"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/FourLuckyDiamonds/FUN?server=demo",
   "image": "/thumbs/bgaming/four-lucky-diamonds.webp",
@@ -48,8 +55,8 @@
     "https://bgaming.com/games/four-lucky-diamonds"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

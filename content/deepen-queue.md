@@ -9,6 +9,36 @@ classics.
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-18
+- bgaming/bitcoin-million
+- bgaming/road-2-riches
+- bgaming/lucky-dama-muerta
+- bgaming/candy-monsta
+- bgaming/miss-cherry-fruits
+- bgaming/dragons-gold-100
+- bgaming/wbc-ring-of-riches
+- bgaming/mechanical-clover
+- bgaming/four-lucky-diamonds
+- bgaming/lady-wolf-moon
+- bgaming/doddy-and-haddzy-bonanza
+- bgaming/alien-fruits
+- bgaming/book-of-kemet
+- bgaming/lucky-oak
+- bgaming/sweet-royale-megaways
+- bgaming/potion-spells
+- bgaming/domnitors-treasure
+- bgaming/gift-rush
+- bgaming/gangsterz
+- bgaming/burning-chilli-x
+- bgaming/lady-wolf-moon-megaways
+- bgaming/doors-of-sol
+- bgaming/gold-rush-johnny-cash
+- bgaming/big-atlantis-frenzy
+- bgaming/penny-pelican
+- bgaming/lucky-farm-bonanza
+- bgaming/joker-queen
+- bgaming/clover-bonanza
+- bgaming/aztec-magic-bonanza
+- bgaming/aztec-magic-megaways
 - bgaming/maneki-88-fortunes
 - bgaming/izzi-art
 - bgaming/savage-buffalo-spirit-megaways

@@ -13,7 +13,8 @@
   "mechanics": [
     "paylines",
     "sticky-wilds",
-    "free-spins"
+    "free-spins",
+    "multipliers"
   ],
   "themes": [
     "history"
@@ -32,13 +33,18 @@
       "description": "Three scatters trigger the bonus."
     }
   ],
-  "review": "A boxing game made with the World Boxing Council, on 20 lines. Three scatters give 10 free spins, where every glove becomes a sticky wild.\n\nThe base game has a neat framing mechanic: each glove frames its spot, frames stay for a 10-spin cycle and then turn wild, and a glove landing on an already-framed spot does something extra. It gives you a reason to watch where gloves land. Medium-high volatility, 3,165x max, 94.96% RTP.",
+  "review": "WBC Ring Of Riches is a BGaming slot with a boxing theme, framed glove wilds and sticky wilds in free spins, and the free demo on this page lets you follow the 10-spin frame cycle before you play for money.\n\nOur data records 20 paylines; the official page doesn't print the line count. The Gloves symbol is the Wild, and its main job is the Wild Frame feature. Each time a Glove lands, it frames the reel position it landed on. Framed positions stay fixed for a 10-spin cycle, and when the cycle ends they all turn into Wild symbols. If a Glove lands on a position that is already framed during the cycle, it raises the prize multiplier for that spin. BGaming does not print the multiplier values, so we won't guess them.\n\nThree Scatter symbols trigger 10 free spins. During the feature every Glove that appears turns into a Wild and stays sticky until all free spins are completed, so Gloves collected early keep working for the rest of the round. The official page does not mention retriggers, a bonus buy or a gamble.\n\nThe spec table shows an RTP of 94.96%, medium-high volatility and a maximum multiplier of x3165, which matches our stored 3,165x max win and the FAQ's 3,165 times the stake. The release date is 27 May 2021.\n\nThe frame cycle gives the base game a sense of progress that plain line slots lack: you can watch frames build across ten spins before they turn into Wilds. That suits players who enjoy a feature they can track rather than one that fires at random. It is less suited to players who look at the return figure first.\n\n[Miss Cherry Wild Frames](/slots/bgaming/miss-cherry-wild-frames) uses a similar 10-spin wild-frame idea with sticky-wild free spins and three bonus buys, at medium-low volatility with a 3,000x max. [Soccermania](/slots/bgaming/soccermania) is another sports title, a 5-line game with a penalty shootout bonus, a cup multiplier and a bonus buy, rated very high volatility with a 1,059x max.\n\nThe honest downside is the RTP. At 94.96% the theoretical return is below 95%, so over many spins the game keeps more of each bet on average than a 96% slot would.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Glove frames turn into Wilds at the end of each 10-spin cycle",
+    "A Glove landing on a framed spot raises that spin's multiplier",
+    "Every Glove becomes a sticky Wild during free spins",
+    "3,165x max multiplier confirmed by the spec table and FAQ"
   ],
   "cons": [
-    "Below-average 94.96% RTP",
-    "Short-session results can differ widely from the RTP"
+    "94.96% RTP is below 95%",
+    "Only 10 free spins, with no retrigger mentioned",
+    "No bonus buy",
+    "Multiplier values are not printed on the official page"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/WbcRingOfRiches/FUN?server=demo",
   "image": "/thumbs/bgaming/wbc-ring-of-riches.webp",
@@ -47,8 +53,8 @@
     "https://bgaming.com/games/wbc-ring-of-riches"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

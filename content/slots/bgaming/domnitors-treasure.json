@@ -7,7 +7,7 @@
   "maxWin": 2000,
   "releaseDate": "2023-01-12",
   "releaseDatePrecision": "day",
-  "reels": "3x3",
+  "reels": "5x3",
   "winType": "25 paylines",
   "hitRate": 2.21,
   "bonusRate": 208.0,
@@ -36,15 +36,19 @@
       "description": "Buy free spins or Hold and Win where permitted."
     }
   ],
-  "review": "A medieval 25-liner where shields are both scatters and coins. Scatters start free spins; coins feed a Hold and Win with three jackpot levels.\n\nIn free spins, reels 2, 3 and 4 merge into one giant 3x3 symbol that pays as if nine of it had landed – that's the moment you're waiting for. The coin bonus can award the Mini, Major or Mega jackpot. Medium-high volatility, 2,000x max, 95.24% RTP. Close cousin of God of Wealth Hold And Win.",
+  "review": "Domnitor’s Treasure is a BGaming slot with a medieval setting, presented as an upgraded sequel to the earlier Domnitors games, and the free demo on this page lets you try both of its bonus rounds before you play for money.\n\nOur data lists 25 paylines. The Wild substitutes for every symbol except Scatters and Coins. Three Scatters on reels 1, 3 and 5 in the main game award 5 free spins. In that round the Blazing Reels feature joins reels 2, 3 and 4 into one spinning 3×3 Giant Symbol that pays as if nine of the same symbol had landed. A Giant Scatter during the round adds 3 more free spins, and BGaming says this can happen an unlimited number of times.\n\nSix or more Coins start the Hold and Win bonus, where only Coins land, each worth x1 to x20 of the bet. It begins with 6 respins, Coins stay put until the end, and a Plus Spin symbol adds one extra spin, with several in one spin added together. A random Collect symbol sums the values of all Coins on screen. Special coins award the Mini or Major jackpot, and the Mega jackpot needs all 15 cells filled with Coins. Buy Bonus can purchase either the free spins or the Hold and Win round, with the price adjusting to your bet.\n\nBGaming's spec table shows an RTP of 95.24%, medium-high volatility and a maximum multiplier of x2000, which matches our stored 2,000x max win and the FAQ. The Hold and Win description on the same page speaks of a jackpot \"up to x5000 of the bet\"; we follow the spec table. The game came out on January 12, 2023.\n\nIt suits players who like two distinct bonuses and a medium-high rating rather than an extreme one. It does not suit anyone chasing a five-figure multiplier.\n\n[Dragon Age Hold & Win](/slots/bgaming/dragon-age-hold-and-win) pairs free spins with a coin bonus on 25 lines too, with a Mega jackpot and a 5,624x cap. [Golden Avalon Hold and Win](/slots/bgaming/golden-avalon-hold-and-win) shares the medium-high rating but swaps lines for Trueways reels and offers four Hold and Win variants up to 3,000x.\n\nThe honest downside is the ceiling: 2,000x is modest for a game with a three-tier jackpot bonus, so even a full screen of Coins has a firm limit.",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Giant 3×3 symbol in free spins pays as nine symbols",
+    "Giant Scatter can add 3 free spins an unlimited number of times",
+    "Hold and Win with Plus Spin, Collect and three jackpot tiers",
+    "Buy Bonus for either free spins or Hold and Win",
+    "Medium-high volatility rating from BGaming"
   ],
   "cons": [
-    "Below-average 95.24% RTP",
-    "Modest 2,000x max win",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Modest 2,000x max multiplier on the spec table",
+    "RTP of 95.24% is below 96%",
+    "Mega jackpot needs all 15 cells filled with Coins",
+    "Only 5 free spins on the initial trigger"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/DomnitorsTreasure/FUN?server=demo",
   "image": "/thumbs/bgaming/domnitors-treasure.webp",
@@ -53,8 +57,8 @@
     "https://bgaming.com/games/domnitors-treasure"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

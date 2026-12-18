@@ -7,7 +7,6 @@
   "maxWin": 12000,
   "releaseDate": "2022-11-24",
   "releaseDatePrecision": "day",
-  "reels": "2x2",
   "winType": "Cluster Pays",
   "hitRate": 2.08,
   "bonusRate": 380.0,
@@ -16,7 +15,6 @@
     "cascades",
     "multipliers",
     "reel-modifiers",
-    "free-spins",
     "bonus-buy"
   ],
   "themes": [
@@ -36,15 +34,19 @@
       "description": "The Big Boss splits into four symbols during a refill."
     }
   ],
-  "review": "A crime-themed cluster game with a match-3 feel. Five or more matching symbols touching up, down or sideways make a cluster, and the reels refill.\n\nThe twist: four identical symbols in a square merge into one 2x2 big symbol that doubles any cluster it's part of – and several big symbols in one win add their multipliers together. A Big Boss symbol can split into four regular ones mid-refill. Very high volatility, 12,000x max, 96.3% RTP, free spins about once every 380 spins.",
+  "review": "Gangsterz is a BGaming slot with a crime theme and a grid packed with modifiers, pitched as something different from traditional slots, and the free demo on this page lets you see how the Big Boss and the Pot work before you play for money.\n\nOur data lists cluster pays. Winning symbols disappear, the remaining ones move down and new symbols drop from above, repeating within one spin until no new combinations form. Four identical symbols landing in a square merge into a single 2×2 Big Boss symbol that doubles the win it belongs to, and several Big Boss symbols in one win have their multipliers summed. A Big Boss can split back into four normal symbols during a refill. After each spin, random low symbols light up; if they win, two Wilds take their place. If a spin pays nothing, Second Chance can turn random symbols into Wilds and recalculate the result.\n\nEvery symbol in a winning combination knocks one point off a 100-point Progress Bar. Every 25 points set off a random feature: Detonation (3 to 6 Wilds that each destroy their neighbours), Reduction (all low symbols removed), Separation (a central Wild with matching diagonal symbols) or Promotion (one symbol and its copies changed into another). When the bar reaches zero the Pot activates: a 3×3 Wild appears, breaks into 2×2 Wilds on the second refill and into nine single Wilds on the third. Buy Bonus triggers the Pot.\n\nBGaming's spec table gives a 96.3% RTP, very high volatility and a maximum multiplier of x12000, matching our stored 12,000x max win and the FAQ. Gangsterz was released on November 24, 2022.\n\nIt suits players who like puzzle-style grids where wins feed the next feature. It is a poor fit for anyone who prefers free spins or a short rules screen.\n\n[Potion Spells](/slots/bgaming/potion-spells) is the same engine with a magic theme, the same very high volatility rating and the same 12,000x cap. [Aztec Clusters](/slots/bgaming/aztec-clusters) is a different very high volatility cluster game with cell multipliers, free spins and a 10,000x max.\n\nThe honest downside is that the Pot replaces free spins entirely, so there is no extended bonus round, and some modifiers clear symbols without paying anything.",
   "pros": [
-    "High 12,000x win ceiling",
-    "Full game playable in the official free demo"
+    "2×2 Big Boss symbols double wins, and several are summed",
+    "Progress Bar adds a random modifier every 25 winning symbols",
+    "Second Chance can rescue a losing spin",
+    "Buy Bonus triggers the Pot directly",
+    "12,000x max confirmed by spec table and FAQ"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus is rare (about 1 in 380 spins on average)",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "No free spins round on the official feature list",
+    "Very high volatility rating from BGaming",
+    "Same engine and features as Potion Spells",
+    "Detonation and Reduction remove symbols without a win"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/Gangsterz/FUN?server=demo",
   "image": "/thumbs/bgaming/gangsterz.webp",
@@ -53,8 +55,8 @@
     "https://bgaming.com/games/gangsterz"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

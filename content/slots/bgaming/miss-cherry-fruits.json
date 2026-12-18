@@ -32,13 +32,18 @@
       "description": "No free spins, just a simple fruit layout."
     }
   ],
-  "review": "A simple 20-line fruit slot where lines pay both ways, so small wins land a lot.\n\nThe one feature is the Miss Cherry wild: it expands over its reel and gives you a respin, another wild gives another respin – up to three in a row – and the expanded wilds stay, so each respin has more coverage. No free spins. Medium volatility, a 1,000x cap and 96.13% RTP. Relaxed rather than explosive.",
+  "review": "Miss Cherry Fruits is a BGaming slot that keeps fruit-machine simplicity and adds expanding wilds and respins, and the free demo on this page lets you see how the Miss Cherry Wild works before you put money on it.\n\nThere are 20 hidden lines and they pay both ways, from left to right and from right to left, so a combination can start on either edge of the reels. Every Miss Cherry Wild that appears expands over its whole reel, covering the spots above and below it. Any Wild landing also triggers one respin. If another Wild drops during that respin you get one more, up to three respins in a row. The official page lists no free spins, bonus buy or gamble; the respin chain is the whole feature set.\n\nThe spec table shows an RTP of 96.13%, medium volatility and a maximum multiplier of x1000, which matches our stored 1,000x max win. The intro and the FAQ repeat the same RTP and the x1000 figure, so the page is consistent. The release date is 30 September 2021.\n\nThis is a game for players who want short, readable rounds: wins come from line hits in both directions, and the respins only extend a spin once a Wild has landed. Medium volatility places it between BGaming's calmer games and its wilder ones.\n\nIt does not suit anyone chasing a big ceiling. At 1,000x the bet the top prize is low by current standards, and there is no bonus round to build towards.\n\n[Miss Cherry Wild Frames](/slots/bgaming/miss-cherry-wild-frames) brings the character back with 10-spin wild frames, sticky-wild free spins and three bonus buys, at medium-low volatility and a 3,000x max. [Miss Cherry Fruits Jackpot Party](/slots/bgaming/miss-cherry-fruits-jackpot-party) adds a Disco Ball Respin, free spins and jackpots on 25 paylines, with a 1,299x max at medium-low volatility.\n\nThe honest downside is the 1,000x cap combined with a feature set that never changes: once you have seen a three-respin Wild chain with expanded reels, you have seen everything the game offers.",
   "pros": [
-    "Full game playable in the official free demo"
+    "20 lines that pay both left to right and right to left",
+    "Every Miss Cherry Wild expands over its whole reel",
+    "Wilds trigger respins, up to three in a row",
+    "Medium volatility on BGaming's spec table"
   ],
   "cons": [
-    "Modest 1,000x max win",
-    "Short-session results can differ widely from the RTP"
+    "Max multiplier of only 1,000x",
+    "No free spins or bonus round",
+    "No bonus buy or gamble",
+    "Respins need a Wild to land first"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/MissCherryFruits/FUN?server=demo",
   "image": "/thumbs/bgaming/miss-cherry-fruits.webp",
@@ -47,8 +52,8 @@
     "https://bgaming.com/games/miss-cherry-fruits"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

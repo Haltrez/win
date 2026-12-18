@@ -16,7 +16,8 @@
     "multipliers",
     "free-spins",
     "bonus-buy",
-    "ante-bet"
+    "ante-bet",
+    "sticky-wilds"
   ],
   "themes": [
     "adventure",
@@ -28,24 +29,27 @@
       "description": "Ways to win change with every spin."
     },
     {
-      "name": "Multiplying wilds",
-      "description": "Wilds on reels 2–5 carry 2x or 3x and multiply together."
+      "name": "Multiplier wilds",
+      "description": "Wilds on reels 2–5 carry 2x or 3x, and all multipliers apply to the win."
     },
     {
       "name": "Scaled free spins",
       "description": "3–6 scatters award 8–16 free spins; Chance x2 and bonus buy available."
     }
   ],
-  "review": "The Aztec characters on a Megaways grid, so the ways to win change every spin. Scatters land anywhere: three, four, five or six of them give 8, 10, 12 or 16 free spins.\n\nThe wilds on reels 2 to 5 carry a 2x or 3x multiplier, and when several are in the same win, they multiply each other – two 3x wilds make that win 9x. That's where this game can suddenly explode. Very high volatility, 12,960x max and an excellent 96.96% RTP. Free spins about once every 259 spins on average.",
+  "review": "Aztec Magic Megaways is a BGaming slot that takes the studio's Aztec characters onto a Megaways grid, and the free demo on this page runs the complete game, so you can see sticky multiplier wilds pile up in free spins before you play for money.\n\nBGaming's page names the MEGAWAYS mechanics but doesn't list the reel count or the maximum ways. The base game centres on the wild. It can appear only on reels 2, 3, 4 and 5, substitutes for everything except the scatter, and gets a random extra multiplier of 2x or 3x. When more than one wild is part of a winning combination, all of their multipliers apply to that win.\n\nScatters can land anywhere on the reels. Three, four, five or six together trigger 8, 10, 12 or 16 free spins. During the round every wild becomes sticky and stays on its reel until the end, so wilds collected early keep working, multipliers included, on every remaining spin. The official page doesn't mention retriggers.\n\nChance x2 slightly increases the bet for more chances of catching three or more scatters, and Buy Bonus starts free spins at the price on screen, adjusting with the bet. Only one of the two can be active.\n\nBGaming lists a 96.96% RTP, very high volatility and a 12,960x maximum multiplier, all matching our data. That RTP sits comfortably above the 96% mark.\n\nIt suits players who want a high ceiling and a bonus that builds as sticky wilds accumulate. It is a poor fit for anyone who prefers a calm game: the very high rating means results swing hard, and the base game has nothing like the sticky effect.\n\n[Aztec Magic Deluxe](/slots/bgaming/aztec-magic-deluxe) is the calm option in the same theme, a 15-line game rated low volatility with a 5,000x top. [Doors of Sol](/slots/bgaming/doors-of-sol) has an almost identical official feature list and the same 12,960x ceiling under a forest-magic theme, with a slightly lower RTP.\n\nThe honest downside is the short bonus. Eight free spins from three scatters is not much time for sticky wilds to build up, and the page lists no way to extend the round.",
   "pros": [
     "Above-average 96.96% RTP",
-    "High 12,960x win ceiling",
-    "Full game playable in the official free demo"
+    "Wilds carry 2x or 3x and all multipliers in a win apply",
+    "Every wild in free spins sticks until the round ends",
+    "High 12,960x maximum multiplier",
+    "Chance x2 and Buy Bonus options"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility",
+    "Three scatters give only 8 free spins",
+    "No retrigger mentioned on the official page",
+    "Reel count and maximum ways aren't stated on the official page"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/AztecMagicMegaways/FUN?server=demo",
   "image": "/thumbs/bgaming/aztec-magic-megaways.webp",
@@ -56,8 +60,8 @@
     "https://bgaming.com/games/aztec-magic-megaways"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

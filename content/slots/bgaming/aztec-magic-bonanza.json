@@ -26,7 +26,7 @@
   "features": [
     {
       "name": "Pay-anywhere refills",
-      "description": "Symbols pay anywhere on a 6x5 grid and refill after wins."
+      "description": "Symbols pay anywhere on a 5×6 layout and refill after wins."
     },
     {
       "name": "Free spins multipliers",
@@ -37,15 +37,19 @@
       "description": "Raise the bet for more scatters, or buy free spins where allowed."
     }
   ],
-  "review": "The Aztec crew on a 6x5 pay-anywhere grid. Match enough symbols anywhere and you win; winning symbols vanish and the board refills, so chains happen.\n\nThe multipliers only show up in free spins. Each one lands with a random value from 2x to 100x, stays until the refill sequence ends, then they all add together and hit that sequence's total. Chance x2 makes four scatters more likely. High volatility, 10,200x max, 96.11% RTP. Be patient – free spins average roughly once every 398 spins.",
+  "review": "Aztec Magic Bonanza is a BGaming slot that combines the studio's Aztec Magic theme with refilling reels, and the free demo on this page runs the complete game, so you can check the pace of the refills before you play for money.\n\nBGaming describes a 5×6 layout where symbols pay anywhere. There are no paylines: the total number of the same symbol on screen at the end of a spin decides the win. Winning symbols disappear, the rest move down and new ones drop in, and this repeats without limit until no new win forms. All wins from a base spin are paid together once the refills finish.\n\nFour scatters anywhere award 10 free spins, five award 20 and six award 30. Three scatters during the round add five more. Multipliers belong to the bonus only. The Multiplier symbol takes a random value from 2x to 100x when it lands and stays on screen until the refill sequence ends. At that point all multipliers on screen are added together, and the sequence's total win is multiplied by the result.\n\nChance x2 slightly increases the bet to give more chances of catching four scatters, and Buy Bonus starts free spins at the price shown above the button. The two can't be active at once.\n\nBGaming lists a 96.11% RTP, high volatility and a 10,200x maximum multiplier, all matching our data, and its FAQ repeats the 10,200x figure.\n\nIt suits players who like the Aztec Magic characters and want a modern pay-anywhere format rather than the classic lines of the older games. It is a weaker match if you want multipliers that build across the whole bonus, since each refill sequence is multiplied on its own.\n\n[Aztec Magic Megaways](/slots/bgaming/aztec-magic-megaways) keeps the theme but swaps refills for multiplier wilds that stick in free spins, with very high volatility and a 12,960x top. [Clover Bonanza](/slots/bgaming/clover-bonanza) uses the same engine with the same high volatility, a slightly lower RTP and a 15,000x ceiling.\n\nThe honest downside is that the base game has no multipliers at all. Between bonuses it relies on refills alone, and the free spins need at least four scatters in one spin.",
   "pros": [
-    "High 10,200x win ceiling",
-    "Full game playable in the official free demo"
+    "Refills continue without limit within a spin",
+    "2x–100x multipliers added together for each refill sequence",
+    "10, 20 or 30 free spins, with five-spin retriggers",
+    "High 10,200x maximum multiplier",
+    "Chance x2 and Buy Bonus options"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Bonus is rare (about 1 in 398 spins on average)",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "No multipliers in the base game",
+    "Free spins need at least four scatters",
+    "Multipliers don't carry over between refill sequences",
+    "High volatility"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/AztecMagicBonanza/FUN?server=demo",
   "image": "/thumbs/bgaming/aztec-magic-bonanza.webp",
@@ -54,8 +58,8 @@
     "https://bgaming.com/games/aztec-magic-bonanza"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

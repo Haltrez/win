@@ -16,7 +16,8 @@
     "sticky-wilds",
     "free-spins",
     "bonus-buy",
-    "ante-bet"
+    "ante-bet",
+    "multipliers"
   ],
   "themes": [
     "mythology",
@@ -36,16 +37,20 @@
       "description": "Raise scatter odds or buy free spins where permitted."
     }
   ],
-  "review": "A sun-temple Megaways game. Scatters land anywhere, and three to six of them start free spins – more scatters, more spins.\n\nIn the bonus, every wild that lands sticks to its reel until the end. On a Megaways grid that adds up fast, with huge ways counts covered in wilds. A Chance option boosts your scatter odds. Very high volatility, 12,960x max and 96.69% RTP. Free spins about once every 259 spins.",
+  "review": "Doors of Sol is a BGaming slot that takes you to an ancient forest where fighting magicians hide, and the free demo on this page runs the complete game, so you can see how far sticky wilds spread in the bonus before risking money.\n\nOur data lists it as a Megaways game, although BGaming's own page never uses the word and doesn't describe the grid. What it does describe is the wild. Wilds land only on reels 2, 3, 4 and 5, substitute for everything except the scatter, and can get a random extra multiplier of 2x or 3x. When more than one wild is part of a winning combination, all of their multipliers apply to that win.\n\nScatters can appear anywhere on the reels. Three, four, five or six landing together start free spins with 8, 10, 12 or 16 spins. During the round every wild that lands becomes sticky and stays on its reel until the bonus ends, so each new wild joins the ones already in place, along with any multiplier it carries. The page doesn't mention retriggers.\n\nBuy Bonus purchases free spins at the price shown on screen, rising with the bet, and the next spin starts the bonus. Chance x2 slightly increases the bet to give more chances of catching three or more scatters. BGaming files the game under Exclusive Slots.\n\nThe official page lists a 96.69% RTP, very high volatility and a 12,960x maximum multiplier, all matching our data.\n\nIt suits players who like a bonus that gets stronger spin by spin and who can live with very high volatility. If you prefer a steadier base game or a smaller bankroll swing, it is a weak match, because the sticky wilds that build the big results only exist in free spins.\n\n[Aztec Magic Megaways](/slots/bgaming/aztec-magic-megaways) is the closest relative: its official feature list is almost word for word the same, with 2x or 3x wilds on reels 2 to 5, sticky wilds and 8 to 16 free spins, the same 12,960x top and very high volatility, and a slightly higher RTP. [Sweet Royale Megaways](/slots/bgaming/sweet-royale-megaways) shares the 12,960x ceiling with a candy theme.\n\nThe honest downside is that, beyond the forest theme, Doors of Sol adds little over Aztec Magic Megaways, and its official page leaves out basics such as the grid size and the number of ways.",
   "pros": [
-    "Above-average 96.69% RTP",
-    "High 12,960x win ceiling",
-    "Full game playable in the official free demo"
+    "Every wild in free spins sticks until the round ends",
+    "Wilds can carry 2x or 3x, and all multipliers in a win apply",
+    "8 to 16 free spins depending on three to six scatters",
+    "High 12,960x maximum multiplier",
+    "Chance x2 and Buy Bonus options"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility",
+    "Sticky wilds exist only in free spins",
+    "No retrigger mentioned on the official page",
+    "Official page doesn't describe the grid or confirm the Megaways format",
+    "Feature set is nearly identical to Aztec Magic Megaways"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/DoorsOfSol/FUN?server=demo",
   "image": "/thumbs/bgaming/doors-of-sol.webp",
@@ -54,8 +59,8 @@
     "https://bgaming.com/games/doors-of-sol"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

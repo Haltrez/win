@@ -37,16 +37,20 @@
       "description": "Decides the number of free spins and the round multiplier."
     }
   ],
-  "review": "The moonlit wolf on a Megaways grid, now with refills that can chain several wins from one spin. Wilds carry 2x multipliers.\n\nFree spins are set by a Wheel of Fortune that decides both the number of spins and a multiplier for the whole round, so each bonus starts differently. This one's rated very high volatility – a big jump from the original's medium – with a 6,000x max and 96.75% RTP. Free spins about once every 136 spins.",
+  "review": "Lady Wolf Moon Megaways is a BGaming slot that moves the moonlit wolf onto a Megaways grid with an extra reel on top, and the free demo on this page runs the complete game, so you can watch the Wheel of Fortune set up a bonus before you play for money.\n\nBGaming's page doesn't list the reel count or maximum ways, but it describes an extra horizontal reel above the main field, filled right to left, which adds more ways to win. After every win the winning symbols disappear, the rest move down and new ones drop in, and this repeats within the spin until a refill produces no new win. The wild always carries a 2x multiplier, substitutes for everything except scatters and appears only on reels 2 to 6 and the extra reel.\n\nThree or more scatters, which can land on any reel, start free spins with a Wheel of Fortune. It picks a random number of spins from 5 to 15 and a multiplier from 2x to 25x that applies to every win in the round. Three more scatters during the bonus award another random set of spins and another multiplier, and both are added to the current values. BGaming says retriggers are unlimited.\n\nBuy Bonus starts free spins at the price shown on the button, with the wheel still deciding the spins and the multiplier. Chance x2 can be bought instead to improve the chance of free spins. The two can't be active at the same time.\n\nBGaming lists a 96.75% RTP, very high volatility and a 6,000x maximum multiplier, all matching our data.\n\nIt suits players who like a bonus that is shaped up front and can snowball through retriggers. If you want a predictable feature, it is a poor fit: a short round with a 2x multiplier is just as possible as a long one.\n\nThe original [Lady Wolf Moon](/slots/bgaming/lady-wolf-moon) is a 10-line game with 15 free spins at triple wins and a 4,684x top, also rated very high volatility. [Savage Buffalo Spirit Megaways](/slots/bgaming/savage-buffalo-spirit-megaways) has the same extra top reel, a random 2x to 25x bonus multiplier and the same 6,000x ceiling, so the choice is mostly about theme.\n\nThe honest downside is how much rests on the wheel: two random draws decide most of a bonus's value before the first free spin lands.",
   "pros": [
-    "Above-average 96.75% RTP",
-    "Bonus lands relatively often (about 1 in 136 spins on average)",
-    "Full game playable in the official free demo"
+    "Free spins multiplier of 2x–25x applies to every win in the round",
+    "Retriggers add spins and multiplier to the current values, with no retrigger limit",
+    "Wild always carries a 2x multiplier",
+    "Extra top reel adds ways to win",
+    "Refills can chain several wins from one spin"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Spin count and multiplier are random, so a bonus can be short with a 2x multiplier",
+    "Very high volatility",
+    "Reel count and maximum ways aren't stated on the official page",
+    "Buy Bonus and Chance x2 can't be combined",
+    "Plays much like Savage Buffalo Spirit Megaways"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/LuckyLadyMoonMegaways/FUN?server=demo",
   "image": "/thumbs/bgaming/lady-wolf-moon-megaways.webp",
@@ -57,8 +61,8 @@
     "https://bgaming.com/games/lady-wolf-moon-megaways"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

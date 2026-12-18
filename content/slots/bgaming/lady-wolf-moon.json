@@ -35,13 +35,18 @@
       "description": "Guess a colour or suit to double a win."
     }
   ],
-  "review": "A mystical moonlit wolf on a 5x3, 10-line grid. The wild doubles any win it completes, which gives the base game a bit of punch.\n\nThree scatters give 15 free spins with every win tripled, and retriggers are unlimited. There's also a card gamble after wins if you want to risk it. Very high volatility, a 4,684x max and an excellent 97.09% RTP, with free spins roughly once every 156 spins. Balanced and good for long sessions.",
+  "review": "Lady Wolf Moon is a BGaming slot with a moonlit wolf theme, doubling wilds, tripled free spins and a card gamble, and the free demo on this page lets you try every feature before risking money.\n\nBGaming describes it as a 5×3 slot machine, and our data records 10 paylines (the official page doesn't print the line count). The Wild substitutes for any symbol in a line except the Scatter and multiplies the win it completes by 2. Three or more Scatters trigger 15 free spins with every win multiplied by 3, and the free spins can be retriggered an unlimited number of times. After any win in the main game, the Gamble round lets you guess the colour or the suit of a face-down card to double the win. The official page mentions no bonus buy.\n\nThe spec table lists an RTP of 97.09%, very high volatility and a maximum multiplier of x4684, which matches our stored 4,684x max win; the FAQ states x4,684 as well. The release date is 21 December 2020.\n\nThe RTP is the standout number, a high return figure paired with a straightforward set of rules. The 2x Wilds and the 3x free spins are easy to understand, and the unlimited retrigger means a free-spins round has no fixed ending while it keeps finding Scatters.\n\nIt suits players who want a simple 10-line game with real upside and are comfortable with very high volatility. It does not suit anyone on a short budget who wants steady small returns, because BGaming rates the risk at the top of its scale.\n\n[Lucky Dama Muerta](/slots/bgaming/lucky-dama-muerta) is built on the same structure, with 2x wilds, 15 free spins at 3x, unlimited retriggers and the same 4,684x cap, but has no gamble, a lower RTP and a high rather than very high volatility rating. [Lady Wolf Moon Megaways](/slots/bgaming/lady-wolf-moon-megaways) takes the theme to a Megaways grid with refills and a Wheel of Fortune that sets the free spins, at very high volatility with a 6,000x max.\n\nThe honest downside is how bare the base game is: outside the 2x Wild and the gamble there is nothing to break up the spins until three Scatters land, and the very high volatility rating means results between bonus rounds can swing a long way.",
   "pros": [
-    "Excellent 97.09% RTP – among the highest published",
-    "Full game playable in the official free demo"
+    "97.09% RTP printed on BGaming's spec table",
+    "Wilds double every line win they complete",
+    "15 free spins with all wins tripled and unlimited retriggers",
+    "Optional colour-or-suit card gamble after wins"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility, the top of BGaming's scale",
+    "Base game has no feature beyond the 2x Wild and the gamble",
+    "No bonus buy",
+    "The official page doesn't print the payline count"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/LuckyLadyMoon/FUN?server=demo",
   "image": "/thumbs/bgaming/lady-wolf-moon.webp",
@@ -52,8 +57,8 @@
     "https://bgaming.com/games/lady-wolf-moon"
   ],
   "verified": true,
-  "lastVerified": "2026-12-14",
-  "updatedAt": "2026-12-14",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

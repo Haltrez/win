@@ -7,7 +7,7 @@
   "maxWin": 5000,
   "releaseDate": "2022-06-09",
   "releaseDatePrecision": "day",
-  "winType": "20 paylines",
+  "winType": "5–20 paylines (by grid size)",
   "hitRate": 4.42,
   "bonusRate": 70.0,
   "mechanics": [
@@ -16,7 +16,8 @@
     "free-spins",
     "bonus-buy",
     "ante-bet",
-    "grid-expansion"
+    "grid-expansion",
+    "multipliers"
   ],
   "themes": [
     "fishing",
@@ -33,18 +34,22 @@
     },
     {
       "name": "Chance x3 and buy",
-      "description": "Triple your bonus odds or buy free spins where permitted."
+      "description": "Buy a Chance x3 of the free spins round, or buy free spins where permitted."
     }
   ],
-  "review": "An underwater fishing game where you actually choose the grid. Reel Size Change lets you pick the reel size (and the number of paylines) before each spin, which is a neat twist on the genre.\n\nFish carry random cash values, and free spins do the collecting. You can buy free spins at your chosen line count, or buy Chance x3 to triple your natural bonus odds – not both. Medium-high volatility, 5,000x max and a good 96.77% RTP. Free spins land often too, about once every 70 spins.",
+  "review": "Big Atlantis Frenzy is a BGaming slot set in the sunken world of Atlantis, and the free demo on this page runs the complete game, so you can try each reel size and see how the fish pay before you play for money.\n\nThe defining feature is Reel size. In the base game you choose between 5×3, 5×4 and 5×5 reels, which give 5, 10 or 20 paylines. Fish symbols each carry a random cash amount, and in the base game three or more fish on a winning line pay the amount shown on each one.\n\nThree or more Bonus symbols anywhere trigger free spins: 10 for three, 15 for four and 20 for five. In the round, fish land only on reels 2 to 5 and pay only if a wild drops. The wild appears only during free spins, on any reel, and replaces everything except Bonus and Fish symbols. Wilds also drive the round's progression. Every 4th wild adds 10 free spins with a 2x multiplier, every 8th adds 10 with 3x, and every 12th adds 10 with 10x. Those multipliers apply to the total win of each extra spin, and the extra spins are played after the initial ones finish.\n\nBuy Bonus purchases free spins with a chosen number of lines at the price on the button, and Chance x3 can be bought to improve the chance of the free spins round. Only one of the two can be active.\n\nBGaming lists a 96.77% RTP, medium-high volatility and a 5,000x maximum multiplier, all matching our data.\n\nIt suits players who like the fishing-collect format and want some control over the layout and line count. It is less suited to anyone who wants wilds in the base game, because they only appear in free spins.\n\n[Kraken’s Hunger](/slots/bgaming/krakens-hunger) is the closest relative, with the same choice of 5x3, 5x4 or 5x5 reels and the same every-4th-wild ladder up to x10, but medium-low volatility; both top out at 5,000x. [Big Boat Big Catch](/slots/bgaming/big-boat-big-catch) fixes the grid at 5x4 with 10 lines and rates very high volatility, again with a 5,000x ceiling.\n\nThe honest downside is that the multipliers only arrive late: the page lists none for the initial free spins, and reaching the 10x stage takes twelve wilds in the same round.",
   "pros": [
+    "Choose 5×3, 5×4 or 5×5 reels with 5, 10 or 20 paylines",
+    "Fish pay in the base game when three or more sit on a winning line",
+    "Every 4th, 8th and 12th wild adds 10 spins at 2x, 3x and 10x",
     "Above-average 96.77% RTP",
-    "Bonus lands relatively often (about 1 in 70 spins on average)",
-    "Full game playable in the official free demo"
+    "Buy Bonus lets you pick the line count"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "No wild in the base game",
+    "In free spins, fish pay only when a wild drops",
+    "Initial free spins carry no multiplier",
+    "Buy Bonus and Chance x3 can't be combined"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BigAtlantisFrenzy/FUN?server=demo",
   "image": "/thumbs/bgaming/big-atlantis-frenzy.webp",
@@ -53,8 +58,8 @@
     "https://bgaming.com/games/big-atlantis-frenzy"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

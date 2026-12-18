@@ -36,15 +36,19 @@
       "description": "2x–100x multipliers applied to the sequence win in the bonus."
     }
   ],
-  "review": "The original space-fruit game: an avocado, plum, pomegranate, lemon and passionfruit land from another planet onto BGaming's Bonanza engine. Wins clear and the reels refill, so one spin can chain into several wins, and the fruits' spaceship is the scatter.\n\nIn free spins a teleportal throws out a random multiplier from 2x to 100x and applies it to the whole refill sequence. High volatility, 15,000x max, 95.97% RTP. The bonus is a long wait – around once every 395 spins on average. Same bones as Bonanza Billion, just sillier and more fun to look at.",
+  "review": "Alien Fruits is a BGaming slot about super-intelligent fruits arriving from a far-off planet, and the free demo on this page plays the full game, so you can see the refills and the free-spin multipliers at work before you play for money.\n\nThere are no paylines: the total number of the same symbol on the screen at the end of a spin sets the win. Winning symbols are paid and removed, the empty cells fill with symbols from above, and the refilling continues without limit until no new combinations appear. Winnings reach your balance once all the refills from a base spin are done. The Scatter also pays in any position in the main game.\n\nFour or more Scatters in one spin start the free spins: four give 10 spins, five give 20 and six give 30. Whenever three or more Scatters land during the round, 5 extra spins are added. The multiplier symbol appears only in free spins and stays on the reels until the refill sequence ends. Each one takes a random value from x2 to x100, and at the end of the sequence all the values on screen are summed and multiply the win. Buy Bonus lets you purchase the free spins at the price shown on the button; the price adjusts with your bet, and the button is switched off during the bonus.\n\nBGaming's spec table lists an RTP of 95.97%, high volatility and a maximum multiplier of x15000, which matches our stored 15,000x max win. The game was released on April 13, 2023.\n\nIt suits players who enjoy chain reactions and a bonus where several multipliers can add up on one sequence. It is less suited to anyone who wants frequent small features in the base game, since the multipliers are kept for free spins.\n\n[Doddy And Haddzy Bonanza](/slots/bgaming/doddy-and-haddzy-bonanza) uses the same refill and summed-multiplier structure with a fractionally higher RTP, a Chance x2 option and a lower 10,200x cap. [Alien Fruits 2](/slots/bgaming/alien-fruits-2) continues the story with a very high volatility rating, a 5,000x max and multipliers that stick and build.\n\nThe honest downside is that the multiplier symbols only exist in free spins, so outside the bonus the game is a plain pay-anywhere grid, and there is no Chance x2 to make the Scatter trigger easier.",
   "pros": [
-    "High 15,000x win ceiling",
-    "Full game playable in the official free demo"
+    "15,000x max multiplier on BGaming's spec table",
+    "Free-spin multipliers from x2 to x100 are summed for each refill sequence",
+    "Three or more Scatters during free spins add 5 more spins",
+    "Scatter pays in any position in the main game",
+    "Refills continue with no limit within a spin"
   ],
   "cons": [
-    "Below-average 95.97% RTP",
-    "High volatility makes sessions swingy",
-    "Bonus is rare (about 1 in 395 spins on average)"
+    "RTP of 95.97% sits just under 96%",
+    "Multiplier symbols only appear in free spins",
+    "Rated high volatility by BGaming",
+    "No Chance x2 option on the official feature list"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/AlienFruits/FUN?server=demo",
   "image": "/thumbs/bgaming/alien-fruits.webp",
@@ -56,8 +60,8 @@
     "https://bgaming.com/games/alien-fruits"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

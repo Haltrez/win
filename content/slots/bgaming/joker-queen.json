@@ -34,14 +34,19 @@
       "description": "Improve your odds or buy the feature where permitted."
     }
   ],
-  "review": "A classic 40-line fruit slot with a mysterious queen. Three Joker Queens on reels 2, 3 and 4 start the main feature.\n\nThat opens a run of respins where the queen expands and stays wild on her reels the whole time, hitting lots of lines. One clear, recurring feature – nothing complicated. Medium-high volatility, a fairly low 1,172x cap and 95.87% RTP.",
+  "review": "Joker Queen is a BGaming slot that mixes a classic fruit theme with a mysterious Joker Queen, and the free demo on this page runs the complete game, so you can see how the queen's respins play out before you put real money in.\n\nOur data lists 40 paylines, though BGaming's page doesn't give a line count. A regular wild substitutes for everything except Bonus symbols. The Joker Queen herself is the Bonus symbol, and she appears only on reels 2, 3 and 4.\n\nWhen three queens land, they expand down their reels, become sticky and start the Respin round with three respins. During the round the queen also counts as an additional wild, so with all three reels covered she takes part in many line wins at once. Each additional Bonus symbol that appears during the round gives one extra respin. There are no free spins: this respin feature is the whole bonus.\n\nThe feature can be bought directly in two versions, both printed on the official page. Three regular respins cost 85x the bet, and three respins with only high symbols cost 265x. Chance x2 is the alternative: it increases the bet for more chances to land Bonus symbols. Buy Bonus and Chance x2 can't be active together.\n\nBGaming lists a 95.87% RTP, medium-high volatility and a 1,172x maximum multiplier, all matching our data.\n\nIt suits players who like simple fruit slots with one clear feature and don't need a huge ceiling. It is a poor fit for anyone chasing big multipliers, and the bought feature is expensive relative to a 1,172x top.\n\n[Joker’s Million](/slots/bgaming/jokers-million) is a busier classic, with 100 lines, expanding wilds, medium-high volatility and a 3,000x top. [Joker Mask](/slots/bgaming/joker-mask) goes the other way, with a coin collector, a Hold and Win bonus, high volatility and a 15,000x ceiling.\n\nThe honest downside is the short feature: three respins, extended only by more Bonus symbols, against a 265x price for the high-symbol buy and a cap of 1,172x the bet.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Expanding sticky queens act as extra wilds through the whole respin round",
+    "Extra Bonus symbols add respins",
+    "Two buy options at fixed prices: 85x regular, 265x high symbols only",
+    "Simple rules with one main feature"
   ],
   "cons": [
+    "Low 1,172x maximum multiplier",
     "Below-average 95.87% RTP",
-    "Modest 1,172x max win",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Respin round starts with only three respins",
+    "No free spins round",
+    "Buy Bonus and Chance x2 can't be combined"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/JokerQueen/FUN?server=demo",
   "image": "/thumbs/bgaming/joker-queen.webp",
@@ -50,8 +55,8 @@
     "https://bgaming.com/games/joker-queen"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

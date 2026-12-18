@@ -16,7 +16,8 @@
     "respins",
     "jackpot",
     "free-spins",
-    "bonus-buy"
+    "bonus-buy",
+    "money-collect"
   ],
   "themes": [
     "western"
@@ -24,7 +25,7 @@
   "features": [
     {
       "name": "Gold Respin",
-      "description": "Six coins trigger a coin-only bonus starting with six respins."
+      "description": "6+ Coin symbols, worth 1x to 20x the bet, start the coin bonus."
     },
     {
       "name": "Plus spin symbols",
@@ -35,15 +36,19 @@
       "description": "Collecting 15 coins wins a jackpot up to 5,000x."
     }
   ],
-  "review": "Johnny Cash goes underground as a gold digger, on a 5x3, 25-line grid with free spins, wilds and a Gold Respin.\n\nSix or more coins start the bonus, where only coins worth 1x to 20x can land. You get six respins, Plus Spin symbols add more, and 15 coins wins the jackpot of up to 5,000x. Very high volatility, a 5,624x max and 96.14% RTP. Free spins roughly once every 182 spins.",
+  "review": "Gold Rush – Johnny Cash is a BGaming slot that sends the studio's daring cowboy hunting for money and gold, and the free demo on this page runs the complete game, so you can try both of its bonus rounds before you play for money.\n\nOur data lists 25 paylines, though BGaming's page doesn't give the grid or the line count. The base game uses a wild that substitutes for everything except scatters and coins, and there are two separate routes into features.\n\nThe first is the Gold Respin. Six or more Coin symbols start a bonus in which only coins land, each worth 1x to 20x the bet. The round opens with six respins, and every coin stays on the reels until it ends. A Plus Spin symbol adds one more respin, and several in the same spin add up. A random Collect symbol can also appear and sum the values of all coins on screen. Collect 15 coins and you win the jackpot, which BGaming puts at up to 5,000x the bet.\n\nThe second is free spins. Three scatters on reels 1, 3 and 5 award 10 free spins in which only top symbols appear, and scatters landing during the round add another 10. Buy Bonus lets you purchase either free spins or the Gold Respin at the price on the button, and the price follows your bet.\n\nBGaming lists a 96.14% RTP, very high volatility and a 5,624x maximum multiplier, all matching our data, and its FAQ repeats the 5,624x figure.\n\nIt suits players who enjoy coin-collecting respin rounds and like having a second, simpler bonus alongside. It is a poor fit for small budgets looking for steady returns, because a very high volatility rating means results swing hard between features.\n\nThe original [Johnny Cash](/slots/bgaming/johnny-cash) is gentler, with 20 lines, sticky wilds in free spins, medium-high volatility and a 2,077x ceiling. [Train Heist Johnny Cash](/slots/bgaming/train-heist-johnny-cash) moves the character to a cluster-pays grid with very high volatility and a 10,000x top.\n\nThe honest downside is that the headline prize sits at the very end of the coin round: the jackpot needs all 15 coins, and the official page describes no smaller jackpot tiers on the way there.",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Two separate bonuses: Gold Respin and free spins",
+    "Coins worth 1x–20x stay on the reels for the whole respin round",
+    "Plus Spin and Collect symbols add respins and sum coin values",
+    "Free spins use only top symbols and add 10 more spins on a retrigger",
+    "Buy Bonus can purchase either feature"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility",
+    "Jackpot of up to 5,000x needs all 15 coins",
+    "No smaller jackpot tiers described on the official page",
+    "Grid and payline count aren't stated on the official page"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/GoldRushWithJohnny/FUN?server=demo",
   "image": "/thumbs/bgaming/gold-rush-johnny-cash.webp",
@@ -52,8 +57,8 @@
     "https://bgaming.com/games/gold-rush-with-johnny-cash"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

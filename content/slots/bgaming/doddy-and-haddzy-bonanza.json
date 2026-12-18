@@ -36,15 +36,18 @@
       "description": "The bonus buy ensures free spins on the next spin."
     }
   ],
-  "review": "A Viking Bonanza made with two popular streamers. Symbols pay anywhere, reels refill, and wins can chain within one spin.\n\nFour or more scatters (which also pay anywhere) start free spins, where a multiplier symbol lands worth anything from 2x to 100x. Mechanically it's the same as Aztec Magic Bonanza, so pick it for the Viking look. High volatility, 10,200x max, 96% RTP. Be patient: free spins average about once every 398 spins.",
+  "review": "Doddy And Haddzy Bonanza is a BGaming slot that puts the streamers Doddy and Haddzy into a pay-anywhere game, and the free demo on this page runs the full version, so you can watch the refills and free-spin multipliers before you play for money.\n\nThere are no paylines. At the end of each spin, the total number of the same symbol anywhere on the screen decides the win. Winning symbols then disappear, the rest fall down and new symbols drop in from above, and this refilling carries on with no limit until nothing new wins. All wins from one base spin are added to your balance once the refills have finished.\n\nFour Scatters anywhere start 10 free spins, five give 20 and six give 30. Three Scatters during the round add 5 more spins. The multiplier symbol exists only in free spins: each one takes a random value from 2x to 100x and stays on screen until the refill sequence ends, when all the multipliers present are added together and applied to the total win of that sequence. Chance x2 slightly raises the bet to give more chances of landing 4+ Scatters in the main game, and Buy Bonus sells the free spins round at the price on the button, with the next spin bringing 4+ Scatters. That price follows your bet.\n\nBGaming's spec table shows a 96% RTP, high volatility and a maximum multiplier of x10200, matching our stored 10,200x max win. The release date is April 19, 2023.\n\nIt suits players who like long refill chains and a bonus where several multipliers can stack into one total. It is a poor fit for anyone who wants paylines or a lower volatility rating.\n\n[Aztec Magic Bonanza](/slots/bgaming/aztec-magic-bonanza) runs on the same pay-anywhere and refill structure with the same high volatility rating and 10,200x max, so the choice between them is mostly about theme. [Alien Fruits](/slots/bgaming/alien-fruits) uses the same idea with a fruit cast, a slightly lower RTP and a higher 15,000x ceiling, but no Chance x2 option on its official page.\n\nThe honest downside is that the multipliers only exist in free spins, so the base game is plain pay-anywhere refills and most of the 10,200x potential sits behind the Scatter trigger or the bonus price.",
   "pros": [
-    "High 10,200x win ceiling",
-    "Full game playable in the official free demo"
+    "96% RTP, high volatility and x10200 max printed on BGaming's spec table",
+    "Free-spin multipliers of 2x to 100x are added together for each refill sequence",
+    "Three Scatters during free spins add 5 more spins",
+    "Chance x2 and Buy Bonus give two ways to reach the bonus"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Bonus is rare (about 1 in 398 spins on average)",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Multiplier symbols only appear in free spins",
+    "Rated high volatility by BGaming",
+    "The free spins round needs at least four Scatters in the main game",
+    "Same structure as Aztec Magic Bonanza, so little is new beyond the streamer theme"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/DoddyAndHaddzyBonanza/FUN?server=demo",
   "image": "/thumbs/bgaming/doddy-and-haddzy-bonanza.webp",
@@ -53,8 +56,8 @@
     "https://bgaming.com/games/doddy-and-haddzy-bonanza"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

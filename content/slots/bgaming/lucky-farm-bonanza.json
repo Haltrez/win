@@ -36,15 +36,19 @@
       "description": "Depending on the number of scatters."
     }
   ],
-  "review": "The Bonanza engine down on the farm. Symbols pay anywhere and reels refill after wins.\n\nIn free spins, multipliers worth 2x to 100x land and stay until the refill sequence ends, then they all add together and multiply that sequence – two or three in one sequence can add up to something big. Four, five or six scatters give 10, 20 or 30 spins. High volatility, 15,000x max, 95.97% RTP. Friendly look, demanding game.",
+  "review": "Lucky Farm Bonanza is a BGaming slot that puts the studio's pay-anywhere Bonanza engine on a farm, and the free demo on this page runs the complete game, so you can see how refills and multipliers fit together before you play for money.\n\nThere are no paylines. Symbols pay regardless of position, and the total number of the same symbol on screen at the end of a spin decides the win. Winning symbols disappear, the rest move down and new ones fall in from above, and BGaming says this repeats without limit until no new win forms. All wins from one base spin are added to your balance once the refills are done. The official page doesn't state the grid size.\n\nFour scatters anywhere award 10 free spins, five give 20 and six give 30. Three scatters during the round add five more. The Multiplier symbol appears only in free spins. Each one takes a random value from 2x to 100x and stays on screen until that refill sequence ends; then the values of all multipliers on screen are added together and the sequence's total win is multiplied by the result.\n\nChance x2 slightly increases the bet for more chances at free spins, and Buy Bonus starts the round at the price shown. The two can't be active together. BGaming's page also offers an Easter edition alongside the basic one.\n\nBGaming lists a 95.97% RTP, high volatility and a 15,000x maximum multiplier, all matching our data, and the FAQ repeats 15,000x.\n\nIt suits players who already like Bonanza-style games and want a cheerful farmyard look. It is a poor fit if you want multipliers in the base game or a bonus where multipliers carry over, because each refill sequence starts from zero.\n\n[Clover Bonanza](/slots/bgaming/clover-bonanza) runs the same rules with the same high volatility and 15,000x ceiling under an Irish theme. [Aztec Magic Bonanza](/slots/bgaming/aztec-magic-bonanza) uses the same engine with a slightly higher RTP and a lower 10,200x top.\n\nThe honest downside is that the RTP sits under 96%, and nearly all of the game's upside is locked in free spins, where it depends on several multipliers landing within the same refill sequence.",
   "pros": [
-    "High 15,000x win ceiling",
-    "Full game playable in the official free demo"
+    "10, 20 or 30 free spins from four, five or six scatters",
+    "2x–100x multipliers added together for each refill sequence",
+    "Refills continue without limit within a spin",
+    "High 15,000x maximum multiplier",
+    "Chance x2 and Buy Bonus options"
   ],
   "cons": [
     "Below-average 95.97% RTP",
-    "High volatility makes sessions swingy",
-    "Bonus is rare (about 1 in 395 spins on average)"
+    "No multipliers in the base game",
+    "Multipliers reset after each refill sequence",
+    "Plays almost identically to Clover Bonanza"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/LuckyFarmBonanza/FUN?server=demo",
   "image": "/thumbs/bgaming/lucky-farm-bonanza.webp",
@@ -53,8 +57,8 @@
     "https://bgaming.com/games/lucky-farm-bonanza"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -16,8 +16,7 @@
     "cascades",
     "multipliers",
     "reel-modifiers",
-    "respins",
-    "free-spins"
+    "bonus-buy"
   ],
   "themes": [
     "fantasy"
@@ -36,15 +35,19 @@
       "description": "Every 25 winning symbols activates a feature."
     }
   ],
-  "review": "Slots meets match-3 on a 7x7 grid of refilling reels. Five or more touching symbols form a cluster.\n\nThere's a lot going on: big symbols double clusters, backlit symbols leave wilds behind, and a Second Chance can save a dead spin. Every winning symbol lowers a counter, and every 25 sets off another feature. Very high volatility, 12,000x max and 96.3% RTP. The forerunner of Pop Zen and Gangsterz.",
+  "review": "Potion Spells is a BGaming slot that pours a whole cauldron of grid modifiers into one game, and the free demo on this page lets you see how they interact before you play for money.\n\nOur data describes a 7x7 grid with cluster pays. When matching combinations form, the winning symbols vanish, the rest move down and new symbols fill the gaps, repeating within the spin until nothing more wins. Four identical symbols in a square merge into a 2×2 Big symbol that doubles the combination it is part of; several Big symbols in one win have their multipliers summed. A Big symbol can split back into four normal symbols during a refill. After every spin some low symbols are backlit, and if they win they are replaced by two Wilds. A spin without a win can still be rescued by Second Chance, which turns random symbols wild and recalculates.\n\nThe Progress Bar drives the rest. Every symbol in a winning combination takes one point off its 100. Every 25 points trigger a random extra feature: Detonation adds 3 to 6 Wilds that each destroy the symbols around them, Reduction removes all low symbols, Separation places a central Wild and matches the diagonal symbols, and Promotion turns one symbol and all its copies into another. At zero, the Pot starts: a 3×3 Wild appears, breaks into 2×2 Wilds on the second refill and into single Wilds on the third. Buy Bonus triggers the Pot directly.\n\nBGaming's spec table shows a 96.3% RTP, very high volatility and a maximum multiplier of x12000, matching our stored 12,000x max win and the FAQ. The release date is January 27, 2023.\n\nIt suits players who enjoy busy, puzzle-like grids where one win can set off the next modifier. It is a poor fit for anyone who wants a simple line game or a free spins round.\n\n[Gangsterz](/slots/bgaming/gangsterz) is the same engine in a crime setting, with the same very high volatility and 12,000x cap. [Wild Clusters](/slots/bgaming/wild-clusters) is another very high volatility cluster game with its own galaxy modifiers, four bonus buys and a 5,000x max.\n\nThe honest downside is that there is no free spins round at all: the Pot is the only bonus, and the sheer number of modifiers makes it hard to tell what is actually paying.",
   "pros": [
-    "High 12,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Progress Bar triggers a random modifier every 25 winning symbols",
+    "2×2 Big symbols double wins, and several are summed",
+    "Second Chance can turn a losing spin into a win",
+    "Buy Bonus triggers the Pot feature directly",
+    "12,000x max confirmed by spec table and FAQ"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus is rare (about 1 in 380 spins on average)",
-    "Short-session results can differ widely from the RTP"
+    "No free spins round on the official feature list",
+    "Very high volatility rating from BGaming",
+    "Many overlapping rules to learn",
+    "Detonation and Reduction remove symbols without paying"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/PotionSpells/FUN?server=demo",
   "image": "/thumbs/bgaming/potion-spells.webp",
@@ -53,8 +56,8 @@
     "https://bgaming.com/games/potion-spells"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

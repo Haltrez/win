@@ -12,7 +12,8 @@
   "mechanics": [
     "paylines",
     "respins",
-    "gamble"
+    "gamble",
+    "multipliers"
   ],
   "themes": [
     "sci-fi",
@@ -24,23 +25,26 @@
       "description": "A compact retro grid."
     },
     {
-      "name": "Respin to 27 ways",
-      "description": "The respin feature expands winning combinations from 5 lines to 27."
+      "name": "Respins on 27 paylines",
+      "description": "1 to 6 respins on 27 paylines with multipliers rising from x2 to x7."
     },
     {
       "name": "Higher-card gamble",
       "description": "Beat the dealer's card to double a win, up to 10 times."
     }
   ],
-  "review": "A steampunk 3x3 with five lines that looks gentle and isn't. It's rated high volatility, and the max is a wild 24,360x – unusually high for such a small grid.\n\nThat ceiling comes from the Respin feature, which can open the game up from 5 lines to 27. The gamble is different too: pick a card, and if it beats the dealer's, your win doubles – up to 10 times in a row, risking everything each time. 95.42% RTP. Go easy on that gamble.",
+  "review": "Mechanical Clover is a BGaming slot that pairs a retro steampunk look with a compact 3x3 grid, a multiplier respin feature and a risk game, and the free demo on this page lets you try the respins and the card gamble before staking anything.\n\nThe base game is small: our data records five paylines on the 3x3 grid, though the official page doesn't print the base line count. The Wild drops only on the central reel and substitutes for any symbol in a line. When a Wild lands and completes a winning combination, it triggers the Respin feature. BGaming says this feature offers 27 paylines and grants 1 to 6 free respins, with the multiplier increasing on each subsequent respin, ranging from x2 to x7.\n\nAfter any win in the main game, the Risk game becomes available: you pick a card, and if it is higher than the dealer's card the win is doubled. You can double up to 10 times. The official page lists no free spins or bonus buy.\n\nThe spec table lists an RTP of 95.42%, high volatility and a maximum multiplier of x24360, which matches our stored 24,360x max win; the FAQ gives the same 24,360 times the stake. The release date is 5 April 2021.\n\nThat ceiling on such a small grid is the point of the game. Rising respin multipliers on 27 lines, plus the option to double a win up to ten times, give it far more reach than its retro look suggests. Players who enjoy compact classic slots with a lot of upside will like it, while anyone who wants free spins or a bonus buy should look elsewhere.\n\n[Wild Cash](/slots/bgaming/wild-cash) is another 3x3, five-line BGaming game, with a bonus game and a bonus buy at very high volatility and a 1,059x max. [Slot Machine](/slots/bgaming/slot-machine) also keeps the classic 3x3 frame, adding sticky coin respins with a coin-count multiplier, very high volatility and a 2,124x max.\n\nThe honest downside is that everything hangs on one trigger: the Respin feature only starts when a Wild on the middle reel completes a win, and 24,360x is a theoretical cap rather than a typical result. The 95.42% RTP is also below 96%.",
   "pros": [
-    "High 24,360x win ceiling",
-    "Full game playable in the official free demo"
+    "24,360x max multiplier confirmed by the spec table and FAQ",
+    "Respin feature switches to 27 paylines",
+    "Respin multipliers climb from x2 to x7",
+    "Higher-card gamble can double a win up to 10 times"
   ],
   "cons": [
-    "Below-average 95.42% RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "95.42% RTP is below 96%",
+    "Respins need a Wild on the central reel to complete a win",
+    "No free spins or bonus buy",
+    "Tiny 3x3 base game with few lines"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/MechanicalClover/FUN?server=demo",
   "image": "/thumbs/bgaming/mechanical-clover.webp",
@@ -49,8 +53,8 @@
     "https://bgaming.com/games/mechanical-clover"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

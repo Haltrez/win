@@ -20,7 +20,7 @@
   "features": [
     {
       "name": "100 paylines",
-      "description": "A wide line setup for frequent combinations."
+      "description": "One hundred pay lines on a classic layout."
     },
     {
       "name": "Expanding dragon wild",
@@ -31,13 +31,18 @@
       "description": "Guess a card colour or suit to multiply a win."
     }
   ],
-  "review": "A busy 100-line Asian slot with lanterns, gold coins and imperial palaces. The dragon wild can expand to fill its reel and complete wins across loads of lines at once.\n\nThe lucky cat and another symbol work as scatters, and you can gamble base-game wins on a card. There's no classic free spins round here – the action comes from line hits and those expanding wilds. High volatility, a 3,000x cap and 96.07% RTP. Good if you like old-school, busy line slots.",
+  "review": "Dragon’s Gold 100 is a BGaming slot with an Asian theme, one hundred pay lines, an expanding dragon wild and a card gamble, and the free demo on this page lets you try the wilds and the gamble without risking a stake.\n\nBGaming's intro confirms the one hundred pay lines that our data records. The Dragon symbol is the Wild: it substitutes for all symbols except the two Scatters, the Maneki-Neko cat and the Koi fish, and it appears only on reels 2, 3 and 4. A Wild can expand to cover its whole reel, occupying the upper and lower cells, and you win if the expanded Wilds complete a winning combination. After a win, the Gamble round lets you guess the colour or the suit of a face-down card to multiply the payout. The official page describes no free spins, bonus buy or jackpot.\n\nThe spec table lists an RTP of 96.07%, high volatility and a maximum multiplier of x3000, matching our stored 3,000x max win; the FAQ says the same 3,000 times the stake. It was released on 9 September 2021.\n\nWith 100 lines in play, the expanding Wild on the middle reels is the feature that matters, since a reel-high Dragon sits on many lines at once. That makes it a quick game to learn in the demo, and it suits players who like the classic 100-line format with an optional gamble.\n\nIt is not for anyone who wants a bonus round. High volatility without free spins means the swings come entirely from base-game line hits and whatever you choose to gamble.\n\n[Bitcoin Million](/slots/bgaming/bitcoin-million) is built on the same formula, with 100 lines, expanding Wilds on reels 2 to 4, two Scatters and a colour-or-suit gamble, but BGaming rates it medium-high volatility with a higher RTP and the same 3,000x cap. [All Lucky Clovers](/slots/bgaming/all-lucky-clovers) is another 100-line game with two scatters, an expanding wild and a gamble, rated very high volatility with a 3,000x max.\n\nThe honest downside is that the high volatility rating isn't matched by a high ceiling: the most any spin can pay is 3,000x, the same cap BGaming gives the calmer Bitcoin Million.",
   "pros": [
-    "Full game playable in the official free demo"
+    "One hundred pay lines confirmed by BGaming",
+    "Dragon Wild can expand over a whole reel",
+    "Two Scatters, the Maneki-Neko cat and the Koi fish",
+    "Optional colour-or-suit card gamble"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "No free spins, bonus buy or jackpot",
+    "High volatility with only a 3,000x cap",
+    "Wild appears only on reels 2, 3 and 4",
+    "RTP is lower than its twin Bitcoin Million"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/DragonsGold100/FUN?server=demo",
   "image": "/thumbs/bgaming/dragons-gold-100.webp",
@@ -46,8 +51,8 @@
     "https://bgaming.com/games/dragons-gold-100"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

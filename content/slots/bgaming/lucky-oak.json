@@ -32,15 +32,18 @@
       "description": "Purchase the bonus where permitted."
     }
   ],
-  "review": "A leprechaun hides in the grass on 10 lines, ready to reveal a magic slot machine inside a giant oak tree.\n\nIn the bonus he spins that machine, and the numbers it shows form a multiplier on your bet – multiplied again by 3x if four bonus symbols triggered it, or 10x for five. Very high volatility, 10,990x max and 96.17% RTP. Same family as Wild Cash x9990 and Lucky Lager.",
+  "review": "Lucky Oak is a BGaming slot made for Saint Patrick's Day, where a leprechaun runs a slot machine of his own, and the free demo on this page lets you try that bonus machine before you play for money.\n\nOur data lists 10 paylines. The official feature list is short: Bonus symbols, a Bonus game and Buy Bonus. There is no free spins round described on the page, and no Wild either, so the base game is about line wins while you wait for the Bonus symbols.\n\nThree or more Bonus symbols in one spin trigger the Bonus game. The leprechaun spins his machine, and when it stops it shows three figures that together determine the multiplier applied to your bet. If you triggered the round with four Bonus symbols, an extra x3 multiplier is added to the total round win, and with five symbols that extra multiplier is x10. So the number of Bonus symbols on the trigger matters as much as what the machine shows. Buy Bonus starts the Bonus game at the price displayed on the button, and that price adjusts automatically when you change your bet.\n\nBGaming's spec table prints an RTP of 96.17%, very high volatility and a maximum multiplier of x10990, which matches our stored 10,990x max win and the FAQ figure of 10,990 times the stake. The game was released on February 23, 2023.\n\nIt suits players who like a single, decisive bonus where one reveal sets the result, and who are comfortable with a very high volatility rating. It is a poor fit for anyone who wants free spins, wilds or a base game with features of its own.\n\n[Four Lucky Clover](/slots/bgaming/four-lucky-clover) is another 10-line Irish game from BGaming, but with low volatility, a stacked wild on reel 3 and a 2,500x max. [All Lucky Clovers](/slots/bgaming/all-lucky-clovers) goes the other way on lines, with 100 paylines, an expanding wild, a gamble feature and a 3,000x cap.\n\nThe honest downside is how much rides on one feature: the official page lists nothing between the Bonus symbols and the bonus machine, so sessions in the base game can feel thin while the 10,990x top prize depends on that single reveal.",
   "pros": [
-    "High 10,990x win ceiling",
-    "Full game playable in the official free demo"
+    "10,990x max multiplier on BGaming's spec table",
+    "Four or five Bonus symbols add an extra x3 or x10 to the round",
+    "Bonus machine sets the multiplier in one reveal",
+    "Buy Bonus available, with price that follows your bet"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility rating from BGaming",
+    "No free spins or wilds on the official feature list",
+    "The whole top prize depends on a single bonus feature",
+    "Base game offers line wins only"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/LuckyOak/FUN?server=demo",
   "image": "/thumbs/bgaming/lucky-oak.webp",
@@ -49,8 +52,8 @@
     "https://bgaming.com/games/lucky-oak"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

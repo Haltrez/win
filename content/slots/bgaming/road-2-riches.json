@@ -14,7 +14,8 @@
     "paylines",
     "jackpot",
     "free-spins",
-    "bonus-buy"
+    "bonus-buy",
+    "sticky-wilds"
   ],
   "themes": [
     "adventure"
@@ -25,24 +26,27 @@
       "description": "A road-trip theme across 50 lines."
     },
     {
-      "name": "Mystery wilds",
-      "description": "Wilds that can reveal surprises on the reels."
+      "name": "Random wilds",
+      "description": "Random wilds (burning balls) drop and lock on the reels."
     },
     {
       "name": "Wild-reel jackpots",
-      "description": "Filling one, two or three middle reels with wilds wins Mini, Major or Mega."
+      "description": "During free spins, filling one, two or three of reels 2–4 with wilds wins Mini, Major or Mega."
     }
   ],
-  "review": "A Route 66 road trip on 50 lines, with mystery wilds and jackpots.\n\nThe free spins have clear milestones: fill one of reels 2, 3 or 4 completely with wilds for the Mini, two full reels for the Major, and all three for the Mega. That makes the bonus much more interesting than most 50-line games. High volatility, 2,000x max and 96.27% RTP, with free spins about once every 145 spins.",
+  "review": "Road 2 Riches is a BGaming slot built around a road trip, with Mystery Wilds in the base game, sticky Wild-girls in free spins and three wild-reel jackpots, and the free demo on this page lets you test all of it, Buy Bonus included, before you play for money.\n\nOur data lists 50 paylines; the official page does not print the line count. There are two Wild types. The Wild-eagle appears in the main game, in free spins and during the Mystery Wild feature, and substitutes for everything except Bonus symbols. The Mystery Wild feature appears at random in the main game and drops burning-ball Wilds onto the reels, where they stay locked for the feature to build more winning lines.\n\nThree Bonus symbols on reels 2, 3 and 4 trigger 8 free spins. Filling a whole reel with Bonus symbols adds 4 extra spins, a second filled reel adds 2 more and a third adds 1. During the round the Bonus symbols transform into Wild-girls, and every Wild-girl stays sticky until the free spins end. The jackpots live in this round too: when one of reels 2, 3 and 4 is filled with Wilds you win the Mini Jackpot, two full reels give the Major and three give the Mega. Buy Bonus lets you purchase the free spins at the price on the button, which adjusts when you change your bet.\n\nThe spec table shows an RTP of 96.27%, high volatility and a maximum multiplier of x2000, matching our stored 2,000x max win; the FAQ also says 2,000 times the stake.\n\nIt suits players who like features that build during a round, because sticky Wild-girls and the jackpot reels both reward a free-spins session that starts well. It is less suited to anyone chasing a big top prize.\n\n[Candy Monsta](/slots/bgaming/candy-monsta) has a similar sticky-wild free-spins idea on 20 lines, without jackpots or a bonus buy. [Royal High-Road](/slots/bgaming/royal-high-road) keeps a jackpot angle but builds it around a Gold Respin coin feature, at very high volatility with a 5,624x max.\n\nThe honest downside is the gap between risk and ceiling: BGaming rates the game high volatility, yet the most a spin can pay is 2,000x the bet.",
   "pros": [
-    "Bonus lands relatively often (about 1 in 145 spins on average)",
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Buy Bonus confirmed on the official page",
+    "Every Wild-girl stays sticky for the whole free-spins round",
+    "Mini, Major and Mega jackpots for filling reels 2, 3 and 4 with Wilds in free spins",
+    "Filled Bonus-symbol reels add up to 7 extra free spins",
+    "Mystery Wild feature drops locked Wilds in the main game"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Modest 2,000x max win",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "2,000x max multiplier is modest for a high-volatility game",
+    "Jackpots can only be won during free spins",
+    "Free spins start at just 8",
+    "The official page does not print the payline count"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/Road2Riches/FUN?server=demo",
   "image": "/thumbs/bgaming/road-2-riches.webp",
@@ -51,8 +55,8 @@
     "https://bgaming.com/games/road-2-riches"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

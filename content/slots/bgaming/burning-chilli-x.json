@@ -7,7 +7,7 @@
   "maxWin": 3000,
   "releaseDate": "2022-11-17",
   "releaseDatePrecision": "day",
-  "winType": "100 paylines",
+  "winType": "20–100 paylines (selectable)",
   "hitRate": 5.4,
   "mechanics": [
     "paylines"
@@ -30,14 +30,19 @@
       "description": "Built for frequent, smaller wins."
     }
   ],
-  "review": "A fiery classic whose whole thing is choice: 20, 40, 60, 80 or 100 lines, picked with buttons on screen. Wilds and scatters do the rest.\n\nThe wild covers everything except the scatter, and with medium-low volatility and lots of lines, wins should come along regularly. The cap is 3,000x, but the real headline is the 97.16% RTP – one of the best we list. It's basically the same game as Wild Tiger, so pick whichever you prefer: chillies or tigers.",
+  "review": "Burning Chilli X is a BGaming slot with a hot-chilli theme and a classic line layout, and the free demo on this page lets you switch between its line settings before you play for money.\n\nThe defining feature is the line choice. BGaming offers five options, 20, 40, 60, 80 or 100 paylines, and you set the number yourself. The Wild substitutes for any symbol except the Scatter, and the Scatter pays in any position, so it can pay without sitting on a line.\n\nThat is everything on the official feature list. There is no free spins round, no hold-and-win, no multipliers and no bonus buy described on the page, so all the action is in the base game, spin by spin. It is a deliberately plain design, closer to a traditional video slot than to BGaming's feature-heavy releases.\n\nBGaming's spec table prints an RTP of 97.16%, medium-low volatility and a maximum multiplier of x3000. That matches our stored 3,000x max win and the FAQ, which gives x3,000 of the bet. The game was released on November 17, 2022.\n\nIt suits players who want a calm line game, those who like to control how many lines they cover, and anyone who would rather not chase bonus rounds. It is not for players who want a feature to build towards or a large top prize, because the medium-low rating and 3,000x cap keep things contained.\n\n[Wild Tiger](/slots/bgaming/wild-tiger) is almost the same formula in an Asian setting: the same 20 to 100 selectable lines, the same medium-low rating and the same 3,000x max. [Burning Chilli 243](/slots/bgaming/burning-chilli-243) keeps the chilli theme but switches to 243 ways, adds pay-anywhere free spins and a bonus buy, and has a low volatility rating with a 500x max.\n\nThe honest downside is the lack of any bonus round: with only a Wild and a paying Scatter, the 3,000x ceiling has to come from line wins alone, and long sessions can start to feel repetitive.",
   "pros": [
-    "Excellent 97.16% RTP – among the highest published",
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "97.16% RTP printed on BGaming's spec table",
+    "Choose 20, 40, 60, 80 or 100 paylines",
+    "Medium-low volatility rating from BGaming",
+    "Scatter pays in any position",
+    "Very simple rules"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "No free spins or other bonus round",
+    "Modest 3,000x max multiplier",
+    "Only a Wild and a Scatter as features",
+    "Little variety over long sessions"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BurningChilliX/FUN?server=demo",
   "image": "/thumbs/bgaming/burning-chilli-x.webp",
@@ -46,8 +51,8 @@
     "https://bgaming.com/games/burning-chilli-x"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }
