@@ -7,7 +7,7 @@
   "maxWin": 10312,
   "releaseDate": "2025-06-01",
   "releaseDatePrecision": "month",
-  "reels": "3x5",
+  "reels": "5x3",
   "mechanics": [
     "paylines",
     "multipliers",
@@ -32,15 +32,19 @@
       "description": "Pot values up to 200x grow after every respin."
     }
   ],
-  "review": "The Irish party carries on. Wilds land on reels 2 to 4 with 2x, 3x or 5x multipliers that multiply each other when they share a win.\n\nSix or more money symbols trigger the Money Respin: eight respins across four 3x5 grids where only money, super pots, bonus awards, multipliers or extra spins land. Super pots grow after each respin (up to 200x) and multipliers boost money values up to 25x. 96.55% RTP.",
+  "review": "Gold Party 2 – After Hours is a Pragmatic Play slot that brings back the Irish festivities, and the free demo on this page runs the full game, so you can see the four-grid Money Respin before you play for money.\n\nIn the base game, wild symbols can land on reels two to four and have a chance to carry a 2x, 3x or 5x multiplier. If more than one wild multiplier is part of the same winning combination, they multiply each other rather than add, so two 5x wilds make 25x on that win.\n\nSix or more money symbols trigger the Money Respin feature with 8 respins. It is played on four grids at once, each with 15 positions (the studio writes them as \"3×5\"). Only money, super pot, bonus award, multiplier and extra spin symbols can land. Super pot symbols carry values of up to 200x that increase after each respin, multiplier symbols boost money values by up to 25x, and extra spin symbols add a respin. Filling one of the four grids with 15 symbols adds a multiplier of up to 10x to the money and super pot symbols on that grid. Four bonus award symbols are also available, worth up to 10,000x; they are collected as they land, and three matching awards add that value to the total win. The round ends when the respins run out or every position on screen is filled. The page does not mention free spins or a bonus buy.\n\nPragmatic Play lists the RTP at 96.55%, which matches our data. The studio does not publish a volatility rating or a maximum win. Our high volatility rating and 10,312x max win both come from independent slot databases, not from Pragmatic Play.\n\nIt suits players who like big hold-and-respin bonuses with many moving parts. It is less suited to anyone who wants free spins, since the respin round is the only bonus described.\n\n[Lucky’s Wild Pub](/slots/pragmatic-play/luckys-wild-pub) stays in the Irish pub with a Pot Respin where coloured modifiers can add an extra grid. [Clover Gold](/slots/pragmatic-play/clover-gold) takes the Irish theme toward money collection on reel five and free spins, and lists a 5,000x max win.\n\nThe honest downside is complexity: four grids, five special symbol types and two kinds of multiplier make the respin round hard to follow until you have watched it a few times in the demo.",
   "pros": [
-    "Above-average 96.55% RTP",
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Wild multipliers of 2x, 3x or 5x multiply each other in shared wins",
+    "Money Respin runs across four grids at once",
+    "Super pots grow after every respin, up to 200x",
+    "Three matching bonus awards add up to 10,000x",
+    "96.55% RTP confirmed on the official page"
   ],
   "cons": [
-    "Pragmatic Play does not publish a max win; the figure shown is from independent slot databases",
-    "Short-session results can differ widely from the RTP"
+    "No free spins round described on the official page",
+    "Respin feature has many symbol types to learn",
+    "Volatility and max win come from independent databases, not the studio",
+    "Wilds only land on reels two to four"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25goldpartya&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/gold-party-2-after-hours.webp",
@@ -50,8 +54,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party",

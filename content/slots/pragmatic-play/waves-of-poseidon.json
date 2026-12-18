@@ -30,14 +30,19 @@
       "description": "Six scatters keep the multiplier reel from resetting."
     }
   ],
-  "review": "A tumble game with a locked multiplier reel on the left. Tumbles in a row push it up to 20x – but it only counts once a BONUS symbol lands to unlock it, and BONUS symbols can carry their own multipliers up to 50x.\n\nFour or more scatters give 10 to 20 free spins with the reel unlocked from the start, and six or more start Super Free Spins, where it never resets. 96.55% RTP.",
+  "review": "Waves of Poseidon is a Pragmatic Play slot that heads deep underwater, and the free demo on this page runs the full game, so you can see how the locked multiplier reel builds and unlocks before you play for money.\n\nThe game uses tumbles: winning symbols disappear and new ones drop in, so one spin can produce a chain of wins. The distinctive part is a locked reel on the left side of the grid holding a multiplier of up to 20x. Consecutive tumbles push that multiplier higher, but it only applies once a BONUS symbol lands and unlocks it. BONUS symbols have a chance to carry multipliers of their own, up to 50x, which add a second boost on top of the reel.\n\nLanding four or more scatters triggers the bonus game with 10 to 20 free spins, depending on how many scatters land. In free spins the multiplier reel is unlocked from the start, and every BONUS symbol that lands carries a multiplier. Triggering the round with six or more scatters starts Super Free Spins instead, where the multiplier reel does not reset between spins, so the value built up early can carry through the rest of the feature. The official page does not mention a bonus buy.\n\nPragmatic Play lists the RTP at 96.55%, which matches our data. The studio does not publish a volatility rating, and our max win of 5,000x comes from independent slot databases, not from Pragmatic Play's page.\n\nIt suits players who enjoy tumble chains and like a multiplier that rewards long sequences. It is less suited to anyone who dislikes features with a condition attached, since in the base game the multiplier reel can build up and still pay nothing extra if no BONUS symbol arrives.\n\n[Gates of Olympus](/slots/pragmatic-play/gates-of-olympus) also mixes tumbles with multipliers, but its multiplier orbs drop at random rather than building with consecutive tumbles, and it lists the same 5,000x max win. [Wisdom of Athena](/slots/pragmatic-play/wisdom-of-athena) keeps the Greek mythology and tumbles but adds a grid that can grow during play.\n\nThe honest downside is the two-step requirement in the base game: a long tumble chain builds the reel multiplier, but without a BONUS symbol landing it never applies.",
   "pros": [
-    "Above-average 96.55% RTP",
-    "Full game playable in the official free demo"
+    "Consecutive tumbles build a reel multiplier of up to 20x",
+    "BONUS symbols can carry their own multipliers of up to 50x",
+    "Every BONUS symbol in free spins carries a multiplier",
+    "Six or more scatters start Super Free Spins where the multiplier reel never resets",
+    "96.55% RTP confirmed on the official page"
   ],
   "cons": [
-    "The stored max win is taken from independent slot databases rather than from Pragmatic Play",
-    "Short-session results can differ widely from the RTP"
+    "Base-game reel multiplier only counts after a BONUS symbol unlocks it",
+    "Free spins need at least four scatters",
+    "The 5,000x max win comes from independent databases, not the studio",
+    "Pragmatic Play publishes no volatility rating"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20bigmass&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/waves-of-poseidon.webp",
@@ -47,8 +52,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "maxWinSource": "third-party"

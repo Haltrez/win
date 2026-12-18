@@ -4,7 +4,7 @@
   "provider": "pragmatic-play",
   "rtp": 96.52,
   "volatility": null,
-  "maxWin": null,
+  "maxWin": 375,
   "releaseDate": "2025-04-01",
   "releaseDatePrecision": "month",
   "reels": "3x3",
@@ -29,15 +29,19 @@
       "description": "Lemon wilds help complete winning lines."
     }
   ],
-  "review": "Jelly Candy is a compact 3×3 slot with five paylines and a sweet-shop look. Wins come from matching adjacent symbols from left to right, with lemon wilds helping to fill out lines, and Pragmatic Play caps the top prize at 375x.\n\nThe twist is an extra horizontal reel above the grid that spins every time and can multiply wins by up to 15x. There are no free spins described on the official page, so this is all about base game hits and that multiplier reel. RTP is listed at 96.52%. The Jelly Candy slot suits players who want short, low-fuss sessions, and the free demo shows how often the top reel lines up with a win.",
+  "review": "Jelly Candy is a Pragmatic Play slot with a sweet-shop look on a classic 3×3 grid, and the free demo on this page runs the complete game, so you can see how the multiplier reel works before you stake anything.\n\nThe layout is about as compact as slots get. There are five paylines, and wins come from matching adjacent symbols from left to right. Sweet treats make up the paying symbols, and lemon wilds substitute to help complete lines.\n\nThe one twist is an extra horizontal reel above the grid. It spins every time and can randomly multiply wins by up to 15x. There is no free spins round, no respin feature and no bonus buy on the official page, so every spin plays the same way: a line win, if one lands, and whatever the top reel shows.\n\nPragmatic Play lists the RTP at 96.52%, which matches our data and is slightly above the industry average. The studio doesn't publish a volatility rating. Our data has no maximum win stored, but the official page says wins reach up to 375x, which is the ceiling Pragmatic Play itself advertises.\n\nIt suits players who want fast, simple spins and don't need a bonus round to stay interested. It is a poor fit for anyone looking for free spins, building features or a big top prize.\n\n[Lucky Tiger](/slots/pragmatic-play/lucky-tiger) uses the same 3×3, five-line format but adds a respin feature and a full-screen multiplier, with a stored 2,500x max win. [Super Tiki Strike](/slots/pragmatic-play/super-tiki-strike) also sticks to 3×3, but builds in money symbols, a collect symbol and a respin bonus, so it has far more going on than Jelly Candy.\n\nThe honest downside is the ceiling. At 375x, the top win is one of the smallest in Pragmatic Play's catalogue, and with only the multiplier reel to lift results, there is no feature to build towards.",
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5jellyc&lang=en&cur=USD&jurisdiction=99",
   "pros": [
-    "Above-average 96.52% RTP",
-    "Full game playable in the official free demo"
+    "96.52% RTP confirmed on the official page",
+    "Multiplier reel can boost wins by up to 15x on any spin",
+    "Simple 3×3 grid with five paylines is quick to learn",
+    "Lemon wilds help complete lines"
   ],
   "cons": [
-    "Pragmatic Play doesn't publish a volatility rating for this game",
-    "Short-session results can differ widely from the long-term average"
+    "Top win of 375x is very low",
+    "No free spins, respins or bonus buy on the official page",
+    "Only five paylines on a nine-position grid",
+    "No published volatility rating"
   ],
   "image": "/thumbs/pragmatic-play/jelly-candy.webp",
   "related": [],
@@ -45,8 +49,8 @@
     "https://www.pragmaticplay.com/en/games/jelly-candy/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-12-04",
   "author": "editorial-team"
 }

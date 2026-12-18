@@ -31,14 +31,19 @@
       "description": "Filling the grid awards an extra 2,000x."
     }
   ],
-  "review": "Bears, wolves and owls paying up to 200x in the base game. Five or more money symbols trigger a respin with three colours of money symbol.\n\nPurple carries values up to 500x, green is worth the total of all purple symbols on screen, and blue combines all purple and green values. Three respins reset with each new money symbol, and filling the grid adds 2,000x. The layers make every respin interesting. Up to 10,000x, 96.53% RTP.",
+  "review": "Temple Guardians is a Pragmatic Play slot set among bears, wolves and owls guarding an old temple, and the free demo on this page runs the full game, so you can see how the three-colour respin feature works before you play for money.\n\nIn the base game, matching up to five symbols pays up to 200x. The real focus is the money symbols: landing five or more of them triggers the respin feature, and from that point only purple, green and blue money symbols can land.\n\nEach colour works differently. Purple money symbols carry their own values of up to 500x. Green money symbols are worth the total value of all purple symbols visible on screen. Blue money symbols combine the values of every purple and green symbol on screen. Because the green and blue values are built from the symbols around them, the mix on the grid matters as much as any single value.\n\nThe feature starts with three respins, and the counter resets to three every time a new money symbol lands. It ends when no respins remain, and all landed money symbols are paid out. Filling the entire grid with money symbols adds a further 2,000x prize. The official page describes no free spins round and no bonus buy.\n\nPragmatic Play lists the RTP at 96.53%, which matches our data. The studio publishes no volatility rating and its page does not print a maximum win; our data lists 10,000x.\n\nIt suits players who enjoy hold-and-win rounds and want something with a little more thought than fixed cash values. It is less suited to anyone who wants free spins, since the respin feature is the only bonus the official page describes.\n\n[Wolf Gold](/slots/pragmatic-play/wolf-gold) is the classic comparison: its money respins also reset the counter with every new symbol, but the prizes come from moon values and fixed jackpots, with a listed max win of 2,500x. [Hot to Burn Hold and Spin](/slots/pragmatic-play/hot-to-burn-hold-and-spin) uses the same five-symbol trigger and resetting respins, but rewards a full grid with a prize wheel instead of a flat bonus, and has a listed max win of 20,000x.\n\nThe honest downside is that purple symbols are the only fixed prizes: green and blue symbols are only worth what the purple and green values on screen add up to, so a round with few purples leaves them with little to multiply.",
   "pros": [
-    "Above-average 96.53% RTP",
-    "High 10,000x win ceiling",
-    "Second route to big wins via respins or jackpots"
+    "Three money-symbol colours whose values build on each other",
+    "Purple money symbols carry values up to 500x",
+    "Extra 2,000x prize for filling the whole grid",
+    "Respin counter resets to three with every new money symbol",
+    "96.53% RTP confirmed on the official page"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "No free spins round on the official page",
+    "Pragmatic Play publishes no volatility rating or max win",
+    "Base game symbol wins top out at 200x",
+    "Green and blue values depend on the purple symbols already on screen"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10diamondrgh&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/temple-guardians.webp",
@@ -48,8 +53,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

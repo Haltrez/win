@@ -29,14 +29,19 @@
       "description": "Every bonus win carries a 5x, 10x or 100x multiplier."
     }
   ],
-  "review": "A gem cluster game where groups of five to 13 or more pay up to 35x in the base game, and any win can randomly get a 2x, 5x, 10x or 100x multiplier.\n\nThree scatters give 10 free spins (three more add five), and in the bonus every single winning combination carries a 5x, 10x or 100x multiplier – a huge step up. Simple to follow with real upside. Up to 15,000x, 96.5% RTP.",
+  "review": "Gem Fire Fortune is a Pragmatic Play slot about scorching treasure, and the free demo on this page runs the full game, so you can see how its random multipliers work in the base game and in free spins before you play for money.\n\nWins come from clusters rather than paylines. Landing clusters of 5 to 13 or more matching gem symbols pays up to 35x in the base game. Any winning combination in the base game can also randomly receive a 2x, 5x, 10x or 100x multiplier, so a modest cluster can be worth much more than its paytable value.\n\nThe bonus game starts when three or more scatter symbols land, awarding 10 free spins. Landing three or more scatters again during the feature adds five more spins. The key change is that every winning combination in free spins carries a 5x, 10x or 100x multiplier, so no win in the round is paid at its plain value. The official page does not mention a bonus buy.\n\nPragmatic Play lists the RTP at 96.50%, which matches our data. The studio does not publish a volatility rating, and its web page does not print a maximum win; our data lists a max win of 15,000x.\n\nIt suits players who like cluster pays but want something simpler than a tumbling grid, with multipliers doing the heavy lifting. It is less suited to anyone who wants to build anything during a bonus, since the multipliers are attached to individual wins rather than growing through the round.\n\n[Gems Bonanza](/slots/pragmatic-play/gems-bonanza) also pays on gem clusters, but on a large 8×8 grid with cascades and a treasure-map path that unlocks modifiers, and lists a max win of 10,000x. [Gem Trio](/slots/pragmatic-play/gem-trio) keeps the gem theme on a compact retro grid with three kinds of wild and collected gems that can trigger free spins, and lists a top win of 20,000x.\n\nThe honest downside is that base-game wins are small by design: clusters top out at 35x, and the official page describes no extra feature beyond the random multipliers, so the game leans heavily on reaching free spins.",
   "pros": [
-    "Above-average 96.50% RTP",
-    "High 15,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Every win in free spins carries a 5x, 10x or 100x multiplier",
+    "Base-game wins can randomly receive multipliers up to 100x",
+    "Three or more scatters during the bonus add five more spins",
+    "96.50% RTP confirmed on the official page",
+    "Listed 15,000x max win in our data"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Base-game clusters pay only up to 35x before multipliers",
+    "Multipliers do not build or carry over between wins",
+    "Official page prints no max win or volatility rating",
+    "No bonus buy mentioned on the official page"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20gemfirefor&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/gem-fire-fortune.webp",
@@ -46,8 +51,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -31,13 +31,18 @@
       "description": "+1x for every 10 symbols exploded in a spin."
     }
   ],
-  "review": "One of Pragmatic's most original recent ideas. Each reel shows three to five symbols, and when at least three matching symbols hit the bottom row, those reels activate and every matching symbol on them explodes as a win.\n\nScatters reaching the bottom blow up their neighbours, and wilds on reel three can carry multipliers up to 25x. Each spin starts at 1x, rising by 1x for every 10 symbols exploded. Up to 5,000x, 96.5% RTP.",
+  "review": "Alien Invaders is a Pragmatic Play slot with a space-invasion theme and an unusual win system, and the free demo on this page runs the full game, so you can see how the bottom-row mechanic works before you play for money.\n\nOn every spin, three to five symbols can land on each of the five reels. Wins are decided by the bottom row: when at least three matching symbols land there, those reels become active, and every matching symbol on the active reels forms part of the win and explodes. A scatter that reaches the bottom row explodes too, taking the symbols directly next to it horizontally, vertically and diagonally with it. Wild symbols on reel three pay out when they hit the bottom row and can carry a multiplier of up to 25x.\n\nEvery base game spin starts with a 1x win multiplier, which grows by +1x for every 10 symbols that explode during that spin. Any multiplier carried by a wild that reaches the bottom row is added to the total as well.\n\nThree scatters award seven free spins, with three more for each additional scatter. In the bonus the win multiplier persists between spins instead of resetting, and wilds can carry multipliers of up to 100x. The official page does not mention a bonus buy.\n\nPragmatic Play lists the RTP at 96.50%, which matches our data. The high volatility rating in our data comes from independent slot databases, not from the studio. The official page does not print a maximum win; our data lists 5,000x.\n\nIt suits players who want something new after lines and clusters, and anyone who likes multipliers that build across a bonus. It is less suited to players who want to read a result at a glance, because the active-reel rule takes some getting used to.\n\nFor a more familiar take on multipliers, [Sugar Rush](/slots/pragmatic-play/sugar-rush) uses cluster wins on a 7×7 grid with multiplier spots that stay through free spins, and has a listed max win of 5,000x. [Gates of Olympus](/slots/pragmatic-play/gates-of-olympus) also carries a running multiplier through its bonus, but on a pay-anywhere grid, with a listed max win of 5,000x.\n\nThe honest downside is that the whole win system hangs on the bottom row: symbols higher up a reel only count once three matching symbols have landed underneath, which makes the game harder to read than lines or clusters.",
   "pros": [
-    "Above-average 96.50% RTP",
-    "Full game playable in the official free demo"
+    "Bottom-row active-reel system works unlike any line or cluster game",
+    "Win multiplier rises by +1x for every 10 exploded symbols, even in the base game",
+    "In free spins the multiplier persists between spins and wilds can carry up to 100x",
+    "Each scatter beyond three adds three spins to the starting seven"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "The high volatility rating comes from independent databases, not Pragmatic Play",
+    "The studio page prints no max win",
+    "The win rules take longer to read than lines or clusters",
+    "Free spins start at only seven spins"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20alieninv&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/alien-invaders.webp",
@@ -47,8 +52,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

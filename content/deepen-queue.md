@@ -9,6 +9,36 @@ classics.
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-18
+- pragmatic-play/big-bass-reel-repeat
+- pragmatic-play/argonauts
+- pragmatic-play/waves-of-poseidon
+- pragmatic-play/plushie-wins
+- pragmatic-play/pig-farm
+- pragmatic-play/mummys-jewels
+- pragmatic-play/lucky-phoenix
+- pragmatic-play/gold-party-2-after-hours
+- pragmatic-play/gem-fire-fortune
+- pragmatic-play/finger-lickn-free-spins
+- pragmatic-play/club-tropicana-happy-hour
+- pragmatic-play/alien-invaders
+- pragmatic-play/wild-west-gold-blazing-bounty
+- pragmatic-play/temple-guardians
+- pragmatic-play/majestic-express-gold-run
+- pragmatic-play/mahjong-wins-super-scatter
+- pragmatic-play/lucky-monkey
+- pragmatic-play/gates-of-hades
+- pragmatic-play/eye-of-spartacus
+- pragmatic-play/big-bass-boxing-bonus-round
+- pragmatic-play/witch-heart-megaways
+- pragmatic-play/sleeping-dragon
+- pragmatic-play/lucky-dog
+- pragmatic-play/lucky-bull
+- pragmatic-play/jumbo-safari
+- pragmatic-play/jelly-candy
+- pragmatic-play/fiesta-fortune
+- pragmatic-play/ride-the-lightning
+- pragmatic-play/resurrecting-riches
+- pragmatic-play/lucky-mouse
 - pragmatic-play/wisdom-of-athena-1000-xmas
 - pragmatic-play/sweet-craze
 - pragmatic-play/santas-slay

@@ -4,7 +4,7 @@
   "provider": "pragmatic-play",
   "rtp": 96.55,
   "volatility": null,
-  "maxWin": null,
+  "maxWin": 5000,
   "releaseDate": "2025-04-01",
   "releaseDatePrecision": "month",
   "mechanics": [
@@ -30,16 +30,19 @@
       "description": "Filling the grid with money symbols during Hold & Spin adds a 2,000x Grand Jackpot."
     }
   ],
-  "review": "Lucky Bull runs on a 3-4-3 grid where money symbols worth up to 100x can land anywhere and pay out whenever five or more show at once. Pragmatic Play puts the top win at 5,000x with an RTP of 96.55%.\n\nThe main draw is the Hold & Spin feature, a hold and win bonus that can trigger randomly on any spin. It awards three respins on a special grid where only money symbols land; each new one sticks for the round and resets the count to three. A collect symbol pays the value of every money symbol on screen and clears the grid, and a full screen adds a 2,000x Grand Jackpot. The Lucky Bull slot suits players who enjoy money-collect respins, and the free demo is a good place to try them.",
+  "review": "Lucky Bull is a Pragmatic Play slot that takes the bull by the horns on a compact 3-4-3 grid, and the free demo on this page runs the complete game, so you can see how the money symbols and the Hold & Spin feature work before you stake anything.\n\nThe base game is about money symbols. They carry values of up to 100x and can land anywhere on the 3-4-3 grid. When five or more appear at the same time, their values are paid out, so even outside the feature the coins do most of the work.\n\nThe Hold & Spin feature can trigger randomly on any spin. It moves play to a special grid where only money symbols can land and gives you three respins. Every new money symbol stays in place for the rest of the round and resets the count to three. A collect symbol can also land during the feature; it pays the values of all money symbols on the reels and clears the grid. If the screen is full of money symbols when the round ends, an extra Grand Jackpot of 2,000x is added. The official page mentions no free spins and no bonus buy.\n\nPragmatic Play lists the RTP at 96.55%, which matches our data and sits slightly above the industry average. The studio doesn't publish a volatility rating. Our data holds no maximum win, but the official page advertises wins of up to 5,000x, so that is the studio's own ceiling.\n\nIt suits players who enjoy hold-and-win features and like seeing coin values pay in the base game too. It is less suited to anyone who wants free spins or a way to buy the feature.\n\n[Lucky Monkey](/slots/pragmatic-play/lucky-monkey) has a similar respin idea and the same stored 5,000x max win, but it finishes its full grid with a multiplier wheel rather than a collect symbol. [Lucky Fortune Tree](/slots/pragmatic-play/lucky-fortune-tree) builds its whole game around collect symbols instead.\n\nThe honest downside is that Hold & Spin only starts at random, and a collect symbol clears the grid, which makes filling it for the Grand Jackpot harder.",
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10fortnhsly&lang=en&cur=USD&jurisdiction=99",
   "pros": [
-    "Above-average 96.55% RTP",
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "96.55% RTP confirmed on the official page",
+    "Money symbols up to 100x pay in the base game when five or more land",
+    "Collect symbols cash out the grid during Hold & Spin",
+    "Full grid adds a 2,000x Grand Jackpot"
   ],
   "cons": [
-    "Pragmatic Play doesn't publish a volatility rating for this game",
-    "Short-session results can differ widely from the long-term average"
+    "Hold & Spin triggers only at random",
+    "Collect symbols clear the grid, working against a full screen",
+    "No free spins or bonus buy on the official page",
+    "No published volatility rating"
   ],
   "image": "/thumbs/pragmatic-play/lucky-bull.webp",
   "related": [],
@@ -47,8 +50,8 @@
     "https://www.pragmaticplay.com/en/games/lucky-ox/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-04",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-12-04",
   "author": "editorial-team"
 }

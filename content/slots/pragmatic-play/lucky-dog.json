@@ -4,7 +4,7 @@
   "provider": "pragmatic-play",
   "rtp": 96.5,
   "volatility": null,
-  "maxWin": null,
+  "maxWin": 1000,
   "releaseDate": "2025-04-01",
   "releaseDatePrecision": "month",
   "mechanics": [
@@ -29,15 +29,19 @@
       "description": "When respins end, another pick from four options can award more respins."
     }
   ],
-  "review": "Lucky Dog is built around a single respin feature that can trigger at random. When it does, you pick one of four doggy bags to reveal how many respins you get, and a win multiplier rises by +1x with each respin for as long as the feature runs.\n\nWhen the respins run out, you choose again from four options, either earning more respins to keep the multiplier climbing or heading back to the base game. Pragmatic Play caps wins at 1,000x and lists the RTP at 96.50%. The Lucky Dog slot suits players who like a pick-style bonus with a multiplier that grows, and the free demo shows how the doggy bag picks shape each round.",
+  "review": "Lucky Dog is a Pragmatic Play slot with a dog theme and a single respin feature, and the free demo on this page runs the full game, so you can see how the doggy bag picks work before you play for money.\n\nThe game keeps things simple. There is no free spins round on the official page; everything leads to one respin feature that can trigger randomly. When it does, you pick one of four doggy bags, and the bag you choose reveals how many respins you get. A win multiplier then climbs by +1x after each respin and stays active for as long as the feature lasts.\n\nWhen the respins run out, you pick again from four options. One may award more respins, which keeps the multiplier climbing from where it was; otherwise the game returns to the base game. That second pick gives the feature a push-your-luck feel without asking you to risk anything extra.\n\nPragmatic Play lists the RTP at 96.50%, which matches our data, and that is slightly above the industry average. The studio doesn't publish a volatility rating. Our data holds no maximum win, but the official page headlines wins of up to 1,000x, so that is the ceiling the studio advertises.\n\nIt suits players who like short, simple sessions and a bonus that builds a multiplier step by step. It is a poor fit for anyone who wants free spins, bonus buys or a large top prize.\n\nCompared with [Lucky Tiger](/slots/pragmatic-play/lucky-tiger), a 3×3 game whose respins pay off through a full-screen multiplier and whose stored max win is 2,500x, Lucky Dog puts its multiplier on a steady +1x climb instead. [Lucky Monkey](/slots/pragmatic-play/lucky-monkey) leans on sticky symbols and a wheel at the end of its respin round, with a stored 5,000x max win.\n\nThe honest downside is the ceiling: 1,000x is modest for a modern release, and with only one random feature, base game spins between triggers have little going on.",
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5luckydogly&lang=en&cur=USD&jurisdiction=99",
   "pros": [
-    "Above-average 96.50% RTP",
-    "Full game playable in the official free demo"
+    "96.50% RTP confirmed on the official page",
+    "Win multiplier climbs by +1x after every respin",
+    "Second four-way pick can extend the feature with more respins",
+    "Simple layout with one clear feature to learn"
   ],
   "cons": [
-    "Pragmatic Play doesn't publish a volatility rating for this game",
-    "Short-session results can differ widely from the long-term average"
+    "Top win of 1,000x is low by modern standards",
+    "No free spins round or bonus buy on the official page",
+    "Respin feature triggers only at random",
+    "No published volatility rating"
   ],
   "image": "/thumbs/pragmatic-play/lucky-dog.webp",
   "related": [],
@@ -45,8 +49,8 @@
     "https://www.pragmaticplay.com/en/games/lucky-dog/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-03",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-12-03",
   "author": "editorial-team"
 }

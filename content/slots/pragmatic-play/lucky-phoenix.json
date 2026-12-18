@@ -4,7 +4,7 @@
   "provider": "pragmatic-play",
   "rtp": 96.5,
   "volatility": null,
-  "maxWin": null,
+  "maxWin": 2000,
   "releaseDate": "2025-06-01",
   "releaseDatePrecision": "month",
   "mechanics": [
@@ -29,15 +29,19 @@
       "description": "Additional wilds in the feature can randomly award another 10 free spins."
     }
   ],
-  "review": "Lucky Phoenix leans almost entirely on its wilds. Every wild that lands is collected, and that collection can randomly kick off the bonus game with 10 free spins. Pragmatic Play lists the RTP at 96.50% and puts the top prize at 2,000x.\n\nInside the feature, a win multiplier climbs by +1x after every spin, so the later spins carry more weight than the early ones. Extra wilds during the round can randomly add another 10 spins, which keeps the multiplier climbing. Because the trigger is random rather than scatter-based, the Lucky Phoenix slot suits players who want a simple base game with one feature that builds. The free demo is a handy way to get a feel for how often the wild collection pays off.",
+  "review": "Lucky Phoenix is a Pragmatic Play slot about a phoenix rising from the ashes, and the free demo on this page runs the full game, so you can see how the wild collection leads into the bonus before you play for money.\n\nThe official description is short, and the game is built around a single mechanic. Every wild that lands is collected, and that collection can randomly trigger the bonus game with 10 free spins. Pragmatic Play does not describe a scatter trigger, paylines or the grid layout on its page, so the paytable in the demo is the place to check those details.\n\nInside the feature, a win multiplier increases by +1x after each spin. The later spins of the round therefore carry a bigger multiplier than the early ones. Extra wilds that land during free spins have a chance to award an additional 10 spins, which keeps the multiplier climbing beyond the first ten. The page does not mention a bonus buy.\n\nPragmatic Play lists the RTP at 96.50%, which matches our data, and the official page states wins of up to 2,000x. Our data currently holds no max win, so that 2,000x figure comes straight from the studio. Pragmatic Play does not publish a volatility rating.\n\nIt suits players who prefer a simple game with one feature that builds as it goes. It is less suited to anyone who likes to track progress toward a bonus, because the trigger is random rather than a set number of scatters or a visible counter.\n\n[Lucky Tiger](/slots/pragmatic-play/lucky-tiger) is a compact Far Eastern game with five paylines, a full-screen multiplier and a respin feature, and lists a max win of 2,500x. [Phoenix Forge](/slots/pragmatic-play/phoenix-forge) shares the phoenix theme but plays very differently, with tumbling paylines and Hot Spot Multipliers that grow on winning positions, and lists a max win of 5,000x.\n\nThe honest downside is the lack of control and information: the bonus and its retriggers both arrive at random, and the official page describes nothing else in the base game, so the 2,000x ceiling rests on one feature.",
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5luckyphnly&lang=en&cur=USD&jurisdiction=99",
   "pros": [
-    "Above-average 96.50% RTP",
-    "Full game playable in the official free demo"
+    "Official page states wins of up to 2,000x",
+    "Free spins multiplier rises by +1x after every spin",
+    "Wilds during the feature can add another 10 free spins",
+    "96.50% RTP confirmed on the official page"
   ],
   "cons": [
-    "Pragmatic Play doesn't publish a volatility rating for this game",
-    "Short-session results can differ widely from the long-term average"
+    "Bonus trigger is random rather than scatter-based",
+    "Official page describes no base-game feature beyond wild collection",
+    "Grid layout and paylines are not stated on the official page",
+    "Pragmatic Play publishes no volatility rating"
   ],
   "image": "/thumbs/pragmatic-play/lucky-phoenix.webp",
   "related": [],
@@ -45,8 +49,8 @@
     "https://www.pragmaticplay.com/en/games/lucky-phoenix/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-03",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-12-03",
   "author": "editorial-team"
 }
