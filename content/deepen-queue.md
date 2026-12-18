@@ -9,6 +9,46 @@ classics.
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-18
+- pragmatic-play/muertos-multiplier-megaways
+- pragmatic-play/john-hunter-and-the-book-of-tut-respin
+- pragmatic-play/floating-dragon-megaways
+- pragmatic-play/book-of-golden-sands
+- pragmatic-play/hot-to-burn-extreme
+- pragmatic-play/bomb-bonanza
+- pragmatic-play/zombie-carnival
+- pragmatic-play/the-great-stick-up
+- pragmatic-play/eye-of-cleopatra
+- pragmatic-play/clover-gold
+- pragmatic-play/hot-to-burn-hold-and-spin
+- pragmatic-play/congo-cash
+- pragmatic-play/john-hunter-and-the-mayan-gods
+- pragmatic-play/book-of-kingdoms
+- pragmatic-play/wild-wild-riches
+- pragmatic-play/curse-of-the-werewolf-megaways
+- pragmatic-play/great-rhino-deluxe
+- pragmatic-play/aztec-gems-deluxe
+- pragmatic-play/three-star-fortune
+- pragmatic-play/pyramid-king
+- pragmatic-play/big-bass-floats-my-boat
+- pragmatic-play/good-luck-and-good-fortune
+- pragmatic-play/floating-dragon-new-year-festival-ultra-megaways-hold-and-spin
+- pragmatic-play/fire-stampede
+- pragmatic-play/candy-jar-clusters
+- pragmatic-play/viking-forge
+- pragmatic-play/the-money-men-megaways
+- pragmatic-play/sugar-supreme-powernudge
+- pragmatic-play/big-bass-halloween
+- pragmatic-play/twilight-princess
+- pragmatic-play/gates-of-valhalla
+- pragmatic-play/extra-juicy-megaways
+- pragmatic-play/christmas-big-bass-bonanza
+- pragmatic-play/book-of-the-fallen
+- pragmatic-play/cash-bonanza
+- pragmatic-play/lucky-lightning
+- pragmatic-play/book-of-vikings
+- pragmatic-play/phoenix-forge
+- pragmatic-play/juicy-fruits
+- pragmatic-play/floating-dragon-hold-and-spin
 - pragmatic-play/gods-of-giza
 - pragmatic-play/big-bass-hold-and-spinner
 - pragmatic-play/wild-wild-riches-megaways

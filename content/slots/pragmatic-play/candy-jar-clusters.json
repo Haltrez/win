@@ -31,14 +31,19 @@
       "description": "Collected candies can trigger free spins, retriggers or one of five jackpots."
     }
   ],
-  "review": "A cluster game that needs six or more matching sweets – one more than most. Cakes, jellies and doughnuts are the top symbols, and wins cascade away.\n\nA random multiplier up to 100x can apply to all wins on any spin, and candies in winning clusters fill feature jars – a full jar can trigger free spins with wild multipliers, retriggers, or one of five jackpots. The jars give you a visible goal. Up to 10,000x, 96.08% RTP.",
+  "review": "Candy Jar Clusters is a Pragmatic Play slot that pairs a sweets-themed cluster game with collection jars, and the free demo on this page runs the complete game, so you can watch the jars fill before you play for money.\n\nCakes, jellies and doughnuts are the highest-paying symbols. Wins need clusters of six or more adjacent matching treats, one more than the five that many cluster games ask for. Winning symbols are removed and new ones cascade in, so a spin can keep paying, and wilds substitute for all base-game symbols to help complete clusters. At random on any spin, a multiplier of up to 100x can be added to all wins and tumbles on that spin.\n\nThe jars are the second layer. Candy symbols that appear in winning clusters are collected into feature jars, and whenever a candy is collected, the free spins round with wild multipliers, a retrigger or one of five jackpots can be triggered at random. Each bonus can award up to 14 free spins, and collecting free spin modifiers increases that further. The five fixed jackpots are unlocked by collecting the matching candy symbols, and Pragmatic Play says they pay up to 2,000x. The official page does not mention a bonus buy.\n\nPragmatic Play prints an RTP of 96.08%, matching our data. The studio publishes no volatility rating, so we list none. Our data gives a 10,000x max win, but the official game page doesn't print a maximum, so treat that figure with some caution. The 2,000x on the page is the top jackpot and the 100x is the random multiplier, not the ceiling.\n\nIt suits players who like cluster games with a visible goal on screen and several rewards behind the jars. It is less suited to anyone who wants a bonus trigger they can aim for, since the official page describes the features as triggered at random when candies are collected.\n\n[Candy Corner](/slots/pragmatic-play/candy-corner) is the closest sibling: another six-symbol cluster game, but it puts its modifiers in the corners of the grid. [Sugar Rush](/slots/pragmatic-play/sugar-rush) asks for five-symbol clusters and builds multipliers on marked grid spots instead of filling jars.\n\nThe honest downside is that the six-symbol minimum raises the bar for every base-game win, and the official page doesn't say how full a jar must be before a feature can appear.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Random multiplier of up to 100x can apply to all wins on a spin",
+    "Feature jars give a visible collection goal",
+    "Five fixed jackpots paying up to 2,000x",
+    "Up to 14 free spins, extendable with free spin modifiers",
+    "96.08% RTP printed on the official page"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Clusters need six or more symbols to pay",
+    "Features trigger at random on collection rather than from a scatter count",
+    "Official page doesn't print the 10,000x max win in our data",
+    "No volatility rating published"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20cjcluster&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/candy-jar-clusters.webp",
@@ -48,8 +53,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

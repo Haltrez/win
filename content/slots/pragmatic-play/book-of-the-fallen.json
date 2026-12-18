@@ -7,7 +7,7 @@
   "maxWin": 5000,
   "releaseDate": "2021-11-01",
   "releaseDatePrecision": "month",
-  "reels": "3x5",
+  "reels": "5x3",
   "mechanics": [
     "paylines",
     "expanding-symbols",
@@ -32,13 +32,18 @@
       "description": "Pay 10x per spin so every spin plays like a free spin."
     }
   ],
-  "review": "John Hunter in an Anubis-themed book slot. The book with the Eye of Anubis is wild and scatter, and three give 10 free spins with an expanding symbol – classic format.\n\nThe difference is Super Spins: for 10x your stake per spin, every spin plays like a free spin with the expanding symbol. That can eat a balance fast, so definitely try it in demo first. Up to 5,000x, 96.5% RTP.",
+  "review": "Book of the Fallen is a Pragmatic Play slot that sends the studio's explorer John Hunter into a forgotten Egyptian tomb, and the free demo on this page runs the complete game, so you can test the pricey Super Spins option before you play for money.\n\nPragmatic Play calls it a 3×5 slot, which means three rows across five reels. The higher-value symbols are drawn from ancient Egypt, and a book showing the Eye of Anubis acts as both the wild and the scatter. Landing three of these books triggers the Free Spins round with 10 free spins. In our data the round adds a special expanding symbol, the classic book-slot twist, although the official page does not spell that part out.\n\nWhat sets the game apart is the Super Spins Ante Bet. In the base game you can choose to pay 10x your current total bet for every spin, and while the option is on, each spin plays like a Free Spins feature. That gives instant access to bonus-style spins without waiting for three books, but it multiplies the cost of every spin by ten, so a balance shrinks quickly if the expanded symbols don't connect.\n\nPragmatic Play prints an RTP of 96.50%, matching our data. The high volatility rating in our data comes from independent slot databases rather than from the studio, and the 5,000x max win we list is not printed on the official page.\n\nIt suits players who already like book slots and want a way to skip straight to the feature. It is a poor fit for small bankrolls, because Super Spins at ten times the stake is an expensive way to play, and for anyone who wants extras beyond the classic book format.\n\n[John Hunter and the book of Tut](/slots/pragmatic-play/john-hunter-and-the-book-of-tut) is the explorer's earlier Egyptian outing, with a book and an expanding symbol and a 5,500x max win in our data. [Book of Vikings](/slots/pragmatic-play/book-of-vikings) keeps the same book idea but swaps Egypt for Norse warriors and longships.\n\nThe honest downside is that Super Spins is the only real twist, and it is an expensive one: without it, this is a standard book game with 10 free spins.",
   "pros": [
-    "Above-average 96.50% RTP",
-    "Full game playable in the official free demo"
+    "Super Spins ante bet makes every spin play like a free spin",
+    "Eye of Anubis book is both wild and scatter",
+    "Three books award 10 free spins",
+    "96.50% RTP printed on the official page"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Super Spins costs 10x the current total bet per spin",
+    "Little beyond the classic book format",
+    "Official page does not describe the expanding symbol",
+    "High volatility rating is a third-party figure, and the 5,000x max win is not on the official page"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10bookfallen&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/book-of-the-fallen.webp",
@@ -48,8 +53,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party"

@@ -4,7 +4,7 @@
   "provider": "pragmatic-play",
   "rtp": 96.5,
   "volatility": null,
-  "maxWin": null,
+  "maxWin": 22519,
   "releaseDate": "2020-07-01",
   "releaseDatePrecision": "month",
   "reels": "3x3",
@@ -32,16 +32,20 @@
       "description": "The wheel adds an 18x-388x multiplier or awards a Mini, Minor, Major or Grand jackpot."
     }
   ],
-  "review": "Aztec Gems Deluxe keeps a 3x3 layout but builds toward a 22,519x maximum payout through a Money Respin bonus. Matching three symbols across reels 1-3 pays in the base game, set in the green jungle of the Aztec empire.\n\nFour money symbols trigger the hold and win style feature with three respins, where only money symbols remain and each new one resets the counter to three. When respins end, all values are paid. Fill every position and a random extra feature kicks in: either a 2x to 10x multiplier on the total, or a wheel of fortune that adds an 18x to 388x multiplier or one of the Mini, Minor, Major or Grand jackpots. RTP is 96.50%. Pragmatic Play built the Aztec Gems Deluxe slot for players who like a small grid with a big finale, and the free demo shows how the round unfolds.",
+  "review": "Aztec Gems Deluxe is a Pragmatic Play slot that keeps the small 3x3 grid of the original but builds toward a much larger finale, and the free demo on this page shows how its Money Respin bonus plays out.\n\nThe base game is compact. It is set in the green jungle of the Aztec empire, and you win by matching three symbols across reels 1-3. Nothing else is described for the base game, so the real interest sits in landing money symbols.\n\nFour money symbols trigger the bonus game with three respins. Only money symbols remain on the grid, and each time a new one hits, the respin counter resets to three. Once the respins are over, the values of all money symbols are awarded.\n\nThere's one more layer. If every position is filled with money symbols when the round ends, a random feature is triggered. Either a multiplier between 2x and 10x is applied to the total win, or a wheel of fortune is spun. The wheel adds a multiplier between 18x and 388x or awards one of the Mini, Minor, Major or Grand jackpot values. The official page doesn't print the jackpot sizes or mention a bonus buy.\n\nOn the numbers, Pragmatic Play prints an RTP of 96.50%, matching our data. The page also states a 22,519x maximum payout. Our stored data doesn't yet carry a max win, so that figure comes straight from the studio's page. No volatility rating is published.\n\nIt suits players who like small grids and hold and win rounds with a big final step. It is less suited to anyone who wants free spins or a busy base game, since neither appears on the official page.\n\n[Aztec Gems](/slots/pragmatic-play/aztec-gems) is the original, with a multiplier reel next to the 3x3 grid instead of a respin bonus. [Aztec Gems Megaways](/slots/pragmatic-play/aztec-gems-megaways) keeps the multiplier idea, adds up to 512 ways and lists a 10,000x max win in our data.\n\nThe honest downside is that the largest payouts depend on filling all nine positions with money symbols, and even then the extra feature is picked at random between a modest multiplier and the wheel.",
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs9aztecgemsdx&lang=en&cur=USD&jurisdiction=99",
   "pros": [
-    "Above-average 96.50% RTP",
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "22,519x maximum payout printed on the official page",
+    "Each new money symbol resets the respins to three",
+    "Full grid opens a 2x-10x multiplier or a wheel with 18x-388x multipliers and four jackpots",
+    "Simple 3x3 base game that's easy to follow",
+    "96.50% RTP confirmed by Pragmatic Play"
   ],
   "cons": [
-    "Pragmatic Play doesn't publish a volatility rating for this game",
-    "Short-session results can differ widely from the long-term average"
+    "Biggest outcomes need all nine positions filled with money symbols",
+    "The full-grid feature is picked at random",
+    "No free spins described on the official page",
+    "Pragmatic Play publishes no volatility rating"
   ],
   "image": "/thumbs/pragmatic-play/aztec-gems-deluxe.webp",
   "related": [
@@ -52,8 +56,8 @@
     "https://www.pragmaticplay.com/en/games/aztec-gems-deluxe-slot/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-12-08",
   "author": "editorial-team"
 }

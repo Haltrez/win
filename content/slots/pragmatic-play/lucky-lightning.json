@@ -7,7 +7,7 @@
   "maxWin": null,
   "releaseDate": "2021-06-01",
   "releaseDatePrecision": "month",
-  "reels": "3x6",
+  "reels": "5x3",
   "mechanics": [
     "ways",
     "grid-expansion",
@@ -32,13 +32,18 @@
       "description": "Played on a 3x6 grid."
     }
   ],
-  "review": "A 243-ways game where the grid can grow. Lightning symbols on the first two reels can expand the layout, adding rows to reels three to five or six.\n\nTwo wilds on the first two reels trigger Wild Respin and Collect, where you try to land as many money symbols as possible – fill the sixth reel and reels three, four and five respin. A separate free spins mode can give up to 50 games on a 3x6 grid. 96.45% RTP.",
+  "review": "Lucky Lightning is a Pragmatic Play slot that calls on the ancient gods, and the free demo on this page runs the complete game, so you can watch the grid grow and try the respin round before you play for money.\n\nThe base game pays on 243 ways to win, so wins are not tied to fixed paylines. The headline feature is the Lightning symbol. When it lands on the first two reels, it can randomly increase the size of the grid to one of three formations: a 3×6 layout with a sixth reel of three rows, a 3x3x4x4x4 layout where reels three to five gain a fourth row, or a 3x3x4x4x4x4 layout that adds a sixth reel as well. A bigger grid means more ways for symbols to connect on that spin.\n\nTwo wilds on the first two reels trigger the Wild Respin and Collect round. The aim is to land as many Money Symbols as possible, and if the sixth reel is completely filled with Money Symbols, reels three, four and five get a respin. The gods also offer a separate Free Spins mode, with up to 50 free games played on a 3×6 grid. The official page does not say how free spins are triggered, and it does not mention a bonus buy.\n\nPragmatic Play prints an RTP of 96.45%, which matches our data. The studio publishes neither a volatility rating nor a max win on the official page, and our data has no confirmed figure for either, so we don't quote one.\n\nIt suits players who like features that change the shape of the game, and who want more than one bonus to chase. It is less suited to anyone who prefers a single, easy-to-read feature or who wants a known win ceiling before starting.\n\n[Floating Dragon Hold and Spin](/slots/pragmatic-play/floating-dragon-hold-and-spin) is a good comparison for the money-symbol side: it also pairs a respin round with free spins, but on a fixed grid and with an official 5,000x max win. [Ride The Lightning](/slots/pragmatic-play/ride-the-lightning) shares the lightning name but goes the other way, with wild multipliers and four jackpots on a compact 3×3 grid.\n\nThe honest downside is the missing numbers: with no max win and no volatility from the studio, it is hard to judge the risk before you play.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Lightning symbols can expand the grid into three larger formations",
+    "Wild Respin and Collect round built around Money Symbols",
+    "Filling the sixth reel with Money Symbols respins reels three to five",
+    "Free Spins mode with up to 50 games on a 3x6 grid"
   ],
   "cons": [
-    "No confirmed official max win figure",
-    "Short-session results can differ widely from the RTP"
+    "No official max win figure",
+    "No volatility rating from Pragmatic Play",
+    "Official page does not say how free spins are triggered",
+    "Several overlapping features take time to understand"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayslight&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/lucky-lightning.webp",
@@ -48,8 +53,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

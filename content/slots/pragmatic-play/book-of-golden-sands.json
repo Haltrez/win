@@ -32,13 +32,19 @@
       "description": "Each expansion of the special symbol adds an extra instance to its reel, increasing ways paid."
     }
   ],
-  "review": "A book slot rebuilt on a 6x3 grid with 729 ways, with multiplier wilds. The book is wild and scatter.\n\nIn free spins, a random symbol is picked, and when it expands over a reel it also adds an extra copy of itself on top – and each further expansion on that reel increases how many ways it pays. That stacking is how it reaches 10,000x, double a classic book slot's cap. 96.46% RTP. More dynamic than the usual book game.",
+  "review": "Book of Golden Sands is a Pragmatic Play slot that takes the familiar Egyptian book formula and adds a growing-reel twist, and the free demo on this page runs the complete game, so you can watch the expansions stack up before you put money on it.\n\nThe game is set on a 6x3 grid paying across 729 ways rather than fixed lines. The symbols are Egyptian, and alongside them are multiplier wilds and a book symbol that works as both wild and scatter. The official page does not say what values the multiplier wilds carry, so check the paytable in the demo if that matters to you.\n\nThree or more books unlock the free spins round. At the start, a random symbol is chosen as the special symbol. When it expands, it covers its entire reel, and each expansion also adds one instance of that symbol to the top of the reel. Later expansions on the same reel count those added instances in the number of ways paid, so a reel that expands repeatedly becomes steadily more valuable. Pragmatic Play calls this the key to the top prize. The page does not state how many free spins the round awards.\n\nThe RTP is 96.46% and the maximum win is 10,000x the stake; both figures are printed on the official page. Pragmatic Play does not publish a volatility rating for this game, and we don't list one.\n\nIt suits players who enjoy book slots but want the bonus to build over time rather than hinge on one expansion. It is a weaker fit for anyone who wants clear, fully documented rules up front or who prefers a bonus that pays well from a single expansion.\n\nNext to [John Hunter and the book of Tut](/slots/pragmatic-play/john-hunter-and-the-book-of-tut), which uses a chosen expanding symbol over 10 free spins and lists a 5,500x maximum, Golden Sands adds ways and growing reels and nearly doubles the ceiling. [Book of the Fallen](/slots/pragmatic-play/book-of-the-fallen) is the more traditional choice, with paylines on a 3x5 grid, an ante bet and a listed 5,000x top win.\n\nThe honest downside is that the growing mechanic rewards repeated expansions on the same reel; a round where the special symbol expands only once or on scattered reels gains little from it.",
   "pros": [
-    "High 10,000x win ceiling",
+    "10,000x max win printed on the official page",
+    "Expansions add extra instances that grow the ways paid on that reel",
+    "729 ways on a 6x3 grid instead of fixed lines",
+    "Book symbol doubles as wild and scatter, plus multiplier wilds",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Official page does not state the free spins count or wild multiplier values",
+    "The growing mechanic needs repeated expansions on the same reel",
+    "No volatility rating published by Pragmatic Play",
+    "No bonus buy mentioned on the official page"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysbook&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/book-of-golden-sands.webp",
@@ -48,8 +54,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

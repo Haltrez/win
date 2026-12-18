@@ -7,7 +7,7 @@
   "maxWin": 5000,
   "releaseDate": "2021-04-01",
   "releaseDatePrecision": "month",
-  "reels": "3x5",
+  "reels": "5x3",
   "mechanics": [
     "paylines",
     "tumble",
@@ -32,13 +32,18 @@
       "description": "Three or more phoenix symbols trigger free spins."
     }
   ],
-  "review": "A 20-line game that tumbles – on paylines rather than clusters. When symbols win, their cells get marked, and the multiplier on those spots grows with every tumble.\n\nThese Hot Spot Multipliers work in the base game and free spins, and three phoenix symbols trigger the bonus. Position multipliers on a line game are rare, which makes this a nice change. Up to 5,000x, 96.51% RTP.",
+  "review": "Phoenix Forge is a Pragmatic Play slot built around the hunt for a legendary phoenix, and the free demo on this page runs the complete game, so you can watch the hot spots heat up before you play for money.\n\nPragmatic Play describes it as a 20-payline video slot on a 3×5 grid, which means three rows across five reels. What makes it unusual is that it tumbles while still paying on lines: winning symbols disappear and new ones drop in, so one spin can pay several times along the 20 paylines.\n\nThe key mechanic is the Hot Spot Multiplier. When a win lands, the cells where the winning symbols sat are marked, and the multiplier on those cells increases with every tumble. Wins that later pass through marked cells benefit from the higher values, so a long chain of tumbles builds up the board within a spin. The official page states that this feature is active in both the base game and the free spins mode, so the base game has its own way to grow wins rather than being a wait for the bonus.\n\nThe Phoenix is the Bonus symbol, and three or more of them on screen trigger the free spins. The official page does not say how many spins are awarded, whether the hot spots carry over between free spins, or whether there is a bonus buy, so check the paytable in the demo.\n\nPragmatic Play prints an RTP of 96.51%, matching our data. The studio gives no volatility rating, so we don't list one. Our data lists a 5,000x max win, which the official page does not print.\n\nIt suits players who like cascades but prefer the structure of paylines to cluster or pay-anywhere grids. It is less suited to anyone who wants the bonus rules spelled out before starting.\n\n[Forge of Olympus](/slots/pragmatic-play/forge-of-olympus) takes the forge idea to a 6x5 pay-anywhere grid with multipliers and a levelling bonus, and shares the 5,000x max win in our data. [Lucky Phoenix](/slots/pragmatic-play/lucky-phoenix) keeps the phoenix theme but is built around wild collection leading into its bonus.\n\nThe honest downside is the thin official description: the free spins are mentioned only by their trigger, so you have to learn in the demo what makes the bonus different from the base game.",
   "pros": [
-    "Above-average 96.51% RTP",
-    "Full game playable in the official free demo"
+    "Hot Spot Multipliers grow with every tumble on marked cells",
+    "Hot spots work in the base game as well as free spins",
+    "Tumbles on a 20-payline layout, an unusual combination",
+    "96.51% RTP printed on the official page"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Official page does not say how many free spins are awarded",
+    "No bonus buy mentioned on the official page",
+    "No volatility rating from Pragmatic Play",
+    "The 5,000x max win in our data is not printed on the official page"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20phoenixf&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/phoenix-forge.webp",
@@ -48,8 +53,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -33,13 +33,19 @@
       "description": "Coins in winning combinations pay out at the end of the tumble sequence."
     }
   ],
-  "review": "A 5x6 scatter-pays game with hammers, swords, mugs and Vikings. Eight or more matching symbols anywhere win and tumble.\n\nCoins attach to symbols at random, holding money up to 20x or multipliers up to 10x – if a coin is part of a win, it goes into a meter that pays out at the end of the tumble sequence. That meter adds a second way to win every spin. Four scatters trigger the bonus. Up to 10,000x, 96.05% RTP.",
+  "review": "Viking Forge is a Pragmatic Play slot that sets a scatter-pays tumble game in a Norse world, and the free demo on this page runs the complete game, so you can see how its coin meter fills before you play for money.\n\nHammers, swords, drinking mugs and the Vikings themselves fill a grid the studio lists as 5×6. There are no paylines: eight or more matching symbols anywhere on the grid win. Winning symbols are removed and new ones drop from above, so a single spin can produce a chain of wins.\n\nThe coin feature is what sets it apart. During the base game, coins can attach at random to any other symbol. Each coin holds either a money value of up to 20x the bet or a multiplier of up to x10. If a symbol carrying a coin is part of a winning combination, the coin goes into a meter, and that meter pays out at the end of the tumble sequence.\n\nFour or more scatters in the base game trigger free spins with at least ten games and a payout of at least 3x the bet. In the bonus, the meter keeps its coins until the feature ends instead of paying after each tumble, so values can build through the whole round. According to the official page, three or more extra scatters award five more free games. The page does not mention a bonus buy.\n\nPragmatic Play prints an RTP of 96.05%, matching our data. No volatility rating is published, so we list none. Our data gives a 10,000x max win, but the official game page doesn't print one, so treat it with some caution; the 20x and x10 on the page are coin values, not the ceiling.\n\nIt suits players who like pay-anywhere tumble games and want something to track beyond the tumble itself. It doesn't suit anyone who prefers line games, or who finds an extra meter on screen distracting.\n\n[Sweet Bonanza](/slots/pragmatic-play/sweet-bonanza) uses the same eight-symbol scatter-pays rule with tumbles but keeps its multipliers for free spins, while [Gates of Valhalla](/slots/pragmatic-play/gates-of-valhalla) is an earlier Norse game from the studio built on a roaming wild rather than coins.\n\nThe honest downside is that coins only count when the symbol they attach to joins a win, so coins on losing symbols add nothing to the spin.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Coins with cash up to 20x or multipliers up to x10 attach to symbols",
+    "Coin meter pays out at the end of each tumble sequence",
+    "In free spins the meter holds its value until the round ends",
+    "Free spins start with at least ten games and a payout of at least 3x",
+    "96.05% RTP printed on the official page"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Coins on symbols that don't win add nothing",
+    "Four scatters are needed to start the bonus",
+    "Official page doesn't print the 10,000x max win in our data",
+    "No volatility rating or bonus buy mentioned"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20sugarcoins&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/viking-forge.webp",
@@ -49,8 +55,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }
