@@ -31,14 +31,18 @@
       "description": "Extend the bonus."
     }
   ],
-  "review": "The Beat the Beast series pits you against mythical monsters, and this one heads to the underworld. It's a 9-line game with stacked wilds, and the free spins bonus switches to 243 ways with retriggers.\n\nThat jump in ways is the whole point: the bonus plays very differently from the base game. Very high volatility, 6,666x cap, 96.15% RTP.",
+  "review": "Beat the Beast: Cerberus' Inferno is a Thunderkick slot that sends the series into the underworld to face the hellhound Cerberus, and the free demo on this page runs the complete game, so you can see how the bonus switches to 243 ways before you play for money.\n\nThunderkick's page is brief: \"Beat the grim hellhound to win big! Made for the brave – this furious showdown features Stacked Wilds, a Bonus Game with 243 pay ways, free spins and retriggers.\" The game details list five reels and nine pay lines, so the base game pays along fixed lines.\n\nThat change in how wins are counted is the defining feature. In the base game, Stacked Wilds are the one named feature, and the stored data describes them as covering full reels. In the bonus game, the free spins pay on 243 ways instead of nine lines, so wins can form across adjacent reels in many more combinations, and the page confirms that the free spins can be retriggered. It does not say what triggers the bonus, how many free spins are awarded or whether the stacked wilds carry over, and it lists no feature buy. The free demo is the way to check.\n\nThunderkick lists a 96.15% RTP, very high volatility and a maximum of 6,666x as \"max exposure\", matching the stored data. No lower RTP versions appear on the page.\n\nIt suits players who like a simple base game and a bonus that plays by different rules, and who accept very high volatility. It is a weaker fit for anyone who wants a large ceiling, since the cap is modest for a game this volatile.\n\nWithin the series, [Beat the Beast: Kraken’s Lair](/slots/thunderkick/beat-the-beast-krakens-lair) keeps a similarly compact layout with an Expanding win feature and retriggering free spins, and reaches 7,777x. Outside it, [Dragon Horn](/slots/thunderkick/dragon-horn) plays on 243 ways in every spin, at high rather than very high volatility, with an 8,282x cap.\n\nThe honest downside is the ceiling: 6,666x is low for very high volatility, so the long waits that come with this risk level are not matched by an unusually large top prize.",
   "pros": [
-    "Solid 6,666x win ceiling",
-    "Full game playable in the official free demo"
+    "Bonus switches from nine lines to 243 ways",
+    "Stacked wilds in the base game",
+    "Free spins can be retriggered",
+    "96.15% RTP confirmed in Thunderkick's game details"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "6,666x cap is modest for very high volatility",
+    "Only one named base-game feature",
+    "Official page doesn't explain the bonus trigger or spin count",
+    "No feature buy listed"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g32&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/beat-the-beast-cerberus-inferno.webp",
@@ -52,8 +56,8 @@
     "https://www.thunderkick.com/games/beat-the-beast-cerberus-inferno/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

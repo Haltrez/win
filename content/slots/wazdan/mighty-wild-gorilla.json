@@ -14,7 +14,8 @@
     "hold-and-win",
     "jackpot",
     "multipliers",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy"
   ],
   "themes": [
     "animals"
@@ -33,16 +34,21 @@
       "description": "Random symbols pay out a Collector's total instantly."
     }
   ],
-  "review": "Built around Collectors. They stay for up to 10 spins, gathering every Cash and Jackpot value beneath them, with multipliers from x2 to x10. Random Cash Out symbols pay their totals on the spot.\n\nFree Spins gives 10 spins where Collectors stay, helped by Countdown Boosters and Collect to Infinity. Hold the Jackpot runs on 16 reels with three respins and a 2,500x Grand. Very high volatility, 96.2% RTP, with Chance Level at x2, x5 or x10.",
+  "review": "Mighty Wild: Gorilla is a Wazdan slot built around Collector symbols and two separate bonus rounds, and the free demo on this page lets you watch how the Collectors work before you decide whether its very high volatility is for you.\n\nWazdan's info box lists 8 reels. The key symbol is the Collector, which stays active for up to 10 spins and gathers all Cash and Jackpot values that land on the reels below it. Multipliers from x2 to x10 can pair with Collectors to boost what they hold. Random Cash Out symbols then pay out the prizes a Collector above them has built up, on the spot, so the base game has its own way to pay rather than being only a route to the bonus.\n\nThere are two bonus options. Free Spins gives 10 spins in which Collectors never disappear; Countdown Boosters extend their life, and Collect to Infinity keeps them active until the round ends. Hold the Jackpot moves to a 16-reel layout with 3 respins, each new symbol resets the counter, and the top prize is the Grand Jackpot of 2,500x the bet. The page doesn't explain what triggers each bonus. Chance Level multiplies your bet by x2, x5 or x10 to raise the odds of activating a bonus, and Buy Feature, Volatility Levels and Ultra Fast Mode are also listed.\n\nWazdan prints a 96.2% RTP, very high volatility and a 2,500x maximum win, all matching the stored data.\n\nIt suits players who like games with moving parts and are comfortable with big swings. Anyone wanting a simple, steady slot should look elsewhere: the Collector logic takes a few spins to follow, and the volatility rating is very high.\n\nCompared with [Mighty Wild: Jaguar](/slots/wazdan/mighty-wild-jaguar), which is rated high volatility with a 750x ceiling, Gorilla is the riskier game with a much bigger top prize. [Mighty Wild: Panther Grand Gold Edition](/slots/wazdan/mighty-wild-panther-grand-gold-edition) sits in between at high volatility and 1,500x.\n\nThe honest downside is complexity stacked on very high volatility: there are several overlapping timers and collectors to track, and a session can run dry before either bonus arrives.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/mighty-wild-gorilla",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Two different bonus rounds: Free Spins and Hold the Jackpot",
+    "Collectors stay for up to 10 spins and pair with x2 to x10 multipliers",
+    "Cash Out symbols pay Collector totals instantly in the base game",
+    "Grand Jackpot of 2,500x the bet",
+    "Chance Level at x2, x5 or x10 plus a listed Buy Feature"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the long-term average"
+    "Very high volatility rating",
+    "Collector, Countdown Booster and Cash Out rules take time to learn",
+    "Official page doesn't explain what triggers either bonus",
+    "Higher Chance Level settings multiply the stake by up to 10x"
   ],
   "image": "/thumbs/wazdan/mighty-wild-gorilla.webp",
   "related": [
@@ -54,8 +60,8 @@
     "https://wazdan.com/games/mighty-wild-gorilla"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

@@ -12,7 +12,8 @@
     "paylines",
     "expanding-wilds",
     "respins",
-    "free-spins"
+    "free-spins",
+    "multipliers"
   ],
   "themes": [
     "animals"
@@ -20,7 +21,7 @@
   "features": [
     {
       "name": "Wild Swipe Respins",
-      "description": "The bear swipes wilds into place."
+      "description": "Respins where the bear's paws send the action into motion."
     },
     {
       "name": "Beehive wilds",
@@ -31,14 +32,18 @@
       "description": "A 6x4 grid."
     }
   ],
-  "review": "A camping trip on a 6x4 grid with 20 fixed paylines. Wilds and special wilds feed the Wild Swipe Respins, where the bear's paws push the action along, and expanding beehive wilds add even more.\n\nHigh volatility, 10,000x cap. The published RTP is 94.29%, below average. There's no demo on this page, so try it at a casino that has one before playing for real.",
+  "review": "Beware Of Bear is a Thunderkick slot about a camping trip that wakes the bear next door, and there is no free demo on this page yet, although Thunderkick's official game page has its own Play Game launcher if you want to try it first.\n\nThunderkick's story is that \"a couple's romantic camping trip takes an unexpected turn when they disturb the sleeping bear next door.\" The game details list six reels, and the description adds that it is \"played on a 6×4 reel set-up with 20 fixed paylines\", so wins pay along fixed lines rather than ways.\n\nThe page names several wild features. Regular Wild symbols and Special Wilds feed into the Wild Swipe Respins Feature, \"where the bear's heavy paws can send the action into motion\". On top of that, \"Expanding Beehive Wilds and escalating multipliers add extra sweetness\", and there is a Bonus Game with Free Spins that \"unleashes the full force of the forest's grumpiest resident.\" The page does not say what starts the respins, what the Special Wilds do, how the multipliers escalate, how the free spins are triggered or whether they retrigger, and it lists no feature buy.\n\nThe numbers are where this game differs from most of its studio stablemates. Thunderkick lists an RTP of 94.29%, which is lower than most of the studio's games on this site, with high volatility and a maximum of 10,000x (\"10 000X\" on the page). No other RTP versions appear.\n\nIt suits players who like a busy wild-and-respin base game with a separate free spins round and who accept high volatility. It is a weak fit for anyone who checks RTP before choosing a game, since the published figure is low.\n\nOn the site, [Eager Beavers](/slots/thunderkick/eager-beavers) is another six-reel Thunderkick animal game with high volatility and the same 10,000x cap, but it plays on up to 1,000,000 ways. [Pink Elephants](/slots/thunderkick/pink-elephants) also uses six reels and high volatility, on 4,096 ways with an 8,200x maximum. Beware Of Bear is the one of the three that keeps to fixed paylines.\n\nThe honest downside is the 94.29% RTP: over the long run it returns less than most comparable games, and no higher-RTP version is listed on the official page.",
   "pros": [
-    "High 10,000x win ceiling"
+    "Wild Swipe Respins plus a separate free spins bonus game",
+    "Expanding Beehive Wilds and escalating multipliers on the official feature list",
+    "High 10,000x maximum",
+    "20 fixed paylines on a 6×4 grid are easy to follow"
   ],
   "cons": [
-    "Below-average 94.29% published RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "Low 94.29% RTP, the only version on the official page",
+    "No free demo on this page yet",
+    "Official page doesn't explain the Special Wilds or the free spins trigger",
+    "High volatility means long stretches without big wins are possible"
   ],
   "demoUrl": null,
   "image": "/thumbs/thunderkick/beware-of-bear.webp",
@@ -47,8 +52,8 @@
     "https://www.thunderkick.com/games/beware-of-bear/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -13,7 +13,9 @@
     "jackpot",
     "respins",
     "money-collect",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "gems"
@@ -32,17 +34,21 @@
       "description": "High-value symbols stay until the end of the next bonus round."
     }
   ],
-  "review": "The Coins formula on 16 separate reels, with the Grand Jackpot raised to 5,000x, the top of the series. Cash Infinity symbols stay on the reels until the end of the next bonus, adding value and making Hold the Jackpot easier to trigger.\n\nIn the bonus you get three respins that reset with each new symbol, and filling the grid can award the Grand. Cash Out labels count down, collect Bonus values and pay out, multiplied by up to 300%. High volatility, 96.17% RTP.",
+  "review": "16 Coins x5000 is a Wazdan slot that pushes the Coins formula to a 5,000x Grand Jackpot, and the free demo on this page lets you see the Cash Out countdowns and the respin round in action before you play for money.\n\nThe game is played across 16 individual reels. Cash Infinity symbols are high-value symbols that stay on the reels until the end of the next bonus round, which Wazdan says raises both the win potential and the likelihood of triggering Hold the Jackpot. Cash Out labels add a separate thread: each comes with a countdown and collects values from Bonus symbols, and when the countdown reaches zero it pays out the total, multiplied by a percentage of up to 300.\n\nIn Hold the Jackpot you receive 3 respins, and every new symbol resets the counter. Filling the entire grid can award various prizes, including the Grand Jackpot worth 5,000x the bet, and Wazdan says there are four jackpots in total. The page doesn't state how many Bonus symbols trigger the round. Chance Level lets you raise your stake to boost the chance of triggering bonus rounds without affecting prize values, and Buy Feature, Volatility Levels, a Gamble Feature and Ultra Fast Mode are also listed.\n\nThe official numbers are a 96.17% RTP, high volatility and a 5,000x maximum win, matching the stored data.\n\nWazdan pitches it at high-volatility enthusiasts, and that's a fair description. It suits players who enjoy the tension of a resetting respin counter and want a jackpot worth chasing. It is not for anyone hoping for steady returns or a traditional paytable game.\n\nCompared with [Haunted Coins x1000](/slots/wazdan/haunted-coins-x1000), also high volatility on 16 reels, this one has a ceiling five times higher and adds Cash Out labels. [16 Coins Grand Platinum Edition](/slots/wazdan/16-coins-grand-platinum-edition) keeps the same reel count and high volatility with a 2,500x top prize.\n\nThe honest downside is that the 5,000x Grand needs a completely filled 16-reel grid, while the lower jackpot values aren't published on the official page, so it's hard to judge the middle of the prize range before you play.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/16-coins-x5000",
   "pros": [
-    "Solid 5,000x win ceiling",
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Grand Jackpot worth 5,000x the bet",
+    "Cash Out labels pay collected values with up to 300% boost",
+    "Cash Infinity symbols stay until the end of the next bonus",
+    "Chance Level boosts bonus odds without changing prize values",
+    "Buy Feature listed on the official page"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "High volatility",
+    "Grand needs the full 16-reel grid filled",
+    "Lower jackpot values aren't published on the official page",
+    "Official page doesn't say how many Bonus symbols trigger the round"
   ],
   "image": "/thumbs/wazdan/16-coins-x5000.webp",
   "related": [],
@@ -50,8 +56,8 @@
     "https://wazdan.com/games/16-coins-x5000"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

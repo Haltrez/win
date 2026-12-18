@@ -13,7 +13,9 @@
     "jackpot",
     "respins",
     "money-collect",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "horror"
@@ -32,17 +34,19 @@
       "description": "Raise the bet by up to ten times to trigger the bonus more often."
     }
   ],
-  "review": "Halloween in the Coins series, on 9 reels with a 5,000x Grand Jackpot. Like the rest of the series, nearly everything builds towards the Hold the Jackpot respin bonus.\n\nCash Infinity symbols are worth more and stick until the bonus ends. A Cash Out label can attach in the base game, collecting values and paying a percentage when its countdown ends after up to 20 spins. Chance Level multiplies the bet by up to 10x to make the bonus more likely. Very high volatility, 96.15% RTP.",
+  "review": "Haunted Coins x5000 is a Wazdan slot that brings the Coins series to Halloween with a 5,000x Grand Jackpot, and the free demo linked on this page runs on Wazdan's own site, so you can see how the Cash Out label and the bonus work before you spend anything.\n\nWazdan calls it \"an eerie, midnight-set experience that brings the thrill of the Coins series to life after dark.\" The game info lists 9 reels and no paylines, and the release date is 15 October 2026.\n\nEverything builds towards the Hold the Jackpot bonus, which Wazdan describes as \"the highly popular bonus round\" returning \"with a haunted theme and respin-based gameplay.\" Cash Infinity symbols \"are worth more and stick to the reels until the end of the Hold the Jackpot bonus round\", where they help chase the Grand Jackpot. In the base game, the Cash Out label \"accumulates their values and pays out a percentage when its countdown ends after up to 20 spins\", which gives the spins between bonuses a purpose. With Chance Level, \"players can multiply their bet by up to 10x to increase the chances of entering the bonus round.\" Wazdan does not say how the bonus is triggered or what percentage Cash Out pays.\n\nThe feature list also names Buy Feature, Gamble Feature, Ultra Fast Mode and Volatility Levels, Wazdan's adjustable volatility setting, but the page gives no detail on them.\n\nThe official figures are an RTP of 96.15%, very high volatility and a max win of 5,000x the bet. All three match the stored data.\n\nThis suits players who like Hold the Jackpot games and want a seasonal theme with a large top prize, and who are comfortable with long gaps between big moments. It does not suit cautious players, because very high volatility and a raised Chance Level bet both widen how far a session can swing.\n\n[Haunted Coins x1000](/slots/wazdan/haunted-coins-x1000) is the gentler sibling, with high volatility, 16 reels, a three-step Chance Level and a 1,000x Grand Jackpot. [16 Coins x5000](/slots/wazdan/16-coins-x5000) shares the 5,000x Grand and Cash Infinity, with high volatility and a Cash Out countdown. Haunted Coins x5000 carries the highest risk rating of the three.\n\nThe honest downside is that very high volatility concentrates the value in the bonus, and the Chance Level that brings it closer also multiplies what each spin costs.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/haunted-coins-x5000",
   "pros": [
-    "Solid 5,000x win ceiling",
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "5,000x Grand Jackpot in the Hold the Jackpot bonus",
+    "Cash Out label adds base-game value over a countdown of up to 20 spins",
+    "Cash Infinity symbols stick until the end of the bonus",
+    "Chance Level up to 10x, plus a listed Buy Feature"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the long-term average"
+    "Very high volatility concentrates value in one bonus",
+    "Chance Level raises the stake by up to ten times",
+    "Official page does not explain the bonus trigger or the Cash Out percentage"
   ],
   "image": "/thumbs/wazdan/haunted-coins-x5000.webp",
   "related": [],
@@ -50,8 +54,8 @@
     "https://wazdan.com/games/haunted-coins-x5000"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-10",
   "author": "editorial-team"
 }

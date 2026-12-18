@@ -11,7 +11,6 @@
   "mechanics": [
     "paylines",
     "respins",
-    "sticky-wilds",
     "free-spins"
   ],
   "themes": [
@@ -24,22 +23,24 @@
     },
     {
       "name": "Free spins",
-      "description": "Bonus game from scatters."
+      "description": "A bonus game with free spins."
     },
     {
-      "name": "97.0% RTP",
-      "description": "Above average."
+      "name": "Locking respins",
+      "description": "Winning symbols lock in place for respins."
     }
   ],
-  "review": "A visit to Monsieur Stache's old-school barbershop on 40 lines. Winning symbols lock in place and trigger respins, giving you more chances to add to a win, and the bonus offers free spins.\n\nMedium volatility, a 2,355x cap and a strong 97.0% RTP make it one of the better-balanced games in Thunderkick's catalogue. Charming and steady.",
+  "review": "Barber Shop Uncut is a Thunderkick slot set in an old-fashioned barbershop, and the free demo on this page runs the complete game, so you can see how the locking-win respins behave before you decide whether to play for money.\n\nThunderkick's introduction invites you to \"visit the classic Barbershop of Monsieur Stache, the reliable haven for everyone in need of a good shave and a relaxing break.\" The official game details list 15 reels and 40 pay lines. The page does not describe the layout any further, so the 15-reel figure is given here exactly as Thunderkick prints it rather than translated into rows and columns.\n\nThe official description of the gameplay is a single sentence: the game \"features locking wins with respins and a Bonus game with free spins.\" Winning symbols lock in place and a respin follows, which gives a win that has already landed a chance to grow. Thunderkick does not say how many respins are awarded, what ends the sequence, how the Bonus game is triggered or how many free spins it gives. The page mentions no multipliers, no gamble option and no bonus buy, so the demo is the place to learn the finer details.\n\nThe numbers on the official page are an RTP of 97.0%, medium volatility and a max exposure of 2,355x the bet. All three match the stored data. The RTP is the standout figure: only a handful of Thunderkick games on this site publish a higher one.\n\nThat mix suits players who want a middle-of-the-road line game with a strong published return and a base-game mechanic that is easy to follow. It is less suited to anyone chasing very large multipliers or a long, layered bonus round, because the ceiling is modest and the feature list is short.\n\nAmong Thunderkick's other games on the site, [Spectra](/slots/thunderkick/spectra) is also rated medium volatility and leans on respins, but its respins come from nudging stacked wilds on 30 paylines, with a 2,400x ceiling. [Toki Time](/slots/thunderkick/toki-time) is gentler, with low volatility, expanding wild respins, lines that pay both ways and a 1,130x cap. Barber Shop Uncut sits between them, with locking wins plus a free spins bonus.\n\nThe honest downside is that 2,355x ceiling: the respins and free spins can build a win, but they work within a fairly low top prize, and Thunderkick's page says very little about how the bonus plays.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "97.0% RTP printed on Thunderkick's own game page",
+    "Locking wins with respins give a landed win a chance to grow",
+    "Medium volatility sits between Thunderkick's gentle and extreme games",
+    "A Bonus game with free spins on top of the base-game respins"
   ],
   "cons": [
-    "Modest 2,355x max win",
-    "Short-session results can differ widely from the RTP"
+    "Max exposure of 2,355x is modest",
+    "Official page gives no trigger rules or spin counts for the bonus",
+    "No multipliers, gamble or bonus buy mentioned by Thunderkick"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-barbershop-a&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/barber-shop-uncut.webp",
@@ -48,8 +49,8 @@
     "https://www.thunderkick.com/games/barber-shop-uncut/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

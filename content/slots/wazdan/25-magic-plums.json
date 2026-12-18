@@ -13,7 +13,9 @@
     "jackpot",
     "respins",
     "money-collect",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "fruit",
@@ -33,16 +35,19 @@
       "description": "An optional higher bet that raises the chance of triggering the bonus."
     }
   ],
-  "review": "Fruity Hold the Jackpot on 25 reels. The bonus is triggered from the central row, and that's where the money is: Cash Infinity symbols stay until the bonus ends, and the round tops out at a 1,000x Grand.\n\nA Cash Out symbol can land on any reel and stays for 15 spins; when it runs out, it pays a random prize plus the other values in its row. Chance Level helps you reach the bonus more often. Medium-high volatility, 96.15% RTP.",
+  "review": "25 Magic Plums is a Wazdan slot with a fruit theme and a Hold the Jackpot bonus, and the free demo linked on this page runs on Wazdan's own site, so you can see how the Cash Out symbol and the bonus play before you spend anything.\n\nWazdan's game info lists 25 reels and no paylines, which fits a grid of individual positions built around a respin bonus rather than line wins. The release date on the official page is 10 November 2026, and the strapline is \"Ripe with reward potential.\"\n\nThe Hold the Jackpot bonus is \"triggered from the central row of reels\" and drives \"layered prizes and a Grand Jackpot of x1000.\" Cash Infinity symbols hold their place \"right up to the end of the Hold the Jackpot bonus\", which builds value as the round goes on. In the base game, a Cash Out symbol \"can land on any reel and stay active for 15 spins. When its countdown ends, it pays a random prize and collects the values of other symbols sharing its row.\" Chance Level lets you \"raise their bet to shorten the road to the bonus.\" Wazdan does not say how many bonus symbols are needed in the central row or how much the bet rises under Chance Level.\n\nThe feature list also names Buy Feature, Gamble Feature, Ultra Fast Mode and Volatility Levels, Wazdan's adjustable volatility setting, though the page does not explain any of them in detail.\n\nThe official figures are an RTP of 96.15%, medium-high volatility and a max win of 1,000x the bet. All three match the stored data.\n\nIt suits players who like Hold the Jackpot games but want a base game with something to watch between bonuses, thanks to the Cash Out countdown. Players chasing a large ceiling will find 1,000x limiting.\n\nAmong Wazdan games on the site, [Magic Fruit$: Cherries](/slots/wazdan/magic-fruit-cherries) also pairs a Cash Out symbol with Hold the Jackpot, with medium volatility and a 500x top prize. [25 Coins x3000](/slots/wazdan/25-coins-x3000) uses the same number of positions but high volatility, Sticky to Infinity, a Cluster Collector and a 3,000x Grand Jackpot. 25 Magic Plums sits between them on both risk and ceiling.\n\nThe honest downside is the 1,000x cap: the Grand Jackpot is the top prize, and it is lower than almost every Wazdan Coins game on this site.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/25-magic-plums",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Cash Out symbol stays active for 15 spins and collects its row",
+    "Cash Infinity symbols hold until the end of the bonus",
+    "Chance Level, Buy Feature and Volatility Levels listed on the official page",
+    "Medium-high volatility, milder than most Wazdan Coins games on this site"
   ],
   "cons": [
-    "Modest 1,000x max win",
-    "Short-session results can differ widely from the long-term average"
+    "1,000x max win is modest",
+    "Official page does not say how many symbols trigger the bonus",
+    "Buy Feature, Gamble and Volatility Levels are listed but not explained"
   ],
   "image": "/thumbs/wazdan/25-magic-plums.webp",
   "related": [],
@@ -50,8 +55,8 @@
     "https://wazdan.com/games/25-magic-plums"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-10",
   "author": "editorial-team"
 }

@@ -12,7 +12,8 @@
     "paylines",
     "sticky-wilds",
     "respins",
-    "free-spins"
+    "free-spins",
+    "expanding-symbols"
   ],
   "themes": [
     "fantasy",
@@ -24,23 +25,25 @@
       "description": "Scatters and wilds lock symbols in place."
     },
     {
-      "name": "Random bonus modifiers",
-      "description": "The bonus starts with a random boost."
+      "name": "Expanding bonus symbol",
+      "description": "When the bonus begins, a randomly selected symbol expands across the reels."
     },
     {
       "name": "10 paylines",
       "description": "A classic 3x5 grid."
     }
   ],
-  "review": "Wonderland gone dark and steampunk, on a 3x5 grid with 10 paylines. Scatters and wilds trigger sticky respins that lock symbols in place, building up wins and pushing you closer to the bonus.\n\nHigh volatility, 7,500x cap. The published RTP is 94.10%, so it returns less on average than plenty of slots. The look is great; just go in knowing the numbers.",
+  "review": "Alice: Time Rift is a Thunderkick slot that drags Wonderland into a dark steampunk underworld, and the free demo on this page runs the complete game, so you can try the Sticky Respins before you decide whether to play for money.\n\nThunderkick's page sets the scene in \"a brutal, half-shattered Undercity\" where the White Rabbit has become \"an underworld kingpin wielding a mysterious Time device\", and Alice teams up with the Queen of Hearts, the Mad Hatter and the Cheshire Cat to stop him. The official page calls it \"a classic 3x5 video slot\", and the game details list 5 reels and 10 paylines.\n\nIn the base game, scatters and wilds trigger Sticky Respins, \"locking symbols in place to build big win clusters and deliver tense near-miss bonus moments.\" When the Bonus Game begins, \"a randomly selected symbol expands across the reels\". Thunderkick does not say how the Bonus Game is triggered, how long it lasts or whether it retriggers, and the page mentions no multipliers or bonus buy.\n\nThe game details list an RTP of 94.10%, high volatility and a max exposure of 7,500x the bet. All three match the stored data.\n\nThat combination suits players who like a strong story, a simple 10-line structure and a bonus built around one expanding symbol, and who accept a swingy game in exchange for a ceiling in the thousands. It is a weaker fit for anyone who looks for a high published return, because 94.10% is below what most modern slots publish.\n\nTwo Thunderkick siblings make good comparisons. [The Gunman of Goldwood](/slots/thunderkick/the-gunman-of-goldwood) also runs on 10 paylines with high volatility and the same 7,500x ceiling, but relies on multiplier wilds, duels and random wilds in free spins rather than sticky respins. [Magicious](/slots/thunderkick/magicious) uses 10 paylines too, with medium volatility, an expanding wild respin, lines that pay both ways and a 1,400x cap, which makes it the calmer option. Alice: Time Rift sits closer to The Gunman of Goldwood in risk.\n\nThe honest downside is the 94.10% RTP. The artwork and story are a big part of the appeal, but the long-run return is lower than many alternatives, and high volatility makes that easy to overlook.",
   "pros": [
-    "Solid 7,500x win ceiling",
-    "Full game playable in the official free demo"
+    "Scatters and wilds trigger Sticky Respins that lock symbols in place",
+    "Bonus Game expands a randomly selected symbol across the reels",
+    "7,500x max exposure on a simple 10-line layout",
+    "Detailed dark steampunk take on Wonderland"
   ],
   "cons": [
-    "Below-average 94.10% published RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "94.10% RTP is below most slots",
+    "High volatility makes results swingy",
+    "Official page does not say how the Bonus Game triggers or how long it lasts"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g106-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/alice-time-rift.webp",
@@ -49,8 +52,8 @@
     "https://www.thunderkick.com/games/alice-time-rift/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

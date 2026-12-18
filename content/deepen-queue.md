@@ -9,6 +9,36 @@ classics.
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-18
+- thunderkick/birds-on-a-wire
+- thunderkick/big-fin-bay
+- thunderkick/beware-of-bear
+- thunderkick/beat-the-beast-quetzalcoatls-trial
+- thunderkick/beat-the-beast-krakens-lair
+- thunderkick/beat-the-beast-griffins-gold-reborn
+- thunderkick/beat-the-beast-dragons-wrath
+- thunderkick/beat-the-beast-cerberus-inferno
+- thunderkick/bass-hunter
+- thunderkick/baron-bloodmore-and-the-crimson-castle
+- thunderkick/barber-shop-uncut
+- thunderkick/babushkas
+- thunderkick/archie-ologgins-and-the-enchanted-masks
+- thunderkick/arcader
+- thunderkick/alice-time-rift
+- thunderkick/3-wildos
+- thunderkick/12-bolts-of-thunder
+- wazdan/25-magic-plums
+- wazdan/36-coins-x3000
+- wazdan/haunted-coins-x5000
+- wazdan/hot-slot-platinum-coins
+- wazdan/bumba-meu-boi-coin
+- wazdan/mighty-wild-gorilla
+- wazdan/santas-gifts-frenzy
+- wazdan/mighty-hot-777
+- wazdan/mighty-crown-legacy-of-mars
+- wazdan/haunted-coins-x1000
+- wazdan/16-coins-x5000
+- wazdan/cash-grotto
+- wazdan/hot-slot-777-diamond-crown
 - thunderkick/well-of-wonders
 - thunderkick/ways-of-athena
 - thunderkick/tutan-kha-boom

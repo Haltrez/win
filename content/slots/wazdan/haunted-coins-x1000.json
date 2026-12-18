@@ -12,7 +12,8 @@
     "hold-and-win",
     "jackpot",
     "respins",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy"
   ],
   "themes": [
     "horror"
@@ -31,17 +32,20 @@
       "description": "Three bet multipliers (x2, x4, x6) that raise the odds of triggering the bonus."
     }
   ],
-  "review": "Haunted Coins x1000 is a spooky Wazdan slot from the Coins series. It's the little sibling of Haunted Coins x5000, built on the same idea: almost everything you do in the base game is about getting into Hold the Jackpot, and Cash Infinity symbols that land along the way help you get there.\n\nThe difference is the ceiling. The Grand Jackpot here is 1,000x, not 5,000x, so it's a smaller, slightly gentler version of the game. Chance Level gives three bet multipliers (x2, x4 or x6) that make the bonus more likely in exchange for a higher stake. Wazdan lists high volatility and a 96.18% RTP. Worth a few demo spins if you like the Coins format but don't want to chase the biggest jackpot. Try the Haunted Coins x1000 demo free before you pick a Chance Level.",
+  "review": "Haunted Coins x1000 is a horror-themed Wazdan slot from the Coins series, and the free demo on this page lets you test its smaller-ceiling take on the Hold the Jackpot formula without spending anything.\n\nWazdan lists 16 reels for this one. The base game is mostly about building toward the bonus: Cash Infinity, in Wazdan's words, builds momentum with every spin as you race toward the bonus round. The official page doesn't describe line or way wins in the base game, so the focus is squarely on getting into the respins.\n\nHold the Jackpot is the main event, with prizes of up to 1,000x the bet. The official page is thin on detail here: it doesn't say how many Bonus symbols start the round, how many respins you get or what the lower jackpots pay, so look at the in-game paytable in the demo rather than relying on assumptions from other Coins games. Chance Level offers three multiplier options, x2, x4 and x6, that influence the odds of triggering the bonus in exchange for a higher stake. Buy Feature, Volatility Levels and Ultra Fast Mode are also in the feature list.\n\nWazdan prints a 96.18% RTP, high volatility and a 1,000x maximum win, which match the stored data.\n\nIt suits Coins fans who like the eerie theme but prefer a lower ceiling to the series' biggest jackpots. It is a weak choice for players who want a large top prize to justify high volatility, because 1,000x is modest for a game rated this risky.\n\nThe obvious comparison is its sibling [Haunted Coins x5000](/slots/wazdan/haunted-coins-x5000), stored as a 9-reel, very-high-volatility game with a 5,000x Grand, so x1000 is the gentler, lower-ceiling version of the theme. [16 Coins x5000](/slots/wazdan/16-coins-x5000) shares the 16-reel count and high volatility but goes up to 5,000x and adds Cash Out labels.\n\nThe honest downside is the balance of risk and reward: high volatility paired with a 1,000x cap is a less generous trade than several of its Coins stablemates offer at the same volatility rating.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/haunted-coins-x1000",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Horror theme on the familiar Coins format",
+    "Chance Level with three clear options: x2, x4 or x6",
+    "High rather than very high volatility, unlike Haunted Coins x5000",
+    "Buy Feature listed for players who want to skip the base game"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Modest 1,000x max win",
-    "Short-session results can differ widely from the long-term average"
+    "1,000x max win is modest for a high-volatility game",
+    "Official page gives no trigger rule, respin count or lower jackpot values",
+    "Base game exists mainly to reach Hold the Jackpot",
+    "No free spins round"
   ],
   "image": "/thumbs/wazdan/haunted-coins-x1000.webp",
   "related": [],
@@ -49,8 +53,8 @@
     "https://wazdan.com/games/haunted-coins-x1000"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

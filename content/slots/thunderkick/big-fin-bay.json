@@ -24,21 +24,25 @@
     },
     {
       "name": "Expanding wilds",
-      "description": "Cover reels."
+      "description": "Expanding wilds help in the hunt for the marlin."
     },
     {
       "name": "Mystery wild",
       "description": "A random wild feature."
     }
   ],
-  "review": "A six-reel fishing game with 5,040 ways in the base game and up to 117,649 in the bonus. Expanding wilds and a mystery wild feature help you hunt the golden marlin.\n\nThat big jump in ways during free spins is what makes the bonus worth chasing. High volatility, 15,040x cap, 96.14% RTP. A step above the usual fishing slot.",
+  "review": "Big Fin Bay is a Thunderkick slot about the hunt for a golden marlin in quiet fishing waters, and the free demo on this page runs the complete game, so you can see how the ways count changes in the bonus game before you play for money.\n\nThunderkick sets it up as a legend: \"a golden marlin lures beneath the quiet surface\", and \"you'll have Expanding Wilds and a Mystery Wild feature to point you in the right direction.\" The game details list six reels and pay ways of \"5040 (117649 in the Bonus game)\", so wins pay as ways across adjacent reels rather than along fixed lines.\n\nThat ways figure is the key to the game. The base game runs on 5,040 ways, and the bonus game raises the count to 117,649, so the bonus is structurally where the biggest results can come from. Expanding Wilds and the Mystery Wild feature are the only two features the official page names. It does not describe what the Mystery Wild does, what triggers the bonus game, whether the bonus is a set of free spins, how long it lasts or whether it can be retriggered, and it lists no feature buy. The stored data treats the bonus as free spins, but the page itself only says \"Bonus game\", so the free demo is the best way to see the real rules.\n\nThunderkick lists a 96.14% RTP, high volatility and a maximum of 15,040x as \"max exposure\", all matching the stored data. No lower RTP versions appear on the page.\n\nIt suits players who like ways games, are comfortable with high volatility and want a bonus that plays on a much bigger board than the base game. It is a poor match for anyone who prefers simple fixed lines or steady small wins over a short session.\n\nOn the site, [Shifting Seas](/slots/thunderkick/shifting-seas) is the closest relative: also six reels and high volatility, reaching the same 117,649-way ceiling through shifting reels, with a 15,000x maximum. For a calmer fishing game, [Bass Hunter](/slots/thunderkick/bass-hunter) uses 10 paylines, medium volatility and a 5,000x cap.\n\nThe honest downside is that the official page explains very little: the Mystery Wild and the bonus trigger are named or implied but never described, so you only learn how the marlin hunt works by playing it.",
   "pros": [
-    "Very high 15,040x win ceiling",
-    "Full game playable in the official free demo"
+    "Ways jump from 5,040 in the base game to 117,649 in the bonus game",
+    "Expanding Wilds and a Mystery Wild feature in play",
+    "High 15,040x maximum",
+    "96.14% RTP confirmed in Thunderkick's game details"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "Official page doesn't describe the Mystery Wild or the bonus trigger",
+    "The page says \"Bonus game\" but never confirms it is free spins",
+    "High volatility means long stretches without big wins are possible",
+    "No feature buy listed"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g37&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/big-fin-bay.webp",
@@ -47,8 +51,8 @@
     "https://www.thunderkick.com/games/big-fin-bay/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -14,7 +14,8 @@
     "respins",
     "money-collect",
     "multipliers",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy"
   ],
   "themes": [
     "gems",
@@ -34,17 +35,20 @@
       "description": "Mystery and Jackpot Mystery symbols lock in place until the bonus ends."
     }
   ],
-  "review": "Underground treasure on 24 separate reels, mixing several Wazdan mechanics. Land 4 Bonus symbols on the highlighted central reels for Hold the Jackpot, starting with 3 respins and jackpots up to 1,500x.\n\nCash Infinity symbols stay until the bonus, Sticky to Infinity locks Mystery symbols, and Moving Cash Out travels down a reel collecting values, multiplying them by up to 300%. Chance Level changes how often the bonus hits, not what it pays. High volatility, 96.13% RTP.",
+  "review": "Cash Grotto is an underground treasure slot from Wazdan set across 24 separate reels, and the free demo on this page is worth using to get your head around how its several mechanics fit together.\n\nThe layout matters. Some central reels are highlighted, and Hold the Jackpot starts when 4 Bonus symbols land on those highlighted central reels. Cash Infinity symbols stay on the reels until the bonus round, which Wazdan says boosts the odds of triggering Hold the Jackpot and increases win potential. Mystery and Jackpot Mystery symbols carrying Sticky to Infinity lock in place until the end of the bonus game.\n\nMoving Cash Out is the newest piece. It appears on a random reel outside the highlighted central reels and turns into an active label after a countdown. Once triggered, it moves down its reel, collects the Bonus symbol values there and multiplies the total by up to 300%.\n\nHold the Jackpot itself gives you 3 respins to collect more symbols, aiming for jackpots of up to 1,500x the bet. Chance Level offers three bet multipliers that change how likely the bonus round is, without affecting the payouts. Buy Feature, Volatility Levels and Ultra Fast Mode round out the feature list. The page doesn't name the individual jackpot values.\n\nWazdan prints a 96.13% RTP, high volatility and a 1,500x maximum win, matching the stored data.\n\nIt suits players who like layered hold-and-win games with several things ticking over at once and who are comfortable with high volatility. It is a poor fit for anyone who wants a simple slot or a big ceiling, as 1,500x is a moderate top prize for a game rated high volatility.\n\n[24 Coins](/slots/wazdan/24-coins) uses the same reel count at high volatility with a 1,200x top prize, so Cash Grotto adds more mechanics and a slightly higher ceiling. If you'd rather keep the Cash Out idea but chase more, [16 Coins x5000](/slots/wazdan/16-coins-x5000) offers a 5,000x Grand at high volatility.\n\nThe honest downside is that the bonus depends on 4 Bonus symbols landing on the highlighted central reels specifically, and with four overlapping features the screen can be hard to read until you've watched a few rounds in the demo.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/cash-grotto",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Moving Cash Out collects a whole reel's Bonus values with up to 300% boost",
+    "Sticky to Infinity Mystery symbols hold until the bonus ends",
+    "Cash Infinity symbols stay until the bonus round",
+    "Chance Level changes bonus odds without affecting payouts"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Modest 1,500x max win",
-    "Short-session results can differ widely from the long-term average"
+    "High volatility with a 1,500x ceiling",
+    "Bonus needs 4 Bonus symbols on the highlighted central reels",
+    "Many overlapping mechanics make the 24-reel screen busy",
+    "Individual jackpot values aren't listed on the official page"
   ],
   "image": "/thumbs/wazdan/cash-grotto.webp",
   "related": [],
@@ -52,8 +56,8 @@
     "https://wazdan.com/games/cash-grotto"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-10",
   "author": "editorial-team"
 }

@@ -13,7 +13,9 @@
     "hold-and-win",
     "jackpot",
     "respins",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "classic",
@@ -33,16 +35,20 @@
       "description": "Multiply your bet to trigger the bonus more often."
     }
   ],
-  "review": "Hot Slot: Platinum Coins is the high-volatility Wazdan slot in this pairing. The Platinum step-up from Hot Slot: Gold Coins. Same recipe of retro Hot Slot reels plus the Coins bonus, but the Grand Jackpot jumps to 2,500x and volatility rises to high.\n\nCash Infinity symbols stick to the reels and push you towards Hold the Jackpot, and the Hot Slot symbols are there to keep base-game wins ticking over. Chance Level multiplies your bet in exchange for better bonus odds. 96.15% RTP. Think of it as the bigger-risk, bigger-ceiling version of Gold Coins: longer waits, but a much higher top prize when the bonus fills up. The free demo shows how long the gaps between bonuses can be.",
+  "review": "Hot Slot: Platinum Coins is a Wazdan slot that crosses the retro Hot Slot series with the Coins hold-and-win format, and the free demo on this page lets you see how the two halves fit together before you stake anything.\n\nWazdan's info box lists 15 reels, and the studio says brand-new Hot Slot symbols were added to lift base-game win frequency, so the base game is meant to pay small amounts between bonus attempts rather than being a pure wait. Alongside them sit Cash Infinity symbols, which stick to the reels and, in Wazdan's words, bring you closer to the Hold the Jackpot bonus.\n\nHold the Jackpot is the respin round where the bigger money sits, topped by a Grand Jackpot of 2,500x the bet. The official page doesn't spell out how many symbols trigger it, how many respins you start with or what the lower jackpots pay, so the demo's paytable is the place to check those details. Chance Level multiplies your bet in exchange for a better chance of triggering the bonus round. The feature list also names Buy Feature, a Gamble Feature, Ultra Fast Mode and Volatility Levels, Wazdan's adjustable-volatility option, though the page doesn't describe how any of them work in this game.\n\nThe numbers are straightforward: a 96.15% RTP, high volatility and a 2,500x maximum win, all printed on Wazdan's page and matching the stored data.\n\nIt suits players who like the Coins rhythm of building toward one bonus but want a familiar fruit-machine look instead of the gem-themed Coins games. It is less suited to anyone after free spins or wilds, since everything outside the base symbols points at the same respin round.\n\nWithin the series, [Hot Slot: Gold Coins](/slots/wazdan/hot-slot-gold-coins) is the calmer option at medium volatility with a 750x top prize, while [Hot Slot: Diamond Coins](/slots/wazdan/hot-slot-diamond-coins) is also rated high volatility but stretches the ceiling to 3,000x. Platinum sits between the two on top prize and matches Diamond on risk.\n\nThe honest downside is that the jackpot ladder is the only big-win route here, and with high volatility a session can end before Hold the Jackpot ever lands.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/hot-slot-platinum-coins",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Grand Jackpot of 2,500x the bet in Hold the Jackpot",
+    "New Hot Slot symbols added to lift base-game win frequency, per Wazdan",
+    "Cash Infinity symbols stick to the reels and push you toward the bonus",
+    "Chance Level and a listed Buy Feature give some control over bonus access"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "High volatility means long gaps between bonuses are possible",
+    "Official page gives no trigger rule, respin count or lower jackpot values",
+    "No free spins or wilds; the respin round is the only feature route",
+    "Chance Level raises the cost of every spin"
   ],
   "image": "/thumbs/wazdan/hot-slot-platinum-coins.webp",
   "related": [
@@ -57,8 +63,8 @@
     "https://wazdan.com/games/hot-slot-platinum-coins"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

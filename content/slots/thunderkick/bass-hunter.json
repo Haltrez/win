@@ -12,7 +12,8 @@
     "paylines",
     "money-collect",
     "jackpot",
-    "respins"
+    "respins",
+    "multipliers"
   ],
   "themes": [
     "fishing"
@@ -24,22 +25,29 @@
     },
     {
       "name": "Jackpot Fish",
-      "description": "Bigger fixed prizes."
+      "description": "Elusive fish with jackpot prizes."
     },
     {
       "name": "Hunter Respin",
       "description": "Keeps the fish collection going."
+    },
+    {
+      "name": "Mystery Fish",
+      "description": "Hide surprises."
     }
   ],
-  "review": "A fishing game on a 3x5 grid with 10 paylines. Cash Fish carry values, Jackpot Fish hold bigger prizes, and Mystery Fish can be anything, while the Hunter Respin feature keeps the collecting going.\n\nMedium volatility, 5,000x cap. The published RTP is 94.19%, lower than average, so factor that in if you're comparing fishing slots.",
+  "review": "Bass Hunter is a Thunderkick slot about fishing in calm wilderness waters, and the free demo on this page runs the complete game, so you can see the Cash Fish, Jackpot Fish and Hunter Respin feature before you play for money.\n\nThunderkick describes it as \"a 3×5 video slot with 10 paylines\", where \"calm waters hide big catches.\" The game details confirm five reels and 10 paylines, so wins pay along fixed lines rather than ways or clusters.\n\nThe game is built around fish symbols. The page tells you to \"hook Cash Fish, chase elusive Jackpot Fish and uncover the surprises hidden inside Mystery Fish\". The stored data describes Cash Fish as carrying cash values and Jackpot Fish as holding bigger prizes; the page itself does not give their values or say how many jackpot levels there are. You \"trigger the Hunter Respin feature to keep the action alive\", and then there is a Bonus Game \"where increased multipliers can reel in even bigger rewards.\" The page does not call that bonus free spins, does not say what triggers the respins or the bonus, and lists no feature buy, so the free demo is the way to see how the pieces connect.\n\nThunderkick lists an RTP of 94.19%, medium volatility and a maximum of 5,000x (\"5000X\" on the page), matching the stored data. No other RTP versions appear. That RTP is lower than most of the studio's games on this site.\n\nIt suits players who like collect-style fishing games with a respin feature and medium volatility. It is a poor match for anyone who chooses games by RTP, or who wants a five-figure ceiling.\n\nOn the site, [Big Fin Bay](/slots/thunderkick/big-fin-bay) is Thunderkick's high-volatility fishing game, with ways that grow from 5,040 to 117,649 in the bonus and a 15,040x cap. [Eager Beavers](/slots/thunderkick/eager-beavers) is another Thunderkick game that collects values, on six reels at high volatility with a 10,000x maximum. Bass Hunter is the lower-risk option of the three.\n\nThe honest downside is the 94.19% RTP: it returns less over the long run than most comparable games, and the official page offers no higher version.",
   "pros": [
-    "Solid 5,000x win ceiling",
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "Cash Fish, Jackpot Fish and Mystery Fish give the base game something to collect",
+    "Hunter Respin feature plus a Bonus Game with increased multipliers",
+    "Medium volatility for steadier play than the studio's high-risk games",
+    "Simple 3×5 layout with 10 paylines"
   ],
   "cons": [
-    "Below-average 94.19% published RTP",
-    "Short-session results can differ widely from the RTP"
+    "Low 94.19% RTP, the only version on the official page",
+    "Official page doesn't give jackpot values or the bonus trigger",
+    "5,000x cap is modest next to other Thunderkick fishing games",
+    "No feature buy listed"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g108-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/bass-hunter.webp",
@@ -48,8 +56,8 @@
     "https://www.thunderkick.com/games/bass-hunter/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -13,7 +13,8 @@
     "jackpot",
     "respins",
     "money-collect",
-    "sticky-wilds"
+    "ante-bet",
+    "bonus-buy"
   ],
   "themes": [
     "gems"
@@ -32,16 +33,19 @@
       "description": "Collects neighbouring cash values over up to five spins and pays the total at the end."
     }
   ],
-  "review": "A full-grid Coins game with 36 positions, where nearly all the value is in the Hold the Jackpot bonus. Fill every spot for the 3,000x Grand, with Mini, Minor and Major along the way.\n\nSticky to Infinity keeps Cluster Collector, Mystery and Jackpot Mystery symbols in place until the bonus ends, which fills the board faster. Cash Infinity symbols carry 5x to 10x. The Cluster Collector gathers nearby values for up to five spins. High volatility, 96.15% RTP. One for patient grid-fillers.",
+  "review": "36 Coins x3000 is a Wazdan slot in the Coins series that fills a 36-position grid in search of a Grand Jackpot, and the free demo linked on this page runs on Wazdan's own site, so you can see how the board builds before you spend anything.\n\nWazdan describes it as \"a full-grid Hold the Jackpot experience that trades base-game noise for pure build-up and releases it all in one high-impact bonus round.\" The game info lists 36 reels and no paylines, and the theme is given as treasure.\n\nThe Hold the Jackpot bonus \"powers the whole game\", and \"each new symbol refreshes the respins and the grid builds toward the top prize.\" Completing all 36 positions awards the 3,000x Grand Jackpot, with Mini, Minor and Major Jackpots available during the round. Three features feed into it. Sticky to Infinity marks Cluster Collector, Mystery and Jackpot Mystery symbols in the base game, and they \"stay fixed through to the bonus close, filling the board and raising the odds of triggering the round.\" Cash Infinity symbols hold their spot for the whole bonus and carry \"a 5x to 10x value.\" The Cluster Collector \"absorbs values from neighbouring Cash and Cash Infinity symbols over as many as five spins\" and pays the total when the bonus ends.\n\nThe feature list also names Chance Level, Buy Feature, Ultra Fast Mode and Volatility Levels, Wazdan's adjustable volatility setting, without further detail.\n\nThe official figures are an RTP of 96.15%, high volatility and a max win of 3,000x the bet, all matching the stored data.\n\nThis is for players who enjoy watching a board fill and accept that nearly all the value sits in one bonus. Anyone who wants regular base-game wins should look elsewhere, because Wazdan itself frames the base game as build-up.\n\n[36 Coins](/slots/wazdan/36-coins) uses the same 6x6 idea with Sticky to Infinity and the Cluster Collector, high volatility and a 2,000x Grand Jackpot. [25 Coins x3000](/slots/wazdan/25-coins-x3000) offers the same 3,000x Grand and high volatility on a smaller 25-position grid. 36 Coins x3000 pairs the bigger board with the higher jackpot.\n\nThe honest downside is that the top prize needs every one of the 36 positions filled inside a single bonus round, and the official page gives no odds for that.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/36-coins-x3000",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "3,000x Grand Jackpot for filling all 36 positions",
+    "Sticky to Infinity symbols carry over from the base game into the bonus",
+    "Cluster Collector gathers neighbouring values over up to five spins",
+    "Cash Infinity symbols carry 5x to 10x values for the whole bonus"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "Wazdan describes the base game as build-up, so most value is in one bonus",
+    "High volatility makes results swingy",
+    "Top prize needs all 36 positions filled"
   ],
   "image": "/thumbs/wazdan/36-coins-x3000.webp",
   "related": [],
@@ -49,8 +53,8 @@
     "https://wazdan.com/games/36-coins-x3000"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-10",
   "author": "editorial-team"
 }
