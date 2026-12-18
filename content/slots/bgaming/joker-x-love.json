@@ -33,14 +33,19 @@
       "description": "Buy the bonus where permitted."
     }
   ],
-  "review": "A romantic take on the 3x3 fruit classic, with five lines. Three Joker X Love symbols on the first three reels open the bonus.\n\nA three-reel machine spins up a multiplier between 5x and 999x, applied to your bet. You can also buy the bonus for 80x. Very high volatility and a 1,059x cap, 96.23% RTP. It shares maths with Wild Cash, so bought bonuses often return less than they cost – fun in demo, though.",
+  "review": "Joker X Love is a BGaming slot that gives the classic 3×3 fruit machine a romantic twist, and the free demo on this page runs the complete game, so you can see how the multiplier machine works before you risk anything on a very volatile game.\n\nThe layout is as simple as it gets: three reels, three rows and five paylines, with fruit symbols and a Joker theme. There are no free spins, cascades or wilds described on the official page. The only feature is a Bonus game, and it starts when three Joker X Love symbols land on reels 1, 2 and 3.\n\nWhen it triggers, a separate three-reel machine spins to reveal a multiplier between x5 and x999, and that multiplier is applied to your current bet. There are no picks, respins or retriggers: one spin of the machine decides the whole bonus. You can also buy the Bonus game directly for x80 the bet.\n\nBGaming lists a 96.23% RTP, very high volatility and a 1,059x maximum win. The FAQ separates the two figures: x999 is the top multiplier in the bonus, and 1,059x is the maximum win for the game overall.\n\nThat combination is unusual: the risk comes from the shape of the bonus rather than the size of the ceiling, because a single reveal can land anywhere from x5 to x999. It suits players who like classic three-reel games and want one clear, fast bonus. It is a poor fit for anyone who wants long features or large top prizes.\n\n[Joker vs Joker](/slots/bgaming/joker-vs-joker) uses the same 3x3, five-line frame and very high volatility, but its bonus is five free spins with duelling Jokers and multipliers up to 100x, and it lists a 7,500x ceiling. [Always Up!](/slots/bgaming/always-up) is a calmer 3x3 alternative with a crash-style rocket bonus and a 559x cap.\n\nThe honest downside is the buy maths: the bonus costs x80 the bet, while the machine's lowest result is x5, so a purchase can return far less than it cost. Anyone using the buy option should treat each purchase as a single high-variance bet.",
   "pros": [
+    "Simple 3×3, five-line layout",
+    "Bonus multiplier machine pays x5 to x999 the bet",
+    "Bonus can be bought for x80 the bet",
+    "Very quick bonus with no extra rules to learn",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Modest 1,059x max win",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "A bought bonus can return as little as x5 against its x80 price",
+    "Modest 1,059x maximum win",
+    "No free spins or other features",
+    "Very high volatility on a small, simple game"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/JokerXLove/FUN?server=demo",
   "image": "/thumbs/bgaming/joker-x-love.webp",
@@ -49,8 +54,8 @@
     "https://bgaming.com/games/joker-x-love"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

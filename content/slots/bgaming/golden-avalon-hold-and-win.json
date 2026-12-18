@@ -15,7 +15,8 @@
     "hold-and-win",
     "respins",
     "jackpot",
-    "bonus-buy"
+    "bonus-buy",
+    "ante-bet"
   ],
   "themes": [
     "fantasy",
@@ -35,15 +36,19 @@
       "description": "Instant access where permitted."
     }
   ],
-  "review": "A hand-drawn Arthurian Trueways game where King Arthur, Merlin, the Dragon and the Lady of the Lake land as towering, whole-reel symbols.\n\nThere are four different Hold and Win bonuses, one for each character, which stops the feature from feeling repetitive. Medium-high volatility, a 3,000x max and a 97.1% RTP. Bonuses about once every 223 spins. Lovely art, too.",
+  "review": "Golden Avalon Hold and Win is a BGaming slot that sets four Hold and Win bonuses in a hand-drawn Arthurian world, and the free demo on this page runs the complete game, so you can try each version of the bonus before choosing whether to play for money.\n\nThe base game runs on Trueways reels, where King Arthur, Merlin, the Dragon and the Lady of the Lake appear as towering whole-reel symbols. Wilds substitute for all paying symbols. Coin symbols carry values of 1×, 2×, 5×, 7×, 10×, 20× or 50× the bet, but they only pay inside the bonus.\n\nThat bonus is Golden Respin, a round with only Coins and feature symbols. It starts with three spins, every new Coin resets the counter to three, and all Coins stay put until the spins run out or the grid is full; you then win the total of all Coins. Filling three reels with Coins adds the Mini (20×), four the Minor (50×), five the Major (100×) and all six the Mega (1,000×).\n\nThe four versions change what happens when a reel fills. With Merlin's Staff, each Coin on that reel gets a random ×2 to ×10 multiplier. With Arthur's Sword, its Coins split into two smaller ones. Both can start naturally from six or more Coins. The Dragon and Lady Lake versions trigger both effects on every filled reel, and the Dragon also starts with ten Coins already on the reels, but those two are only accessible through the Buy Bonus. Chance ×4 slightly raises the bet to improve your odds of reaching Golden Respin, and it can't be combined with a purchase.\n\nBGaming lists a 97.10% RTP, medium-high volatility and a 3,000x maximum win.\n\nIt suits players who like coin respins with clear rules and some variety between rounds. It is a weaker choice for anyone chasing a five-figure ceiling.\n\n[Grand Buffalo Hold and Win](/slots/bgaming/grand-buffalo-hold-and-win) also pairs Trueways reels with a coin respin and jackpots, with high volatility and a 5,000x top prize. [Stars & Stripes Hold and Win](/slots/bgaming/stars-and-stripes-hold-and-win) is the very high volatility option in the same style.\n\nThe honest downside is that the two strongest bonus versions are buy-only, so where bonus buys are unavailable you only ever see Merlin's Staff and Arthur's Sword.",
   "pros": [
-    "Excellent 97.10% RTP – among the highest published",
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Four versions of Golden Respin with different reel-fill effects",
+    "Every new Coin resets the respins to three",
+    "Four jackpots, up to the 1,000× Mega for six full reels",
+    "Chance ×4 option to improve the odds of the bonus",
+    "Excellent 97.10% RTP"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Dragon and Lady Lake versions are only available through the Buy Bonus",
+    "Coins pay nothing in the base game",
+    "The Mega jackpot needs all six reels filled",
+    "3,000x ceiling is modest for the genre"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/GoldenAvalonHoldAndWin/FUN?server=demo",
   "image": "/thumbs/bgaming/golden-avalon-hold-and-win.webp",
@@ -52,8 +57,8 @@
     "https://bgaming.com/games/golden-avalon-hold-and-win"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

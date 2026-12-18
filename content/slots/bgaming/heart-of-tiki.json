@@ -7,7 +7,7 @@
   "maxWin": 5000,
   "releaseDate": "2026-02-17",
   "releaseDatePrecision": "day",
-  "reels": "1x1",
+  "reels": null,
   "winType": "50 paylines",
   "hitRate": 3.68,
   "bonusRate": 227.0,
@@ -36,14 +36,19 @@
       "description": "Boost bonus odds or buy free spins where permitted."
     }
   ],
-  "review": "A 50-line island game where an awakening volcano throws wilds across the reels. Scatters gather like totems and unlock free spins.\n\nIn the bonus, the wilds grow and roam around the grid, so there's always something moving. Chance x2 improves your free spins odds for a slightly higher bet. Medium-high volatility, a 5,000x max and 97% RTP, with free spins about once every 227 spins.",
+  "review": "Heart of Tiki is a BGaming slot set on a remote island where an awakening volcano throws Wilds onto the reels, and the free demo on this page runs the complete game, so you can see how big those Wilds get before you play for money.\n\nIt is a 50-line game, and the Wild is the star from the first spin. It substitutes for every symbol except the Scatter, can land on any reel, and in the main game it comes in five sizes, from 1×1 up to 5×5. Several Wilds of different sizes can appear in the same spin.\n\nUp to five Scatters can land, and three or more start free spins. The round opens with six spins. The Scatters feed the game's Scatter-collecting Totems: a trigger with four Scatters starts with one already collected, and a trigger with five starts with two. During the round the Wild becomes a single 1×1 Expanding Roaming Wild that jumps to a random position on each spin. Every three Scatters collected award one to three extra spins and grow that Wild to 2×2, then 3×3, 4×4 and finally 5×5. The feature can be retriggered up to four times, so a round that keeps finding Scatters ends with a huge Wild moving around the grid.\n\nChance x2 slightly raises the bet in exchange for a better chance of free spins, and the Buy Bonus sells the round outright, with the next spin bringing three or more Scatters. The two can't run together.\n\nBGaming lists a 97.00% RTP, medium-high volatility and a 5,000x maximum win.\n\nIt suits players who like one clear feature that grows as the round goes on, and a base game with some action of its own. It is less suited to anyone who wants multipliers, since the official page describes none.\n\n[Alice WonderLuck](/slots/bgaming/alice-wonderluck) is another 50-line BGaming game with free spins and buy options, but it changes its bonus features from round to round and carries very high volatility with a 10,000x ceiling.\n\nThe honest downside is that the bonus rests on a single roaming Wild: until three Scatters are collected it stays at 1×1, so a round that finds few Scatters stays small from start to finish.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "Full game playable in the official free demo"
+    "Wilds up to 5×5 can land in the base game",
+    "Roaming Wild grows to 5×5 as Scatters are collected",
+    "Four- and five-Scatter triggers start with Scatters pre-collected",
+    "Free spins can be retriggered up to four times",
+    "Excellent 97.00% RTP"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Free spins open with only six spins",
+    "The bonus Wild starts at 1×1 and needs Scatters to grow",
+    "No multipliers described on the official page",
+    "Chance x2 and Buy Bonus can't be used together"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/HeartOfTiki/FUN?server=demo",
   "image": "/thumbs/bgaming/heart-of-tiki.webp",
@@ -52,8 +57,8 @@
     "https://bgaming.com/games/heart-of-tiki"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

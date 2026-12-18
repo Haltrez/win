@@ -15,7 +15,8 @@
     "cascades",
     "multipliers",
     "free-spins",
-    "bonus-buy"
+    "bonus-buy",
+    "ante-bet"
   ],
   "themes": [
     "fruit"
@@ -34,16 +35,19 @@
       "description": "An enhanced bonus mode alongside regular free spins."
     }
   ],
-  "review": "Bonanza Billion turned up to eleven. Same fruity cascades and rainbow symbols, but with golden bomb multipliers and a Super Free Spins mode bolted on.\n\nIt's built for big multiplier moments, and the ceiling reflects that: 20,000x, the highest in the Bonanza family. The trade-off is time – free spins average around once every 395 spins, so most of a session is base game. 96.97% RTP. If the original felt too tame, this is the version to try.",
+  "review": "Bonanza Billion Xtreme is a BGaming slot that takes the studio's fruit-and-rainbow Bonanza Billion formula and adds bomb multipliers and a Super Free Spins mode, and the free demo on this page runs the complete game, so you can see how the bombs behave before you put money on a very volatile game.\n\nSymbols pay anywhere: what counts is how many of the same symbol are on the grid, not where they sit. Winning symbols disappear and new ones drop into their place, so one spin can produce a chain of wins. Scatters can land anywhere, and four, five or six of them trigger 10, 20 or 30 free spins. Once the round is running, three or more Scatters in a spin add five more.\n\nFree spins are where the multipliers live. Bomb-shaped Multiplier symbols appear with values from ×2 to ×1,000 and stay in place until the refill sequence ends. Super Free Spins, available only through the Buy Bonus, raise the floor: there the bombs range from ×20 to ×1,000. The Buy Bonus also sells regular Free Spins and the Chance ×2 feature, which doubles your potential to trigger free spins, with prices that follow your bet.\n\nBGaming lists a 96.97% RTP, very high volatility and a 20,000x maximum win, the highest ceiling in the Bonanza Billion family on this site.\n\nIt suits players who already like pay-anywhere tumbles and want a bigger top end, and who accept that most of the value sits in the bonus. It is a poor fit for anyone who wants multipliers in the base game or steady returns on a small balance.\n\nThe original [Bonanza Billion](/slots/bgaming/bonanza-billion) uses the same 10, 20 and 30 free spins structure, but its bonus multipliers stop at 100x and its listed ceiling is 15,000x. [Bonanza Trillion](/slots/bgaming/bonanza-trillion) goes the other way, putting multipliers into the base game as well as free spins, with a lower 5,000x ceiling.\n\nThe honest downside is that the most generous version of the bonus, Super Free Spins with ×20 minimum bombs, is only available as a purchase, so where bonus buys are not offered you only ever see the regular round.",
   "pros": [
-    "Above-average 96.97% RTP",
+    "Bomb multipliers from ×2 up to ×1,000 in free spins",
+    "Super Free Spins with ×20–×1,000 bombs",
+    "10, 20 or 30 free spins with five-spin retriggers",
     "High 20,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Above-average 96.97% RTP"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus is rare (about 1 in 395 spins on average)",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Super Free Spins can only be bought",
+    "No multipliers in the base game",
+    "Very high volatility – long gaps between bonuses are part of the design",
+    "Needs four Scatters to start free spins"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BonanzaBillionXtreme/FUN?server=demo",
   "image": "/thumbs/bgaming/bonanza-billion-xtreme.webp",
@@ -52,8 +56,8 @@
     "https://bgaming.com/games/bonanza-billion-xtreme"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

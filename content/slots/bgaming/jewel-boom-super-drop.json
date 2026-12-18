@@ -8,7 +8,7 @@
   "releaseDate": "2026-01-12",
   "releaseDatePrecision": "day",
   "reels": "3x1",
-  "winType": "1 paylines",
+  "winType": "1 payline",
   "hitRate": 2.56,
   "mechanics": [
     "paylines",
@@ -26,21 +26,26 @@
     },
     {
       "name": "Collector Bonus",
-      "description": "Collect diamonds to unlock jackpots."
+      "description": "Gold, Silver and Bronze collectors award 3, 2 or 1 Super Spins; collecting a Diamond can trigger the jackpot round."
     },
     {
       "name": "Five jackpots",
       "description": "Available through the collector feature."
     }
   ],
-  "review": "About as simple as it gets: a single 3x1 line, styled like a one-armed bandit, with gems and golden chests on a shiny gold grid.\n\nThe Collector Bonus is the main event – collect diamonds to unlock one of five jackpots. Medium-low volatility, a 3,000x max and 96.5% RTP. Quick to learn and quick to play, perfect for short demo sessions. It did well enough to get a follow-up, Bling Blitz Diamond Drop.",
+  "review": "Jewel Boom Super Drop is a BGaming slot that strips the reels back to a single 3x1 line in the style of a one-armed bandit, and the free demo on this page runs the complete game, so you can watch its collectors and jackpot round before playing for money.\n\nOne practical note first: the studio's page for this game now redirects to a page titled Bling Blitz Power Drop, with the same RTP, maximum multiplier, volatility and January 12, 2026 release date, so the game appears to have been renamed. The rules below come from that page.\n\nWins pay for matching symbols on the single horizontal line. Coin symbols land on all reels and award up to x10 the bet. Three collectors appear in the base game, Gold, Silver and Bronze, carrying random multipliers of up to x100, and they trigger Super Spins: three for Gold, two for Silver and one for Bronze. A Super Spin keeps going for as long as new prizes land, extra multipliers can drop on reels 1 and 3 and add to the collector's value, and the final collector multiplier applies to the total.\n\nDiamonds also land on all reels, and collecting one can trigger the Jackpot round. There, two matching jackpot symbols on reels 1 and 3 give a shot at that jackpot, which is won if a Diamond Collector lands on reel 2; if not, reels 1 and 3 respin and the process repeats. There are five fixed jackpots, but the official page does not list their values.\n\nBGaming lists a 96.50% RTP and medium-low volatility. Its stats panel gives a 3,000x maximum multiplier, which matches our data, although the FAQ on the same page mentions 2,500x.\n\nIt suits players who like very short rounds and a layout they can read at a glance. It is a poor fit if you want ways, free spins or much happening on the reels between features.\n\n[Bling Blitz Diamond Drop](/slots/bgaming/bling-blitz-diamond-drop) widens the idea to a 3x3 grid with three diamond-triggered bonus games, medium-low volatility and the same 3,000x ceiling. [Bling Blitz Power Nudge](/slots/bgaming/bling-blitz-power-nudge) adds a nudging middle reel and a prize ladder, with medium-high volatility and a 2,500x top.\n\nThe honest downside is the tiny grid: with three positions and one line, most spins are decided instantly and the value sits almost entirely in the collectors and jackpots.",
   "pros": [
-    "Above-average 96.50% RTP",
-    "Lower volatility suits longer, steadier sessions",
-    "Second route to big wins via respins or jackpots"
+    "Single 3x1 line that is easy to follow",
+    "Gold, Silver and Bronze collectors award one to three Super Spins",
+    "Super Spins continue while new prizes land, with multipliers up to x100",
+    "Five fixed jackpots reached through a Diamond-triggered round",
+    "Medium-low volatility confirmed by BGaming"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Only three symbol positions and one line",
+    "Official page doesn't list the five jackpot values",
+    "Max win given as 3,000x in the stats but 2,500x in the official FAQ",
+    "Game now appears under a different name on the studio's site"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/JewelBoom/FUN?server=demo",
   "image": "/thumbs/bgaming/jewel-boom-super-drop.webp",
@@ -49,8 +54,8 @@
     "https://bgaming.com/games/jewel-boom-super-drop"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

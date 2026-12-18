@@ -36,15 +36,19 @@
       "description": "More scatters award more spins."
     }
   ],
-  "review": "Glowing gems link up and explode on a cluster grid, and the multiplier rises with every explosion – so long chain reactions are what you're hoping for.\n\nEach reel can hold one scatter. Three give 10 free spins, and more scatters give 12, 15, 20 or 30. In the bonus, multipliers lock in place, so later cascades benefit from everything that's built up before them. Very high volatility, a 5,000x max and 96.5% RTP. Free spins about once every 273 spins.",
+  "review": "Crystal Clusters is a BGaming slot where glowing gems link up and explode on a rectangular grid, and the free demo on this page runs the full game, so you can watch the cell multipliers build before you play for money.\n\nWins come from clusters. Five or more of the same symbol touching vertically or horizontally form a winning cluster, pay and disappear, and new symbols fill the empty spaces. This repeats within one spin until no more winning combinations form.\n\nThe core feature is the Cell Multiplier. A winning cluster marks the cells it covered, and those cells get a multiplier that starts at x2 and doubles with each new win on the same cell, up to x128. Multipliers apply to every win they take part in, and their values are combined when a cluster covers several marked cells. In the base game, the marks last until the refill sequence is complete and disappear on the next spin.\n\nScatters can land anywhere, but each reel holds only one. Three Scatters trigger 10 free spins, four give 12, five give 15, six give 20 and seven give 30. Landing three or more Scatters during the round adds extra spins on the same scale. The key difference in free spins is that marked cells and their multipliers stay until the round ends, so cells marked early can keep growing for the rest of the bonus. Buy Bonus starts free spins at the price shown in the pop-up.\n\nBGaming lists a 96.50% RTP, very high volatility and a 5,000x max win, all matching our data.\n\nIt suits players who enjoy cluster games and like the idea of a bonus that builds toward a board covered in multipliers. It is a poor fit for anyone wanting steady base-game returns, because base-game multipliers reset after every spin.\n\n[Aztec Clusters](/slots/bgaming/aztec-clusters) uses the same marked-cell idea, but its cell multipliers stop at 10x and it adds dig-up bonus symbols, with a 10,000x max win. [Fiesta Clusters](/slots/bgaming/fiesta-clusters) is another very high volatility cluster game with a 5,000x max win and a multiplier that builds.\n\nThe honest downside is that the base-game multipliers vanish at the next spin, so the cell multipliers only carry over inside free spins, and the 5,000x cap limits what a fully marked grid can pay.",
   "pros": [
-    "Above-average 96.50% RTP",
-    "Full game playable in the official free demo"
+    "Cell multipliers double from x2 up to x128",
+    "Marked cells stay for the whole free spins round",
+    "Up to 30 free spins from seven Scatters",
+    "Free spins can be retriggered with three or more Scatters",
+    "Buy Bonus starts free spins directly"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility",
+    "Base-game multipliers reset at the next spin",
+    "5,000x cap is lower than Aztec Clusters' 10,000x",
+    "Only one Scatter can land per reel"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/CrystalClusters/FUN?server=demo",
   "image": "/thumbs/bgaming/crystal-clusters.webp",
@@ -53,8 +57,8 @@
     "https://bgaming.com/games/crystal-clusters"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

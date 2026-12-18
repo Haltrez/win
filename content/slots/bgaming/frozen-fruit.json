@@ -34,15 +34,19 @@
       "description": "Wilds rain across up to six grids in the bonus."
     }
   ],
-  "review": "A classic fruit slot with a bonus that spreads across six grids. Three ice cubes on reels 1, 3 and 5 start a pre-bonus round that randomly sets up your free spins.\n\nYou can tweak that pre-bonus with feature bets and a Respin All button, just like Hottest 666, then play the bonus with Wild Rain over several grids. Very high volatility, a 6,600x max and 96% RTP. Free spins about once every 150 spins. The frosty sibling of Hottest 666.",
+  "review": "Frozen Fruit is a BGaming slot that pairs a classic 5x3 fruit machine with a bonus that can spread across six reel sets, and the free demo on this page lets you try the pre-bonus controls before any money is involved.\n\nThe base game is deliberately plain: fruit symbols on paying lines, with Scatters as the thing to watch. Three Scatters, which BGaming also describes as Free Spins cubes, landing on reels 1, 3 and 5 trigger the bonus. Before the free spins begin, a Pre-Bonus round shows a Wheel with three categories: Spins for the number of free spins, Screens for the number of reel fields, and Multipliers that apply to all wins on each spin. Each segment stops at a random value from 1 to 6.\n\nThis is where you get some control. The Respin All button regenerates the Pre-Bonus values at random, though it is disabled once any Wheel shows a six. Add Extra lets you pay to add +1 to a segment, and you can repeat it until each Wheel reaches six. If you end up with fewer than six reel fields, the unused ones are frozen over. After each bonus spin, wins from all active reels are added together and the multiplier is applied to the total. The bonus cannot be retriggered. On any bonus spin, Wild Rain can drop a random number of Wilds onto the reels, and lines with two to five Wilds have their payout increased by x1, x10, x100 or x500. You can also buy the bonus outright.\n\nBGaming lists a 96% RTP, very high volatility and a 6,600x maximum win, all matching our stored data.\n\nIt suits players who enjoy shaping a bonus and don't mind spending extra to push the numbers up. Players who want frequent small features in the base game will find little here.\n\nThe obvious comparison is [Hottest 666](/slots/bgaming/hottest-666), which our data also lists with very high volatility and a 6,600x top win, and which uses a similar pre-bonus that sets spins, fields and multiplier, with Wild Rain in the free spins. Frozen Fruit is the icy, fruit-themed take on that structure.\n\nThe honest downside is that the paid Add Extra steps and Respin All make the bonus feel adjustable, but every extra value costs money on top of whatever you paid to reach the round, and the bonus itself cannot be extended by retriggers.",
   "pros": [
-    "Bonus lands relatively often (about 1 in 150 spins on average)",
-    "Full game playable in the official free demo"
+    "Pre-Bonus Wheel sets spins, reel fields and multiplier, each from 1 to 6",
+    "Up to six reel sets in play during free spins",
+    "Wild Rain boosts line payouts by up to x500 when five Wilds land on a line",
+    "6,600x maximum win published by BGaming",
+    "Respin All, Add Extra and Buy Bonus give real control over the bonus"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility with a plain base game",
+    "Free spins cannot be retriggered",
+    "Add Extra upgrades cost extra on top of reaching the bonus",
+    "Respin All is disabled as soon as any Wheel shows a six"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/FrozenFruit/FUN?server=demo",
   "image": "/thumbs/bgaming/frozen-fruit.webp",
@@ -51,8 +55,8 @@
     "https://bgaming.com/games/frozen-fruit"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

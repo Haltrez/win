@@ -9,6 +9,46 @@ classics.
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-18
+- bgaming/always-up-x10000
+- bgaming/piggy-bank-hold-and-win
+- bgaming/recycle-riches
+- bgaming/magic-mummy-megaways
+- bgaming/bonanza-billion-xtreme
+- bgaming/golden-avalon-hold-and-win
+- bgaming/rocket-eruption-triple-blast
+- bgaming/heart-of-tiki
+- bgaming/winter-trophy-hold-and-win
+- bgaming/joker-x-love
+- bgaming/blazing-fire-pots-hold-and-spin
+- bgaming/totally-hot
+- bgaming/mystery-heist
+- bgaming/jewel-boom-super-drop
+- bgaming/treasure-explorer
+- bgaming/ufo-pyramids
+- bgaming/divine-queen-heart-of-ice
+- bgaming/wild-million
+- bgaming/star-trek-the-next-generation
+- bgaming/golden-paw-hold-and-win
+- bgaming/hot-chilli-bells-100
+- bgaming/frozen-fruit
+- bgaming/wild-wick
+- bgaming/merge-up-2
+- bgaming/burning-chilli-243
+- bgaming/fiesta-clusters
+- bgaming/face-off
+- bgaming/clucking-hell
+- bgaming/always-up
+- bgaming/yommi-rush
+- bgaming/wild-tiger-2
+- bgaming/lucky-lager-x9990
+- bgaming/bonanza-trillion
+- bgaming/crystal-clusters
+- bgaming/joker-vs-joker
+- bgaming/grand-mustang
+- bgaming/big-boat-big-catch
+- bgaming/big-bucks-saloon
+- bgaming/cats-soup
+- bgaming/lady-lucky-gun
 - pragmatic-play/starz-megaways
 - pragmatic-play/hot-to-burn
 - pragmatic-play/fruit-rainbow

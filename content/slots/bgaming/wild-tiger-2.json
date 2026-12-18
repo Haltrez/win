@@ -7,13 +7,14 @@
   "maxWin": 5000,
   "releaseDate": "2025-09-23",
   "releaseDatePrecision": "day",
-  "winType": "40 paylines",
+  "winType": "20–100 paylines (selectable)",
   "hitRate": 7.55,
   "mechanics": [
     "paylines",
     "hold-and-win",
     "respins",
-    "multipliers"
+    "multipliers",
+    "bonus-buy"
   ],
   "themes": [
     "asian",
@@ -21,8 +22,8 @@
   ],
   "features": [
     {
-      "name": "40 paylines",
-      "description": "A redesigned kung fu tiger on a line layout."
+      "name": "Selectable lines",
+      "description": "Choose 20, 40, 60, 80 or 100 active lines each spin."
     },
     {
       "name": "Hold and Win",
@@ -33,14 +34,19 @@
       "description": "Three cells get 2x–15x multipliers that boost coins landing on them."
     }
   ],
-  "review": "The sequel to one of BGaming's most popular games: the tiger is now a kung fu hero, there are 40 lines, and there's a Hold and Win.\n\nIn Hold and Win only sticky coins land. At the start, three multipliers (2x–5x, 10x or 15x) are dropped into empty cells, and any coin landing there gets multiplied. New coins reset the three respins. Still medium-low volatility, but the max rises to 5,000x, with a 97% RTP. A nice balance.",
+  "review": "Wild Tiger 2 is a BGaming slot that brings back the tiger from the original Wild Tiger as a kung fu hero, and the free demo on this page runs the full game, so you can try its Hold and Win bonus before you play for money.\n\nThe base game is a lines slot, and the line count is yours to set: the official page lists 20, 40, 60, 80 or 100 active lines, with the minimum and maximum bet rising as you add lines. An Expanding Wild appears on reels 2 to 4, grows over its whole reel when it lands, and substitutes for everything except Scatters. Three or more Scatters pay anywhere in the main game, but they do not start a feature.\n\nThe bonus is driven by Coins. Every Coin carries a random value, and six or more in the main game start Hold and Win. The triggering Coins stay in their cells, you get three respins, and only Coins can land. Each new Coin sticks and refreshes the respins. At the start of the round, three multipliers worth x2 to x5, x10 or x15 are placed in empty cells, and a Coin that lands on one has its value multiplied. A progress bar counts the Coins on the reels; at 15 the round's winnings are doubled and at 20 they are tripled. The round ends when the respins run out or every cell is filled. A Buy Bonus button sells the round directly.\n\nThe official figures match our data: 97.00% RTP, medium-low volatility and a 5,000x max win.\n\nIt suits players who want a lines game with one clear bonus and a lower-volatility profile. It is less suited to anyone who wants free spins, because there are none, or a base game with its own multipliers.\n\nThe original [Wild Tiger](/slots/bgaming/wild-tiger) runs 100 lines with free spins and a 3,000x max win, so the sequel swaps free spins for Hold and Win and raises the ceiling. [Grand Mustang](/slots/bgaming/grand-mustang) has a similar coin respin round with a 5,000x Grand jackpot, but adds free spins and is rated very high volatility.\n\nThe honest downside is that all the bonus value sits in a single coin round; outside it, the game relies on line wins, the Expanding Wild and Scatter pays alone.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "Lower volatility suits longer, steadier sessions",
-    "Second route to big wins via respins or jackpots"
+    "Choose 20, 40, 60, 80 or 100 active lines",
+    "Three multiplier cells worth up to x15 in Hold and Win",
+    "Progress bar doubles the round's winnings at 15 Coins and triples them at 20",
+    "97.00% RTP and medium-low volatility confirmed by BGaming",
+    "Hold and Win can be bought directly"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "No free spins round",
+    "Scatters only pay; they don't trigger a feature",
+    "Adding lines raises the minimum bet",
+    "5,000x ceiling is modest next to BGaming's very-high-volatility titles"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/WildTiger2/FUN?server=demo",
   "image": "/thumbs/bgaming/wild-tiger-2.webp",
@@ -51,8 +57,8 @@
     "https://bgaming.com/games/wild-tiger-2"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

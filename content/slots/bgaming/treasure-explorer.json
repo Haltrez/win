@@ -14,7 +14,9 @@
     "paylines",
     "cascades",
     "progressive-multiplier",
-    "free-spins"
+    "free-spins",
+    "bonus-buy",
+    "ante-bet"
   ],
   "themes": [
     "adventure",
@@ -34,13 +36,19 @@
       "description": "Milestones unlock prize chests."
     }
   ],
-  "review": "Laura Loot explores Aztec ruins on 25 lines with cascades and a progressive multiplier map that moves forward every time wins and refills happen.\n\nHit milestones on the map to unlock prize chests, so there's always a clear goal. Medium-high volatility, 5,000x max and 97.07% RTP, with free spins about once every 159 spins. A story-driven game with a real sense of progress.",
+  "review": "Treasure Explorer is a BGaming slot that follows Laura Loot through Aztec ruins with cascading wins and a progressive multiplier map, and the free demo on this page runs the complete game, so you can see how the map fills before you stake real money.\n\nSymbols pay across 25 lines. After every win the winning symbols disappear, the rest drop down and new ones fill the gaps, repeating until no more wins form. Each win adds a step to the multiplier map, starting at x2 and rising by one with every separate win. In the base game the map tops out at x10, it is applied to the spin's total once the refills run out, and it resets at the start of the next spin.\n\nThree, four or five scatters, which can land anywhere, award 8, 10 or 12 free spins. In the bonus the map no longer resets: it accumulates across the whole round up to x25, and milestones add rewards. Reaching x5, x15 and x25 creates Wild Spots, which apply to the first win of a spin, then disappear and return in the same cells on the next spin. The x10 and x20 milestones each add two free spins.\n\nThe Buy Bonus menu offers Chance x2, which doubles your chance of catching a scatter, an instant Free Spins buy, and a Super Bonus that starts with the x10 multiplier and the x5 and x10 milestones already active.\n\nBGaming lists a 97.07% RTP, medium-high volatility and a 5,000x maximum multiplier, matching our stored data.\n\nIt suits players who like a visible goal inside the bonus and multipliers that carry over from spin to spin. It is less suited to anyone who wants the base game to build anything lasting, because the map starts again every spin.\n\n[Wild Million](/slots/bgaming/wild-million) offers a simpler kind of progression, where collected wilds lift the free spins multiplier to x2, x3 and x10, with medium volatility and a 5,000x ceiling. For the same Aztec setting with a pay-anywhere grid, [Aztec Magic Bonanza](/slots/bgaming/aztec-magic-bonanza) lists high volatility and a 10,200x maximum.\n\nThe honest downside is the cap: the map stops at x25 even in the bonus, and the Wild Spots only help the first win of each spin.",
   "pros": [
-    "Excellent 97.07% RTP – among the highest published",
-    "Full game playable in the official free demo"
+    "Bonus multiplier map carries over through the whole round, up to x25",
+    "Milestones add Wild Spots and two extra free spins",
+    "Super Bonus buy starts at x10 with two milestones active",
+    "Cascades with a base-game multiplier of up to x10",
+    "High 97.07% RTP confirmed by BGaming"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Base-game map resets at the start of every spin",
+    "Bonus multiplier is capped at x25",
+    "Wild Spots only apply to the first win of a spin",
+    "Buy prices are shown only in the in-game pop-up, not on the official page"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/TreasureExplorer/FUN?server=demo",
   "image": "/thumbs/bgaming/treasure-explorer.webp",
@@ -49,8 +57,8 @@
     "https://bgaming.com/games/treasure-explorer"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

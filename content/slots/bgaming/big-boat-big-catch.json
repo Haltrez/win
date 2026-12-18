@@ -1,6 +1,6 @@
 {
   "slug": "big-boat-big-catch",
-  "name": "Big Boat Big catch",
+  "name": "Big Boat Big Catch",
   "provider": "bgaming",
   "rtp": 97.2,
   "volatility": "very-high",
@@ -32,18 +32,22 @@
     },
     {
       "name": "Escalating free spins",
-      "description": "Every 10 spins boost wins by 2x, 3x and then 10x."
+      "description": "Every 4th Wild adds 10 free spins and raises the win multiplier to x2, then x3, then x10."
     }
   ],
-  "review": "BGaming's version of the fishing-collect game, on 5x4 reels with 10 lines. A friendly angler is the wild, and fish symbols carry values he can reel in.\n\nThe free spins can run to 30 or more, and every 10 spins the wins get boosted – 2x, then 3x, then 10x – so a long bonus genuinely builds. Very high volatility and a 5,000x cap. The 97.2% RTP is the selling point: if you like Big Bass but want better long-term odds, try this one. Free spins about once every 205 spins.",
+  "review": "Big Boat Big catch is a BGaming slot in the fishing-collect style, with a hearty fisherman as the Wild and fish carrying cash values, and the free demo on this page runs the complete game, so you can see how the free spins extend before you play for money.\n\nOur data lists a 5x4 layout with 10 paylines. The Fish symbol shows a random sum. In the main game, three or more Fish on a winning line pay the sums shown on each Fish. Bonus symbols can land on any reel, and three or more in one spin trigger the free spins.\n\nThe number of starting free spins depends on the trigger: three, four or five Bonus symbols give 10, 15 or 20 spins. In the round, the Wild can appear on any reel and replaces every symbol except Bonus and Fish symbols, while Fish land on reels 2 to 5 and pay only if a Wild drops. Every fourth Wild that lands gives 10 extra free spins with a multiplier on the total win of each spin: x2 for the first extension, then x3, and finally x10. The extra spins play out after the initial 10. That is how the round can run to 30 or more spins with rising multipliers.\n\nOutside the bonus, Buy Bonus sells the free spins at the price on the button, and Chance x2 raises the bet to improve the odds of triggering free spins. The two cannot be used together.\n\nBGaming lists a 97.2% RTP, very high volatility and a 5,000x max win, matching our data.\n\nIt suits players who like fishing slots and want a bonus that improves the longer it lasts. It is a weaker fit for anyone who prefers a base game with its own features, since the Wild collecting and multiplier steps are described only for free spins.\n\n[Big Atlantis Frenzy](/slots/bgaming/big-atlantis-frenzy) is BGaming's other fish-collect game, with a reel size you choose before each spin, medium-high volatility and the same 5,000x max win. [Penny Pelican](/slots/bgaming/penny-pelican) moves the treasure hunt onto 20 lines with multiplier wilds and a 3,525x max win.\n\nThe honest downside is that a bonus that never reaches four Wilds stays at its starting spins with no multiplier, so the value of a round depends heavily on how many Wilds turn up.",
   "pros": [
-    "Excellent 97.20% RTP – among the highest published",
-    "Full game playable in the official free demo"
+    "Every fourth Wild adds 10 spins with a x2, x3 and then x10 multiplier",
+    "Five Bonus symbols start the round with 20 free spins",
+    "Fish symbols pay in the main game on winning lines",
+    "97.2% RTP confirmed by BGaming",
+    "Buy Bonus and Chance x2 options"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility",
+    "In free spins, Fish pay only when a Wild drops",
+    "A bonus with few Wilds gets no multiplier",
+    "Chance x2 and Buy Bonus can't be combined"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BigTunaBonanza/FUN?server=demo",
   "image": "/thumbs/bgaming/big-boat-big-catch.webp",
@@ -52,8 +56,8 @@
     "https://bgaming.com/games/big-boat-big-catch"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

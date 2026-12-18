@@ -15,7 +15,8 @@
     "hold-and-win",
     "respins",
     "jackpot",
-    "free-spins"
+    "free-spins",
+    "bonus-buy"
   ],
   "themes": [
     "animals"
@@ -34,14 +35,19 @@
       "description": "A separate scatter-triggered bonus."
     }
   ],
-  "review": "A winter-sports game where a tiger, fox, hare and penguin compete at skiing, skating, snowboarding and curling, with Coach Bear as the wild. 25 lines.\n\nThe Medal Respin works like Gold Respin, with a 5,000x jackpot for collecting enough coins, plus regular free spins. Very high volatility, a 5,624x max and 96.14% RTP. Another take on the Grand Mustang and Royal High-Road design.",
+  "review": "Winter Trophy Hold and Win is a BGaming slot that turns a winter sports contest between animal athletes into a coin-collecting game, and the free demo on this page runs the complete game, so you can see how the Medal Respin plays out before you stake anything.\n\nThe base game pays across 25 lines, with Coach Bear as the Wild. It substitutes for every symbol on a winning line except Scatters and Medals. Medals are the coins of this game: six or more of them trigger the Medal Respin.\n\nThat bonus starts with six respins and only Medal symbols, worth ×1 to ×20 the bet. All Medals stay on the reels until the round ends, so each new one adds to the total. A Plus Spin symbol gives one extra spin, and several in the same spin add up. A Collect symbol takes the value of every Medal on screen without removing them, so those Medals still count at the end. Filling all 15 positions awards the ×5,000 jackpot.\n\nThree Scatters on reels 1, 3 and 5 start 10 free spins on reels that hold only high-paying symbols, Medals, Wilds and Scatters. Three more Scatters add another 10, and landing enough Medals during free spins starts the Medal Respin from inside the round. Both bonuses can also be bought from the main screen, with prices that follow your bet. A Spin Counter shows how many spins have passed since your last bonus and resets every time one starts, bought or not; the page doesn't say it changes the odds.\n\nBGaming lists a 96.14% RTP, very high volatility and a 5,624x maximum win.\n\nIt suits players who like Hold and Win rounds and want a second, separate free spins bonus. It is a poor fit for short sessions on a small balance.\n\n[Dragon Age Hold & Win](/slots/bgaming/dragon-age-hold-and-win) is effectively the same design in a fantasy setting: 25 lines, free spins plus a six-coin respin with Plus Spin and Collect symbols, and the same 5,624x ceiling.\n\nThe honest downside is that the ×5,000 jackpot, which makes up most of the maximum win, needs every one of the 15 positions covered in Medals.",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Two separate bonuses: Medal Respin and free spins",
+    "Collect symbols take Medal values without removing them",
+    "Free spins reels hold only high-paying symbols, Medals, Wilds and Scatters",
+    "Both bonuses can be bought from the main screen",
+    "×5,000 jackpot for a full screen of Medals"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "The jackpot needs all 15 positions filled",
+    "Medal values top out at ×20 outside the jackpot",
+    "Very high volatility – long dry spells are part of the design",
+    "Spin Counter is a display only and doesn't change the odds"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/WinterTrophyHoldAndWin/FUN?server=demo",
   "image": "/thumbs/bgaming/winter-trophy-hold-and-win.webp",
@@ -50,8 +56,8 @@
     "https://bgaming.com/games/winter-trophy-hold-and-win"
   ],
   "verified": true,
-  "lastVerified": "2026-11-23",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

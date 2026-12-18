@@ -7,14 +7,14 @@
   "maxWin": 2000,
   "releaseDate": "2026-01-15",
   "releaseDatePrecision": "day",
-  "winType": "243 paylines",
+  "winType": "243 ways",
   "hitRate": 4.76,
   "mechanics": [
     "ways",
     "free-spins",
     "money-collect",
     "jackpot",
-    "sticky-wilds"
+    "bonus-buy"
   ],
   "themes": [
     "crime"
@@ -33,15 +33,19 @@
       "description": "Four scatters start a stronger version with higher minimum prizes."
     }
   ],
-  "review": "A 243-ways heist built around Sticky Mystery Prizes. Three scatters give 10 free spins, four give 10 Super Free Spins, and in both the scatters become mystery prizes that lock in place.\n\nThey only reveal when four or more are on screen: cash from 0.1x to 20x, or the Mini (25x), Minor (50x), Major (250x) and Grand. Super Free Spins raise the minimum prize to 1x. Medium-high volatility, a 2,000x max and an excellent 97.12% RTP.",
+  "review": "Mystery Heist is a BGaming slot that follows a master thief through moonlit vaults, and the free demo on this page runs the complete game, so you can see how its locked mystery prizes behave before you play for money.\n\nThe reels pay on 243 ways, with a wild that substitutes for everything except scatters and Sticky Mystery Prizes. Scatters drop only in the main game, on reels 2 to 5, and never more than one per reel. In the base game each Sticky Mystery Prize stays on the reels for three spins.\n\nThree scatters award 10 Free Spins and four award 10 Super Free Spins. In both rounds the scatters turn into Sticky Mystery Prizes at the start and stay locked until the round ends. A prize only reveals its value once four or more are on the reels. Values run from x0.1 to x20, plus four special prizes: Mini (x25), Minor (x50), Major (x250) and Grand (x500). The difference between the two rounds is the floor: the minimum prize is x0.2 the bet in Free Spins and x1 in Super Free Spins.\n\nThe Buy Bonus menu has three options: 10 Free Spins, 10 Super Free Spins, or a Mystery Buy that starts a random bonus round, with prices shown in the pop-up and adjusted to your bet.\n\nBGaming lists a 97.12% RTP, medium-high volatility and a 2,000x maximum multiplier, matching our stored data.\n\nIt suits players who like collect-style bonuses where locked symbols pile up and pay out together. It is less suited to anyone who wants big multipliers or a high ceiling: prizes are fixed values, and 2,000x is modest for a medium-high game.\n\n[Golden Paw: Hold & Win](/slots/bgaming/golden-paw-hold-and-win) is the nearest relative, a coin-collecting bonus with four named prizes up to a 1,000x Grand, medium-low volatility and the same 2,000x ceiling. For a heist theme with a far higher top end, [Train Heist Johnny Cash](/slots/bgaming/train-heist-johnny-cash) uses cluster cascades, very high volatility and a 10,000x maximum.\n\nThe honest downside is the reveal rule: in the standard round you open with three locked prizes, and according to the official rules none of them shows a value until a fourth one joins them.",
   "pros": [
-    "Excellent 97.12% RTP – among the highest published",
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Two free spins tiers with different minimum prize values",
+    "Four special prizes, from Mini (x25) to Grand (x500)",
+    "Sticky Mystery Prizes also stay three spins in the base game",
+    "Three buy options, including a random Mystery Buy",
+    "High 97.12% RTP confirmed by BGaming"
   ],
   "cons": [
-    "Modest 2,000x max win",
-    "Short-session results can differ widely from the RTP"
+    "Prizes stay hidden until four are on the reels",
+    "2,000x ceiling is modest for medium-high volatility",
+    "Scatters land only on reels 2 to 5, one per reel",
+    "Prize values are fixed – no multiplier build-up"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/MysteryHeist/FUN?server=demo",
   "image": "/thumbs/bgaming/mystery-heist.webp",
@@ -50,8 +54,8 @@
     "https://bgaming.com/games/mystery-heist"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

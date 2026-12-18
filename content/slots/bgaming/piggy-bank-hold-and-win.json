@@ -27,21 +27,21 @@
     {
       "name": "Jackpots",
       "description": "Mini 25x, Minor 50x and Major 125x, up to 2,500x overall."
-    },
-    {
-      "name": "Very frequent bonus",
-      "description": "About once every 30 spins."
     }
   ],
-  "review": "A cute, casual 3x3 with piggies and acorns. Collect coins and wake up the piggies to reach Hold and Win.\n\nA blue mystery symbol can award the 25x Mini, 50x Minor or 125x Major at the end, and you can also win them by landing the matching coin. The big draw is pace: the bonus comes round about once every 30 spins. Medium volatility, 2,500x max and 96.98% RTP.",
+  "review": "Piggy Bank Hold&Win is a BGaming slot that wraps a Hold and Win bonus in a cartoon world of piggies and acorns, and the free demo on this page runs the complete game, so you can see how the three piggies change the bonus before you play for money.\n\nThe base game is a compact 3×3 grid. BGaming says the Hold & Win bonus starts when three bonus symbols land on the central horizontal row. Pink Sticky Coins worth ×5 to ×9 can appear in the main game; they stay where they land until the bonus begins and then carry over into it.\n\nInside the bonus, respins collect Coins worth up to ×125. Collect symbols gather the value of every Coin on the reels without removing it, and at the end of the round the Mystery symbols open: the green one turns into any symbol except a Sticky Coin, and the blue one awards the Mini (×25), Minor (×50) or Major (×125) jackpot. Those three can also be won by landing the matching Coin. Three piggies sit above the grid and activate at random when the bonus triggers. Pink applies multipliers to Coins at the end, green grants three extra spins when the respins run out, and blue expands the grid to 3×5. Filling all nine cells pays the ×500 Grand jackpot; filling all fifteen cells of the expanded grid pays the ×2,500 Royal jackpot.\n\nA Buy Bonus offers three versions: a random round with one to three piggies, all three piggies active, or all three plus random multipliers on every spin. The price adjusts to your bet.\n\nBGaming lists a 96.98% RTP, medium volatility and a 2,500x maximum win. That ceiling is the Royal jackpot, so the very top result depends on the blue piggy expanding the grid.\n\nIt suits players who like short, readable bonus rounds. It is a poor fit for anyone who wants free spins, cascades or a five-figure ceiling.\n\n[3 Lucky Monkeys Hold & Win](/slots/bgaming/3-lucky-monkeys-hold-and-win) is the closest relative on the site: it also powers up its respins with three helpers and a bigger grid, but on a 5x3, 20-line layout with a 5,000x top prize.\n\nThe honest downside is that the 2,500x figure is only possible in bonus rounds where the blue piggy activates; without it, the ×500 Grand jackpot is the highest fixed prize.",
   "pros": [
-    "Above-average 96.98% RTP",
-    "Bonus lands relatively often (about 1 in 30 spins on average)",
-    "Second route to big wins via respins or jackpots"
+    "Three piggies add extra spins, Coin multipliers or a bigger 3×5 grid to the bonus",
+    "Sticky ×5–×9 Coins from the base game carry into the bonus",
+    "Five fixed jackpots, from the ×25 Mini to the ×2,500 Royal",
+    "Three Buy Bonus versions, including one with all piggies active",
+    "Above-average 96.98% RTP"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "The 2,500x Royal jackpot needs the blue piggy to expand the grid",
+    "No free spins – Hold & Win is the only bonus",
+    "Medium volatility and a 2,500x cap limit the top end",
+    "Simple 3×3 base game leaves most of the interest to the bonus"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/PiggyBankHoldAndWin/FUN?server=demo",
   "image": "/thumbs/bgaming/piggy-bank-hold-and-win.webp",
@@ -50,8 +50,8 @@
     "https://bgaming.com/games/piggy-bank-holdwin"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

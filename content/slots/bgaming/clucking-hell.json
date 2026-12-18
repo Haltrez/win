@@ -36,14 +36,19 @@
       "description": "The Super Bonus starts with three Replicator Cells and 12 spins."
     }
   ],
-  "review": "A farmyard zombie apocalypse: a possessed hen performs rituals that pull in multipliers up to 666x, with a 6,666x ultimate offering at the top. Underneath, it's a cluster-pays game.\n\nThree scatters start the Super Bonus: 12 free spins and three Replicator Cells to begin with, and any cell multipliers you've built in the base game carry straight over. Two scatters add three more spins. There are Bonus Boost and Hell Spins modes too. Very high volatility, 96.23% RTP, bonus about once every 236 spins.",
+  "review": "Clucking Hell is a BGaming slot about cute farm animals turned into zombies and a possessed hen that pulls in multipliers of up to x666, and the free demo on this page is the easiest way to learn its many modes before you play with money.\n\nUnderneath the theme it is a cluster-pays game. Four or more matching symbols touching each other form a cluster, the winners disappear and new symbols refill the gaps until no more clusters form. Each winning symbol marks its cell. The first mark gives x2, and every further win in that cell doubles it, up to x256. In the base game these multipliers reset once all refills for a spin end. Before symbols drop, up to four random starting multipliers from x2 to x256 can also appear. If a spin doesn't win, Lucky Flames may clear the grid and respin it.\n\nThree Scatters start a bonus with 12 free spins and three Replicator Cells, and all active cell multipliers carry over. If a triggering Scatter lands on a marked cell, its multiplier becomes that Replicator Cell's starting value. Replicator Cells can reach x666, and the highest one may be copied to all the others before a spin. Four Scatters give the Super Bonus with four Replicator Cells, where that copying happens before every spin while a higher value exists. Two Scatters during either round add three spins and new Replicator Cells. Bonus Boost raises your chances of triggering a bonus by over 300%, Hell Spins start each spin with x64 on every cell, and there are two buy options.\n\nBGaming lists a 96.23% RTP, very high volatility and a 6,666x maximum win, matching our data.\n\nIt suits players who enjoy stacking systems and are prepared for very high volatility. It doesn't suit anyone who wants a game they can understand at a glance.\n\n[Merge Up 2](/slots/bgaming/merge-up-2) uses a similar doubling cell multiplier with a lower x128 per-cell cap and a 10,000x ceiling. [Hottest 666](/slots/bgaming/hottest-666) shares the devilish numbers but is a classic 5x3 line game.\n\nThe honest downside is complexity. With cell multipliers, Replicator Cells, Lucky Flames, Bonus Boost, Hell Spins and two buys, it takes time to see what is driving a result.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Cell multipliers double up to x256 and stay sticky in the bonuses",
+    "Replicator Cells can reach x666 and copy their value to others",
+    "Base-game cell multipliers carry over into the bonus",
+    "Bonus Boost and Hell Spins give two different ways to change the game",
+    "6,666x maximum win"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility",
+    "Base-game cell multipliers reset after each spin's refills",
+    "Many overlapping features make it hard to learn",
+    "Copying of the top Replicator Cell before every spin is limited to the four-Scatter Super Bonus"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/CluckingHell/FUN?server=demo",
   "image": "/thumbs/bgaming/clucking-hell.webp",
@@ -52,8 +57,8 @@
     "https://bgaming.com/games/clucking-hell"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

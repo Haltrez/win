@@ -35,15 +35,19 @@
       "description": "Different bonus modes to choose from."
     }
   ],
-  "review": "The officially licensed Star Trek game, with cascading reels and the Enterprise crew, including Deanna Troi and Data. Filling the power meter starts the Next Generation Respin Bonus.\n\nA three-level Warp Speed Wheel hands out instant prizes, and you choose from four free spins 'missions'. You can buy the respin bonus or free spins. Medium-high volatility, 10,000x max and 96.46% RTP. Free spins about once every 197 spins. Fans will love the detail.",
+  "review": "Star Trek: The Next Generation is a BGaming slot that puts Captain Picard's crew of the USS Enterprise-D on cascading 5x5 reels, and the free demo on this page runs the complete game, so you can try all four free spins modes before playing for money.\n\nWins clear from the reels and the remaining symbols drop to fill the gaps until no more wins form. Each cascade fills one of the three sections of the Power Meter, and three cascades in a spin start the Next Generation Respin, with one extra respin for every cascade of more than three symbols.\n\nThe respin works as a simulation. Every symbol on the reels and in the meter becomes a mystery symbol, the three in the meter reveal matching symbols on the reels, and wins disappear without refills; this mode pays both ways, except five-of-a-kind. If the board is fully cleared, the Warp Speed Wheel starts: level one pays x10 to x25, a miss moves you to level two at x50 to x200, and level three ranges from x500 to x10,000. A round that returns less than your bet earns another respin until it does not.\n\nThree Enterprise symbols on reels 1, 3 and 5 let you choose a free spins mission. Low gives 8 spins starting at x1 and adding +1 per cascade, Medium 6 spins from x2 adding +2, High 4 spins from x5 adding +5, and Random sets everything at random. Each mode awards extra spins for three cascades in one spin and a one-time consolation top-up if you win less than x5, with unlimited retriggers and no multiplier cap. Both the free spins and the respin bonus can be bought.\n\nBGaming lists a 96.46% RTP, medium-high volatility and a 10,000x maximum multiplier, matching our stored data.\n\nIt suits fans of the licence and players who like choosing their own bonus risk. It is less suited to anyone who wants simple rules.\n\n[Treasure Explorer](/slots/bgaming/treasure-explorer) also builds multipliers through cascades, but caps them at x25 and tops out at 5,000x. [The Godfather: 3 Pillars of Power](/slots/bgaming/the-godfather-3-pillars-of-power) is the other big licence, with Hold & Win and jackpot spins at medium-high volatility and 5,000x.\n\nThe honest downside is that the wheel needs the respin board completely cleared, so a respin round that leaves symbols on the board simply ends without it.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Four free spins missions, including a choose-your-volatility option",
+    "Unlimited retriggers and no multiplier cap in free spins",
+    "Warp Speed Wheel's third level reaches x10,000",
+    "Consolation spins when a free spins round pays under x5",
+    "Separate buys for free spins and the respin bonus"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Respin simulation rules are dense and take time to learn",
+    "Warp Speed Wheel needs the board fully cleared",
+    "High mode gives only four starting spins",
+    "Licensed theme adds little if you aren't a Star Trek fan"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/StarTrekNextGen/FUN?server=demo",
   "image": "/thumbs/bgaming/star-trek-the-next-generation.webp",
@@ -52,8 +56,8 @@
     "https://bgaming.com/games/star-trek-the-next-generation"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

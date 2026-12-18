@@ -15,7 +15,8 @@
     "cascades",
     "multipliers",
     "free-spins",
-    "bonus-buy"
+    "bonus-buy",
+    "ante-bet"
   ],
   "themes": [
     "sci-fi"
@@ -26,23 +27,27 @@
       "description": "Spark climbing multipliers across the grid."
     },
     {
-      "name": "Valued wilds",
-      "description": "Wilds carry random values."
+      "name": "Reel wild multipliers",
+      "description": "Each reel has its own Wild multiplier counter; a Wild uses its reel's current multiplier."
     },
     {
       "name": "Growing cell multipliers",
       "description": "Cells increase their multipliers with each payout."
     }
   ],
-  "review": "An eco-future scrapyard cluster game made with Bullshark Games, with a robot sidekick that reacts to what's happening. Tesla Coil symbols spark multipliers that keep climbing.\n\nWilds carry random values that boost clusters, and cell multipliers rise with every payout, so momentum really matters. High volatility, 10,000x max and 96.14% RTP. Free spins about once every 276 spins. A good pick if you like cell-multiplier cluster games.",
+  "review": "Recycle Riches is a BGaming slot set in a scrapyard of the future, developed with Bullshark Games and released under BGaming's publishing label, and the free demo on this page runs the complete game, so you can watch the reel and cell multipliers build before you stake anything.\n\nWins come from clusters: five or more matching symbols touching horizontally or vertically pay, disappear and are replaced from above, and the refills continue within the same spin until no new cluster forms. Every cell keeps a multiplier that rises by one whenever a winning symbol lands in it, and if a cluster covers several boosted cells their values are added together and applied to the payout.\n\nThe second layer sits below the reels. Each reel has its own Wild multiplier, starting at ×1, and Tesla Coil symbols raise it by an additive value between ×1 and ×100 or a multiplicative ×2 to ×5. Any Wild that lands uses its reel's current value. A Coil only counts on a spin that produces a win, and in the base game these reel multipliers reset at the start of every spin.\n\nThree or more Scatters trigger 6, 8, 10 or 12 free spins. The multipliers reset first, then each Scatter lifts its own cell by ×3, ×4 or ×5. During the round the reel multipliers keep climbing and stay until the end. The feature can be retriggered twice, and on each retrigger every non-Scatter cell already at ×2 or higher gets another +1. Chance ×3 triples your chance of reaching free spins, and the Buy Bonus offers regular Free Spins or Max Free Spins, which start with 12 spins.\n\nThe numbers come from BGaming: a 96.14% RTP, high volatility and a 10,000x maximum win.\n\nIt suits players who enjoy watching a board fill with multipliers and don't mind long stretches between features. Anyone who wants simple line wins will find the two multiplier systems a lot to track.\n\n[Multi Rush](/slots/bgaming/multi-rush) is the nearest sibling: another high-volatility cluster game with a 10,000x ceiling, built around random multipliers and a Hyper Spins mode instead of reel counters. [Aztec Clusters](/slots/bgaming/aztec-clusters) also uses cell multipliers but caps them at 10x.\n\nThe honest downside is that the Tesla Coil system resets every base-game spin, so it only builds into something lasting inside free spins.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Two multiplier systems: cell multipliers and per-reel Wild multipliers",
+    "Reel multipliers keep climbing for the whole free spins round",
+    "Scatters boost their cells by ×3–×5 before and on each retrigger",
+    "Max Free Spins buy starts with 12 spins",
+    "High 10,000x win ceiling"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Reel multipliers reset every spin in the base game",
+    "Tesla Coils do nothing on a spin without a win",
+    "Free spins can be retriggered only twice",
+    "High volatility makes sessions swingy"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/RecycleRiches/FUN?server=demo",
   "image": "/thumbs/bgaming/recycle-riches.webp",
@@ -51,8 +56,8 @@
     "https://bgaming.com/games/recycle-riches"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

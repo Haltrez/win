@@ -32,18 +32,22 @@
     },
     {
       "name": "Exclusive Free Spins",
-      "description": "A second bonus mode."
+      "description": "Four sticky Yommis; available only via Buy Bonus."
     }
   ],
-  "review": "A cosy cluster game about a friendly alien house spirit who shares multipliers when you feed him candy.\n\nThree Yommis in one spin give 12 Classic Free Spins, and there's a separate Exclusive Free Spins mode with its own trigger. Medium-low volatility, a 2,000x max and 96.32% RTP, with free spins about once every 167 spins. Relaxed and charming.",
+  "review": "Yommi Rush is a BGaming slot about a friendly alien house spirit who shares his multipliers when you feed him candy, and the free demo on this page lets you try both the cluster base game and the sticky-Yommi free spins at no cost.\n\nWins come from clusters. Seven or more matching symbols touching each other vertically or horizontally pay and disappear, new symbols drop into the gaps, and the refills continue in the same spin until no more wins form. The Yommi symbol is the key piece: it acts as both Scatter and Wild. Each Yommi starts with an x1 multiplier that grows by 1 every time it completes a winning combination, and the multipliers of all Yommis on screen add together before being applied to the win. After all wins in a spin are settled, each Yommi moves one cell up, down, left or right at random.\n\nThree Yommis in one spin trigger 12 Classic Free Spins. During the round the Yommis become sticky, so they keep accumulating multipliers until the spins run out. A second mode, Exclusive Free Spins, starts with four Yommis and is only available through the Buy Bonus. You can also buy the three-Yommi round directly, and the Yommi boost, a Buy Chance option costing x3 of your bet, raises your probability of landing Yommis.\n\nBGaming lists a 96.32% RTP, medium-low volatility and a 2,000x maximum win, all matching our stored data.\n\nIt suits players who want a relaxed cluster game where one symbol carries most of the interest. If you are after a big ceiling, the 2,000x cap will feel limiting.\n\n[Clucking Hell](/slots/bgaming/clucking-hell) uses clusters with doubling cell multipliers and is rated very high volatility with a 6,666x top win, so it is the opposite end of the scale. [Fiesta Clusters](/slots/bgaming/fiesta-clusters) is another refill-based cluster game, with very high volatility and a 5,000x maximum.\n\nThe honest downside is that the stronger four-Yommi Exclusive Free Spins can't be reached through normal play. Only the three-Yommi round lands naturally, so the best version of the bonus is locked behind the buy.",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "Medium-low volatility for steadier sessions",
+    "Yommi multipliers grow with every win they complete and add together",
+    "Sticky Yommis keep building multipliers through the whole free spins round",
+    "Two buy options plus the Yommi boost",
+    "Charming theme with a single symbol that is easy to follow"
   ],
   "cons": [
-    "Modest 2,000x max win",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Modest 2,000x maximum win",
+    "Exclusive Free Spins are available only through the Buy Bonus",
+    "Seven-symbol cluster minimum",
+    "Yommi boost costs x3 of your bet"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/YommiRush/FUN?server=demo",
   "image": "/thumbs/bgaming/yommi-rush.webp",
@@ -52,8 +56,8 @@
     "https://bgaming.com/games/yommi-rush"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

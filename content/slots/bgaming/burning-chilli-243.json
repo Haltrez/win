@@ -7,7 +7,7 @@
   "maxWin": 500,
   "releaseDate": "2025-10-22",
   "releaseDatePrecision": "day",
-  "winType": "243 paylines",
+  "winType": "243 ways",
   "hitRate": 7.05,
   "bonusRate": 241.9,
   "mechanics": [
@@ -15,7 +15,8 @@
     "pay-anywhere",
     "free-spins",
     "bonus-buy",
-    "ante-bet"
+    "ante-bet",
+    "multipliers"
   ],
   "themes": [
     "food",
@@ -35,16 +36,19 @@
       "description": "Double the bonus odds or buy it where permitted."
     }
   ],
-  "review": "BGaming's chilli classic, updated with 243 ways, a pumping soundtrack and cleaner graphics. The base game is a simple ways slot – nothing to learn.\n\nThe free spins flip the rules: every symbol pays anywhere on the reels instead of across ways, so wins come thick and fast while the bonus lasts. It's rated low volatility with a small 500x cap, so don't expect fireworks, and the RTP is 97%. Free spins about once every 242 spins. A calm, cheerful one for long sessions.",
+  "review": "Burning Chilli 243 is a BGaming slot that updates the studio's chilli classic with 243 ways to win, a new soundtrack and cleaner graphics, and the free demo on this page lets you try it in portrait mode or on desktop without any money on the line.\n\nThe base game is a straightforward ways slot: matching symbols on adjacent reels pay, with no lines to choose. Scatters can land in any position, but only one per reel. Multiplier symbols can appear on any reel, and each applies x2 to the win of that spin. Up to five can drop in one spin, and when several land their values are added together before being applied.\n\nThree, four or five Scatters trigger 7, 10 or 15 free spins. In the free spins the rules change: symbols stop paying by ways and instead pay anywhere on the reels. Three or more Scatters during the round retrigger it. In the main game, Chance x2 raises the bet slightly and doubles the chance of hitting Scatter symbols. Buy Bonus purchases the free spins so that the next spin brings three or more Scatters. The two options cannot be active at the same time.\n\nBGaming lists a 97.00% RTP, low volatility and a 500x maximum win, and all three match our stored data.\n\nThis is a slot for players who want a calm game with a gentle rhythm and a simple bonus. Anyone chasing a big ceiling should look elsewhere, because 500x is a small cap even for a low-volatility game.\n\n[Burning Chilli X](/slots/bgaming/burning-chilli-x) is the line-based relative, with adjustable lines, medium-low volatility and a 3,000x maximum in our data, so it offers more upside for a little more swing. [Hot Chilli Bells 100](/slots/bgaming/hot-chilli-bells-100) keeps the chilli theme but swaps free spins for a Hold and Win round on 100 fixed lines.\n\nThe honest downside is the ceiling. With x2 multiplier symbols and a 500x cap, even the best bonus rounds stay modest, so it rewards patience rather than delivering standout moments.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "High 97.00% RTP published by BGaming",
+    "Low volatility suited to long, steady sessions",
+    "Free spins switch to pay-anywhere wins and can be retriggered",
+    "x2 Multiplier symbols add together when several land",
+    "Designed with portrait mode in mind for mobile play"
   ],
   "cons": [
-    "Modest 500x max win",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Small 500x maximum win",
+    "Multiplier symbols are worth only x2 each",
+    "Base game is a plain ways slot with few features",
+    "Chance x2 and Buy Bonus cannot be used together"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BurningChilli243/FUN?server=demo",
   "image": "/thumbs/bgaming/burning-chilli-243.webp",
@@ -53,8 +57,8 @@
     "https://bgaming.com/games/burning-chilli-243"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

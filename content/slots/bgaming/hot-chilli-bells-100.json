@@ -3,7 +3,7 @@
   "name": "Hot Chilli Bells 100",
   "provider": "bgaming",
   "rtp": 97.0,
-  "volatility": "medium-low",
+  "volatility": "very-high",
   "maxWin": 5000,
   "releaseDate": "2025-11-11",
   "releaseDatePrecision": "day",
@@ -16,7 +16,8 @@
     "hold-and-win",
     "respins",
     "multipliers",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy"
   ],
   "themes": [
     "food",
@@ -36,14 +37,19 @@
       "description": "Bonus symbols start respins with multipliers up to 15x."
     }
   ],
-  "review": "The chilli-bell classic on 100 fixed lines. Expanding wilds help complete wins, scatters pay anywhere, and bonus symbols start a Hold and Win with multipliers up to 15x.\n\nChance x2 lets you speed up the bonus for a slightly higher stake. Medium-low volatility, 5,000x max and 97% RTP, with the bonus arriving about once every 119 spins. Steady and good value.",
+  "review": "Hot Chilli Bells 100 is a BGaming slot that brings back the studio's chilli-and-bells classic on 100 fixed lines, and the free demo on this page lets you try the full Hold and Win bonus before you stake any real money.\n\nBGaming calls it the return of a fan favourite with \"laser-focused gameplay\", and that is a fair summary. The base game has only a few moving parts. Wilds appear on reels 2 to 4, and when one is part of a winning combination it expands to cover the whole reel, which can add more line wins. Scatters pay in any position. Everything else is about landing Bonus symbols.\n\nSix or more Bonus symbols start the Hold and Win round with 3 respins, and only Bonus symbols can drop. Before it begins, three random multipliers of up to x15 land on the grid, and any Bonus symbol that falls into one of those cells has its value boosted. Each new Bonus symbol resets the respins to 3, and the round ends when the respins run out or every cell is filled. A progress bar counts the Bonus symbols you collect: 15 of them double the total win and 20 triple it. Chance x2 raises your bet slightly for double the chance of triggering the bonus, and Buy Bonus starts the Hold and Win straight away at a price that follows your bet. The two cannot be used together.\n\nBGaming lists a 97% RTP and a 5,000x maximum win, both matching our data. Volatility is less clear: our stored rating is medium-low, but BGaming's own page labels the game very high, so treat our rating with caution until it is rechecked.\n\nIt suits players who like simple line slots where the excitement comes from one clear bonus and a progress bar to watch. If you want free spins or cascades, it has neither.\n\nThe closest relative is [Hot Chilli Bells](/slots/bgaming/hot-chilli-bells), the earlier game with adjustable lines and the same bell-collecting Hold and Win idea. [Burning Chilli 243](/slots/bgaming/burning-chilli-243) takes a different route, with 243 ways and free spins where every symbol pays anywhere.\n\nThe honest downside is that the base game has no multipliers at all. Expanding Wilds and Scatters keep things ticking over, but the x15 cells and the x2 or x3 progress-bar boosts only exist inside the Hold and Win.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "Lower volatility suits longer, steadier sessions",
-    "Bonus lands relatively often (about 1 in 119 spins on average)"
+    "Strong 97% RTP published by BGaming",
+    "Three random multipliers of up to x15 boost Bonus symbols in the Hold and Win",
+    "Progress bar doubles the bonus win at 15 symbols and triples it at 20",
+    "Expanding Wilds on reels 2 to 4 cover the whole reel when they win",
+    "Chance x2 and Buy Bonus both listed on the official page"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "No multipliers in the base game",
+    "No free spins round; the Hold and Win is the only bonus",
+    "Our medium-low volatility rating conflicts with the very high label on BGaming's page",
+    "Chance x2 and Buy Bonus cannot be combined"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/HotChilliBells100/FUN?server=demo",
   "image": "/thumbs/bgaming/hot-chilli-bells-100.webp",
@@ -54,8 +60,8 @@
     "https://bgaming.com/games/hot-chilli-bells-100"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

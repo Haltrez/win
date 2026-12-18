@@ -13,7 +13,8 @@
     "paylines",
     "free-spins",
     "multipliers",
-    "bonus-buy"
+    "bonus-buy",
+    "ante-bet"
   ],
   "themes": [
     "fruit",
@@ -33,14 +34,19 @@
       "description": "Multipliers escalate with each retrigger."
     }
   ],
-  "review": "A Vegas-style 5x5 with fruit and golden bells on deep blue reels and real casino sounds.\n\nThe free spins build simply: collect four wilds for 10 more spins, and the multiplier goes up to 2x, then 3x, then 10x – the same escalation as Loki Loot and Big Boat Big Catch. Medium volatility, 5,000x max and a 97.2% RTP. Free spins about once every 177 spins.",
+  "review": "Wild Million is a BGaming slot that dresses a 5x5 grid in Vegas bells, fruit and deep blue reels, and the free demo on this page runs the complete game, so you can see how its wild-collecting free spins build before you play for money.\n\nIn the base game the Bell is the special symbol. Each Bell shows a random sum, and three or more Bells on a winning line pay the sums shown on them. Three, four or five Bonus symbols trigger Free Spins with 10, 15 or 20 spins.\n\nDuring the round the Wild can appear on any reel and substitutes for everything except the Bonus symbol. Bells move to reels 2 to 5 and pay only when a Wild drops. Every fourth Wild adds 10 extra free spins with a multiplier on the total win of each spin: x2 after the first four, then x3, and finally x10. The extra spins play after the initial ones end.\n\nChance x2 slightly increases the bet to boost the odds of hitting Free Spins, and a Buy Bonus purchases the round directly at a price that follows your bet. The buy button is disabled while Chance x2 is on.\n\nBGaming lists a 97.20% RTP, medium volatility and a 5,000x maximum multiplier, matching our stored figures.\n\nIt suits players who like a bonus with a simple, visible ladder and a medium volatility rating. It is less suited to anyone who wants something new, because the structure is a familiar one in BGaming's catalogue.\n\n[Loki Loot](/slots/bgaming/loki-loot) uses the same idea, prize symbols collected in free spins and retriggers boosted to 2x, 3x and 10x, on 20 lines with medium volatility and a 5,000x ceiling. [Big Boat Big Catch](/slots/bgaming/big-boat-big-catch) puts the same ladder on a 5x4, 10-line fishing layout with very high volatility and the same 5,000x top, so pick between the three mainly on theme and swing.\n\nThe honest downside is the wild count: reaching the x10 stage takes twelve Wilds in one round, and Bells in the bonus pay nothing on spins where no Wild lands.",
   "pros": [
-    "Excellent 97.20% RTP – among the highest published",
-    "Full game playable in the official free demo"
+    "Bells pay the sums shown on them on a winning line",
+    "10, 15 or 20 free spins depending on Bonus symbols",
+    "Every fourth Wild adds 10 spins and lifts the multiplier to x2, x3 and x10",
+    "Chance x2 or Buy Bonus for different routes into the round",
+    "High 97.20% RTP confirmed by BGaming"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Twelve Wilds needed in one round to reach the x10 stage",
+    "Bells in free spins pay only when a Wild drops",
+    "Chance x2 and Buy Bonus can't be used together",
+    "Same structure as Loki Loot and Big Boat Big Catch"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/WildMillion/FUN?server=demo",
   "image": "/thumbs/bgaming/wild-million.webp",
@@ -49,8 +55,8 @@
     "https://bgaming.com/games/wild-million"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

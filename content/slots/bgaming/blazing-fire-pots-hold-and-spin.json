@@ -14,7 +14,8 @@
     "hold-and-win",
     "respins",
     "jackpot",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy"
   ],
   "themes": [
     "asian",
@@ -34,13 +35,19 @@
       "description": "+40% bet to make the bonus 50% more likely, with respins on two firepots."
     }
   ],
-  "review": "Quick, punchy classic slot with a Hold and Spin bonus and five fixed jackpots: Mini (25x), Minor (50x), Major (100x), Mega (1,000x) and Grand (5,000x). Three Blazing Firepot symbols trigger it.\n\nThe Respin Ante adds 40% to your bet to make the bonus come 50% faster: land two firepots and you get a respin with only firepots active. Everything's tuned for fast rounds and frequent features, like a land-based jackpot machine. Medium-high volatility, 5,000x max, 96.27% RTP.",
+  "review": "Blazing Fire Pots Hold & Spin is a BGaming slot built around firepot scatters, a respin bonus and five fixed jackpots, and the free demo on this page runs the complete game, so you can see how the Respin Ante changes the pace before you stake anything.\n\nBGaming presents it as a classic, fast-paced slot with quick rounds and a Hold and Spin bonus at its centre. Regular symbols pay on 20 lines. Blazing Firepot symbols act as scatters in the main game and land only on reels 2 to 4, and three or more of them start the Blazing Bonus.\n\nIn the bonus the firepots become the paying symbols. You start with three lives, every new firepot that lands resets the lives to three, and when they run out you collect the total firepot value. Filling the entire grid earns a spin on the Blazing Bonus Wheel, which either multiplies that total or adds a jackpot. The five fixed jackpots are Mini (25x), Minor (50x), Major (100x), Mega (1,000x) and Grand (5,000x).\n\nThe Respin Ante adds 40% to your bet, and BGaming says it triggers the bonus 50% faster. With it switched on, two firepots are enough for a respin that tries to complete the trigger, and during that respin only firepots are active: regular symbols stay visible but cannot form wins. A Buy Bonus button gives direct access to the bonus, with the price adjusting to your bet.\n\nThe official page lists a 96.27% RTP, medium-high volatility and a 5,000x maximum multiplier, all matching our stored data. The Grand jackpot sits at the same 5,000x as that ceiling.\n\nIt suits players who like jackpot-style Hold and Spin rounds with a clear goal on screen. It is a weaker fit if you want free spins with growing multipliers, because the official page describes no free spins round at all.\n\n[Golden Paw: Hold & Win](/slots/bgaming/golden-paw-hold-and-win) is the gentler alternative: a coin bonus that unlocks extra rows, medium-low volatility and a 2,000x ceiling. [Grand Buffalo Hold and Win](/slots/bgaming/grand-buffalo-hold-and-win) goes the other way, with Trueways reels, high volatility and the same 5,000x top.\n\nThe honest downside is concentration: the line game is plain, and the biggest outcomes depend on the bonus, with the wheel only reached by filling the whole grid.",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Five fixed jackpots from Mini (25x) to Grand (5,000x)",
+    "Lives reset to three with every new firepot in the bonus",
+    "Full-grid Bonus Wheel can multiply the total or add a jackpot",
+    "Respin Ante gives a trigger attempt when only two firepots land",
+    "Buy Bonus for direct access, priced against your bet"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Respin Ante adds 40% to the cost of every spin",
+    "During ante respins, regular symbols don't form wins",
+    "No free spins round described on the official page",
+    "The Bonus Wheel needs a completely filled grid"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BlazingFirepots/FUN?server=demo",
   "image": "/thumbs/bgaming/blazing-fire-pots-hold-and-spin.webp",
@@ -49,8 +56,8 @@
     "https://bgaming.com/games/blazing-fire-pots-hold-spin"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

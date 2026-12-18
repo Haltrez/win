@@ -13,7 +13,8 @@
     "ways",
     "hold-and-win",
     "respins",
-    "bonus-buy"
+    "bonus-buy",
+    "jackpot"
   ],
   "themes": [
     "animals",
@@ -25,24 +26,27 @@
       "description": "Wins pay across 1,024 ways."
     },
     {
-      "name": "Magic lamps",
-      "description": "Lamp symbols drive the bonus features."
+      "name": "Unlock rows",
+      "description": "Coins collected in Hold and Win open up to 8 rows."
     },
     {
       "name": "Mystery Buy",
       "description": "One of several bonus buy options where permitted."
     }
   ],
-  "review": "A green-eyed genie cat wanders an Arabian-nights bazaar on 1,024 ways, with magic lamps and gem-filled reels.\n\nThe lamps drive the bonus rounds, and there's a Hold & Win plus several buy options, including a Mystery Buy. Medium-low volatility, a 2,000x max and 97% RTP, with bonuses roughly once every 184 spins. A relaxed, good-value game with a charming theme.",
+  "review": "Golden Paw: Hold & Win is a BGaming slot that sends a green-eyed genie cat through an Arabian bazaar, and the free demo on this page runs the complete game, so you can test its coin bonus and extra rows before you stake anything.\n\nThe reels pay on 1,024 ways: matching symbols count on consecutive reels from the leftmost one, wherever they sit on each reel. Wilds substitute for everything except Coins. Coins carry values of x1 to x4, x5, x7 or x10 the bet, but they pay only inside the bonus.\n\nSix Genie's Coins start the Hold and Win game. It runs on three spins with only Coins and multipliers on the reels, and every new Coin resets the count to three. The game's main twist is the Unlock Rows feature: the more Coins you collect, the bigger the grid. Up to 10 Coins keep four rows, 10 to 14 open a fifth, 15 to 19 a sixth, 20 to 24 a seventh and 25 or more the full eight. Four prize Coins can also land in any bonus game: Mini (x25), Minor (x50), Major (x250) and Grand (x1,000).\n\nThe Buy Bonus menu offers a range of prices, including Chance x4, which raises your odds of reaching Hold and Win, and a Mystery Buy that activates a random bonus game.\n\nBGaming lists a 97% RTP, medium-low volatility and a 2,000x maximum multiplier, matching our stored data.\n\nIt suits players who like coin-collecting bonuses with a visible goal and a calmer volatility rating. It is a weaker fit for anyone chasing a big ceiling: 2,000x is modest next to the studio's 5,000x games.\n\n[Blazing Fire Pots Hold & Spin](/slots/bgaming/blazing-fire-pots-hold-and-spin) runs a similar respin bonus with lives and a Bonus Wheel, but with medium-high volatility, five jackpots and a 5,000x ceiling. [Golden Avalon Hold and Win](/slots/bgaming/golden-avalon-hold-and-win) offers four different Hold and Win bonuses on Trueways reels, at medium-high volatility and 3,000x.\n\nThe honest downside is the trigger: six Coins are needed to start the bonus, and Coins pay nothing in the base game, so a near miss with five leaves no value behind.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "Lower volatility suits longer, steadier sessions",
-    "Second route to big wins via respins or jackpots"
+    "Coins unlock up to eight rows during Hold and Win",
+    "Every new Coin resets the respins to three",
+    "Four prize Coins, up to a 1,000x Grand",
+    "Buy menu with Chance x4 and a Mystery Buy",
+    "Medium-low volatility and 97% RTP confirmed by BGaming"
   ],
   "cons": [
-    "Modest 2,000x max win",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Modest 2,000x ceiling",
+    "Six Coins needed to trigger the bonus",
+    "Coins pay nothing in the base game",
+    "Mystery Buy picks the bonus at random"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/GoldenPawHoldAndWin/FUN?server=demo",
   "image": "/thumbs/bgaming/golden-paw-hold-and-win.webp",
@@ -51,8 +55,8 @@
     "https://bgaming.com/games/golden-paw-hold-win"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

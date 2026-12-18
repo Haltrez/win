@@ -14,7 +14,8 @@
     "pay-anywhere",
     "cascades",
     "free-spins",
-    "bonus-buy"
+    "bonus-buy",
+    "multipliers"
   ],
   "themes": [
     "egypt",
@@ -34,15 +35,19 @@
       "description": "Purchase free spins where permitted."
     }
   ],
-  "review": "Ancient Egypt meets alien conspiracy theories on a triangle-shaped pay-anywhere grid – it looks like nothing else around.\n\nFast gameplay, with free spins and a bonus buy at 100x. Very high volatility, a 5,000x max and an excellent 97.17% RTP, with free spins about once every 163 spins. Worth a spin for the layout alone.",
+  "review": "UFO Pyramids is a BGaming slot that sets Egyptian and alien symbols on a triangle-shaped pay-anywhere grid, and the free demo on this page runs the complete game, so you can get used to the unusual layout before you play for money.\n\nSymbols pay anywhere on the grid rather than along lines. After a win the winning symbols disappear, the remaining ones drop and new symbols fill the gaps, repeating until no more wins form. A random multiplier from x2 to x500 can appear in both the base game and the bonus, colour-coded by size: green for x2 to x20, blue for x21 to x100 and violet for x101 to x500.\n\nFour or more scatters trigger Free Spins, and scatters stay in place during refills, so a cascade can still complete the trigger. The round starts with 15 spins, and three or more scatters during it add five more. Multipliers accumulate during the free spins, which makes the bonus the main event. A Buy Bonus is available at x100 the bet, with the bonus triggered on the next spin, and autoplay can be set to stop on wins, bonus triggers or other limits.\n\nBGaming lists a 97.17% RTP, very high volatility and a 5,000x maximum multiplier, matching our stored figures.\n\nIt suits players who want something visually different and are comfortable with the swings that a very high volatility rating implies. It does not suit small bankrolls or anyone who prefers steady line hits, and the official page does not explain how many matching symbols a pay-anywhere win needs, so check the paytable in the demo.\n\n[Divine Queen: Heart of Ice](/slots/bgaming/divine-queen-heart-of-ice) uses a similar pay-anywhere refill system but collects multipliers on a separate reel, with medium-high volatility and the same 5,000x ceiling. For an Egyptian theme without the complexity, [Book of Pyramids](/slots/bgaming/book-of-pyramids) is a nine-line book-style game listed at medium-high volatility and 1,939x.\n\nThe honest downside is the trade-off at the top: very high volatility here does not buy a higher ceiling than BGaming's medium-high pay-anywhere games, which also stop at 5,000x.",
   "pros": [
-    "Excellent 97.17% RTP – among the highest published",
-    "Full game playable in the official free demo"
+    "Distinctive triangle-shaped pay-anywhere grid",
+    "Random multipliers from x2 to x500 in base game and bonus",
+    "Multipliers accumulate during free spins",
+    "15 starting free spins, with five more for three scatters",
+    "High 97.17% RTP confirmed by BGaming"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility with the same 5,000x ceiling as calmer siblings",
+    "Four scatters needed to start the bonus",
+    "Bonus buy costs x100 the bet",
+    "Official page doesn't explain the pay-anywhere minimum"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/UFOPyramids/FUN?server=demo",
   "image": "/thumbs/bgaming/ufo-pyramids.webp",
@@ -51,8 +56,8 @@
     "https://bgaming.com/games/ufo-pyramids"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

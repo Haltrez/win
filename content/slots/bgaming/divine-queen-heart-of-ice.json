@@ -25,7 +25,7 @@
   "features": [
     {
       "name": "Multiplier reel",
-      "description": "A dedicated reel carries multipliers up to 500x."
+      "description": "Multiplier symbols can land on any reel and raise the Multiplier Reel, which starts at x1 and grows by +1 with every win."
     },
     {
       "name": "Up to 14 free spins",
@@ -36,14 +36,19 @@
       "description": "Increase bonus odds or buy free spins where permitted."
     }
   ],
-  "review": "A pay-anywhere game with its own extra reel run by an ice queen – that reel hands out multipliers, and they can reach 500x in both the base game and the bonus. Having the multipliers on their own reel makes it really easy to see what's boosting what.\n\nYou can earn up to 14 free spins, with retriggers. Medium-high volatility, a 5,000x max and 97% RTP. Free spins about once every 250 spins.",
+  "review": "Divine Queen: Heart of Ice is a BGaming slot that pairs a pay-anywhere grid with a separate Multiplier Reel, and the free demo on this page runs the complete game, so you can watch how that reel climbs before you play for money.\n\nThe main grid is six reels by five rows. Symbols pay anywhere, with the total count of each symbol at the end of a spin deciding the win. After every win the winning symbols disappear, the others fall and new ones drop in, repeating until no more wins form.\n\nThe Multiplier Reel sits to the right of the grid. Each spin it starts at x1 and gains +1 with every win, and its final value is applied to the spin's total win before resetting to x1. Multiplier symbols can land on any reel with values from x3 up to x500, and when a win occurs in the same spin they add to the Multiplier Reel.\n\nFour, five or six scatters, which can land anywhere, start 10, 12 or 14 free spins. In the bonus the Multiplier Reel keeps growing through the whole round instead of resetting, and three or more scatters add five more spins. Chance x2 slightly raises the bet to improve the odds of free spins, while the Buy Bonus purchases the round outright, with the next spin bringing four or more scatters. The two cannot be combined.\n\nBGaming lists a 97% RTP, medium-high volatility and a 5,000x maximum multiplier, matching our stored data.\n\nIt suits players who like pay-anywhere games but want the multiplier maths in plain view. It is less suited to anyone after constant action in the base game, where the reel resets every spin.\n\nIts follow-up, [Divine Queen: Power of Sun](/slots/bgaming/divine-queen-power-of-sun), moves the multipliers into the cells themselves, up to 128x, and adds booster modes, again at medium-high volatility with a 5,000x ceiling. [UFO Pyramids](/slots/bgaming/ufo-pyramids) also accumulates multipliers in free spins, but on a triangle-shaped grid with very high volatility and the same 5,000x top.\n\nThe honest downside is that multiplier symbols need a win to matter: if one lands on a spin without a winning combination, it adds nothing to the reel.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "Full game playable in the official free demo"
+    "Separate Multiplier Reel shows exactly what boosts each win",
+    "Multiplier symbols from x3 up to x500",
+    "Multiplier Reel keeps growing through the whole bonus",
+    "10, 12 or 14 free spins, with five more for three scatters",
+    "Chance x2 or Buy Bonus to change how you reach the round"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Base-game Multiplier Reel resets after every spin",
+    "Multiplier symbols only count on spins with a win",
+    "Four scatters needed to start free spins",
+    "Chance x2 raises the bet and can't be combined with the buy"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/DivineQueenHeartOfIce/FUN?server=demo",
   "image": "/thumbs/bgaming/divine-queen-heart-of-ice.webp",
@@ -54,8 +59,8 @@
     "https://bgaming.com/games/divine-queen-heart-of-ice"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

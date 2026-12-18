@@ -14,7 +14,8 @@
     "paylines",
     "free-spins",
     "reel-modifiers",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy"
   ],
   "themes": [
     "western"
@@ -33,16 +34,19 @@
       "description": "Raises the chance of both bonus modes."
     }
   ],
-  "review": "A very swingy rodeo on a 5x5 grid, made with Strmlytics, the team behind Aztec Clusters and Snoop Dogg Dollars. It's all about risky mechanics and interactive features.\n\nTwo free spins modes – Free Spins and Super Free Spins – and surprise wilds that can land at any time. Chance x3 makes either bonus more likely. 10,000x max and an outstanding 97.35% RTP, but free spins are rare, about once every 332 spins.",
+  "review": "Wild Wick is a BGaming slot made with Strmlytics, set in a Wild West rodeo on a 5x5 grid, and the free demo on this page lets you see both of its free spins modes without staking real money.\n\nBGaming pitches it at players who \"love the rush of very high volatility\", and the features back that up. A common Wild substitutes for every symbol except the Scatter. In the base game, Surprise Wild can step in after a losing spin: 4 to 12 Wilds may appear on the reels, and if they form a win, a random multiplier of x2, x3, x5, x7 or x10 is applied to it.\n\nScatters can land on any reel. Three of them trigger 10 Free Spins, called High Noon, and four trigger 10 Super Free Spins, called High Moon. Both modes have a progressive multiplier that starts at x1. When you win, the number of symbols in the winning combination is added to it, so a three-symbol win adds x3, and the new value applies from the next spin. In regular Free Spins the multiplier boosts random wins, while in Super Free Spins it boosts every win. All Wilds stay on the reels until the round ends, and Mystery symbols turn into a Multiplier symbol that raises the progressive multiplier, a +1 Spin symbol, or a Wild. Chance x3 slightly raises the bet for better odds of either mode, and Buy Bonus offers both rounds directly.\n\nBGaming lists a 97.35% RTP, very high volatility and a 10,000x maximum win, which match our stored data.\n\nIt suits players who like building multipliers across a bonus and can sit through dry base-game stretches. Anyone after a calm, steady game should skip it.\n\nStrmlytics also worked on [Aztec Clusters](/slots/bgaming/aztec-clusters) and [Snoop Dogg Dollars](/slots/bgaming/snoop-dogg-dollars). Both are cluster games that our data lists with very high volatility and a 10,000x maximum, so Wild Wick offers a similar ceiling with a different grid and a two-tier free spins design.\n\nThe honest downside is that the regular Free Spins only apply the progressive multiplier to random wins. The version where it boosts every win needs four Scatters or a buy, so the three-Scatter round can feel like the lesser prize.",
   "pros": [
-    "Excellent 97.35% RTP – among the highest published",
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "High 97.35% RTP published by BGaming",
+    "Super Free Spins apply the progressive multiplier to every win",
+    "Wilds stay on the reels for the whole free spins round",
+    "Surprise Wild adds 4 to 12 Wilds and up to x10 on losing base spins",
+    "10,000x maximum win"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus is rare (about 1 in 332 spins on average)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility, by BGaming's own description",
+    "Regular Free Spins boost only random wins with the multiplier",
+    "Super Free Spins need four Scatters or a bonus buy",
+    "Several modes and side features to learn before it clicks"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/WildWick/FUN?server=demo",
   "image": "/thumbs/bgaming/wild-wick.webp",
@@ -51,8 +55,8 @@
     "https://bgaming.com/games/wild-wick"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }
