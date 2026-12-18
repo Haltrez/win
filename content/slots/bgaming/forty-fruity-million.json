@@ -32,13 +32,19 @@
       "description": "Different rules for each scatter type."
     }
   ],
-  "review": "A 40-line fruit machine with a bit more bite than usual. Wilds only land on the middle three reels, and when one expands over its reel to make a win, it picks up a random 1x, 2x or 3x multiplier.\n\nThere are two scatters – one pays for three to five anywhere, the other only lands on reels 1, 3 and 5 and pays for three. No free spins round at all: it's all base-game action, and it's rated very high volatility with a 6,000x max. 96.1% RTP. A punchier take on the classic fruit formula.",
+  "review": "Forty Fruity Million is a BGaming slot in a traditional, bright-coloured fruit-machine style, and the free demo on this page runs the full game, so you can watch the stacked fruit and multiplier wilds before you play for money.\n\nOur data lists 40 paylines; BGaming's page doesn't print the line count. The reels carry Stacked symbols, from 2 to 8 per reel, which can cover part of a reel or the whole of it. Wild symbols land only on reels 2, 3 and 4 and substitute for everything except the Scatters.\n\nThe main twist is the Expanded Wild. A Wild can stretch over its whole reel, filling the cells above and below it, and the expansion counts only if it forms a winning combination. An expanded Wild randomly receives an x1, x2 or x3 multiplier, so the boost isn't always there, but with wilds possible on three middle reels the multipliers can play into several lines at once.\n\nThere are two Scatters, each with its own rule. The first pays for three, four or five symbols on any reel, regardless of the lines. The second can appear only on reels 1, 3 and 5 and pays only when three of them land in one spin. Neither starts a bonus: the official page lists no free spins, no bonus round and no bonus buy, so everything happens in the base game.\n\nBGaming's spec table prints an RTP of 96.1%, very high volatility and a maximum multiplier of x6000, matching our stored 6,000x max win and the FAQ's 6,000 times the stake.\n\nIt suits fruit-slot fans who want more punch than a classic three-reeler and prefer to skip bonus rounds. It is a poor fit for players who like a feature to build towards, or who want a gentle game for long sessions.\n\n[Fruit Million](/slots/bgaming/fruit-million) spreads a similar fruit layout over 100 paylines with expanding wilds and a gamble feature, rated medium-high volatility with a 3,000x max. [Miss Cherry Fruits](/slots/bgaming/miss-cherry-fruits) is a calmer 20-line option with expanding-wild respins, medium volatility and a 1,000x max.\n\nThe honest downside is the combination of very high volatility and no bonus round: the 6,000x ceiling has to come from line wins with multiplier wilds, so dry stretches have no feature to break them up.",
   "pros": [
-    "Full game playable in the official free demo"
+    "96.1% RTP printed on BGaming's spec table",
+    "Expanded Wilds carry a random x1, x2 or x3 multiplier",
+    "Stacked symbols can fill whole reels",
+    "Two Scatters that pay regardless of the lines",
+    "6,000x max multiplier confirmed by BGaming"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "No free spins or bonus round on the official feature list",
+    "Rated very high volatility by BGaming",
+    "Wilds land only on reels 2, 3 and 4",
+    "An expanded Wild can roll x1, which adds no boost"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/FortyFruityMillion/FUN?server=demo",
   "image": "/thumbs/bgaming/forty-fruity-million.webp",
@@ -47,8 +53,8 @@
     "https://bgaming.com/games/forty-fruity-million"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

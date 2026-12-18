@@ -25,21 +25,25 @@
     },
     {
       "name": "Cup multiplier",
-      "description": "The total collected is applied to your bet."
+      "description": "The sum of the cup multipliers is applied to your bet, up to x999."
     },
     {
       "name": "Bonus buy",
       "description": "Buy the shootout where permitted."
     }
   ],
-  "review": "A five-line game with a penalty shootout for a bonus. You take up to five kicks at goal, and each corner holds a multiplier.\n\nHit a corner and its value goes into the cup; miss the goal and it's over. At the end, the cup's total is applied to your bet, up to 999x. It's one of the most interactive bonuses we list, even though the result is random. Very high volatility, 1,059x max and 96.23% RTP.",
+  "review": "Soccermania is a BGaming slot made in honour of the 2022 football World Cup in Qatar, with four well-known heroes from BGaming slots lining up for a penalty shootout, and the free demo on this page runs the full game, so you can take a few kicks in the bonus before you play for money.\n\nOur data lists a compact 3x3 layout with 5 paylines; BGaming's page prints neither figure. The base game is short and simple, and almost everything revolves around one symbol: three Bonus symbols on reels 1, 2 and 3 trigger the Bonus game.\n\nThat bonus is a penalty shootout of up to five rounds. You click the ball to take each kick, and every corner of the goal holds a multiplier. When the ball hits a multiplier, its value is added to the cup. When a kick misses the goal, the bonus ends there. At the end, the sum in the cup is applied to your bet, with a limit of x999, and BGaming says a player who reaches the highest multiplier wins the Cup. The outcome is random, but taking the kicks one by one gives the round more of a mini-game feel than a single reveal. Buy Bonus lets you start the shootout at the price shown on the button, and that price adjusts when you change the bet.\n\nBGaming's spec table prints an RTP of 96.23%, very high volatility and a maximum multiplier of x1059, which matches our stored 1,059x max win and the FAQ's figure of 1,059 times the stake. The page doesn't explain how the total can go past the cup's x999 limit.\n\nIt suits football fans and players who like a quick game with a hands-on bonus. It is a poor fit for anyone looking for free spins or a large top prize, because the ceiling is small for a very high volatility rating.\n\n[Wild Cash](/slots/bgaming/wild-cash) uses the same 3x3, five-line layout and a three-symbol trigger on reels 1, 2 and 3, with very high volatility and the same 1,059x max, but its bonus is a single multiplier draw. [Lucky Pack: 2026 Cup](/slots/bgaming/lucky-pack-2026-cup) is BGaming's later football release, a 10-line game with a card-pack bonus, very high volatility and a 10,490x max.\n\nThe honest downside is that one missed kick ends the shootout, so a bonus that misses early can pay very little.",
   "pros": [
-    "Full game playable in the official free demo"
+    "96.23% RTP printed on BGaming's spec table",
+    "Hands-on penalty shootout bonus of up to five kicks",
+    "Buy Bonus available, with the price following your bet",
+    "Compact layout with very few rules to learn"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Modest 1,059x max win",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "A single missed kick ends the bonus",
+    "Cup total is capped at x999, and the overall max is only 1,059x",
+    "No free spins or other features beyond the shootout",
+    "Rated very high volatility by BGaming"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/Soccermania/FUN?server=demo",
   "image": "/thumbs/bgaming/soccermania.webp",
@@ -48,8 +52,8 @@
     "https://bgaming.com/games/soccermania"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

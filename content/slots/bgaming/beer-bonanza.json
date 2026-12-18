@@ -35,14 +35,19 @@
       "description": "Multiplier symbols boost wins during free spins."
     }
   ],
-  "review": "Oktoberfest on BGaming's Bonanza engine: beer jugs and glasses pay anywhere on screen, and it's the total number of matching symbols at the end of the spin that counts. Reels refill after wins, so one spin can pay several times.\n\nFree spins are where the multipliers live – 2x to 100x, boosting the whole sequence. It's basically Bonanza Billion in lederhosen, so pick it if you like the festival look. 15,000x max and 95.97% RTP, but the bonus is a slow burn: around once every 395 spins.",
+  "review": "Beer Bonanza is a BGaming slot that celebrates Oktoberfest on the studio's pay-anywhere refilling reels, and the free demo on this page runs the full game, so you can see how the refills and the bonus multipliers play out before you play for money.\n\nThere are no paylines. Symbols pay regardless of their position, and the total number of the same symbol on screen at the end of a spin decides the win. When a winning combination forms, those symbols disappear, the rest move down and new symbols drop in from above. The process repeats within the same spin until no more wins form.\n\nFour or more Scatters in the main game trigger the free spins: four give 10, five give 20 and six give 30. Three or more Scatters during the round add another 5 spins. BGaming's page calls the multiplier the Bonus symbol. It appears only in free spins and carries a random multiplier from x2 to x100; if more than one lands in a spin, their values are added and the sum is applied to that spin's win.\n\nBuy Bonus lets you start the free spins from the base game at the price on the button, which adjusts with your bet. Chance x2 slightly raises the bet for more chances at the bonus. Only one of the two can be active at a time.\n\nBGaming's spec table prints an RTP of 95.97% and a maximum multiplier of x15000, which matches our stored 15,000x max win and the FAQ's 15,000 times your stake. The table gives no volatility rating for this game, and we don't list one either.\n\nIt suits players who like cascades, a festival theme and a bonus where several multipliers can stack on a single spin. It is less suited to anyone who wants features in the base game beyond refills.\n\n[Halloween Bonanza](/slots/bgaming/halloween-bonanza) uses the same free spins and multiplier rules with a spooky theme, very high volatility and a 10,197x max. [Bonanza Billion](/slots/bgaming/bonanza-billion) is the fruit-and-sweets game that pays the same way, by symbol count, with a 15,000x max.\n\nThe honest downside is that BGaming publishes no volatility rating here, so the demo is the only way to get a feel for how swingy it is, and the RTP sits a touch below that of its Halloween and Wild West siblings.",
   "pros": [
-    "High 15,000x win ceiling",
-    "Full game playable in the official free demo"
+    "15,000x max multiplier confirmed by BGaming",
+    "Free spins scale with the trigger: 10, 20 or 30 spins",
+    "x2 to x100 multipliers are added together on a spin",
+    "Refills can pay several times from one spin",
+    "Buy Bonus and Chance x2 both available"
   ],
   "cons": [
-    "Below-average 95.97% RTP",
-    "Bonus is rare (about 1 in 395 spins on average)"
+    "95.97% RTP is slightly below its Bonanza siblings",
+    "No volatility rating on the official page",
+    "Multipliers only appear in free spins",
+    "The bonus needs at least four Scatters"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BeerBonanza/FUN?server=demo",
   "image": "/thumbs/bgaming/beer-bonanza.webp",
@@ -51,8 +56,8 @@
     "https://bgaming.com/games/beer-bonanza"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

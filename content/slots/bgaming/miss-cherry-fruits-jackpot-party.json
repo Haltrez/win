@@ -17,7 +17,8 @@
     "respins",
     "jackpot",
     "free-spins",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy"
   ],
   "themes": [
     "fruit",
@@ -37,16 +38,19 @@
       "description": "Raises your chance of reaching the bonus."
     }
   ],
-  "review": "A sparkly 25-line follow-up to Miss Cherry Fruits. The Disco Ball Respin lights up the reels and uses disco ball symbols to award three different jackpots.\n\nThere are regular free spins and wilds too, and they come round often – about once every 98 spins. Medium-low volatility with a 1,299x cap. The RTP is lower at 94.65%. Built on the same base as Monster Hunt.",
+  "review": "Miss Cherry Fruits Jackpot Party is a BGaming slot that takes Miss Cherry to a disco party and adds jackpots and free spins to the fruit series, and the free demo on this page runs the full game, so you can try both bonus rounds before you play for money.\n\nOur data lists a 5x3 grid with 25 paylines; the official page prints neither figure. The Wild substitutes for every symbol in a winning line except the Bonus and Disco Ball symbols.\n\nThe Disco Ball Respin is the jackpot feature. Six or more Disco Ball symbols in one spin, in the main game or in free spins, trigger 3 spins in which only Disco Ball and Coin symbols land, and the symbols that land stay in place. Each Coin symbol that drops adds 3 more spins. Filling one horizontal line with Disco Balls wins the Mini Jackpot, two lines the Major and all three lines the Mega. Jackpots are not added together, and their values depend on the bet.\n\nThe second bonus is a free spins round. Three Scatters on reels 1, 3 and 5 trigger free spins played with high and middle symbols only; the page doesn't state the starting number of spins. Three or more Scatters during the round add 8 more, and BGaming says the feature can be retriggered an unlimited number of times. Buy Chance x2.5 slightly raises the bet for more chances at free spins or the respin, while Buy Bonus lets you purchase either round at the price shown. Buy Bonus is switched off during bonus rounds and while Buy Chance is active.\n\nBGaming's spec table prints an RTP of 94.65%, medium-low volatility and a maximum multiplier of x1299, matching our stored 1,299x max win and the FAQ's 1,299 times the stake.\n\nIt suits players who want two different bonus types, visible jackpot targets and a lower volatility rating. It is less suited to RTP-focused players.\n\n[Monster Hunt](/slots/bgaming/monster-hunt) shares the structure, with a coin respin, line-based jackpots and free spins without low symbols, plus the same medium-low volatility and 1,299x max. The original [Miss Cherry Fruits](/slots/bgaming/miss-cherry-fruits) is a simpler 20-line game built on expanding-wild respins, rated medium volatility with a 1,000x max.\n\nThe honest downside is the return: 94.65% is low for BGaming, and the 1,299x ceiling is modest even with three jackpots on offer.",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Bonus lands relatively often (about 1 in 98 spins on average)",
-    "Second route to big wins via respins or jackpots"
+    "Two bonus routes: Disco Ball Respin and free spins",
+    "Line-based Mini, Major and Mega jackpots",
+    "Free spins retrigger an unlimited number of times, 8 spins each",
+    "Medium-low volatility rating from BGaming",
+    "Buy Bonus for either round"
   ],
   "cons": [
-    "Below-average 94.65% RTP",
-    "Modest 1,299x max win",
-    "Short-session results can differ widely from the RTP"
+    "Low 94.65% RTP",
+    "Modest 1,299x max multiplier",
+    "The Mega jackpot needs all three lines filled",
+    "The official page doesn't state the starting number of free spins"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/MissCherryFruitsJackpotparty/FUN?server=demo",
   "image": "/thumbs/bgaming/miss-cherry-fruits-jackpot-party.webp",
@@ -55,8 +59,8 @@
     "https://bgaming.com/games/miss-cherry-fruits-jackpot-party"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

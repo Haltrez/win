@@ -13,7 +13,8 @@
   "mechanics": [
     "paylines",
     "free-spins",
-    "gamble"
+    "gamble",
+    "multipliers"
   ],
   "themes": [
     "irish",
@@ -21,27 +22,31 @@
   ],
   "features": [
     {
-      "name": "Nine lines",
-      "description": "Traditional letters plus Irish luck symbols."
+      "name": "Doubling wild",
+      "description": "The wild substitutes for any symbol except the scatter and doubles the win."
     },
     {
       "name": "Gamble round",
       "description": "Optional after any base-game win."
     },
     {
-      "name": "97.31% RTP",
-      "description": "Strong value with low volatility."
+      "name": "Tripled free spins",
+      "description": "3+ scatters trigger 15 free spins with tripled winnings, which can be retriggered."
     }
   ],
-  "review": "A 2016 Irish classic on nine lines – rainbows, pots of gold, horseshoes and the Lucky Lady herself, with a gamble after wins.\n\nThe maths holds up really well for its age: a 97.31% RTP, low volatility and, surprisingly, a 10,000x max. Free spins are a slow burn at about once every 319 spins, and the sound is deliberately quiet and calm. Old-school, but excellent value.",
+  "review": "Lucky Lady’s Clover is a BGaming slot inspired by Celtic culture, and the free demo on this page runs the complete game, so you can see how the doubling wild and the tripled free spins work before you put money in.\n\nBGaming opens its page with \"Enjoy this high-RTP slot with simple gameplay rules!\", and that is a fair summary. The spec table gives a release date of 2 April 2016. The stored data lists nine paylines; the official page does not print the line count.\n\nThe wild substitutes for any symbol except the scatter in a winning line and doubles the win it completes. Three or more scatters in any position trigger 15 free spins with tripled winnings, and the round can be retriggered. After any win in the main game the Gamble round becomes available, where you guess the colour or the suit of a card to try to increase the win. The official page lists no bonus buy and no jackpot.\n\nBGaming's spec table shows a 97.31% RTP, low volatility and a 10,000x maximum multiplier, and the FAQ repeats the figure of 10,000 times the bet. All three match the stored data. A very high RTP and a low volatility rating next to a five-figure ceiling is an unusual combination, and it is the main reason to look at this game.\n\nIt suits players who want a simple line slot with a strong return and gentler swings, and who like having a gamble option after base-game wins. It is less suitable for anyone who wants modern features: there are no cascades, collect symbols or bonus buy, and the presentation belongs to 2016.\n\n[Princess Royal](/slots/bgaming/princess-royal) is almost the same game under a different theme: BGaming describes the same x2 wild and 15 tripled free spins there, but rates it high volatility with a 9,000x ceiling and lists no gamble round. [Four Lucky Clover](/slots/bgaming/four-lucky-clover) shares the Irish theme and low volatility, with a stacked wild on reel 3 and a 2,500x cap.\n\nThe honest downside is that the low volatility rating does not bring the 10,000x figure within reach of an ordinary session; it is a ceiling, and the official page gives no figure for how often big wins or the bonus land.",
   "pros": [
-    "Excellent 97.31% RTP – among the highest published",
-    "High 10,000x win ceiling",
-    "Lower volatility suits longer, steadier sessions"
+    "97.31% RTP on BGaming's spec table",
+    "Low volatility paired with a 10,000x maximum multiplier",
+    "Wild doubles every win it completes",
+    "15 free spins with tripled winnings, and the round can retrigger",
+    "Optional colour or suit gamble after any base-game win"
   ],
   "cons": [
-    "Bonus is rare (about 1 in 319 spins on average)",
-    "Short-session results can differ widely from the RTP"
+    "Only one bonus round, with no bonus buy",
+    "Nothing beyond the doubling wild in the base game",
+    "Gamble round can wipe out a base-game win",
+    "Official page gives no figure for how often the bonus lands"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/LuckyLadyClover/FUN?server=demo",
   "image": "/thumbs/bgaming/lucky-ladys-clover.webp",
@@ -50,8 +55,8 @@
     "https://bgaming.com/games/lucky-lady-clover"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

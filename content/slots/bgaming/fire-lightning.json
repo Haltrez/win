@@ -33,14 +33,18 @@
       "description": "Optional colour or suit guess after wins."
     }
   ],
-  "review": "A 2018 classic on 20 lines. Wilds land on the middle three reels, and three scatters anywhere give 10 free spins, which can retrigger.\n\nIn the bonus, every wild sticks until the end, so line wins can repeat spin after spin. There's a card gamble after base-game wins. Medium-high volatility with a 1,706x max and free spins about once every 157 spins. The 93.75% RTP is one of the lowest we list, so play it for nostalgia, in demo.",
+  "review": "Fire Lightning is a BGaming slot from 2018 with a classic layout and sticky wilds in its bonus, and the free demo on this page runs the complete game, so you can see how the wilds pile up during free spins before you decide whether it's worth real money.\n\nBGaming presents it as the result of a restructured team of new developers, mathematicians and artists, but the design is deliberately traditional. Our data lists a 5x3 layout with 20 paylines. Wilds can appear only on reels 2, 3 and 4 and substitute for any symbol except the scatter.\n\nThree or more scatters in any position trigger 10 free spins, and the official page says the round can be retriggered. During the round every wild becomes sticky and stays in place until free spins end. That is the whole engine of the bonus: each wild that lands on the middle reels keeps working for every remaining spin, so a round that collects several early can keep paying the same lines. Outside the bonus, a gamble round is available after any base-game win, where you guess the colour or suit of a card to increase the win.\n\nBGaming's spec table lists a 93.75% RTP, medium-high volatility, a 1,706x maximum multiplier and a release date of 24 July 2018, all matching our stored data. Both the RTP and the ceiling are low by current standards. No bonus buy or multipliers are mentioned.\n\nIt suits players who enjoy an uncomplicated bonus where sticky wilds do the work, and anyone curious about BGaming's earlier catalogue. It is a poor fit for value-focused players and for anyone chasing big wins.\n\nThe closest comparison is [Platinum Lightning Deluxe](/slots/bgaming/platinum-lightning-deluxe), another older BGaming classic with wilds locked into its free spins, though there whole reels 1 and 5 are held as wilds; it is also rated medium-high and has an 8,888x ceiling. [Aztec Magic Deluxe](/slots/bgaming/aztec-magic-deluxe) offers the same 10-spin retriggerable bonus and card gamble with low volatility and a 5,000x top win.\n\nThe honest downside is the maths: a 93.75% RTP sits well below most modern slots, and the 1,706x maximum doesn't make up for it.",
   "pros": [
+    "Every wild turns sticky for the rest of free spins",
+    "Free spins can be retriggered",
+    "Wilds on reels 2, 3 and 4 cover the middle of the screen",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Below-average 93.75% RTP",
+    "Very low 93.75% RTP",
     "Modest 1,706x max win",
-    "Short-session results can differ widely from the RTP"
+    "No multipliers on the official feature list",
+    "No bonus buy mentioned on the official page"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/FireLightning/FUN?server=demo",
   "image": "/thumbs/bgaming/fire-lightning.webp",
@@ -49,8 +53,8 @@
     "https://bgaming.com/games/fire-lightning"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -26,22 +26,25 @@
     },
     {
       "name": "Expanding wild",
-      "description": "Wilds expand to complete wins."
+      "description": "The wild expands on its reel during free spins."
     },
     {
-      "name": "Bonus mini-game",
-      "description": "A separate Halloween bonus round."
+      "name": "Eyeball gamble",
+      "description": "After a win, guess the coloured eyeball that won't burst."
     }
   ],
-  "review": "A 2019 Halloween game on 20 lines, with castle scatters, retriggering free spins and an expanding wild. A separate bonus round adds a little trick-or-treat mini-game.\n\nFree spins come round about once every 102 spins, and there's a gamble after wins. Very high volatility, 3,049x max and 95.9% RTP. A fun seasonal classic, though BGaming's newer games have better RTPs.",
+  "review": "Spin And Spell is a BGaming slot with a Halloween setting and a vampire wild, and the free demo on this page runs the complete game, so you can try both the free spins and the eyeball gamble before you risk anything.\n\nOur data lists 20 paylines. The Vamp is the wild and substitutes for any symbol. In the base game it works as a plain substitute; the official page says it expands on its reel during free spins, which is when it does the most work. Three or more Castle Scatters anywhere on the screen trigger 10 free spins, and the round can be retriggered.\n\nThe gamble round is the game's signature touch. After any win you can try to increase it with what BGaming calls a guess-game: you pick the coloured eyeball that won't burst. The intro on the official page mentions a mini-game, and the eyeball gamble is the only one the page actually describes; no separate bonus round appears among the listed features.\n\nBGaming's spec table lists a 95.9% RTP, very high volatility, a 3,049x maximum multiplier and a release date of 17 October 2019, matching our stored data. That RTP is a little under most current releases. No bonus buy or multipliers are mentioned.\n\nIt suits players who like a seasonal theme, a simple free spins round and the option to gamble wins. It suits less well anyone who wants modern features like multipliers or cascades, or who dislikes very high volatility without a large ceiling to show for it.\n\nFor a newer Halloween game with more going on, [Halloween Bonanza](/slots/bgaming/halloween-bonanza) uses pay-anywhere refills and multipliers that add together, is also rated very high volatility and has a 10,197x ceiling. [Haunted Reels](/slots/bgaming/haunted-reels) uses 3,125 ways and multiplier wilds, rated medium-high with a 5,000x top win.\n\nThe honest downside is the balance of risk and reward: the game carries a very high volatility rating, but the ceiling stops at 3,049x and the only boost in free spins is an expanding wild, so the swings aren't backed by a large top prize.",
   "pros": [
-    "Bonus lands relatively often (about 1 in 102 spins on average)",
+    "Vamp wild expands on its reel during free spins",
+    "3+ Castle Scatters anywhere award 10 retriggerable free spins",
+    "Unusual eyeball guess-game after any win",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Below-average 95.90% RTP",
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility with only a 3,049x ceiling",
+    "RTP of 95.9% is slightly below most current releases",
+    "No multipliers on the official feature list",
+    "No bonus buy mentioned on the official page"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/SpinAndSpell/FUN?server=demo",
   "image": "/thumbs/bgaming/spin-and-spell.webp",
@@ -50,8 +53,8 @@
     "https://bgaming.com/games/spin-and-spell"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

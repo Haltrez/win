@@ -13,7 +13,8 @@
   "mechanics": [
     "paylines",
     "free-spins",
-    "gamble"
+    "gamble",
+    "multipliers"
   ],
   "themes": [
     "adventure",
@@ -21,26 +22,31 @@
   ],
   "features": [
     {
-      "name": "15 paylines",
-      "description": "A 5x3 layout with Aztec warrior wilds."
+      "name": "Tripling wild",
+      "description": "The wild substitutes for any symbol in a winning line and triples the win."
     },
     {
-      "name": "Frequent free spins",
-      "description": "Three scatters award 10 retriggerable free spins, about once every 70 spins on average."
+      "name": "Free spins",
+      "description": "3+ scatters in any position trigger 10 free spins, which can be retriggered."
     },
     {
       "name": "Card gamble",
       "description": "Guess a colour or suit to increase a base-game win."
     }
   ],
-  "review": "The revamped Aztec Magic with better graphics, but the same easy-going game underneath: 5x3, 15 lines, a warrior wild and a sorceress scatter. Three scatters anywhere give 10 free spins, which can retrigger, and there's a card gamble after wins if you want it.\n\nWhat makes it special is how gentle it is. It's rated low volatility, and free spins come round roughly once every 70 spins on average – way more often than most modern games. 96.96% RTP and a 5,000x cap. A great one for long, calm demo sessions or if you're new to slots.",
+  "review": "Aztec Magic Deluxe is a BGaming slot that relaunches the studio's Aztec Magic with fully revamped graphics and a smoother player experience, and the free demo on this page runs the complete game, so you can try the tripling wild and the free spins before you play for money.\n\nOur data lists a 5x3 grid with 15 paylines. The most important symbol is the wild: BGaming's page says it substitutes for any symbol in a winning line and triples the outcome. That 3x boost is not tied to a bonus round, which gives ordinary line hits in the main game some extra weight.\n\nThree or more scatters in any position trigger 10 free spins, and the round can be retriggered. The official page lists no extra modifiers for free spins, so the round is a run of ordinary spins with the tripling wild still in play. After any win in the main game there is an optional gamble where you guess the colour or suit of a card to increase the win.\n\nBGaming's spec table lists a 96.96% RTP, low volatility, a 5,000x maximum multiplier and a release date of 16 February 2018, all matching our stored data. A low volatility rating paired with a 5,000x ceiling and an RTP close to 97% is a good combination for an older game. No bonus buy is mentioned.\n\nIt suits newer players and anyone who prefers steady, low-volatility play with a short rule sheet. It is less suited to players who want an elaborate bonus, since the official page describes nothing in free spins beyond the spins themselves.\n\n[Aztec Magic Megaways](/slots/bgaming/aztec-magic-megaways) takes the same theme in a very different direction: a Megaways grid, wilds carrying 2x or 3x multipliers that multiply together, a bonus buy, very high volatility and a 12,960x ceiling. [Fire Lightning](/slots/bgaming/fire-lightning) shares the same 10-spin retriggerable bonus and card gamble, but adds sticky wilds, is rated medium-high with a 1,706x cap and has a clearly lower RTP.\n\nThe honest downside is the plain bonus: free spins bring no sticky wilds, extra multipliers or upgrades on the official feature list, so the round plays much like the base game.",
   "pros": [
-    "Above-average 96.96% RTP",
-    "Lower volatility suits longer, steadier sessions",
-    "Bonus lands relatively often (about 1 in 70 spins on average)"
+    "Strong 96.96% RTP on BGaming's spec table",
+    "Wild triples any win it completes",
+    "Low volatility with a 5,000x ceiling",
+    "3+ scatters anywhere award 10 retriggerable free spins",
+    "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Free spins have no extra modifiers on the official page",
+    "No bonus buy mentioned on the official page",
+    "Gamble round can lose the win you've just landed",
+    "Very simple feature set compared with BGaming's newer games"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/AztecMagicDeluxe/FUN?server=demo",
   "image": "/thumbs/bgaming/aztec-magic-deluxe.webp",
@@ -51,8 +57,8 @@
     "https://bgaming.com/games/aztec-magic-deluxe"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

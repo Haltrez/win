@@ -10,9 +10,7 @@
   "winType": "10 paylines",
   "hitRate": 6.2,
   "mechanics": [
-    "paylines",
-    "expanding-wilds",
-    "free-spins"
+    "paylines"
   ],
   "themes": [
     "irish",
@@ -29,17 +27,21 @@
     },
     {
       "name": "Lucky Spins",
-      "description": "A bonus feature with extra wild chances."
+      "description": "Four extra reels with Lucky spins open when a base-game win reaches 4x the bet or more."
     }
   ],
-  "review": "An Irish reskin of Four Lucky Diamonds: 10 lines, lucky clovers, Lucky Spins and a stacked wild that can land on the third reel.\n\nIt's rated low volatility with a 2,500x cap, so sessions are steady and gentle – nice for casual demo play. The RTP is low though, at 94.03%, which means it costs more over time than most games here. Simple, no-fuss, Irish-themed.",
+  "review": "Four Lucky Clover is a BGaming slot that gives classic Irish folklore a simple video-slot treatment, and the free demo on this page runs the complete game, so you can see how its Lucky spins feature kicks in before you put any money down.\n\nOur data lists 10 paylines, and BGaming's page describes only two features. A stacked wild can appear on the third reel and substitute for other symbols, and because it covers the centre of the screen it can help complete wins on several lines at once.\n\nThe second feature is Lucky spins, and it works unlike a normal free spins round. The official page says four playable reels with Lucky spins become available when a win in the main game reaches four times the bet or more. In other words, the extra feature is unlocked by a big enough base-game win rather than by landing scatters, which makes the game feel closer to a classic fruit machine than to a modern bonus-hunting slot.\n\nBGaming's spec table lists a 94.03% RTP, low volatility, a 2,500x maximum multiplier and a release date of 19 March 2020, all matching our stored figures. The RTP is the weak point: it sits clearly below most modern slots, so the game costs more over time than the bulk of BGaming's catalogue. There is no bonus buy mentioned on the official page.\n\nIt suits casual players who like a short rule sheet, a low volatility rating and an Irish theme. It is a poor fit for value-conscious players and for anyone looking for multipliers, scatters or a multi-stage bonus, none of which appear on the official feature list.\n\n[Four Lucky Diamonds](/slots/bgaming/four-lucky-diamonds) is the gem-themed relative released in 2021, with Lucky Spins, a stacked wild on reel 3 and the same 2,500x ceiling, but it is rated medium-high rather than low volatility in our data. [All Lucky Clovers](/slots/bgaming/all-lucky-clovers) keeps the lucky charms but moves to selectable lines up to 100 and a 3,000x top win.\n\nThe honest downside is the 94.03% RTP. The gentle volatility makes sessions calmer, but every spin carries a bigger house edge than most alternatives on this site.",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "Low volatility rating on BGaming's spec table",
+    "Stacked wild on reel 3 covers the centre of the screen",
+    "Lucky spins unlock from base-game wins of 4x the bet or more",
+    "Very short rule sheet that's easy to learn in the demo"
   ],
   "cons": [
     "Below-average 94.03% RTP",
-    "Short-session results can differ widely from the RTP"
+    "Only two features listed on the official page",
+    "No multipliers, scatters or bonus buy",
+    "2,500x ceiling is modest"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/FourLuckyClover/FUN?server=demo",
   "image": "/thumbs/bgaming/four-lucky-clover.webp",
@@ -48,8 +50,8 @@
     "https://bgaming.com/games/four-lucky-clover"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

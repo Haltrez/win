@@ -10,8 +10,7 @@
   "winType": "Scatter pays (8+ symbols)",
   "mechanics": [
     "scatter-pays",
-    "multipliers",
-    "free-spins"
+    "multipliers"
   ],
   "themes": [
     "sci-fi",
@@ -29,17 +28,24 @@
     {
       "name": "Charged wilds",
       "description": "Electrify the reels."
+    },
+    {
+      "name": "Bomb feature",
+      "description": "Explodes into play and clears the screen."
     }
   ],
-  "review": "Sci-fi bug hunting on a 5x6 grid with scatter-pay wins, the Xterminate multiplier and charged wilds.\n\nScatter pays count from anywhere on the grid, so you're not hunting for lines, and charged wilds plus the multiplier drive the big hits. It's one of Thunderkick's harder-edged recent games, with a darker look than usual. Very high volatility, 25,000x cap. The published RTP is 94.12%, below average.",
+  "review": "Xterminate is a Thunderkick slot that the studio itself calls \"hardcore\", and the free demo on this page runs the complete game, so you can see how its scatter-pay wins, multiplier and Charged Wilds behave without risking money.\n\nThe official page describes a 5×6 grid \"where every spin is a fight for survival\", and its game details list six reels and Scatter Pay 8+. Wins come from eight or more matching symbols anywhere on the grid rather than from paylines, which matches the stored data.\n\nThunderkick names three features. The Xterminate Multiplier can be triggered to \"supercharge your wins\". Charged Wilds \"electrify your reels when you least expect it\". And the Bomb feature \"explodes into play, clearing the screen and shifting the tide\". The page does not explain how each one triggers, what values the multiplier can reach or how the features combine, and it mentions neither free spins nor a bonus buy, so the in-game paytable is essential reading before playing.\n\nThe numbers are the part to take seriously. Thunderkick lists a 94.12% RTP, very high volatility and a 25,000x maximum, which it labels \"max exposure\". All three match the stored data. The RTP is well below the common 96% benchmark, so the game returns less over the long run than a typical slot, and very high volatility means the 25,000x ceiling sits a long way from an ordinary spin.\n\nIt suits experienced players who want a harsh, high-ceiling game and accept the lower return that comes with it. It is a poor fit for anyone with a small bankroll, or for anyone who prefers a game whose rules are fully explained up front.\n\n[Jiggly Cash](/slots/thunderkick/jiggly-cash) uses the same six-reel, eight-or-more scatter-pay format with avalanches and a mystery feature, rated very high volatility with a 10,000x cap and a higher RTP. [King of the Party](/slots/thunderkick/king-of-the-party) is another six-reel scatter-pay Thunderkick game with multipliers, rated high volatility with a 5,000x ceiling.\n\nThe honest downside is the RTP: 94.12% is low by modern standards, and it is the price of chasing that 25,000x ceiling.",
   "pros": [
-    "Very high 25,000x win ceiling",
-    "Full game playable in the official free demo"
+    "25,000x maximum listed by Thunderkick",
+    "Scatter pays: eight or more matching symbols anywhere on the grid",
+    "Three features: Xterminate Multiplier, Charged Wilds and the Bomb",
+    "Bomb feature clears the screen mid-spin"
   ],
   "cons": [
-    "Below-average 94.12% published RTP",
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "94.12% RTP, well below the 96% benchmark",
+    "Very high volatility",
+    "Official page doesn't explain how the features trigger or combine",
+    "No free spins or bonus buy described on the official page"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g73-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/xterminate.webp",
@@ -48,8 +54,8 @@
     "https://www.thunderkick.com/games/xterminate/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

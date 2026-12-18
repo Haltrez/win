@@ -9,6 +9,36 @@ classics.
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-18
+- bgaming/soccermania
+- bgaming/book-of-cats-megaways
+- bgaming/halloween-bonanza
+- bgaming/wild-west-bonanza
+- bgaming/beer-bonanza
+- bgaming/forty-fruity-million
+- bgaming/wild-cash-x9990
+- bgaming/maneki-88-gold
+- bgaming/mirax-circus-queen
+- bgaming/miss-cherry-fruits-jackpot-party
+- bgaming/hit-the-route
+- bgaming/all-lucky-clovers
+- bgaming/four-lucky-clover
+- bgaming/avalon-the-lost-kingdom
+- bgaming/deep-sea
+- bgaming/spin-and-spell
+- bgaming/fire-lightning
+- bgaming/platinum-lightning-deluxe
+- bgaming/aztec-magic-deluxe
+- bgaming/scroll-of-adventure-new
+- bgaming/princess-royal
+- bgaming/princess-of-sky
+- bgaming/platinum-lightning
+- bgaming/lucky-ladys-clover
+- bgaming/book-of-pyramids
+- thunderkick/zoom
+- thunderkick/zap-attack
+- thunderkick/yeti-battle-of-greenhat-peak
+- thunderkick/xterminate
+- thunderkick/wild-heist-at-peacock-manor
 - bgaming/bitcoin-million
 - bgaming/road-2-riches
 - bgaming/lucky-dama-muerta

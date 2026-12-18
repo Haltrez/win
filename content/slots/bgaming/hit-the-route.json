@@ -13,7 +13,6 @@
   "bonusRate": 91.0,
   "mechanics": [
     "paylines",
-    "expanding-wilds",
     "sticky-wilds",
     "respins",
     "free-spins",
@@ -30,21 +29,26 @@
     },
     {
       "name": "Mystery Wilds",
-      "description": "A random feature that adds stacked wilds."
+      "description": "Appears at random in the base game and adds Wild-wheels; 5+ award a respin with sticky Wild-wheels."
     },
     {
       "name": "Sticky bonus wilds",
       "description": "Wilds stick throughout free spins and respins."
     }
   ],
-  "review": "A road trip on 5x4 and 40 lines, with three different wilds. Stacked wilds can cover part or all of a reel, and the random Mystery Wilds feature throws in more.\n\nIn free spins and respins, the wild girls and wild wheels become sticky for the whole round. Free spins come round often – about once every 91 spins – and the RTP is an excellent 97.18%. Medium volatility, 4,588x max. A cheerful game with solid value.",
+  "review": "Hit The Route is a BGaming slot that sends you on a road trip in the spirit of old American movies, and the free demo on this page runs the complete game, so you can see how its three kinds of wild fit together before you stake anything.\n\nOur data lists a 5x4 grid with 40 paylines, and BGaming builds almost everything around wilds. Stacked Wilds can drop in the main game and cover part of a reel or the whole of it. On top of that, a Mystery Wild can appear at random during the main game and add a random number of Wild-wheel symbols to the screen. If five or more Wild-wheels are triggered this way, the game awards a respin in which those Wild-wheels stay sticky, and the official page says that respin can retrigger.\n\nFree spins work differently from most line games. Three Scatter-girls start 5 free spins, and for the round those scatters turn into Wild-girls. Wild-girls stay sticky on the reels for the whole bonus round, and each new one that drops during free spins adds one more spin. Five spins is a short starting count, so the value of the round depends on how many Wild-girls arrive to extend it and fill the reels.\n\nThe numbers are solid. BGaming's spec table lists a 97.18% RTP, medium volatility, a 4,588x maximum multiplier and a release date of 1 December 2020, all matching our stored data. The official page doesn't mention a bonus buy, so the only way into free spins is landing the scatters.\n\nIt suits players who like features that build up during a round, and anyone who wants a high RTP without extreme swings. It is less suited to people who want big multipliers or a long, fixed bonus; there are no multipliers on the official feature list at all.\n\nFor a similar American road-trip theme, [Road 2 Riches](/slots/bgaming/road-2-riches) swaps the sticky wilds for wild-reel jackpots across 50 lines, with a high volatility rating and a 2,000x ceiling.\n\nThe honest downside is the short bonus: free spins open with only five spins, and if few Wild-girls land, the round can end before the sticky wilds have built anything up.",
   "pros": [
-    "Excellent 97.18% RTP – among the highest published",
-    "Bonus lands relatively often (about 1 in 91 spins on average)",
+    "Strong 97.18% RTP confirmed on BGaming's spec table",
+    "Three wild features: Stacked Wilds, Mystery Wilds and sticky Wild-girls",
+    "Mystery Wilds can award a respin with sticky Wild-wheels in the main game",
+    "Each Wild-girl that drops in free spins adds one more spin",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Free spins start with only 5 spins",
+    "No multipliers on the official feature list",
+    "No bonus buy mentioned on the official page",
+    "Medium volatility keeps the ceiling at 4,588x"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/HitTheRoute/FUN?server=demo",
   "image": "/thumbs/bgaming/hit-the-route.webp",
@@ -53,8 +57,8 @@
     "https://bgaming.com/games/hit-the-route"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

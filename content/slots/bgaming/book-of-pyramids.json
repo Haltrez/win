@@ -24,23 +24,26 @@
       "description": "A traditional Egyptian layout."
     },
     {
-      "name": "Very frequent free spins",
-      "description": "Bonus about once every 57 spins on average."
+      "name": "11/22/33 free spins",
+      "description": "3, 4 or 5 scatters trigger 11, 22 or 33 free spins, which can be retriggered."
     },
     {
-      "name": "Classic book style",
-      "description": "Wilds, scatters and free spins without complex modifiers."
+      "name": "Scarab wild-scatter",
+      "description": "The Scarab substitutes in winning lines and triggers the bonus."
     }
   ],
-  "review": "One of BGaming's oldest games, from 2016 – classic Egyptian theme, hand-drum music and nine lines. No gimmicks: wilds, scatters and free spins.\n\nThe maths is what makes it worth playing. Free spins come round about once every 57 spins on average, which is very frequent, and the RTP is 97.13%. The ceiling is modest at 1,939x with medium-high volatility. A retro pick for long, chilled demo sessions rather than chasing huge wins.",
+  "review": "Book of Pyramids is a BGaming slot from the studio's 2016 catalogue with an Ancient Egyptian setting, and the free demo on this page runs the complete game, so you can check how the scarab and the free spins work before you play for money.\n\nBGaming's page focuses on presentation, praising its \"outstanding HD graphics\" and \"a rhythmic tune of hand drums\". The spec table gives a release date of 2 April 2016. The stored data lists nine paylines; the official page does not print the line count.\n\nDespite the name, the official page describes no expanding book symbol. Instead the Scarab is both wild and scatter: it substitutes for any symbol in a winning line and triggers the bonus. Three, four or five scatters award 11, 22 or 33 free spins, and the free spins can be retriggered. The page's wording places the scatters on reels 2, 3 and 4 while also listing a five-scatter award, so the paytable in the demo is the place to confirm exactly where they count. No multiplier, gamble round or bonus buy is mentioned.\n\nBGaming's spec table lists a 97.13% RTP, medium-high volatility and a 1,939x maximum multiplier, and the FAQ repeats the ceiling of 1,939 times the bet. All three match the stored data. That RTP is high for any slot, while the ceiling is modest.\n\nIt suits players who like old-style line slots with a single bonus and large spin counts, and who value a strong RTP over a big ceiling. It is a poor fit if the \"Book of\" title has you expecting an expanding symbol in free spins, or if you are chasing five-figure wins.\n\n[Treasure of Anubis](/slots/bgaming/treasure-of-anubis) is the closest sibling on the site: another Egyptian nine-line game in which one symbol is both wild and scatter, with the same 11, 22 or 33 free-spin tiers, medium-high volatility and a 1,939x maximum, plus a scatter counter on top. [Book of Kemet](/slots/bgaming/book-of-kemet) is the alternative for players who want more risk, rated very high volatility with a 7,500x ceiling.\n\nThe honest downside is the flat bonus: without multipliers, even 33 free spins pay at base values, and the official page lists nothing that boosts them.",
   "pros": [
-    "Excellent 97.13% RTP – among the highest published",
-    "Bonus lands relatively often (about 1 in 57 spins on average)",
-    "Full game playable in the official free demo"
+    "97.13% RTP on BGaming's spec table",
+    "11, 22 or 33 free spins from three, four or five scatters",
+    "Free spins can be retriggered",
+    "Scarab works as both wild and scatter"
   ],
   "cons": [
-    "Modest 1,939x max win",
-    "Short-session results can differ widely from the RTP"
+    "Modest 1,939x maximum multiplier",
+    "No multipliers or expanding symbols in the free spins",
+    "Official page's scatter wording (reels 2, 3 and 4 vs five scatters) is unclear",
+    "No bonus buy or gamble round listed"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BookOfPyramids/FUN?server=demo",
   "image": "/thumbs/bgaming/book-of-pyramids.webp",
@@ -49,8 +52,8 @@
     "https://bgaming.com/games/book-of-pyramids"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

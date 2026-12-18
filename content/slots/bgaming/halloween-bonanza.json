@@ -35,15 +35,19 @@
       "description": "Multiple multiplier symbols in one spin are added together."
     }
   ],
-  "review": "The refilling-reels engine dressed up for Halloween. It's pay-anywhere, so wins depend on how many matching symbols are on screen.\n\nFour scatters give 10 free spins, five give 20 and six give 30. In the bonus, multiplier symbols worth 2x to 100x add together when several land in one spin. Very high volatility, a 10,197x max and 96.11% RTP. Free spins are rare – roughly once every 398 spins.",
+  "review": "Halloween Bonanza is a BGaming slot that dresses the studio's pay-anywhere refilling reels in trick-or-treat colours, and the free demo on this page runs the full game, so you can watch the refills and the bonus multipliers before you play for money.\n\nThere are no paylines. Symbols pay regardless of position, and the total number of the same symbol on screen at the end of a spin decides the win. After a win, the winning symbols disappear, the rest fall down and new symbols drop in from above, and this repeats within the same spin until no new combination forms. The Scatter can land on any reel and pays wherever it appears.\n\nFour or more Scatters in the main game start the free spins: four give 10 spins, five give 20 and six give 30. Three or more Scatters during the round add 5 more spins. The Multiplier symbol appears only in free spins and carries a random value from x2 to x100. When more than one lands in a spin, their values are added together and the sum is applied to that spin's win.\n\nBuy Bonus starts the free spins from the base game at the price on the button, which follows your bet. Chance x2 is the alternative: it slightly raises the bet in exchange for more chances at free spins. The two can't be active together.\n\nBGaming's spec table prints an RTP of 96.11%, very high volatility and a maximum multiplier of x10197, which matches our stored 10,197x max win. The FAQ on the same page rounds this to \"up to 10,200 times your bet\"; we go with the table.\n\nIt suits players who enjoy cascading wins and a bonus where several multipliers can combine on one spin. It is a weaker fit for anyone who wants multipliers in the base game or a gentler volatility rating.\n\n[Beer Bonanza](/slots/bgaming/beer-bonanza) runs the same rules on BGaming's page, from the 10, 20 or 30 free spins to the x2 to x100 multipliers, with an Oktoberfest theme and a 15,000x max. [Wild West Bonanza](/slots/bgaming/wild-west-bonanza) is rated high rather than very high volatility, also tops out at 15,000x, and keeps its multipliers on screen through a whole refill sequence.\n\nThe honest downside is that the Multiplier symbol exists only in free spins, and the round needs at least four Scatters, so the base game runs on plain refills.",
   "pros": [
-    "High 10,197x win ceiling",
-    "Full game playable in the official free demo"
+    "96.11% RTP printed on BGaming's spec table",
+    "Free spins scale with the trigger: 10, 20 or 30 spins",
+    "x2 to x100 Multiplier symbols are added together on a spin",
+    "Three or more Scatters during the bonus add 5 spins",
+    "Buy Bonus and Chance x2 both available"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus is rare (about 1 in 398 spins on average)",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Rated very high volatility by BGaming",
+    "Multipliers only appear in free spins",
+    "The bonus needs at least four Scatters",
+    "Lower 10,197x ceiling than its Beer and Wild West siblings"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/HalloweenBonanza/FUN?server=demo",
   "image": "/thumbs/bgaming/halloween-bonanza.webp",
@@ -52,8 +56,8 @@
     "https://bgaming.com/games/halloween-bonanza"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

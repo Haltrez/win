@@ -23,22 +23,27 @@
       "description": "A neon underwater layout."
     },
     {
-      "name": "Wild spins",
-      "description": "Three special symbols during free spins trigger 10 wild spins."
+      "name": "Wild drop",
+      "description": "Collecting 3 special symbols in free spins places 10 wilds on the reels in random order."
     },
     {
-      "name": "Frequent free spins",
-      "description": "About once every 73 spins on average."
+      "name": "Free spins",
+      "description": "3, 4 or 5 scatters award 10, 12 or 15 free spins, which can be retriggered."
     }
   ],
-  "review": "A neon underwater slot from 2019 on 15 lines. In free spins, collecting three special symbols unlocks 10 wild spins, which gives the bonus a nice little goal.\n\nFree spins come round often – about once every 73 spins – so it never feels slow. Medium volatility with a 2,692x max. The catch is a 94.14% RTP, well below modern standards, so enjoy it in demo for the visuals. Relaxed and atmospheric.",
+  "review": "Deep Sea is a BGaming slot that sets a neon underwater scene on 15 paylines, and the free demo on this page runs the complete game, so you can see how the special symbol collection in free spins plays out before you spend anything.\n\nThe base game is simple. Wilds substitute for any symbol except the scatter, and the scatters decide how the bonus starts: three, four or five of them on the reels activate 10, 12 or 15 free spins, and the official page says the round can be retriggered. More scatters mean a longer round from the start.\n\nThe twist is inside the free spins. Special symbols appear during the round, and once three have been collected, the game places 10 Wilds on the reels in random order. That gives the bonus a clear target to work towards, and it is the main way the round grows beyond ordinary line wins. The official feature list has no multipliers, so the size of a bonus comes down to how many lines those extra wilds connect.\n\nBGaming's spec table lists a 94.14% RTP, medium volatility, a 2,692x maximum multiplier and a release date of 20 December 2019, all matching our stored data. The page doesn't mention a bonus buy.\n\nIt suits players who want a calm, mid-range game with an easy-to-follow bonus goal and colourful visuals. It is a weak choice for value-focused players, because the RTP sits well below most modern slots, and for anyone chasing a large top prize.\n\nIf you like the underwater setting but want stronger maths, [Kraken’s Hunger](/slots/bgaming/krakens-hunger) lets you pick the grid size and builds a multiplier through wild retriggers, with a medium-low rating and a 5,000x ceiling. [Big Atlantis Frenzy](/slots/bgaming/big-atlantis-frenzy) adds cash fish and a bonus buy, rated medium-high with a 5,000x top win.\n\nThe honest downside is the 94.14% RTP: the bonus mechanics are pleasant, but over time this game returns noticeably less than most of BGaming's newer titles, and the 2,692x ceiling doesn't offset that.",
   "pros": [
-    "Bonus lands relatively often (about 1 in 73 spins on average)",
+    "3, 4 or 5 scatters award 10, 12 or 15 free spins",
+    "Collecting three Special symbols places 10 Wilds on the reels",
+    "Free spins can be retriggered",
+    "Medium volatility on BGaming's spec table",
     "Full game playable in the official free demo"
   ],
   "cons": [
     "Below-average 94.14% RTP",
-    "Short-session results can differ widely from the RTP"
+    "No multipliers on the official feature list",
+    "Modest 2,692x ceiling",
+    "No bonus buy mentioned on the official page"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/DeepSea/FUN?server=demo",
   "image": "/thumbs/bgaming/deep-sea.webp",
@@ -47,8 +52,8 @@
     "https://bgaming.com/games/deep-sea"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

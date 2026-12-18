@@ -23,8 +23,8 @@
   ],
   "features": [
     {
-      "name": "7x, 77x, 777x wilds",
-      "description": "Three to five wilds multiply wins dramatically."
+      "name": "Scatter multipliers",
+      "description": "3, 4 or 5 scatters multiply the win by 7x, 77x or 777x."
     },
     {
       "name": "Sticky Reel bonus",
@@ -35,13 +35,19 @@
       "description": "Updated graphics over the 2016 original."
     }
   ],
-  "review": "The 2018 re-release of BGaming's Zeus slot – better visuals, same 25-line game. The wild pays on its own, and three, four or five of them multiply a win by 7x, 77x or 777x.\n\nBonus symbols on the first and last reels trigger 10 free spins where reels 1 and 5 lock as wilds and only the middle three spin – so most bonus spins pay something. Medium-high volatility, 8,888x max, 96.29% RTP, free spins about once every 112 spins.",
+  "review": "Platinum Lightning Deluxe is a BGaming slot that revisits the studio's Ancient Greek classic with a renewed look and polished gameplay, and the free demo on this page runs the complete game, so you can see how the 7x, 77x and 777x combinations and the Sticky Reel bonus play before you stake anything.\n\nOur data lists 25 paylines. Two symbols carry the big multipliers. The wild pays on its own and substitutes for any symbol except the scatter, and BGaming says three, four or five wilds multiply a win by x7, x77 or x777. The scatter can appear in any position and pays according to the paytable, with the same x7, x77 and x777 multipliers for three, four or five of them. That gives the base game two separate routes to a large result without any bonus at all.\n\nThe Sticky Reel bonus is triggered by two Bonus symbols, one on the first reel and one on the last. It awards 10 free spins in which reels 1 and 5 are made of locked wilds and only reels 2, 3 and 4 spin, so every spin needs only the middle reels to line up. After any base-game win there is also an optional gamble on the colour or suit of a card.\n\nBGaming's spec table lists a 96.29% RTP, medium-high volatility, an 8,888x maximum multiplier and a release date of 16 February 2018, matching our stored figures. No bonus buy is mentioned.\n\nIt suits players who like classic line games with a clear, unusual bonus and a high ceiling for the volatility level. It suits less well anyone who wants cascades, collect features or modern multiplier ladders.\n\nThe obvious comparison is the original [Platinum Lightning](/slots/bgaming/platinum-lightning) from 2016, which has the same Sticky Reel bonus, scatter multipliers, medium-high rating and 8,888x ceiling in our data, just with the older graphics. [Fire Lightning](/slots/bgaming/fire-lightning) is a simpler cousin with sticky wilds in free spins, but a much lower 1,706x top win and a weaker RTP.\n\nThe honest downside is the trigger: the bonus needs two specific symbols on two specific reels, the official page offers no bonus buy to skip the wait, and the round lasts a fixed 10 spins with no retrigger mentioned.",
   "pros": [
-    "Bonus lands relatively often (about 1 in 112 spins on average)",
+    "Three to five wilds multiply a win by x7, x77 or x777",
+    "Scatters pay anywhere with the same x7, x77 and x777 multipliers",
+    "Sticky Reel bonus locks reels 1 and 5 as wilds for 10 free spins",
+    "8,888x ceiling with a medium-high volatility rating",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Bonus needs Bonus symbols on both reel 1 and reel 5",
+    "No retrigger mentioned for the 10 free spins",
+    "No bonus buy mentioned on the official page",
+    "Plays almost the same as the 2016 original"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/PlatinumLightningDeluxe/FUN?server=demo",
   "image": "/thumbs/bgaming/platinum-lightning-deluxe.webp",
@@ -52,8 +58,8 @@
     "https://bgaming.com/games/platinum-lightning-deluxe"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

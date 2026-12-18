@@ -31,17 +31,23 @@
       "description": "Free spins lock reels 1 and 5 as wilds."
     },
     {
-      "name": "Classic 2016 design",
-      "description": "The original version of Platinum Lightning."
+      "name": "8x, 88x, 888x wilds",
+      "description": "Three, four or five wilds multiply the win by x8, x88 or x888."
     }
   ],
-  "review": "BGaming's original 2016 Zeus slot. Same maths as the Deluxe version, just the older look – which some people actually prefer.\n\nScatters pay anywhere, with three, four or five multiplying the win by 7x, 77x and 777x. Two bonus symbols on reels 1 and 5 give 10 free spins with those reels locked wild and only the middle spinning, so most bonus spins hit. Medium-high volatility, 8,888x max, 96.29% RTP.",
+  "review": "Platinum Lightning is a BGaming slot that sets a Greek-gods theme to Sirtaki music, and the free demo on this page runs the complete game, so you can try the gamble round and the Sticky Reel bonus without risking money.\n\nBGaming's page describes a game borrowing \"from the Ancient and recent folklore of Greece\", with the Pantheon of Gods and Heroes on the reels, and its spec table gives a release date of 2 April 2016. The stored data lists 25 paylines; the official page does not print the line count.\n\nThe base game has more going on than most slots of that age. The wild substitutes for every symbol except the scatter and also pays on its own: three, four or five wilds multiply the win by x8, x88 or x888. The scatter can land in any position and pays from the paytable, with three, four or five scatters multiplying the win by x7, x77 or x777. After any win in the main game you can open the Gamble round and guess a card's colour or suit to try to increase the win.\n\nThe bonus is the Sticky Reel bonus. Two bonus symbols on the first and last reels award 10 free spins, and during them reels 1 and 5 are made entirely of locked wilds while only reels 2, 3 and 4 spin. With both outer reels wild, three matching symbols along a payline across the middle reels are enough for a five-reel line. The official page mentions no retrigger and no bonus buy.\n\nBGaming's spec table lists a 96.29% RTP, medium-high volatility and an 8,888x maximum multiplier, all matching the stored data.\n\nIt suits players who like classic line slots with a few sharp multipliers and an optional gamble. It is a poor fit if you want modern mechanics such as cascades or a bonus buy.\n\n[Platinum Lightning Deluxe](/slots/bgaming/platinum-lightning-deluxe) is the later version of the same game with refreshed visuals, medium-high volatility and the same 8,888x ceiling, so the choice between them is mostly about looks. [Fire Lightning](/slots/bgaming/fire-lightning) uses sticky wilds in free spins on 20 lines, with a much smaller 1,706x ceiling.\n\nThe honest downside is that the bonus needs two specific symbols on two specific reels, and the official page gives no way to retrigger or buy it, so 10 spins are all you get from each trigger.",
   "pros": [
-    "Bonus lands relatively often (about 1 in 112 spins on average)",
-    "Full game playable in the official free demo"
+    "Wilds pay on their own and three to five multiply the win by x8, x88 or x888",
+    "Scatters pay anywhere, with x7, x77 or x777 for three to five",
+    "Sticky Reel bonus locks reels 1 and 5 as wilds for 10 free spins",
+    "8,888x maximum multiplier on BGaming's spec table",
+    "Optional colour or suit gamble after base-game wins"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Bonus needs bonus symbols on both the first and last reels",
+    "Only 10 free spins, with no retrigger mentioned on the official page",
+    "No bonus buy listed",
+    "Gamble round can lose a base-game win"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/PlatinumLightning/FUN?server=demo",
   "image": "/thumbs/bgaming/platinum-lightning.webp",
@@ -52,8 +58,8 @@
     "https://bgaming.com/games/platinum-lightning"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

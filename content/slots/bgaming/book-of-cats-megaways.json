@@ -16,7 +16,8 @@
     "expanding-symbols",
     "multipliers",
     "free-spins",
-    "bonus-buy"
+    "bonus-buy",
+    "ante-bet"
   ],
   "themes": [
     "egypt",
@@ -29,23 +30,26 @@
     },
     {
       "name": "Book multipliers",
-      "description": "The Book wild adds a random multiplier to a spin's total win in free spins."
+      "description": "In free spins the Wild/Scatter adds a random x2, x3, x5 or x10 to the spin's total win; several are added together."
     },
     {
       "name": "Expanding symbol on any reel",
       "description": "Pays even on non-adjacent reels; two bonus buy options."
     }
   ],
-  "review": "Bastet's cats on Megaways, with up to 117,649 ways. The book is both wild and scatter, and in free spins it adds a random multiplier to a spin's total win.\n\nThe free spins also bring an expanding symbol that pays even on reels that aren't next to each other – unusual for a Megaways game. You can buy regular free spins, or pay more for a high-paying expanding symbol. Very high volatility, 10,000x max, and a 97.07% RTP. Free spins about once every 189 spins. A swingier, stronger upgrade on the original.",
+  "review": "Book of Cats Megaways is a BGaming slot that brings the cat goddess Bastet and her cats back on the MEGAWAYS™ reel system, and the free demo on this page runs the full game, so you can see the expanding symbol and the Wild multipliers at work before you play for money.\n\nWith Megaways, the number of ways to win changes from spin to spin; our data lists up to 117,649 ways, a figure BGaming's page doesn't print. One symbol is both Wild and Scatter. It appears on reels 2 to 6, substitutes for any symbol and pays according to the paytable wherever it lands.\n\nThree or more Scatters in one spin of the main game trigger 12 free spins, and three or more during the round add 12 more. One symbol is picked at random to be the Expanding symbol for the round; it can be any symbol except the Scatter and Wild. It expands over its whole reel when that produces a win and pays even on non-adjacent reels. During free spins, each Wild also carries a random x2, x3, x5 or x10 multiplier applied to the total win of the spin, and if several land together their multipliers are added up.\n\nBuy Bonus comes in two versions, each at its own price: regular free spins, or free spins in which the Expanding symbol is always a high-paying one. After a purchase, the next spin drops three or more Scatters onto reels 2 to 6. Chance x2 slightly raises the bet for more chances at free spins, and it can't run at the same time as Buy Bonus.\n\nBGaming's spec table prints an RTP of 97.07%, very high volatility and a maximum multiplier of x10000, matching our stored 10,000x max win and the FAQ's 10,000 times the stake.\n\nIt suits players who like Book games and want more variety on each spin. It is a weaker fit for anyone who prefers fixed paylines or a calmer volatility rating.\n\nThe original [Book Of Cats](/slots/bgaming/book-of-cats) keeps 10 fixed paylines, adds a gamble feature and has an 8,202x max. [Book of Panda Megaways](/slots/bgaming/book-of-panda-megaways) uses the same Book-on-Megaways design in an oriental setting, also with very high volatility and a 10,000x max.\n\nThe honest downside is that each bonus depends on the randomly chosen Expanding symbol: when a low payer is picked, the expansions pay far less.",
   "pros": [
-    "Excellent 97.07% RTP – among the highest published",
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "97.07% RTP printed on BGaming's spec table",
+    "Expanding symbol pays even on non-adjacent reels",
+    "Wild multipliers of x2, x3, x5 or x10 add together in free spins",
+    "12 extra free spins for three or more Scatters during the round",
+    "Two Buy Bonus options plus Chance x2"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Rated very high volatility by BGaming",
+    "Bonus value depends on which symbol is chosen to expand",
+    "Wild multipliers only appear in free spins",
+    "Chance x2 and Buy Bonus cannot be used together"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BookOfCatsMegaways/FUN?server=demo",
   "image": "/thumbs/bgaming/book-of-cats-megaways.webp",
@@ -56,8 +60,8 @@
     "https://bgaming.com/games/book-of-cats-megaways"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

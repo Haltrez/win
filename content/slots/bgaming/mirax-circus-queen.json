@@ -11,18 +11,18 @@
   "hitRate": 3.64,
   "mechanics": [
     "paylines",
-    "expanding-wilds",
     "respins",
     "bonus-buy",
-    "ante-bet"
+    "ante-bet",
+    "sticky-wilds"
   ],
   "themes": [
     "fantasy"
   ],
   "features": [
     {
-      "name": "40 lines with stacked wilds",
-      "description": "Stacked wilds can cover reels."
+      "name": "40 lines",
+      "description": "The wild substitutes for all symbols except bonus symbols."
     },
     {
       "name": "Respins round",
@@ -30,18 +30,22 @@
     },
     {
       "name": "Two respin buys",
-      "description": "85x for three regular respins, or an enhanced option."
+      "description": "85x for three regular respins, or 265x for three respins with high symbols only."
     }
   ],
-  "review": "A 40-line circus with magician's hats, binoculars and masks. Wilds and stacked wilds help complete lines, and bonus symbols open a respins round.\n\nChance x2 makes bonus symbols more likely, and you can buy the respins – 85x for three regular respins, or more for an enhanced version. Medium-high volatility, a 1,172x cap and 96% RTP. Same structure as Joker Queen.",
+  "review": "Mirax Circus Queen is a BGaming slot in which the Circus Queen invites you to her performance, and the free demo on this page runs the full game, so you can try the Respin round and both bonus buys before you play for money.\n\nBGaming files it under its Exclusive Slots category. Our data lists 40 paylines, a figure the official page doesn't print. The Wild substitutes for every symbol except the bonus symbol, and the game has no free spins round; its one bonus feature is a set of respins.\n\nThe bonus symbol is the Joker Queen, and it appears only on reels 2, 3 and 4. When three of them land, they expand down their reels, become sticky and start the Respin round with 3 respins. During the round each of those bonus symbols also counts as an additional Wild, so the three middle reels work as wild reels for every line that crosses them. If more bonus symbols appear while the respins run, you get one extra respin, however many of them dropped.\n\nChance x2 raises the bet in exchange for more chances to land bonus symbols and trigger the respins. Buy Bonus offers two options: for 85x the bet you get 3 regular respins, and for 265x you get 3 respins with high symbols only. Once a purchase is confirmed, three bonus symbols appear on the reels automatically and the round starts. Chance x2 is switched off while Buy Bonus is active.\n\nBGaming's spec table prints an RTP of 96%, medium-high volatility and a maximum multiplier of x1172, matching our stored 1,172x max win. This page has no FAQ section.\n\nIt suits players who like a classic line game with one clear feature that is easy to follow. It is a poor fit for anyone wanting free spins or a high ceiling.\n\n[Joker Queen](/slots/bgaming/joker-queen) has the same structure, with 40 lines, three queens on the middle reels and expanding wild respins, plus the same medium-high volatility and 1,172x cap, though with a slightly lower RTP. [Miss Cherry Fruits](/slots/bgaming/miss-cherry-fruits) is a simpler 20-line fruit game with expanding-wild respins, medium volatility and a 1,000x max.\n\nThe honest downside is the price of the premium buy: at 265x the bet it costs close to a quarter of the 1,172x ceiling.",
   "pros": [
-    "Published game data available from the provider",
-    "Straightforward feature set"
+    "Three expanded, sticky Wild reels during the respins",
+    "Extra respin whenever more bonus symbols land",
+    "Two buy options: 85x regular or 265x high-symbol respins",
+    "Chance x2 available for more bonus symbols",
+    "Medium-high volatility rating from BGaming"
   ],
   "cons": [
-    "Modest 1,172x max win",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Low 1,172x max multiplier",
+    "No free spins round",
+    "The 265x premium buy is expensive next to the ceiling",
+    "Bonus symbols land only on reels 2, 3 and 4"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/MiraxCircusQueen/FUN?server=demo",
   "image": "/thumbs/bgaming/mirax-circus-queen.webp",
@@ -50,8 +54,8 @@
     "https://bgaming.com/games/mirax-circus-queen"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-30",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

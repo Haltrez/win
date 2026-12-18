@@ -34,14 +34,19 @@
       "description": "Adds extra wilds during free spins."
     }
   ],
-  "review": "King Arthur on a 5x3, 20-line grid. Simple base game: the wild fills in lines, and three or more scatters start free spins, which can retrigger.\n\nThe free spins are where it gets interesting. Every win is multiplied by a random multiplier from 2x to 7x, and Excalibur can drop in at random to add extra wilds. Get both together and things move fast. High volatility with a 3,812x max, and free spins arrive about once every 153 spins. The catch is the 94.56% RTP – below most modern slots, so it's one to enjoy in demo.",
+  "review": "Avalon: The Lost Kingdom is a BGaming slot set in the world of King Arthur, and the free demo on this page runs the complete game, so you can see how the free spins multiplier and the Excalibur feature work together before you stake anything.\n\nOur data lists a 5x3 grid with 20 paylines. The base game is straightforward: the wild replaces any symbol on a line, and the main goal is landing three or more scatters, which start the Free Spins round. The official page says the round can be retriggered.\n\nFree spins are where the game's features live. According to BGaming, every win in the bonus round gets an increasing random multiplier between 2x and 7x. The Excalibur feature can appear at random during free spins and places additional wilds on the spinning reels. The page also says that during the bonus round you choose your favourite character to play one more Fateful Wild, so there is a small pick element in the bonus as well.\n\nBGaming's spec table lists a 94.56% RTP, high volatility, a 3,812x maximum multiplier and a release date of 27 February 2020, matching our stored data. One small inconsistency: the FAQ on the same page says players can win up to 3,813 times their stake, one more than the table. We follow the table. No bonus buy is mentioned.\n\nIt suits players who like a classic line game with all the action concentrated in one bonus round, and who are comfortable with high volatility. It does not suit anyone who cares most about long-term value, because the RTP is well below most modern slots, or anyone who wants features in the base game.\n\n[Golden Avalon Hold and Win](/slots/bgaming/golden-avalon-hold-and-win) is a much newer trip to the same Arthurian world, swapping paylines and free spins for Trueways reels and Hold and Win bonuses, with a medium-high rating and a 3,000x ceiling. For a line game with stronger value, [Platinum Lightning Deluxe](/slots/bgaming/platinum-lightning-deluxe) pairs locked wild reels in its free spins with an 8,888x ceiling.\n\nThe honest downside is the 94.56% RTP: for a high volatility game with a 3,812x ceiling, that is a lot of long-term value to give up, and the base game offers little beyond the wait for scatters.",
   "pros": [
+    "Every free spins win gets a rising random 2x–7x multiplier",
+    "Excalibur feature adds extra wilds during free spins",
+    "Character pick adds a Fateful Wild in the bonus",
+    "Free spins can be retriggered",
     "Full game playable in the official free demo"
   ],
   "cons": [
     "Below-average 94.56% RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "High volatility with a 3,812x ceiling",
+    "Base game has no features beyond the wild",
+    "No bonus buy mentioned on the official page"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/Avalon/FUN?server=demo",
   "image": "/thumbs/bgaming/avalon-the-lost-kingdom.webp",
@@ -50,8 +55,8 @@
     "https://bgaming.com/games/avalon-the-lost-kingdom"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -7,7 +7,7 @@
   "maxWin": 2500,
   "releaseDate": "2022-08-11",
   "releaseDatePrecision": "day",
-  "winType": "243 paylines",
+  "winType": "243 ways",
   "hitRate": 3.4,
   "bonusRate": 109.0,
   "mechanics": [
@@ -34,15 +34,19 @@
       "description": "Retriggers add 10 spins each."
     }
   ],
-  "review": "A 243-ways lucky-cat game where symbols can turn golden and pay more than their normal versions. Coin wilds lead towards a jackpot.\n\nFree spins give 10 spins with only high symbols, scatters and wilds – and three more scatters add another 10, all the way up to a 300-spin cap. Medium volatility, a 2,500x max and 96.75% RTP, with free spins about once every 109 spins. The predecessor to Maneki 88 Fortunes.",
+  "review": "Maneki 88 Gold is a BGaming slot built around Maneki Neko, the Japanese lucky-cat talisman, and the free demo on this page runs the full game, so you can test how the Golden symbol setting changes the bet and the jackpot options before you play for money.\n\nOur data lists 243 ways to win, a figure the official page doesn't print. Before spinning, you choose from one to five high symbols that can turn golden and pay more than their standard versions. Each extra Golden symbol increases the bet. The regular Wild substitutes for everything except the Scatter and appears only on reels 2, 3 and 4.\n\nChoosing two or more Golden symbols unlocks the jackpot side of the game. A Coin Wild then appears; it works like a normal Wild but can land on any reel, and each one adds a Coin to a Progress Bar. Once 12 Coins are collected, every further Coin can activate the Jackpot round. There, 12 Coins appear on screen; you pick and spin them, each turning into one of the available jackpots, and three of the same jackpot win it. Which jackpots are available depends on your choice: Mini with two Golden symbols, Minor with three, Major with four and Grand with five.\n\nThree or more Scatters in the main game trigger 10 free spins in which only high symbols, Scatters and Wilds appear. Three or more Scatters during the round add 10 more, up to a total of 300 free spins. Buy Bonus lets you purchase the free spins with a particular number of Golden symbols at the price shown.\n\nBGaming's spec table prints an RTP of 96.75%, medium volatility and a maximum multiplier of x2500, matching our stored 2,500x max win and the FAQ's 2,500 times the bet.\n\nIt suits players who like to tune their own risk and enjoy a slow-building jackpot meter. It is a weaker fit for anyone chasing a large top prize.\n\n[Maneki 88 Fortunes](/slots/bgaming/maneki-88-fortunes) is the later lucky-cat game with the same Golden symbol choice and four jackpots, rated medium-high volatility with a 3,000x max.\n\nThe honest downside is that the jackpots cost extra: you need at least two Golden symbols, which raises the bet, and the Grand is only available at the full five.",
   "pros": [
-    "Above-average 96.75% RTP",
-    "Bonus lands relatively often (about 1 in 109 spins on average)",
-    "Second route to big wins via respins or jackpots"
+    "96.75% RTP printed on BGaming's spec table",
+    "Medium volatility rating from BGaming",
+    "Free spins use only high symbols, with retriggers up to 300 spins",
+    "Choose one to five Golden symbols to set the stake and jackpot access",
+    "Four jackpots won in a pick-and-match round"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Jackpots require at least two Golden symbols, which raises the bet",
+    "The Grand jackpot needs all five Golden symbols",
+    "Modest 2,500x max multiplier",
+    "Regular Wilds land only on reels 2, 3 and 4"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/Maneki88Gold/FUN?server=demo",
   "image": "/thumbs/bgaming/maneki-88-gold.webp",
@@ -53,8 +57,8 @@
     "https://bgaming.com/games/maneki-88-gold"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }
