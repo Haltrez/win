@@ -37,15 +37,19 @@
       "description": "Wilds stick and gain 10x multipliers on marked cells."
     }
   ],
-  "review": "The officially licensed Snoop Dogg cluster game. Before each refill, a scatter, wild, weed or skull symbol can be 'dug up', each with its own effect – some clear out low symbols, others boost multipliers.\n\nCells that keep winning stack 2x multipliers, and wilds stick through refills and the bonus, picking up 10x on marked cells. Three or more scatters give 10, 12, 15 or 20 free spins. There's a four-option bonus buy. Very high volatility, 10,000x max and 96% RTP.",
+  "review": "Snoop Dogg Dollars is a BGaming slot and the studio's first celebrity-branded game, with Snoop Dogg as narrator and animated character, and the free demo on this page runs the complete game, so you can follow its many layered features before playing for money.\n\nThe FAQ describes it as a 6x8 cluster-pay game. Five or more matching symbols touching vertically or horizontally form a winning cluster, which pays and disappears, and a refill drops new symbols until no more wins form. Winning clusters first mark their cells, then each further win on a marked cell adds an x2 multiplier, up to x10. In the base game those multipliers vanish on the next spin.\n\nThe Dig-Up feature adds variety. After a winning cluster disappears, one of four Bonus symbols may emerge in the empty cells. A Skull destroys all low symbols without paying. A Weed symbol adds +2 to active multiplier cells and +10 to any Wilds. A Wild substitutes for regular symbols for the rest of the refill sequence, and if it lands on a marked cell it takes an x10 multiplier that rises by x10 for each win it joins, up to x100. The fourth type is the Scatter.\n\nThree or more Scatters award 10, 12, 15 or 20 free spins, and they turn into Sticky Wilds or x10 cell multipliers for the round. A status bar shows how many Scatters you have and how many each tier needs. In free spins, marked cells and Wilds stay until the round ends, and 3+ Scatters retrigger. In the main game, Snoop Spin costs 20x the bet and makes sure at least one Wild is dug up before the spin.\n\nBGaming's spec table matches our data: a 96% RTP, very high volatility and a 10,000x maximum multiplier.\n\nIt suits experienced players who like cluster games with many moving parts. It is a poor choice for anyone who wants a simple game or a gentle ride.\n\n[Aztec Clusters](/slots/bgaming/aztec-clusters) is the closest relative: also a 6x8 cluster game with a dig-up feature, cell multipliers up to 10x, very high volatility and a 10,000x top win. [Wild Clusters](/slots/bgaming/wild-clusters) is another very high volatility cluster game, with a lower 5,000x top win.\n\nThe honest downside is that the base-game multipliers reset every spin, so the persistent build-up only happens inside free spins.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "10,000x maximum multiplier confirmed by BGaming",
+    "Four Dig-Up symbols with different effects",
+    "Sticky Wilds can grow to x100 on marked cells",
+    "Scatters become Sticky Wilds or x10 cell multipliers in the bonus",
+    "Snoop Spin option for an extra Wild in the main game"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus is rare (about 1 in 321 spins on average)",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Very high volatility",
+    "Base-game cell multipliers reset on the next spin",
+    "Snoop Spin costs 20x the bet per spin",
+    "Many interacting features make it hard to follow at first"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/SnoopDoggDollars/FUN?server=demo",
   "image": "/thumbs/bgaming/snoop-dogg-dollars.webp",
@@ -54,8 +58,9 @@
     "https://bgaming.com/games/snoop-dogg-dollars"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
-  "addedAt": "2026-11-09"
+  "addedAt": "2026-11-09",
+  "reels": "6x8"
 }

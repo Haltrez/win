@@ -13,7 +13,6 @@
     "cluster-pays",
     "cascades",
     "reel-modifiers",
-    "free-spins",
     "bonus-buy"
   ],
   "themes": [
@@ -33,15 +32,19 @@
       "description": "Several purchase modes where permitted."
     }
   ],
-  "review": "A bright space cluster game with chain reactions, mega symbols and Galaxy features. Progress meters next to the reels fill up as you land winning symbols.\n\nWhen a meter hits 25, a Galaxy feature fires at the end of the spin – one adds three to six wilds and blows up the symbols around them. Those meters give the base game a real sense of building towards something. Very high volatility, 5,000x max and 96.71% RTP.",
+  "review": "Wild Clusters is a BGaming slot set in a cartoon galaxy, and the free demo on this page runs the complete game, so you can watch the progress meters fill and see which Galaxy features fire before you risk any money.\n\nIt is a cluster pays game: five or more matching symbols touching vertically or horizontally pay and disappear, new symbols drop into the gaps, and the chain continues until no more wins form. Several layers sit on top. At the start of each spin one low-paying symbol is highlighted, and if it ends up in a winning cluster, that cluster leaves two Wilds behind. Four identical symbols forming a rectangle merge into a Mega Symbol with an x2 multiplier, and each extra Mega Symbol in a cluster adds +1 to it. Lucky Wilds can add 4 to 8 Wilds to an otherwise losing spin.\n\nThe progress meters drive the rest. Filling a meter with 25 winning symbols triggers a random Galaxy feature at the end of the spin: Gravity Wilds adds 3 to 6 Wilds, Starlight Upgrade turns low symbols into high ones, Galaxy Cross drops a Wild in the centre with diagonal lines of matching symbols, and Cosmic Sweep clears all low symbols. Collecting 125 symbols triggers Wild Blast, a giant 3x3 Wild with a random multiplier of x1 to x5 or a rare x100.\n\nThere is no classic free spins round on the official page. Instead, four buy modes are listed: Wild Boost x3, Wild Boost x5, Wild Blast and Drop Dead Spin, which fills the board with premium symbols only.\n\nBGaming lists a 96.71% RTP, very high volatility and a 5,000x maximum multiplier, matching our data.\n\nIt suits players who like grids that change from spin to spin and progress they can see. It is a poor fit for anyone who wants a traditional free spins round or a calm session.\n\n[Merge Up](/slots/bgaming/merge-up) shares the very high volatility and 5,000x ceiling but builds wins by merging gems and has cell multipliers in free spins. [Crystal Clusters](/slots/bgaming/crystal-clusters) is a 7x7 cluster game with multipliers that stay locked during free spins.\n\nThe honest downside is that the biggest single boost, the x100 Wild Blast multiplier, is described as rare and only arrives after 125 collected symbols.",
   "pros": [
-    "Above-average 96.71% RTP",
-    "Full game playable in the official free demo"
+    "Galaxy features change the grid every time a 25-symbol meter fills",
+    "Wild Blast applies a multiplier of up to x100 to connected clusters",
+    "Highlighted symbols and Lucky Wilds add Wilds to the board",
+    "Four distinct buy modes including Drop Dead Spin",
+    "Above-average 96.71% RTP"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility rating from BGaming",
+    "No traditional free spins round on the official page",
+    "The x100 Wild Blast multiplier is described as rare",
+    "Many overlapping features make wins hard to follow"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/WildClustersP/FUN?server=demo",
   "image": "/thumbs/bgaming/wild-clusters.webp",
@@ -50,8 +53,8 @@
     "https://bgaming.com/games/wild-clusters"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

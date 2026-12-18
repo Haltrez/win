@@ -14,7 +14,9 @@
   "mechanics": [
     "paylines",
     "reel-modifiers",
-    "free-spins"
+    "free-spins",
+    "bonus-buy",
+    "multipliers"
   ],
   "themes": [
     "fantasy"
@@ -33,14 +35,19 @@
       "description": "More rotations during the bonus."
     }
   ],
-  "review": "A genuinely original idea: a 5x5, 25-line grid with a Rotate symbol fixed in the middle. When it fires, the whole grid turns 90° clockwise, shuffling every symbol into a new spot and creating new wins.\n\nFire, water, wind and earth symbols with a flower scatter. Free spins bring even more rotations. Medium-low volatility, a 5,000x max and an excellent 97.19% RTP. Free spins about once every 176 spins.",
+  "review": "Rotating Element is a BGaming slot built on a 5x5 grid with a single unusual idea, a symbol that turns the whole board, and the free demo on this page runs the complete game, so you can watch the rotations before deciding whether it is for you.\n\nThe Rotate symbol lives in the centre of the screen, in the middle of the third reel. At the end of each base-game spin, either the Rotate symbol or another symbol (never a Scatter) is revealed in that spot. When the Rotate symbol appears, it turns the entire field 90 degrees clockwise, shuffling every symbol into a new position and creating fresh chances for line wins.\n\nScatters can land anywhere except the centre. Three, four or five in one spin trigger 5, 7 or 10 free spins, and the same counts during the round add 2, 3 or 5 more. In free spins the Rotate symbol is sticky and makes one to three rotations every spin, with the number picked at random each time. It also carries a multiplier: starting at x1, it grows every time a winning line passes through the centre, up to x100. There is a Buy Bonus that starts free spins on the next spin, with a price that follows your bet.\n\nBGaming's spec table matches our data: a 97.19% RTP, medium-low volatility and a 5,000x maximum multiplier, which the FAQ also gives.\n\nIt suits players looking for something genuinely different from the usual cascades and clusters, and those who prefer a gentler volatility profile. Anyone wanting fast, busy action may find the base game slow, since the rotation only happens when the centre reveals the Rotate symbol.\n\n[Wild Tiger 2](/slots/bgaming/wild-tiger-2) is another medium-low BGaming game with a 5,000x top win, but it relies on a conventional Hold and Win rather than a moving grid. [Golden Pride](/slots/bgaming/golden-pride) shares the idea of a single central feature driving a growing multiplier, at a higher volatility and with a 15,360x ceiling.\n\nThe honest downside is that the free spins multiplier only grows when wins run through the centre cell, so a bonus where the lines miss the middle stays at low multipliers.",
   "pros": [
-    "Excellent 97.19% RTP – among the highest published",
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "Strong 97.19% RTP",
+    "Original rotating 5x5 grid",
+    "Sticky Rotate symbol makes 1–3 rotations per free spin",
+    "Free spins multiplier can climb to x100",
+    "Buy Bonus available"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Rotations in the base game depend on the centre reveal",
+    "Free spins multiplier only grows on wins through the centre",
+    "Short 5-spin bonus from three Scatters",
+    "Medium-low profile limits big swings"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/RotatingElement/FUN?server=demo",
   "image": "/thumbs/bgaming/rotating-element.webp",
@@ -49,8 +56,8 @@
     "https://bgaming.com/games/rotating-element"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

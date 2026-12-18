@@ -34,15 +34,19 @@
       "description": "Doubles the chance of triggering the bonus."
     }
   ],
-  "review": "A ghost story: you come back to your empty family home, find old toys and a strange notebook, and head up to a haunted attic for the bonus. It plays on 10 lines, book-slot style.\n\nFree spins give 10 spins with expanding toy symbols. The bonus buy is unusually flexible – choose 1, 2, 4 or 8 expanding symbols at rising prices, basically picking your own risk. Very high volatility, 7,500x max and a strong 96.89% RTP. Free spins about once every 173 spins.",
+  "review": "Forgotten is a BGaming slot that tells a ghost story about returning to an empty family home, and the free demo on this page runs the complete game, so you can try the free spins and the different bonus buy tiers before you spend anything.\n\nBGaming calls it a game with \"Book of\" mechanics, and the structure follows that formula. The Scatter doubles as the Wild, substituting in winning lines, and three or more Scatters in one spin start 10 free spins in the haunted attic.\n\nAt the heart of the bonus is the Expanding symbol. Any symbol except the Scatter can be picked at random to become one. To expand, enough copies must land: two or more for high and medium symbols, three or more for low ones, and they do not need to be on adjacent reels to add extra wins. Three or more Scatters during the round retrigger it, retriggers are unlimited, and BGaming says the Expanding symbol can be selected up to nine times during the round as free spins retrigger. Every chosen Expanding symbol stays active until the bonus ends, so a long round can stack several at once.\n\nThe Buy Bonus is more flexible than usual. You can buy the 10 free spins with 1, 2, 4 or 8 Expanding symbols already chosen, at rising prices shown in a pop-up. Chance x2 is the alternative: it slightly raises the bet and doubles your chances of triggering the bonus. The two cannot run together.\n\nBGaming's spec table gives a 96.89% RTP, very high volatility and a 7,500x maximum multiplier, matching our data and the FAQ.\n\nIt suits players who already like book slots and want more control over the bonus. It does not suit anyone who dislikes waiting for a single feature, because the base game is a plain line game until the Scatters arrive.\n\n[Book Of Cats](/slots/bgaming/book-of-cats) is the natural comparison: another BGaming book game with one expanding symbol in 10 free spins, rated very high with an 8,202x top win. [Book of Pyramids](/slots/bgaming/book-of-pyramids) is the gentler choice, rated medium-high with a much lower 1,939x ceiling.\n\nThe honest downside is that a bonus with a single low-paying Expanding symbol and no retriggers can end small, which is exactly why the pricier multi-symbol buys exist.",
   "pros": [
     "Above-average 96.89% RTP",
-    "Full game playable in the official free demo"
+    "Retriggers can select further Expanding symbols, up to nine times",
+    "Unlimited free spins retriggers",
+    "Buy Bonus tiers with 1, 2, 4 or 8 Expanding symbols",
+    "Expanding symbols pay without being on adjacent reels"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility",
+    "Base game is a plain book-style line game",
+    "Low symbols need three copies to expand",
+    "Chance x2 and Buy Bonus cannot be combined"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/Forgotten/FUN?server=demo",
   "image": "/thumbs/bgaming/forgotten.webp",
@@ -51,8 +55,8 @@
     "https://bgaming.com/games/forgotten"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

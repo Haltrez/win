@@ -14,7 +14,8 @@
   "mechanics": [
     "paylines",
     "multipliers",
-    "free-spins"
+    "free-spins",
+    "gamble"
   ],
   "themes": [
     "classic"
@@ -33,14 +34,19 @@
       "description": "The bonus can extend indefinitely."
     }
   ],
-  "review": "Bells in all their variations – one of the oldest slot symbols, on a modern 5x3, 10-line game. Simple and satisfying.\n\nWilds double any win they complete in the base game, and the free spins give 15 spins with a 3x multiplier on everything, with unlimited retriggers. It's rated high volatility with a 4,684x max, but the excellent 97.09% RTP and free spins about once every 156 spins make it feel balanced. Same design as Lady Wolf Moon and Lucky Dama Muerta.",
+  "review": "Fortune Bells is a BGaming slot that dresses a traditional five-reel fruit machine in bells of every kind, and the free demo on this page runs the complete game, so you can see how the doubling Wilds and the tripled free spins behave before you play for money.\n\nThe stored data lists a 5x3 grid with 10 paylines. BGaming calls the bell the second most popular symbol in classic slots, and it fills the top of the paytable here. Wilds substitute for everything except the Scatter and multiply any win they complete by 2. Scatters pay on their own from two upwards, and three to five of them start the bonus. After any base-game win, an optional Gamble round lets you guess the colour or suit of a face-down card to double or quadruple the payout.\n\nThe bonus is 15 free spins in which every win is multiplied by 3. Free spins can be retriggered an unlimited number of times, so a round can extend well past its first 15 spins. The official page doesn't say whether the Wilds' own x2 also stacks with the x3 inside the round, so check the in-game rules in the demo. There is no bonus buy on the official page.\n\nBGaming lists a 97.09% RTP, high volatility and a 4,684x maximum multiplier, matching our data, with cash wins capped at €257,620.\n\nIt suits players who like old-school line slots with one clear bonus and a strong return. It is a poor fit for anyone who wants cascades, collect features or a way to buy into the bonus.\n\n[Lucky Dama Muerta](/slots/bgaming/lucky-dama-muerta) runs the same formula of x2 Wilds and 15 tripled free spins on 10 lines, with high volatility and the same 4,684x ceiling under a Day of the Dead theme. [Lady Wolf Moon](/slots/bgaming/lady-wolf-moon) also shares the 4,684x ceiling and card gamble but is rated very high volatility.\n\nThe honest downside is that the free spins are fixed at x3: there is no growing multiplier or extra feature, so the round's value depends entirely on line wins and retriggers.",
   "pros": [
     "Excellent 97.09% RTP – among the highest published",
+    "Wilds double every win they complete",
+    "15 free spins with all wins tripled and unlimited retriggers",
+    "Scatters pay from two upwards",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "High volatility rating from BGaming",
+    "Free spins multiplier is fixed at x3 and never grows",
+    "No bonus buy on the official page",
+    "Gamble round can lose a base-game win"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/FortuneBells/FUN?server=demo",
   "image": "/thumbs/bgaming/fortune-bells.webp",
@@ -49,8 +55,8 @@
     "https://bgaming.com/games/fortune-bells"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

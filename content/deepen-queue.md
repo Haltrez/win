@@ -9,6 +9,36 @@ classics.
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-18
+- bgaming/tramp-day-trueways
+- bgaming/dragon-queen-megaways
+- bgaming/backyard-grill
+- bgaming/loki-loot
+- bgaming/mystery-garden
+- bgaming/olympus-trueways
+- bgaming/lucky-lu
+- bgaming/blackbeards-bounty
+- bgaming/doomsday-saloon
+- bgaming/sugar-mix
+- bgaming/zeus-goes-wild
+- bgaming/wild-clusters
+- bgaming/treasure-of-anubis
+- bgaming/fortune-bells
+- bgaming/aztec-irwin
+- bgaming/alice-wonderluck
+- bgaming/wild-card-gang
+- bgaming/jungle-queen
+- bgaming/all-star-fruits
+- bgaming/jokers-million
+- bgaming/hot-chilli-bells
+- bgaming/disco-party
+- bgaming/sakura-riches-60
+- bgaming/lucky-ducky
+- bgaming/golden-pride
+- bgaming/catdiana
+- bgaming/snoop-dogg-dollars
+- bgaming/forgotten
+- bgaming/rotating-element
+- bgaming/haunted-reels
 - bgaming/always-up-x10000
 - bgaming/piggy-bank-hold-and-win
 - bgaming/recycle-riches

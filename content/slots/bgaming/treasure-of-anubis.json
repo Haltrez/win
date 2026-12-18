@@ -24,23 +24,27 @@
       "description": "A water scale tracks scatters dropped per spin."
     },
     {
-      "name": "Frequent free spins",
-      "description": "The bonus arrives about once every 57 spins on average."
+      "name": "Free spins",
+      "description": "3, 4 or 5 Scatters trigger 11, 22 or 33 free spins."
     },
     {
       "name": "Big spin counts",
       "description": "33+ free spins possible, with retriggers."
     }
   ],
-  "review": "A desert oasis with a neat scatter counter: a scale beside the reels fills with water as scatters land, showing how many dropped each spin.\n\nThree, four or five scatters trigger free spins, with the potential for 33 or more and unlimited retriggers. And they come round very often – roughly once every 57 spins, the most frequent bonus we list. Medium-high volatility, a 1,939x cap and an excellent 97.13% RTP. Great for long demo sessions.",
+  "review": "Treasure of Anubis is a BGaming slot set in a desert oasis temple, and the free demo on this page runs the complete game, so you can see how the Scatter Counter and the free spins tiers work before you play for money.\n\nBGaming describes a 5x3 layout, and the stored data lists 9 paylines. The game is deliberately simple. The Anubis head is both the Wild and the Scatter: it substitutes for any symbol in a winning combination and also triggers the bonus. A Scatter Counter on the left of the reels fills up to show how many Scatters dropped on each spin, in the base game and in the bonus alike, which is mostly a visual aid rather than a separate feature.\n\nFree spins are the whole bonus. Three, four or five Scatters on reels 2, 3 and 4 award 11, 22 or 33 free spins. BGaming says the spins can be retriggered without limit, so a round can keep extending. The official page lists no multipliers, expanding symbols or bonus buy, which means wins in the round come from ordinary line pays with the dual Wild-Scatter helping out.\n\nBGaming's spec table lists a 97.13% RTP, medium-high volatility and a 1,939x maximum multiplier, all matching our data, with cash wins capped at €244,314. That RTP is high for an online slot, while the ceiling is moderate.\n\nIt suits players who want a book-style Egyptian game without complicated modifiers, and anyone who prefers a high return over a huge ceiling. It is a poor fit for players who want multipliers, a feature buy or a shot at five-figure wins.\n\n[Book of Pyramids](/slots/bgaming/book-of-pyramids) is the closest relative on the site: also nine lines, medium-high volatility and the same 1,939x ceiling, presented as a traditional book game without complex modifiers. [Book of Kemet](/slots/bgaming/book-of-kemet) goes the other way, with an expanding symbol in free spins, a feature buy, very high volatility and a 7,500x ceiling.\n\nThe honest downside is that the free spins round has nothing to lift its wins: with no multiplier listed, a long round of 33 spins still pays at base-game line values.",
   "pros": [
     "Excellent 97.13% RTP – among the highest published",
-    "Bonus lands relatively often (about 1 in 57 spins on average)",
+    "Anubis is both Wild and Scatter, so the bonus symbol also completes wins",
+    "11, 22 or 33 free spins with unlimited retriggers",
+    "Simple rules with no side modes to learn",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Modest 1,939x max win",
-    "Short-session results can differ widely from the RTP"
+    "Moderate 1,939x maximum multiplier",
+    "No multipliers listed in the free spins",
+    "Scatters only count on reels 2, 3 and 4",
+    "No bonus buy on the official page"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/TreasureOfAnubis/FUN?server=demo",
   "image": "/thumbs/bgaming/treasure-of-anubis.webp",
@@ -49,8 +53,8 @@
     "https://bgaming.com/games/treasure-of-anubis"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

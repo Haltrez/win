@@ -14,7 +14,8 @@
   "mechanics": [
     "paylines",
     "free-spins",
-    "reel-modifiers"
+    "reel-modifiers",
+    "bonus-buy"
   ],
   "themes": [
     "candy",
@@ -30,18 +31,23 @@
       "description": "Reels 1 and 5, then 2 and 4, swap during the bonus."
     },
     {
-      "name": "97.37% RTP",
-      "description": "Among the best in the catalogue."
+      "name": "Buy Bonus",
+      "description": "Pay to launch the Bonus game at any point in the main game."
     }
   ],
-  "review": "A feel-good pastry shop on 20 lines. You need at least seven mixer scatters for free spins – seven, eight or nine give four, five or six spins.\n\nThe bonus has a secret ingredient: the Swap feature, where reels 1 and 5, then 2 and 4, switch places and create new combinations. Medium-low volatility, 4,000x max and a 97.37% RTP – among the best we list. Free spins about once every 117 spins. Easy for beginners.",
+  "review": "Sugar Mix is a BGaming slot set in a pastry shop, and the free demo on this page runs the full game, so you can try its unusual seven-scatter trigger before you play for money.\n\nBGaming describes a 20-line game on 5×3 reels built for feel-good play, and the feature list is short. Wins pay on the lines, and the wild substitutes for every symbol except scatters. Scatters land only on reels 2–4, the middle nine positions of the grid, and it takes seven or more of them to start the bonus: seven, eight or nine scatters award 4, 5 or 6 free spins. That trigger is the game's quirk, since nearly the whole middle block has to fill with scatters at once.\n\nDuring free spins the Swap feature takes over. After each spin, reels 1 and 5 swap places, and then reels 2 and 4 swap, which can line up new winning combinations from symbols already on screen. The official page mentions no retrigger and no multipliers in the round. Buy Bonus launches the bonus at any point in the main game for the displayed price, where permitted.\n\nBGaming lists the RTP at 97.37%, medium-low volatility and a 4,000x maximum multiplier, all matching our data, with a €260,000 cash cap and a release date of 22 April 2025.\n\nIt suits players who want a high published return, a gentle volatility rating and a simple line slot with one twist. It is a poor fit for anyone who wants long bonus rounds or multipliers, because the free spins are short and the swap is the only modifier.\n\n[Candy Monsta](/slots/bgaming/candy-monsta) is the closest relative: another 20-line 5x3 candy game, but its free spins lock wilds on reels 2–4 and allow retriggers, with a listed 2,077x max win. [Sugar Merge Up](/slots/bgaming/sugar-merge-up) takes the candy theme to cluster pays with merging symbols and cell multipliers up to 128x, with very high volatility and a listed 10,000x ceiling.\n\nThe honest downside is the bonus length: 4 to 6 free spins with no retrigger or multiplier on the official page gives the Swap feature only a handful of chances to work.",
   "pros": [
-    "Excellent 97.37% RTP – among the highest published",
-    "Lower volatility suits longer, steadier sessions",
-    "Bonus lands relatively often (about 1 in 117 spins on average)"
+    "Excellent 97.37% RTP published by BGaming",
+    "Medium-low volatility rating from the studio",
+    "Swap feature reshuffles reels 1 and 5, then 2 and 4, in free spins",
+    "Simple 20-line, 5×3 layout",
+    "Buy Bonus available at any point where permitted"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Only 4 to 6 free spins",
+    "Bonus needs seven or more scatters on the middle three reels",
+    "No multipliers or retriggers in the official description",
+    "4,000x ceiling is mid-range"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/SugarMix/FUN?server=demo",
   "image": "/thumbs/bgaming/sugar-mix.webp",
@@ -50,8 +56,8 @@
     "https://bgaming.com/games/sugar-mix"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

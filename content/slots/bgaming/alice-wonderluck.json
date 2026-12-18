@@ -34,16 +34,19 @@
       "description": "Purchase routes into the bonus where permitted."
     }
   ],
-  "review": "Wonderland, but make it surreal modern art. Alice WonderLuck runs on 50 lines and borrows favourite features from several other BGaming games, with mystery drops and a few risk-or-reward choices thrown in.\n\nThe fun part is that the free spins change from round to round, so two bonuses rarely play the same way. Mystery SpinUP raises your stake and drops mystery symbols on every spin if you want more action. It's rated very high volatility with a 10,000x max, and the 97% RTP is excellent – but free spins average about once every 318 spins, so be ready for long stretches of base game.",
+  "review": "Alice WonderLuck is a BGaming slot that reimagines Alice in Wonderland with surreal modern artwork, and the free demo on this page runs the complete game, so you can try different card picks in the bonus before you play for money.\n\nThe stored data lists 50 paylines; the official page doesn't print a line count. The Mad Hatter, the White Rabbit, the Caterpillar and the Cheshire Cat are the high-paying symbols, and Hearts are among the low ones. The Wild substitutes for all symbols but can't act as a Scatter, Coin or Collect. Mystery symbols can land in the base game and the bonus and turn into identical random symbols, Wilds, or Golden Mystery symbols. Golden Mystery symbols start the Coin feature, where cells become Bronze (x1 to x5), Silver (x10 to x50), Gold (x100 to x500) or Ruby (x1,000) Coins, a Collect symbol gathers the values and retriggers the respin, and all Coin values are paid once respins run out.\n\nThree to five Scatters award 8 free spins plus 3 to 5 extra features, chosen by flipping face-down cards: win multipliers of x2, x3, x5 or x10, +1, +2, +3 or +5 spins, low symbols replaced by Mystery symbols, or high symbols turned into Wilds. Scatters during the round add more picks. Before the round, an optional Wheel of Fortune lets you gamble for more picks at the risk of losing the bonus. Mystery SpinUP slightly raises the bet so that Mystery symbols land on every spin, and the two buys start free spins with at least 3 or exactly 5 card picks. The two modes can't be used together.\n\nBGaming lists a 97.00% RTP, very high volatility and a 10,000x maximum multiplier, matching our data. The FAQ confirms there is no in-game jackpot.\n\nIt suits players who like a bonus that plays differently each time. It is a poor fit for anyone who wants predictable sessions or simple rules.\n\n[Wild Wick](/slots/bgaming/wild-wick) shares the very high volatility and 10,000x ceiling, with two free spins modes and a Chance x3 option. [Heart of Tiki](/slots/bgaming/heart-of-tiki) is a calmer 50-line game rated medium-high, with roaming wilds and a 5,000x ceiling.\n\nThe honest downside is the variance built into the card picks: a bonus that draws extra spins instead of multipliers can end with little to show.",
   "pros": [
     "Excellent 97.00% RTP – among the highest published",
-    "High 10,000x win ceiling",
+    "High 10,000x maximum multiplier",
+    "Free spins built from 3–5 random feature cards, so rounds differ",
+    "Coin feature with Ruby Coins worth x1,000 the stake",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus is rare (about 1 in 318 spins on average)",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Very high volatility rating from BGaming",
+    "Wheel of Fortune gamble can cancel the bonus",
+    "Mystery SpinUP raises the stake on every spin",
+    "Weak card draws can leave a bonus without multipliers"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/AliceWonderLuck/FUN?server=demo",
   "image": "/thumbs/bgaming/alice-wonderluck.webp",
@@ -52,8 +55,8 @@
     "https://bgaming.com/games/alice-wonderluck"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

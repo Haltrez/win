@@ -34,16 +34,19 @@
       "description": "Both multiply winning combinations."
     }
   ],
-  "review": "A nightclub dating game where your character choice sets the volatility: the male lead plays at medium volatility, the female lead at low, and the high symbols change to match. It's a genuinely neat way to learn what volatility means.\n\nTwo free spins rounds multiply your winning matchups. 243 ways, a 1,500x cap and a 97.01% RTP, with free spins about once every 123 spins. Light, fun and easy to play for a while.",
+  "review": "Disco Party is a BGaming slot set in a nightclub dating game, and the free demo on this page runs the complete game, so you can switch characters and see how the volatility change feels before playing for money.\n\nIts main idea is that you pick the volatility. In the base game you can switch between low and medium volatility, and the switch also changes your character and the high-paying symbols on the reels. BGaming frames it as choosing a character and the dating pool that comes with them, but in practice it is a setting that changes how the game pays, and it is a clear way to see what volatility means without changing games.\n\nFree spins start when 3, 4 or 5 Scatters land, awarding 10, 15 or 20 spins, and the Scatters also pay. During the round, x2, x3, x5 and x10 multipliers are applied to random wins. A second round, Super Free Spins, can only be reached through the Buy Bonus: there an x2, x5, x10, x15 or x25 multiplier applies to every win. The Buy Bonus offers either round at a price that scales with your bet.\n\nBGaming's spec table gives a 97.01% RTP, low volatility and a 1,500x maximum multiplier, and the FAQ repeats the 1,500x figure. The low rating on the table matches our data; the medium option is the alternative you can switch to in the game.\n\nIt suits players who want a light, playful game with a modest ceiling and a choice of pace. It does not suit anyone chasing large wins, because 1,500x is a modest ceiling, and the most interesting round is locked behind the buy.\n\nFor a similarly gentle BGaming game, [Burning Chilli 243](/slots/bgaming/burning-chilli-243) is rated low volatility with an even smaller 500x top win and switches to pay-anywhere wins in its free spins. [Haunted Reels](/slots/bgaming/haunted-reels) takes the opposite approach to volatility choice, letting you pick between three bought bonus versions rather than two base-game modes.\n\nThe honest downside is that Super Free Spins, the round with a multiplier on every win, cannot be triggered by Scatters at all, so players who do not use the buy never see it.",
   "pros": [
-    "Excellent 97.01% RTP – among the highest published",
-    "Lower volatility suits longer, steadier sessions",
-    "Bonus lands relatively often (about 1 in 123 spins on average)"
+    "High 97.01% RTP",
+    "Switch between low and medium volatility in the base game",
+    "Free spins add x2–x10 multipliers to random wins",
+    "Super Free Spins put an x2–x25 multiplier on every win",
+    "Light theme and simple rules"
   ],
   "cons": [
-    "Modest 1,500x max win",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Modest 1,500x maximum multiplier",
+    "Super Free Spins are only available through the Buy Bonus",
+    "Natural free spins only multiply random wins, not all of them",
+    "Character switch is the only real base-game feature"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/DiscoParty/FUN?server=demo",
   "image": "/thumbs/bgaming/disco-party.webp",
@@ -52,8 +55,8 @@
     "https://bgaming.com/games/disco-party"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

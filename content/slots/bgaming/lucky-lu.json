@@ -16,7 +16,7 @@
     "bonus-buy"
   ],
   "themes": [
-    "irish",
+    "asian",
     "classic"
   ],
   "features": [
@@ -33,14 +33,18 @@
       "description": "Buy the pick bonus where permitted."
     }
   ],
-  "review": "A tiny 3x3 Irish-luck game with five lines and one bonus. Three bonus symbols across the first three reels trigger it.\n\nYou get five pots of gold and pick one to reveal a multiplier on your bet, up to 559x. That's it – one reveal, no free spins. Medium volatility, 96.07% RTP. About as simple as a modern slot gets, ideal for a quick demo.",
+  "review": "Lucky Lu is a BGaming slot about a family fortune kept in a lucky pot, and the free demo on this page runs the full game, so you can try the pot-picking bonus before you play for money.\n\nBGaming introduces Xin, Beibei and their uncle Lu, who has spent his whole life saving a fortune in his lucky pot and is ready to share it, and it describes the bonus pots as Chinese Zodiac pots. Our data lists a compact 3x3 grid with five paylines; the official page doesn't print the layout, so check it in the demo.\n\nThe game has one feature. Three Bonus symbols landing on reels 1, 2 and 3 trigger the Bonus game, where five pots of gold appear. You click one pot, and it reveals a multiplier that is applied to your bet. That reveal is the whole round, and it is also where the top prize sits: BGaming says the maximum multiplier of 559x can only be won in this game mode. Buy Bonus is offered where permitted, and the next spin after the purchase triggers the Bonus game. The page doesn't print the buy price, so check it in the game before using it.\n\nBGaming lists the RTP at 96.07%, medium volatility and a 559x maximum multiplier, matching our data, with a €251,550 cash cap and a release date of 14 May 2025.\n\nIt suits players who want a fast, compact game with a single, easy-to-read bonus and no long free spins rounds. It is a poor fit for anyone who wants free spins, a high ceiling or decisions that change the outcome, because the pick only reveals a prize.\n\n[Always Up!](/slots/bgaming/always-up) is the closest match, sharing the 3x3 grid, five lines and a 559x listed max win, but its bonus is a crash-style rocket round where multipliers grow until they explode. [Wild Cash](/slots/bgaming/wild-cash) is another five-line 3x3 game whose bonus awards a prize between 1x and 999x the total bet, with a listed 1,059x max win.\n\nThe honest downside is the ceiling. At 559x, Lucky Lu has one of the lowest maximum wins on the site, and with only one feature there is nothing else to build toward when the bonus stays away.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Single, quick bonus: pick one of five pots",
+    "Medium volatility rating from the studio",
+    "Buy Bonus triggers the pick round on the next spin where permitted",
+    "Compact game that is easy to follow"
   ],
   "cons": [
-    "Modest 559x max win",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Low 559x maximum multiplier",
+    "No free spins, wilds or other features in the official description",
+    "The pick is a reveal, not a decision that changes the outcome",
+    "Buy price and grid layout aren't printed on the official page"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/LuckyLu/FUN?server=demo",
   "image": "/thumbs/bgaming/lucky-lu.webp",
@@ -49,8 +53,8 @@
     "https://bgaming.com/games/lucky-lu"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

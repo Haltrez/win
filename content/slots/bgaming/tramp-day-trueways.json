@@ -16,7 +16,9 @@
     "respins",
     "jackpot",
     "free-spins",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "multipliers"
   ],
   "themes": [
     "food"
@@ -35,15 +37,19 @@
       "description": "Raises your odds of triggering features."
     }
   ],
-  "review": "The tramp's rags-to-riches story continues on Trueways reels, and now there's a Coin Respin as well as free spins.\n\nChance x2 boosts your odds of both features, which makes it more worthwhile here. Very high volatility, 5,000x max and 96.7% RTP, with free spins about once every 229 spins. Same maths as Olympus Trueways and Wild West Trueways, with a quirky street theme.",
+  "review": "Tramp Day Trueways is a BGaming slot that moves the studio's rags-to-riches tramp onto Trueways reels, and the free demo on this page runs the full game, so you can try both of its bonus rounds before you play for money.\n\nBGaming calls it the sequel to Tramp Day, with a new Coin Respin event added. Trueways reels change the number of ways to win from spin to spin. Wilds land on reels 2–5 and substitute for all symbols. Scatters can land on any reel: three or more pay, and four, five or six start 12, 15 or 20 free spins.\n\nInside free spins, every wild carries an x2, x3 or x5 multiplier. The wild multipliers on a spin are added together, and the total applies to all of that spin's winning combinations. Three, four, five or six scatters during the round add 5, 12, 15 or 20 more spins.\n\nThe second bonus is Coin Respin. Six or more coins in one base-game spin start it with three respins. Coins are worth from x1 up to x100, every coin is sticky, and each new coin or Coin Bucket resets the respins. A Coin Bucket splits its cell into two smaller units, making room for more coins, and if the split cell held a coin, that coin appears in both new cells. Mini and Major coins award those jackpots, and filling all 48 positions awards the Mega jackpot.\n\nChance x2 raises the bet slightly to improve the odds of either bonus, and Buy Bonus purchases free spins or Coin Respin where permitted; the two can't be combined.\n\nBGaming lists the RTP at 96.70%, very high volatility and a 5,000x maximum multiplier, all matching our data, plus a €250,000 cash cap and a release date of 10 July 2025.\n\nIt suits players who like two different routes into a bonus and can handle very high volatility. It is a poor fit for anyone who wants steady, low-variance play.\n\nThe original [Tramp Day](/slots/bgaming/tramp-day) is a 6x5 pay-anywhere game with refills and random multipliers, also listed at 5,000x. [Olympus Trueways](/slots/bgaming/olympus-trueways) runs almost the same engine, but its Mega jackpot must first be unlocked by a scatter-filled Collect meter.\n\nThe honest downside is how much the page leaves out: it gives neither the jackpot values nor the range of ways, so check the paytable in the demo.",
   "pros": [
-    "Above-average 96.70% RTP",
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Two separate bonuses: multiplier-wild free spins and a sticky Coin Respin",
+    "Wild multipliers on a free spin add together and apply to every win",
+    "Coin Respin has Mini, Major and Mega jackpots",
+    "Buy Bonus can start either free spins or Coin Respin where permitted",
+    "Above-average 96.70% RTP published by BGaming"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility",
+    "Mega jackpot needs all 48 Coin Respin positions filled",
+    "Jackpot values aren't printed on the official page",
+    "Chance x2 and Buy Bonus can't be combined"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/TrampDayTrueways/FUN?server=demo",
   "image": "/thumbs/bgaming/tramp-day-trueways.webp",
@@ -52,8 +58,8 @@
     "https://bgaming.com/games/tramp-day-trueways-tm"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

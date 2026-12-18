@@ -16,7 +16,8 @@
     "cascades",
     "multipliers",
     "free-spins",
-    "bonus-buy"
+    "bonus-buy",
+    "ante-bet"
   ],
   "themes": [
     "crime"
@@ -35,15 +36,19 @@
       "description": "Free spins add cell multipliers."
     }
   ],
-  "review": "A surreal crime drama in the style of gritty TV gang shows, on BGaming's Merge Up engine – using card ranks, so jacks merge into queens, then kings, then aces. Very easy to follow.\n\nClusters pay and merge, and free spins use cell multipliers. Very high volatility, a 5,000x max and an excellent 97.25% RTP, with free spins about once every 276 spins. A stylish take on Merge Up.",
+  "review": "Wild Card Gang is a BGaming slot that turns the court cards of a deck into a crime family, with characters BGaming says were inspired by Peaky Blinders, and the free demo on this page runs the complete game, so you can see the merging mechanic in action before you play for money.\n\nThe stored data lists a 6x6 grid. Wins come from MergeUP, BGaming's cluster mechanic: four or more identical symbols touching vertically or horizontally form a winning cluster, and after it is paid the symbols merge one level up. There are nine levels in total, with the Jack, Queen, King and Ace among the merging cards, and the payout depends on both the level of the symbols and how many of them merge. The ninth level is the Scatter, which can land anywhere or form when eighth-level symbols merge.\n\nFour, five or six-plus Scatters start 15, 18 or 20 free spins. During the round, any cell where a winning cluster forms is marked, the next win in a marked cell gives it an x2 multiplier, and the multiplier increases by x2 with each further win there, up to x128. Four, five or six-plus Scatters in a bonus spin add 5, 8 or 10 spins. Chance x2 slightly raises the bet and doubles the chance of activating the bonus, and the Buy Bonus purchases free spins at a price that follows your bet. The two can't run together.\n\nBGaming lists a 97.25% RTP, very high volatility and a 5,000x maximum multiplier, matching our data, with cash wins capped at €250,000.\n\nIt suits players who like watching a board build toward bigger symbols and a bonus with large cell multipliers. It is a poor fit for anyone on a small bankroll or looking for steady small wins.\n\n[Merge Up](/slots/bgaming/merge-up) is the original gem version of the same idea, with very high volatility and the same 5,000x ceiling. [Gangsterz](/slots/bgaming/gangsterz) keeps the crime theme but uses cluster refills with 2x2 big symbols and a higher 12,000x ceiling.\n\nThe honest downside is that the x128 cell multipliers only exist in free spins, so the base game depends on merges alone to produce anything sizeable.",
   "pros": [
     "Excellent 97.25% RTP – among the highest published",
-    "Full game playable in the official free demo"
+    "MergeUP clusters climb through nine symbol levels",
+    "Free spins cell multipliers grow up to x128",
+    "Scatters can form from merges as well as land directly",
+    "Retriggers add 5, 8 or 10 spins"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility rating from BGaming",
+    "Cell multipliers only appear in free spins",
+    "Free spins need four or more Scatters",
+    "Chance x2 raises the stake on every spin"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/WildCardGang/FUN?server=demo",
   "image": "/thumbs/bgaming/wild-card-gang.webp",
@@ -52,8 +57,8 @@
     "https://bgaming.com/games/wild-card-gang"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

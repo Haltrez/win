@@ -7,11 +7,10 @@
   "maxWin": 5000,
   "releaseDate": "2024-10-15",
   "releaseDatePrecision": "day",
-  "winType": "Megaways",
+  "winType": "3,125 ways",
   "hitRate": 4.4,
   "bonusRate": 123.0,
   "mechanics": [
-    "megaways",
     "ways",
     "multipliers",
     "free-spins",
@@ -23,7 +22,7 @@
   "features": [
     {
       "name": "Multiplier wilds",
-      "description": "Wilds carry multipliers on Megaways reels."
+      "description": "In the main game, Wilds carry a random x2, x3, x5 or x10 multiplier."
     },
     {
       "name": "Coffin bonus",
@@ -34,15 +33,19 @@
       "description": "Green (low), Red (medium) and Purple (very high volatility) buys."
     }
   ],
-  "review": "A neon Halloween Megaways game hosted by a skeleton. Wilds carry multipliers, and pumpkin scatters trigger one of three bonus versions.\n\nIn the bonus, coffins reveal a chosen character, extra spins or a multiplier – find five multipliers and they're released onto the reels. The buy lets you pick your volatility: Green (low), Red (medium) or Purple (very high, where the five multipliers are released twice). Base game is medium-high, 5,000x max, 97% RTP, and free spins land often – roughly once every 123 spins.",
+  "review": "Haunted Reels is a BGaming slot that throws a neon Halloween party hosted by a skeleton, and the free demo on this page runs the complete game, which is the easiest way to understand its unusual coffin-based bonus before playing for money.\n\nIn the main game, Wilds carry a random x2, x3, x5 or x10 multiplier and substitute for any symbol except Scatters. BGaming's FAQ says the game has 3,125 ways to win. Three, four or five pumpkin Scatters start the bonus game with 5, 7 or 10 free spins.\n\nThe bonus works differently from standard free spins. At the start, the game picks a symbol that will pay in the round, and a pop-up shows the number of spins, that symbol, the colour of the bonus version and a note about multipliers. The reels then spin coffins. When they stop, some coffins reveal extra free spins, a multiplier, or the chosen symbol, which becomes sticky; others come up empty. The more paying symbols you collect, the bigger the final win, and the payout is counted after the round ends. Multipliers go to a panel below the reels, and if you collect five, the skeleton releases them onto the field before the final count.\n\nThe Buy Bonus offers three versions at different prices. Green has low volatility; Red has medium volatility and only high symbols; Purple has very high volatility, only high symbols, and assigns the five multipliers twice, giving ten on the reels instead of five.\n\nBGaming's spec table gives a 97% RTP, medium-high volatility and a 5,000x maximum multiplier, all matching our data.\n\nIt suits players who like a bonus with a clear goal and who enjoy choosing their risk level through the buy. It is less suited to players who just want classic free spins, since the coffin round has its own rules.\n\n[Halloween Bonanza](/slots/bgaming/halloween-bonanza) is the studio's other Halloween option, a pay-anywhere game rated very high with a 10,197x ceiling. [Disco Party](/slots/bgaming/disco-party) also lets you pick a volatility, but through a base-game switch rather than a choice of bought bonus.\n\nThe honest downside is that the big finish depends on collecting all five multipliers; a bonus that stops short of five pays only for the collected symbols.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "Bonus lands relatively often (about 1 in 123 spins on average)",
-    "Full game playable in the official free demo"
+    "Strong 97% RTP",
+    "Base-game Wilds carry x2–x10 multipliers",
+    "Three bought bonus versions from low to very high volatility",
+    "Purple bonus places ten multipliers instead of five",
+    "Unusual coffin bonus with a sticky chosen symbol"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Multipliers only reach the reels once five are collected",
+    "Some coffins reveal nothing",
+    "Three Scatters give only 5 free spins",
+    "Main game has no feature beyond the multiplier Wilds"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/HauntedReels/FUN?server=demo",
   "image": "/thumbs/bgaming/haunted-reels.webp",
@@ -51,8 +54,8 @@
     "https://bgaming.com/games/haunted-reels"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

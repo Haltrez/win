@@ -7,7 +7,7 @@
   "maxWin": 5000,
   "releaseDate": "2025-01-24",
   "releaseDatePrecision": "day",
-  "winType": "100 paylines",
+  "winType": "20–100 paylines (selectable)",
   "hitRate": 9.0,
   "mechanics": [
     "paylines",
@@ -34,14 +34,19 @@
       "description": "15 or 20 bells multiply the result by 2x or 3x."
     }
   ],
-  "review": "BGaming's classic features rolled into one: adjustable paylines with flexible stakes, expanding wilds, and a Hold & Win bonus with a progress bar.\n\nThe Hold & Win starts with three respins and only sticky bells can land. A progress bar tracks the bells, and hitting 15 or 20 multiplies your win by 2x or 3x – so you're always watching that bar. Medium-low volatility, 5,000x max, 97% RTP. Pick this over the 100-line version if you want to choose your lines.",
+  "review": "Hot Chilli Bells is a BGaming slot that rolls several of the studio's classic features into one fiery fruit-machine package, and the free demo on this page runs the complete game, so you can try every payline setting and the Hold & Win bonus before you stake anything.\n\nThe base game is deliberately simple. A payout needs two or more matching symbols on a line from left to right, and you choose how many lines are active: 20, 40, 60, 80 or 100. The stake range moves with that choice, so more lines mean a higher minimum and maximum bet, and an optional adaptive background makes the flames burn brighter as you add lines. An Expanding Wild appears on reels 2 to 4, covers its whole reel and substitutes for everything except the diamond Scatter and the Bonus bells. Three or more Scatters pay in any position.\n\nThe real feature is the Hold & Win. Six or more Bonus bells, each carrying a value, start it with three respins, and only sticky bells can land. Each new bell refreshes the respins. At the start, three multipliers (x2–5, x10 or x15) are placed in empty cells, and any bell that lands on one has its value multiplied. A progress bar counts the bells on screen: reach 15 and the round's winnings are doubled, reach 20 and they are tripled. The round ends when the respins run out or every cell is filled.\n\nThe numbers on BGaming's spec table match ours: a 97% RTP, medium-low volatility and a 5,000x maximum multiplier, which the FAQ repeats. There are no free spins and the official page does not mention a bonus buy.\n\nIt suits players who like a classic line slot with one clear bonus to chase and who want to set their own line count. Anyone looking for free spins, cascades or a big-multiplier bonus round will find it plain.\n\nThe closest relative is [Hot Chilli Bells 100](/slots/bgaming/hot-chilli-bells-100), which keeps the same theme on 100 fixed lines and adds Chance x2. [Wild Tiger 2](/slots/bgaming/wild-tiger-2) uses the same style of Hold and Win with three random multiplier cells, also medium-low with a 5,000x top win, on 40 lines.\n\nThe honest downside is that almost everything beyond line hits rides on the single Hold & Win, so sessions without six bells stay modest.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "Lower volatility suits longer, steadier sessions",
-    "Second route to big wins via respins or jackpots"
+    "Strong 97% RTP confirmed on the official spec table",
+    "Choose 20, 40, 60, 80 or 100 active lines",
+    "Hold & Win multiplier cells of x2–5, x10 or x15",
+    "15 bells double and 20 bells triple the Hold & Win winnings",
+    "Medium-low volatility suits longer sessions"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "No free spins round at all",
+    "Base game beyond line hits is mostly a wait for six Bonus bells",
+    "More lines push the minimum bet up",
+    "No bonus buy mentioned on the official page"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/HotChilliBells/FUN?server=demo",
   "image": "/thumbs/bgaming/hot-chilli-bells.webp",
@@ -52,8 +57,8 @@
     "https://bgaming.com/games/hot-chilli-bells"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

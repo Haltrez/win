@@ -34,15 +34,19 @@
       "description": "Alternative spin mode and several purchase options."
     }
   ],
-  "review": "A cat explorer in Aztec ruins on a 6x8 cluster grid. Clusters of five or more pay, the reels refill, and wins reveal cell multipliers underneath.\n\nPaw scatters start free spins and then turn into even more volatile symbols, while bonus symbols can trigger surprise events. You can also play in Wild Spin mode or choose from four buy options. 10,000x max and a 97% RTP. It's built on the same idea as Aztec Clusters with more ways to customise it.",
+  "review": "Aztec Irwin is a BGaming slot set among Aztec ruins with what the studio calls pawsome Scatters, and the free demo on this page runs the complete game, so you can see how the dig-up symbols and cell multipliers stack up before you play for money.\n\nThe game uses 6x8 reels with cluster pays: five or more identical symbols touching vertically or horizontally pay and disappear, new symbols fall in, and the sequence continues until no wins remain. Winning clusters mark their cells, and further wins on marked cells add x2 multipliers up to a maximum of x10. In the base game those multipliers vanish once the refills end. After a cluster disappears, the Dig-up feature can place one of four Bonus symbols in the empty cells: a Scatter, a Wild, a Booster that adds +2 to active multiplier cells and +10 to any Wild, or a Destroyer that removes all low symbols without paying them. A Wild landing on a marked cell gains its own x10, rising by x10 for each win it joins, up to x100.\n\nEach reel holds at most one Scatter, and 3, 4, 5 or 6 Scatters award 10, 12, 15 or 20 free spins. The Scatters then turn into Sticky Wilds or x10 cell multipliers for the round, marked cells keep their multipliers until the bonus ends, and 3 or more Scatters retrigger it. Wild Spin costs 20x the stake and starts a base spin with at least one Wild to dig up. The bonus buy costs 100x, 200x, 400x or 800x the bet for 0 to 3 starting Sticky Wilds.\n\nBGaming lists a 97.00% RTP and a 10,000x maximum multiplier, matching our data. Its spec table rates volatility as Low-High, a range rather than a single grade; our data has no volatility rating for this game.\n\nIt suits players who enjoy multipliers that build across one long cascade. It is a poor fit for anyone who wants simple rules.\n\n[Aztec Clusters](/slots/bgaming/aztec-clusters) uses the same 6x8 grid, dig-up feature and 100x to 800x buy ladder, with very high volatility and the same 10,000x ceiling.\n\nThe honest downside is that base-game multipliers disappear after every refill sequence, so most of the game's potential is concentrated in the free spins or the expensive buys.",
   "pros": [
     "Excellent 97.00% RTP – among the highest published",
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "High 10,000x maximum multiplier",
+    "Wild multipliers can climb to x100",
+    "Scatters become Sticky Wilds or x10 cell multipliers in free spins",
+    "Four buy tiers from 100x to 800x with 0–3 starting Sticky Wilds"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Base-game cell multipliers reset after each refill sequence",
+    "Wild Spin costs 20x the stake per spin",
+    "Many interacting symbol types make results hard to follow",
+    "BGaming lists volatility only as a Low-High range"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/AztecIrwin/FUN?server=demo",
   "image": "/thumbs/bgaming/aztec-irwin.webp",
@@ -51,8 +55,9 @@
     "https://bgaming.com/games/aztec-irwin"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
-  "addedAt": "2026-11-09"
+  "addedAt": "2026-11-09",
+  "winType": "Cluster Pays"
 }

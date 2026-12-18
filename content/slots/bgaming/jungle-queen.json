@@ -35,15 +35,19 @@
       "description": "Each level removes the lowest symbol and adds three spins."
     }
   ],
-  "review": "A 20-line jungle ruled by a generous goddess. Mystery butterflies and instant Golden Queen coins worth up to 2,500x keep the base game ticking over.\n\nThe free spins are clever: you start at 1x, and every time you collect enough butterflies the multiplier goes up by one, the lowest-paying symbol disappears for the rest of the round, and you get three more spins. So the reels get richer the longer the bonus runs. High volatility, 10,000x max, 96.15% RTP, bonus about once every 219 spins.",
+  "review": "Jungle Queen is a BGaming slot set in a mystical jungle ruled by a generous goddess, and the free demo on this page runs the complete game, so you can watch the Butterflies and Golden Queen Coins before you play for money.\n\nThe stored data lists 20 paylines; the official page doesn't print a line count. The Wild substitutes for everything except Scatters and Butterflies. Butterfly symbols turn into another symbol, never a Wild or Scatter, after they land, and Butterflies shown above the reels mark the symbols they won't become. The Mystery feature drops Golden Queen Coins onto the reels at random, paying instant prizes of up to 2,500x the stake. That is the top Coin value, not the game's ceiling.\n\nThree Scatters anywhere start 12 free spins. The bonus begins with an x1 multiplier that rises by 1 each time you collect the required number of Butterflies. Every new level also removes the lowest-paying symbol still in play from the remaining spins and adds 3 more spins, so a round that keeps levelling becomes longer, carries a bigger multiplier and has fewer weak symbols. The Buy Bonus purchases the round at a price that adjusts to your bet.\n\nBGaming lists a 96.15% RTP, high volatility and a 10,000x maximum multiplier, matching our data, with cash wins capped at €250,000. The RTP is a little lower than many of the studio's games here.\n\nIt suits players who enjoy a bonus that improves as it goes and instant prizes in the base game. It is a poor fit for anyone wanting low volatility, since much of the value depends on reaching higher Butterfly levels.\n\n[Loki Loot](/slots/bgaming/loki-loot) also builds its free spins around collecting, with prize symbols and retriggers that raise boosts to 2x, 3x and 10x, at medium volatility and a 5,000x ceiling. [Big Atlantis Frenzy](/slots/bgaming/big-atlantis-frenzy) pairs cash-value fish with a choice of reel size, rated medium-high with a 5,000x ceiling.\n\nThe honest downside is that the official page doesn't say how many Butterflies each level needs, so you can't judge from the rules alone how far a round is likely to progress.",
   "pros": [
-    "High 10,000x win ceiling",
+    "High 10,000x maximum multiplier",
+    "Golden Queen Coins pay instant prizes up to 2,500x",
+    "Each multiplier level removes the lowest symbol and adds 3 spins",
+    "Butterfly tracker shows which symbols they won't become",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "High volatility rating from BGaming",
+    "RTP of 96.15% is lower than many BGaming games",
+    "Butterfly count per level isn't stated on the official page",
+    "Only 12 starting free spins"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/JungleQueen/FUN?server=demo",
   "image": "/thumbs/bgaming/jungle-queen.webp",
@@ -52,8 +56,8 @@
     "https://bgaming.com/games/jungle-queen"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

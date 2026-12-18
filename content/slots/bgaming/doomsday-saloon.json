@@ -36,16 +36,19 @@
       "description": "At least one wild is dug up before every spin."
     }
   ],
-  "review": "A post-apocalyptic western cluster slot. Five or more matching symbols touching up, down or sideways pay and vanish, and the gaps refill.\n\nSticky wilds, Boosters and Destroyers can kick in at any moment, which keeps the board unpredictable. Wild Spin guarantees a wild is dug up before each spin, for a higher stake. Very high volatility, 10,000x max and a 97% RTP, with free spins about once every 321 spins. Same DNA as Aztec Clusters, with a wasteland vibe.",
+  "review": "Doomsday Saloon is a BGaming slot set among the ruins of a post-apocalyptic Wild West, and the free demo on this page runs the full game, so you can see how its dig-up modifiers stack before you play for money.\n\nFive or more matching symbols touching vertically or horizontally form a cluster that pays and disappears, and refills continue until no more wins form. Each winning cluster marks its cells, and further wins on marked cells add x2 to their multiplier, up to x10. In the base game they last until the refills end.\n\nAfter a cluster disappears, a Dig-Up can uncover one of four bonus symbols in the empty cells: a scatter, a wild, a Booster or a Destroyer. A Booster upgrades every multiplier on screen, while a Destroyer clears all low symbols without paying them. A wild substitutes for everything except scatters, Boosters and Destroyers, and on a marked cell it gains an x10 multiplier, which rises by x10 for each win it joins, up to x100. Wild Spin is an optional main-game mode in which at least one wild is dug up before the spin starts.\n\nEach reel holds at most one scatter, and three, four, five or six scatters start 10, 12, 15 or 20 free spins. The triggering scatters turn into wilds or x10 cell multipliers. During free spins, wilds stay sticky and marked cells keep their multipliers until the round ends, and three or more scatters retrigger it. Buy Bonus offers a classic round or one starting with 1, 2 or 3 sticky wilds, where permitted.\n\nBGaming lists the RTP at 97.00%, very high volatility and a 10,000x maximum multiplier, matching our data, with a €250,000 cash cap and a release date of 29 April 2025.\n\nIt suits players who like busy cluster games where modifiers interact. It is a poor fit for anyone who wants to follow a game at a glance.\n\n[Aztec Clusters](/slots/bgaming/aztec-clusters) is its closest relative, with the same cell multipliers up to 10x, dig-up modifiers, Wild Spins and sticky-wild bonus buys, and a listed 10,000x max win. [Train Heist Johnny Cash](/slots/bgaming/train-heist-johnny-cash) keeps the Western cluster cascades but adds a Coin Respin and three bonus modes, also listed at 10,000x.\n\nThe honest downside is the complexity: with four dig-up symbols and two multiplier types, it is hard to see why a spin paid what it did.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "High 97.00% RTP published by BGaming",
+    "10,000x maximum multiplier",
+    "Wilds can climb to x100 on marked cells",
+    "Wilds and cell multipliers persist through free spins",
+    "Bonus buy can start with up to three sticky wilds where permitted"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus is rare (about 1 in 321 spins on average)",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Very high volatility",
+    "Many interacting modifiers make wins hard to follow",
+    "Destroyers clear low symbols without paying them",
+    "Cost of the Wild Spin mode isn't printed on the official page"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/DoomsdaySaloon/FUN?server=demo",
   "image": "/thumbs/bgaming/doomsday-saloon.webp",
@@ -54,8 +57,8 @@
     "https://bgaming.com/games/doomsday-saloon"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

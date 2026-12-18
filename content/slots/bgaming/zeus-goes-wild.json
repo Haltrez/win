@@ -35,16 +35,19 @@
       "description": "Three scatters start the bonus; more trios add 10 spins."
     }
   ],
-  "review": "A classic 3x3 Greek game that's easy to pick up – everything pays in threes, including the Zeus wild.\n\nIf two reels match but the third doesn't, a Lightning Respin gives you a second chance, and filling the whole grid with one symbol adds a random multiplier up to 10x. Three scatters give 10 free spins. Medium-low volatility, a small 800x cap, 95.5% RTP. A relaxing, low-stakes game.",
+  "review": "Zeus Goes Wild is a BGaming slot that puts the king of the Greek gods on a classic 3x3 reel set, and the free demo on this page runs the complete game, so you can see how the Lightning Respin and the full-grid multiplier work before you play for money.\n\nThe layout is three reels and three rows with 5 paylines, and BGaming notes that every paying symbol, the Zeus Wild included, pays in threes. The Wild substitutes for everything except Scatters. Two base-game features sit on top of the lines. Lightning Respin kicks in when two reels show matching symbols but no payline wins: the third reel spins again for another chance to complete the line. Multiplier Boost applies when the whole grid fills with the same symbol, and the win is then multiplied at random by x2, x3, x4, x5 or x10.\n\nThree Scatters start 10 free spins. During the round, every further trio of Scatters adds another 10 spins, so the bonus can run on. The official page doesn't describe any extra multiplier inside the free spins and lists no bonus buy, so the round works with the same respin and full-grid rules as the base game.\n\nBGaming's spec table lists a 95.50% RTP, medium-low volatility and an 800x maximum multiplier, all matching our data, with cash wins capped at €240,000. That RTP is on the low side for an online slot, and 800x is a low ceiling.\n\nIt suits players who want a short ruleset, a small grid and a game that leans toward the calmer end of BGaming's range. It is a poor fit for anyone chasing large multipliers or a bonus that builds over many spins.\n\n[Always Up!](/slots/bgaming/always-up) is another compact 3x3 game with five lines and medium-low volatility, but it swaps free spins for crash-style rocket multipliers and a 559x ceiling. [Wild Cash](/slots/bgaming/wild-cash) keeps the same 3x3 and five-line frame but is rated very high volatility, with a 1,059x ceiling and a bonus game that awards a prize between 1x and 999x the bet.\n\nThe honest downside is the ceiling: even when the grid fills with one symbol and the x10 boost lands, the game stops at 800x the stake, so the upside is limited for a slot built around a god of thunder.",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Bonus lands relatively often (about 1 in 114 spins on average)",
+    "Lightning Respin gives a second chance when two reels match but no line wins",
+    "Full-grid Multiplier Boost of x2 to x10",
+    "Free spins retrigger with 10 more spins per Scatter trio",
+    "Medium-low volatility rating from BGaming",
     "Full game playable in the official free demo"
   ],
   "cons": [
     "Below-average 95.50% RTP",
-    "Modest 800x max win",
-    "Short-session results can differ widely from the RTP"
+    "Low 800x maximum multiplier",
+    "Only 5 paylines on a 3x3 grid",
+    "No bonus buy or extra free spins multiplier on the official page"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/ZeusGoesWild/FUN?server=demo",
   "image": "/thumbs/bgaming/zeus-goes-wild.webp",
@@ -53,8 +56,8 @@
     "https://bgaming.com/games/zeus-goes-wild"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -35,15 +35,20 @@
       "description": "Double your bonus odds or buy free spins where permitted."
     }
   ],
-  "review": "A duck shop on BGaming's nine-level Merge Up system. Clusters of colourful ducks pay, then merge up level by level towards the King Duck.\n\nScatters launch free spins, where marked cells hold multipliers from 2x right up to 128x. Chance x2 doubles your bonus odds. Very high volatility, 5,000x max and a 97.25% RTP – one of the best returns anywhere. Free spins about once every 276 spins. Cute theme, demanding engine.",
+  "review": "Lucky Ducky is a BGaming slot that runs the studio's MergeUP cluster engine through a duck shop, and the free demo on this page runs the complete game, so you can watch the ducks climb the levels and see how the bonus multipliers build before you play for money.\n\nWins come from clusters. Four or more identical symbols touching vertically or horizontally form a winning cluster, and after it pays, its symbols merge one level up. There are nine symbol levels, topped by the King Duck, and the payout depends on both the level of the merging symbols and how many there are. The Scatter is itself the ninth-level symbol: it can drop anywhere on the reels or be formed by merging eighth-level symbols, so a long merging chain can create the trigger for the bonus.\n\nFour, five or six or more Scatters start 15, 18 or 20 free spins. During the round, any cell where a winning cluster forms is marked. The next win in a marked cell gives it an x2 multiplier, and each further win there raises it by another x2, up to x128. Four, five or six or more Scatters in a single bonus spin add 5, 8 or 10 more spins, so the marked cells have time to grow.\n\nTwo optional extras sit on top. Chance x2 slightly raises the bet and doubles your chances of activating the bonus, while the Buy Bonus buys a round of free spins outright at a price that follows your bet. The two cannot be used together.\n\nBGaming's spec table matches our data: a 97.25% RTP, very high volatility and a 5,000x maximum multiplier, also stated in the FAQ.\n\nIt suits players who enjoy cluster games and like watching a board build towards something. The cute theme hides a demanding game, though, and players on a small budget who want steady returns should look elsewhere.\n\nThe template is the studio's original [Merge Up](/slots/bgaming/merge-up), with the same nine-level merging idea, very high volatility and 5,000x top win. [Lucky 8 Merge Up](/slots/bgaming/lucky-8-merge-up) uses the same engine on a 6x6 grid with the same ceiling, so the choice between them is mostly about theme.\n\nThe honest downside is that the cell multipliers only exist in free spins, so the base game is mostly about merging towards Scatters rather than paying big on its own.",
   "pros": [
-    "Excellent 97.25% RTP – among the highest published",
-    "Full game playable in the official free demo"
+    "High 97.25% RTP on the official spec table",
+    "Nine-level merging can create the Scatter itself",
+    "Free spins cell multipliers double up to x128",
+    "Bonus retriggers add 5, 8 or 10 spins",
+    "Chance x2 and Buy Bonus options"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility behind a cute theme",
+    "Cell multipliers only appear in free spins",
+    "Needs four or more Scatters to start the bonus",
+    "Chance x2 and Buy Bonus cannot be combined",
+    "Plays much like other Merge Up games"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/LuckyDucky/FUN?server=demo",
   "image": "/thumbs/bgaming/lucky-ducky.webp",
@@ -52,8 +57,8 @@
     "https://bgaming.com/games/lucky-ducky"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

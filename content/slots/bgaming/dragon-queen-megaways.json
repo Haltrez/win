@@ -16,7 +16,8 @@
     "multipliers",
     "free-spins",
     "bonus-buy",
-    "ante-bet"
+    "ante-bet",
+    "cascades"
   ],
   "themes": [
     "fantasy"
@@ -35,16 +36,19 @@
       "description": "Double your bonus odds or buy it where permitted."
     }
   ],
-  "review": "A fantasy battle on Megaways reels, where crown wilds carry a 2x multiplier.\n\nThe bonus opens with a Wheel of Fortune that sets two things: how many free spins you get (5 to 15) and one multiplier, from 2x to 25x, that applies to every win in the round. That first spin of the wheel decides a lot. Very high volatility, 6,000x max and 96.75% RTP. Free spins about once every 136 spins. Same engine as Lady Wolf Moon Megaways.",
+  "review": "Dragon Queen Megaways is a BGaming slot that answers a dragon queen's call to battle on Megaways reels, and the free demo on this page runs the full game, so you can watch the Wheel of Fortune set up a bonus before you play for money.\n\nReel heights change on each spin, and so does the number of ways. An extra horizontal reel above the main reels adds more ways and fills from right to left. After every spin, winning combinations pay and the winning symbols disappear. The remaining symbols fall, new ones drop in from above, and refills keep going as long as new wins form. Crown wilds appear only on reels 2–5 and on the top reel, always carry an x2 multiplier and substitute for everything except scatters.\n\nScatters can land on any reel, and three or more pay anywhere and start free spins. A Wheel of Fortune then randomly sets both the number of spins, from 5 to 15, and one multiplier from x2 to x25 that applies to every win in the round. Three or more scatters during free spins turn another wheel, and its values are added to the current ones, so a retrigger can lengthen the round and raise the multiplier at once. BGaming says the number of retriggers is potentially unlimited until the 6,000x max win is reached.\n\nChance x2 doubles the chances of free spins for a slightly higher bet, and Buy Bonus purchases the round where permitted; only one can be active.\n\nBGaming lists the RTP at 96.75%, very high volatility and a 6,000x maximum multiplier, all matching our data, with a €240,000 cash cap and a release date of 24 June 2025.\n\nIt suits players who like a bonus whose value is set up front and can then grow through retriggers. It is less suited to anyone who wants more in the base game than x2 wilds and refills.\n\n[Lady Wolf Moon Megaways](/slots/bgaming/lady-wolf-moon-megaways) is the closest sibling, with Megaways refills, x2 wilds, a Wheel of Fortune that decides the spins and multiplier, and the same 6,000x listed ceiling. [Magic Mummy Megaways](/slots/bgaming/magic-mummy-megaways) also cascades, but its bonus boosters multiply together, with a listed 5,000x max win.\n\nThe honest downside is that the wheel decides most of the bonus: a short round with a low multiplier leaves little to work with unless more scatters arrive.",
   "pros": [
-    "Above-average 96.75% RTP",
-    "Bonus lands relatively often (about 1 in 136 spins on average)",
-    "Full game playable in the official free demo"
+    "Wheel of Fortune sets 5–15 spins and an x2–x25 multiplier for the whole round",
+    "Retrigger wheels add their spins and multiplier to the current ones",
+    "Wilds always carry an x2 multiplier",
+    "Extra top reel adds more ways",
+    "Above-average 96.75% RTP published by BGaming"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility",
+    "Bonus value depends heavily on a single wheel result",
+    "Base game offers only x2 wilds and refills",
+    "Chance x2 and Buy Bonus can't be used together"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/DragonQueenMegaways/FUN?server=demo",
   "image": "/thumbs/bgaming/dragon-queen-megaways.webp",
@@ -53,8 +57,8 @@
     "https://bgaming.com/games/dragon-queen-megaways-tm"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

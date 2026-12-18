@@ -14,7 +14,8 @@
     "ways",
     "expanding-wilds",
     "respins",
-    "progressive-multiplier"
+    "progressive-multiplier",
+    "bonus-buy"
   ],
   "themes": [
     "animals"
@@ -33,13 +34,18 @@
       "description": "Non-winning respins raise a multiplier that can reach 1,024x."
     }
   ],
-  "review": "A lion king defends his pride on 243 ways. The lion wild expands over his whole reel whenever he lands.\n\nIf he doesn't make a win, he kicks off a respin round instead – and every respin without a win raises a multiplier that can reach 1,024x. So a miss in the base game isn't wasted; it sets up the bonus. Medium-high volatility, a 15,360x max and 96% RTP. A clever twist.",
+  "review": "Golden Pride is a BGaming slot about a lion king defending his realm, and the free demo on this page runs the complete game, so you can see how its one big feature, a respin round with a climbing multiplier, plays out before you stake anything.\n\nEverything revolves around the Expanded Wild Lion. When it lands, it expands to cover its whole reel and substitutes for all other symbols. It then does one of two things: it either completes a winning combination, or it triggers the bonus game, a respin round in which it stays sticky until the round ends.\n\nThe respin round is where the game's ceiling comes from. A progress bar starts at x1, and every respin that does not produce a win raises the multiplier, up to a limit of x1,024. The round keeps going until a winning combination appears, and the multiplier reached at that point is applied to that win. A miss is therefore not wasted inside the bonus: each blank respin raises the stake of the one that eventually pays.\n\nThere is also a Buy Bonus with three options, depending on whether you want the Expanded Wild to drop on reels 1 to 3, on reel 4 or on reel 5. The minimum price is shown under the button and adjusts with the bet.\n\nBGaming's spec table lists a 96% RTP, medium-high volatility and a 15,360x maximum multiplier, which the FAQ repeats, and all three match our data.\n\nIt suits players who like a single, clear feature with a large ceiling and enjoy the tension of a multiplier that grows on misses. It is less suited to anyone who wants free spins, collecting mechanics or a busy base game, because outside the lion there is little going on.\n\n[Dragon’s Gold 100](/slots/bgaming/dragons-gold-100) also leans on an expanding wild, but spreads it over 100 lines with a 3,000x cap and no respin multiplier. [Catdiana](/slots/bgaming/catdiana) is another medium-high BGaming game on five reels, with free spins and jackpots instead and a smaller 2,500x top win.\n\nThe honest downside is that a respin round which hits a win on its first or second spin barely uses the multiplier, so the bonus can end small as easily as it can end huge.",
   "pros": [
-    "High 15,360x win ceiling",
-    "Full game playable in the official free demo"
+    "15,360x maximum multiplier confirmed by BGaming",
+    "Respin multiplier climbs on every losing respin, up to x1,024",
+    "Lion wild stays sticky through the respin round",
+    "Buy Bonus lets you choose the reel the wild drops on"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Only one real feature; no free spins",
+    "A quick win in the respin round leaves the multiplier low",
+    "No base-game features besides the lion wild",
+    "Average 96% RTP next to many BGaming releases"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/GoldenPride/FUN?server=demo",
   "image": "/thumbs/bgaming/golden-pride.webp",
@@ -48,8 +54,8 @@
     "https://bgaming.com/games/golden-pride"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }
