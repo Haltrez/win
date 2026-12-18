@@ -15,7 +15,9 @@
     "ways",
     "multipliers",
     "free-spins",
-    "bonus-buy"
+    "bonus-buy",
+    "cascades",
+    "ante-bet"
   ],
   "themes": [
     "animals",
@@ -35,16 +37,20 @@
       "description": "A random 2x–25x multiplier applies to all free spins wins."
     }
   ],
-  "review": "The buffalo on a Megaways grid, with an extra horizontal reel on top for even more ways. The buffalo wild carries a 2x multiplier every time.\n\nIn free spins, a random multiplier from 2x to 25x is picked at the start and applies to every win for the whole round – so that first draw sets the mood. Very high volatility, 6,000x max and 96.75% RTP, with free spins around once every 136 spins, more often than the original.",
+  "review": "Savage Buffalo Spirit Megaways is a BGaming slot that moves the original buffalo game onto a Megaways grid with an extra reel on top, and the free demo on this page runs the complete game, so you can see how the free spins multiplier is drawn before playing for money.\n\nBGaming's page doesn't list the reel count or maximum ways. Above the main reels sits a horizontal extra reel that fills right to left, the opposite direction to the main reels, adding more ways to win. After every win the winning symbols disappear, the rest drop down and new ones fall in from above, repeating until no new win forms. The buffalo wild appears on reels 2 to 5 and on the extra reel, substitutes for everything except the scatter, and doubles any win it completes.\n\nScatters land only on reels 2 to 6 and the extra reel, and three or more start free spins. The round begins with two random draws: a number of spins between 5 and 15, and a multiplier between 2x and 25x that applies to every win in the round. Three or more scatters during free spins retrigger another random set of spins and a multiplier. The round ends early once wins reach 6,000x the bet, and everything is paid out.\n\nChance x2 slightly raises the bet for more chances at free spins, and Buy Bonus purchases a random number of free spins with a random multiplier at the price shown. They can't be active together.\n\nBGaming lists a 96.75% RTP, very high volatility and a 6,000x maximum multiplier, all matching our data.\n\nIt suits players who like a bonus decided up front, where the multiplier draw shapes the whole round. It is a weaker fit for anyone who prefers multipliers that climb, because this one is set when the round starts rather than growing with each win.\n\n[Savage Buffalo Spirit](/slots/bgaming/savage-buffalo-spirit) is the original: 10 lines, 15 free spins with every win tripled, and a 4,684x ceiling at the same very high volatility. [Aztec Magic Megaways](/slots/bgaming/aztec-magic-megaways) is BGaming's other very high volatility Megaways game, where wild multipliers combine instead and the top win reaches 12,960x.\n\nThe honest downside is how much rests on two random draws. A short spin count paired with a 2x multiplier can make a bonus feel finished before it has started.",
   "pros": [
-    "Above-average 96.75% RTP",
-    "Bonus lands relatively often (about 1 in 136 spins on average)",
-    "Full game playable in the official free demo"
+    "Free spins multiplier of 2x–25x applies to every win in the round",
+    "Retriggers add another random set of spins and a multiplier",
+    "Extra top reel adds winning ways",
+    "Buffalo wild doubles every win it completes",
+    "Refills after wins can chain several payouts in one spin"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Random 5–15 spin count can produce a short bonus",
+    "Free spins stop once wins reach 6,000x the bet",
+    "Very high volatility",
+    "Reel count and maximum ways aren't stated on the official page",
+    "Chance x2 and Buy Bonus can't be combined"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/SavageBuffaloSpiritMegaways/FUN?server=demo",
   "image": "/thumbs/bgaming/savage-buffalo-spirit-megaways.webp",
@@ -55,8 +61,8 @@
     "https://bgaming.com/games/savage-buffalo-spirit-megaways-tm"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

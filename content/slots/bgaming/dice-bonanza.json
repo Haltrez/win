@@ -14,7 +14,9 @@
     "pay-anywhere",
     "tumble",
     "multipliers",
-    "free-spins"
+    "free-spins",
+    "bonus-buy",
+    "ante-bet"
   ],
   "themes": [
     "classic"
@@ -33,16 +35,20 @@
       "description": "Four scatters start free spins where multiplier symbols land with random values from 2x to 100x."
     }
   ],
-  "review": "Dice instead of fruit, but it plays exactly like a Bonanza game: symbols pay anywhere, and it's how many matching dice are showing that counts. Winners drop out and new dice fall in, so one spin can chain.\n\nFour scatters trigger free spins, where a multiplier symbol can land worth anything from 2x to 100x. High volatility, a 15,000x max and 95.97% RTP. Easy rules, big ceiling – the bonus is very much the main event.",
+  "review": "Dice Bonanza is a BGaming slot that swaps the usual fruit for dice on a pay-anywhere grid, and the free demo on this page runs the complete game, so you can watch the refills and bonus multipliers before playing for money.\n\nBGaming's intro jokes that winnings in a dice game depend on a single die, while this slot has dozens of them. The rules are the familiar Bonanza ones. Symbols pay anywhere: the total number of matching dice at the end of a spin decides the win. Winning dice are removed, the empty cells fill from above, and refills continue without limit until no new win appears. Wins from one base spin are credited once all the refills are done. The official page doesn't print the grid size, and our data doesn't store one.\n\nFour, five or six scatters anywhere start 10, 20 or 30 free spins, and three or more scatters during the round add five more. Multiplier symbols worth 2x to 100x land only in free spins. They stay on screen until the refill sequence ends, then their values are added together and multiply that sequence's total win.\n\nThe page also lists Chance x2, which slightly increases the bet to improve the chance of free spins, and Buy Bonus, which starts free spins at the price on the button. The two can't run at the same time.\n\nBGaming lists a 95.97% RTP, high volatility and a 15,000x maximum multiplier, all matching our data.\n\nIt suits players who like the pay-anywhere format and want one of the larger ceilings in it. It doesn't suit anyone looking for base-game multipliers or a bonus that builds a running total, since multipliers here appear only in free spins and are summed per refill sequence.\n\n[Bonanza Billion](/slots/bgaming/bonanza-billion) shares the structure, the high volatility, the 15,000x ceiling and the same return, with a fruit-and-sweets theme. [Izzi Art](/slots/bgaming/izzi-art) uses the same rules with a modern-art theme and a 10,200x top.\n\nThe honest downside is the return: 95.97% sits a little under the 96% mark, and the dice theme adds nothing to the rules, so this is the standard Bonanza game in different clothes rather than a new mechanic.",
   "demoUrl": "https://demo.bgaming-network.com/play/DiceBonanza/FUN?server=demo",
   "pros": [
-    "Very high 15,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Large 15,000x maximum multiplier",
+    "Up to 30 free spins, plus five-spin retriggers",
+    "2x–100x multipliers added together per refill sequence",
+    "Refills continue without limit from a single spin",
+    "Chance x2 and Buy Bonus options"
   ],
   "cons": [
-    "Slightly below-average 95.97% RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "95.97% RTP is slightly below average",
+    "Multipliers only appear in free spins",
+    "Dice theme adds nothing beyond the standard Bonanza rules",
+    "Grid size isn't stated on the official page"
   ],
   "image": "/thumbs/bgaming/dice-bonanza.webp",
   "related": [],
@@ -50,8 +56,8 @@
     "https://bgaming.com/games/dice-bonanza"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-10"
 }

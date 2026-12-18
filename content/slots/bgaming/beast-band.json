@@ -12,7 +12,12 @@
   "mechanics": [
     "paylines",
     "free-spins",
-    "hold-and-win"
+    "hold-and-win",
+    "bonus-buy",
+    "ante-bet",
+    "respins",
+    "jackpot",
+    "multipliers"
   ],
   "themes": [
     "music",
@@ -29,17 +34,22 @@
     },
     {
       "name": "Disk bonus",
-      "description": "Six or more CD symbols trigger a separate bonus game."
+      "description": "6+ Disk symbols start a bonus with Disk values from 1x to 20x; filling every cell pays the 1,000x Mega Jackpot."
     }
   ],
-  "review": "A five-piece animal rock band on 25 lines. VIP concert tickets are the scatters, and three on reels 1, 3 and 5 give you eight free spins where all the low-paying symbols are gone – only premiums land, and retriggers are unlimited.\n\nThere's a second route too: six or more CD symbols start a separate disk bonus. Having two different bonuses keeps sessions varied, and those premium-only free spins can stack up big line wins. Medium-high volatility, 7,500x max and a strong 96.88% RTP.",
+  "review": "Beast Band is a BGaming slot about an animal rock band with two separate bonuses, and the free demo on this page runs the full game, so you can try both the free spins and the Disk Respin before playing for money.\n\nOur data lists 25 paylines; the official page doesn't print the line count or the grid. BGaming's intro casts the band as performers for an appreciative audience, and the page goes straight to the features. The wild substitutes for every symbol except scatters and Disk symbols.\n\nThree scatters on reels 1, 3 and 5 in one base spin start eight free spins with all low-paying symbols removed. Three scatters during the round retrigger it, and BGaming says the number of retriggers is unlimited.\n\nThe second bonus is the Disk Respin. Six or more Disk symbols trigger it, after which only Disk symbols worth 1x to 20x the bet can land. You start with three respins, and each new Disk retriggers the respins. All Disks stay in place until the end, and a Collect symbol adds up the values of every Disk on screen. Filling a whole row or column earns a random 2x to 100x multiplier on those Disks at the end of the round, and filling every cell wins the Mega Jackpot of 1,000x the bet.\n\nBuy Bonus offers either feature at the prices shown, and Chance x2.5 slightly raises the bet for more chances at free spins or the Disk Respin. They can't be active at the same time.\n\nBGaming lists a 96.88% RTP, medium-high volatility and a 7,500x maximum multiplier, matching our data.\n\nIt suits players who want variety, with a free spins round and a hold-and-win style round sharing the same reels. It suits less those who want one focused feature or multipliers in the base game.\n\n[Elvis Frog in Vegas](/slots/bgaming/elvis-frog-in-vegas) is the natural comparison: another music-themed 25-line game with a coin respin and medium-high volatility, but a 2,500x top. [Royal High-Road](/slots/bgaming/royal-high-road) also pairs premium-only free spins with a coin respin, at very high volatility.\n\nThe honest downside is that the free spins are plain next to the Disk Respin. The page describes eight spins with no multipliers, so the round depends on premium line wins and retriggers.",
   "pros": [
-    "Above-average 96.88% RTP",
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Two separate bonuses: premium-only free spins and the Disk Respin",
+    "Unlimited free spins retriggers",
+    "Filled rows or columns add a 2x–100x multiplier in the Disk Respin",
+    "Mega Jackpot of 1,000x the bet for a full grid of Disks",
+    "Buy Bonus for either feature"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Free spins have no multipliers on the official page",
+    "The Mega Jackpot needs every cell filled with Disks",
+    "Chance x2.5 raises the cost of every spin",
+    "Grid and line count aren't printed on the official page"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BeastBand/FUN?server=demo",
   "image": "/thumbs/bgaming/beast-band.webp",
@@ -48,8 +58,8 @@
     "https://bgaming.com/games/beast-band"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

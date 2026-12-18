@@ -34,18 +34,22 @@
     },
     {
       "name": "Accumulating free spins",
-      "description": "Thor collects multipliers into a running total for the bonus."
+      "description": "In the free spins round, multipliers accumulate."
     }
   ],
-  "review": "Thor as the god of multipliers, next to Yggdrasil on a pay-anywhere gem grid with refilling reels. Multipliers can land in the base game too, and those in the same spin add together.\n\nIn free spins, Thor collects every multiplier and applies the running total to wins, so a long bonus can build something big. Very high volatility, a 5,000x max and a 97.17% RTP – one of the best around. Free spins land about once every 163 spins, more often than the Bonanza games.",
+  "review": "Gemhalla is a BGaming slot that casts Thor as the god of multipliers on a pay-anywhere gem grid, and the free demo on this page runs the complete game, so you can see how multipliers behave in the base game and the bonus before playing for money.\n\nWins work the Bonanza way. The total number of the same symbol at the end of a spin decides the win, winning symbols disappear and new ones fill the gaps, and refills continue without limit until nothing new wins. Wins from a base spin are credited after all refills. The official page doesn't print the grid size.\n\nMultiplier symbols worth 2x to 500x can land in both the base game and free spins. In the base game, if several land in one spin and a win forms, their values are added together and applied to that spin's total win.\n\nFour or more scatters on any reel start 15 free spins, and three or more in one spin during the round retrigger it. Here the multipliers accumulate. Whenever a winning spin includes multiplier symbols, their values join a running total, and every later win uses the current multipliers plus everything gathered before. That running total is the heart of the game.\n\nBuy Bonus purchases free spins for 100 times the bet, with the trigger on the next spin. Chance x2 raises the bet by 25% to improve the chance of landing scatters. The two can't run together.\n\nThe official page lists a 97.17% RTP, very high volatility and a 5,000x maximum multiplier, all matching our data. That RTP is among the higher ones in BGaming's range on this site.\n\nIt suits players who like a bonus that builds, where a large early multiplier carries through the rest of the round. It suits less those who want a big headline number, since the ceiling is lower than many pay-anywhere games here.\n\n[Gemhalla Xtreme](/slots/bgaming/gemhalla-xtreme) is the sequel, with Golden Shield multipliers up to 1,000x and a 10,000x top at the same very high volatility. [Bonanza Trillion](/slots/bgaming/bonanza-trillion) also builds multipliers across its free spins, at high volatility with the same 5,000x ceiling.\n\nThe honest downside is the cap. Because multipliers accumulate, a strong bonus can run into the 5,000x limit, and in the base game a multiplier symbol only counts when the same spin also produces a win.",
   "pros": [
-    "Excellent 97.17% RTP – among the highest published",
-    "Full game playable in the official free demo"
+    "97.17% RTP",
+    "Multipliers from 2x to 500x in both the base game and free spins",
+    "Free spins multipliers accumulate for the whole round",
+    "Buy Bonus at a stated 100x the bet",
+    "15 free spins with retriggers on three scatters"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility",
+    "5,000x cap limits what a strong accumulated bonus can pay",
+    "Chance x2 adds 25% to every spin",
+    "Base-game multipliers only count when the spin also wins"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/Gemhalla/FUN?server=demo",
   "image": "/thumbs/bgaming/gemhalla.webp",
@@ -54,8 +58,8 @@
     "https://bgaming.com/games/gemhalla"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -9,6 +9,16 @@ classics.
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-18
+- bgaming/maneki-88-fortunes
+- bgaming/izzi-art
+- bgaming/savage-buffalo-spirit-megaways
+- bgaming/luck-and-magic
+- bgaming/dice-bonanza
+- bgaming/beast-band
+- bgaming/gemhalla
+- bgaming/savage-buffalo-spirit
+- bgaming/lucky-crew
+- bgaming/royal-high-road
 - bgaming/carnival-bonanza
 - bgaming/fortuna-trueways
 - bgaming/voodoo-people

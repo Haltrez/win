@@ -14,7 +14,8 @@
     "paylines",
     "multipliers",
     "free-spins",
-    "bonus-buy"
+    "bonus-buy",
+    "sticky-wilds"
   ],
   "themes": [
     "pirates"
@@ -25,22 +26,26 @@
       "description": "Wilds on reels 2–4 get 2x or 3x multipliers."
     },
     {
-      "name": "Steering-wheel spins",
-      "description": "The ship's wheel sets the number of free spins."
+      "name": "Wheel of Fortune spins",
+      "description": "A Wheel of Fortune picks 9 to 27 free spins."
     },
     {
       "name": "Bonus buy",
       "description": "Buy free spins where permitted."
     }
   ],
-  "review": "A 20-line pirate game where the Jolly Roger's crossed bones are wild multipliers. Wilds land on reels 2, 3 and 4 and randomly get a 2x or 3x, which applies to every line they're on.\n\nThree compass scatters trigger free spins – but first, the captain spins the ship's wheel to decide how many you get. Very high volatility, 3,525x max and 95.98% RTP. Same setup as Penny Pelican.",
+  "review": "Lucky Crew is a BGaming slot that sends a pirate crew after treasure with multiplier wilds and a wheel that sets the free spins count, and the free demo on this page runs the complete game, so you can try the wheel before playing for money.\n\nOur data lists 20 paylines; BGaming's page doesn't print the line count. Wilds appear only on reels 2, 3 and 4 and substitute for everything except the scatter. Each wild that lands randomly gets a 2x or 3x multiplier, which applies to every winning line it is part of, and when more than one wild joins a win, their multipliers are added together.\n\nThree scatters on reels 1, 3 and 5 start free spins. Before the round begins, a Wheel of Fortune picks the number of spins, anywhere from 9 to 27. During free spins every wild on reels 2, 3 and 4 becomes sticky and stays in place until the end, keeping the same 2x or 3x it landed with. There is no retrigger, so the wheel alone decides the length of the round. Buy Bonus purchases free spins at the price shown, with the trigger on the next spin, and the button is switched off during the bonus.\n\nThe official page lists a 95.98% RTP, very high volatility and a 3,525x maximum multiplier, all matching our data.\n\nThe sticky wilds are what make the bonus work: each one that lands stays in play for every remaining spin, and wilds in the same win add their multipliers. It suits players who like a bonus that visibly builds across the round. It suits less those who want retriggers or a higher ceiling.\n\n[Penny Pelican](/slots/bgaming/penny-pelican) is a close relative: 20 lines, multiplier wilds on reels 2 to 4 that add together, free spins from three bonus symbols on reels 1, 3 and 5, very high volatility and the same 3,525x top, so pick between them on theme. [Savage Buffalo Spirit](/slots/bgaming/savage-buffalo-spirit) is the alternative with fixed multipliers instead of random ones.\n\nThe honest downside is the return. A 95.98% RTP is below many BGaming games here, and with no retriggers, a low result on the wheel can't be extended once the round starts.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Wilds carry a random 2x or 3x and add together in a win",
+    "Wilds become sticky for the whole free spins round",
+    "Wheel of Fortune awards 9 to 27 free spins",
+    "Buy Bonus for direct access to free spins"
   ],
   "cons": [
-    "Below-average 95.98% RTP",
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "95.98% RTP is below average",
+    "No free spins retrigger",
+    "Wilds only land on reels 2, 3 and 4",
+    "Very high volatility with a 3,525x ceiling"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/LuckyCrew/FUN?server=demo",
   "image": "/thumbs/bgaming/lucky-crew.webp",
@@ -49,8 +54,8 @@
     "https://bgaming.com/games/lucky-crew"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

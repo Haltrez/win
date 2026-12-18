@@ -31,14 +31,18 @@
       "description": "Purchase the bonus where permitted."
     }
   ],
-  "review": "No spinning reels here – face-down cards flip over after each spin, like a magician deciding your fate. Five lines.\n\nIn the bonus you pick one of five face-down cards. The others flip first, then yours reveals the multiplier applied to your bet. One of BGaming's most unusual presentations, even if the maths is close to its other 3x3 bonus games. Very high volatility, 1,059x max, 96.23% RTP.",
+  "review": "Luck & Magic is a BGaming slot with a magician's theme, a pick-a-card bonus and only five paylines, and the free demo on this page runs the full game, so you can try the card pick for yourself before playing for money.\n\nBGaming's official page keeps the description short. It doesn't print the grid size, and the five paylines come from our stored data. The page lists just three features: the Bonus symbol, the Bonus game and Buy Bonus. There are no free spins, cascades or collect mechanics described, so the whole game is built around one bonus.\n\nThree Bonus symbols on reels 1, 2 and 3 start the Bonus game. Five face-down cards appear and you choose one. Your card turns face up first and reveals the multiplier applied to your bet, then the remaining cards turn over too, showing their own multipliers. A Buy Bonus button takes you straight to the card pick at the price shown, adjusting automatically with your bet.\n\nThe page lists a 96.23% RTP, very high volatility and a maximum multiplier of 1,059x, matching our data. BGaming's FAQ gives the same 1,059x figure.\n\nThat pairing is unusual: very high volatility with a top win that is modest by the studio's standards, so the game is really about a single card reveal rather than a long feature with a huge ceiling. Players who like short, simple rounds with one clear moment of tension will get the most from it. Anyone after free spins, multiplier chains or five-figure maximums should look elsewhere.\n\n[Wild Cash](/slots/bgaming/wild-cash) is the closest relative on the site: also five paylines, very high volatility, a single bonus started by three symbols on the first three reels, and the same 1,059x ceiling. [Wild Cash x9990](/slots/bgaming/wild-cash-x9990) keeps the compact format at very high volatility but raises the top win to 10,490x.\n\nThe honest downside is how little happens between bonuses. There is one feature, and until three Bonus symbols line up across the first three reels, every spin is an ordinary five-line result with nothing else to watch for.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Simple pick-one-of-five card bonus",
+    "All five cards are revealed after your pick",
+    "Bonus trigger is just three symbols on reels 1, 2 and 3",
+    "Buy Bonus for direct access to the card pick"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Modest 1,059x max win",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Modest 1,059x maximum for a very high volatility game",
+    "No free spins or other features beyond the card bonus",
+    "Official page doesn't state the grid size",
+    "Very high volatility on a game with a low ceiling"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/LuckAndMagic/FUN?server=demo",
   "image": "/thumbs/bgaming/luck-and-magic.webp",
@@ -47,8 +51,8 @@
     "https://bgaming.com/games/luck-magic"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }
