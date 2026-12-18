@@ -13,7 +13,8 @@
     "jackpot",
     "respins",
     "grid-expansion",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy"
   ],
   "themes": [
     "asian",
@@ -33,16 +34,20 @@
       "description": "Up to three more spins after the respins run out."
     }
   ],
-  "review": "One of Wazdan's oddest layouts: one main reel surrounded by smaller ones, with an Asian prosperity theme. Magic Coins on the corner reels switch on extra reels, so the play area grows as you spin.\n\nThe Ox Bonus runs on 25 reels with a 2,500x Grand. Extra Lives can add up to three more spins after your respins run out, which really matters in a round like this. High volatility, 96.21% RTP.",
+  "review": "Ox Coin is a Wazdan slot from the Coins series with one of the studio's most unusual layouts, and the free demo linked from this page opens it on Wazdan's own site, so you can see how the reel grid grows before you stake anything.\n\nWazdan describes the game as one main reel combined with a unique grid, and the game sheet lists 17 reels and no paylines. The theme is Asian-inspired, with the ox standing for strength and prosperity. Magic Coin symbols appear on the corner reels and activate additional reels, creating a larger layout to play on, so the shape of the game changes as Magic Coins land.\n\nThe Ox Bonus is the main feature: a bonus round played on 25 reels, with a Grand Jackpot of 2,500x the player's bet at the top. Extra Lives give up to three more spins in the bonus after the respins are used up, which matters in a respin round where one more symbol can change the result. The page doesn't say how the Ox Bonus is triggered or which lower jackpots exist.\n\nChance Level lets players select from three multiplier options, each affecting the probability of activating the bonus round. The feature list also names Cash Out, Buy Feature, Volatility Levels and Ultra Fast Mode, but the page gives no description of Cash Out or of the buy.\n\nThe official page matches the stored numbers: 96.21% RTP, high volatility and a 2,500x maximum win.\n\nIt suits players who already like Coins games and want a layout with more to watch in the base game. It is a weaker fit for anyone who wants line wins or a fixed grid, and the high volatility means sessions can swing hard.\n\n[Throne of Elements: Platinum](/slots/wazdan/throne-of-elements-platinum) is the closest comparison: Guardian symbols there also unlock extra reels, its bonus also uses a 25-reel grid and the Grand is the same 2,500x. [One Coin](/slots/wazdan/one-coin) goes the other way, playing on a single reel with medium volatility and a 500x top prize.\n\nThe honest downside is that the official page explains the layout better than the bonus: you get the 25-reel size, Extra Lives and the 2,500x Grand, but no trigger rules or jackpot tiers, so the in-game rules are needed to judge the Chance Level options.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/ox-coin",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Magic Coins on the corner reels open up extra reels",
+    "Ox Bonus expands play to 25 reels",
+    "Extra Lives add up to three spins after the respins run out",
+    "Chance Level offers three multiplier options for bonus odds"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "High volatility with a 2,500x ceiling",
+    "Official page gives no bonus trigger or lower jackpot details",
+    "Cash Out is listed but not explained",
+    "Unusual main-reel layout takes a few spins to read"
   ],
   "image": "/thumbs/wazdan/ox-coin.webp",
   "related": [],
@@ -50,8 +55,8 @@
     "https://wazdan.com/games/ox-coin"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

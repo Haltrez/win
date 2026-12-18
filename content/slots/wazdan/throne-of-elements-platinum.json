@@ -14,7 +14,9 @@
     "respins",
     "money-collect",
     "grid-expansion",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "fantasy"
@@ -33,16 +35,20 @@
       "description": "The top prize of the Hold the Jackpot bonus."
     }
   ],
-  "review": "Elemental Hold the Jackpot on a 25-reel grid where reels unlock as you play. Guardian symbols on the middle row stick and switch on extra reels, so the grid grows during a session.\n\nCash Infinity symbols lock in until the bonus ends. A Cash Out timer turns Mystery Cash into instant payouts, and Chance Level multiplies the stake by up to 10x. 2,500x Grand, high volatility, 96.15% RTP. Good if you like progression over line wins.",
+  "review": "Throne of Elements: Platinum is a Wazdan slot built around a Hold the Jackpot bonus on a grid that unlocks as you play, and the free demo linked from this page opens it on Wazdan's own site, so you can watch the reels open up before you play for money.\n\nThe game sheet lists 25 reels and no paylines. Not all of them are live from the start: Guardian symbols appear on the middle row, stay sticky throughout the game and activate additional reels, which Wazdan calls the core progression mechanic. The page also describes a Cash Out timer, where Mystery Cash symbols convert into instant payouts once a countdown reaches zero, so there are payouts outside the bonus as well.\n\nAccording to the official page, Hold the Jackpot is triggered via the central reel or by Guardian collection across the middle row. The bonus runs on the full 25-reel grid with sticky symbols and respins, and Cash Infinity value symbols stay locked until the end of the round, adding to the final total. The top prize is a 2,500x Grand Jackpot. The page doesn't give exact symbol counts or how many respins the round starts with.\n\nChance Level is a configurable bet multiplier offering up to a 10x stake increase, which raises the probability of triggering the bonus. The feature list also includes Buy Feature, Volatility Levels, Ultra Fast Mode and a Gamble Feature, without further explanation.\n\nThe figures on Wazdan's page match the stored data: 96.15% RTP, high volatility and a 2,500x maximum win.\n\nIt suits players who like a sense of progress, where the layout changes as the session goes on, and who are comfortable with the swings of a high-volatility jackpot game. Anyone wanting ordinary line wins or a short ruleset should look elsewhere, because there are several interacting systems to learn.\n\n[Ox Coin](/slots/wazdan/ox-coin) is the nearest comparison, with Magic Coins on the corner reels opening extra reels, a 25-reel bonus and the same 2,500x top prize. [25 Coins x3000](/slots/wazdan/25-coins-x3000) drops the reel unlocking for a fixed full grid with a 3,000x Grand.\n\nThe honest downside is complexity: Guardians, Mystery Cash timers, Cash Infinity and Chance Level all interact, and the official page explains each of them only briefly, so expect to read the in-game rules before the game makes full sense.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/throne-of-elements-platinum",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Guardian symbols unlock extra reels and stay sticky all game",
+    "Two routes into Hold the Jackpot: the central reel or Guardian collection",
+    "Cash Out timer turns Mystery Cash into payouts outside the bonus",
+    "Full 25-reel bonus grid with sticky Cash Infinity values"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "High volatility with a 2,500x ceiling",
+    "Several interacting mechanics take time to learn",
+    "Official page gives no trigger counts or respin numbers",
+    "Chance Level improves bonus odds only by raising the stake up to 10x"
   ],
   "image": "/thumbs/wazdan/throne-of-elements-platinum.webp",
   "related": [],
@@ -50,8 +56,8 @@
     "https://wazdan.com/games/throne-of-elements-platinum"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-10",
   "author": "editorial-team"
 }

@@ -12,7 +12,8 @@
   "mechanics": [
     "paylines",
     "multipliers",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy"
   ],
   "themes": [
     "classic",
@@ -32,16 +33,20 @@
       "description": "A higher-bet option that raises the chance of triggering the bonus."
     }
   ],
-  "review": "A classic three-reel, five-line game with an ancient-gold theme. No hold-and-win here, just one simple bonus.\n\nThree Bonus symbols open the Empire Bonus, where each Bonus symbol becomes a wild. Cover every position and each wild awards x1 to x5, stacking to a total of up to x15. Chance Level makes the bonus more likely. Very high volatility, 1,500x max, 96.13% RTP. Simple reels, but wins come in bursts.",
+  "review": "Mighty Crown: Empire of Gold is a Wazdan slot that wraps a classic three-reel, five-line game in an ancient-wealth theme, and the free demo linked from this page opens it on Wazdan's own site, so you can see how the single bonus works before you put money down.\n\nThe layout is as simple as Wazdan gets: three reels and five paylines, with no hold and win grid or collect symbols. The base game pays on the lines, and the interest comes from the Bonus symbols. Land three of them and, in the official page's words, \"the vault opens\": each one converts into a Wild and the Bonus Game starts.\n\nThat Bonus Game is the Empire Bonus. Every Bonus symbol becomes a Wild across the reels, and if Wilds cover all positions, each Wild awards a multiplier from x1 to x5. Those multipliers stack, so the total win multiplier can reach x15. The page doesn't give more detail, such as how long the bonus lasts or what happens when the reels are not fully covered, so treat the x15 as the full-screen headline rather than a typical result.\n\nChance Level lets you increase your bet to boost the chances of triggering the Bonus Game. The feature list also names Buy Feature, Volatility Levels and Ultra Fast Mode, without explaining them.\n\nWazdan's page confirms the stored numbers: 96.13% RTP, very high volatility and a 1,500x maximum win. That volatility rating is unusual for such a small layout, and it suggests the returns lean on the bonus and the multiplier stack rather than on line hits.\n\nIt suits players who like old-school reels but want one big moment to aim for. It is less suited to anyone expecting a calm classic game, because the volatility rating says the opposite.\n\nWithin the same family, [Mighty Crown: Legacy of Mars](/slots/wazdan/mighty-crown-legacy-of-mars) uses five reels and ten lines with a jackpot ladder, a 3,000x top prize and medium volatility, so it is the steadier choice. [Magic Fruits Dice](/slots/wazdan/magic-fruits-dice) shares the three-reel, five-line frame but has no bonus at all and a 40x cap.\n\nThe honest downside is that the whole game leans on a three-symbol trigger and a full-cover condition for the largest multiplier, and the official page does not say how hard either is to reach.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/mighty-crown-empire-of-gold",
   "pros": [
-    "Free demo available on the Wazdan website"
+    "Simple three-reel, five-line layout that is quick to learn",
+    "Empire Bonus turns every Bonus symbol into a Wild",
+    "Stacking x1 to x5 multipliers can reach x15 on a full cover",
+    "Chance Level to boost the chance of triggering the bonus"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Modest 1,500x max win",
-    "Short-session results can differ widely from the long-term average"
+    "Very high volatility on a small, classic layout",
+    "1,500x ceiling is modest for a very high volatility game",
+    "Largest multiplier needs every position covered by Wilds",
+    "Official page gives no detail on bonus length"
   ],
   "image": "/thumbs/wazdan/mighty-crown-empire-of-gold.webp",
   "related": [
@@ -51,8 +56,8 @@
     "https://wazdan.com/games/mighty-crown-empire-of-gold"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-10",
   "author": "editorial-team"
 }

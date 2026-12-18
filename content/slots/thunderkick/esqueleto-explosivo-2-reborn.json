@@ -12,7 +12,8 @@
     "ways",
     "cascades",
     "progressive-multiplier",
-    "free-spins"
+    "free-spins",
+    "bonus-buy"
   ],
   "themes": [
     "music",
@@ -32,14 +33,18 @@
       "description": "Bonus game or feature buy."
     }
   ],
-  "review": "The skeleton mariachis are back on five reels with 99 ways. Explosivo Wilds blow up nearby symbols, Mucho Multipliers rise with every drop, and dropping symbols keep the wins coming.\n\nMedium volatility, 5,000x cap, 96.13% RTP. A lot more upside than the gentle original, while keeping the same catchy charm. One of Thunderkick's best-loved sequels.",
+  "review": "Esqueleto Explosivo 2 is a 5-reel Thunderkick slot with 99 pay ways and a band of skeleton mariachis, and the free demo on this page runs the full game, so you can see the Explosivo Wilds, Mucho Multipliers and the free spins bonus before you play for money.\n\nThunderkick's page sets the tone with \"¡AY AY AY!\" and promises \"enough energy to wake the ancestors\". The spec list confirms five reels and 99 pay ways, so wins come from matching symbols across adjacent reels rather than along fixed lines.\n\nThree mechanics drive the base game, according to the studio. Explosivo Wilds \"blow up symbols\", Mucho Multipliers \"stack the heat\", and Dropping Symbols \"keep the wins coming\", which means cleared positions are refilled from above and can create new wins in the same spin. You can then \"trigger the Bonus Game for Free Spins, or hop straight in with Feature Buy\". The page does not give the multiplier steps, the trigger for the Bonus Game, the number of free spins or the Feature Buy price, so check those in the demo.\n\nThe spec list shows a 96.13% RTP, medium volatility and a \"max exposure\" of 5000, meaning a 5,000x maximum win. All three match the stored data.\n\nMedium volatility makes this the middle ground of the series: more action than a flat line game, without the full swings of the high-volatility sequels. It suits players who want cascades and building multipliers but prefer a calmer ride, and those who like the option to buy straight into the bonus. It is less suited to anyone chasing the biggest ceiling in the series.\n\nOn the site, the original [Esqueleto Explosivo](/slots/thunderkick/esqueleto-explosivo) is the gentler starting point: low volatility, 17 paylines, dropping symbols and multipliers, with a 700x cap. [Esqueleto Explosivo 3](/slots/thunderkick/esqueleto-explosivo-3) moves to a 5×5 cluster grid with high volatility and a 7,500x cap, but at a noticeably lower RTP than this game and with no Feature Buy mentioned on its page.\n\nThe honest downside is that the official page names the Feature Buy without any detail on its cost, and the 5,000x ceiling is lower than the third game's, so players after the series' top end may look elsewhere.",
   "pros": [
-    "Solid 5,000x win ceiling",
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "Feature Buy lets you go straight to the free spins bonus",
+    "Explosivo Wilds, Mucho Multipliers and Dropping Symbols combine in the base game",
+    "Medium volatility sits between the original and the third game",
+    "96.13% RTP and a 5,000x maximum win on Thunderkick's spec list"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "5,000x ceiling is lower than Esqueleto Explosivo 3's 7,500x",
+    "Official page gives no Feature Buy price or free spin count",
+    "Bonus Game trigger and multiplier steps are not published",
+    "99 pay ways on five reels is a smaller structure than the 5×5 cluster games"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g54-96&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/esqueleto-explosivo-2-reborn.webp",
@@ -52,8 +57,8 @@
     "https://www.thunderkick.com/games/esqueleto-explosivo-2-reborn/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

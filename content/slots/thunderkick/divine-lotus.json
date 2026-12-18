@@ -4,7 +4,7 @@
   "provider": "thunderkick",
   "rtp": 96.14,
   "volatility": "very-high",
-  "maxWin": 87089,
+  "maxWin": 8708.9,
   "releaseDate": null,
   "reels": "6 reels",
   "winType": "4096 ways",
@@ -27,18 +27,22 @@
       "description": "Upgrades during free spins."
     },
     {
-      "name": "87,089x cap",
-      "description": "A huge ceiling."
+      "name": "8,708.9x max exposure",
+      "description": "Thunderkick's published cap."
     }
   ],
-  "review": "Lotus flowers and dragons on six reels with 4,096 ways, with mystery symbols and a free spins bonus where symbols transform.\n\nDon't let the calm artwork fool you. The 87,089x cap is huge for Thunderkick, and with very high volatility it's one of the studio's wildest games. Most of the value sits in those transforming free spins. 96.14% RTP.",
+  "review": "Divine Lotus is a very-high-volatility Thunderkick slot set on the Dragon Islands, and the free demo on this page runs the full game, so you can see the Mystery symbols and the symbol transformations in the free spins before you play for money.\n\nThunderkick's page invites you to \"fly into the Dragon Islands and behold the ritual of the Divine Lotus\", with dragons guiding you \"on a mission towards your lucky fortunes\". The spec list gives six reels and 4096 pay ways, so wins come from matching symbols on adjacent reels rather than along fixed lines.\n\nThe official feature description is one sentence: the game \"features Mystery symbols and a Bonus game with free spins and symbol transformation\". The page does not say what the Mystery symbols can become, what triggers the Bonus game, how many free spins it gives, or which symbols transform and into what. No multipliers, bonus buy or gamble option are mentioned. The demo is the place to learn how the transformation works.\n\nThe spec list shows a 96.14% RTP and very high volatility, both matching the stored data. Thunderkick gives the maximum as \"Max exposure 8708,9\". The studio writes decimals with a comma, so that is a cap of about 8,709x the stake.\n\nVery high volatility makes this a game for patient players with a bankroll that can handle long stretches without much return, and who are drawn to the free spins as the main event. It is a poor fit for anyone who wants regular small wins or a short, light session.\n\n[Pink Elephants](/slots/thunderkick/pink-elephants) is the closest structural match on the site: another 4096-way Thunderkick game with reel modifiers and free spins, rated high volatility with an 8,200x cap. [Sword of Shoguns](/slots/thunderkick/sword-of-shoguns) shares the Asian setting but moves to 5040 ways and expanding symbols, with very high volatility and a 25,200x ceiling.\n\nThe honest downside is the balance of risk and reward: very high volatility means accepting long dry spells for a shot at a big win, yet the official ceiling of roughly 8,709x is below the 10,000x cap of several high-volatility Thunderkick games on this site.",
   "pros": [
-    "Very high 87,089x win ceiling",
-    "Full game playable in the official free demo"
+    "Free spins with symbol transformation",
+    "Mystery symbols in the base game",
+    "4096 pay ways across six reels",
+    "96.14% RTP and very high volatility confirmed on the official spec list"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility means long dry spells are possible",
+    "Official maximum of about 8,709x is modest for a very-high-volatility game",
+    "Official page does not explain the Mystery symbols or how the transformation works",
+    "No bonus buy or multipliers mentioned"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g26&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/divine-lotus.webp",
@@ -47,8 +51,8 @@
     "https://www.thunderkick.com/games/divine-lotus/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

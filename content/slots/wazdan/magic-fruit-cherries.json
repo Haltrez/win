@@ -13,7 +13,8 @@
     "jackpot",
     "respins",
     "money-collect",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy"
   ],
   "themes": [
     "fruit"
@@ -28,21 +29,24 @@
       "description": "A respin bonus where collected values and jackpots are paid at the end."
     },
     {
-      "name": "Medium volatility",
-      "description": "A calmer profile than most Wazdan jackpot games, with a 500x top prize."
+      "name": "Cash Infinity",
+      "description": "When the Cash Infinity symbol appears, it sticks to the reels until the Hold the Jackpot bonus ends."
     }
   ],
-  "review": "A fruit-machine jackpot game on 16 reels, and one of Wazdan's gentler titles: medium volatility, a 500x top prize and a 96.13% RTP.\n\nThe Cash Out symbol can land on a random reel and stay for up to 15 spins, then pays a random prize plus the other values in its column. Cash Infinity symbols stick until the Hold the Jackpot bonus ends. Chance Level helps you reach the bonus more often. Hold-and-win with smaller swings.",
+  "review": "Magic Fruit$: Cherries is a Wazdan slot that puts a fruit-machine look on a 16-reel Hold the Jackpot game, and the free demo linked from this page opens it on Wazdan's own site, so you can see the Cash Out feature at work before you stake anything.\n\nThe game sheet lists 16 reels and no paylines. In the base game, a Cash Out symbol may appear on a random reel and stay there for up to 15 spins. When it finishes, it pays a random prize plus the values of the other symbols in the same column, so there is something to follow between bonuses. Wazdan presents it as the feature that builds anticipation through the base game.\n\nThe main event is Hold the Jackpot. Cash Infinity symbols stick to the reels when they appear and stay until the bonus ends, adding to the potential payout. The official page doesn't describe the exact trigger, the number of respins or the jackpot tiers below the Grand Jackpot, so those are details to check in the game's own paytable.\n\nChance Level lets you increase your bet to boost your chances of reaching the bonus. The feature list also includes Buy Feature, Volatility Levels and Ultra Fast Mode, without describing them.\n\nThe official page confirms a 96.13% RTP, medium volatility and a 500x maximum win. That ceiling is modest for a Wazdan jackpot game, and it is the number that shapes the game more than any feature: even a full bonus can only return so much.\n\nIt suits players who want hold and win action with smaller swings and a base-game feature to watch. It won't suit anyone hunting for a large top prize, because 500x caps what one bonus can return.\n\nThe obvious comparison is its sister game [Magic Fruit$: Oranges](/slots/wazdan/magic-fruit-oranges), which uses a smaller nine-reel layout, a shorter Cash Out of up to 5 spins, medium-low volatility and a 100x cap. [Bells of Fortune](/slots/wazdan/bells-of-fortune) also plays on 16 reels but is rated high volatility with a 1,000x top prize, so it is the riskier option.\n\nThe honest downside is the low ceiling: a bonus is capped at 500x, and the official page explains little about how that bonus is reached, so the Chance Level decision comes without much information.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/magic-fruit-cherries",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Cash Out symbol can stay up to 15 spins and pay its whole column",
+    "Cash Infinity symbols stick until the bonus ends",
+    "Medium volatility rating from Wazdan itself",
+    "Chance Level to raise the chance of reaching the bonus"
   ],
   "cons": [
-    "Modest 500x max win",
-    "Short-session results can differ widely from the long-term average"
+    "500x max win caps every bonus",
+    "Official page doesn't explain the bonus trigger or jackpot tiers",
+    "No paylines, so everything runs through Cash Out and the bonus",
+    "Buy Feature listed without any detail on the official page"
   ],
   "image": "/thumbs/wazdan/magic-fruit-cherries.webp",
   "related": [
@@ -52,8 +56,8 @@
     "https://wazdan.com/games/magic-fruit-cherries"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-10",
   "author": "editorial-team"
 }

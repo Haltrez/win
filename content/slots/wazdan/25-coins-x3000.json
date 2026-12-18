@@ -12,7 +12,9 @@
     "hold-and-win",
     "respins",
     "money-collect",
-    "jackpot"
+    "jackpot",
+    "ante-bet",
+    "bonus-buy"
   ],
   "themes": [
     "classic"
@@ -31,16 +33,21 @@
       "description": "Collects adjacent Cash and Cash Infinity values over up to five spins and pays the total when the bonus ends."
     }
   ],
-  "review": "25 Coins x3000 is a Wazdan slot that strips the base game down to one goal: filling a 25-position grid in the Hold the Jackpot bonus. Every new symbol in the bonus resets the respins, and filling all 25 positions pays the 3000x Grand Jackpot, with Mini, Minor and Major jackpots landing along the way. Wazdan lists a 96.19% RTP, high volatility and a 3,000x maximum win.\n\nThree features feed the round. Sticky to Infinity Mystery and Jackpot Mystery symbols land in the base game and stay locked until the bonus ends, Cash Infinity symbols stick with a 5x to 10x value paid at the end, and the Cluster Collector gathers adjacent cash values across up to five spins. Wazdan's demo only runs on its own site, so the free demo link opens there. It suits players who like hold and win slots and want the whole game to be the bonus.",
+  "review": "25 Coins x3000 is a Wazdan slot from the Coins series that turns the whole game into one Hold the Jackpot bonus on a 25-position grid, and the free demo linked from this page opens it on Wazdan's own site, so you can see how the board builds before you stake anything.\n\nWazdan's game sheet lists 25 reels and no paylines, and the studio describes it as a full-grid game that \"strips the base game back to pure anticipation\". Mystery and Jackpot Mystery symbols carrying Sticky to Infinity land in the base game and stay locked until the end of the bonus, building the board and, in Wazdan's words, lifting the chance to trigger the round. The page does not say how many symbols start the bonus.\n\nOnce Hold the Jackpot begins, every new symbol resets the respins and the grid fills toward the top prize. Cash Infinity symbols stick with a 5x to 10x value that is paid when the round ends, and the Cluster Collector gathers values from adjacent Cash and Cash Infinity symbols across up to five spins before paying the combined total at the end. Mini, Minor and Major jackpots can land during the round, and filling all 25 positions awards the 3000x Grand Jackpot.\n\nThe numbers on the official page match the stored data: 96.19% RTP, high volatility and a 3,000x maximum win. The feature list also names Chance Level, Buy Feature, Volatility Levels and Ultra Fast Mode, but the page does not explain how the buy is priced or which volatility settings are offered.\n\nIt suits players who like hold and win games and are happy for the base game to be a waiting room. It is a poor fit for anyone who wants line wins, free spins or something paying on every spin.\n\nThe closest relative is [36 Coins x3000](/slots/wazdan/36-coins-x3000), which uses the same Sticky to Infinity and Cluster Collector ideas and the same 3,000x top prize on a larger 36-position grid, so filling it completely takes more symbols. [25 Coins Grand Gold Edition](/slots/wazdan/25-coins-grand-gold-edition) keeps the 25-position board but has a lower 2,500x Grand and a very high volatility rating.\n\nThe honest downside is that almost all of the value sits in one bonus. Wazdan's own description makes the base game a build-up, so a long stretch without a trigger has little else to offer.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/25-coins-x3000",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Every new symbol in Hold the Jackpot resets the respins",
+    "Sticky to Infinity symbols carry base-game progress into the bonus",
+    "Cluster Collector pays adjacent Cash values gathered over up to five spins",
+    "Clear 3,000x Grand Jackpot for filling all 25 positions",
+    "Cash Infinity symbols hold a 5x to 10x value until the round ends"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "High volatility, with nearly all the value in one bonus round",
+    "Base game is a build-up with no paylines",
+    "Official page doesn't say how many symbols trigger the bonus",
+    "Buy Feature and Volatility Levels are listed without any detail"
   ],
   "image": "/thumbs/wazdan/25-coins-x3000.webp",
   "related": [],
@@ -48,8 +55,8 @@
     "https://wazdan.com/games/25-coins-x3000"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-23",
   "author": "editorial-team"
 }

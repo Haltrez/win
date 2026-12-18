@@ -12,7 +12,8 @@
     "ways",
     "cascades",
     "grid-expansion",
-    "free-spins"
+    "free-spins",
+    "progressive-multiplier"
   ],
   "themes": [
     "music"
@@ -29,17 +30,24 @@
     {
       "name": "Exploding wilds",
       "description": "Triggered by wins."
+    },
+    {
+      "name": "Infinite Multiplier",
+      "description": "Persists through the free spins and climbs with every Avalanche win."
     }
   ],
-  "review": "A festival on six reels with random heights, starting at 5,040 ways. Avalanche wins set off exploding wilds and can push the ways count all the way to 117,649.\n\nThat growing grid is the fun part: a good chain keeps opening up more ways. High volatility, 25,000x cap. The published RTP is 94.18%, on the low side, so keep that in mind.",
+  "review": "Carnival Queen 2 is a Thunderkick slot that takes the street festival to six reels of random height, and the free demo on this page runs the complete game, so you can see how the ways count grows before you play for money.\n\nThunderkick describes it as \"Bigger, brighter, and wilder than ever\", a \"vibrant 6-reel video slot\" that \"features random reel heights and starts with 5040 Pay Ways\". The game details list six reels and \"5040 to 117 649\" pay ways, which matches the stored data.\n\nThe base game runs on the Avalanche mechanic: winning symbols disappear and new ones drop in, so one spin can keep paying. According to the official page, \"Wins trigger Exploding Wilds and can crank up the Pay Ways all the way to a spectacular 117 649\". A winning chain therefore does two things at once, adding wilds to the reels and enlarging the grid, so each cascade can set up a bigger next one. Thunderkick doesn't say how many wilds explode or how fast the ways count rises.\n\nThe Bonus Game is where \"the beat really drops\". The page promises \"Free Spins with Retriggers and a persistent Infinite Multiplier that climbs higher with every Avalanche win\". Persistent means the multiplier carries over from spin to spin during the round instead of resetting, and infinite means there is no stated top value. The trigger and the starting number of free spins aren't given, and no bonus buy is mentioned.\n\nThunderkick lists a 94.18% RTP, high volatility and a \"Max exposure\" of \"25 000X\". All three match the stored data, including the 25,000x maximum. The return is clearly below the common 96% benchmark.\n\nIt suits players who enjoy growing grids and a bonus multiplier that keeps building through the round. It is a poor fit for anyone who prioritises RTP or wants a gentle ride.\n\nCompared with [Carnival Queen - Reborn](/slots/thunderkick/carnival-queen-reborn), the sequel replaces the fixed 4,096 ways with random reel heights, raises the risk from medium to high volatility and lifts the cap from 22,700x to 25,000x, at a near-identical RTP. [Shifting Seas](/slots/thunderkick/shifting-seas) also has changing reel heights with avalanches and up to 117,649 ways, at high volatility with a 15,000x cap and a higher published RTP.\n\nThe honest downside: the low return means you pay for the bigger grid with a weaker long-run payback than several similar Thunderkick ways games.",
   "pros": [
-    "Very high 25,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Ways grow from 5,040 to as many as 117,649 as wins land",
+    "Persistent Infinite Multiplier climbs with every Avalanche win in the bonus",
+    "Free spins can retrigger",
+    "25,000x maximum listed by Thunderkick"
   ],
   "cons": [
-    "Below-average 94.18% published RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "94.18% RTP, clearly below the 96% benchmark",
+    "High volatility",
+    "Official page gives no bonus trigger or spin count",
+    "No bonus buy mentioned"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g93-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/carnival-queen-2.webp",
@@ -50,8 +58,8 @@
     "https://www.thunderkick.com/games/carnival-queen-2/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

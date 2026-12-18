@@ -29,18 +29,21 @@
     },
     {
       "name": "Bonus Mucho Multiplier",
-      "description": "Climbs higher in free spins."
+      "description": "Can climb up to 1024x in the bonus game."
     }
   ],
-  "review": "A Christmas version of the 5x5 cluster game. Explosive wilds clear space for cascades, and in the bonus the Mucho Multiplier can climb much higher than it does in the base game.\n\nIt's basically Esqueleto Explosivo 3 with festive decorations, so if you know that one, you know this. High volatility, 7,500x cap. The published RTP is 94.22%, below average. A fun seasonal pick, best tried in demo first.",
+  "review": "Esqueleto Explosivo: Feliz Navidead is the Christmas edition of Thunderkick's singing-skull slot series, and the free demo on this page runs the full game, so you can watch the Explosive Wilds and the Mucho Multiplier at work before you play for money.\n\nThunderkick's page opens with \"Deck the halls and rattle those bones\" and describes a 5×5 video slot with Cluster Pays and \"a chorus of singing skulls\". The spec list confirms five reels and clusters of five or more matching symbols, so wins come from groups of touching symbols rather than lines or ways.\n\nThe page describes two main mechanics. Explosive Wilds \"shake up the reels, clearing the way for fresh wins and bigger cascades\", which tells you that cleared positions refill and can create follow-up wins in the same spin. Then there is the Bonus Game: land it, Thunderkick says, and the Mucho Multiplier \"can climb all the way up to 1024X\". The page does not explain how the Bonus Game triggers, whether it is a set number of free spins, whether it can retrigger, or how the multiplier steps up. No bonus buy is mentioned.\n\nThe figures on the spec list are a 94.22% RTP, high volatility and a \"max exposure\" of 7500X, a 7,500x maximum win. All three match the stored data, and the page lists only that one RTP. Keep the two big numbers apart: 1024x is the top of the multiplier, while 7,500x is the cap on what a single round can pay.\n\nIt suits players who like cluster-pay cascades, high volatility and a seasonal theme. It does not suit RTP-conscious players, since 94.22% is below the common 96% benchmark.\n\n[Esqueleto Explosivo 3](/slots/thunderkick/esqueleto-explosivo-3) is the closest sibling on the site: the same 5×5 cluster format, high volatility and 7,500x cap, with its own page promising a Bonus Game with Free Spins and Retriggers. The original [Esqueleto Explosivo](/slots/thunderkick/esqueleto-explosivo) is far gentler, a low-volatility 17-payline game with a 700x cap, and the better choice if you want the theme without the swings.\n\nThe honest downside is the RTP: at 94.22%, you give up more of each stake over time than at the common 96% benchmark, and the high volatility means you can't count on the bonus to make that up.",
   "pros": [
-    "Solid 7,500x win ceiling",
-    "Full game playable in the official free demo"
+    "Mucho Multiplier can climb to 1024x in the Bonus Game",
+    "Explosive Wilds clear space for cascades and follow-up wins",
+    "5×5 cluster-pay grid with a 7,500x maximum win",
+    "Festive version of the Esqueleto Explosivo theme"
   ],
   "cons": [
-    "Below-average 94.22% published RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "94.22% RTP is below the common 96% benchmark",
+    "High volatility makes results uneven",
+    "Official page does not explain the Bonus Game trigger or spin count",
+    "No bonus buy mentioned"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g97-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/esqueleto-explosivo-feliz-navidead.webp",
@@ -53,8 +56,8 @@
     "https://www.thunderkick.com/games/esqueleto-explosivo-feliz-navidead/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -13,7 +13,8 @@
     "free-spins",
     "multipliers",
     "jackpot",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy"
   ],
   "themes": [
     "fishing"
@@ -32,16 +33,21 @@
       "description": "Top-reel symbols net the values below and pay them out."
     }
   ],
-  "review": "Wazdan's take on the fishing-collector idea. Gainer symbols play the fisherman: they stay for up to 10 spins, gathering every Cash and Jackpot value beneath them, and multipliers can raise their value.\n\nIn Free Spins, Gainers stay for the whole round, Gain Boosters extend them, and Gain to Infinity keeps them active. Cash Out symbols on the top reels collect and pay too. 2,500x Grand, medium volatility, 96.13% RTP. A steadier alternative to Big Bass-style games.",
+  "review": "Fisherman's Luck is a Wazdan slot that brings the studio's collector mechanics to a fishing theme, and the free demo linked from this page opens it on Wazdan's own site, so you can watch the Gainer symbols at work before you stake anything.\n\nThe game sheet lists 10 reels and no paylines. In the base game, Gainer symbols play the fisherman: they can stay in play for up to 10 spins, gathering all Cash and Jackpot values from the reels beneath them, and multipliers can raise their value. Cash Out symbols on the top reels work in a similar way, catching symbols that land below them into the net, accumulating them and paying them out.\n\nFree Spins are where Wazdan says the Gainers shine. During the round they stay on the reels until the end of the bonus, collecting value from the symbols below. Gain Boosters extend their life, and Gain to Infinity keeps them active until the end of the round. The official page doesn't say how Free Spins are triggered, how many spins you get or whether they retrigger.\n\nChance Level lets players multiply their bet by x2, x5 or x10 to increase the odds of activating a bonus round. The feature list also includes Buy Feature, Volatility Levels and Ultra Fast Mode.\n\nThe official page confirms a 96.13% RTP, medium volatility and a 2,500x maximum win, which Wazdan presents as the Grand Jackpot.\n\nIt suits players who like collector games and want a medium-volatility profile rather than a very high one. It is less suited to anyone who wants simple line wins, since the payouts here come from collection mechanics stacked on top of each other.\n\n[Mighty Fish: Blue Marlin](/slots/wazdan/mighty-fish-blue-marlin) is the obvious sibling: another collector-based fishing game with free spins and two cash out mechanics, the same 2,500x top prize but a very high volatility rating. [Mighty Wild: Gorilla](/slots/wazdan/mighty-wild-gorilla) mixes collecting and free spins with a hold and win round and is also rated very high volatility.\n\nThe honest downside is that the official page explains the Gainer system well but leaves out the Free Spins trigger and length, so you need the in-game rules to understand how the main bonus is reached and whether the Chance Level multipliers are worth paying for.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/fishermans-luck",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Gainer symbols collect Cash and Jackpot values for up to 10 spins",
+    "In Free Spins, Gainers stay until the round ends",
+    "Gain Boosters and Gain to Infinity extend the collectors",
+    "Medium volatility with a 2,500x Grand Jackpot",
+    "Chance Level of x2, x5 or x10"
   ],
   "cons": [
-    "Short-session results can differ widely from the long-term average"
+    "Official page gives no Free Spins trigger or spin count",
+    "Several collector layers take time to follow",
+    "No paylines, so there are no simple line wins",
+    "Higher bonus odds only by raising the stake up to ten times"
   ],
   "image": "/thumbs/wazdan/fishermans-luck.webp",
   "related": [],
@@ -49,8 +55,8 @@
     "https://wazdan.com/games/fishermans-luck"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

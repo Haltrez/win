@@ -23,22 +23,25 @@
     },
     {
       "name": "Wild Rapids",
-      "description": "Wild features in the base game."
+      "description": "Wild features for big payouts."
     },
     {
       "name": "Cash Bonus Game",
       "description": "Build, upgrade and collect."
     }
   ],
-  "review": "Busy beavers on six reels with random heights and up to 1,000,000 ways. Wild features fill the base game, and in the Cash Bonus Game you build, upgrade and collect.\n\nThe building-and-collecting bonus gives it a different feel from most ways games. High volatility, 10,000x cap. The published RTP is 94.29%, below average, so try it in demo first.",
+  "review": "Eager Beavers is a 6-reel Thunderkick slot built around random reel heights and up to 1,000,000 pay ways, and the free demo on this page runs the full game, so you can see the Wild Rapids and the Cash Bonus Game before you play for money.\n\nThunderkick calls it \"a wild ride through rushing rivers, random reel heights, and chaos-loving critters\". The spec list gives six reels and 1 000 000 pay ways. Because reel heights are random, the number of ways in play changes from spin to spin; the page does not say what the minimum is or how the heights are set.\n\nThe feature description is short. Thunderkick mentions \"exciting Wild features\" and invites you to \"venture into the Wild Rapids for big payouts\", then to \"unlock the Cash Bonus Game where you can Build, Upgrade, and Collect to uncover dam-sized treasures\". The page does not explain what the Wild Rapids do, what triggers the Cash Bonus Game, or how the Build, Upgrade and Collect steps work, and it does not mention free spins, a bonus buy or a gamble option. Those rules have to be learned in the demo.\n\nThe spec list shows a 94.29% RTP, high volatility and a \"max exposure\" of 10 000X, a 10,000x maximum win. All three match the stored data, and the page lists only the one RTP.\n\nIt suits players who like large, shifting ways grids and collect-style bonuses, and who accept high volatility in exchange for a five-figure ceiling. It is a poor fit for RTP-conscious players, since 94.29% is below the common 96% benchmark.\n\n[Shifting Seas](/slots/thunderkick/shifting-seas) is another water-themed Thunderkick ways game on the site, with high volatility, 117,649 ways, cascades and a 15,000x cap. [Bass Hunter](/slots/thunderkick/bass-hunter) takes the collect idea onto a 10-payline layout with medium volatility, respins and a 5,000x ceiling, which makes it the calmer alternative.\n\nThe honest downside is the RTP: at 94.29%, more of each stake goes to the house over time than at the common 96% benchmark, and with high volatility that gap can feel larger during a dry run before the Cash Bonus Game appears.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Random reel heights with up to 1,000,000 pay ways",
+    "Cash Bonus Game with Build, Upgrade and Collect steps",
+    "Wild Rapids feature adds wild action",
+    "High 10,000x maximum win"
   ],
   "cons": [
-    "Below-average 94.29% published RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "94.29% RTP is below the common 96% benchmark",
+    "High volatility makes results uneven",
+    "Official page does not explain the Cash Bonus Game or the Wild Rapids",
+    "No free spins or bonus buy mentioned on the official page"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g77-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/eager-beavers.webp",
@@ -47,8 +50,8 @@
     "https://www.thunderkick.com/games/eager-beavers/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

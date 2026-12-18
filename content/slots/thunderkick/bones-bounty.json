@@ -32,14 +32,18 @@
       "description": "A 6-reel layout."
     }
   ],
-  "review": "A haunted pirate ship on six reels with 4,096 ways. Wilds and stacked respin wilds carry the base game, and the Cash Bonus Game brings persistent payers and multiplier cash symbols.\n\nThose persistent symbols are where the 25,000x cap comes from, so the bonus is really the whole show. Very high volatility, 96.16% RTP. Expect long quiet spells between the good bits.",
+  "review": "Bones & Bounty is a Thunderkick slot aboard a haunted pirate ship, and the free demo on this page runs the complete game, so you can see the respin wilds and the Cash Bonus Game before you play for money.\n\nThunderkick's page calls it \"Bones & Bounty Halloween, a haunted 6-reel Thunderkick slot with 4,096 pay ways and cursed treasure on the line\", with \"Ghostly pirates\" guiding you \"to Crab Island, where riches and dark magic await\". The game details list six reels and 4096 pay ways, which matches the stored data.\n\nThe base game uses \"Wilds and Stacked Respin Wilds\". Regular wilds substitute across the 4,096 ways, and our stored data says the stacked respin wilds trigger respins, giving a spin with a tall wild stack another go. The official page doesn't say how many respins are given or whether the wilds stay in place.\n\nThe main feature is the \"Cash Bonus Game featuring Persistent Payer mechanics and Multiplier Cash symbols\". The names suggest cash symbols that carry values, multipliers that raise them and payers that persist through the round, but Thunderkick doesn't spell out the rules, and it gives no trigger, round length or bonus buy. Notably, the page never mentions free spins, and the stored data doesn't list them either, so don't expect a classic free spins round from the official description.\n\nThunderkick lists a 96.16% RTP, very high volatility and a \"Max exposure\" of \"25 000X\". All three match the stored data, including the 25,000x cap. That's a big ceiling, and the very high volatility rating is the price of it. The RTP sits just above the common 96% benchmark.\n\nIt suits players who like cash-symbol bonuses and accept very high volatility in pursuit of a large top prize. It does not suit anyone on a short budget or anyone who prefers steady small wins.\n\n[Baron Bloodmore and the Crimson Castle](/slots/thunderkick/baron-bloodmore-and-the-crimson-castle) is the closest relative on the site: another very high volatility Thunderkick horror game with a 25,000x cap and multiplying cash wins, but on 25 paylines with two bonus games. [Shifting Seas](/slots/thunderkick/shifting-seas) keeps the pirate theme with changing reel heights and a 15,000x cap at high volatility.\n\nThe honest downside: the Cash Bonus Game is the whole point, yet the official page explains it only by feature names, so you'll need the demo to understand how it pays.",
   "pros": [
-    "Very high 25,000x win ceiling",
-    "Full game playable in the official free demo"
+    "25,000x maximum listed by Thunderkick",
+    "Cash Bonus Game with Persistent Payers and Multiplier Cash symbols",
+    "Stacked Respin Wilds add a base-game respin feature",
+    "96.16% RTP, just above the 96% benchmark"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility",
+    "Cash Bonus Game rules aren't explained on the official page",
+    "No free spins round mentioned",
+    "No bonus buy mentioned"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g67-96&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/bones-bounty.webp",
@@ -48,8 +52,8 @@
     "https://www.thunderkick.com/games/bones-bounty/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

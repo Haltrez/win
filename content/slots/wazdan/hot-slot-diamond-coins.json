@@ -14,7 +14,8 @@
     "jackpot",
     "respins",
     "paylines",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy"
   ],
   "themes": [
     "classic"
@@ -26,23 +27,27 @@
     },
     {
       "name": "Cash Infinity",
-      "description": "Sticky red symbols that make the bonus more likely."
+      "description": "Sticky red symbols that increase the chances of big wins."
     },
     {
       "name": "Hold the Jackpot",
       "description": "Bonus round with a Grand Jackpot of 3,000x."
     }
   ],
-  "review": "Two Wazdan series mixed together: the retro Hot Slot look and the Coins bonus. It plays on 15 reels with two paylines for regular wins, and special Hot Slot symbols add extra rewards.\n\nCash Infinity symbols show up as sticky red symbols that stay on and make the bonus more likely. Hold the Jackpot tops out at a 3,000x Grand. High volatility, 96.18% RTP. A good pick if you like Coins games but want more going on between bonuses.",
+  "review": "Hot Slot: Diamond Coins is a Wazdan slot that joins the retro Hot Slot series with the Coins-style Hold the Jackpot bonus, and the free demo linked from this page opens it on Wazdan's own site, so you can see how the two halves fit together before you play for money.\n\nThe game sheet lists 15 reels and 2 paylines. The paylines handle regular wins, and exclusive Hot Slot symbols add extra rewards when they land on those two lines. Wazdan says these symbols increase win frequency in the base game, which gives this title more going on between bonuses than a pure Coins game.\n\nCash Infinity appears as special, sticky red symbols on the reels. The official page says they increase the chances of big wins, but it does not spell out how they connect to the bonus trigger. Hold the Jackpot is the bonus round, described as keeping the momentum alive throughout the feature, with a 3000x Grand Jackpot at the top. The page doesn't give the trigger rules, the respin count or the smaller jackpot values.\n\nChance Level lets you increase your bet and the probability of triggering bonus rounds. The feature list also names Buy Feature, Volatility Levels and Ultra Fast Mode, without describing them.\n\nThe official page confirms a 96.18% RTP, high volatility and a 3,000x maximum win.\n\nIt suits players who like the Coins bonus but find a silent base game dull, since the two lines and Hot Slot symbols keep something happening between features. It won't suit anyone looking for a calm game, because the high rating signals bigger swings than the medium-rated games in the same series.\n\nThe closest sibling is [Hot Slot: Platinum Coins](/slots/wazdan/hot-slot-platinum-coins), another 15-reel Hot Slot and Coins hybrid with high volatility but a lower 2,500x top prize. [Hot Slot: Gold Coins](/slots/wazdan/hot-slot-gold-coins) uses ten lines, a medium volatility rating and a 750x Grand, so it is the gentler option.\n\nThe honest downside is that the official page is vague about the bonus itself: it confirms the 3,000x Grand but says little about how Hold the Jackpot starts or what pays inside it, and the role of the sticky red Cash Infinity symbols is only loosely explained.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/hot-slot-diamond-coins",
   "pros": [
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Two paylines give the base game regular wins",
+    "Hot Slot symbols add extra rewards on the lines",
+    "3,000x Grand Jackpot, above Hot Slot: Platinum Coins",
+    "Chance Level to raise the bonus trigger odds"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the long-term average"
+    "High volatility",
+    "Official page gives little detail on the bonus trigger and jackpot tiers",
+    "Cash Infinity's role is only loosely explained",
+    "Only two paylines, so base-game line wins are narrow"
   ],
   "image": "/thumbs/wazdan/hot-slot-diamond-coins.webp",
   "related": [
@@ -57,8 +62,8 @@
     "https://wazdan.com/games/hot-slot-diamond-coins"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

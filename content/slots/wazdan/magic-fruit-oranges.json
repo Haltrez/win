@@ -12,7 +12,9 @@
     "hold-and-win",
     "jackpot",
     "respins",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
   ],
   "themes": [
     "fruit",
@@ -29,20 +31,23 @@
     },
     {
       "name": "100x top prize",
-      "description": "One of the lowest ceilings in Wazdan's range, built for steady play."
+      "description": "A 100x max win."
     }
   ],
-  "review": "Magic Fruit$: Oranges is a calm fruit slot from Wazdan. A very low-key jackpot game. The top prize is only 100x, one of the lowest in Wazdan's range, and the studio rates it medium-low volatility with a 96.14% RTP. This is about small, regular moments, not a big score.\n\nCash Out is the base-game feature: a label can appear on a random reel and stay for up to 5 spins, then pays whatever prize symbol lands on it. Cash Infinity symbols stick until the Hold the Jackpot bonus ends, and Chance Level lets you raise your bet to reach that bonus more often. A relaxed pick for long, low-stakes sessions, and a calmer cousin of Magic Fruit$: Cherries. You can play the Magic Fruit$: Oranges demo free right here.",
+  "review": "Magic Fruit$: Oranges is a Wazdan slot that runs a small Hold the Jackpot game on nine reels with a fruit theme, and the free demo linked from this page opens it on Wazdan's own site, so you can judge whether its low ceiling suits you before you stake anything.\n\nThe game sheet lists 9 reels and no paylines. Base-game wins come from Cash Out: a Cash Out label may appear on a random reel and stay there for up to 5 spins, after which it pays out the prize of the symbol that lands on it. Wazdan describes this as the feature that lets players win in the base game.\n\nThe bonus is Hold the Jackpot. Cash Infinity symbols stick to the reel when they land and stay until the bonus ends, increasing the chances of sizeable prizes. The official page doesn't list the trigger, the respin count or the jackpot tiers, so the in-game paytable is the place to check those.\n\nChance Level lets you boost your bet to improve the chances of reaching the bonus. The feature list also names Buy Feature, Volatility Levels, Ultra Fast Mode and a Gamble Feature, without describing them.\n\nWazdan's page confirms a 96.14% RTP, low-medium volatility and a 100x maximum win. That 100x figure is the defining number here: it is a very low ceiling for a jackpot game, so even the best bonus pays a modest multiple of the stake.\n\nIt suits players who want a gentle hold and win game for long, low-stakes sessions and don't need a big top prize. It is a poor choice for anyone chasing large wins, since the cap rules that out by design.\n\nIts sister game [Magic Fruit$: Cherries](/slots/wazdan/magic-fruit-cherries) is the step up: 16 reels, a Cash Out symbol that can stay for up to 15 spins and pays its whole column, medium volatility and a 500x cap. [Magic Fruits Dice](/slots/wazdan/magic-fruits-dice) drops the bonus altogether for three reels and five lines, with an even lower 40x ceiling.\n\nThe honest downside is the 100x cap: with low-medium volatility and a small ceiling, the game offers comfort rather than excitement, and the official page explains little about how the bonus is reached, which makes it hard to judge whether raising the bet with Chance Level is worth it.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/magic-fruit-oranges",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Second route to big wins via respins or jackpots",
-    "Free demo available on the Wazdan website"
+    "Cash Out label can pay in the base game after up to 5 spins",
+    "Cash Infinity symbols stick until the bonus ends",
+    "Low-medium volatility rating from Wazdan",
+    "Compact nine-reel layout that is easy to follow"
   ],
   "cons": [
-    "Modest 100x max win",
-    "Short-session results can differ widely from the long-term average"
+    "100x max win is a very low ceiling for a jackpot game",
+    "Official page gives no trigger or jackpot details",
+    "Cash Out lasts only up to 5 spins and pays a single symbol",
+    "Little appeal for players chasing big wins"
   ],
   "image": "/thumbs/wazdan/magic-fruit-oranges.webp",
   "related": [
@@ -52,8 +57,8 @@
     "https://wazdan.com/games/magic-fruit-oranges"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-12",
   "author": "editorial-team"
 }

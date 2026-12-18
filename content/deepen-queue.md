@@ -9,6 +9,36 @@ classics.
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-18
+- thunderkick/frog-grog
+- thunderkick/fortune-cats-golden-stacks
+- thunderkick/flux
+- thunderkick/flame-busters
+- thunderkick/esqueleto-explosivo-feliz-navidead
+- thunderkick/esqueleto-explosivo-3
+- thunderkick/esqueleto-explosivo-2-reborn
+- thunderkick/eager-beavers
+- thunderkick/dragon-horn
+- thunderkick/divine-lotus
+- thunderkick/dionysus-golden-feast
+- thunderkick/crystal-quest-frostlands
+- thunderkick/crystal-quest-deep-jungle
+- thunderkick/crystal-quest-arcane-tower
+- thunderkick/cosmic-voyager
+- thunderkick/carnival-queen-reborn
+- thunderkick/carnival-queen-2
+- thunderkick/bork-the-berzerker-hack-n-slash-edition
+- thunderkick/bones-bounty
+- thunderkick/bjorn
+- wazdan/25-coins-x3000
+- wazdan/throne-of-elements-platinum
+- wazdan/mighty-crown-empire-of-gold
+- wazdan/magic-fruit-cherries
+- wazdan/mighty-hot-amazonia
+- wazdan/ox-coin
+- wazdan/hot-slot-diamond-coins
+- wazdan/magic-fruit-oranges
+- wazdan/magic-fruits-dice
+- wazdan/fishermans-luck
 - thunderkick/birds-on-a-wire
 - thunderkick/big-fin-bay
 - thunderkick/beware-of-bear

@@ -11,7 +11,8 @@
   "winType": "5 lines",
   "mechanics": [
     "paylines",
-    "multipliers"
+    "multipliers",
+    "ante-bet"
   ],
   "themes": [
     "classic",
@@ -27,20 +28,24 @@
       "description": "A wheel spins on full-wall wins to add a multiplier of up to 15x."
     },
     {
-      "name": "Low-medium volatility",
-      "description": "Steadier results than most modern slots, with straightforward rules."
+      "name": "Retro gameplay",
+      "description": "Classic slot gameplay in a vibrant jungle setting."
     }
   ],
-  "review": "A retro five-line jungle game, and one of Wazdan's calmest recent releases: low-medium volatility, a 96.22% RTP and a 1,500x max win.\n\nNo respins or collect symbols here. The big moment is filling the reels with matching symbols, after which a fortune wheel adds a multiplier of up to 15x. Otherwise it plays like a classic fruit slot with quick spins. Good for newcomers or anyone who wants something steady.",
+  "review": "Mighty Hot: Amazonia is a Wazdan slot that sets retro five-line gameplay in a jungle, and the free demo linked from this page opens it on Wazdan's own site, so you can try the wall-of-symbols chase before you play for money.\n\nThe game sheet lists five reels and five paylines. Wazdan describes it as a clean, stylish take on classic slot gameplay with bold, nature-inspired symbols and straightforward rules, and the official page describes no hold and win round, no collect symbols and no free spins. Wins come from matching symbols along the five lines.\n\nThe one standout mechanic is the wall of symbols. The biggest rewards come from landing full walls of matching symbols, and as the reels fill a fortune wheel spins and multipliers of up to 15x boost the win. The page doesn't say how the wheel's values are weighted or whether anything short of a full wall reaches it, so the safest reading is that the 15x belongs to the full-screen moment.\n\nBeyond that, the feature list names Chance Level, Volatility Levels and Ultra Fast Mode. Chance Level appears without an explanation, and since the page describes no separate bonus round, check the in-game rules to see what it changes here. No Buy Feature is listed.\n\nWazdan's page confirms the stored numbers: 96.22% RTP, low-medium volatility and a 1,500x maximum win.\n\nIt suits newcomers and anyone who wants quick, readable spins without a bonus to wait for. It is not for players who want feature-heavy rounds or large multipliers, because the only multiplier described is the wheel's 15x on a full wall.\n\n[Mighty Hot: 777](/slots/wazdan/mighty-hot-777) is the closest relative, sharing the wall-of-symbols idea but adding scatter wins, a medium volatility rating and a 2,500x top prize. [Mighty Crown: Empire of Gold](/slots/wazdan/mighty-crown-empire-of-gold) keeps a classic feel on three reels and five lines but swings far harder, with very high volatility and a stacking-multiplier bonus.\n\nThe honest downside is that the game's biggest moment depends on filling the whole screen with matching symbols, and outside that there is little beyond plain line wins. If the wall doesn't come together, a session is just a classic five-line game with a jungle skin.",
   "demoUrl": null,
   "demoLink": "https://wazdan.com/games/mighty-hot-amazonia",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Free demo available on the Wazdan website"
+    "Plain five-reel, five-line rules",
+    "Fortune wheel adds multipliers of up to 15x on full walls",
+    "Low-medium volatility, as rated by Wazdan",
+    "96.22% RTP printed on the official page"
   ],
   "cons": [
-    "Modest 1,500x max win",
-    "Short-session results can differ widely from the long-term average"
+    "Biggest wins need a full wall of matching symbols",
+    "No free spins or hold and win round",
+    "Chance Level listed without an explanation on the official page",
+    "No Buy Feature listed"
   ],
   "image": "/thumbs/wazdan/mighty-hot-amazonia.webp",
   "related": [
@@ -50,8 +55,8 @@
     "https://wazdan.com/games/mighty-hot-amazonia"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-10",
   "author": "editorial-team"
 }

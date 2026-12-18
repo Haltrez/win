@@ -9,7 +9,7 @@
   "reels": "5 reels",
   "winType": "20 ways",
   "mechanics": [
-    "paylines",
+    "ways",
     "expanding-wilds",
     "free-spins"
   ],
@@ -26,18 +26,22 @@
       "description": "A free spins round."
     },
     {
-      "name": "97.3% RTP",
-      "description": "Above average."
+      "name": "20 pay ways",
+      "description": "Thunderkick lists 20 pay ways."
     }
   ],
-  "review": "A barbarian on a mission to rescue his beloved from an evil magician, on five reels with expanding wilds and a bonus game. It's a comedy fantasy with plenty of Thunderkick charm.\n\nThe 97.3% RTP is well above average, and the cap is a modest 2,100x. Thunderkick publishes a number for volatility rather than a label, so we don't show a rating. A good-value game for long sessions.",
+  "review": "Børk the Berzerker Hack ‘N’ Slash Edition is a Thunderkick slot about a barbarian on a rescue mission, and the free demo on this page runs the complete game, so you can see the expanding wilds and the bonus game before you play for money.\n\nThe official page is one of Thunderkick's shortest. It reads, in full: \"Help Børk the barbarian on his heroic quest to save his beloved from the evil magician. The game features Expanding Wilds and a Bonus game.\" The game details list five reels and 20 pay ways. Our stored data also has 20 ways, though it tags the game with a paylines mechanic, which doesn't fit the studio's \"Pay Ways\" label.\n\nExpanding Wilds are the main base-game feature. A wild that expands covers its whole reel, which helps complete wins across the 20 ways the game pays. The official page doesn't say which reels they can land on or whether anything else happens when they expand.\n\nThe Bonus game is named and nothing more. Our stored data describes it as a free spins round, but Thunderkick's page doesn't mention free spins, a trigger, a spin count or retriggers, and there is no bonus buy.\n\nThe numbers are where this game stands out. Thunderkick lists a 97.3% RTP, well above the common 96% benchmark, and a \"Max exposure\" of 2100, matching the stored 2,100x maximum. Volatility is the odd one out: the studio prints \"Volatility 55\", a number rather than a label such as medium or high. It doesn't explain the scale, so we don't convert it into a rating, and the stored data leaves volatility blank.\n\nIt suits players who care most about long-run return and are happy with a modest ceiling and a simple feature set. It is a poor fit for anyone chasing large multiples, since 2,100x is small next to most of Thunderkick's newer releases.\n\nThunderkick has other high-return games on the site. [1429 Uncharted Seas](/slots/thunderkick/1429-uncharted-seas) has an even higher published RTP, expanding wilds and free spins on 25 paylines, with low volatility and a 670x cap. [Toki Time](/slots/thunderkick/toki-time) pairs an above-average RTP with an expanding wild respin, low volatility and a 1,130x maximum.\n\nThe honest downside: with a page this thin and a volatility figure without a scale, you have very little official information to go on besides the RTP and the cap.",
   "pros": [
-    "Excellent 97.30% RTP – among the highest published",
-    "Full game playable in the official free demo"
+    "97.3% RTP, well above the 96% benchmark",
+    "Expanding Wilds can cover whole reels",
+    "Separate Bonus game on top of the base-game wilds",
+    "Simple two-feature design that's quick to learn in the demo"
   ],
   "cons": [
-    "Modest 2,100x max win",
-    "Short-session results can differ widely from the RTP"
+    "Modest 2,100x maximum",
+    "Volatility given only as an unexplained number (55)",
+    "Official page gives no detail on the Bonus game",
+    "No bonus buy mentioned"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-berzerker-a&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/bork-the-berzerker-hack-n-slash-edition.webp",
@@ -46,8 +50,8 @@
     "https://www.thunderkick.com/games/bork-the-berzerker-hack-n-slash-edition/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }
