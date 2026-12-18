@@ -21,7 +21,7 @@
   "features": [
     {
       "name": "Growing ways",
-      "description": "4,096 to 16,384."
+      "description": "Starts at 4,096 pay ways and expands to 16,384 in the End Game."
     },
     {
       "name": "Sticky wilds",
@@ -32,14 +32,18 @@
       "description": "Peanut collection."
     }
   ],
-  "review": "The third Pink Elephants game, on a 4x6 grid starting at 4,096 ways and growing to 16,384. A scatter mystery feature and sticky wilds lead into a six-level bonus where you collect sacred peanuts.\n\nThe growing ways and level-up bonus give it much more depth than the original. Very high volatility, 14,400x cap. Thunderkick lists the RTP as up to 96%, so check the casino's version.",
+  "review": "Pink Elephants Trinity is the third Pink Elephants slot from Thunderkick, and the free demo on this page runs the complete game, so you can see how the six-level bonus and the jump to 16,384 ways play out before you stake any money.\n\nThunderkick's own page is short. It promises a trip \"deep into the heart of the jungle, with ancient rituals and mystical powers\" and backs that with a small spec table. The game runs on a 4x6 grid that starts at 4,096 pay ways, so wins are built from matching symbols on neighbouring reels rather than along fixed lines.\n\nTwo features are named for the base game: a Scatter Mystery Feature and Sticky Wilds that \"guide your path across the reels\". The main event is the six-level Bonus Game, where collecting sacred peanuts \"powers the ritual and unlocks greater potential at every step\". Get through the final trial and you reach the End Game, which expands the layout to 16,384 pay ways. That is as far as the studio goes: the page doesn't say what triggers the bonus, how many spins each level lasts, how many peanuts a level needs or what the mystery scatter reveals, and it never uses the words \"free spins\". The demo is the only official way to learn those rules.\n\nThe spec table lists the RTP as \"Up to 96\", so 96% is the top configuration and lower versions may exist, although none are printed. Volatility is rated very high and the maximum exposure is 14,400x the bet, matching our stored data.\n\nIt suits players who enjoy a long-form bonus with a clear goal to work towards, and who accept very high volatility in exchange for a 14,400x ceiling. It is a poor match for anyone who wants simple rules or steady returns, because the most interesting parts of the game sit behind the bonus.\n\nThe original [Pink Elephants](/slots/thunderkick/pink-elephants) keeps a fixed 4,096 ways with a mystery scatter and symbol transformations, and is rated high volatility with an 8,200x cap. [Pan’s Arcadia](/slots/thunderkick/pans-arcadia) uses the same idea of a six-level bonus that ends in an End Game, but on 13 paylines with a 4,320x cap.\n\nThe honest downside is that the full 16,384 ways only appear in the End Game, and the official page gives no hint of how hard it is to get there.",
   "pros": [
-    "High 14,400x win ceiling",
-    "Full game playable in the official free demo"
+    "Six-level Bonus Game built around collecting sacred peanuts",
+    "End Game expands the grid from 4,096 to 16,384 pay ways",
+    "Sticky Wilds and a Scatter Mystery Feature in the base game",
+    "14,400x maximum exposure published by Thunderkick"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility rating",
+    "RTP is listed only as \"Up to 96\", so lower versions may be in use",
+    "Official page gives no trigger rules, spin counts or peanut targets",
+    "The 16,384-way layout is reserved for the End Game"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g95-96&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/pink-elephants-trinity.webp",
@@ -48,8 +52,8 @@
     "https://www.thunderkick.com/games/pink-elephants-trinity/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

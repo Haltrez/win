@@ -32,15 +32,18 @@
       "description": "Builds in the bonus."
     }
   ],
-  "review": "An Irish pub on a 7x7 cluster grid with avalanches and wilds. In the bonus, a global multiplier builds and doesn't reset.\n\nThat persistent multiplier means long bonus rounds can grow a lot. High volatility, 10,000x cap. The published RTP is 94.08%, one of the lowest in Thunderkick's catalogue, so try it in demo first.",
+  "review": "The Golden Pot and Pints is a Thunderkick slot set in an Irish pub, and the free demo on this page runs the complete game, so you can watch its cluster wins, avalanches and bonus multiplier work before you play for real money.\n\nThunderkick's page invites you to \"pull up a stool\" in a pub \"packed with charm, cheer, and cheeky potential\", and describes a \"7×7 video slot\" with \"Avalanche wins, Wilds, and Cluster Pays\". The game details list seven reels and Cluster Pay 5+, which matches the stored data: wins come from groups of five or more matching symbols rather than from paylines.\n\nIn the base game, winning clusters feed the Avalanche, which the stored data describes as cascading wins: winning symbols make way for new ones, so one spin can pay more than once. Wilds help complete clusters. The bonus is the clearest part of the page: \"Land 3 or more Scatters to trigger the Bonus Game with Free Spins\", where \"golden prizes\" and \"a persistent Global Multiplier\" come into play. A persistent multiplier is one that keeps its value through the round rather than resetting, which is why long bonus rounds matter most here. The official page does not say how many free spins are awarded, how the multiplier grows, what the golden prizes are or whether the round retriggers, and it mentions no bonus buy.\n\nThunderkick lists a 94.08% RTP, high volatility and a 10,000x maximum, which it labels \"max exposure\". All three match the stored data. The RTP is well below the common 96% benchmark.\n\nIt suits players who enjoy cluster grids and like a bonus where the multiplier carries over from one avalanche to the next. It is a poor fit for anyone who checks RTP first, or for players who prefer simple line games where each spin settles at once.\n\n[Chicken Arena](/slots/thunderkick/chicken-arena) uses the same 7x7 cluster format with avalanches and multiplier wilds, rated high volatility with a 10,000x cap. [Hot Potato Battleground](/slots/thunderkick/hot-potato-battleground) is another 7x7 cluster game, where grid cells build multipliers, also high volatility with a 10,000x ceiling.\n\nThe honest downside is the return: 94.08% is low by modern standards, so the 10,000x ceiling costs more over time than it would in an average slot.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Three or more scatters trigger the free spins, as the official page states",
+    "Persistent Global Multiplier in the bonus doesn't reset",
+    "Avalanche wins on a 7×7 cluster grid",
+    "10,000x maximum listed by Thunderkick"
   ],
   "cons": [
-    "Below-average 94.08% published RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "94.08% RTP, well below the 96% benchmark",
+    "High volatility makes for swingy sessions",
+    "Official page doesn't give the free spin count or how the multiplier grows",
+    "No bonus buy mentioned"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g89-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/the-golden-pot-and-pints.webp",
@@ -49,8 +52,8 @@
     "https://www.thunderkick.com/games/the-golden-pot-and-pints/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

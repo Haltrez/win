@@ -22,21 +22,25 @@
     },
     {
       "name": "Respins",
-      "description": "Triggered by features."
+      "description": "A respin feature."
     },
     {
       "name": "Fairy",
       "description": "A special feature."
     }
   ],
-  "review": "A wishing well with occurrence wins, respins, multipliers, wilds and a fairy. Wins depend on how many matching symbols appear rather than paylines.\n\nThe fairy can add wilds and multipliers when she shows up, and the respins keep things going. Low volatility, 2,280x cap, 96.1% RTP. Relaxed and pretty, and the occurrence wins make it a bit different from the usual.",
+  "review": "Well of wonders is a Thunderkick slot built around a wishing well and a fairy, and the free demo on this page runs the complete game, so you can see how its occurrence wins pay before you decide whether to play for money.\n\nThunderkick's official page is short. It opens with \"Close your eyes and flip a coin\" and invites you to tell the wishing well your secret longings, then lists the ingredients: a respin, multipliers, a wild, a fairy and \"occurrence win combinations\". The game details give seven reels and state that pay lines are \"Not applicable\", which fits that system: wins come from how many matching symbols land, not from lines running across the reels. The page does not print the number of rows or the smallest symbol count that pays.\n\nHow these pieces connect is left out of the official description. Thunderkick names the respin, the multipliers, the wild and the fairy, but it does not say what triggers the respin, which values the multipliers can take or what the fairy does when she appears. No free spins round, bonus buy or gamble feature is mentioned, so as far as the page goes, everything happens on regular spins. The demo and the in-game rules are the place to learn the details, and this review does not fill the gaps with guesses.\n\nThe numbers come from the game details: a 96.1% RTP, low volatility and a \"Max exposure\" of 2280, which matches the stored 2,280x ceiling. The RTP sits slightly above the common 96% benchmark. Low volatility and a modest cap describe a game that keeps its swings small rather than building toward one large feature.\n\nIt suits players who want a calm game with a pay system that differs from ordinary lines and who enjoy working out the rules in a demo. It is a poor fit for anyone chasing a long bonus round or a five-figure top win.\n\n[Temple of Akhet](/slots/thunderkick/temple-of-akhet) also pays on symbol occurrences rather than lines, but it is rated high volatility with a 10,000x ceiling and adds free spins. [Toki Time](/slots/thunderkick/toki-time) is another low-volatility Thunderkick game with a small 1,130x cap, built on 11 two-way lines.\n\nThe honest downside is how little the studio explains: the fairy and the multipliers are the game's selling points, yet the official page does not describe what either of them does.",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "96.1% RTP on Thunderkick's game details, slightly above the 96% benchmark",
+    "Low volatility according to the official page",
+    "Occurrence wins: pays on matching symbol counts, with no paylines to track",
+    "Respin, multipliers, a wild and a fairy all named on the official page"
   ],
   "cons": [
-    "Modest 2,280x max win",
-    "Short-session results can differ widely from the RTP"
+    "Modest 2,280x max exposure",
+    "Official page doesn't explain what the fairy or the multipliers do",
+    "No free spins round mentioned on the official page",
+    "Row count and minimum winning symbol count aren't published on the page"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g9&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/well-of-wonders.webp",
@@ -45,8 +49,9 @@
     "https://www.thunderkick.com/games/well-of-wonders/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
-  "addedAt": "2026-11-09"
+  "addedAt": "2026-11-09",
+  "winType": "Occurrence wins"
 }

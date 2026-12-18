@@ -27,19 +27,22 @@
       "description": "Moves across the reels."
     },
     {
-      "name": "Multiplier ladder",
+      "name": "Dynamic Multiplier Ladder",
       "description": "Builds up."
     }
   ],
-  "review": "An Egyptian temple on a 5x6 grid using Occurrence Pay, where wins depend on how many of a symbol appear on the reels. A Scarab Wild moves across the reels, and a multiplier ladder builds up as you go.\n\nOccurrence Pay is unusual and worth trying in demo to get the hang of it. High volatility, 10,000x cap. The published RTP is 94.19%.",
+  "review": "Temple of Akhet is a Thunderkick slot set inside an ancient Egyptian temple, and the free demo on this page runs the complete game, which matters here because its Occurrence Pay system takes a few spins to understand.\n\nThunderkick describes a \"5×6 video slot\" that \"introduces Occurrence Pay, rewarding symbols as they appear across the reels\". The game details list six reels and Occurrence Pay 8+, which matches the stored data. In practice that means wins are counted by how many of a symbol land, with eight as the minimum, rather than along paylines; the page does not say whether a symbol's position on the grid matters at all.\n\nTwo features sit on top of that. The Scarab Wild \"creeps into play, shifting the balance as it moves across the reels\", so it is a wild that travels rather than staying put. The Dynamic Multiplier Ladder \"builds steadily, climbing higher with every step towards greater rewards\". The page also invites you to \"wield the Scepter of Power\" without saying whether that is a separate feature. It does not explain how far the Scarab moves, what values the ladder reaches, whether it resets, or whether there is any free spins round at all, and it mentions no bonus buy. The paytable in the demo is essential reading.\n\nThunderkick lists a 94.19% RTP, high volatility and a 10,000x maximum, which it labels \"max exposure\". All three match the stored data. The RTP is below the common 96% benchmark.\n\nIt suits players who are curious about unusual pay systems and like the idea of a multiplier that climbs during play. It is a poor fit for anyone who checks RTP first, or for players who want familiar paylines and a clearly described bonus.\n\n[King of the Party](/slots/thunderkick/king-of-the-party) is the nearest relative on the site: a six-reel game where eight or more matching symbols pay anywhere, with multipliers, rated high volatility with a 5,000x cap. [Xterminate](/slots/thunderkick/xterminate) uses the same eight-or-more format with a harsher profile, rated very high volatility with a 25,000x ceiling.\n\nThe honest downside is that the official page sells three named ideas without explaining any of them, so a first-time player has to learn the whole game from the demo's paytable.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Occurrence Pay counts symbols instead of using paylines",
+    "Scarab Wild moves across the reels",
+    "Dynamic Multiplier Ladder builds during play",
+    "10,000x maximum listed by Thunderkick"
   ],
   "cons": [
-    "Below-average 94.19% published RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "94.19% RTP, below the 96% benchmark",
+    "High volatility makes for swingy sessions",
+    "Official page never mentions free spins or a bonus round",
+    "Scarab movement, ladder values and the Scepter of Power aren't explained on the official page"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g107-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/temple-of-akhet.webp",
@@ -48,8 +51,8 @@
     "https://www.thunderkick.com/games/temple-of-akhet/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

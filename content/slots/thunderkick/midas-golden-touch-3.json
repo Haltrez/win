@@ -27,19 +27,22 @@
       "description": "With retriggers."
     },
     {
-      "name": "15,000x cap",
-      "description": "The series' high."
+      "name": "15,000x max exposure",
+      "description": "As listed in Thunderkick's game details."
     }
   ],
-  "review": "The third Midas game, on a 3x5 grid with 15 lines and a bonus of free spins that can retrigger.\n\nIt's darker and riskier than the earlier games, with volatility stepped up to high. The core loop is still multiplier wilds and a respin-driven bonus. 15,000x cap. The published RTP is 94.16%, so the Reborn version of the original is better value if you just want the classic Midas feel.",
+  "review": "Midas Golden Touch 3 is the third numbered game in Thunderkick's Midas series of slots, and the free demo on this page runs the full game, so you can see how the sequel's bonus plays out before deciding whether its high volatility suits you.\n\nThunderkick's own page is short. It describes \"a 3×5 video slot\" backed by 15 paylines and \"a Bonus Game bursting with Free Spins and Retriggers\", and it pitches the game at \"fans of high-volatility and Greek-mythology magic\". In practice that means a classic line layout: wins land along the 15 lines across five reels and three rows, and the main event is a free spins round that can be extended by retriggers. The page does not say what triggers the bonus, how many free spins it awards, what the wilds do or whether a feature buy exists, so the demo is the place to learn those details rather than this review.\n\nThe numbers come straight from Thunderkick's game details and match our data: a 94.16% RTP, high volatility and a \"Max exposure\" of 15,000X. The page lists no alternative RTP versions. That return sits clearly below the 96% many players treat as a benchmark, while the ceiling is one of the larger ones in the Midas family.\n\nIt suits players who like a simple payline grid with a single bonus round and are comfortable with the bigger swings that a high-volatility rating implies. It is a weaker choice for anyone who checks RTP first, or who wants a busy base game: the official description names no base-game feature at all.\n\nWithin the series, [Midas Golden Touch 2](/slots/thunderkick/midas-golden-touch-2) uses the same 3×5, 15-line frame and the same 15,000x ceiling, but Thunderkick rates it medium volatility and names Multiplier Wilds, the Gift of Midas feature and Sticky Respins in its bonus. [Midas Golden Touch - Reborn](/slots/thunderkick/midas-golden-touch-reborn) is high volatility with a 10,100x cap, sticky wins and a feature buy in our data, and it carries a noticeably higher RTP than this sequel.\n\nThe honest downside is the trade-off between ceiling and return: the 15,000x top prize is attractive, but the 94.16% RTP is low, and the official page gives too little detail to judge the bonus without trying the demo.",
   "pros": [
-    "Very high 15,000x win ceiling",
-    "Full game playable in the official free demo"
+    "15,000X max exposure printed in Thunderkick's game details",
+    "Bonus Game with free spins that can retrigger",
+    "Familiar 3×5 grid with 15 paylines and no complex rules",
+    "High volatility suits players chasing a larger single result"
   ],
   "cons": [
-    "Below-average 94.16% published RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "94.16% RTP is well below the usual 96% benchmark",
+    "Official page names no base-game feature",
+    "Trigger rules and free spin counts are not given on the official page",
+    "The Reborn version offers a higher RTP on the same layout"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g90-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/midas-golden-touch-3.webp",
@@ -53,8 +56,8 @@
     "https://www.thunderkick.com/games/midas-golden-touch-3/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

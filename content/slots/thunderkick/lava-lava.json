@@ -11,7 +11,8 @@
   "mechanics": [
     "cascades",
     "multipliers",
-    "free-spins"
+    "free-spins",
+    "paylines"
   ],
   "themes": [
     "mythology",
@@ -31,14 +32,18 @@
       "description": "Scatters blow up symbols."
     }
   ],
-  "review": "A volcano goddess on a compact 3x5 grid, with multiplier wilds, avalanches and scatter explosions.\n\nThere's a lot going on for such a small grid: avalanches can chain, and multiplier wilds make each chain count for more. The scatter explosions add a bit of chaos when they land. High volatility, 10,000x cap, 96.14% RTP. Proof that a small grid can still pack a serious punch.",
+  "review": "Lava Lava is a volcano-themed slot from Thunderkick, and the free demo on this page runs the complete game, so you can watch the avalanches, Multiplier Wilds and Scatter explosions before playing for money.\n\nThunderkick calls it \"a 3×5 video slot erupting with win potential\" set in \"the realm of the volcano goddess\". The game details list five reels and 15 fixed pay lines, so wins are counted along lines on a small grid. Three features are named: Multiplier Wilds, an Avalanche and Scatter explosions. With the avalanche, winning symbols are replaced by new ones falling into place, so a single spin can produce more than one win. Multiplier Wilds raise the value of the wins they take part in, and the Scatter explosions are a third modifier, although the page does not describe exactly what they clear or award. Notably, the official page mentions no free spins, no bonus game and no feature buy, so as far as the studio's description goes, everything happens in regular spins.\n\nThe numbers come from Thunderkick's game details and match our data: a 96.14% RTP, high volatility and a \"Max exposure\" of 10,000. That RTP is just above the usual 96% benchmark, and a 10,000x cap is large for a 15-line grid.\n\nIt suits players who prefer base-game action over waiting for a bonus, and who like cascades on a compact line layout. It is a poor fit for anyone who wants a free spins round to aim for, or who prefers low volatility.\n\n[Birds On A Wire](/slots/thunderkick/birds-on-a-wire) is the closest structural relative on the site: 15 paylines, dropping symbols and multipliers, but rated medium volatility with a 9,000x cap in our data. [Esqueleto Explosivo](/slots/thunderkick/esqueleto-explosivo) is the studio's older cascading line game, rated low volatility with a 700x cap.\n\nThe honest downside is how little the official page explains: it names the Scatter explosions and Multiplier Wilds but gives no values, so you have to play the demo to judge how much they add.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Avalanche feature lets one spin chain several wins",
+    "Multiplier Wilds and Scatter explosions add modifiers in regular spins",
+    "10,000x maximum exposure on a compact 15-line grid",
+    "96.14% RTP published by Thunderkick"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "High volatility makes results swing",
+    "No free spins or bonus game described on the official page",
+    "Multiplier values and the Scatter explosion effect are not explained",
+    "No feature buy mentioned"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g49-96&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/lava-lava.webp",
@@ -47,8 +52,8 @@
     "https://www.thunderkick.com/games/lava-lava/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

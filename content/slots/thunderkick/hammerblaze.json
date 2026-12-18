@@ -32,15 +32,18 @@
       "description": "Position multipliers build up."
     }
   ],
-  "review": "A forge-and-fire game on a 7x7 cluster grid with avalanches, exploding wilds and a multiplier grid. Spots that keep winning get hotter.\n\nOn a grid this size, long avalanche chains are what push wins towards the 10,000x cap. Very high volatility, so a lot of spins fizzle. The published RTP is 94.13%, lower than average. Try it in demo before committing real money.",
+  "review": "Hammerblaze is a Thunderkick slot set in a roaring forge on a 7×7 cluster grid, and the free demo on this page runs the complete game, so you can test the avalanches and the sticky multiplier grids without spending anything.\n\nThunderkick's page opens with \"Strike the reels and spark the fire\" and describes a game \"built for impact, where every hit sets off a chain reaction of wins through fast-paced Cluster Pays\". The game details list seven reels and Cluster Pay 5+, which matches the stored data.\n\nThis description is more specific than most Thunderkick pages. Wilds \"crash in with an Avalanche feature, clearing the grid and making room for fresh symbols\", while Exploding Wilds \"blast through the action to keep the momentum going\". The Multiplier Grid Feature is tied to those cascades, which Thunderkick sums up as \"every cascade building towards bigger rewards\". In practice, the spin that keeps cascading is the one that matters, because each step can feed the grid.\n\nEntering the Bonus Game unlocks Free Spins, Retriggers and Sticky Multiplier Grids that \"hold their ground as the blaze intensifies\", so the grid keeps its multipliers between free spins. The page does not explain the trigger, the number of free spins, the multiplier values or any bonus buy.\n\nOn the numbers, Thunderkick lists a 94.13% RTP, very high volatility and a 10,000x maximum under \"max exposure\". All three match the stored data. The RTP is about two points under the common 96% benchmark, so long-run returns are weaker than average.\n\nIt suits players who like loud, cascade-driven cluster games and want a bonus where multipliers carry over. It is a poor fit for cautious players, or for anyone who would rather play a higher-returning version of the same idea.\n\nThat version exists. [Hot Potato](/slots/thunderkick/hot-potato) lists the same set of features, from Exploding Wilds to Sticky Multiplier Grids, with the same 10,000x cap and very high volatility, but a better published RTP. [Hot Turkey](/slots/thunderkick/hot-turkey) shares Hammerblaze's RTP and differs mainly in its Christmas dinner theme.\n\nThe honest downside is originality: Hammerblaze adds a new theme to a feature list the studio has already used, and it returns less than Hot Potato.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Official page explains how the Avalanche clears the grid for fresh symbols",
+    "Sticky Multiplier Grids hold through the free spins",
+    "Free spins can retrigger",
+    "10,000x maximum listed by Thunderkick"
   ],
   "cons": [
-    "Below-average 94.13% published RTP",
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "94.13% RTP, about two points below the 96% benchmark",
+    "Very high volatility",
+    "Same feature list as Hot Potato, which has a higher RTP",
+    "Bonus trigger and multiplier values aren't on the official page"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g109-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/hammerblaze.webp",
@@ -49,8 +52,8 @@
     "https://www.thunderkick.com/games/hammerblaze/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

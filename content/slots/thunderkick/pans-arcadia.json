@@ -31,13 +31,18 @@
       "description": "Progressive free spins."
     }
   ],
-  "review": "Greek mythology on a 3x6 grid with 13 lines. Golden Nektar triggers respins, a 2x multiplicative wild stirs things up, and the bonus game climbs through six levels.\n\nClimbing those levels is the aim, since each one strengthens the bonus. Very high volatility with a 4,320x cap is a tough mix, so expect swings without a giant ceiling. 96.10% RTP.",
+  "review": "Pan’s Arcadia is a Thunderkick slot built around the Greek god Pan, and the free demo on this page runs the complete game, so you can try the Golden Nektar respins and the six-level bonus before you play for money.\n\nThunderkick sets the tone with a world \"where rules are optional and chaos plays to the sound of a flute\", describing Pan's playground as \"a world of trickery, tunes, and a touch of wild luck\". The layout is more ordinary than the pitch: a 3x6 grid with 13 paylines.\n\nThree features are named. Golden Nektar triggers respins in the base game. A 2x multiplicative wild doubles the wins it is part of. The third is a Bonus Game \"that spirals through six levels of glorious disorder\", and surviving it takes you to the End Game, \"where the rewards, and the chaos, truly hit their peak\". Beyond those lines the page is silent: it doesn't explain how Golden Nektar works, how the bonus is triggered, what changes from level to level, whether the levels are played as free spins or how long the End Game lasts.\n\nThe spec table gives a 96.1% RTP (printed as 96.10), very high volatility and a maximum exposure of 4,320x, all matching our stored data. No lower RTP versions are listed. A 4,320x ceiling is modest next to many very high volatility games, including others from the same studio.\n\nIt suits players who like a progression bonus with a defined end point and who are curious about Thunderkick's six-level format on a payline game. It suits less well those who want a big headline ceiling to justify very high volatility, or anyone looking for a feature buy, which the page doesn't mention.\n\n[Pink Elephants Trinity](/slots/thunderkick/pink-elephants-trinity) uses the same six-level bonus with an End Game, but on a ways grid that grows to 16,384 ways, with very high volatility and a 14,400x cap. [Midas Golden Touch: Thunder Pots](/slots/thunderkick/midas-golden-touch-thunder-pots) is another respin-driven line game, with three free spins modes, high volatility and a 10,100x cap.\n\nThe honest downside is the pairing of very high volatility with a 4,320x ceiling: you take on large swings without the size of top prize offered by the studio's other very high volatility games such as Pink Elephants Trinity.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Golden Nektar triggers respins in the base game",
+    "2x multiplicative wild doubles the wins it joins",
+    "Six-level Bonus Game that ends in an End Game",
+    "96.1% RTP published by Thunderkick"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility with a modest 4,320x maximum exposure",
+    "Official page doesn't explain the bonus trigger or what each level changes",
+    "Only 13 paylines on a 3x6 grid",
+    "No feature buy mentioned on the official page"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g98-96&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/pans-arcadia.webp",
@@ -46,8 +51,8 @@
     "https://www.thunderkick.com/games/pans-arcadia/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

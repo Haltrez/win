@@ -31,15 +31,18 @@
       "description": "Boosts all wins."
     }
   ],
-  "review": "A fruit cluster game on 6x5 with avalanches, a global multiplier and a Crush mechanic that smashes winning fruit to make bigger wins.\n\nThe Crush is the hook: smashed fruit makes room for the next cascade while the multiplier keeps climbing. A fresh spin on fruit slots. High volatility, 5,000x cap. The published RTP is 94.18%, below average.",
+  "review": "MeJUICEa is a fruit-themed cluster pays slot from Thunderkick, and the free demo on this page runs the full game, so you can watch the Crush mechanic and the Global Multiplier work together before you stake anything.\n\nThunderkick's page calls it \"a 6×5 video slot\" that \"delivers juicy wins through Cluster Pay and an Avalanche feature, where every win causes a cascade of new fruit symbols to tumble onto the reels\". Clusters of five or more matching symbols pay, the winning fruit is removed, and new symbols fall in, so one spin can chain several wins. On top of that sits what the studio calls \"the unique Crush mechanic, smashing fruit to create even bigger win potential\", and a Global Multiplier \"that ramps up the intensity\". Landing the Bonus Game keeps that multiplier going: Thunderkick says \"the persistent Global Multiplier adds even more zing to every spin\". The page does not explain exactly how the Crush works, how the multiplier grows, what triggers the bonus or whether a feature buy is available.\n\nThe game details give a 94.18% RTP, high volatility and a \"Max exposure\" of 5,000X, which match our data. One oddity: the description says 6×5 while the spec table says five reels, so check the grid in the demo. The RTP sits below the common 96% benchmark.\n\nIt suits players who like cascading cluster games where a single spin can keep going, and who enjoy watching a multiplier carry over into a bonus. It is a poor fit for anyone who prioritises RTP, or who wants a very high ceiling: 5,000x is mid-range for a high-volatility cascade game.\n\nAmong Thunderkick's other fruit games, [Fruit Warp](/slots/thunderkick/fruit-warp) also uses clusters and multipliers but is rated medium volatility with an 11,000x cap in our data and a clearly higher RTP. [Esqueleto Explosivo 3](/slots/thunderkick/esqueleto-explosivo-3) is one of the studio's other high-volatility cluster cascade games, with a 7,500x cap.\n\nThe honest downside is the combination of a below-benchmark RTP and a modest ceiling for the volatility: you take high-volatility swings for a 5,000x top prize.",
   "pros": [
-    "Solid 5,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Avalanche cascades let one spin chain several cluster wins",
+    "Global Multiplier persists through the Bonus Game",
+    "Crush mechanic, which Thunderkick calls unique, smashes fruit for bigger win potential",
+    "Clusters pay from five matching symbols"
   ],
   "cons": [
-    "Below-average 94.18% published RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "94.18% RTP is below the usual 96% benchmark",
+    "5,000X ceiling is modest for a high-volatility game",
+    "Official page does not explain how the Crush or multiplier build",
+    "Grid size is unclear: the text says 6×5, the spec table five reels"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g92-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/mejuicea.webp",
@@ -48,8 +51,8 @@
     "https://www.thunderkick.com/games/mejuicea/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

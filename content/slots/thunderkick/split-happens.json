@@ -11,7 +11,8 @@
   "mechanics": [
     "paylines",
     "walking-wilds",
-    "free-spins"
+    "free-spins",
+    "multipliers"
   ],
   "themes": [
     "classic"
@@ -23,21 +24,25 @@
     },
     {
       "name": "Split Happens",
-      "description": "A unique reel feature."
+      "description": "A quirky base-game mechanic."
     },
     {
       "name": "Win both ways",
       "description": "Lines pay in both directions."
     }
   ],
-  "review": "Bowling on a 3x5 grid with 10 fixed lines that pay both ways. Walking stacked wilds and the Split Happens feature shake up the reels.\n\nThe walking wilds can keep a good spin going across several respins. High volatility with only a 3,000x cap is a tough combo, and the published RTP is 94.16%, below average. Fun theme, but check the numbers.",
+  "review": "Split Happens is a bowling-themed Thunderkick slot, and the free demo on this page runs the complete game, so you can see how its walking wilds, both-ways lines and Split Happens feature behave before you play for money.\n\nThunderkick's page promises \"the fun and flair of bowling straight to the reels\" and describes \"this 3×5 video slot\" with \"10 fixed paylines, Win Both Ways, and Walking Stacked Wilds that keep the action moving with every spin\". The game details list five reels and ten paylines, which matches the stored data.\n\nThe base game has two layers. Lines pay in both directions, left to right and right to left, which gives each of the ten lines two ways to connect. Walking Stacked Wilds are tall wilds that move from spin to spin rather than staying fixed. Then there is the Split Happens feature itself, which the page calls \"a quirky mechanic that shakes things up in unexpected ways\" without saying what it does. The bonus is better defined: \"Land 3 or more Scatters to trigger the Bonus Game\", where \"Free Spins, multipliers, and the dynamic Power Reset\" come into play. The page does not give the number of free spins, the multiplier values, what Power Reset does or whether the round retriggers, and it mentions no bonus buy.\n\nThunderkick lists a 94.16% RTP, high volatility and a 3,000x maximum, which it labels \"max exposure\". All three match the stored data. That pairing is the main thing to weigh: the RTP is below the common 96% benchmark, and the ceiling is modest for a high-volatility game.\n\nIt suits players who like a light theme and a busy base game, with wins that can form from either side of the reels. It is less suitable for anyone chasing a large ceiling, since 3,000x caps the upside, or for anyone who checks RTP before theme.\n\n[Sword of Arthur](/slots/thunderkick/sword-of-arthur) shares the Power Reset feature in its free spins, rated very high volatility with a 10,000x cap. [Turning Totems](/slots/thunderkick/turning-totems) is another Thunderkick game with two-way line wins, rated low volatility with a 9,986x ceiling.\n\nThe honest downside is the balance of risk and reward: high volatility, a below-average RTP and a 3,000x maximum make a tough combination, with less upside to balance the risk than the studio's 10,000x games offer.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Three or more scatters trigger the bonus, as the official page states",
+    "Lines win both ways",
+    "Walking Stacked Wilds move every spin",
+    "Free spins add multipliers and Power Reset"
   ],
   "cons": [
-    "Below-average 94.16% published RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "94.16% RTP, below the 96% benchmark",
+    "3,000x maximum is modest for a high-volatility game",
+    "Official page doesn't explain the Split Happens feature or Power Reset",
+    "No bonus buy mentioned"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g85-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/split-happens.webp",
@@ -46,8 +51,8 @@
     "https://www.thunderkick.com/games/split-happens/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

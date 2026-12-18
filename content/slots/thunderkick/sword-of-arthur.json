@@ -32,15 +32,18 @@
       "description": "A bonus feature."
     }
   ],
-  "review": "Arthurian legend on a 3x5 grid with 10 lines. In free spins, expanding symbols combine with a rising multiplier, and a Power Reset feature adds tension as you wonder whether the multiplier will hold.\n\nThe base game is quiet, so the bonus is really the whole game here. Very high volatility, 10,000x cap. The published RTP is 94.34%, below average, so try it in demo before playing for real.",
+  "review": "Sword of Arthur is a Thunderkick slot drawn from Arthurian legend, and the free demo on this page runs the complete game, so you can see how its expanding symbols, rising multiplier and Power Reset feature fit together before you stake anything.\n\nThunderkick's page calls it \"a legendary 3×5 Thunderkick game featuring 10 paylines and a kingdom's worth of win potential\". The game details list five reels and ten paylines, which matches the stored data.\n\nThe page puts all of the interest in the bonus. Spinning the reels can \"unlock the Bonus Game\", and \"during Free Spins, Expanding Symbols join forces with a rising multiplier, boosting your wins with every enchanted strike\". On top of that sits \"the Power Reset feature\", which the page says makes the battle \"even more thrilling\" but does not explain. Taken together, a symbol expands to cover more of the reels while a multiplier grows through the round. The official page does not say what triggers the Bonus Game, how many free spins are awarded, how the multiplier rises or what Power Reset actually resets, and it mentions no retriggers and no bonus buy. The paytable in the demo is where to find out.\n\nThunderkick lists a 94.34% RTP, very high volatility and a 10,000x maximum, which it labels \"max exposure\". All three match the stored data. The RTP is below the common 96% benchmark, and very high volatility means results swing hard in both directions.\n\nIt suits experienced players who like the book-style expanding symbol and want it combined with a multiplier that builds. It is a poor fit for small bankrolls, for anyone who checks RTP first, and for players who want something to happen in the base game, since the page describes no base-game feature at all.\n\n[Sword of Khans - Reborn](/slots/thunderkick/sword-of-khans-reborn) is the nearest sibling: ten lines, free spins with expanding symbols and increasing multipliers, rated high rather than very high volatility with the same 10,000x cap and a higher RTP. [Split Happens](/slots/thunderkick/split-happens) also uses Power Reset in its free spins, rated high volatility with a 3,000x ceiling.\n\nThe honest downside is the combination of a below-average RTP and very high volatility in a game whose bonus is only outlined on the official page.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Expanding symbols combine with a rising multiplier in free spins",
+    "Power Reset adds a further bonus feature",
+    "10,000x maximum listed by Thunderkick",
+    "Familiar 3×5 grid with 10 paylines"
   ],
   "cons": [
-    "Below-average 94.34% published RTP",
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "94.34% RTP, below the 96% benchmark",
+    "Very high volatility: long dry spells are part of the design",
+    "No base-game feature described on the official page",
+    "Official page doesn't explain Power Reset or the bonus trigger"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g81-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/sword-of-arthur.webp",
@@ -49,8 +52,8 @@
     "https://www.thunderkick.com/games/sword-of-arthur/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

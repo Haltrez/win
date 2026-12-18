@@ -3,7 +3,7 @@
   "name": "Fruit Warp",
   "provider": "thunderkick",
   "rtp": 97.0,
-  "volatility": "medium",
+  "volatility": "high",
   "maxWin": 11000,
   "releaseDate": null,
   "reels": "9 reels",
@@ -25,18 +25,22 @@
       "description": "Grows during the feature."
     },
     {
-      "name": "97.0% RTP",
-      "description": "Above average."
+      "name": "Fruit Mode multiplier",
+      "description": "The dynamic multiplier works inside Fruit Mode."
     }
   ],
-  "review": "A fruit game with no paylines. Land five or more of a fruit and Fruit Mode kicks in, with a dynamic multiplier that can push wins much higher.\n\nMedium volatility and an 11,000x cap are a nice combination, and the 97.0% RTP is well above average. A modern take on fruit slots that pays back better than most of them.",
+  "review": "Fruit Warp is a Thunderkick slot that throws classic fruit symbols through a rift in space-time, and the free demo on this page runs the complete game, so you can see how Fruit Mode and its multiplier behave before you play for money.\n\nThe official description is two sentences long: \"A rift in the space-time sucks fruit into another dimension! 5 fruits or more will activate the Fruit Mode where the dynamic multiplier can make your win seem like something from another world.\" The game details list nine reels and, under Pay Lines, \"Not applicable\", so wins are not counted along lines. Our data treats it as a cluster-style game, but Thunderkick's page never uses the word cluster, so check the paytable for exactly how the fruits must connect.\n\nThe only named feature is Fruit Mode. Landing five or more fruits activates it, and while it runs a dynamic multiplier applies to wins. \"Dynamic\" suggests the multiplier changes during the feature, and our data describes it as growing, but the official page gives no starting value, step size or limit. There is no mention of free spins, wilds, a separate bonus game or a bonus buy.\n\nThunderkick lists the RTP as \"97,0%\", which is 97.0%, and a maximum of 11000 under \"max exposure\". Both match the stored data, giving an 11,000x ceiling. Thunderkick's game details rate the volatility as high. An RTP of 97.0% is well above the common 96% benchmark, so the long-run return is strong for a slot.\n\nIt suits players who value a high RTP and a single feature they can learn quickly, and who are comfortable with high volatility. It is a weaker fit for players who want a varied bonus round or full rules before they start.\n\n[Zoom](/slots/thunderkick/zoom) is the studio's other modern take on fruit symbols, with low volatility, a 1,500x cap and a single respin feature. [MeJUICEa](/slots/thunderkick/mejuicea) puts fruit on a cluster grid with cascades, high volatility and a 5,000x cap, so it offers more moving parts than Fruit Warp with a lower ceiling.\n\nThe honest downside is how little the official page explains: you have to play the demo to learn how Fruit Mode is scored and how far its multiplier can go.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "High 11,000x win ceiling",
-    "Lower volatility suits longer, steadier sessions"
+    "97.0% RTP, well above the 96% benchmark",
+    "11,000x maximum listed by Thunderkick",
+    "Fruit Mode with a dynamic multiplier",
+    "Only one feature to learn"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "High volatility, according to Thunderkick's game details",
+    "Official page doesn't explain how Fruit Mode or its multiplier works",
+    "No free spins or separate bonus game described",
+    "No bonus buy mentioned"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-fruittime&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/fruit-warp.webp",
@@ -45,8 +49,8 @@
     "https://www.thunderkick.com/games/fruit-warp/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

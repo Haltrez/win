@@ -31,14 +31,18 @@
       "description": "A 5-reel layout."
     }
   ],
-  "review": "A huntress and her falcon on the Mongolian steppe, on 9 lines with expanding wins and free spins that can retrigger.\n\nExpanding wins spread winning symbols across the reels, turning a small line hit into something bigger, and retriggers can stretch the hunt out. It's a good-looking game with a simple setup and not much to learn. High volatility, 10,052x cap, 96.1% RTP.",
+  "review": "The Falcon Huntress is a Thunderkick slot set on the Mongolian steppe, and the free demo on this page runs the complete game, so you can see how its Expanding Win feature and retriggering free spins work before you stake any money.\n\nThunderkick's page opens with a legend: \"hunting with the Golden Falcon will lead one to great treasures\", and invites you onto \"the endless Mongolian steppe as the noble Falcon guides our hunt\". The game details list five reels and nine pay lines, which matches the stored data.\n\nThe official description is one of Thunderkick's shortest. It says only that \"the game features Expanding Win and a bonus game with free spins and retriggers\". Expanding Win is the base mechanic; the stored data describes it as wins that expand across the reels, but the page itself does not explain what expands, when it happens or whether it also runs in the bonus. The free spins can retrigger, which lets a bonus round run longer than its starting length. The page does not say what triggers the bonus, how many free spins it gives or whether any multiplier is involved, and it mentions no bonus buy. Read the in-game paytable in the demo before playing for money.\n\nThe numbers come from the game details: a 96.1% RTP, high volatility and a maximum of 10,052, listed as \"max exposure\" without a unit and stored here as 10,052x. All three match the stored data, and the RTP sits right around the common 96% benchmark.\n\nIt suits players who like a classic nine-line structure with one base-game twist and one bonus, and who can sit through the quiet spells that high volatility brings. It is a poor fit for players who want lots of moving parts, or who want the rules explained on the studio's page.\n\n[Sword of Khans - Reborn](/slots/thunderkick/sword-of-khans-reborn) has a similar legendary-warrior feel: a 10-line game whose official page lists free spins with retriggers, expanding symbols and increasing multipliers, rated high volatility with a 10,000x cap. [Cosmic Voyager](/slots/thunderkick/cosmic-voyager) is another short-line game built on expanding symbols in free spins, rated very high volatility with a 5,000x ceiling.\n\nThe honest downside is the lack of detail: Expanding Win is the game's main idea, and the official page names it without explaining it.",
   "pros": [
-    "High 10,052x win ceiling",
-    "Full game playable in the official free demo"
+    "96.1% RTP listed by Thunderkick, around the 96% benchmark",
+    "10,052x maximum on just nine paylines",
+    "Free spins can retrigger",
+    "Expanding Win adds a twist to a simple line game"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "High volatility makes for swingy sessions",
+    "Official page doesn't explain how Expanding Win works",
+    "Bonus trigger and free spin count aren't stated on the official page",
+    "No multipliers or bonus buy mentioned"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g15&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/the-falcon-huntress.webp",
@@ -47,8 +51,8 @@
     "https://www.thunderkick.com/games/the-falcon-huntress/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

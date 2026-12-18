@@ -32,16 +32,20 @@
       "description": "Extend the free spins."
     }
   ],
-  "review": "A festive version of the Wildos train heist, on a 4x5 grid with 20 lines, multiplier wilds, a Bounty Poster feature, and free spins with sticky multiplier wilds.\n\nBounty Poster takes the place of the Wanted feature from The Wildos 2, and the sticky wilds in the bonus are where the real money is. High volatility, 10,000x cap. The published RTP is 94.19%. No demo on this page.",
+  "review": "The Wildos: Xmas Xpress is a Thunderkick slot that sends the studio's three bandits on a Christmas train heist, and Thunderkick runs a free demo of it from its official game page, so you can try the sticky multiplier wilds before you play for money.\n\nThunderkick describes it as \"a 4×5 Thunderkick game with 20 fixed pay lines\", which means four rows on five reels, and promises \"snow, stolen loot and three bandits who probably should not be trusted with Christmas\". The game details confirm five reels and 20 paylines.\n\nThe regular game has Multiplier Wilds and the Bounty Poster Feature. The bonus is a Bonus Game with Free Spins, Retriggers and Sticky Multiplier Wilds, so in the free spins the multiplier wilds stay on the reels instead of disappearing after one spin. That is the core of the game. The official page leaves out the details: it does not say which multiplier values the wilds carry, what the Bounty Poster Feature does, how the Bonus Game is triggered or how many free spins it gives. No bonus buy is mentioned.\n\nThe game details list an RTP of 94.19, high volatility and a max exposure of 10 000X, all matching the stored data. Only one RTP is published, and it sits well below the common 96% benchmark.\n\nIt suits players who like seasonal themes and bonus rounds that build as sticky wilds pile up, and who can handle high volatility while waiting for them. It is a poor fit for anyone who checks RTP first, or who wants a steady game, since most of the 10,000x potential sits inside the free spins.\n\n[The Wildos 2](/slots/thunderkick/the-wildos-2) uses the same 4×5, 20-line layout with the same published RTP, high volatility and 10,000x ceiling, but swaps the Bounty Poster for a Wanted Feature and lets you choose how its bonus unfolds. The original [The Wildos](/slots/thunderkick/the-wildos) runs on 15 paylines with a 6,250x cap and a higher stored RTP.\n\nThe honest downside is the 94.19% RTP paired with high volatility: you give up long-term return, and the sticky wilds that justify the game only appear once the bonus arrives.",
   "pros": [
-    "High 10,000x win ceiling"
+    "High 10,000x max exposure",
+    "Sticky Multiplier Wilds during the free spins",
+    "Free spins can be retriggered",
+    "Multiplier Wilds and the Bounty Poster Feature in the regular game"
   ],
   "cons": [
     "Below-average 94.19% published RTP",
     "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "Official page doesn't explain the Bounty Poster Feature or the wild multiplier values",
+    "No bonus buy mentioned on the official page"
   ],
-  "demoUrl": null,
+  "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g113-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/the-wildos-xmas-xpress.webp",
   "related": [
     "the-wildos",
@@ -51,8 +55,8 @@
     "https://www.thunderkick.com/games/the-wildos-xmas-xpress/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-14",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

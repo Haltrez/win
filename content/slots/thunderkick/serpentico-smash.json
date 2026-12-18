@@ -11,7 +11,8 @@
   "mechanics": [
     "cluster-pays",
     "cascades",
-    "free-spins"
+    "free-spins",
+    "multipliers"
   ],
   "themes": [
     "history",
@@ -31,15 +32,18 @@
       "description": "A bonus game."
     }
   ],
-  "review": "A Mesoamerican temple on a 6x5 cluster grid, where winning symbols and scatters crush the symbols beneath them instead of just vanishing.\n\nThat crush changes how the next cascade lands, which makes chains feel a bit less random than in most cluster games. High volatility, 5,000x cap. The published RTP is 94.18%, below average, so it's one to try in demo before playing for real.",
+  "review": "Serpentico Smash is a Thunderkick slot set in overgrown Meso-American ruins, and the free demo on this page runs the complete game, so you can watch the crush mechanic and the cluster wins before you play for money.\n\nThunderkick describes it as \"a 6×5 Thunderkick game set in a Meso-American world\", and its game details list five reels with Cluster Pay for groups of five or more matching symbols. The setting is a jungle temple with ancient stonework, and the official text warns players to \"try not to stand directly underneath anything important\".\n\nThat line explains the main mechanic. According to the official page, winning symbols and Scatters \"can crush the symbols below them, while Cluster Pay keeps the reels moving\". Rather than simply clearing, a win can smash what sits underneath it, which changes the grid for what comes next. Wilds, Multipliers and a Global Multiplier \"add more weight to every hit\", although the page does not say how large these multipliers get or how the Global Multiplier grows.\n\nThe bonus is tied to the serpent itself. When all three Eye Scatters land on the serpent's head, the Bonus Game begins with Free Spins and Retriggers. The page does not give the number of free spins or what a retrigger adds, and it lists no feature buy.\n\nThunderkick lists the RTP as 94.18, high volatility and a 5,000x \"max exposure\", all matching the stored data. No higher RTP version is listed.\n\nIt suits players who enjoy cluster games where each win reshapes the board, and who like a bonus trigger built into the artwork. It is not for players who prioritise RTP, and the ceiling is modest for a high-volatility game.\n\nOn the site, [Chicken Arena](/slots/thunderkick/chicken-arena) and [Hot Potato Battleground](/slots/thunderkick/hot-potato-battleground) are both high-volatility Thunderkick cluster games with 10,000x caps, twice the ceiling here. Chicken Arena leans on multiplier wilds and an avalanche, while Hot Potato Battleground upgrades cell multipliers. Serpentico Smash stands out for its crush effect and the three-Eye trigger.\n\nThe honest downside is the combination of a 94.18% RTP and a 5,000x cap: for a high-volatility game, you accept a lot of swing for a moderate ceiling.",
   "pros": [
-    "Solid 5,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Winning symbols and Scatters crush the symbols beneath them",
+    "Wilds, Multipliers and a Global Multiplier in play",
+    "Clear bonus trigger: all three Eye Scatters on the serpent's head",
+    "Free Spins with retriggers in the Bonus Game"
   ],
   "cons": [
-    "Below-average 94.18% published RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "Below-average 94.18% RTP",
+    "5,000x maximum is modest for a high-volatility game",
+    "Official page gives no spin counts or multiplier sizes",
+    "No feature buy listed"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g117-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/serpentico-smash.webp",
@@ -48,8 +52,8 @@
     "https://www.thunderkick.com/games/serpentico-smash/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

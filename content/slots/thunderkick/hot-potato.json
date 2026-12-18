@@ -31,14 +31,18 @@
       "description": "Clear the board."
     }
   ],
-  "review": "Potatoes on a 7x7 cluster grid, with exploding wilds, avalanches and a multiplier grid. In the bonus, free spins can retrigger and the multiplier grid becomes sticky.\n\nThat sticky grid is the reason to chase the bonus: multipliers built up on one spin carry into the next. Very high volatility, 10,000x cap, 96.16% RTP. A lot more aggressive than the silly theme suggests.",
+  "review": "Hot Potato is a Thunderkick slot about a kitchen full of potatoes on a 7×7 grid, and the free demo on this page runs the complete game, so you can see how the multiplier grid behaves in the free spins before you risk real money.\n\nThe official page calls it \"a fiery 7×7 Thunderkick game where Cluster Pays and explosive features serve up nonstop action\". Its game details list seven reels and \"Cluster 5 or more\", which matches the stored data: a win needs a group of at least five matching symbols rather than a line.\n\nIn the base game, an Avalanche mechanic keeps \"the reels alive with every cascade\", so a single spin can pay more than once. Exploding Wilds take part in those cascades, and a Multiplier Grid sits underneath, tying multipliers to positions on the board. The official text is light on rules, though. It does not say how a position earns its multiplier or what values it can reach.\n\nThe Bonus Game is the heart of the game. Thunderkick lists Free Spins, Retriggers and Sticky Multiplier Grids \"that can lead to seriously spicy payouts\". Sticky means the multipliers on the grid stay from one free spin to the next rather than resetting, and retriggers can extend the round. The page gives no trigger, no starting number of spins and no bonus buy.\n\nThunderkick lists a 96.16% RTP, very high volatility and a 10,000x maximum, which it calls \"max exposure\". All three match the stored data. That RTP is just above the usual 96% benchmark, and it is the main thing that separates this game from its festive spin-off.\n\nIt suits players who enjoy cascading cluster games and accept long gaps between big results in exchange for a sticky-multiplier bonus. It does not suit anyone after gentle maths or a feature that pays off quickly.\n\n[Hot Turkey](/slots/thunderkick/hot-turkey) lists the same features with a holiday theme, the same 10,000x cap and very high volatility, but a clearly lower published RTP, so Hot Potato is the better-returning of the two. [Hot Potato Battleground](/slots/thunderkick/hot-potato-battleground) brings the chef back with cell multiplier upgrades and five feature symbols, and Thunderkick rates its volatility high rather than very high.\n\nThe honest downside: the cartoon theme hides very high volatility, and with a 10,000x ceiling most spins finish nowhere near the top.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "96.16% RTP, the strongest return of the studio's 7×7 food games",
+    "Sticky Multiplier Grids keep their value through the free spins",
+    "Free spins can retrigger",
+    "10,000x maximum listed by Thunderkick"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility",
+    "Official page doesn't explain how grid multipliers build",
+    "Bonus trigger and spin count aren't stated on the official page",
+    "No bonus buy mentioned"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g69-96&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/hot-potato.webp",
@@ -47,8 +51,8 @@
     "https://www.thunderkick.com/games/hot-potato/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

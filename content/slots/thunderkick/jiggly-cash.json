@@ -10,7 +10,8 @@
   "winType": "Scatter pays (8+ symbols)",
   "mechanics": [
     "cascades",
-    "free-spins"
+    "free-spins",
+    "scatter-pays"
   ],
   "themes": [
     "candy"
@@ -18,7 +19,7 @@
   "features": [
     {
       "name": "Mystery feature",
-      "description": "Bubbles reveal symbols."
+      "description": "A bubbly mystery feature."
     },
     {
       "name": "Avalanche",
@@ -26,17 +27,21 @@
     },
     {
       "name": "Bonus game",
-      "description": "Free spins."
+      "description": "A bonus round."
     }
   ],
-  "review": "A bouncy, rubbery game on six reels with a bubbly mystery feature, avalanches and a bonus game.\n\nAvalanches let each spin chain wins, and the mystery feature can reveal a lot of matching symbols at once. It looks cute, but it's very high volatility with a 10,000x cap, so it's much spikier than the art suggests. 96.46% RTP.",
+  "review": "Jiggly Cash is a candy-coloured scatter pays slot from Thunderkick, and the free demo on this page runs the complete game, so you can see the bubbly mystery feature and the avalanches before staking any money.\n\nThunderkick's page invites you into \"the colorful Jiggly-kingdom\", where the Jigglies need help to \"find the keys that will unlock the gates to the golden riches\". The game uses six reels and scatter pays: the game details say wins need \"8+ symbol any position\", so matching symbols pay wherever they land rather than along lines. The page names three features: \"a bubbly mystery feature, an avalanche feature and a Bonus game that will open the doors to new possibilities\". With the avalanche, winning symbols are removed and new ones fall in, so a spin can chain several wins. Beyond that, the page gives no detail: it does not say what the mystery bubbles reveal, what triggers the Bonus game, whether it is a free spins round, or whether a feature buy exists.\n\nThe game details print a 96.46% RTP, very high volatility and a \"Max exposure\" of 10,000x (printed as 10000X), all matching our data. That RTP is comfortably above the usual 96% benchmark.\n\nIt suits players who like pay-anywhere cascades, want a strong RTP, and accept the deep swings of a very high volatility rating. It is a mismatch for anyone who expects the cute presentation to mean gentle gameplay, or who wants a game whose features are fully explained before playing.\n\n[King of the Party](/slots/thunderkick/king-of-the-party) uses the same 6-reel, 8+ scatter pays format with multipliers, rated high volatility with a 5,000x cap in our data. [Xterminate](/slots/thunderkick/xterminate) is the studio's bigger-ceiling scatter pays game, rated very high volatility with a 25,000x cap, but with a clearly lower RTP.\n\nThe honest downside is how vague the official description is: the mystery feature and the Bonus game are named but not explained, so the demo is the only way to understand what you are chasing.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "96.46% RTP, above the usual benchmark",
+    "Scatter pays: 8+ matching symbols in any position",
+    "Avalanche feature lets a spin chain several wins",
+    "10,000X maximum exposure printed on the official page"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility behind a playful look",
+    "Mystery feature and Bonus game are not explained on the official page",
+    "No free spin count or trigger rule given",
+    "No feature buy mentioned"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g62-96&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/jiggly-cash.webp",
@@ -45,8 +50,8 @@
     "https://www.thunderkick.com/games/jiggly-cash/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

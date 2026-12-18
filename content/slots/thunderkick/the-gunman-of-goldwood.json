@@ -23,22 +23,25 @@
     },
     {
       "name": "Duels",
-      "description": "A base-game feature."
+      "description": "Face off against an opponent."
     },
     {
       "name": "Random wilds",
       "description": "Added in free spins."
     }
   ],
-  "review": "A western on a 3x5 grid with 10 lines, multiplier wilds, duels, and free spins with retriggers and random wilds.\n\nDuels and multiplier wilds give the base game some bite, and random wilds land during the free spins. The small layout keeps it easy to follow. High volatility, 7,500x cap. The published RTP is 94.31%.",
+  "review": "The Gunman of Goldwood is a Thunderkick slot built around a high-noon showdown, and the free demo on this page runs the complete game, so you can see how its Multiplier Wilds, Duels and free spins play out before you stake anything.\n\nThunderkick's page calls it \"a high-stakes Wild West showdown\" and describes \"a 3×5 Thunderkick game\" with \"10 fixed paylines and a classic gunslinger theme\". The game details list five reels and ten pay lines, which matches the stored data.\n\nThree ideas carry the game. Multiplier Wilds can be triggered \"to supercharge your wins\". Duels are a separate feature in which you \"face off\" against an opponent. And the Bonus Game brings \"Free Spins, Retriggers, and Random Wilds\", so the round can extend itself and adds extra wilds while it runs. That is as far as the official page goes: it does not say what triggers the Bonus Game, how many free spins it awards, what multiplier values the wilds carry or what a Duel actually does on the reels. It mentions no bonus buy. The paytable inside the demo is where those details live.\n\nThunderkick lists a 94.31% RTP, high volatility and a 7,500x maximum, which it labels \"max exposure\". All three match the stored data. The RTP is below the common 96% benchmark, so over the long run the game returns less than a typical modern slot, and that is the price for a 7,500x ceiling on only ten lines.\n\nIt suits players who like a compact line game with a strong theme and a bonus that can retrigger, and who accept that high volatility means quiet spells between the bigger moments. It is less suitable for anyone who checks RTP first, or for anyone who wants a feature list that is fully explained on the studio's own page.\n\n[The Wildos](/slots/thunderkick/the-wildos) is Thunderkick's other western on the site, a 15-line game with sticky multiplier wilds, rated high volatility with a 6,250x cap and a higher RTP. [3 Wildos](/slots/thunderkick/3-wildos) moves the same bandit gang onto nine lines with multiplier wilds and three free spins modes, also high volatility, with a 5,000x ceiling.\n\nThe honest downside is the return: 94.31% is a noticeable step below average for a game whose features are only sketched on the official page.",
   "pros": [
-    "Solid 7,500x win ceiling",
-    "Full game playable in the official free demo"
+    "Bonus Game free spins can retrigger and add Random Wilds",
+    "Multiplier Wilds and Duels give the base game its own features",
+    "7,500x maximum listed by Thunderkick",
+    "Compact 3×5 grid with 10 fixed paylines"
   ],
   "cons": [
-    "Below-average 94.31% published RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "94.31% RTP, below the 96% benchmark",
+    "High volatility makes for swingy sessions",
+    "Official page doesn't explain what a Duel does or how the bonus triggers",
+    "No bonus buy mentioned"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g83-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/the-gunman-of-goldwood.webp",
@@ -47,8 +50,8 @@
     "https://www.thunderkick.com/games/the-gunman-of-goldwood/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

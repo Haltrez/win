@@ -10,7 +10,9 @@
   "winType": "10 paylines",
   "mechanics": [
     "paylines",
-    "free-spins"
+    "free-spins",
+    "expanding-symbols",
+    "progressive-multiplier"
   ],
   "themes": [
     "history",
@@ -26,19 +28,22 @@
       "description": "A bonus game."
     },
     {
-      "name": "Steppe theme",
-      "description": "A history setting."
+      "name": "Expanding symbols & multipliers",
+      "description": "Expanding symbols and increasing multipliers in free spins."
     }
   ],
-  "review": "The Mongolian steppe on five reels and 10 lines, with a free spins bonus built around a legendary blade.\n\nThe free spins carry most of the potential, with a 10,000x cap and high volatility, so the base game can feel slow between bonuses. The 95.36% RTP sits a little below the market average, which is worth knowing before you play. Simple and focused, with good-looking art.",
+  "review": "Sword of Khans - Reborn is a Thunderkick slot about a legendary blade said to turn its owner into a ruler, and the free demo on this page runs the complete game, so you can see how its free spins, expanding symbols and multipliers come together before you play for money.\n\nThunderkick's page describes \"a legendary blade said to transform its bearer into a mighty ruler\" and asks whether you can \"claim the sword and carve your name into history\". It calls the game \"this 5-reel, 10-payline Thunderkick game\", and the game details list five reels and ten paylines, matching the stored data.\n\nThe bonus is where everything happens. The page says to \"enter the Bonus Game to unlock Free Spins, with chances to Retrigger, trigger Expanding Symbols, and rack up increasing multipliers\". So the free spins can extend themselves, expanding symbols can grow across the reels, and a multiplier climbs as the round goes on. The page does not say what starts the Bonus Game, how many free spins it gives, how the multiplier grows or whether anything special happens in the base game, and it mentions no bonus buy. The demo's paytable fills those gaps.\n\nThunderkick lists a 95.36% RTP, high volatility and a 10,000x maximum, which it labels \"max exposure\". All three match the stored data. The RTP is a little below the common 96% benchmark.\n\nIt suits players who like the classic recipe of a ten-line game with expanding symbols in free spins, with a rising multiplier added on top. It is a poor fit for players who want action in every spin: with all the named features sitting inside the bonus, the base game is mostly plain line wins.\n\n[Sword of Arthur](/slots/thunderkick/sword-of-arthur) is the closest sibling: the same ten lines, expanding symbols and rising multiplier in free spins, plus a Power Reset feature, rated very high volatility with the same 10,000x cap and a lower RTP. [Sword Of Shoguns](/slots/thunderkick/sword-of-shoguns) moves the sword theme onto six reels and 5,040 ways, rated very high volatility with a 25,200x ceiling.\n\nThe honest downside is dependence on the bonus: every feature the official page describes lives in the free spins, so reaching them is what the game is about.",
   "pros": [
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Free spins with retriggers, expanding symbols and increasing multipliers",
+    "10,000x maximum listed by Thunderkick",
+    "High rather than very high volatility, unlike Sword of Arthur",
+    "Straightforward five-reel, ten-payline layout"
   ],
   "cons": [
-    "Slightly below-average 95.36% RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "95.36% RTP, a little below the 96% benchmark",
+    "Every named feature sits inside the bonus round",
+    "Official page doesn't state the bonus trigger or free spin count",
+    "No bonus buy mentioned"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g79-95&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/sword-of-khans-reborn.webp",
@@ -47,8 +52,8 @@
     "https://www.thunderkick.com/games/sword-of-khans-reborn/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

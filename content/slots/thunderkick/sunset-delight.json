@@ -29,14 +29,18 @@
       "description": "A bonus game."
     }
   ],
-  "review": "A simple three-reel, five-line game with wilds, scatters and free spins. That's really all there is to it.\n\nIt's for players who want old-school fruit-machine simplicity rather than a stack of features to learn. Low volatility, a 413x cap and a 96.3% RTP keep sessions steady, but don't expect anything big to happen. A nice break from the busier slots in the catalogue.",
+  "review": "Sunset Delight is a small three-reel Thunderkick slot, and the free demo on this page runs the complete game, so you can see how little there is to learn before you decide whether to play for money.\n\nThunderkick's page is about as short as a game page gets: \"Sunset Delight is a video slot that offers 3 reels and 5 pay lines. The game features Wilds, Scatters and a Bonus game with free spins.\" The game details repeat three reels and five pay lines, which matches the stored data.\n\nThat gives a simple structure. Wins land on five lines across three reels, wilds substitute to complete them, and scatters are linked to a bonus game with free spins. Beyond that, the official page is silent: it does not say how many scatters start the bonus, how many free spins are awarded, whether they retrigger or whether any multiplier applies, and it mentions no bonus buy. With so few elements, the demo is a quick way to read the paytable and see the whole game.\n\nThe numbers are the most informative part. Thunderkick lists a 96.3% RTP, low volatility and a maximum of 413, shown as \"max exposure\" without a unit and stored here as 413x. All three match the stored data. The RTP sits slightly above the common 96% benchmark, while the ceiling is very small by modern standards.\n\nIt suits players who want a calm, compact game with a short rule set, where low volatility means smaller swings in the balance rather than an all-or-nothing chase. It is a poor fit for anyone chasing large multiples of the stake, since 413x is the hard limit, or for anyone who wants modern features such as cascades or expanding grids.\n\n[Triple Royal Gold](/slots/thunderkick/triple-royal-gold) is Thunderkick's other three-reel game on the site, but it goes the opposite way: 27 ways, avalanches and a BONUS-letter collection, rated very high volatility with a 5,000x cap. [Babushkas](/slots/thunderkick/babushkas) is a closer match in spirit, a low-volatility line game with a 390x ceiling.\n\nThe honest downside is the ceiling: with a 413x maximum, even the best result the game allows is modest, so it offers little for players looking for a big moment.",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "96.3% RTP listed by Thunderkick, slightly above the 96% benchmark",
+    "Low volatility on the official page",
+    "Very short rule set: wilds, scatters and one free spins bonus",
+    "Three reels and five lines are easy to follow"
   ],
   "cons": [
-    "Modest 413x max win",
-    "Short-session results can differ widely from the RTP"
+    "Small 413x maximum",
+    "Official page doesn't state the bonus trigger or free spin count",
+    "No multipliers or modern mechanics described",
+    "No bonus buy mentioned"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g3&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/sunset-delight.webp",
@@ -45,8 +49,8 @@
     "https://www.thunderkick.com/games/sunset-delight/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

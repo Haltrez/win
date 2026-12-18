@@ -3,7 +3,7 @@
   "name": "Magicious",
   "provider": "thunderkick",
   "rtp": 96.0,
-  "volatility": "low",
+  "volatility": "medium",
   "maxWin": 1400,
   "releaseDate": null,
   "reels": "5 reels",
@@ -31,14 +31,18 @@
       "description": "A 5-reel layout."
     }
   ],
-  "review": "A stage-magic show on 10 lines, where wins pay both ways and an expanding wild triggers a respin.\n\nSimple and easy to pick up. Both-ways wins help hits line up from either side, and the expanding wild respin is the main moment to wait for. Low volatility, 1,400x cap, 96.0% RTP. A tidy game for relaxed play, and nice if you're tired of busy modern features.",
+  "review": "Magicious is a stage-magic slot from Thunderkick, and the free demo on this page runs the complete game, so you can see the expanding wild respin and the two-way paylines before playing for money.\n\nThunderkick's description is two sentences long: \"Welcome to a spectacular magic show with sparkling wands and levitating boxes! Magicious is a slot featuring Expanding wild with Respin, Win two ways, 10 paylines.\" That is the whole feature list. There are five reels and 10 paylines, and because wins pay both ways, a line can be completed from the left or from the right. The main feature is a wild that expands and brings a respin with it. The page does not describe free spins, multipliers, a gamble round or a feature buy, and it does not say how long the respin lasts or whether it can repeat.\n\nThe game details print a 96.0% RTP, a \"Max exposure\" of 1,400 and medium volatility. The RTP and the 1,400x ceiling match our data, but our data rates the game low volatility, while Thunderkick's page says medium; we go with the studio's figure here. The RTP is right on the common 96% benchmark, and the ceiling is modest.\n\nIt suits players who want short rules and a classic layout: one wild feature, ten lines and wins in both directions, with nothing else to learn. It is a poor choice for players who want a bonus round to look forward to, or who are chasing large wins, since 1,400x is as high as the game goes.\n\n[Toki Time](/slots/thunderkick/toki-time) is the closest relative on the site: it also pairs an expanding wild respin with lines that pay both ways, on 11 paylines, with low volatility and a 1,130x cap in our data and a higher RTP. [Spectra](/slots/thunderkick/spectra) builds its respins around nudging wilds on 30 paylines, rated medium volatility with a 2,400x cap.\n\nThe honest downside is the lack of variety: with no free spins described and only one feature, the expanding wild respin is the only event the game offers beyond regular line wins.",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "Wins pay both ways across the 10 paylines",
+    "Expanding wild comes with a respin",
+    "96.0% RTP printed on the official page",
+    "Very short rules that are quick to learn in the demo"
   ],
   "cons": [
-    "Modest 1,400x max win",
-    "Short-session results can differ widely from the RTP"
+    "Modest 1,400x maximum exposure",
+    "No free spins or bonus round described on the official page",
+    "Only one feature, so there is little variety",
+    "No feature buy mentioned"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-magicians-a&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/magicious.webp",
@@ -47,8 +51,8 @@
     "https://www.thunderkick.com/games/magicious/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

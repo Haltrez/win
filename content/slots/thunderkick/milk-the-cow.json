@@ -29,15 +29,18 @@
       "description": "Playful visuals."
     }
   ],
-  "review": "A cheerful farmyard on a 5x5 cluster grid with a free spins bonus. The presentation is relaxed and cartoony.\n\nDon't let that fool you: behind the pastures sits high volatility and a 5,000x cap, so the free spins carry most of the game's value. The published RTP is 94.17%, below average. Fun to look at, but try it in demo before playing for real.",
+  "review": "Milk the Cow is a farm-themed cluster pays slot from Thunderkick, and the free demo on this page runs the complete game, so you can see how the clusters form and what the free spins add before you play for money.\n\nThunderkick's page is all about mood: it calls the game \"a full-blown moo-nanza of fun\" set in sunny pastures where \"the cows are chill\", with \"playful visuals, charming sound design\". The mechanics behind that are a 5x5 grid and a Cluster Pay system that needs five or more matching symbols to form a win.\n\nThe page describes two things: the Cluster Pay mechanic and \"a Bonus Game loaded with Free Spins\". That's the whole feature list. There is no mention of cascades, multipliers, special wilds or a feature buy, and the studio doesn't say how the free spins are triggered, how many you get or whether they can be retriggered. The demo's paytable is the place to fill in those gaps.\n\nThe spec table gives a 94.17% RTP, high volatility and a maximum exposure of 5,000x, all matching our stored data. No other RTP versions are listed. That RTP is below the 96% that many modern slots aim for, which means a lower long-run return per spin.\n\nIt suits players who like the open shape of cluster grids, enjoy a light cartoon theme and don't need a long list of features. It suits less well anyone who looks at RTP first, or who wants a high-volatility game with a ceiling above 5,000x.\n\n[Esqueleto Explosivo 3](/slots/thunderkick/esqueleto-explosivo-3) also uses cluster pays on a 5x5 grid, adds Explosivo Wilds and stacking multipliers, and is rated high volatility with a 7,500x cap. [Chicken Arena](/slots/thunderkick/chicken-arena) spreads clusters over a 7x7 grid with avalanches and multiplier wilds, and caps at 10,000x. Both list more features than Milk the Cow's official page does.\n\nThe honest downside is the combination of a below-average RTP with high volatility: you take on big swings while the published return sits under what most comparable games offer.",
   "pros": [
-    "Solid 5,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Cluster pays on a 5x5 grid, with wins from five or more symbols",
+    "Free spins Bonus Game",
+    "5,000x maximum exposure published by Thunderkick",
+    "Cheerful farm theme and sound design"
   ],
   "cons": [
-    "Below-average 94.17% published RTP",
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "94.17% RTP is below the usual 96% benchmark",
+    "High volatility rating",
+    "Official page lists no cascades, multipliers or feature buy",
+    "No details on how the free spins trigger or retrigger"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g91-94&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/milk-the-cow.webp",
@@ -46,8 +49,8 @@
     "https://www.thunderkick.com/games/milk-the-cow/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

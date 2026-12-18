@@ -32,14 +32,18 @@
       "description": "Move in the bonus."
     }
   ],
-  "review": "Storm riders on 243 ways, with mystery wild reels and wild multipliers. In the bonus you choose your volatility option, and walking wilds move across the reels.\n\nBeing able to pick your risk level inside the bonus is a nice touch. Very high volatility, a 26,426x cap and an RTP of 96.14–96.15%. One of Thunderkick's biggest ceilings.",
+  "review": "Riders of the Storm is a Thunderkick slot about a wild expedition through dark clouds and thunder, and the free demo on this page runs the complete game, so you can test the Mystery Wild reels and the bonus volatility options before you play for money.\n\nThunderkick's description promises \"wealth in between lightning strikes\", and the game details list five reels and 243 pay ways, so wins count across adjacent reels rather than along fixed lines.\n\nIn the base game, the official page lists Mystery Wild reels and Wild multipliers. In the stored data, Mystery Wild reels are reels that can turn wild, and the Wild multipliers are wilds that carry a multiplier. The page does not give the multiplier values or explain how a Mystery Wild reel is chosen.\n\nThe Bonus game has two named parts: volatility options and a Walking Wild feature. The volatility options let you choose the risk profile of the bonus, and the Walking Wild moves across the reels during it. Thunderkick does not list the choices, the number of spins attached to each or how the bonus is triggered, and the page mentions no feature buy.\n\nThunderkick lists the RTP as 96.14%-96.15%, so two versions exist; the stored figure is the higher 96.15%. Volatility is very high, and the maximum is 26,426x \"max exposure\", both matching the stored data. That ceiling is one of the largest in the Thunderkick catalogue on this site.\n\nIt suits players who want a very high-volatility game with a huge ceiling and some control over how the bonus behaves. It is a poor fit for small bankrolls or anyone who wants a steady flow of mid-sized wins, because very high volatility means long gaps between big results are part of the design.\n\n[Dragon Horn](/slots/thunderkick/dragon-horn) and [Flame Busters](/slots/thunderkick/flame-busters) both use the same 243-ways layout on five reels with high volatility, with caps of 8,282x and 5,280x. Riders of the Storm is the riskier of the three, with a much larger ceiling and the added choice inside its bonus.\n\nThe honest downside is that the official page explains so little about the volatility options: you can only see what each choice offers by reaching the bonus in the demo.",
   "pros": [
-    "Very high 26,426x win ceiling",
-    "Full game playable in the official free demo"
+    "Very high 26,426x maximum",
+    "Volatility options let you choose how the bonus plays",
+    "Mystery Wild reels and Wild multipliers in the base game",
+    "Walking Wild feature in the bonus"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility, so long dry spells are possible",
+    "Official page doesn't list the volatility choices or spin counts",
+    "Two RTP versions exist (96.14% and 96.15%)",
+    "No feature buy listed"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g25&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/riders-of-the-storm.webp",
@@ -48,8 +52,8 @@
     "https://www.thunderkick.com/games/riders-of-the-storm/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

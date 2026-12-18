@@ -25,21 +25,25 @@
     },
     {
       "name": "Bonus game",
-      "description": "Free spins."
+      "description": "A bonus round."
     },
     {
       "name": "15 paylines",
       "description": "A 5-reel layout."
     }
   ],
-  "review": "The bandit trio's original prison break, on 15 lines with sticky multiplier wilds and a bonus game.\n\nThose sticky wilds are the heart of it: once they land in the bonus, they keep boosting wins until the round ends. High volatility, 6,250x cap and a 96.15% RTP, better than the sequels. A lively heist story.",
+  "review": "The Wildos is the Thunderkick slot that introduced the studio's bandit gang, and the free demo on this page runs the complete game, so you can see how its sticky multiplier wilds and bonus game behave before you play for money.\n\nThunderkick's page sets up \"an explosive prison break\" followed by a bank job, telling players to \"tear into the bank and stuff your pockets with as much cash as you can\". The game details list five reels and 15 paylines, which matches the stored data.\n\nThe official page names two features and explains neither in detail. The first is Sticky Multiplier Wilds: as the name says, these wilds carry multipliers and stay on the reels, but the page does not say how long they stick, what multiplier values they can show, or whether they appear in the base game, the bonus or both. The second is what Thunderkick calls a \"Delicious Bonus Game\". The page gives no trigger for it, no spin count and does not actually describe it as free spins, and it mentions no bonus buy. The in-game paytable in the demo is the place to check all of those rules.\n\nThe numbers are clear, at least. Thunderkick lists a 96.15% RTP, high volatility and a 6,250x maximum, which it labels \"max exposure\". All three match the stored data, and the RTP sits right around the common 96% benchmark.\n\nIt suits players who like a short, readable line game with a prison-break heist theme, where the interest comes from wilds that hang around rather than from a long list of modifiers. It is a poor fit for anyone who wants steady returns, since high volatility means long stretches can pass with little coming back, or for anyone who wants every rule spelled out before the first spin.\n\n[The Wildos 2](/slots/thunderkick/the-wildos-2) takes the gang onto 20 lines with multiplier wilds, a Wanted feature and a choose-your-bonus round, rated high volatility with a 10,000x cap but a lower RTP than the original. [3 Wildos](/slots/thunderkick/3-wildos) uses nine lines, multiplier wilds and three free spins modes, also high volatility, with a 5,000x ceiling.\n\nThe honest downside is how little the official page says: the sticky wilds and the bonus game are named but not explained, so the demo has to fill in the details.",
   "pros": [
-    "Solid 6,250x win ceiling",
-    "Full game playable in the official free demo"
+    "96.15% RTP listed by Thunderkick, around the 96% benchmark",
+    "Sticky Multiplier Wilds stay on the reels",
+    "6,250x maximum shown as \"max exposure\" on the official page",
+    "Simple layout: five reels and 15 paylines"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Short-session results can differ widely from the RTP"
+    "High volatility makes for swingy sessions",
+    "Official page doesn't explain how the sticky wilds or the bonus game work",
+    "Bonus game trigger and length aren't stated on the official page",
+    "No bonus buy mentioned"
   ],
   "demoUrl": "https://forfun.thunderkick.com/gamelauncher/play/generic?device=desktop&gameId=tk-s1-g61-96&operatorId=2&playMode=demo",
   "image": "/thumbs/thunderkick/the-wildos.webp",
@@ -51,8 +55,8 @@
     "https://www.thunderkick.com/games/the-wildos/"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }
