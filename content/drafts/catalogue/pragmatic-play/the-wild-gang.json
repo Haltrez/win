@@ -1,0 +1,69 @@
+{
+  "slug": "the-wild-gang",
+  "name": "The Wild Gang",
+  "provider": "pragmatic-play",
+  "rtp": 96.2,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-11-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "ways",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins",
+    "grid-expansion",
+    "bonus-buy"
+  ],
+  "themes": [
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Gang Wilds",
+      "description": "Wilds on the second and third reels substitute for all pay symbols and gain a random multiplier of up to 4x."
+    },
+    {
+      "name": "Wanted Free Spins",
+      "description": "Three wilds trigger free spins where wilds give a 2x multiplier the first time they land and 3x the second time."
+    },
+    {
+      "name": "Dead or Alive Free Spins",
+      "description": "Four wilds trigger free spins on a 6x4 grid with 4,096 ways and a 4x multiplier on wilds."
+    },
+    {
+      "name": "Bonus Buy",
+      "description": "Wanted Free Spins cost 80x the bet and Dead or Alive Free Spins cost 200x."
+    }
+  ],
+  "review": "The Wild Gang is a Pragmatic Play slot that saddles up for a Western adventure with a gang of outlaws, and the free demo on this page runs the complete game, so you can try both bonus rounds before you play for money.\n\nThe six reels use an unusual 3-4-4-4-4-3 formation, with blades, bottles, sheriff badges and other symbols paying when at least three match from left to right. Four different wilds, each showing a different member of the gang, can appear on reels two to five. They all behave the same way: on the second and third reels they substitute for all pay symbols and gain a random multiplier of up to 4x. Three or more wilds on a single base-game spin act as scatters and unlock the bonus.\n\nThree wilds trigger Wanted Free Spins, where wilds award a 2x multiplier the first time they land and a 3x multiplier the second time. Four wilds trigger Dead or Alive Free Spins, which expand the grid to 6×4 with 4,096 ways to win and put a 4x multiplier on wilds. In both rounds the multipliers are collected by a meter that persists until the round ends and applies to the win of each spin. The page doesn't state how many free spins either round awards. Both can be bought in the base game: Wanted Free Spins cost 80x the bet, and Dead or Alive Free Spins cost 200x.\n\nPragmatic Play lists the RTP at 96.20%. The studio doesn't give a volatility rating and publishes no maximum win, so neither is listed here.\n\nIt suits players who like a multiplier that only goes up during a bonus. It is a weaker fit on a small budget, where the 200x buy is a large outlay for one feature.\n\n[Wild West Gold](/slots/pragmatic-play/wild-west-gold) is the best-known western on the site, a 5x4 paylines game with multiplier wilds of 2x, 3x or 5x that stick through its free spins. [Bounty Hunter](/slots/pragmatic-play/bounty-hunter) takes the same theme into a collect feature, with a collector that duels money symbols.\n\nThe honest downside is a gap in the official description: wilds land on four reels, but the page only explains their substitute and multiplier role on reels two and three.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayswildgang&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Wilds on reels two and three carry random multipliers up to 4x",
+    "Persistent multiplier meter in both free spins rounds",
+    "Dead or Alive Free Spins expand to 6x4 with 4,096 ways",
+    "Two bonus buy options at 80x and 200x the bet",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating or maximum win",
+    "Official page doesn't give the number of free spins in either round",
+    "The 200x bonus buy is a large outlay for one feature",
+    "Role of wilds on reels four and five isn't explained"
+  ],
+  "image": "/thumbs/pragmatic-play/the-wild-gang.webp",
+  "related": [
+    "wild-west-gold",
+    "wild-west-gold-blazing-bounty",
+    "bounty-hunter",
+    "badge-blitz"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/the-wild-gang/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

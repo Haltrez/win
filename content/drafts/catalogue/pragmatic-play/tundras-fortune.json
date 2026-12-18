@@ -1,0 +1,62 @@
+{
+  "slug": "tundras-fortune",
+  "name": "Tundra’s Fortune",
+  "provider": "pragmatic-play",
+  "rtp": 96.04,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-09-01",
+  "releaseDatePrecision": "month",
+  "reels": "6x6",
+  "mechanics": [
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Honeycomb Grid",
+      "description": "Symbols land on a 6x6 honeycomb-like grid and pay from left to right."
+    },
+    {
+      "name": "Scatter Trigger",
+      "description": "Three or more Scatters trigger the free spins and award a payout of up to 500x the bet."
+    },
+    {
+      "name": "Multiplier Wilds",
+      "description": "During the bonus all Wilds have a multiplier of at least x2, and several in one win multiply each other."
+    }
+  ],
+  "review": "Tundra’s Fortune is a Pragmatic Play slot that heads back to the Ice Age, and the free demo on this page runs the complete game, so you can get used to its honeycomb grid before you play for money.\n\nThe game plays on a 6x6 grid shaped like a honeycomb, which is the most unusual thing about it. Dinosaurs, wolves and sabre-toothed tigers are among the symbols, and they have to land in winning combinations from left to right to pay. The official page doesn't explain how the honeycomb cells connect from one reel to the next or how many ways that creates, so the demo's paytable and help screens are worth a look. Wilds can land in the base game on every reel except the first, substituting for any regular pay symbol.\n\nThree or more Scatters trigger the free spins round and also pay out up to 500x the bet on the trigger. In the bonus, every Wild carries a multiplier of at least x2, and when more than one Wild is part of the same winning combination, their multipliers multiply each other rather than simply adding. Hitting at least two more Scatters during the round awards extra free games. The page doesn't say how many free spins the trigger gives or how many a retrigger adds, and it mentions no bonus buy.\n\nPragmatic Play lists the RTP at 96.04%. The studio doesn't give a volatility rating, and the 500x on its page is the top Scatter payout on the trigger, not a stated maximum win for the game, so we don't list one.\n\nIt suits players who like wild multipliers that compound and who are curious about a grid that breaks from the usual rows. It is less suitable for anyone who wants clear numbers up front, since the spin count and the upper multiplier values aren't published.\n\n[Buffalo King](/slots/pragmatic-play/buffalo-king) is the closest match on the site, with free spins wilds whose multipliers combine when they share a win, on a conventional grid. [Yeti Quest](/slots/pragmatic-play/yeti-quest) offers another snowy setting with multipliers concentrated in its bonus.\n\nThe honest downside is how much rides on the free spins. The base game Wilds carry no multipliers on the official page, so the compounding Wilds that define the game only appear once three Scatters land.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysraghex&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Unusual 6x6 honeycomb-style grid",
+    "Every bonus Wild carries a multiplier of at least x2",
+    "Wild multipliers multiply each other in the same win",
+    "Bonus trigger pays up to 500x the bet",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't give the number of free spins",
+    "Base game Wilds carry no multipliers",
+    "No bonus buy mentioned on the official page",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/tundras-fortune.webp",
+  "related": [
+    "buffalo-king",
+    "yeti-quest",
+    "dino-drop"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/tundras-fortune/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

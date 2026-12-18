@@ -1,0 +1,65 @@
+{
+  "slug": "ding-dong-christmas-bells",
+  "name": "Ding Dong Christmas Bells",
+  "provider": "pragmatic-play",
+  "rtp": 96.05,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-11-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "bonus-buy"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Linked Bells",
+      "description": "Each of the five bell symbols is linked to a bell above the grid, and every ring can randomly trigger the free spins."
+    },
+    {
+      "name": "Bell Wilds",
+      "description": "Bells activated when the bonus triggers turn into wilds carrying 2x multipliers that add together in a win."
+    },
+    {
+      "name": "Extra Bells",
+      "description": "Unactivated bells touched by musical notes during the bonus award five more free games and become wilds."
+    },
+    {
+      "name": "Bonus Buy",
+      "description": "The free spins can be bought in the base game for 100x the bet."
+    }
+  ],
+  "review": "Ding Dong Christmas Bells is a festive Pragmatic Play slot set in a snow-covered village of Christmas trees and twinkling lights, and the free demo on this page runs the complete game, so you can hear the bells ring before you play for money.\n\nCard ranks and five different bell symbols form winning combinations across 10 paylines; the official page doesn't state the grid size. Each of the five bells is linked to the same bell at the top of the game grid. Whenever a bell symbol lands, musical notes hit its linked counterpart above the reels, and every time a bell is rung there is a chance to randomly trigger the free spins bonus round. The page describes no scatter trigger.\n\nThe bells that are activated when the bonus triggers turn into wilds for the duration of the round, so more lit bells mean more wilds. During the free spins each wild carries a 2x multiplier that applies to every winning combination it is part of, and when several wilds join the same win their multipliers are added together. Bells that were not activated at the start can still be triggered at random when musical notes touch them, awarding five more free games and turning those bells into wilds as well. The page doesn't give the starting number of free spins. The bonus can also be bought in the base game for 100x the bet.\n\nPragmatic Play lists the RTP at 96.05%. The studio doesn't give a volatility rating and publishes no maximum win, so neither is listed here.\n\nIt suits players who want a seasonal game with a simple line layout and a bonus that can improve as it plays. It is a weaker fit if you like to aim for a visible trigger, because the bonus arrives at random rather than from a set number of scatters.\n\n[Penguins Christmas Party Time](/slots/pragmatic-play/penguins-christmas-party-time) is another Christmas title, a 5×3 game with a balloon pick between three free spins versions. [Wild West Gold](/slots/pragmatic-play/wild-west-gold) uses a similar idea in a different setting, with multiplier wilds whose values add together in the same win.\n\nThe honest downside is the random trigger: with no scatter count to watch, the base game gives little sense of how close the bonus is, and the page doesn't say how many spins it starts with.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10ddcbells&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Activated bells become wilds for the whole bonus round",
+    "Bonus wilds carry 2x multipliers that add together in the same win",
+    "Unlit bells can activate mid-round for five more free games",
+    "Bonus buy available for 100x the bet",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating or maximum win",
+    "Free spins trigger at random, with no scatter count to aim for",
+    "Official page doesn't give the starting number of free spins or the grid size"
+  ],
+  "image": "/thumbs/pragmatic-play/ding-dong-christmas-bells.webp",
+  "related": [
+    "penguins-christmas-party-time",
+    "starlight-christmas",
+    "wild-west-gold"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/ding-dong-christmas-bells/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

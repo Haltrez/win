@@ -1,0 +1,61 @@
+{
+  "slug": "infective-wild",
+  "name": "Infective Wild",
+  "provider": "pragmatic-play",
+  "rtp": 96.09,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Infective Wilds",
+      "description": "Wilds help form wins and transform high-paying symbols into additional Wilds."
+    },
+    {
+      "name": "Mini Reel Free Spins",
+      "description": "At least three scatters start the bonus, where eight mini reels each award up to three free spins."
+    },
+    {
+      "name": "Held Wilds",
+      "description": "During the bonus, any Wilds landed are held in position throughout the free spins round."
+    }
+  ],
+  "review": "Infective Wild is a Halloween-themed Pragmatic Play slot where Wilds spread across the reels, and the free demo on this page runs the complete game, so you can see how the infection works before you play for money.\n\nRavens and cats are the highest-paying symbols, and wins are formed by matching combinations across 40 paylines. The official page doesn't give the grid size, so check the demo for the layout. The base game hook is in the name: Wilds help to complete wins and can transform high-paying symbols into additional Wilds. The page doesn't explain exactly when that transformation happens, only that it does, so it is worth watching a few dozen spins in the demo.\n\nAt least three Scatters are needed to enter the free spins round, and the number of spins is not fixed. Instead, eight mini reels spin, and each can award up to three free spins, so the length of the bonus is decided by that opening spin. Once the round is under way, every Wild that lands is held in position for the rest of the free spins. That makes the early part of the bonus important, because Wilds collected there keep working on every spin that follows.\n\nPragmatic Play lists the RTP at 96.09%. The studio doesn't give a volatility rating and doesn't publish a maximum win on its page, so neither is listed here. No multipliers or bonus buy are mentioned on the official page.\n\nIt suits players who like sticky Wilds and a bonus that builds over its length. It is a weaker fit for anyone who prefers multipliers, since the official description has none, or a fixed number of free spins.\n\n[Angel vs Sinner](/slots/pragmatic-play/angel-vs-sinner) uses a similar idea in its free spins, where expanding wilds stick for the rest of the round, but adds multipliers to them. [Haunted Crypt](/slots/pragmatic-play/haunted-crypt) is the other spooky Pragmatic Play game on the site where wilds shape the bonus, with frames that keep building.\n\nThe honest downside is the mini-reel start. Each of the eight mini reels can award up to three spins, but nothing on the official page sets a minimum, so a weak opening spin can leave the sticky Wilds with very few spins to make an impact.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs40infwild&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Wilds can transform high-paying symbols into extra Wilds",
+    "Every Wild in the free spins stays in place until the round ends",
+    "Eight mini reels each award up to three free spins",
+    "40 paylines with ravens and cats as the top symbols",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spin count depends on the mini reels, with no minimum stated",
+    "No multipliers mentioned anywhere on the official page",
+    "Grid size and the Wild transformation trigger aren't explained",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/infective-wild.webp",
+  "related": [
+    "haunted-crypt",
+    "angel-vs-sinner",
+    "great-ghosts"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/infective-wild/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

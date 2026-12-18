@@ -1,0 +1,62 @@
+{
+  "slug": "8-golden-dragon-challenge",
+  "name": "8 Golden Dragon Challenge",
+  "provider": "pragmatic-play",
+  "rtp": 96.02,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-09-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Eight Mini Machines",
+      "description": "Three scatters unlock a bonus where eight mini slot machines spin together."
+    },
+    {
+      "name": "Dragon Respins",
+      "description": "A machine landing three adjacent dragons awards a respin, while one without is locked and no longer spun."
+    },
+    {
+      "name": "Envelope Bonus",
+      "description": "Dragon symbols filling an entire reel award an envelope bonus revealing instant cash prizes with an increasing multiplier."
+    }
+  ],
+  "review": "8 Golden Dragon Challenge is an Asian-inspired Pragmatic Play slot with a bonus played on eight small machines, and the free demo on this page runs the complete game, so you can see how long the dragons can keep the machines alive before you play for money.\n\nThe base game is simple. Different coloured dragons fill a 3×5 layout, as the official page describes it, and they pay when they form a matching combination across 10 paylines. The page doesn't describe any base game feature, so the whole game points towards one moment: landing three scatters to unlock the bonus round.\n\nIn that round, eight mini slot machines spin at once. A machine that lands three adjacent dragons on its reels earns a respin and keeps going. A machine that doesn't is locked and won't be spun again. The bonus therefore shrinks as machines drop out, and it ends once none are left spinning. The big moment is a full reel: dragon symbols filling an entire reel award an envelope bonus, which reveals instant cash prizes with an increasing multiplier attached. The page doesn't give the prize values, the multiplier range or a bonus buy.\n\nPragmatic Play lists the RTP at 96.02%. The studio doesn't give a volatility rating and doesn't publish a maximum win on its page, so neither is listed here.\n\nIt suits players who like a bonus with a clear survival rule and a lot happening on screen at once. It is a weaker fit for anyone who wants a busy base game, since the official text describes nothing beyond paylines until the scatters land.\n\n[Dragon Gold 88](/slots/pragmatic-play/dragon-gold-88) is the closest sibling on the site, another 10-line Asian game, but its scatter respin helps you reach the bonus rather than run it. [Happy Dragon](/slots/pragmatic-play/happy-dragon) is the other compact dragon game, with expanding wilds and multiplier reels instead of mini machines.\n\nThe honest downside is how fast the bonus can end. Every machine that misses three adjacent dragons is locked for good, so a round where most machines miss on the first spin is over almost as soon as it starts.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10gdchalleng&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Bonus runs eight mini slot machines at once",
+    "Three adjacent dragons earn a machine a respin",
+    "Full dragon reels award an envelope bonus with an increasing multiplier",
+    "Simple 10-payline base game",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Machines that miss three adjacent dragons are locked for the rest of the bonus",
+    "No base game features described on the official page",
+    "No prize values or multiplier range published",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/8-golden-dragon-challenge.webp",
+  "related": [
+    "dragon-gold-88",
+    "happy-dragon",
+    "lucky-drums-88"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/8-golden-dragon-challenge/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

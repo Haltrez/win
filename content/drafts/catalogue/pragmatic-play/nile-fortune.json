@@ -1,0 +1,64 @@
+{
+  "slug": "nile-fortune",
+  "name": "Nile Fortune",
+  "provider": "pragmatic-play",
+  "rtp": 96.03,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-10-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "reel-modifiers",
+    "multipliers",
+    "grid-expansion"
+  ],
+  "themes": [
+    "egypt"
+  ],
+  "features": [
+    {
+      "name": "Mystery Modifiers",
+      "description": "Modifiers can add random Wilds, expand the reels to a 5x6 grid or add a multiplier to the matrix."
+    },
+    {
+      "name": "Free Spins",
+      "description": "At least three Scatters trigger the free spins round, which can award up to 20 free spins."
+    },
+    {
+      "name": "Bonus Retrigger and Upgrade",
+      "description": "Three more Scatters in the bonus grant a retrigger, and the multiplier modifier is upgraded for the round."
+    }
+  ],
+  "review": "Nile Fortune is a Pragmatic Play slot set in Ancient Egypt, and the free demo on this page runs the complete game, so you can watch its mystery modifiers change the reels before you play for money.\n\nThe layout is a 5x3 grid with 20 paylines. Egyptian symbols such as the eye of Horus and Bastet have to form a matched combination along one of those lines to pay. What sets it apart is a set of mystery modifiers that can step in during play. The official page lists three of them: one adds random Wilds to the gameboard, one expands the reels into a 5x6 grid, and one adds a multiplier to the matrix. The page does not say how a modifier is chosen, how many Wilds can be added or how large the multiplier can be, so check the demo for those.\n\nAt least three Scatters open the free spins round, which can award up to 20 free spins. Landing another three Scatters during the bonus grants a retrigger, and the multiplier modifier is upgraded for the round, although the page gives no figure for the upgrade. There is no bonus buy mentioned on the official page.\n\nPragmatic Play lists the RTP at 96.03%. The studio doesn't give a volatility rating for Nile Fortune and doesn't publish a maximum win on its page, so we don't list either.\n\nIt suits players who like a straightforward 20-line game with some variety layered on top, since the taller 5x6 reels and the extra Wilds can turn up outside the bonus as well. It is a weaker fit for anyone who wants to know exactly what each feature is worth before spinning, because the official text describes the modifiers without numbers.\n\n[Treasures of Osiris](/slots/pragmatic-play/treasures-of-osiris) is the closest relative on the site: another Egyptian Pragmatic Play game built around modifiers, though its modifiers switch on inside the free spins rather than in the base game. [Eye of Cleopatra](/slots/pragmatic-play/eye-of-cleopatra) is the plainer option if you want the theme on a taller 5x4 grid without the modifier layer.\n\nThe honest downside is how little the official page commits to. Up to 20 free spins is a ceiling rather than a set award, and neither the upgraded multiplier nor the random Wilds come with any stated values, so the demo has to fill in most of the numbers.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20nilefort&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Three mystery modifiers: random Wilds, a 5x6 reel expansion and a multiplier",
+    "Free spins round can award up to 20 free spins",
+    "Three more Scatters retrigger the bonus",
+    "Multiplier modifier is upgraded during free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page gives no values for the multiplier or the random Wilds",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win",
+    "No bonus buy mentioned on the official page",
+    "Up to 20 free spins is a ceiling, not a fixed award"
+  ],
+  "image": "/thumbs/pragmatic-play/nile-fortune.webp",
+  "related": [
+    "treasures-of-osiris",
+    "eye-of-cleopatra",
+    "rise-of-giza-powernudge"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/nile-fortune/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

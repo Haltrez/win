@@ -1,0 +1,67 @@
+{
+  "slug": "blade-and-fangs",
+  "name": "Blade & Fangs",
+  "provider": "pragmatic-play",
+  "rtp": 96.05,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-12-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "respins",
+    "multipliers",
+    "grid-expansion",
+    "free-spins",
+    "bonus-buy"
+  ],
+  "themes": [
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Merging Reels",
+      "description": "When the +1x and 2x symbols land on the same spin, both grids merge into a 5x6 grid and award a respin with a 2x multiplier."
+    },
+    {
+      "name": "Respin Multiplier",
+      "description": "A +1x or 2x symbol during the respin raises the multiplier to 3x or 4x, or 6x if both land."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more scatters trigger free spins on the merged 5x6 grid, where multiplier symbols persist and add together."
+    },
+    {
+      "name": "Bonus Buy",
+      "description": "The free spins can be bought in the base game for 100x the bet."
+    }
+  ],
+  "review": "Blade & Fangs is a Pragmatic Play slot set in a gothic, candle-lit mansion, and the free demo on this page runs the complete game, so you can watch its two grids merge before you play for money.\n\nThe game shows two separate 5×3 grids. Card ranks, fang-bearing snakes and werewolves pay when they make winning combinations from left to right; the official page doesn't give the number of paylines. The headline mechanic sits in the base game. Two special multiplier symbols, a +1x and a 2x, shaped as roses and daggers, can land on the reels. When both land on the same spin, the two sets of reels merge into a single 5×6 grid and award a respin with a 2x multiplier. If the +1x symbol lands during the respin, the multiplier rises to 3x; the 2x symbol takes it to 4x, and both together make it 6x. The grid stays merged until a respin brings no further winning combinations.\n\nGlowing scatters can land at any time in the base game, and three or more on a single spin trigger the free spins bonus round. The page doesn't state how many free spins are awarded. During the bonus the reels merge again into the 5×6 grid, and any multiplier symbols that land are persistent, adding together and applying to every win for the rest of the round. The free spins can also be bought in the base game for 100x the bet.\n\nPragmatic Play lists the RTP at 96.05%. The studio doesn't give a volatility rating and publishes no maximum win, so neither is listed here.\n\nIt suits players who like a base game with its own event to wait for, and a bonus where the multiplier only climbs. It is a weaker fit if you want to know the free spins count or the paylines in advance, since the official page leaves both out.\n\n[Curse of the Werewolf Megaways](/slots/pragmatic-play/curse-of-the-werewolf-megaways) covers similar gothic ground, with werewolves on Megaways reels. [Vampy Party](/slots/pragmatic-play/vampy-party) takes a lighter vampire theme to 3,600 ways, with a tumble multiplier that doubles with each consecutive tumble.\n\nThe honest downside is that the merge needs both multiplier symbols on the same spin, and the official text says nothing about how they appear, so the page gives no sense of how much of the base game you will spend on the two smaller grids.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20mergedwndw&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Two 5x3 grids merge into a 5x6 grid with a respin starting at 2x",
+    "Respin multiplier can rise to 3x, 4x or 6x",
+    "Multiplier symbols persist and add together throughout the free spins",
+    "Bonus buy available for 100x the bet",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating or maximum win",
+    "Official page doesn't give the number of free spins or paylines",
+    "The merge needs both multiplier symbols on the same spin"
+  ],
+  "image": "/thumbs/pragmatic-play/blade-and-fangs.webp",
+  "related": [
+    "curse-of-the-werewolf-megaways",
+    "vampy-party",
+    "bloody-dawn"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/blade-fangs/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "the-big-dawgs",
+  "name": "The Big Dawgs",
+  "provider": "pragmatic-play",
+  "rtp": 95.97,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-12-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x5",
+  "mechanics": [
+    "tumble",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins"
+  ],
+  "themes": [
+    "dogs",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Super Wilds",
+      "description": "Each winning combination places a Super Wild in the middle of the winning position."
+    },
+    {
+      "name": "Multiplier Wilds",
+      "description": "Wilds produced by matching high-paying symbols or other wilds carry a 2x multiplier."
+    },
+    {
+      "name": "Dirty DAWGS",
+      "description": "Five free games where each cascade increases the win multiplier for that spin."
+    },
+    {
+      "name": "Double DAWGS",
+      "description": "Ten super free spins with a persistent win multiplier and Super Colossal Wilds."
+    }
+  ],
+  "review": "The Big Dawgs is a dog-themed Pragmatic Play slot built on tumbles and multiplier wilds, and the free demo on this page runs the complete game, so you can watch the Super Wilds appear before you play for money.\n\nThe game uses a 5×5 grid, and wins are awarded when matching combinations of symbols are made horizontally or vertically, rather than along paylines from left to right. The official page doesn't say how many symbols a combination needs. A tumble feature removes each winning combination, the remaining symbols drop to the bottom of the grid and new ones fill the empty positions from above.\n\nEvery winning combination also leaves a Super Wild in the middle of the winning position. Any wild produced by matching high-paying symbols or other wilds carries a 2x multiplier, which applies to any win it is part of. If only wilds are left on the screen after a tumble sequence, a multiplier is awarded automatically, though the page doesn't give its value.\n\nThere are two free spins bonus rounds. Dirty DAWGS awards five free games, and each cascade increases the win multiplier for that spin. Double DAWGS awards ten super free spins, in which the win multiplier stays persistent throughout the whole round and Super Colossal Wilds are active. The official page doesn't explain how either round is triggered, and it doesn't mention a bonus buy.\n\nPragmatic Play lists the RTP at 95.97%. The studio doesn't give a volatility rating and publishes no maximum win, so neither is listed here.\n\nIt suits players who like grid games where each win creates something for the next tumble. It is a weaker fit if you want to understand the bonus before playing, because the trigger is missing from the official text.\n\n[The Big Dog House](/slots/pragmatic-play/the-big-dog-house) is the closest match in spirit, with colossal 3x3 wilds carrying 2x or 3x multipliers that stick through its free spins. [The Dog House – Muttley Crew](/slots/pragmatic-play/the-dog-house-muttley-crew) shares the 5x5 grid but pays on clusters of five or more, with multiplier wilds up to 10x.\n\nThe honest downside is the missing detail: there is no trigger rule for either bonus, no value for the all-wilds multiplier and no maximum win on the official page, so the demo is the only way to see how the features fit together and what the bonus rounds are worth.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20bigdawgs&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Every win leaves a Super Wild for the next tumble",
+    "Wilds made from high-paying symbols or other wilds carry a 2x multiplier",
+    "Double DAWGS keeps its win multiplier for the whole round",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating or maximum win",
+    "Official page doesn't explain how either bonus is triggered",
+    "No bonus buy mentioned on the official page",
+    "Value of the all-wilds multiplier isn't given"
+  ],
+  "image": "/thumbs/pragmatic-play/the-big-dawgs.webp",
+  "related": [
+    "the-big-dog-house",
+    "the-dog-house-muttley-crew",
+    "the-dog-house"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/the-big-dawgs/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

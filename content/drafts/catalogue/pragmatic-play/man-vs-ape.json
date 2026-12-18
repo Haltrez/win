@@ -1,0 +1,64 @@
+{
+  "slug": "man-vs-ape",
+  "name": "Man vs Ape",
+  "provider": "pragmatic-play",
+  "rtp": 96.52,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-11-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x5",
+  "mechanics": [
+    "expanding-wilds",
+    "multipliers",
+    "sticky-wilds",
+    "free-spins"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "VS Wilds",
+      "description": "VS wilds that would form part of a win expand to fill the reel and award one of two multipliers of up to 100x."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Any three scatters trigger 10 free spins, where random wilds join the grid after every expanding wild."
+    },
+    {
+      "name": "Super Free Spins",
+      "description": "Special scatters in the trigger make random wilds sticky, or make both expanded wild multipliers and random wilds sticky."
+    }
+  ],
+  "review": "Man vs Ape is a Pragmatic Play slot that sets a primal fight for dominance in an urban jungle, and the free demo on this page runs the complete game, so you can see how the VS wilds behave before you play for money.\n\nThe game uses a 5×5 grid, and the official page doesn't state the number of paylines or how wins are formed. What it does describe is the special VS wild, which can land anywhere on the grid in base and bonus play. If a VS wild would form part of a winning combination after expanding, it expands to fill the entire reel and awards one of two multiplier values, of up to 100x. When the higher of the two is granted, random wilds are also added to the reels.\n\nAny three standard scatters trigger the bonus game with 10 free spins, and during all features random wilds join the grid after every expanding wild. If a random wilds scatter is part of the triggering three, you get Super Free Spins 1, where every random wild that hits stays in place until the feature ends. If a sticky VS wilds scatter is part of the trigger, you get Super Free Spins 2, where both the expanded wild multipliers and the random wilds that follow are sticky for the whole feature. The official page does not mention a bonus buy.\n\nPragmatic Play lists the RTP at 96.52%. The studio doesn't give a volatility rating and publishes no maximum win; the 100x on its page is the top VS wild multiplier, not a ceiling for the game.\n\nIt suits players who like one strong symbol that can change a spin on its own, and bonus rounds where wilds pile up. It is a weaker fit if you want to know exactly how wins form before you start.\n\n[Angel vs Sinner](/slots/pragmatic-play/angel-vs-sinner) is the closest relative on the site: also a 5x5 grid, with expanding wild multipliers from 2x to 100x and expanding wilds that stick through its free spins. [Mighty Kong](/slots/pragmatic-play/mighty-kong) is a much older gorilla game, built on 50 paylines with an expanding middle-reel wild.\n\nThe honest downside is that the strongest versions of the bonus depend on special scatters landing in the trigger, and the page gives no detail on how those appear.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs15manvsape&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "VS wilds expand to fill the reel with a multiplier of up to 100x",
+    "The higher VS multiplier also adds random wilds to the reels",
+    "Two Super Free Spins versions with sticky random wilds or sticky wild multipliers",
+    "Above-average 96.52% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating or maximum win",
+    "Official page doesn't give the paylines or how base-game wins form",
+    "Super Free Spins depend on special scatters landing in the trigger",
+    "No bonus buy mentioned on the official page"
+  ],
+  "image": "/thumbs/pragmatic-play/man-vs-ape.webp",
+  "related": [
+    "angel-vs-sinner",
+    "mighty-kong",
+    "zeus-vs-hades"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/man-vs-ape/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

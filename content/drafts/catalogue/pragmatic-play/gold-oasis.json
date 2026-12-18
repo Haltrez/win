@@ -1,0 +1,62 @@
+{
+  "slug": "gold-oasis",
+  "name": "Gold Oasis",
+  "provider": "pragmatic-play",
+  "rtp": 96.06,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-08-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "adventure",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Symbol Duel",
+      "description": "A random duel in the base game sees one symbol replace up to 10 others on the reels."
+    },
+    {
+      "name": "Five-of-a-Kind Free Spins",
+      "description": "Three golden keyhole Scatters trigger free spins where every winning combination pays as five-of-a-kind."
+    },
+    {
+      "name": "Bonus Duels",
+      "description": "Every two Scatters collected in the bonus start a duel whose winner replaces the loser for the rest of the round and adds free spins."
+    }
+  ],
+  "review": "Gold Oasis is a desert treasure-hunt slot from Pragmatic Play built around symbol duels, and the free demo on this page runs the complete game, so you can watch a duel play out before you play for money.\n\nGolden jugs, bags of coins and special character symbols appear on a 3×5 grid, as the official page puts it. Winning combinations don't have to start on the left: they can start from anywhere, as long as matching symbols cover at least three reels. The page doesn't give a number of paylines or ways.\n\nThe base game feature is the symbol duel, which can happen at random. Two symbols face off, and the winner replaces up to 10 others on the reels, which can put many copies of one icon on the reels in a single move.\n\nThree golden keyhole Scatters trigger the free spins round, and its rule is generous: every winning combination pays as a five-of-a-kind. Duels move into the bonus too. For every two Scatters collected during the round, a duel takes place between two random symbols, and the winner replaces the loser on the reels for the remainder of the round. Each duel also awards extra free spins. The page doesn't say how many free spins the trigger gives, how many each duel adds, or whether there is a bonus buy.\n\nPragmatic Play lists the RTP at 96.06%. The studio doesn't give a volatility rating and doesn't publish a maximum win on its page, so we don't list either.\n\nIt suits players who like a bonus that keeps improving, since every duel both narrows the symbol set and lengthens the round. It is less suitable for anyone who wants exact spin counts or multipliers, neither of which the official page provides.\n\n[Aladdin and the Sorcerer](/slots/pragmatic-play/aladdin-and-the-sorcerer) is the closest match on the site, an Arabian-style game where two rival wizards clash to start the free spins. [Duel of Night & Day](/slots/pragmatic-play/duel-of-night-and-day) also frames its game as a contest between two sides, with Sun and Moon multipliers.\n\nThe honest downside is the missing spin counts. The bonus depends on collecting Scatters to set off duels, yet the official page gives neither the starting number of free spins nor the size of each duel award, so you can't judge how long a typical round runs without the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysincwnd&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Wins can start anywhere across at least three reels",
+    "Random base game duel can replace up to 10 symbols at once",
+    "Every free spins win pays as a five-of-a-kind",
+    "Bonus duels remove a symbol for the rest of the round and add free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't give the number of free spins",
+    "Extra spins awarded per duel aren't specified",
+    "No multipliers or bonus buy mentioned",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/gold-oasis.webp",
+  "related": [
+    "aladdin-and-the-sorcerer",
+    "duel-of-night-and-day",
+    "genies-gem-bonanza"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/gold-oasis/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

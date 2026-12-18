@@ -1,0 +1,61 @@
+{
+  "slug": "rainbow-reels",
+  "name": "Rainbow Reels",
+  "provider": "pragmatic-play",
+  "rtp": 96.07,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "cascades",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "irish"
+  ],
+  "features": [
+    {
+      "name": "Layered Reels",
+      "description": "Winning symbols are removed from the grid, revealing the first of seven layers of icons beneath."
+    },
+    {
+      "name": "Final Layer Wilds",
+      "description": "Revealing the seventh layer in the bonus grants a Wild that can form part of a win up to 13 times before being removed."
+    },
+    {
+      "name": "Full Board Wilds",
+      "description": "Multiple symbols reaching the final layer can potentially transform the entire gameboard into Wilds."
+    }
+  ],
+  "review": "Rainbow Reels is an Irish-themed Pragmatic Play slot where every win digs down through layers of symbols, and the free demo on this page runs the complete game, so you can see how deep the layers go before you play for money.\n\nThe official page describes a 4×5 set of reels, and lucky horseshoes, leprechauns, pipes and other Irish symbols pay when they form a matching combination across 40 paylines. The interesting part is what happens after a win. The symbols involved are removed from the grid, revealing the first of seven layers of different icons underneath. Each new layer can create another win, which removes more symbols and uncovers the next layer, so a single spin can keep paying as the board peels away.\n\nAt least three Scatters open the bonus round. The official page doesn't say whether it is a free spins round or how many spins it lasts, but it does describe the payoff. Revealing the seventh and final layer during the bonus grants a Wild that can be part of a winning combination up to 13 times before it is removed. If several symbols reach the final layer, the whole gameboard can potentially turn into Wilds. No multipliers or bonus buy are mentioned.\n\nPragmatic Play lists the RTP at 96.07%. The studio doesn't give a volatility rating and doesn't publish a maximum win on its page, so we don't list either.\n\nIt suits players who enjoy chain-reaction games and like having a visible target, since every layer brings the long-lasting Wilds closer. It is less suitable if you want a clearly defined bonus, because the official text explains its reward without explaining its structure.\n\n[Irish Crown](/slots/pragmatic-play/irish-crown) is the more traditional Irish choice on the site, a line game with crown cash prizes and a free spins round. [Lucky’s Wild Pub](/slots/pragmatic-play/luckys-wild-pub) takes the theme into a hold-and-win respin feature instead.\n\nThe honest downside is the vague bonus description. Beyond the three-Scatter trigger and the seventh-layer Wilds, the official page gives no detail on how the round runs, so you need the demo to learn how it actually plays out.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs40rainbowr&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Each win removes symbols and reveals up to seven layers underneath",
+    "Seventh-layer Wilds can count in up to 13 wins before they go",
+    "Whole gameboard can potentially turn into Wilds in the bonus",
+    "40 paylines with a familiar Irish theme",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say how the bonus round is structured or how long it lasts",
+    "No multipliers or bonus buy mentioned",
+    "Reel layout is described only as 4×5, without saying which way round",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/rainbow-reels.webp",
+  "related": [
+    "irish-crown",
+    "luckys-wild-pub",
+    "7-clovers-of-fortune"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/rainbow-reels/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

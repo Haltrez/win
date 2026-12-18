@@ -1,0 +1,63 @@
+{
+  "slug": "demon-pots",
+  "name": "Demon Pots",
+  "provider": "pragmatic-play",
+  "rtp": 96.01,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "money-collect",
+    "multipliers",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Demon Wild",
+      "description": "A special centre cell can land a Demon Wild that unlocks pots awarding instant win coins, win spins, super coins or free spins."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Six spins are awarded with the Demon Wild in play throughout, and all pots can unlock at random on each spin."
+    },
+    {
+      "name": "Stacked Wild Multiplier",
+      "description": "Fully stacked Wilds in the bonus add a multiplier up to 6x to the value of collected coins."
+    }
+  ],
+  "review": "Demon Pots is a fiery Pragmatic Play slot where one special cell controls the features, and the free demo on this page runs the complete game, so you can see what the Demon Wild unlocks before you play for money.\n\nTridents, crowns and money make up the symbols, and Wilds help form wins across 40 paylines. The official page doesn't give the grid size. The key spot is a special cell in the centre of the gameboard, which can land a Demon Wild. Once that happens, it can unlock pots, and each pot leads to a different reward: instant win coins, win spins, super coin symbols or the free spins round. The page doesn't explain what win spins are or how much the coins and super coins are worth, so those are details to check in the demo.\n\nThe free spins round awards six spins, and the Demon Wild stays in play for all of them. On every spin, any of the pots can be unlocked at random. Fully stacked Wilds can also land on the reels during the round, adding a multiplier of up to 6x to the value of any coins collected. No bonus buy is mentioned on the official page.\n\nPragmatic Play lists the RTP at 96.01%. The studio doesn't give a volatility rating and doesn't publish a maximum win on its page, so neither is listed here.\n\nIt suits players who like a compact bonus packed with small events, where each spin can open a pot. It is less suitable for anyone who prefers long free spins rounds, because six spins leaves little room for a slow start.\n\n[Devilicious](/slots/pragmatic-play/devilicious) is the other devilish Pragmatic Play game on the site, with a wheel that sets its free spins and a wild-driven respin feature. [Triple Pot Gold](/slots/pragmatic-play/triple-pot-gold) shares the pot idea, though there each animal scatter brings its own free spins and reel multipliers.\n\nThe honest downside is the information gap. The pots are the whole game, but the official page gives no values for the coins or super coins and doesn't define win spins, so the only stated figures are six free spins and a multiplier of up to 6x.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs40demonpots&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Centre-cell Demon Wild unlocks pots with four different rewards",
+    "Demon Wild stays in play for every free spin",
+    "Every pot can unlock at random on each bonus spin",
+    "Stacked Wilds add a multiplier up to 6x to collected coins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spins round lasts only six spins",
+    "Official page gives no coin values and doesn't define win spins",
+    "No bonus buy mentioned on the official page",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/demon-pots.webp",
+  "related": [
+    "devilicious",
+    "triple-pot-gold",
+    "angel-vs-sinner"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/demon-pots/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

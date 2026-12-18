@@ -1,0 +1,67 @@
+{
+  "slug": "castle-of-fire",
+  "name": "Castle of Fire",
+  "provider": "pragmatic-play",
+  "rtp": 96.01,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-12-01",
+  "releaseDatePrecision": "month",
+  "reels": "6x3",
+  "mechanics": [
+    "ways",
+    "expanding-symbols",
+    "free-spins",
+    "bonus-buy"
+  ],
+  "themes": [
+    "fantasy",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Mystery Symbols",
+      "description": "Golden Mystery symbols can land on any reel and all transform into the same random paying symbol, except the scatter."
+    },
+    {
+      "name": "Sticky Mystery Free Spins",
+      "description": "Three or more scatters award 12 free spins, where Mystery symbols stay sticky until the round ends."
+    },
+    {
+      "name": "Stacked Reveals",
+      "description": "In the bonus, every Mystery symbol transforms into one, two or three instances of the same random paying symbol after each spin."
+    },
+    {
+      "name": "Bonus Buy",
+      "description": "The free spins can be bought in the base game for 100x the bet."
+    }
+  ],
+  "review": "Castle of Fire is a Pragmatic Play slot set at a fortress among towering mountains and fiery skies, and the free demo on this page runs the complete game, so you can see how the Mystery symbols transform before you play for money.\n\nThe game plays on a 6×3 grid. Crowns, wolves, tigers and the other symbols pay when three or more matching symbols land from left to right, and the official page talks about ways to win rather than paylines, without giving a number. The base game feature is a golden Mystery symbol that can appear on any reel. Whenever Mystery symbols hit, all of them can transform into the same random paying symbol, never the scatter, which can link matches across several reels at once.\n\nCastle scatters can land anywhere on any spin, and three or more in the base game trigger the free spins bonus round with 12 free games to start. Here the Mystery symbols change role. Any that land stay sticky on the reels until the round ends, and after each spin every Mystery symbol on screen transforms into one, two or three instances of the same random paying symbol. Because the sticky symbols build up through the round, later spins can carry more of them than early ones. Three or more scatters during the bonus award more free games, though the page doesn't say how many. The free spins can also be bought in the base game for 100x the bet.\n\nPragmatic Play lists the RTP at 96.01%. The studio doesn't give a volatility rating and publishes no maximum win, so neither is listed here.\n\nIt suits players who like a bonus that builds as it goes, with a growing set of sticky symbols all turning into the same icon. It is a weaker fit if you prefer wilds and multipliers, since the official page describes neither.\n\n[Aztec Bonanza](/slots/pragmatic-play/aztec-bonanza) is the nearest relative: a ways game where mystery and giant symbols can transform the reels, played on a 5x6 layout with tumbles. [Mystery of the Orient](/slots/pragmatic-play/mystery-of-the-orient) uses mystery symbols in its free spins to reveal extra scatters and wild multipliers.\n\nThe honest downside is that no multipliers are mentioned anywhere, so the bonus rests on how many Mystery symbols stick and which symbol they reveal; a round where they keep turning into low-paying symbols has little else to fall back on.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysexpandng&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Mystery symbols turn into the same paying symbol on every reel",
+    "Mystery symbols stick for the whole free spins round",
+    "12 free spins to start, with retriggers from three or more scatters",
+    "Bonus buy available for 100x the bet",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating or maximum win",
+    "No wilds or multipliers described on the official page",
+    "Bonus value depends on which symbol the Mystery symbols reveal"
+  ],
+  "image": "/thumbs/pragmatic-play/castle-of-fire.webp",
+  "related": [
+    "aztec-bonanza",
+    "mystery-of-the-orient",
+    "release-the-kraken-megaways"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/castle-of-fire/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

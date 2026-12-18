@@ -1,0 +1,63 @@
+{
+  "slug": "juicy-fruits-multihold",
+  "name": "Juicy Fruits Multihold",
+  "provider": "pragmatic-play",
+  "rtp": 96.04,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-12-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x5",
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "expanding-wilds",
+    "free-spins",
+    "grid-expansion"
+  ],
+  "themes": [
+    "fruit"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Wilds",
+      "description": "Wilds land with a 2x or 3x multiplier and can come in a variety of sizes."
+    },
+    {
+      "name": "Multihold Free Spins",
+      "description": "Three or more scatters award six free spins, and collected scatters unlock additional gameboards with extra spins."
+    },
+    {
+      "name": "Wild Upgrades",
+      "description": "Blue scatters make the wild larger, and its size is copied to newly opened gameboards."
+    }
+  ],
+  "review": "Juicy Fruits Multihold is a Pragmatic Play slot that brings back the fruit symbols of Juicy Fruits with a multi-grid bonus, and the free demo on this page runs the complete game, so you can see how the extra gameboards unlock before you play for money.\n\nKiwis, cherries, strawberries and other familiar fruit pay when they form a matched combination across the game's 20 paylines. The official page describes the reels as 5×5; that layout is worth confirming in the demo, since the same page pairs it with only 20 lines. A wild can land on the reels with either a 2x or 3x multiplier attached, and it can arrive in a variety of sizes, so a single wild can cover more than one position.\n\nAt least three scatters trigger the bonus round with six free spins. This is where the Multihold idea comes in. There are four unlockable gameboards, and collecting scatters during the round opens these additional reels to play on, with each unlocked board also awarding extra spins. Blue scatters upgrade the wild in play, making it larger, and its size is copied over to newly opened gameboards. The page doesn't say how many scatters each board needs, how many spins each unlock adds or whether the wilds stay in place, and it doesn't mention a bonus buy.\n\nPragmatic Play lists the RTP at 96.04%. The studio doesn't give a volatility rating and publishes no maximum win, so neither is listed here.\n\nIt suits players who like a bonus that grows in two directions at once, with more boards and bigger wilds. It is a weaker fit for anyone who wants a busy base game, since the only base-game feature on the page is the multiplier wild.\n\n[The Dog House Multihold](/slots/pragmatic-play/the-dog-house-multihold) uses the same format, with 2x or 3x wilds and up to four grids unlocked by scatters during the bonus, and its wilds copy to new grids and stay sticky. [Juicy Fruits](/slots/pragmatic-play/juicy-fruits) is the original, a 50-line fruit game where wilds grow during progressive free spins.\n\nThe honest downside is that the bonus starts with only six free spins, and its growth depends on collecting enough scatters to open more boards, so a round that unlocks nothing stays short and plays on a single grid.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs50jfmulthold&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Wilds carry a 2x or 3x multiplier and land in different sizes",
+    "Scatters unlock up to four extra gameboards with additional spins",
+    "Blue scatters enlarge the wild, and its size copies to new boards",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play doesn't publish a volatility rating or maximum win",
+    "Bonus starts with only six free spins",
+    "Official page doesn't say how many scatters unlock each board",
+    "Base game has little beyond the multiplier wild"
+  ],
+  "image": "/thumbs/pragmatic-play/juicy-fruits-multihold.webp",
+  "related": [
+    "the-dog-house-multihold",
+    "juicy-fruits",
+    "extra-juicy"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/juicy-fruits-multihold/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

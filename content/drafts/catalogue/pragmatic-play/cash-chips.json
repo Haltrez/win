@@ -1,0 +1,61 @@
+{
+  "slug": "cash-chips",
+  "name": "Cash Chips",
+  "provider": "pragmatic-play",
+  "rtp": 96.03,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "money-collect"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Cash Chips",
+      "description": "Landing four or more cash chips awards an incrementally increasing cash prize."
+    },
+    {
+      "name": "Free Spins with Extra Wilds",
+      "description": "Awards 10 free spins with more Wilds present, which can carry a multiplier of up to 5x."
+    },
+    {
+      "name": "Free Spins with Extra Chips",
+      "description": "Grants 15 free spins with up to 100 additional cash chip symbols added to the reels."
+    }
+  ],
+  "review": "Cash Chips is a classic-style Pragmatic Play slot built around a cash prize ladder, and the free demo on this page runs the complete game, so you can try both of its bonus options before you play for money.\n\nRetro symbols such as bells, cherries and lucky horseshoes fill the reels, and Wilds substitute for all base game symbols. The official page doesn't give the grid size or the number of paylines, so the demo's paytable is the place to check them. The main base game extra is the cash chip symbol: landing four or more chips awards a cash prize that climbs the more chips you land. The page doesn't print the values on that ladder.\n\nThree or more scatters let you choose between two bonuses. Free spins with extra wilds gives 10 free spins with more Wilds on the reels, and those Wilds can carry a multiplier of up to 5x. Free spins with extra chips gives 15 free spins and adds up to 100 additional cash chip symbols to the reels, raising the chance of landing an instant prize. Hitting three scatters in either bonus awards a retrigger. There is no bonus buy on the official page.\n\nPragmatic Play lists the RTP at 96.03%. The studio doesn't give a volatility rating and doesn't publish a maximum win on its page, so neither is listed here.\n\nIt suits players who like classic symbols but still want a decision to make, since the choice between fewer spins with multiplier Wilds and more spins with extra chips changes how the round plays. It is less suitable if you want a modern feature set with tumbles or a buy option.\n\n[Hot to Burn](/slots/pragmatic-play/hot-to-burn) is the plainer option on the site, a retro fruit game with scatter pays and no bonus round described. [Joker’s Jewels Cash](/slots/pragmatic-play/jokers-jewels-cash) also pairs a classic look with a cash-focused bonus, in its case a pick-to-match jackpot round.\n\nThe honest downside is the missing numbers. The chip ladder is the heart of the game, yet the official page gives no prize values for it, so you can't judge what four or more chips are worth without opening the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20maskgame&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Choice of two free spins bonuses",
+    "Extra wilds bonus has Wilds with multipliers up to 5x",
+    "Extra chips bonus adds up to 100 cash chip symbols over 15 free spins",
+    "Three scatters retrigger either bonus",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't print the cash chip prize values",
+    "Grid size and paylines aren't stated on the official page",
+    "No bonus buy mentioned",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/cash-chips.webp",
+  "related": [
+    "hot-to-burn",
+    "jokers-jewels-cash",
+    "super-golden-spins"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/cash-chips/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

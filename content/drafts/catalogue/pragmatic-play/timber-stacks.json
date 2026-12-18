@@ -1,0 +1,69 @@
+{
+  "slug": "timber-stacks",
+  "name": "Timber Stacks",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-10-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x5",
+  "mechanics": [
+    "tumble",
+    "ways",
+    "grid-expansion",
+    "free-spins",
+    "bonus-buy"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Tumble",
+      "description": "Winning combinations are removed and replaced by new symbols, creating multiple chances to win on a single spin."
+    },
+    {
+      "name": "Growing Grid",
+      "description": "When no wins remain, a stack can fall to the bottom of the grid, potentially expanding it to 10x5 with up to 100,000 ways to win."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Four or more Scatters award at least eight free games, with the growing grid in play."
+    },
+    {
+      "name": "Bonus Buy",
+      "description": "In certain jurisdictions the free spins can be bought for 120x the bet."
+    }
+  ],
+  "review": "Timber Stacks is a Pragmatic Play slot set in the wilderness, and the free demo on this page runs the complete game, so you can watch the grid grow taller before you play for money.\n\nFish, owls, bears and wolves fill a 5x5 grid, and matching symbols pay from left to right. A mountain Wild can land on the second, third and fourth reels and substitutes for every symbol except the Scatter. Wins are followed by a tumble: winning symbols are removed and replaced by new ones, so one spin can produce several wins in a row.\n\nThe signature mechanic starts when the tumbles run out. If no more winning combinations remain, the reels can spontaneously increase in size as one of the stacks falls to the bottom of the grid. That can expand the board up to 10x5 and up to 100,000 different ways to win. Once the tumbles have finished, the grid goes back to its original size for the next spin. The page doesn't say how the expansion is triggered beyond that.\n\nFour or more Scatters on one spin trigger the free spins round, which awards at least eight free games. The growing grid works in the bonus just as it does in the base game. In certain jurisdictions, the round can be bought for 120x the bet, which makes at least four Scatters land on the next spin. The official page mentions no multipliers in either mode.\n\nPragmatic Play lists the RTP at 96.50%. The studio doesn't give a volatility rating and doesn't publish a maximum win on its page, so we don't list either.\n\nIt suits players who enjoy tumbling games where the screen itself changes shape, and anyone who likes seeing a spin keep going after the first win. It is less suitable if you want a bonus with its own twist, since the free spins repeat the base game mechanic.\n\n[Buffalo King Megaways](/slots/pragmatic-play/buffalo-king-megaways) is the nearest comparison on the site: another animal game where tumbling reels and changing reel heights drive the ways count. [Wolf Gold](/slots/pragmatic-play/wolf-gold) covers similar wildlife on a traditional line-based layout.\n\nThe honest downside is the bonus. Beyond at least eight free games and the same expanding grid, the official page describes nothing extra in the free spins, so the round leans entirely on the expansion turning up.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaystimber&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Tumbles can expand the grid up to 10x5 with up to 100,000 ways",
+    "Mountain Wild on reels two to four substitutes for all symbols except the Scatter",
+    "Grid expansion works in both the base game and the free spins",
+    "Bonus buy for 120x the bet where available",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spins add no multiplier or extra feature on the official page",
+    "Bonus buy isn't available in every jurisdiction",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win",
+    "Four Scatters are needed to trigger the bonus"
+  ],
+  "image": "/thumbs/pragmatic-play/timber-stacks.webp",
+  "related": [
+    "buffalo-king-megaways",
+    "wolf-gold",
+    "release-the-bison"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/timber-stacks/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

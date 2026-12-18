@@ -1,0 +1,66 @@
+{
+  "slug": "chase-for-glory",
+  "name": "Chase for Glory",
+  "provider": "pragmatic-play",
+  "rtp": 96.0,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-10-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "money-collect",
+    "bonus-buy"
+  ],
+  "themes": [
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Choose Your Gladiator",
+      "description": "Green, red, blue and purple gladiators give 25, 20, 15 or 10 free spins, with multipliers rising from x2 for green to x5 for purple."
+    },
+    {
+      "name": "Coin Race",
+      "description": "Coins collected on each gladiator's reels decide the race, and the champion with the most coins wins all four gladiators' bonus winnings."
+    },
+    {
+      "name": "Reset Symbol",
+      "description": "A Reset symbol returns the coin collection of the gladiator with the most coins to zero."
+    },
+    {
+      "name": "Bonus Buy",
+      "description": "The free spins bonus round can be bought from the base game for 100x the bet."
+    }
+  ],
+  "review": "Chase for Glory is a Pragmatic Play slot that turns its free spins into a gladiator race, and the free demo on this page runs the complete game, so you can try each of the four champions before you play for money.\n\nThe official page says very little about the base game. It does not give the grid size, paylines or how regular wins form, so check the demo's paytable. What it does confirm is that at least three Scatters on any base game spin trigger the free spins bonus round.\n\nBefore the round starts, you choose one of four gladiators, and each one trades spins against multipliers. The green gladiator gives 25 free spins and Wilds may appear with x2 multipliers. The red gladiator gives 20 free spins with chances of x2 or x3 multipliers. The blue gladiator gives 15 free spins with chances of x3 or x5. The purple gladiator gives the fewest, 10 free spins, but its x5 multipliers are always in play rather than a chance.\n\nOn top of that runs a coin race. Coin symbols can land on any gladiator's reels and are collected through the whole round. A Reset symbol sends the coin count of whichever gladiator is leading back to zero. If your chosen gladiator finishes with the most coins, you are awarded the winnings of all four gladiators accumulated during the bonus. The free spins can also be bought from the base game for 100x the bet.\n\nPragmatic Play lists the RTP at 96.00%. The studio doesn't give a volatility rating and doesn't publish a maximum win on its page, so neither is listed here.\n\nIt suits players who like making a choice at the start of a bonus and following a contest as it unfolds. It is less suitable for anyone who wants the base game to carry interest, since everything described happens in the free spins.\n\n[Eye of Spartacus](/slots/pragmatic-play/eye-of-spartacus) keeps the arena theme but builds its game around an expanding Roman warrior wild instead of a choice of champions. [Knights vs Barbarians](/slots/pragmatic-play/knights-vs-barbarians) is the other Pragmatic Play battle game on the site where two sides compete.\n\nThe honest downside is the race itself. The big payout depends on your gladiator finishing first, a late Reset can wipe out a lead, and the official page does not say what you keep if your champion finishes behind.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayscfglory&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Four gladiators trade free spins against multiplier size",
+    "Purple gladiator's 10 free spins come with x5 multipliers in play",
+    "Winning the coin race pays out all four gladiators' bonus winnings",
+    "Bonus buy available for 100x the bet",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Reset symbol can send the leading gladiator's coins back to zero",
+    "Official page doesn't say what you keep if your gladiator loses the race",
+    "Base game grid and paylines aren't described on the official page",
+    "Pragmatic Play doesn't publish a volatility rating or maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/chase-for-glory.webp",
+  "related": [
+    "eye-of-spartacus",
+    "shield-of-sparta",
+    "knights-vs-barbarians"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/chase-for-glory/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}
