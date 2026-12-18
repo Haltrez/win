@@ -1,0 +1,56 @@
+{
+  "slug": "magic-money-maze",
+  "name": "Magic Money Maze",
+  "provider": "pragmatic-play",
+  "rtp": 96.61,
+  "volatility": null,
+  "maxWin": 10000,
+  "releaseDate": "2022-07-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines"
+  ],
+  "themes": [
+    "adventure",
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Maze Bonus",
+      "description": "A maze-style bonus comes to players if the dice rolls in their favour, with the aim of reaching the middle."
+    },
+    {
+      "name": "10 Paylines",
+      "description": "Wins are formed on 10 paylines across a 5x3 grid."
+    }
+  ],
+  "review": "Magic Money Maze is a cash-themed slot from Pragmatic Play with a board-game style bonus, and the free demo on this page runs the complete game, so you can try the maze before you play for money.\n\nThe setting is a maze watched over by the faces of past presidents, in the style of banknote portraits. The game uses a 5x3 grid with 10 paylines, which keeps the base game simple to follow. The official page doesn't publish the paytable or say which symbols act as wilds, so the demo's info screens are the place to check those.\n\nThe highlight is the maze-style bonus. Pragmatic Play says it comes to players if the dice rolls in their favour, and the goal is to find a way to the middle of the maze. The page doesn't explain what triggers the dice roll, how moves through the maze are decided or what is collected along the way, and no free spins or bonus buy are mentioned.\n\nPragmatic Play describes the game as high volatility, lists a maximum win of 10,000x and gives the RTP as 96.61%.\n\nIt suits players who like a bonus round that feels like a board game rather than another set of free spins, and who are comfortable with the high volatility rating the studio gives it. It is a weaker fit for anyone who wants features in the base game as well, or who prefers to know exactly how a bonus works before chasing it.\n\n[Lucky Dice](/slots/pragmatic-play/lucky-dice) also leans on dice, with a reel-two wild that multiplies prizes and scatter respins, but it plays as a classic fruit-style game. [Money Stacks](/slots/pragmatic-play/money-stacks) keeps the cash theme on a 6x4 grid with collect symbols on the edge reels and jackpot icons, and the site lists it as high volatility with a 5,000x maximum.\n\nThe honest downside is that almost everything the official page highlights sits inside the maze bonus, and the page doesn't explain how that bonus is reached or how its prizes work. The base game on 10 lines has no described features of its own, so the dice bonus carries the whole game.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10mmm&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Board-game style maze bonus decided by dice",
+    "Maximum win of 10,000x",
+    "Simple 5x3 layout with 10 paylines",
+    "96.61% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Studio rates it high volatility",
+    "Bonus trigger isn't explained on the official page",
+    "No free spins described",
+    "Base game has no described features"
+  ],
+  "image": "/thumbs/pragmatic-play/magic-money-maze.webp",
+  "related": [
+    "lucky-dice",
+    "money-stacks"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/magic-money-maze/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

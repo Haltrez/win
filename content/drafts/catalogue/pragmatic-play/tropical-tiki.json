@@ -1,0 +1,57 @@
+{
+  "slug": "tropical-tiki",
+  "name": "Tropical Tiki",
+  "provider": "pragmatic-play",
+  "rtp": 96.43,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-07-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "tumble",
+    "free-spins",
+    "grid-expansion"
+  ],
+  "themes": [
+    "adventure",
+    "fruit"
+  ],
+  "features": [
+    {
+      "name": "Tumbling Reels",
+      "description": "All symbols except the winning ones disappear in this unique tumbling reels feature."
+    },
+    {
+      "name": "Expanding Grid",
+      "description": "The grid expands in free spins to add a new dynamic to the game."
+    }
+  ],
+  "review": "Tropical Tiki is an island-themed tumbling slot from Pragmatic Play, and the free demo on this page runs the full game, so you can see its unusual tumble before you play for money.\n\nMischievous Moai statues and fruit symbols fill the reels. The official page calls it a “3×6 title”, and Pragmatic Play sometimes lists grids with rows first, so the demo is the best way to confirm the layout. The page also doesn't say whether wins pay on lines, by ways or by clusters, or publish the paytable.\n\nThe main feature is a tumbling reels mechanic with a twist. In most tumble games the winning symbols are removed, but here the official text says all symbols except the winning ones disappear. That keeps the winning symbols in place while the rest of the grid refreshes around them, which Pragmatic Play calls unique. The page doesn't say how long a sequence can run or whether anything grows with each tumble.\n\nThe grid expands in free spins, which the studio says adds a whole new dynamic to the game. The official page doesn't explain what triggers the free spins, how many are awarded, how far the grid can grow or whether the round can be bought, and no bonus buy is mentioned.\n\nPragmatic Play lists the RTP at 96.43% and quotes a 3,000x win potential. The studio doesn't give a volatility rating, so none is listed here.\n\nIt suits players who like tumble games but want something that behaves differently from the usual remove-and-refill pattern, and who enjoy a bonus where the grid gets bigger. It is a weaker fit for anyone who wants a detailed rulebook from the official page, as most of the specifics are left to the game.\n\n[Super Tiki Strike](/slots/pragmatic-play/super-tiki-strike) shares the tropical tiki look but plays as a classic 3x3 game with a wild multiplier and a collect symbol on reel two. [Gears of Horus](/slots/pragmatic-play/gears-of-horus) is a closer match for the mechanics, with a grid that expands by a row or column after each winning tumble.\n\nThe honest downside is the gap in the official details: the page doesn't say how the free spins are triggered or how large the grid can get, so the feature that changes the game most is the one you know least about before opening the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysjkrdrop&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Reverse tumble that keeps winning symbols and replaces the rest",
+    "Grid expands during free spins",
+    "Quoted 3,000x win potential",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spins trigger isn't explained on the official page",
+    "Grid wording is ambiguous on the official page",
+    "Pragmatic Play doesn't publish a volatility rating",
+    "No paytable or win method given"
+  ],
+  "image": "/thumbs/pragmatic-play/tropical-tiki.webp",
+  "related": [
+    "super-tiki-strike",
+    "gears-of-horus",
+    "sugar-megarush"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/tropical-tiki/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

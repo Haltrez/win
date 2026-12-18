@@ -32,14 +32,18 @@
       "description": "Filling all 25 positions awards the maximum win."
     }
   ],
-  "review": "Everything here revolves around a respin round on its own 5x5 grid. Three scatters swap the reels for a board where only money symbols and blanks land; money symbols stick, and each new one resets the counter to three.\n\nThe clever bit is group multipliers: connected money symbols form groups, and bigger groups get bigger multipliers (check the paytable for the exact steps). Filling all 25 spots pays the 10,000x max. Strong 96.58% RTP.",
+  "review": "Chilli Heat Spicy Spins is a Pragmatic Play slot with a fiery chilli-pepper theme, and the free demo on this page runs the full game, so you can see how the respins grid and its group multipliers work before you play for money.\n\nPragmatic Play's page is about one feature. Landing three scatter symbols triggers the Respins feature, which replaces the reels with a new 5×5 grid where only money symbols and blanks can land. The round begins with three respins. Money symbols are sticky until the end of the round, and each time one lands the respin counter resets to three. The page does not describe the base game layout, paylines, free spins or a bonus buy.\n\nThe interesting part is the group multiplier system. Money symbols that sit next to each other horizontally or vertically form groups, and groups carry win multipliers: 2x for groups of 4 to 6, 3x for groups of 7 to 9, then rising through 5x, 8x, 10x, 20x and 30x, up to 50x for a group of 24 connected money symbols. When the round ends, every money symbol's value is multiplied by its group's multiplier and paid. If all 25 positions are filled, the maximum win of 10,000x is awarded.\n\nPragmatic Play lists the RTP at 96.58%, which matches our data, and the official page states the 10,000x maximum, matching our stored max win. The studio does not publish a volatility rating.\n\nIt suits players who enjoy hold-and-respin bonuses and want the placement of each money symbol to matter. It is less suited to anyone who wants free spins or base-game features, since the page describes nothing outside the respins.\n\nThe original [Chilli Heat](/slots/pragmatic-play/chilli-heat) also centres on money respins, but triggers them with six money symbols, pays a Grande jackpot for a full grid and adds premium-symbol free spins. [Chilli Heat Megaways](/slots/pragmatic-play/chilli-heat-megaways) moves the money respins onto Megaways reels with collect and multiply specials, and lists a 5,000x max win.\n\nThe honest downside is that the whole game rides on one feature: three scatters are the only route into the respins, and the official page gives the base game no feature of its own.",
   "pros": [
-    "Above-average 96.58% RTP",
-    "High 10,000x win ceiling",
-    "Second route to big wins via respins or jackpots"
+    "Official 10,000x max win for filling all 25 positions",
+    "Connected money symbols earn group multipliers from 2x up to 50x",
+    "Each new money symbol resets the respins to three",
+    "96.58% RTP confirmed on the official page"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Official page describes no free spins round",
+    "Three scatters are the only route into the bonus",
+    "Groups of fewer than four money symbols get no group multiplier",
+    "Pragmatic Play publishes no volatility rating"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10chillihmr&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/chilli-heat-spicy-spins.webp",
@@ -49,8 +53,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

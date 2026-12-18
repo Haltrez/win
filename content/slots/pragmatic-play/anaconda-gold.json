@@ -32,15 +32,20 @@
       "description": "Three to six scatters award 10–25 free spins, where the expanded grid does not reset between spins."
     }
   ],
-  "review": "Anaconda Gold is a temple game from Pragmatic Play with a grid that grows. It starts at 6×4, and every tumble win adds a row, up to 6×8, before resetting when the spin ends. Paying symbols can land as giants up to 6×6, breaking the symbols beneath them, and wilds can turn the symbol below into a wild.\n\nMoney symbols up to 100x pay when a collect symbol lands. If two anacondas land, they link along a random path that turns symbols into matching symbols or money symbols, then collects them. Three to six scatters give 10–25 free spins, where rows are added after three tumbles and the grid stays big between spins. RTP is 96.54%. The Anaconda Gold slot suits players who like a lot happening on screen, and the free demo is useful for following the snake paths.",
+  "review": "Anaconda Gold is a temple-adventure Pragmatic Play slot with a grid that grows as you win, and the free demo on this page runs the full game, so you can follow the snake paths and giant symbols before you stake anything.\n\nThe grid starts at 6×4, and each tumble win adds another row, up to 6×8, before resetting at the end of the spin. Paying symbols can land in sizes up to 6×6, breaking all symbols beneath them except other giant symbols, and wilds can randomly transform the symbol below them into wilds as well. The official page doesn't explain how wins are counted, so check the paytable in the demo.\n\nMoney symbols with values up to 100x can land, and they are won if a collect symbol lands at the same time. The anacondas add a second route to those prizes: if two land, they connect along a random path, and every symbol the path passes through is transformed into a matching symbol or a money symbol with a random value, which is then collected.\n\nLanding three to six scatters triggers the bonus with 10 to 25 free spins. Here, Pragmatic Play says extra rows are added after three tumbles, but they do not reset between spins, so once the grid has grown it stays large for the rest of the feature. The official page doesn't mention a bonus buy or an ante bet.\n\nPragmatic Play lists the RTP at 96.54%, which matches the stored figure. The studio doesn't publish a volatility rating or a maximum win, and the 100x on the page is the top value of a money symbol rather than a ceiling for the game.\n\nIt suits players who like busy screens where several mechanics interact on the same spin. It is a poor fit for anyone who wants a game they can understand at a glance.\n\n[Wisdom of Athena](/slots/pragmatic-play/wisdom-of-athena) uses a similar idea, with tumbles working towards revealing an extra reel and progress kept between spins in its free spins. [Gravity Bonanza](/slots/pragmatic-play/gravity-bonanza) is another collect-style alternative, where a black hole gathers every copy of a random symbol on a 7×7 grid and pays it as a cluster.\n\nThe honest downside is the collect rule: money symbols are only won when a collect symbol lands with them or an anaconda path picks them up, so on other spins they pay nothing.",
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysacnd&lang=en&cur=USD&jurisdiction=99",
   "pros": [
-    "Above-average 96.54% RTP",
+    "Grid grows from 6×4 to 6×8 with each tumble win",
+    "Giant symbols up to 6×6 break the symbols beneath them",
+    "Anaconda paths turn symbols into matches or money symbols and collect them",
+    "Grown rows don't reset between free spins",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Pragmatic Play doesn't publish a volatility rating for this game",
-    "Short-session results can differ widely from the long-term average"
+    "Money symbols need a collect symbol or an anaconda path to pay",
+    "Base-game grid growth resets at the end of every spin",
+    "No volatility rating or maximum win published by Pragmatic Play",
+    "Lots of overlapping mechanics to follow"
   ],
   "image": "/thumbs/pragmatic-play/anaconda-gold.webp",
   "related": [],
@@ -48,8 +53,8 @@
     "https://www.pragmaticplay.com/en/games/anaconda-gold/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-12-09",
   "author": "editorial-team"
 }

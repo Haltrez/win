@@ -1,0 +1,62 @@
+{
+  "slug": "greedy-wolf",
+  "name": "Greedy Wolf",
+  "provider": "pragmatic-play",
+  "rtp": 96.48,
+  "volatility": null,
+  "maxWin": 3000,
+  "releaseDate": "2022-07-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x4",
+  "mechanics": [
+    "paylines",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Greedy Wolf Wild",
+      "description": "The Greedy Wolf wild lands stacked on the reels."
+    },
+    {
+      "name": "3 Little Pigs Wilds",
+      "description": "The pig wilds can be blown across the reels by the Big Bad Wolf."
+    },
+    {
+      "name": "House Bonus",
+      "description": "Six or more scatters trigger a straw-filled bonus where the wolf can blow down houses that aren't strong enough."
+    }
+  ],
+  "review": "Greedy Wolf is a fairy tale slot from Pragmatic Play that retells the Three Little Pigs story, and the free demo on this page runs the complete game, so you can watch the wolf at work before you play for money.\n\nThe game uses a 5x4 grid with 20 paylines. Pragmatic Play describes it as a medium volatility game and lists a maximum win of 3,000x. The official page doesn't publish the paytable, so check the demo for symbol values.\n\nThe base game has two kinds of wild. The Greedy Wolf wild lands stacked, so it can cover several positions on a reel at once. The other option is the 3 Little Pigs wilds, which the Big Bad Wolf can blow across the reels. The page doesn't spell out where the pigs end up or how many positions they can reach, so the demo is the best way to see that effect play out.\n\nSix or more scatters trigger the bonus, which Pragmatic Play describes as straw-filled. During this round the wolf can blow the houses down if they aren't strong enough. The official text doesn't say whether the round is a set of free spins, how many spins or turns it lasts or what is won when a house falls, and no bonus buy is mentioned.\n\nPragmatic Play lists the RTP at 96.48%.\n\nIt suits players who like a story-driven theme, a moderate volatility rating from the studio and a clear line-based layout with two different wild effects in the base game. It is a weaker fit for anyone who needs a fully explained bonus round, since the description of the houses feature is brief.\n\n[Wolf Gold](/slots/pragmatic-play/wolf-gold) is the better-known wolf game on the site, also rated medium volatility, with money respins, fixed jackpots and a listed 2,500x maximum. [Greedy Fortune Pig](/slots/pragmatic-play/greedy-fortune-pig) keeps pigs on the reels but uses expanding walking wilds that step one reel left and collect money values.\n\nThe honest downside is how vague the bonus description is. Six or more scatters are needed to reach it, and the official page explains the houses being blown down only in one line, so you won't know what the round can pay until you have seen it in the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20wolfie&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Two wild types: a stacked Greedy Wolf wild and 3 Little Pigs wilds",
+    "Big Bad Wolf can blow the pig wilds across the reels",
+    "Studio rates it medium volatility",
+    "Maximum win of 3,000x",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Six or more scatters needed to trigger the bonus",
+    "Bonus round is only briefly described",
+    "Paytable not published on the official page",
+    "How far the pig wilds move isn't explained"
+  ],
+  "image": "/thumbs/pragmatic-play/greedy-wolf.webp",
+  "related": [
+    "wolf-gold",
+    "greedy-fortune-pig",
+    "pig-farm"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/greedy-wolf/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

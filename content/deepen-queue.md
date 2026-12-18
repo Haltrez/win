@@ -9,6 +9,46 @@ classics.
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-18
+- pragmatic-play/wisdom-of-athena-1000-xmas
+- pragmatic-play/sweet-craze
+- pragmatic-play/santas-slay
+- pragmatic-play/lucky-dice
+- pragmatic-play/happy-nets
+- pragmatic-play/hammerstorm
+- pragmatic-play/fortune-of-olympus
+- pragmatic-play/bloody-dawn
+- pragmatic-play/big-bass-christmas-frozen-lake
+- pragmatic-play/anaconda-gold
+- pragmatic-play/wild-wild-riches-returns
+- pragmatic-play/super-gummy-strike
+- pragmatic-play/starlight-princess-super-scatter
+- pragmatic-play/oracle-of-gold
+- pragmatic-play/mystic-wishes
+- pragmatic-play/lava-balls
+- pragmatic-play/frightening-frankie
+- pragmatic-play/duel-of-night-and-day
+- pragmatic-play/bingo-mania
+- pragmatic-play/sweet-rush-bonanza
+- pragmatic-play/mermaids-treasure-trove
+- pragmatic-play/hundreds-and-thousands
+- pragmatic-play/chests-of-cai-shen-2
+- pragmatic-play/bounty-hunter
+- pragmatic-play/bigger-barn-house-bonanza
+- pragmatic-play/big-bass-halloween-3
+- pragmatic-play/bee-keeper
+- pragmatic-play/spellmaster
+- pragmatic-play/lobster-house
+- pragmatic-play/jackpot-blaze
+- pragmatic-play/genies-gem-bonanza
+- pragmatic-play/captain-kraken-megaways
+- pragmatic-play/zombie-school-megaways
+- pragmatic-play/you-can-piggy-bank-on-it
+- pragmatic-play/wolf-gold-4-pack
+- pragmatic-play/starlight-wins
+- pragmatic-play/master-gems
+- pragmatic-play/ice-mints
+- pragmatic-play/gem-trio
+- pragmatic-play/chilli-heat-spicy-spins
 
 - pragmatic-play/the-big-dog-house
 - pragmatic-play/sanatorium-secrets

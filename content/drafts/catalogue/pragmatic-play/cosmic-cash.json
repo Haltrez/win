@@ -1,0 +1,66 @@
+{
+  "slug": "cosmic-cash",
+  "name": "Cosmic Cash",
+  "provider": "pragmatic-play",
+  "rtp": 96.55,
+  "volatility": null,
+  "maxWin": 2650,
+  "releaseDate": "2022-06-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x4",
+  "mechanics": [
+    "paylines",
+    "respins",
+    "jackpot",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "space",
+    "sci-fi"
+  ],
+  "features": [
+    {
+      "name": "Money Respins",
+      "description": "Landing six or more money symbols triggers the respin feature, where additional cash symbols extend each row."
+    },
+    {
+      "name": "Respin Rewards",
+      "description": "The row extensions in the respin feature can grant extra multipliers, jackpots or the free spins round."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Landing three scatters in the base game also triggers the free spins bonus."
+    }
+  ],
+  "review": "Cosmic Cash is a Pragmatic Play slot that fills its reels with aliens, blasters and UFO wilds, and the free demo on this page runs the complete game, so you can see how the money respins and the free spins link together before you play for money.\n\nPragmatic describes it as a futuristic jackpot slot set across 5×4 reels with 40 paylines. Matching symbols have to form combinations along those lines to pay, and the UFO wilds join the aliens and blasters on the reels. The official page doesn't list the paytable or say exactly which symbols the wilds can replace, so the demo's info screens are the place to check those details.\n\nThe main base game feature is the respin round. Landing six or more money symbols starts it, and during the respins additional cash symbols extend each row. According to Pragmatic Play, those extensions can grant extra multipliers, jackpots or the free spins round. The page doesn't say how many respins you get, what values the money symbols carry, how many jackpot tiers there are or what each one is worth.\n\nThe free spins bonus has two ways in. Besides being one of the rewards in the respin round, it is triggered by landing three scatters in the base game. The official text doesn't give the number of free spins or explain what changes during them, and no bonus buy is mentioned.\n\nPragmatic Play lists the RTP at 96.55% and a maximum win of 2,650x the bet. The studio doesn't give a volatility rating for this game.\n\nIt suits players who like a space theme and a respin feature with several possible rewards, including a route into the free spins. It is a weaker fit for anyone who wants every rule of a bonus spelled out before they start, because the official page describes the respins in a single sentence.\n\n[Chilli Heat](/slots/pragmatic-play/chilli-heat) is the closest sibling in structure: six or more money symbols also start its respins, on a 5x3 grid with Mini and Major jackpot labels. [Launch to Riches](/slots/pragmatic-play/launch-to-riches) keeps the space setting but has rocket collect symbols fire into an asteroid grid above the reels.\n\nThe honest downside is how little the official page says about the jackpots. They are part of the game's pitch, yet their values and the way rows extend have to be learned from the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs40cosmiccash&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Six or more money symbols start a respin round with several possible rewards",
+    "Free spins can be reached from three scatters or through the respins",
+    "Jackpots and extra multipliers are among the respin rewards",
+    "Published 2,650x max win and 96.55% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page gives no jackpot values or number of respins",
+    "Free spins round isn't described beyond its triggers",
+    "Pragmatic Play doesn't publish a volatility rating",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/cosmic-cash.webp",
+  "related": [
+    "launch-to-riches",
+    "chilli-heat",
+    "cosmic-clusters",
+    "alien-invaders"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/cosmic-cash/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

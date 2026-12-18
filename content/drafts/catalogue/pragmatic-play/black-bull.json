@@ -1,0 +1,62 @@
+{
+  "slug": "black-bull",
+  "name": "Black Bull",
+  "provider": "pragmatic-play",
+  "rtp": 96.51,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-07-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x4",
+  "mechanics": [
+    "money-collect",
+    "free-spins"
+  ],
+  "themes": [
+    "western",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Money Collect",
+      "description": "Bags of cash can collect values on every spin."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Six or more golden coins landing on the reels start the free spins."
+    },
+    {
+      "name": "Progressive Bonus",
+      "description": "During the bonus, wilds, free spins and more can keep occurring as it progresses."
+    }
+  ],
+  "review": "Black Bull is a ranch-themed money collect slot from Pragmatic Play, and the free demo on this page runs the full game, so you can follow the cash bags and the bonus before you play for money.\n\nThe game uses a 5x4 grid. The official page doesn't say whether wins are counted on paylines or by ways, and it doesn't list the paytable, so the demo's info screens are the place to check how regular wins are formed.\n\nThe base game is built around a money collect mechanic with a twist. Bags of cash can collect values on every spin, so the collection isn't tied only to the bonus. The page doesn't explain exactly which symbols the bags collect or what values those symbols can carry.\n\nWhen six or more golden coins hit the reels, the free spins begin. Pragmatic Play calls the bonus progressive, saying that wilds, free spins and more can keep occurring as the round goes on. The page doesn't give the starting number of free spins, how the progression is unlocked or whether the round can be bought, and no bonus buy is mentioned.\n\nPragmatic Play lists the RTP at 96.51%. The official page mentions max wins of 4,500x. The studio doesn't give a volatility rating, so none is listed here.\n\nIt suits players who like collect-style games where cash values can be gathered on any spin, and who enjoy a bonus that builds as it goes. It is a weaker fit for anyone who wants every rule spelled out before they start, as the description leaves the details of both the collection and the progression to the game itself.\n\n[Mustang Gold](/slots/pragmatic-play/mustang-gold) brings the same western animal theme with a collect symbol on reel five that pays every money symbol on reels one to four, and a listed 12,000x maximum. [Release the Bison](/slots/pragmatic-play/release-the-bison) swaps cash collection for a travelling bison wild and a wheel that sets up its free spins.\n\nThe honest downside is that the bonus needs six or more golden coins to start, and the official page gives no free spins count or detail on how the progressive round develops, so you can't judge what the bonus offers until you have seen it in the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20trswild2&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Bags of cash can collect values on every spin",
+    "Progressive free spins where wilds and extra spins can keep coming",
+    "Official page mentions max wins of 4,500x",
+    "96.51% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Six or more golden coins needed to start the free spins",
+    "No free spins count given",
+    "Pragmatic Play doesn't publish a volatility rating",
+    "Collect rules aren't detailed on the official page"
+  ],
+  "image": "/thumbs/pragmatic-play/black-bull.webp",
+  "related": [
+    "mustang-gold",
+    "release-the-bison",
+    "buffalo-king-megaways"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/black-bull/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

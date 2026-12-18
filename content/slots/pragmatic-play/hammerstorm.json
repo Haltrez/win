@@ -29,15 +29,19 @@
       "description": "Double adds gold symbols collected twice, Expand grows the grid to 7×7 and Spins adds +1 Spin symbols."
     }
   ],
-  "review": "Hammerstorm is a Viking-themed respin game from Pragmatic Play. Red, green and purple lightning symbols fill the Double, Expand and Spins chests above the reels, and any of them can randomly trigger the Respins feature with five respins. Thor on reel one plus a lightning symbol elsewhere triggers it too.\n\nCoins and lightning symbols worth up to 10,000x land in the round. A 2×2 zone appears in a random spot each respin and collects what lands inside. After 5, 4 and 3 lightning symbols it grows to 3×3, 4×4 and 5×5, adding 3, 2 and 1 respins. Modifiers can stack: Double brings gold symbols collected twice, Expand grows the grid from 5×5 to 7×7, and Spins adds +1 Spin symbols. RTP is 96.50%. The Hammerstorm slot suits collect-respin fans, and the free demo shows how the zone moves.",
+  "review": "Hammerstorm is a Viking-inspired Pragmatic Play slot built around a moving collection zone in its Respins feature, and the free demo on this page runs the complete game, so you can see how the zone moves and grows before you play with real money.\n\nIn the base game, red, green and purple lightning symbols are collected by the Double, Expand and Spins chests above the reels. After a lightning symbol is collected, any of the three can randomly trigger the Respins feature with 5 respins. There is also a direct route in: landing the Thor symbol on reel one together with at least one lightning symbol anywhere else on the grid triggers the feature too.\n\nDuring the Respins feature, coin and lightning symbols with values up to 10,000x can hit. On every respin a 2×2 zone appears in a random position and collects any coin or lightning symbols that land within it. Collecting 5, then 4, then 3 lightning symbols expands the zone to 3×3, 4×4 and finally 5×5, adding 3, 2 and 1 extra respins along the way. When the feature is triggered randomly, up to three modifiers can be active: Double adds gold versions of coin and lightning symbols that are collected twice, Expand grows the grid from 5×5 to 7×7, and Spins adds +1 Spin symbols to the reels. The official page doesn't mention free spins or a bonus buy.\n\nPragmatic Play lists the RTP at 96.50%, matching the stored figure. It publishes no volatility rating and no maximum win, and the 10,000x on the page is the top value of a single symbol, so we don't treat it as the game's ceiling.\n\nIt suits players who enjoy hold-and-win style features and like watching a bonus get bigger as it goes. It is a weaker fit for anyone who wants a classic free spins round.\n\n[Chilli Heat](/slots/pragmatic-play/chilli-heat) is a simpler take on money respins, where six money symbols start the round and every new one resets the count. [Lucky Lightning](/slots/pragmatic-play/lucky-lightning) also pairs lightning symbols with an expanding grid and a money respin round.\n\nThe honest downside is the moving zone: only what lands inside it is collected, so while it is still a small 2×2 square, valuable symbols landing elsewhere on the grid are simply missed.",
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs40hmrstrm&lang=en&cur=USD&jurisdiction=99",
   "pros": [
-    "Above-average 96.50% RTP",
+    "Two routes into Respins: a random chest trigger or Thor plus a lightning symbol",
+    "Collection zone grows from 2×2 to 5×5 and adds extra respins",
+    "Coin and lightning symbols worth up to 10,000x",
+    "Double, Expand and Spins modifiers can be active together",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Pragmatic Play doesn't publish a volatility rating for this game",
-    "Short-session results can differ widely from the long-term average"
+    "Symbols landing outside the zone are not collected",
+    "No free spins round described on the official page",
+    "No volatility rating or maximum win published by Pragmatic Play"
   ],
   "image": "/thumbs/pragmatic-play/hammerstorm.webp",
   "related": [],
@@ -45,8 +49,8 @@
     "https://www.pragmaticplay.com/en/games/hammerstorm/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-09",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-12-09",
   "author": "editorial-team"
 }

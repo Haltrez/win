@@ -29,15 +29,20 @@
       "description": "In free spins a win multiplier grows by +1x per tumble and lasts the whole round."
     }
   ],
-  "review": "Oracle of Gold is a cluster pays slot where groups of 5 to 15+ matching symbols award up to 150x. Wild symbols can carry 2x or 3x, and when more than one multiplier sits in the same winning cluster, their values multiply together rather than add.\n\nAny paying symbol can randomly arrive in a golden version, which leaves a wild behind for the next tumble, so one win can set up the next. Four, five or six scatters trigger 10, 15 or 20 free spins, where a win multiplier rises by +1x after every tumble and stays for the entire round. That persistent multiplier is the core of the bonus. Pragmatic Play lists the RTP at 96.55%. The Oracle of Gold slot fits players who like cascading clusters and multiplier chains, and the free demo is an easy way to watch the golden symbols at work.",
+  "review": "Oracle of Gold is a Pragmatic Play slot built on cluster pays and wild multipliers, and the free demo on this page runs the complete game, so you can see how golden symbols and multiplying wilds chain together before you play for money.\n\nWins come from clusters of 5 to 15+ matching symbols, paying up to 150x, and winning symbols tumble away so new ones can fall in. Wild symbols can carry a 2x or 3x multiplier. When more than one multiplier makes up a winning combination, their values multiply together before applying to the win, rather than being added, so two 3x wilds in the same cluster give 9x, not 6x. Paying symbols can also randomly hit as a golden version, and a golden symbol leaves behind a wild for the next tumble, which links one win to the chance of the next. The official page does not state the grid size.\n\nFour, five or six scatters anywhere on the screen trigger the bonus game with 10, 15 or 20 free spins. During the feature, a win multiplier increases by +1x after each tumble and applies to all wins for the rest of the round, so it never resets between spins. The official page does not describe a retrigger or a bonus buy.\n\nPragmatic Play lists the RTP at 96.55%, which matches our data. The studio publishes no volatility rating and no maximum win, and our data holds neither, so 150x is the top cluster payout, not a stated cap.\n\nIt suits players who like cluster tumbles and a free spins multiplier that only goes up. It suits less well anyone who wants a bonus buy, a retrigger or a published max win before they start.\n\n[Sugar Rush](/slots/pragmatic-play/sugar-rush) is the closest sibling: also a cluster game on tumbles, but its multipliers live on marked grid spots rather than on wilds, and it lists a 5,000x max win. [Helios – Triple Sun](/slots/pragmatic-play/helios-triple-sun) shares the +1x tumble multiplier idea, though there it is only one of three possible bonus modifiers.\n\nThe honest downside is that the free spins multiplier rises only after tumbles, so a bonus round in which wins don't chain gives it little chance to climb.",
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20oragold&lang=en&cur=USD&jurisdiction=99",
   "pros": [
-    "Above-average 96.55% RTP",
-    "Full game playable in the official free demo"
+    "Wild multipliers multiply together within one win",
+    "Golden symbols leave a wild behind for the next tumble",
+    "Free spins multiplier grows by +1x per tumble and never resets",
+    "Up to 20 free spins from six scatters",
+    "Above-average 96.55% RTP"
   ],
   "cons": [
-    "Pragmatic Play doesn't publish a volatility rating for this game",
-    "Short-session results can differ widely from the long-term average"
+    "Free spins multiplier only climbs when wins chain into tumbles",
+    "Wild multipliers are capped at 3x each",
+    "No bonus buy or retrigger described on the official page",
+    "No volatility rating or max win published by Pragmatic Play"
   ],
   "image": "/thumbs/pragmatic-play/oracle-of-gold.webp",
   "related": [],
@@ -45,8 +50,8 @@
     "https://www.pragmaticplay.com/en/games/oracle-of-gold/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-11",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-12-11",
   "author": "editorial-team"
 }

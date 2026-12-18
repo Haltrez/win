@@ -1,0 +1,63 @@
+{
+  "slug": "gorilla-mayhem",
+  "name": "Gorilla Mayhem",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-07-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x4",
+  "mechanics": [
+    "ways",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Wild Multipliers",
+      "description": "Wilds carry multipliers that apply to the wins they complete."
+    },
+    {
+      "name": "Jewel Trigger",
+      "description": "Gleaming jewel symbols trigger the bonus."
+    },
+    {
+      "name": "Progressive Free Spins",
+      "description": "More gorillas found during the retriggerable free spins round bring more rewards."
+    }
+  ],
+  "review": "Gorilla Mayhem is a jungle adventure slot from Pragmatic Play, and the free demo on this page runs the full game, so you can see the wild multipliers and the gorilla bonus before you play for money.\n\nThe game uses a 5x4 grid with 1,024 ways to win, so matching symbols pay on adjacent reels from left to right rather than along fixed lines. Fearsome jungle creatures make up the symbol set, and the official page doesn't publish the paytable, so check the demo for individual values.\n\nIn the base game, wilds carry multipliers. The official page doesn't give their values or say whether several multipliers combine, so the demo's help screens are the place to confirm how they apply to a win. Gleaming jewels are the bonus symbols: players search for them to trigger the free spins, though the page doesn't state how many are needed.\n\nThe free spins round is progressive. Pragmatic Play says that finding more gorillas brings more rewards during the round, and the bonus can be retriggered. The page doesn't say what those rewards are, how many gorillas each step needs or how many free spins are awarded, and no bonus buy is mentioned.\n\nPragmatic Play lists the RTP at 96.50%. The studio doesn't give a volatility rating and doesn't publish a maximum win for this game, so neither is listed here.\n\nIt suits players who like ways-to-win games, enjoy a bonus that can grow as it goes and want wild multipliers working in the base game as well. It is a weaker fit for anyone who wants clear figures before they start, since the official page leaves the multipliers, the trigger count and the bonus rewards unstated.\n\n[Wild Wildebeest Wins](/slots/pragmatic-play/wild-wildebeest-wins) is another animal ways game, on a 6x4 grid with 4,096 ways and a meter that releases collected wildebeest during its free spins. [Mighty Kong](/slots/pragmatic-play/mighty-kong) brings a giant ape to 50 paylines, with an expanding middle wild and a choice of free spins or multipliers.\n\nThe honest downside is that the progressive bonus depends on how many gorillas you find, and the official page doesn't explain what each step unlocks, so its real value only becomes clear once you have triggered it in the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs1024gmayhem&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "1,024 ways to win on a 5x4 grid",
+    "Wild multipliers in play",
+    "Progressive free spins that reward each gorilla found",
+    "Retriggerable bonus",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Multiplier values aren't given on the official page",
+    "No free spins count or trigger count stated",
+    "Pragmatic Play doesn't publish volatility or a maximum win",
+    "Bonus rewards aren't explained"
+  ],
+  "image": "/thumbs/pragmatic-play/gorilla-mayhem.webp",
+  "related": [
+    "wild-wildebeest-wins",
+    "mighty-kong",
+    "jumbo-safari"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/gorilla-mayhem/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}
