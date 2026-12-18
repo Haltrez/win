@@ -32,12 +32,18 @@
       "description": "Conveyor multipliers build up across the bonus."
     }
   ],
-  "review": "A sushi bar on 5x4. After every spin, sushi plates with multipliers ride along a conveyor belt below the reels, and three Take Sushi symbols add up the belt's values and multiply by your bet.\n\nSushi chef scatters give 10 free spins, where the conveyor multipliers build up instead of resetting. Light, fun theme with a clear mechanic. Up to 3,000x, 96% RTP.",
+  "review": "Running Sushi is a Pragmatic Play slot set in a Japanese sushi bar, where a conveyor belt of multiplier plates runs beneath the reels, and the free demo on this page runs the full game, so you can watch the belt fill before you play for money.\n\nThe reels form a 5×4 grid of shrimp, sashimi, soy sauce and rice. After each spin, a random number of sushi symbols appear on the conveyor belt at the bottom of the grid, each carrying a multiplier value. Landing three Take Sushi symbols adds together the values on the belt and multiplies the total by the base bet, so the belt gives the base game a second way to pay besides ordinary wins.\n\nSushi chef scatters trigger the bonus with ten free spins. The key change is that the conveyor multipliers accumulate during the bonus instead of resetting after each spin, so the belt keeps growing. Three Take Sushi symbols still pay the value of every plate on the belt, while three Take All symbols award the total multiplier value and apply it to any win on the board. Wilds can also appear in this round. The official page does not mention a bonus buy.\n\nThe official page prints an RTP of 96%, matching our data. Pragmatic Play gives no volatility rating, so we don't list one. Our data lists a 3,000x max win, a figure the official page does not print.\n\nIt suits players who like a visible meter that builds through a bonus and a base game with its own collect feature. It is a weaker fit for anyone chasing very large multipliers, since the stored ceiling is modest for a modern Pragmatic Play game.\n\n[Big Bass Bonanza](/slots/pragmatic-play/big-bass-bonanza) saves its collecting for free spins, where the fisherman picks up fish values, while Running Sushi lets the belt pay in every spin. [Hot Tuna](/slots/pragmatic-play/hot-tuna) is closer in spirit, with collectors and a meter that leads to more spins.\n\nThe honest downside is how little the official page reveals: it does not say how many chef scatters are needed, how many paylines the grid uses, or what range the plate multipliers can carry.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Conveyor belt adds multiplier plates after every spin",
+    "Three Take Sushi symbols pay the belt in the base game as well as the bonus",
+    "Belt multipliers accumulate through free spins instead of resetting",
+    "Take All symbols apply the whole belt total to a win on the board"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Official page does not say how many scatters trigger the bonus",
+    "Plate multiplier range and payline count are not published by the studio",
+    "Stored 3,000x max win is modest and not printed on the official page",
+    "No volatility rating from Pragmatic Play"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayscashconv&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/running-sushi.webp",
@@ -47,8 +53,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -1,0 +1,63 @@
+{
+  "slug": "chicken-drop",
+  "name": "Chicken Drop",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-07-01",
+  "releaseDatePrecision": "month",
+  "reels": "7x7",
+  "mechanics": [
+    "cluster-pays",
+    "tumble",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Golden Eggs",
+      "description": "Colossal Golden Eggs hit randomly on the reels and turn all the symbols they land on into the same matching one."
+    },
+    {
+      "name": "Egg Drop Free Spins",
+      "description": "During the free spins, the chicken drops a Golden Egg after every tumble."
+    },
+    {
+      "name": "7×7 Cluster Pays",
+      "description": "Wins are paid for clusters of matching symbols on a 7×7 grid."
+    }
+  ],
+  "review": "Chicken Drop is a cluster pays slot from Pragmatic Play in which a chicken drops Golden Eggs onto a 7×7 grid, and the free demo on this page lets you play the full game before deciding whether to bet real money.\n\nWins come from clusters of matching symbols rather than paylines. The page also refers to tumbles, Pragmatic's term for winning symbols being removed and replaced by new ones, though it doesn't give the minimum cluster size, so check the paytable in the demo.\n\nThe main feature is the colossal Golden Egg. These hit randomly on the reels and turn all the symbols they land on into the same matching symbol, filling that part of the grid with a single symbol. The page doesn't say how large the eggs are or how the matching symbol is chosen.\n\nIn the Free Spins, the chicken drops a Golden Egg after every tumble, so each tumble in the round brings a fresh transformation. The official page doesn't explain how the free spins are triggered or how many are awarded.\n\nPragmatic Play lists the RTP at 96.50%. The studio doesn't give a volatility rating and publishes no maximum win, so neither is quoted here.\n\nIt suits players who like cluster grids where one random transformation can reshape the board, and a bonus in which that transformation repeats. It is a weaker fit for anyone who prefers classic paylines or wants a precise list of rules up front, since the official description covers only the two egg features.\n\n[Cosmic Clusters!](/slots/pragmatic-play/cosmic-clusters) is the closest mechanical cousin on the site, a tumbling cluster game on a 6×6 grid that drops a wild onto a random position after every tumble win. [The Great Chicken Escape](/slots/pragmatic-play/the-great-chicken-escape) keeps the poultry but plays on 20 paylines with a five-stage escape bonus.\n\nThe honest downside is that the Golden Egg in the base game is random and the page gives no detail on its size, so it's hard to judge how much one egg can change a spin until you see it in the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20chickdrop&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Colossal Golden Eggs turn every symbol they land on into one matching symbol",
+    "Free spins drop a Golden Egg after every tumble",
+    "Cluster pays on a large 7×7 grid",
+    "96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Golden Egg size and symbol choice aren't explained",
+    "Official page doesn't describe the free spins trigger or spin count",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/chicken-drop.webp",
+  "related": [
+    "cosmic-clusters",
+    "the-great-chicken-escape",
+    "candy-jar-clusters",
+    "gems-bonanza"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/chicken-drop/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

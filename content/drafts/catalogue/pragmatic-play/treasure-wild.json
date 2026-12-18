@@ -1,0 +1,61 @@
+{
+  "slug": "treasure-wild",
+  "name": "Treasure Wild",
+  "provider": "pragmatic-play",
+  "rtp": 96.53,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "money-collect"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Money Symbols",
+      "description": "Money Symbols carry values of up to 50x."
+    },
+    {
+      "name": "Wild Collection",
+      "description": "In the free spins, Money Symbols are collected and awarded when a Wild lands on the reels."
+    },
+    {
+      "name": "20 Paylines",
+      "description": "Wins are formed on 20 paylines."
+    }
+  ],
+  "review": "Treasure Wild is a treasure-hunting slot from Pragmatic Play that sends you looking for a secret lair piled with gold, and the free demo on this page lets you explore the full game before playing for money.\n\nIt plays on 20 paylines. The official page doesn't give the grid size or describe any base-game feature beyond the line count, so the demo's paytable is the place to see the reel layout and the symbol values.\n\nThe bonus is a Free Spins round built around collection. Money Symbols carry values of up to 50x, and during the free spins they are collected and awarded when a Wild lands on the reels. That 50x is the top value the page gives for a single Money Symbol, not a maximum win for the game. The official text doesn't say how the free spins are triggered, how many spins you get, or whether a Wild collects every Money Symbol on screen at once.\n\nPragmatic Play lists the RTP at 96.53%. The studio doesn't give a volatility rating and publishes no maximum win, so neither is listed here.\n\nThe game suits players who enjoy the money-and-collector format, where the tension in the bonus comes from waiting for a Wild to turn the values on screen into a payout. It is a weaker fit for players who want the base game to carry its own features, since everything the page describes happens in the free spins.\n\nIf that format sounds familiar, it is because [Big Bass Bonanza](/slots/pragmatic-play/big-bass-bonanza) uses the same idea with fishing: fish symbols carry cash values, and in its free spins each fisherman wild collects every fish value on screen, with a listed 2,100x maximum. [Mustang Gold](/slots/pragmatic-play/mustang-gold) collects money symbols in the base game instead, through a collect symbol on reel five, and adds a jackpot reveal.\n\nThe honest downside is that the official page leaves the bonus half explained: without a trigger, a spin count or any retrigger rules, you need the demo to understand how far a free spins round can go, and the Money Symbols only pay when a Wild arrives to collect them.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20trsbox&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Money Symbols worth up to 50x in the free spins",
+    "Wilds collect and award Money Symbols during free spins",
+    "Fixed 20 paylines",
+    "96.53% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Money Symbols pay only when a Wild lands to collect them",
+    "Official page doesn't explain how free spins are triggered",
+    "Collection feature is only described for the free spins",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/treasure-wild.webp",
+  "related": [
+    "big-bass-bonanza",
+    "mustang-gold",
+    "pirate-gold"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/treasure-wild/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

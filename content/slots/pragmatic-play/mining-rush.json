@@ -31,14 +31,18 @@
       "description": "Mines level up after three wins."
     }
   ],
-  "review": "An underground 7x7 cluster game. In the base game, any win that includes a dynamite scatter turns it into a mine that stays for the rest of the round.\n\nMines collect a point for each win, and three points level them up, making more wins likely. Three or more scatters give up to 20 free spins. The mine levels give it an unusual sense of build-up. 96.56% RTP.",
+  "review": "Mining Rush is a Pragmatic Play slot set deep underground on a 7×7 grid of lavish symbols, and the free demo on this page runs the full game, so you can see how its mines grow before you decide to play for money.\n\nWins are cluster-based: five or more matching symbols landing in a group pay. The feature that drives the game is the dynamite scatter. In the base game, any winning combination that includes a scatter turns that scatter into a mine, which then stays stuck on the reels for the rest of the round.\n\nMines also level up. Each mine earns one point for every win it helps generate, and after three points it moves to the next level. Pragmatic Play's page says the higher levels lead to further wins, though it doesn't list what each level does, so the in-game rules are worth a read.\n\nThree or more scatters trigger free spins, up to a maximum of 20. Mines from the base game keep their level and progress points when the bonus starts, so the work done before the trigger carries into the round. Every new mine created during free spins adds two more spins. The official page does not mention a bonus buy.\n\nPragmatic Play lists the RTP at 96.56%. It publishes no volatility rating, and the 10,000x max win in our data comes from independent slot databases, not the studio.\n\nMining Rush suits players who like a game state that builds up over a round rather than resetting every spin. It is less suited to anyone who wants a complete set of rules on the official page, because the mine levels are only outlined there.\n\n[Moleionaire](/slots/pragmatic-play/moleionaire) uses the same 7×7 cluster size but builds its wins from paired symbols turning wild, with a 5,000x max win published by Pragmatic Play. [Sugar Rush](/slots/pragmatic-play/sugar-rush) is another 7x7 cluster game, where marked positions carry doubling multipliers that stay for the whole free spins round.\n\nThe honest downside is the information gap: the studio gives no volatility rating, no max win and only a brief outline of the mine levels, so you are relying on the demo to judge the risk.",
   "pros": [
-    "Above-average 96.56% RTP",
-    "Full game playable in the official free demo"
+    "Scatters in winning clusters become mines that stay on the reels",
+    "Mines level up after three wins, building the grid over a round",
+    "Mines keep their level and points when free spins start",
+    "Each new mine in free spins adds two more spins, up to 20 in total from the trigger"
   ],
   "cons": [
-    "The max win figure comes from independent slot databases, not Pragmatic Play",
-    "Short-session results can differ widely from the RTP"
+    "The 10,000x max win comes from independent slot databases, not Pragmatic Play",
+    "No volatility rating from the studio",
+    "The official page doesn't explain what each mine level does",
+    "No bonus buy mentioned on the official page"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20minerush&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/mining-rush.webp",
@@ -48,8 +52,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "maxWinSource": "third-party"

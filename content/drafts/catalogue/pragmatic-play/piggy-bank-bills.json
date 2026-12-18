@@ -1,0 +1,54 @@
+{
+  "slug": "piggy-bank-bills",
+  "name": "Piggy Bank Bills",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "crime"
+  ],
+  "features": [
+    {
+      "name": "Split Bills",
+      "description": "Matching the two halves of the same bill awards the value displayed on it."
+    },
+    {
+      "name": "Free Spins Multipliers",
+      "description": "In the free spins, random multipliers of up to 3x can land on standard symbols to increase the win."
+    }
+  ],
+  "review": "Piggy Bank Bills is a safe-cracking slot from Pragmatic Play in which banknotes are split in two, and the free demo on this page lets you see how the halves come together before you play for real money.\n\nThe official page is short. It doesn't give the grid size, the number of paylines or how standard wins are formed, so the paytable inside the demo is where to check those details. What it does describe is the game's signature idea: bills appear in two halves, and matching the two halves of the same bill awards the value displayed on it. The page doesn't say where the halves land, what values the bills can show, or whether this happens in the base game, the free spins or both.\n\nThe second described feature is the Free Spins round. During it, random multipliers of up to 3x can land on standard symbols and increase the win they are part of. That 3x is the top multiplier value the page mentions, not a maximum win for the game. The page doesn't say how the free spins are triggered or how many spins are awarded.\n\nPragmatic Play lists the RTP at 96.50%. The studio doesn't give a volatility rating and publishes no maximum win, so neither is quoted here.\n\nIt suits players who like one simple hook and modest multipliers rather than a bonus stacked with modifiers, and who enjoy a money-themed look. Anyone hoping for long multiplier chains or a big headline figure should look elsewhere, because the only multiplier the page mentions tops out at 3x.\n\n[You Can Piggy Bank On It](/slots/pragmatic-play/you-can-piggy-bank-on-it) is the more elaborate take on the theme, with a vault that reveals money symbols at the start of its free spins and a TNT wild that awards them. [Greedy Fortune Pig](/slots/pragmatic-play/greedy-fortune-pig) swaps the bank for an Asian setting, with walking wilds that collect money symbol values and a listed 8,888x maximum.\n\nThe honest downside is the gap in the official information: with no trigger, spin count or bill values published, the bill-matching feature is hard to judge until you load the demo and watch a few rounds.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs9piggybank&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Matching two halves of the same bill awards its displayed value",
+    "Random multipliers of up to 3x on standard symbols in free spins",
+    "96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spins multipliers top out at 3x",
+    "Official page doesn't describe the grid, paylines or the free spins trigger",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/piggy-bank-bills.webp",
+  "related": [
+    "you-can-piggy-bank-on-it",
+    "greedy-fortune-pig",
+    "money-stacks"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/piggy-bank-bills/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

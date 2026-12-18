@@ -29,17 +29,21 @@
     },
     {
       "name": "Instant cash and multipliers",
-      "description": "Chocolate pays 2x–50x; green candy multiplies wins."
+      "description": "Chocolate pays 2x–50x; green candy applies a multiplier of up to 100x to all wins for the round."
     }
   ],
-  "review": "A 7x7 fruit cluster game where you need six or more to win. Purple wilds land on all reels, and the four corners hold special spots for modifiers.\n\nChocolate modifiers give instant cash from 2x to 50x, green candies bring a random multiplier for every win, and cannons and rockets add other effects. Those corners give each spin a bit of extra suspense. Up to 10,000x, 96.5% RTP.",
+  "review": "Candy Corner is a Pragmatic Play slot that fills a 7×7 cluster grid with fruit and puts its modifiers in the four corners, and the free demo on this page runs the complete game, so you can see what each corner symbol does before you play for money.\n\nBananas, kiwis, watermelons and other sweet fruit fill the grid, and you win by matching six or more symbols in a cluster, one more than many cluster games ask for. Purple wilds substitute for all symbols except scatters and can appear on all reels.\n\nThe four corners of the grid are empty special spots, and four modifier symbols can land there at random. A chocolate modifier pays an instant cash value between 2x and 50x. A green candy modifier brings a random multiplier of up to 100x that applies to all winning combinations across the grid for that round. A cannon adds two to eight wild symbols at random positions, and a rocket creates an expanded wild of 2×2, 3×3, 4×4 or 5×5. The official page mentions scatter symbols but does not describe a free spins round or a bonus buy.\n\nPragmatic Play prints an RTP of 96.50%, matching our data. It publishes no volatility rating, so we don't list one. Our data lists a 10,000x max win; the official page does not print a max win figure.\n\nIt suits players who like cluster grids with plenty of small events, since every corner can change a spin. It is a poor fit for anyone who wants a clearly explained bonus round, as the studio's description focuses entirely on the corner modifiers.\n\n[Fruit Party](/slots/pragmatic-play/fruit-party) and [Sugar Rush](/slots/pragmatic-play/sugar-rush) use the same 7×7 size but need only five symbols for a cluster, and both build their multipliers on the grid itself, while Candy Corner relies on modifiers arriving from the corners. Our data gives each of them a 5,000x max win.\n\nThe honest downside is that the six-symbol cluster rule makes wins harder to form than on the five-symbol cluster games above, so spins without a corner modifier have less going for them.",
   "pros": [
-    "Above-average 96.50% RTP",
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Four corner modifiers: instant cash, grid-wide multipliers, extra wilds and expanding wilds",
+    "Green candy multiplier of up to 100x applies to every win in the round",
+    "Rocket can create a wild as large as 5×5",
+    "Above-average 96.50% RTP printed on the official page"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Clusters need six matching symbols instead of five",
+    "Official page does not describe the free spins round",
+    "No max win or volatility figure from Pragmatic Play",
+    "Spins without a corner modifier rely on six-symbol clusters alone"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20fourmc&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/candy-corner.webp",
@@ -49,8 +53,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -1,0 +1,58 @@
+{
+  "slug": "bounty-gold",
+  "name": "Bounty Gold",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-10-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "respins",
+    "money-collect",
+    "jackpot"
+  ],
+  "themes": [
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Money Respin",
+      "description": "Money symbols carry predefined values, and when the respin feature ends all landed Money symbols are combined, any jackpots are added and the total is paid."
+    },
+    {
+      "name": "Green and Gold Wilds",
+      "description": "Wild symbols help complete winning paylines, which pay from left to right."
+    }
+  ],
+  "review": "Bounty Gold is a Wild West slot from Pragmatic Play built around a Money Respin feature, and the free demo on this page lets you try the whole game before you decide whether it deserves real money.\n\nThe official page calls it a 3×5 slot. Pragmatic tends to write grids rows first, so that most likely means five reels of three rows, but the page doesn't spell it out, so check the layout in the demo. Wins come from matching symbols along paylines from left to right, and green and gold Wild symbols stand in to help complete those lines. The page doesn't give the number of paylines.\n\nThe feature the studio calls the highlight is the Money Respin. Money symbols carry a predefined value, and when the respin round ends, the values of every Money symbol you landed are combined into one payout, with any jackpots added on top. The official wording says the values are \"added and multiplied together\", which leaves open exactly where multiplication comes in, so the paytable in the demo is worth a look. The page also doesn't say how the respin round is triggered, how many respins you get or what the jackpots are worth.\n\nPragmatic Play lists the RTP at 96.50%. The studio doesn't give a volatility rating for Bounty Gold and publishes no maximum win, so neither appears here.\n\nIt suits players who like a straightforward line game in which one collection-style feature carries the excitement, and who enjoy watching cash values pile up during a respin round. It is a weaker fit for anyone who wants free spins, multiplier wilds or several layers of bonus, since the official page describes none of those.\n\n[Mustang Gold](/slots/pragmatic-play/mustang-gold) is the closest sibling on the site: another Western game in which money symbols are gathered up, there by a collect symbol on reel five, alongside a jackpot reveal and free spins, with a listed 12,000x maximum. [Wild West Gold](/slots/pragmatic-play/wild-west-gold) takes the same setting in a different direction, with multiplier wilds that stick in place during its free spins.\n\nThe honest downside is how little Pragmatic Play explains about its own headline feature: the official page leaves out the trigger, the number of respins and the jackpot values, so you need the demo's paytable to understand what you are chasing.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25btygold&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Money Respin combines every Money symbol landed into one payout",
+    "Jackpots are added on top of the respin total",
+    "Green and gold Wild symbols help complete paylines",
+    "96.50% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't explain how the Money Respin is triggered",
+    "No free spins round described",
+    "Jackpot values aren't listed on the official page",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/bounty-gold.webp",
+  "related": [
+    "mustang-gold",
+    "wild-west-gold",
+    "bounty-hunter"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/bounty-gold/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

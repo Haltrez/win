@@ -32,14 +32,19 @@
       "description": "Four to six bonus symbols trigger the round."
     }
   ],
-  "review": "A 6x5 underground cluster game where five or more touching jewels win. The signature feature is the elevator nudge: after every spin, the reels can randomly nudge up or down to make more wins.\n\nWilds landing during nudges carry random 1x to 10x multipliers, and four to six bonus symbols trigger free spins. Every spin feels like it could still turn into a win after the reels stop. 96.53% RTP.",
+  "review": "Gem Elevator is a Pragmatic Play slot that sends a mining elevator down into a cluster-pays jewel mine, and the free demo on this page runs the full game, so you can watch the nudges at work before you play for money.\n\nThe game uses a 6×5 grid of coloured jewels, and five or more matching symbols touching each other form a win. The signature feature is the elevator nudge: after every spin, the reels can randomly nudge up or down, which can line up extra winning clusters from symbols that were just out of place. Wilds that land during these nudges carry a random multiplier between 1x and 10x.\n\nFour, five or six bonus symbols trigger free spins, awarding 10, 15 or 20 spins respectively. Landing four, five or six bonus symbols again during the round adds five, eight or 10 more spins. In free spins, at least one reel nudges up or down after every spin, so a nudge happens on every bonus spin rather than only some of the time. The official page does not mention a bonus buy.\n\nPragmatic Play prints an RTP of 96.53%, matching our data. The high volatility rating and the 10,000x max win in our data come from independent slot databases, not from the studio, which publishes neither figure on the game page.\n\nIt suits cluster-pays players who like a second chance after the reels stop. It is a weaker fit for anyone who wants a big multiplier engine, because the only multipliers the official page describes are on wilds that arrive during nudges.\n\n[Sugar Supreme Powernudge](/slots/pragmatic-play/sugar-supreme-powernudge) also mixes cluster pays with nudging reels, but adds position multipliers that grow during the nudges. [Aztec Powernudge](/slots/pragmatic-play/aztec-powernudge) uses nudges that keep paying until no wins remain, with large diamond multipliers on top.\n\nThe honest downside is that the official page does not say whether several wild multipliers in one cluster add together or multiply, which matters a lot for how big a nudge win can get.",
   "pros": [
-    "Above-average 96.53% RTP",
-    "Full game playable in the official free demo"
+    "Elevator nudge after every spin can create extra clusters",
+    "Wilds landing during nudges carry 1x to 10x multipliers",
+    "Free spins of 10, 15 or 20 with retriggers of five, eight or 10",
+    "At least one reel nudges after every free spin",
+    "96.53% RTP printed on the official page"
   ],
   "cons": [
-    "The max win figure comes from independent slot databases, not Pragmatic Play",
-    "Short-session results can differ widely from the RTP"
+    "Only nudge wilds carry multipliers, per the official page",
+    "Official page does not explain how several wild multipliers combine",
+    "Four bonus symbols needed to trigger free spins",
+    "Volatility and the 10,000x max win come from independent databases, not the studio"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20elevclust&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/gem-elevator.webp",
@@ -49,8 +54,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "volatilitySource": "third-party",

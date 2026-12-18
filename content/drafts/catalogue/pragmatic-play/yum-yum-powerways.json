@@ -1,0 +1,56 @@
+{
+  "slug": "yum-yum-powerways",
+  "name": "Yum Yum PowerWays",
+  "provider": "pragmatic-play",
+  "rtp": 96.43,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-08-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "food"
+  ],
+  "features": [
+    {
+      "name": "PowerWays",
+      "description": "Wins pay across 16,384 ways, and the grid's outer edges bring new symbols onto it."
+    },
+    {
+      "name": "Free Spins Multiplier",
+      "description": "A 3x starting win multiplier is applied to all wins in the free spins."
+    }
+  ],
+  "review": "Yum Yum PowerWays is a fast-food slot from Pragmatic Play where burgers, fries and doughnuts top the menu, and the free demo on this page lets you try the full game before playing for money.\n\nWins are counted across 16,384 ways rather than fixed paylines. The official page doesn't give the grid dimensions, but it does describe the PowerWays twist: the outer edges of the grid bring new symbols onto it. It doesn't explain when this happens or how many symbols the edges add, so the demo is the place to watch how the layout behaves.\n\nThe Free Spins round applies a 3x starting win multiplier to all wins. The word \"starting\" suggests the multiplier can climb during the round, but the official text doesn't say how or by how much, and it doesn't describe how the free spins are triggered or how many are awarded. The 3x is a multiplier on wins, not a maximum win.\n\nPragmatic Play lists the RTP at 96.43%. The studio doesn't give a volatility rating and publishes no maximum win, so neither is quoted here.\n\nIt suits players who like ways-to-win games with a lot of symbols in play and a bonus that begins with a multiplier already in place. It is a weaker fit for anyone who prefers a short list of fixed lines, or who wants every rule spelled out before playing, since the official description is brief.\n\nAmong the food-themed siblings on the site, [Big Burger Load it up with Xtra cheese](/slots/pragmatic-play/big-burger-load-it-up-with-xtra-cheese) also plays with the size of its grid, adding up to three rows during free spins through an Expand symbol. [Peppe’s Pepperoni Pizza Plaza](/slots/pragmatic-play/peppes-pepperoni-pizza-plaza) is the line-based alternative, with golden wilds that enlarge the grid and collect money, rated high volatility with a listed 6,000x maximum.\n\nThe honest downside is the vagueness around the headline mechanics: the page names the edge feature and the starting multiplier but explains neither in full, so expectations have to be set in the demo rather than from the official description.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysyumyum&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "16,384 ways to win",
+    "Outer edges bring new symbols onto the grid",
+    "Free spins start with a 3x multiplier on all wins",
+    "96.43% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't explain how the multiplier changes after starting at 3x",
+    "No grid size or free spins trigger in the official text",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/yum-yum-powerways.webp",
+  "related": [
+    "big-burger-load-it-up-with-xtra-cheese",
+    "peppes-pepperoni-pizza-plaza",
+    "finger-lickn-free-spins"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/yum-yum-powerways/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

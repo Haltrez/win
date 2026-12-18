@@ -9,6 +9,36 @@ classics.
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-18
+- pragmatic-play/sumo-supreme-megaways
+- pragmatic-play/running-sushi
+- pragmatic-play/money-stacks
+- pragmatic-play/jackpot-hunter
+- pragmatic-play/hot-to-burn-7-deadly-free-spins
+- pragmatic-play/gem-elevator
+- pragmatic-play/forging-wilds
+- pragmatic-play/dynamite-diggin-doug
+- pragmatic-play/dragon-gold-88
+- pragmatic-play/bow-of-artemis
+- pragmatic-play/tiny-toads
+- pragmatic-play/santas-xmas-rush
+- pragmatic-play/penguins-christmas-party-time
+- pragmatic-play/mining-rush
+- pragmatic-play/might-of-freya-megaways
+- pragmatic-play/gates-of-olympus-xmas-1000
+- pragmatic-play/dragon-king-hot-pots
+- pragmatic-play/wolf-gold-ultimate
+- pragmatic-play/moleionaire
+- pragmatic-play/himalayan-wild
+- pragmatic-play/eternal-empress-freeze-time
+- pragmatic-play/big-bass-xmas-extreme
+- pragmatic-play/vampy-party
+- pragmatic-play/the-dog-house-muttley-crew
+- pragmatic-play/release-the-kraken-megaways
+- pragmatic-play/jokers-jewels-hot
+- pragmatic-play/fortune-hitn-roll
+- pragmatic-play/fangtastic-freespins
+- pragmatic-play/chests-of-cai-shen
+- pragmatic-play/candy-corner
 - pragmatic-play/fonzos-feline-fortunes
 - pragmatic-play/escape-the-pyramid-fire-and-ice
 - pragmatic-play/big-bass-return-to-the-races
