@@ -1,0 +1,57 @@
+{
+  "slug": "octobeer-fortunes",
+  "name": "Octobeer Fortunes",
+  "provider": "pragmatic-play",
+  "rtp": 96.53,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-08-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "money-collect",
+    "free-spins"
+  ],
+  "themes": [
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Cash Collection",
+      "description": "A collection feature awards instant cash prizes in the base game."
+    },
+    {
+      "name": "Free Spins Collection",
+      "description": "The free spins round gathers all instant cash prizes together throughout the bonus."
+    }
+  ],
+  "review": "Octobeer Fortunes is a Pragmatic Play slot set at an Oktoberfest-style beer festival, and the free demo on this page runs the complete game, which matters here because the official page only sketches the outline of its features.\n\nThe layout is a 5x3 grid with 20 fixed paylines, so every line is active on every spin. Pretzels and steins set the festival mood, and matching symbols along the lines award wins.\n\nThe base game is built around a collection feature that awards instant cash prizes. The official page doesn't say which symbol does the collecting or what the cash prizes are worth, so the demo's paytable is the place to check how the collection lands.\n\nThe free spins round takes the same idea further. According to Pragmatic Play, it gathers all the instant cash prizes together throughout the bonus, so values that would pay out one at a time in the base game build up across the round instead. The page doesn't state how the free spins are triggered or how many are awarded.\n\nPragmatic Play lists the RTP at 96.53%. The basic game info gives no maximum win, but the official description mentions a 4,500x max win. The studio doesn't give a volatility rating for this game.\n\nIt suits players who like collect-style games with a cheerful theme and a simple 20-line base, and who are happy to learn the finer details in the demo. It is a weaker fit for anyone who likes to read exactly how a game works before trying it.\n\n[Big Bass Bonanza](/slots/pragmatic-play/big-bass-bonanza) is the best-known Pragmatic Play collect game, where a fisherman wild gathers the cash values of fish symbols during free spins. [Lucky’s Wild Pub](/slots/pragmatic-play/luckys-wild-pub) swaps the beer festival for an Irish pub and builds its feature around money symbols in a Pot Respin.\n\nThe honest downside is how thin the official description is: it names a collection feature and a free spins round, but not the trigger, the number of spins or the symbols involved, so you will need the demo to understand what you are playing for.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20octobeer&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Base game collection feature awards instant cash prizes",
+    "Free spins gather all instant cash prizes together across the bonus",
+    "Official description mentions a 4,500x max win",
+    "20 fixed paylines keep the base game simple",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't explain the free spins trigger or count",
+    "Collector symbol and prize values aren't described",
+    "Pragmatic Play doesn't publish a volatility rating"
+  ],
+  "image": "/thumbs/pragmatic-play/octobeer-fortunes.webp",
+  "related": [
+    "big-bass-bonanza",
+    "luckys-wild-pub",
+    "mustang-gold"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/octobeer-fortunes/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

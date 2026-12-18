@@ -1,0 +1,65 @@
+{
+  "slug": "santas-great-gifts",
+  "name": "Santa's Great Gifts",
+  "provider": "pragmatic-play",
+  "rtp": 96.25,
+  "volatility": null,
+  "maxWin": 5000,
+  "releaseDate": "2022-11-01",
+  "releaseDatePrecision": "month",
+  "reels": "6x5",
+  "mechanics": [
+    "pay-anywhere",
+    "tumble",
+    "multipliers",
+    "free-spins",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "candy"
+  ],
+  "features": [
+    {
+      "name": "Pay Anywhere Tumbles",
+      "description": "At least eight matching symbols anywhere on the 6x5 grid win, and winning symbols are replaced by a tumble."
+    },
+    {
+      "name": "Multiplier Symbols",
+      "description": "Multipliers between 2x and 100x can drop in and apply to any win gained."
+    },
+    {
+      "name": "Progressive Free Spins",
+      "description": "Four or more scatters trigger free spins where multiplier symbols raise the multiplier for subsequent spins, up to 100x."
+    }
+  ],
+  "review": "Santa's Great Gifts is a festive Pragmatic Play slot that pays matching symbols anywhere on the grid and drops multipliers into its tumbles, and the free demo on this page lets you unwrap the free spins before you play for real money.\n\nThe game plays on a 6x5 grid, and at least eight matching symbols landing anywhere on it form a win, so there are no paylines to follow. Each win starts a tumble: winning symbols disappear and new ones fall in, including candy canes, Christmas cookies, snow globes and other festive characters, which can create further wins from the same spin.\n\nMultiplier symbols can also drop into the game, awarding between 2x and 100x to any win gained. The official page doesn't say how several multipliers in one tumble sequence combine, so the paytable in the demo is the place to confirm that.\n\nAt least four scatters unlock the free spins round, and additional scatters award extra spins, up to a maximum of 20 according to the official page. The round has a progressive feature: multiplier symbols increase the multiplier present in subsequent spins, up to 100x. Pragmatic Play calls these multipliers the key to the game's 5,000x max win.\n\nThe listed RTP is 96.25%. The studio doesn't give a volatility rating, so none is stated here.\n\nIt suits players who enjoy pay-anywhere tumbles and want a multiplier that keeps its value across the bonus instead of resetting each spin. It is a weaker fit for anyone who wants line wins or a very high ceiling, since 5,000x is lower than several Pragmatic Play games listed on this site.\n\n[Sweet Bonanza Xmas](/slots/pragmatic-play/sweet-bonanza-xmas) is the obvious comparison, a Christmas pay-anywhere game with tumbles and multiplier bombs worth up to 100x in free spins. [Starlight Christmas](/slots/pragmatic-play/starlight-christmas) is another festive 6x5 tumble game with multiplier symbols and the same 5,000x listed maximum.\n\nThe honest downside is the cap on the bonus: the progressive multiplier stops at 100x and the game's maximum win is 5,000x, so the free spins cannot climb as far as in its higher-ceiling relatives.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20porbs&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Eight or more matching symbols anywhere on the grid win",
+    "Multipliers from 2x to 100x can land on any win",
+    "Free spins multiplier carries into subsequent spins, up to 100x",
+    "Max win of 5,000x",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spins multiplier stops at 100x",
+    "5,000x ceiling is modest for a pay-anywhere game",
+    "Pragmatic Play doesn't give a volatility rating",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/santas-great-gifts.webp",
+  "related": [
+    "sweet-bonanza-xmas",
+    "starlight-christmas",
+    "gates-of-olympus-xmas-1000",
+    "gates-of-hades"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/santas-great-gifts/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

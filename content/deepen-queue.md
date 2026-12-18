@@ -10,6 +10,46 @@ classics.
 
 ## Done – 2026-12-18
 
+- pragmatic-play/the-big-dog-house
+- pragmatic-play/sanatorium-secrets
+- pragmatic-play/dragons-gate-bonus-choice
+- pragmatic-play/big-bass-football-bonanza
+- pragmatic-play/sweet-bonanza-2500
+- pragmatic-play/mr-nulls-wicked-wares
+- pragmatic-play/launch-to-riches
+- pragmatic-play/heartbreakers
+- pragmatic-play/great-ghosts
+- pragmatic-play/dragon-pots-megaways
+- pragmatic-play/tuts-treasure-tower
+- pragmatic-play/triple-pot-diamond
+- pragmatic-play/steamin-reels
+- pragmatic-play/snow-party
+- pragmatic-play/luckys-wild-pub-2
+- pragmatic-play/inca-queen
+- pragmatic-play/idol-pop-fever
+- pragmatic-play/happy-dragon
+- pragmatic-play/cult
+- pragmatic-play/wild-skullz
+- pragmatic-play/treasures-of-osiris
+- pragmatic-play/rolling-in-treasures
+- pragmatic-play/mummys-jewels-100
+- pragmatic-play/lucky-tiger-gold
+- pragmatic-play/jelly-express
+- pragmatic-play/haunted-crypt
+- pragmatic-play/fire-stampede-ultimate
+- pragmatic-play/big-bass-raceday-repeat
+- pragmatic-play/zeus-vs-hades-gods-of-war-250
+- pragmatic-play/sweet-burst
+- pragmatic-play/super-tiki-strike
+- pragmatic-play/lucky-fortune-tree
+- pragmatic-play/knights-vs-barbarians
+- pragmatic-play/hot-tuna
+- pragmatic-play/floating-dragon-wild-horses
+- pragmatic-play/cyberheist-city
+- pragmatic-play/wheel-of-happiness
+- pragmatic-play/lucky-panda
+- pragmatic-play/jokers-jewels-hold-and-spin
+- pragmatic-play/zeus-vs-typhon
 - hacksaw-gaming/strength-of-hercules
 - hacksaw-gaming/stormborn
 - hacksaw-gaming/steamrunners

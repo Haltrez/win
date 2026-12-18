@@ -1,0 +1,64 @@
+{
+  "slug": "candy-stars",
+  "name": "Candy Stars",
+  "provider": "pragmatic-play",
+  "rtp": 96.47,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-09-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "tumble",
+    "sticky-wilds",
+    "multipliers",
+    "free-spins",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "candy"
+  ],
+  "features": [
+    {
+      "name": "Tumble",
+      "description": "Each win removes the winning symbols and new ones drop in, allowing additional wins."
+    },
+    {
+      "name": "Sticky Wilds",
+      "description": "Sticky wilds landed on the top reel stay in place and gain 1x for every win they are part of."
+    },
+    {
+      "name": "Doubling Free Spins",
+      "description": "Three diamonds award eight free spins where sticky wild multipliers double after each win, up to 128x."
+    }
+  ],
+  "review": "Candy Stars is a sweet-themed Pragmatic Play slot with tumbling wins and sticky wilds whose multipliers grow, and the free demo on this page lets you see how far they climb before you play for money.\n\nThe game uses a 5x3 reel set filled with sweet treats. Each win starts a tumble: winning symbols are removed and new ones drop in, so a single spin can produce several wins. The official page does not say whether wins pay on paylines or ways, so check the paytable in the demo.\n\nThe key feature is the sticky wild. According to the official page, sticky wilds can land on the top reel, stay in place, and gain a 1x increase to their multiplier for every win they are part of. Because they hold their position through the tumbles, one wild can take part in a run of wins and grow as it goes. The page doesn't specify how long a sticky wild stays once the tumbles end.\n\nThree diamonds award eight free spins. Here the sticky wilds are upgraded: instead of adding 1x, their multiplier doubles after each win they are part of, up to a maximum of 128x.\n\nPragmatic Play lists the RTP at 96.47%. It gives no volatility rating and no maximum win for the game; 128x is the cap on a single wild's multiplier, not a ceiling on total winnings.\n\nCandy Stars suits players who like multipliers tied to something on screen, where you can watch a wild build value over a sequence of tumbles. It is a weaker fit for anyone after a long bonus round, since eight free spins is a short feature and the page mentions no retrigger.\n\n[Candy Rush](/slots/pragmatic-play/candy-rush) uses the same doubling idea, with marked multiplier areas that double with every consecutive tumble win up to 128x. [Sugar Rush](/slots/pragmatic-play/sugar-rush) takes it to a 7x7 cluster grid, where repeat wins on marked spots start multipliers that double up to 128x, with a listed 5,000x maximum.\n\nThe honest downside is the short bonus: eight free spins leave limited room for the doubling wilds to reach 128x, and the official page publishes no maximum win to show what the feature can pay.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysstrwild&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Sticky wilds gain +1x for every win they are part of",
+    "Free spins wilds double their multiplier after each win",
+    "Wild multipliers can reach 128x in free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Only eight free spins, with no retrigger mentioned",
+    "Pragmatic Play doesn't publish volatility or a maximum win",
+    "Official page doesn't say whether wins pay on lines or ways",
+    "Short-session results can differ widely from the long-term average"
+  ],
+  "image": "/thumbs/pragmatic-play/candy-stars.webp",
+  "related": [
+    "candy-rush",
+    "sugar-rush",
+    "wildies",
+    "rocket-blast-megaways"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/candy-stars/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

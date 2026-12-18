@@ -1,0 +1,60 @@
+{
+  "slug": "pinup-girls",
+  "name": "Pinup Girls",
+  "provider": "pragmatic-play",
+  "rtp": 96.44,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Cycle",
+      "description": "Over a 10-spin cycle, random positions on reels two, three and four can increase their multiplier by 1x each spin."
+    },
+    {
+      "name": "Wilds",
+      "description": "Wilds substitute for all other symbols to help create winning lines."
+    },
+    {
+      "name": "Free Spins",
+      "description": "In the free spins round, wilds unlock multipliers."
+    }
+  ],
+  "review": "Pinup Girls is a Pragmatic Play slot with a glamorous retro look and multiplier positions that grow over a 10-spin cycle, and the free demo on this page is the best way to understand how that cycle works before you play for money.\n\nThe theme is ‘60s-inspired pin-up style, with the pin-up girls themselves as the main symbols alongside wilds. Pragmatic describes the layout as a 4×5 grid without saying which number is the reels, so we don't list a grid format; the demo shows it at a glance. Wins come from winning lines, with wilds substituting for all other symbols to help complete them.\n\nThe base game has its own feature. Reels two, three and four are marked with positions that can carry a multiplier. On every spin within a 10-spin cycle, random positions can increase their multiplier by 1x, so the potential of those reels builds up as the cycle goes on. The official page doesn't say what happens at the end of a cycle, how the multipliers apply to a win, or how high they can go, so watch the demo's info screens for those details.\n\nThere is also a free spins round, in which wilds unlock multipliers. Pragmatic describes this as the route to considerable wins, but the page doesn't explain how the round is triggered, how many spins it awards or what values the multipliers take.\n\nPragmatic Play lists the RTP at 96.44%. The studio doesn't give a volatility rating or a maximum win on the official page, so neither is listed here.\n\nThe game suits players who like a base game with a visible build-up, where the next few spins can matter more than the last. It is a weaker fit for anyone who wants clear published numbers before they play, because the official text gives very few.\n\n[Crank It Up](/slots/pragmatic-play/crank-it-up) is the closest match in feel: a retro disco game where marked spots on the reels build multipliers during its free spins. [Hot to Burn Multiplier](/slots/pragmatic-play/hot-to-burn-multiplier) is a simpler retro line game where symbol multipliers stack up on a single win.\n\nThe honest downside is how thin the official description is. Without a stated trigger, spin count or multiplier range, the demo is the only way to see what the free spins really offer.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20ltng&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Multiplier positions on reels two, three and four build up over a 10-spin cycle",
+    "Wilds substitute for all other symbols",
+    "Wilds unlock multipliers in the free spins round",
+    "Above-average 96.44% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't explain how free spins are triggered",
+    "Pragmatic Play publishes no maximum win or volatility rating",
+    "Multiplier values and grid orientation aren't stated"
+  ],
+  "image": "/thumbs/pragmatic-play/pinup-girls.webp",
+  "related": [
+    "crank-it-up",
+    "hot-to-burn-multiplier",
+    "extra-juicy"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/pinup-girls/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

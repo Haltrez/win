@@ -1,0 +1,59 @@
+{
+  "slug": "monster-superlanche",
+  "name": "Monster Superlanche",
+  "provider": "pragmatic-play",
+  "rtp": 96.03,
+  "volatility": null,
+  "maxWin": 5000,
+  "releaseDate": "2023-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "pay-anywhere",
+    "tumble",
+    "multipliers"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Tumble",
+      "description": "Winning symbols are removed and replaced from the top, giving extra chances to form wins."
+    },
+    {
+      "name": "Symbol Towers",
+      "description": "In the bonus, winning symbols are held, and five or more stacked on top of each other award the multiplier above the reel."
+    },
+    {
+      "name": "Held Multipliers",
+      "description": "Any multipliers awarded in the bonus round are held throughout it, key to the 5,000x maximum win."
+    }
+  ],
+  "review": "Monster Superlanche is a Pragmatic Play slot where towers of monster symbols build toward multipliers, and the free demo on this page lets you try the full game, including the bonus, before spending anything.\n\nThe theme is a playful crowd of monsters. It is a pay-anywhere game, so there are no paylines: a win needs enough matching monster symbols anywhere on the board. The official page doesn't say how many are needed or what size the grid is, so the demo's paytable is the place to check both.\n\nEvery win triggers a tumble. Winning symbols are removed from play, new characters drop in from the top of the board, and each refill is another chance to form a fresh win from the same spin. That chain is the whole base game; the official page describes no extra base-game modifiers.\n\nFour scatters start the bonus round, and this is where the name makes sense. During the bonus, winning symbols are held in place rather than cleared, so they can pile up. When five or more winning symbols stack on top of each other in a column, they award the multiplier shown at the top of that reel. Any multipliers awarded are held for the rest of the bonus round, so the round can grow stronger as it goes.\n\nPragmatic Play lists the RTP at 96.03% and a maximum win of 5,000x, and it says the held multipliers are key to reaching it. The studio doesn't give a volatility rating, so we don't list one.\n\nThe game suits players who already enjoy pay-anywhere tumbles and want a bonus with a visible build-up, where each column has a target to reach. It is a weaker fit for anyone who prefers line slots or a base game with its own features.\n\n[Sweet Bonanza](/slots/pragmatic-play/sweet-bonanza) is the studio's best-known pay-anywhere tumble game, with random multipliers in its free spins rather than stacking towers. [Sugar Rush](/slots/pragmatic-play/sugar-rush) shares the idea of multipliers that are held for the rest of the bonus, but uses clusters on a 7x7 board.\n\nThe honest downside is that the page leaves out key details: it doesn't give the grid size, the number of symbols needed for a win, or the values the reel multipliers can show.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20superlanche&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Winning symbols are held in the bonus to build towers",
+    "Multipliers awarded in the bonus stay for the rest of the round",
+    "Published maximum win of 5,000x",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Bonus needs four scatters to trigger",
+    "Pragmatic Play doesn't publish a volatility rating",
+    "Official page doesn't give the grid size or multiplier values"
+  ],
+  "image": "/thumbs/pragmatic-play/monster-superlanche.webp",
+  "related": [
+    "sweet-bonanza",
+    "sugar-rush",
+    "fruit-party"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/monster-superlanche/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

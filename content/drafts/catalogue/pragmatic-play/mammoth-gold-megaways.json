@@ -1,0 +1,61 @@
+{
+  "slug": "mammoth-gold-megaways",
+  "name": "Mammoth Gold Megaways",
+  "provider": "pragmatic-play",
+  "rtp": 96.03,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "megaways",
+    "tumble",
+    "free-spins",
+    "progressive-multiplier",
+    "gamble"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Tumble",
+      "description": "Each win removes the winning symbols and drops in new ones that can form further wins."
+    },
+    {
+      "name": "Free Spins Gamble",
+      "description": "A gamble mechanic can be used to increase the number of free spins initially awarded."
+    },
+    {
+      "name": "Growing Multiplier",
+      "description": "A multiplier increases throughout the bonus and can also grow via multipliers held by wilds."
+    }
+  ],
+  "review": "Mammoth Gold Megaways is a Pragmatic Play slot that heads back to the Ice Age on shifting Megaways reels, and the free demo on this page runs the complete game, so you can see the reel sizes change and try the free spins gamble before you spend anything.\n\nThe theme is prehistoric wildlife. Sabre-toothed tigers, mammoths, wolves and bears fill reels whose sizes change from spin to spin, and matching combinations across those reels pay. The official page doesn't print the number of reels, the row range or the maximum number of ways, so the demo's paytable is the place to check them.\n\nA wild can substitute for any base game symbol, helping to complete wins. Every win also triggers a tumble: winning symbols are removed, new ones drop in, and the refill can form further wins from the same spin.\n\nThe official page doesn't say how the free spins round is triggered, but it does describe what happens next. A gamble option lets you try to increase the number of free spins initially awarded, so you can play it safe or risk the starting spins for a longer round. During the bonus, a multiplier increases as the round goes on, and it can also grow from multipliers carried by wilds. That combination of a building multiplier and wild boosts is where the game's bigger wins come from.\n\nPragmatic Play lists the RTP at 96.03%. The studio doesn't give a volatility rating or a maximum win on the official page, so neither is listed here.\n\nThe game suits Megaways fans who like a progressive multiplier and enjoy making a choice before the bonus starts. It is a weaker fit for anyone who dislikes gamble features, since the page presents the gamble as part of the free spins.\n\n[Great Rhino Megaways](/slots/pragmatic-play/great-rhino-megaways) is the closest relative: animals, tumbling Megaways reels and a multiplier that builds in free spins. [Buffalo King Megaways](/slots/pragmatic-play/buffalo-king-megaways) offers another wild-animal Megaways game with tumbles and free spins.\n\nThe honest downside is the gamble itself: trying to raise the starting free spins puts the spins you already have at risk, and the page doesn't explain the odds or what you keep if the gamble fails.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20mammoth&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Tumbles follow every win on shifting Megaways reels",
+    "Free spins multiplier increases through the bonus",
+    "Wild multipliers can add to the bonus multiplier",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spins gamble can cost the spins already won",
+    "Pragmatic Play publishes no maximum win or volatility rating",
+    "Official page doesn't explain the bonus trigger"
+  ],
+  "image": "/thumbs/pragmatic-play/mammoth-gold-megaways.webp",
+  "related": [
+    "great-rhino-megaways",
+    "buffalo-king-megaways",
+    "release-the-bison"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/mammoth-gold-megaways/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

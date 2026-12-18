@@ -29,14 +29,19 @@
       "description": "Hot Tuna symbols landing with a fisherman pay the collected total with a 10x multiplier."
     }
   ],
-  "review": "Hot Tuna is a fishing game from Pragmatic Play where three or more matching symbols pay up to 200x in the base game, and 3–5 scatters open 10–20 free spins.\n\nIn the bonus, fisherman wilds collect any money symbols that land on the same spin and add one extra spin each time. Money symbols that land without a wild aren't lost – they go into a meter. Fill it and you get 10 more free spins with special Hot Tuna symbols; when one lands with a fisherman, he collects all the fish values first and the total is paid with a 10x multiplier. RTP is 96.53%. The Hot Tuna slot suits fans of fisherman-collect bonuses who like a second goal in the meter, and the free demo is a simple way to see how fast it fills.",
+  "review": "Hot Tuna is a Pragmatic Play slot that heads out to sea in search of sizzling catches, and the free demo on this page runs the full game, so you can see how the fisherman wilds and the money meter work before you play for money.\n\nThe base game is straightforward. Matching a minimum of three symbols pays up to 200x, and landing three, four or five scatter symbols triggers the bonus game with 10 to 20 free spins. The official page does not list the grid size, paylines or a bonus buy, and it describes no extra base-game features.\n\nThe free spins round is where the game's ideas come in. Fisherman wilds collect the values of any money symbols that land on the same spin, and each collection also awards one additional free spin. Money symbols that land without a wild present are not simply lost: they are collected in a meter. If the meter is completed, a further 10 free spins are awarded, and those spins include special Hot Tuna symbols. When a Hot Tuna symbol lands together with a fisherman, the fisherman first collects all fish values on screen and the total is then awarded with a 10x multiplier.\n\nPragmatic Play lists the RTP at 96.53%, which matches our data. It publishes no volatility rating or maximum win for this game, and our data holds neither, so there is no official ceiling to quote.\n\nIt suits players who already enjoy fisherman-collect bonuses and like having a second goal, since money symbols that miss a wild still count towards the meter. It is less suited to players who want action in the base game, because every feature the page describes lives inside free spins.\n\nThe obvious comparison is [Big Bass Bonanza](/slots/pragmatic-play/big-bass-bonanza), where fisherman wilds also collect fish values, but progress comes from every fourth wild retriggering spins and raising the multiplier to 2x, 3x and 10x; it lists a 2,100x max win. [Big Bass Splash](/slots/pragmatic-play/big-bass-splash) adds random modifiers at the start of free spins and lists 5,000x.\n\nThe honest downside is that the 10x Hot Tuna boost needs the meter to be completed first, so a bonus that ends before then never reaches the game's strongest feature.",
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10hottuna&lang=en&cur=USD&jurisdiction=99",
   "pros": [
     "Above-average 96.53% RTP",
+    "Each fisherman collection adds one free spin",
+    "Money symbols that miss a wild still fill the meter",
+    "Hot Tuna symbols pay collected fish values with a 10x multiplier",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Hot Tuna symbols only appear after the meter is completed",
+    "No base-game features described beyond line wins up to 200x",
+    "No volatility rating or max win published by Pragmatic Play",
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/pragmatic-play/hot-tuna.webp",
@@ -45,8 +50,8 @@
     "https://www.pragmaticplay.com/en/games/hot-tuna/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-09",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-12-09",
   "author": "editorial-team"
 }

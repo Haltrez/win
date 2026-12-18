@@ -1,0 +1,62 @@
+{
+  "slug": "wild-hop-and-drop",
+  "name": "Wild Hop&Drop",
+  "provider": "pragmatic-play",
+  "rtp": 96.46,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-09-01",
+  "releaseDatePrecision": "month",
+  "reels": "6x6",
+  "mechanics": [
+    "cluster-pays",
+    "expanding-wilds",
+    "free-spins"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Cluster Pays",
+      "description": "Coloured frog symbols pay in clusters of 6 or more on a 6×6 grid."
+    },
+    {
+      "name": "Giant Frog Wild",
+      "description": "A randomly triggered larger frog wild can land as big as 6×6 alongside the regular wild."
+    },
+    {
+      "name": "Growing Frog Free Spins",
+      "description": "Four or more bonus symbols award 6 free spins, and each four additional bonus symbols increase the frog wild's size and add spins."
+    }
+  ],
+  "review": "Wild Hop&Drop is a Pragmatic Play cluster pays slot with a frog wild that keeps growing through the bonus, and the free demo on this page runs the complete game, so you can watch the big frog spread across the grid before you play for money.\n\nThe game plays on a 6x6 grid filled with coloured frog symbols. Wins form from clusters of six or more matching symbols. Despite the name, the official page doesn't describe winning symbols dropping away, so check the demo to see how the grid behaves after a win.\n\nTwo kinds of wild help build clusters in the base game. There is a regular wild symbol, and there is a larger frog wild that triggers at random and can land as big as 6×6, which is the whole grid.\n\nFour or more bonus symbols award 6 free spins. During the round, every four additional bonus symbols collected make the frog wild bigger and award more spins. This keeps going until the frog wild fills the screen, and the official text names his growth as the key to the max win.\n\nPragmatic Play lists the RTP at 96.46%. The basic game info gives no maximum win, but the official description mentions a 5,000x max win. The studio doesn't give a volatility rating for this game.\n\nIt suits players who like cluster games with a visible sense of progress, where the bonus clearly moves towards a goal. It is a weaker fit for anyone who prefers line games or wants several different features, since everything here revolves around the size of one wild.\n\n[Sugar Supreme Powernudge](/slots/pragmatic-play/sugar-supreme-powernudge) is the closest sibling in format, another 6x6 cluster game, though it works with nudging reels and growing position multipliers instead of a giant wild. [Tiny Toads](/slots/pragmatic-play/tiny-toads) shares the pond setting and the idea of feeding progress towards free spins.\n\nThe honest downside is that the frog only grows when four more bonus symbols are collected, so a bonus that lands no extra bonus symbols plays out its 6 spins with the wild at its starting size.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20mparty&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Random frog wild can land as large as 6×6",
+    "Every four extra bonus symbols in free spins grows the frog wild and adds spins",
+    "Official description mentions a 5,000x max win",
+    "Clear goal in the bonus: fill the screen with the frog",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Clusters need six or more matching symbols",
+    "Frog only grows on every four extra bonus symbols",
+    "Pragmatic Play doesn't publish a volatility rating"
+  ],
+  "image": "/thumbs/pragmatic-play/wild-hop-and-drop.webp",
+  "related": [
+    "sugar-supreme-powernudge",
+    "tiny-toads",
+    "triple-hop-pots",
+    "fruit-party"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/wild-hopdrop/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

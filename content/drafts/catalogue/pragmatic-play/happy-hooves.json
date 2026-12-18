@@ -1,0 +1,63 @@
+{
+  "slug": "happy-hooves",
+  "name": "Happy Hooves",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-08-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x4",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "progressive-multiplier",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Colour-Group Wilds",
+      "description": "Symbols come in four groups of two colour-coded symbols, each with a wild that substitutes within its group."
+    },
+    {
+      "name": "PowerNudge Feature",
+      "description": "Three scatters award the PowerNudge feature, which continues until no mystery symbols are in play and raises the win multiplier by 1x each spin."
+    },
+    {
+      "name": "Mystery Symbols",
+      "description": "Mystery symbols reveal base game symbols, instant win prizes or a nudge-up that awards extra spins and raises the multiplier."
+    }
+  ],
+  "review": "Happy Hooves is an equine-themed Pragmatic Play slot built around the studio's PowerNudge feature, and the free demo on this page runs the complete game, so you can see how the mystery symbols and the climbing multiplier interact before you play for money.\n\nThe game plays on a 5x4 grid with 40 paylines. Its paytable has an unusual structure: the symbols come in four groups of two colour-coded symbols, and each group has its own wild that substitutes for the other symbols within that group. In other words, a wild helps only its own colour, not the whole paytable.\n\nThree scatter symbols award the PowerNudge feature, which keeps going until no mystery symbols are left in play. Each spin in the feature increases the win multiplier by 1x. Mystery symbols are the engine of the round: they can reveal base game symbols, instant win prizes, or a nudge-up feature that awards extra spins and pushes the multiplier further. The page does not say how many spins the feature starts with.\n\nPragmatic Play lists the RTP at 96.50%. The basic game info gives no maximum win, but the official description says 5,000x is on offer. The studio doesn't give a volatility rating for this game.\n\nIt suits players who like a feature that builds momentum, where the multiplier only moves up and every mystery symbol can extend the run. It is a weaker fit for anyone who prefers a standard wild, since the colour-group wilds take some getting used to.\n\n[Rise of Giza PowerNudge](/slots/pragmatic-play/rise-of-giza-powernudge) shares the PowerNudge name and a bonus multiplier that grows by 1x as the feature goes on, in an Egyptian setting. [Sweet Powernudge](/slots/pragmatic-play/sweet-powernudge) uses nudging reels on a 6x5 candy grid with five-or-more pays instead of lines.\n\nThe honest downside is the group wilds: because each wild substitutes only within its own pair of symbols, a wild that lands next to symbols from another group does nothing for them, which narrows how much a wild can help compared with a standard wild.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs40mstrwild&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Win multiplier rises by 1x on every spin of the PowerNudge feature",
+    "Mystery symbols can reveal symbols, instant wins or extra spins",
+    "Feature runs until no mystery symbols remain",
+    "Official description mentions 5,000x on offer",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Each wild only substitutes within its own colour group",
+    "Starting number of feature spins isn't stated on the official page",
+    "Pragmatic Play doesn't publish a volatility rating"
+  ],
+  "image": "/thumbs/pragmatic-play/happy-hooves.webp",
+  "related": [
+    "rise-of-giza-powernudge",
+    "sweet-powernudge",
+    "aztec-powernudge",
+    "mustang-gold"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/happy-hooves/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

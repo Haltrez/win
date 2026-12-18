@@ -1,0 +1,59 @@
+{
+  "slug": "dragon-hero",
+  "name": "Dragon Hero",
+  "provider": "pragmatic-play",
+  "rtp": 96.0,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-12-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x4",
+  "mechanics": [
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Dragon Wilds",
+      "description": "Each dragon symbol can award up to three randomly placed wilds across the board."
+    },
+    {
+      "name": "Bonus Wheels",
+      "description": "Three scatters award at least six free spins, and spinning wheels before the bonus can add more."
+    },
+    {
+      "name": "Held Dragons",
+      "description": "In free spins, dragon symbols are held in place and distribute their wilds on every spin."
+    }
+  ],
+  "review": "Dragon Hero is a Pragmatic Play slot where mythical dragons scatter wilds across an East Asian grid, and the free demo on this page runs the complete game, so you can try the pre-bonus wheels before you spend anything.\n\nThe theme draws on Chinese good-luck imagery, with fish, toads and other symbols filling a 5x4 grid. Matching combinations pay, though the official page doesn't say how many lines or ways the game uses, so the demo's paytable is the place to confirm how wins are counted.\n\nThe dragons are the key symbols. Each dragon that lands can award up to three wilds placed at random across the board, which helps join regular symbols into wins that wouldn't otherwise connect. That random wild drop is the base game's main feature.\n\nThree scatters trigger the free spins round with at least six spins. Before it starts, spinning wheels can award extra spins, so the length of each bonus is decided up front. Once inside, the dragon symbols that land are held in place, and they keep handing out their wilds on every remaining spin. That means each dragon you catch early does more work than one that arrives near the end, and a round with several held dragons can fill the board with wilds.\n\nPragmatic Play lists the RTP at 96.00%. The studio doesn't give a volatility rating or a maximum win on the official page, so neither is listed here.\n\nDragon Hero suits players who like wild-heavy bonuses that build as more feature symbols stick around, and who enjoy a small extra step before the bonus. It is a weaker fit for anyone after multipliers, which the official page doesn't mention.\n\n[Dragon Gold 88](/slots/pragmatic-play/dragon-gold-88) shares the Asian setting and the idea of adding something before the free spins begin, on a 5x3 line grid. [Mystery of the Orient](/slots/pragmatic-play/mystery-of-the-orient) is another East Asian free spins game, built around multiplier wilds instead of held dragons.\n\nThe honest downside is the uncertainty around the bonus size: the six-spin minimum is all the page commits to, and it doesn't say how many extra spins the wheels can add or how many wilds a held dragon places.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20drgbless&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Each dragon can add up to three random wilds",
+    "Dragons are held in free spins and keep placing wilds",
+    "Pre-bonus wheels can add spins to the six-spin minimum",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play publishes no maximum win or volatility rating",
+    "No multipliers mentioned on the official page",
+    "Extra spins from the wheels aren't quantified"
+  ],
+  "image": "/thumbs/pragmatic-play/dragon-hero.webp",
+  "related": [
+    "dragon-gold-88",
+    "mystery-of-the-orient",
+    "dragon-king-hot-pots"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/dragon-hero/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

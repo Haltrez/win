@@ -1,0 +1,58 @@
+{
+  "slug": "crown-of-fire",
+  "name": "Crown of Fire",
+  "provider": "pragmatic-play",
+  "rtp": 96.36,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-09-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "expanding-wilds",
+    "scatter-pays"
+  ],
+  "themes": [
+    "classic",
+    "fruit"
+  ],
+  "features": [
+    {
+      "name": "Expanding Wild Reels",
+      "description": "Each wild that lands expands to become a wild reel."
+    },
+    {
+      "name": "Scatter and Special Symbols",
+      "description": "Scatter and Special symbols pay from any position, even when not on a payline."
+    }
+  ],
+  "review": "Crown of Fire is a Pragmatic Play slot that gives a classic fruit machine a regal, fiery look, and the free demo on this page runs the complete game, which is the quickest way to learn its short paytable before you play for money.\n\nThe layout is a 5x3 grid with 10 paylines. The symbols come straight from the traditional fruit machine, with grapes, cherries and bells among them, and matching combinations along the paylines award wins.\n\nThe main feature is the wild. When a wild lands, it expands to cover its whole reel and becomes a wild reel. A wild reel touches every payline that passes through it, so one expanding wild can help complete several lines in the same spin.\n\nThe other extras are Scatter and Special symbols. According to Pragmatic Play, these pay from any position, even when they are not on a payline. The official page does not explain what separates the Special symbol from the Scatter or what either pays, and it describes no free spins round, so the paytable in the demo is the place to check the details. Pragmatic Play frames the whole thing as a traditionally inspired game with modernised features.\n\nPragmatic Play lists the RTP at 96.36%. The studio doesn't give a volatility rating, and the official page publishes no maximum win, so none is listed here.\n\nIt suits players who want a quick, familiar fruit machine with one or two modern touches, and who are happy with a game that can be learned in a minute. It is a weaker fit for anyone who wants a bonus round, multipliers or anything that builds over a session.\n\n[Fire Strike](/slots/pragmatic-play/fire-strike) is the closest sibling: another 5x3, ten-line classic dressed in flames, where the Fire Strike wild also pays when enough land anywhere. [Hot to Burn](/slots/pragmatic-play/hot-to-burn) keeps the retro fruit look with a star scatter that pays anywhere on the grid.\n\nThe honest downside is how little the official page commits to: there is no maximum win, no volatility rating and no explanation of the Special symbol, so you have to open the demo to find out what the game can actually pay.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10crownfire&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Every wild expands into a full wild reel",
+    "Scatter and Special symbols pay from any position",
+    "Simple 10-line classic that is quick to learn",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins round is described",
+    "Pragmatic Play doesn't publish volatility or a maximum win",
+    "Official page doesn't explain the Special symbol"
+  ],
+  "image": "/thumbs/pragmatic-play/crown-of-fire.webp",
+  "related": [
+    "fire-strike",
+    "hot-to-burn",
+    "juicy-fruits",
+    "777-rush"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/crown-of-fire/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

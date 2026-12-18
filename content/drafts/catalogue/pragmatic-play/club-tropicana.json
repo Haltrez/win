@@ -1,0 +1,61 @@
+{
+  "slug": "club-tropicana",
+  "name": "Club Tropicana",
+  "provider": "pragmatic-play",
+  "rtp": 96.08,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-01-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x4",
+  "mechanics": [
+    "free-spins",
+    "progressive-multiplier",
+    "ante-bet"
+  ],
+  "themes": [
+    "fruit",
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Cocktail Glasses",
+      "description": "During free spins a glass fills as scatters land, and three scatters fill one to retrigger 10 spins."
+    },
+    {
+      "name": "Rising Multiplier",
+      "description": "Each filled glass raises the free spins multiplier, which can climb to 10x in total."
+    },
+    {
+      "name": "Ante Bet",
+      "description": "An optional ante bet increases the chances of being awarded the free spins round."
+    }
+  ],
+  "review": "Club Tropicana is a Pragmatic Play slot that sends the fisherman from Big Bass Bonanza on holiday to a beach bar, and the free demo on this page runs the complete game, so you can see how his cocktail glasses fill before playing for real money.\n\nThe setting is a sunny tropical break. Watermelons, cherries, umbrellas and coconuts fill a 5x4 grid, and matching combinations of them pay. The official page doesn't say how many lines or ways the game uses, so the demo's paytable is the place to confirm exactly how wins are counted.\n\nThere's no special base-game feature described beyond the regular symbol wins, but there is an ante bet. Switching it on increases the chances of triggering the free spins round, at the cost of a higher bet per spin. Pragmatic doesn't print the exact price or the size of the boost on the page.\n\nThe bonus is where the fisherman comes in. Rather than fishing, he is mixing drinks, and a glass fills each time a scatter lands during the free spins. Three scatters fill a glass, which unlocks a retrigger of 10 more spins and steps up a multiplier. That multiplier keeps climbing with each filled glass and can reach 10x in total. The page doesn't state how many scatters start the round or how many spins it begins with.\n\nPragmatic Play lists the RTP at 96.08%. The studio doesn't give a volatility rating or a maximum win on the official page, so neither is listed here.\n\nThe game suits players who enjoy a clear progression goal inside a bonus, where each retrigger also makes the rest of the round worth more. It is a weaker fit for anyone who wants the base game to do much on its own.\n\n[Club Tropicana Happy Hour](/slots/pragmatic-play/club-tropicana-happy-hour) is the follow-up at the same beach bar and brings back the money-symbol collect of the fishing series. [Big Bass Bonanza](/slots/pragmatic-play/big-bass-bonanza) is where the fisherman started, on a 5x3 grid with ten paylines.\n\nThe honest downside is that the multiplier only grows with retriggers: a round that never fills a glass keeps the starting multiplier, and the page doesn't describe any other way to raise it.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs12tropicana&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Each filled glass retriggers 10 more free spins",
+    "Free spins multiplier climbs step by step up to 10x",
+    "Optional ante bet raises the chance of triggering free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Multiplier only grows when three scatters fill a glass",
+    "Pragmatic Play publishes no maximum win or volatility rating",
+    "Official page doesn't state the bonus trigger or starting spins"
+  ],
+  "image": "/thumbs/pragmatic-play/club-tropicana.webp",
+  "related": [
+    "club-tropicana-happy-hour",
+    "big-bass-bonanza",
+    "big-bass-splash"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/club-tropicana/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

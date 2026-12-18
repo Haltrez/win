@@ -1,0 +1,62 @@
+{
+  "slug": "sword-of-ares",
+  "name": "Sword of Ares",
+  "provider": "pragmatic-play",
+  "rtp": 96.4,
+  "volatility": null,
+  "maxWin": 10000,
+  "releaseDate": "2022-10-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "pay-anywhere",
+    "tumble",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Pay Anywhere Tumbles",
+      "description": "Wins pay anywhere on the screen and the tumble feature repeats until no further wins occur."
+    },
+    {
+      "name": "Multiplier Collection",
+      "description": "A Multiplier Collection with up to three or six levels can award multipliers of up to 15x."
+    },
+    {
+      "name": "Free Spins Multipliers",
+      "description": "Free spins can unlock multipliers of up to 500x, with a max win of 10,000x."
+    }
+  ],
+  "review": "Sword of Ares is a pay-anywhere Pragmatic Play slot led by the Greek god of war, and the free demo on this page lets you march through its tumbles and free spins before you put real money on the line.\n\nAres has gathered his troops, and the game pays matching symbols anywhere on the screen rather than along paylines. Every win triggers the tumble feature, which repeats until no further wins occur, so a single spin can produce a chain of payouts. The official page does not give the grid size or the minimum number of symbols needed for a win, so the paytable in the demo is the place to check both.\n\nThe base game adds a Multiplier Collection with up to three or six levels, which can award multipliers of up to 15x. Bomb Symbols also appear on the reels and, according to the studio, add bigger win potential. The page does not explain how the collection fills up, what separates the three-level and six-level versions, or exactly what the bombs do.\n\nIn the free spins, multipliers of up to 500x can be unlocked, and Pragmatic Play lists a max win of 10,000x. The trigger and number of free spins are not described on the official page.\n\nThe RTP is 96.40%. Pragmatic Play doesn't give a volatility rating for this game, so none is quoted here.\n\nSword of Ares suits players who like the pay-anywhere tumble format and want multipliers that build through a collection rather than appearing purely at random. It is a weaker fit for anyone who wants every rule spelled out up front, because the official description is brief.\n\n[Gates of Olympus](/slots/pragmatic-play/gates-of-olympus) is the template for this style, with Zeus dropping multiplier orbs worth 2x-500x into pay-anywhere tumbles and a listed 5,000x maximum. [Gates of Hades](/slots/pragmatic-play/gates-of-hades) is closer in ceiling, also listing 10,000x, with multipliers added to a running total during its 15 free spins.\n\nThe honest downside is how much of the game is unexplained: the official page names the Multiplier Collection and the bombs but not how they work, so expect to spend time in the demo working out the rules.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20swordofares&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Pays anywhere, with tumbles repeating until no wins remain",
+    "Multiplier Collection can award up to 15x in the base game",
+    "Free spins multipliers can reach 500x",
+    "Max win of 10,000x",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't explain the Multiplier Collection or bombs",
+    "Free spins trigger and spin count aren't published",
+    "Pragmatic Play doesn't give a volatility rating",
+    "Grid size isn't stated on the official page"
+  ],
+  "image": "/thumbs/pragmatic-play/sword-of-ares.webp",
+  "related": [
+    "gates-of-olympus",
+    "gates-of-hades",
+    "zeus-vs-hades"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/sword-of-ares/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

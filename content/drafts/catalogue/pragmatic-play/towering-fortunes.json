@@ -1,0 +1,64 @@
+{
+  "slug": "towering-fortunes",
+  "name": "Towering Fortunes",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-10-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "hold-and-win",
+    "respins",
+    "multipliers",
+    "grid-expansion"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Hold & Spin",
+      "description": "Three or more money symbols unlock Hold & Spin, where the reels expand to 11×5."
+    },
+    {
+      "name": "Per-Reel Respins",
+      "description": "Each reel has three respins to land an additional money symbol."
+    },
+    {
+      "name": "Reel Multipliers",
+      "description": "As money climbs, each reel's multiplier can go up to a maximum of 100x."
+    }
+  ],
+  "review": "Towering Fortunes is a luxury-lifestyle Pragmatic Play slot with a Hold & Spin feature that expands the reels to 11×5, and the free demo on this page lets you try it before betting real money.\n\nThe base game uses 5x3 reels and 20 paylines. Planes, fast cars and super yachts are among the symbols, and matching combinations on a payline award a win. A wild substitutes for every symbol except the money symbols, which are the ones that lead to the bonus.\n\nThree or more money symbols unlock the Hold & Spin feature. The reels then expand to 11×5, and each reel gets its own three respins to land an additional money symbol. As the money climbs, each reel's multiplier can rise, up to a maximum of 100x. The official page does not explain exactly how a reel's multiplier grows, what values money symbols carry, whether a new symbol resets that reel's respins, or what happens if the whole grid fills, so those are details to confirm in the demo's paytable.\n\nPragmatic Play lists the RTP at 96.50%. The studio gives no volatility rating and no maximum win for this game; the 100x figure is the top multiplier for a single reel, not a cap on total winnings.\n\nTowering Fortunes suits players who like hold-and-spin bonuses and enjoy watching several reels develop at once, each with its own respins and multiplier. It is a weaker fit for anyone after a free spins round, since the page describes none.\n\n[Lucky's Wild Pub](/slots/pragmatic-play/luckys-wild-pub) is a useful comparison: another 5x3 hold-and-win game whose coin modifiers can add a grid during its Pot Respin, with a listed 10,000x maximum win. [Hot to Burn Hold and Spin](/slots/pragmatic-play/hot-to-burn-hold-and-spin) keeps things simpler, with sticky money symbols, a resetting respin count and a Big Money Wheel for filling every position.\n\nThe honest downside is that everything depends on one feature: between Hold & Spin triggers, the base game offers only line wins and a wild that cannot stand in for money symbols.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20theights&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Hold & Spin expands the reels to 11×5",
+    "Each reel has its own three respins",
+    "Reel multipliers can reach 100x",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Wild doesn't substitute for money symbols",
+    "No free spins round described",
+    "Pragmatic Play doesn't publish volatility or a maximum win",
+    "Official page doesn't explain how reel multipliers grow"
+  ],
+  "image": "/thumbs/pragmatic-play/towering-fortunes.webp",
+  "related": [
+    "luckys-wild-pub",
+    "hot-to-burn-hold-and-spin",
+    "3-magic-eggs",
+    "lucky-lightning"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/towering-fortunes/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

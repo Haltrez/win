@@ -1,0 +1,64 @@
+{
+  "slug": "reel-banks",
+  "name": "Reel Banks",
+  "provider": "pragmatic-play",
+  "rtp": 96.04,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-11-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x4",
+  "mechanics": [
+    "paylines",
+    "money-collect",
+    "free-spins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Collect Symbols",
+      "description": "Collect symbols gather instant cash prizes from the reels in the base game."
+    },
+    {
+      "name": "Bonus Coin Trigger",
+      "description": "Free spins are awarded when at least one bonus coin is present on each reel."
+    },
+    {
+      "name": "Free Spins Modifiers",
+      "description": "In free spins, modifiers can increase coin values, award extra spins, multiply wins and collect all bank values."
+    }
+  ],
+  "review": "Reel Banks is a bank-themed Pragmatic Play slot with collect symbols in the base game and a modifier-driven free spins round, and the free demo on this page lets you open the safe without staking real money.\n\nThe game plays on a 5x4 layout with 25 paylines. Symbols depict money, gold and lucky sevens, and matching combinations on a payline award a win. Wilds substitute for all other symbols except scatters.\n\nCollect symbols are the base game's main feature: they gather instant cash prizes from the reels. The official page does not list the cash values or say which reels the collector can land on, so check the paytable in the demo for those details.\n\nFree spins are awarded when at least one bonus coin is present on each reel. That makes the trigger different from a fixed scatter count, because it depends on coins covering all five reels. Inside the free spins, the collect mechanic is removed and replaced with in-game modifiers. According to Pragmatic Play these can increase coin values, award extra spins, multiply wins and collect all bank values. The page does not say how many free spins are awarded, how large the multipliers go or how bank values build up.\n\nPragmatic Play lists the RTP at 96.04%. It publishes no volatility rating and no maximum win for this game, so neither appears here.\n\nReel Banks suits players who like money-symbol games where cash values on the reels turn into prizes, and who prefer a familiar payline grid to a cluster or Megaways layout. It is a weaker fit for anyone who wants a bonus with fixed, clearly published numbers.\n\n[Cash Patrol](/slots/pragmatic-play/cash-patrol) is the closest relative, a 5x3 payline game where police collect symbols gather cash values, with a listed 10,500x maximum win. [You Can Piggy Bank On It](/slots/pragmatic-play/you-can-piggy-bank-on-it) also builds its bonus around a vault, with a TNT wild that pays the money symbols on screen plus every value stored in it.\n\nThe honest downside is the trigger: free spins need a bonus coin on all five reels at the same time, and the official page gives no figures for what the round pays once you get there.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25rlbank&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Collect symbols gather instant cash prizes in the base game",
+    "Free spins modifiers can raise coin values, add spins and multiply wins",
+    "A modifier can collect all bank values at once",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spins need a bonus coin on every reel at once",
+    "No published spin count or multiplier range for the bonus",
+    "Pragmatic Play doesn't publish volatility or a maximum win",
+    "Collect mechanic is switched off during free spins"
+  ],
+  "image": "/thumbs/pragmatic-play/reel-banks.webp",
+  "related": [
+    "cash-patrol",
+    "you-can-piggy-bank-on-it",
+    "money-stacks",
+    "big-bass-bonanza"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/reel-banks/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

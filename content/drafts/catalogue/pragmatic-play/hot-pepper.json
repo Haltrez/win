@@ -1,0 +1,67 @@
+{
+  "slug": "hot-pepper",
+  "name": "Hot Pepper",
+  "provider": "pragmatic-play",
+  "rtp": 96.45,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-11-01",
+  "releaseDatePrecision": "month",
+  "reels": "7x7",
+  "mechanics": [
+    "cluster-pays",
+    "tumble",
+    "multipliers"
+  ],
+  "themes": [
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Cluster Tumbles",
+      "description": "Five or more adjacent matching chillies on the 7x7 grid win, and winning symbols are replaced by new ones."
+    },
+    {
+      "name": "Multiplier Wilds",
+      "description": "Every cluster win leaves behind a random wild with a multiplier in one of the tumbling positions."
+    },
+    {
+      "name": "Level-Up",
+      "description": "A level-up feature raises the multiplier the wilds can carry, and the bonus round starts at level five of five."
+    },
+    {
+      "name": "Wild Creation",
+      "description": "A wild creation feature can award wilds during play."
+    }
+  ],
+  "review": "Hot Pepper is a chilli-themed cluster slot from Pragmatic Play, played on a 7x7 grid, and the free demo on this page lets you watch its wild multipliers level up before you play for money.\n\nThe grid is filled with chilli symbols, and a win needs five or more matching symbols touching each other. Winning symbols are then removed and the tumble feature drops new ones into the gaps, so one spin can produce a chain of wins.\n\nThe main base-game feature is tied to those tumbles. Every cluster win leaves behind a random wild with a multiplier in one of the tumbling positions. A level-up feature can raise the multiplier those wilds can carry, and the official page describes five levels in total. It does not publish the multiplier value at each level, so the demo's paytable is the place to see how far each step moves it.\n\nIn the bonus round, the level is boosted straight to the maximum of five out of five, so wilds left behind by cluster wins come from the top level. A wild creation feature can also award wilds during play, and Pragmatic Play calls these wilds the key to reaching the game's 10,000x max win. The page does not say how the bonus round is triggered or how long it lasts.\n\nPragmatic Play lists the RTP at 96.45%. It gives no volatility rating, and the 10,000x maximum is the figure printed on the official game page.\n\nHot Pepper suits players who like cluster grids where tumbles build on each other, and who enjoy a feature that visibly ramps up. It is a weaker fit for anyone who wants a classic payline game or a fully explained bonus trigger before they start.\n\n[Heart of Cleopatra](/slots/pragmatic-play/heart-of-cleopatra) uses the same 7x7, five-symbol cluster format with tumbles, but its wilds leave Money Spots that double with each win, and it lists the same 10,000x ceiling. [Chilli Heat](/slots/pragmatic-play/chilli-heat) keeps the spicy theme on a 5x3 grid with money respins instead of clusters.\n\nThe honest downside is the gap in the rules: the official page never says what triggers the bonus round or what multiplier each level carries, so the most important numbers have to be found in the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20dugems&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Every cluster win leaves a multiplier wild on the grid",
+    "Bonus round starts at the maximum level five of five",
+    "Wild creation feature adds extra wilds during play",
+    "Max win of 10,000x printed on the official page",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say how the bonus round is triggered",
+    "Multiplier values for each level aren't published",
+    "Pragmatic Play doesn't give a volatility rating",
+    "Five-symbol clusters can make wins harder to read than paylines"
+  ],
+  "image": "/thumbs/pragmatic-play/hot-pepper.webp",
+  "related": [
+    "heart-of-cleopatra",
+    "chilli-heat",
+    "jade-legends",
+    "candy-corner"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/hot-pepper/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

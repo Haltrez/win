@@ -1,0 +1,64 @@
+{
+  "slug": "spin-and-score-megaways",
+  "name": "Spin & Score Megaways",
+  "provider": "pragmatic-play",
+  "rtp": 96.97,
+  "volatility": null,
+  "maxWin": 5000,
+  "releaseDate": "2022-10-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "megaways",
+    "ways",
+    "tumble",
+    "free-spins",
+    "gamble",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Megaways Tumbles",
+      "description": "Six ever-changing reels give up to 117,649 ways, and winning symbols are removed for new ones to fall in."
+    },
+    {
+      "name": "Spin Gamble",
+      "description": "After four or more trophy scatters, a gamble mechanic lets players try to increase the number of free spins."
+    },
+    {
+      "name": "Rising Multiplier",
+      "description": "In free spins any win increases the overall multiplier by 1x."
+    }
+  ],
+  "review": "Spin & Score Megaways is a football-themed Pragmatic Play slot that puts the beautiful game on six Megaways reels, and the free demo on this page lets you take a few shots at its free spins before playing for money.\n\nThe reels change size every spin, giving up to 117,649 winning ways, and matching footballer symbols form combinations across them. A wild football substitutes for all other symbols except the scatters. Every win triggers a tumble: winning symbols are removed and new ones fall into place, so more wins can follow from the same spin.\n\nAt least four trophy scatters enter the free spins round. A gamble mechanic lets you try to increase the number of spins unlocked; the official page does not set out the odds, the starting spin count or what happens if a gamble fails, so check that screen in the demo before using it. During the free spins, any win increases the overall multiplier by 1x, and Pragmatic Play names this multiplier as the key to the game's 5,000x max win.\n\nThe listed RTP is 96.97%. The studio doesn't give a volatility rating for this game, so none is stated here.\n\nIt suits players who like Megaways tumbles, a bonus multiplier that keeps rising instead of resetting, and the option to gamble for more spins. It is a weaker fit for anyone who wants a very high ceiling, as 5,000x is lower than several Megaways games already on this site.\n\n[Great Rhino Megaways](/slots/pragmatic-play/great-rhino-megaways) works on a similar principle, with Megaways tumbles and a free spins multiplier that rises by 1x with each tumble win, and a listed 20,000x maximum. [Big Bass Football Bonanza](/slots/pragmatic-play/big-bass-football-bonanza) brings football into the fishing series instead, with red and blue fisherman wilds collecting money symbols.\n\nThe honest downside is the gamble step: it can increase your spins, but the official page does not say what it puts at risk, so it is worth testing in the demo before you use it with real money.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysfrywld&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Up to 117,649 ways on six changing reels",
+    "Tumbles after every win",
+    "Free spins multiplier rises by 1x with any win",
+    "Above-average 96.97% RTP",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Gamble for extra spins isn't explained on the official page",
+    "5,000x ceiling is modest for a Megaways game",
+    "Pragmatic Play doesn't give a volatility rating",
+    "No published starting spin count for the bonus"
+  ],
+  "image": "/thumbs/pragmatic-play/spin-and-score-megaways.webp",
+  "related": [
+    "great-rhino-megaways",
+    "big-bass-football-bonanza",
+    "rocket-blast-megaways"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/spin-score-megaways/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

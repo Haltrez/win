@@ -1,0 +1,63 @@
+{
+  "slug": "pizza-pizza-pizza",
+  "name": "PIZZA! PIZZA? PIZZA!",
+  "provider": "pragmatic-play",
+  "rtp": 96.04,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-11-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "money-collect",
+    "ante-bet"
+  ],
+  "themes": [
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Scatter Bonus",
+      "description": "Three or more scatters award the bonus round, where money symbols take centre stage."
+    },
+    {
+      "name": "Pizza Boy Collect",
+      "description": "Money symbols can be collected via the pizza boy and super pizza boy features."
+    },
+    {
+      "name": "Last-Spin Boost",
+      "description": "Money symbols can also be added to the board during the last spin of the bonus."
+    },
+    {
+      "name": "Ante Bet",
+      "description": "An ante bet increases the chances of activating the bonus round."
+    }
+  ],
+  "review": "PIZZA! PIZZA? PIZZA! is a food-themed Pragmatic Play slot that fills its reels with pizza toppings and hands the bonus to a delivery boy, and the free demo on this page runs the full game so you can try it before staking real money.\n\nThe official page is short on structure. It does not state the grid size, the number of paylines or ways, or how base-game wins are formed, so the paytable inside the demo is where to confirm those. What it does say is that the symbols are toppings - salami, basil leaves, olives, mushrooms and chilis - and that a wild substitutes for every symbol except the scatters.\n\nThree or more scatters award the bonus round. Inside it, money symbols carry the action: they can be collected by the pizza boy and super pizza boy features, and more money symbols can be added to the board during the last spin. The page does not explain how the two delivery boys differ, how many spins the round lasts or what values money symbols can show, so treat those as things to check in the demo rather than assume.\n\nThere is also an ante bet, which the studio says increases the player's chances of activating the bonus round. The page does not give its cost, and like any ante bet it raises the cost of every spin while it is switched on.\n\nPragmatic Play lists the RTP at 96.04%. It gives no volatility rating and no maximum win for this game, so neither is quoted here.\n\nIt suits players who like collect-style bonuses where a character sweeps up cash values, and anyone who enjoys a light food theme. It is a weaker fit for players who want every rule spelled out before they start, because the official description leaves the grid and most of the bonus details unstated.\n\n[Big Bass Bonanza](/slots/pragmatic-play/big-bass-bonanza) is the best-known version of this idea, with a fisherman wild collecting fish values during free spins. [Peppe's Pepperoni Pizza Plaza](/slots/pragmatic-play/peppes-pepperoni-pizza-plaza) shares the pizza theme and adds golden wilds that enlarge the grid, with a listed 6,000x maximum win.\n\nThe honest downside is how little the official page commits to: without a published grid, spin count or maximum win, the demo is the only way to see what the bonus is worth.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayspizza&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Pizza boy and super pizza boy collect money symbols in the bonus",
+    "Extra money symbols can be added on the last bonus spin",
+    "Optional ante bet raises the chance of activating the bonus round",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't describe the grid or how base wins are formed",
+    "No published spin count or money symbol values for the bonus",
+    "Pragmatic Play doesn't publish volatility or a maximum win",
+    "Ante bet adds to the cost of every spin while active"
+  ],
+  "image": "/thumbs/pragmatic-play/pizza-pizza-pizza.webp",
+  "related": [
+    "peppes-pepperoni-pizza-plaza",
+    "big-bass-bonanza",
+    "running-sushi"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/pizza-pizza-pizza/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

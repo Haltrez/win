@@ -26,13 +26,19 @@
       "description": "An existing multiplier is multiplied by Wilds+ or added to by Free Spins+ during free spins."
     }
   ],
-  "review": "Wheel of Happiness puts the whole game on one wheel. In this Pragmatic Play release, three scatters spin it for one of four random awards rather than going straight into free spins.\n\nWild Wins clears the grid and places 2–7 wilds at random, so a win comes every time. Wild Wins+ does the same and adds a 2x, 3x, 4x, 5x or 10x multiplier. Free Spins gives 2–25 spins, and Free Spins+ adds a 2x–10x multiplier. During free spins, three or more scatters spin the wheel again. If a win multiplier is already running, Wilds+ multiplies it and Free Spins+ adds to it. RTP is 96.47%. The Wheel of Happiness slot suits players who like a bonus with a different result each time, and the free demo shows the range of outcomes.",
+  "review": "Wheel of Happiness is a Pragmatic Play slot that sends every bonus through a wheel of fortune, and the free demo on this page runs the full game, so you can see all four wheel awards before you play for money.\n\nInstead of going straight into free spins, landing three scatters triggers a random award feature. The wheel picks one of four outcomes. Wild Wins clears the grid and places 2 to 7 wilds in random positions, which ensures a winning combination. Wild Wins+ does the same and also adds a 2x, 3x, 4x, 5x or 10x multiplier. Free Spins awards between 2 and 25 starting free spins, while Free Spins+ adds a multiplier between 2x and 10x to the round.\n\nDuring free spins, landing three or more scatters triggers the wheel again, and any of the same awards can come up. The multipliers interact: if a win multiplier is already running, its value is multiplied when the wheel lands on Wilds+, or added to when Free Spins+ is won. The official page does not describe the base-game paytable, grid size or a bonus buy.\n\nPragmatic Play lists the RTP at 96.47%, which matches our data. It publishes no volatility rating or maximum win, and our data holds neither.\n\nIt suits players who like a bonus that plays out differently each time and enjoy seeing multipliers combine across repeated wheel spins. It is less suited to players who dislike an extra layer of chance, because the trigger only earns a wheel spin, and that can land on an instant Wild Wins result rather than free spins. Players who want to know the game's ceiling are also left without a figure.\n\n[Blitz Super Wheel](/slots/pragmatic-play/blitz-super-wheel) uses a wheel that can award one of seven features on any spin, with Pot Prize jackpots up to 10,000x. [777 Wheel Blitz](/slots/pragmatic-play/777-wheel-blitz) is a classic-style alternative where matching gemstones trigger one of four prize wheels, with up to 5,000x on the diamond wheel.\n\nThe honest downside is the spread of the Free Spins award: it can start with as few as two spins, so the same three-scatter trigger can lead to very different rounds.",
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayswildeq&lang=en&cur=USD&jurisdiction=99",
   "pros": [
+    "Four different wheel awards from one trigger",
+    "Wild Wins places 2 to 7 wilds to form a winning combination",
+    "Wilds+ multiplies an existing multiplier during free spins",
+    "Wheel can be spun again from within free spins",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Pragmatic Play doesn't publish a volatility rating for this game",
+    "Free Spins award can start with as few as two spins",
+    "Trigger leads to a wheel, not directly to free spins",
+    "No volatility rating or max win published by Pragmatic Play",
     "Short-session results can differ widely from the long-term average"
   ],
   "image": "/thumbs/pragmatic-play/wheel-of-happiness.webp",
@@ -41,8 +47,8 @@
     "https://www.pragmaticplay.com/en/games/wheel-of-happiness/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-03",
-  "updatedAt": "2026-12-09",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-12-09",
   "author": "editorial-team"
 }

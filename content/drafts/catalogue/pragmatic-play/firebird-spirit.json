@@ -1,0 +1,65 @@
+{
+  "slug": "firebird-spirit",
+  "name": "Firebird Spirit",
+  "provider": "pragmatic-play",
+  "rtp": 96.0,
+  "volatility": null,
+  "maxWin": 4250,
+  "releaseDate": "2022-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "ways",
+    "money-collect",
+    "respins",
+    "jackpot",
+    "free-spins"
+  ],
+  "themes": [
+    "adventure",
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Connect & Collect",
+      "description": "Landed Connect & Collect symbols form a pathway across every adjacent Connect & Collect symbol, unlocking prizes on special positions on reels 3 and 6."
+    },
+    {
+      "name": "Quick Collect",
+      "description": "Quick Collects allow a pathway to form all the way to reel 6."
+    },
+    {
+      "name": "Pathway Prizes",
+      "description": "The special positions can hold Respin Rounds, Money Values, Jackpots, additional Wilds and entry to the Free Spins Round."
+    }
+  ],
+  "review": "Firebird Spirit is a Pragmatic Play slot that follows a path to the riches of the Aztec Empire with a Connect & Collect mechanic, and the free demo on this page runs the complete game, so you can watch how the pathways form before you play for money.\n\nThe official page calls it a \"5×6 reeled slot\" and refers to reel 6, but it does not say how many rows each reel shows, so the demo is the place to check the exact layout. Wins come from matching Aztec-inspired symbols across 1,875 winning ways rather than fixed paylines.\n\nThe feature that defines the game is Connect & Collect. Special Connect & Collect symbols land on the reels, and once they are in view a pathway forms across every adjacent Connect & Collect symbol. That pathway unlocks prizes sitting on special positions on reels 3 and 6. According to Pragmatic Play, those prizes include Quick Collects, which let a pathway form all the way to reel 6, Respin Rounds, Money Values, Jackpots and additional Wilds, and the pathway can also unlock the Free Spins Round. The page does not say how many free spins are awarded, how the respins play out or what the jackpots are worth, so the paytable in the demo fills those gaps.\n\nPragmatic Play lists the RTP at 96.00% and a max win of 4,250x, and the official text credits the Connect & Collect symbols as the route to that figure. The studio doesn't give a volatility rating for this game.\n\nIt suits players who like board-style mechanics where symbols link up and travel towards a prize, and who enjoy a game where several different rewards hang off one feature. It is a weaker fit for anyone who wants a single clear bonus trigger, since almost everything here runs through the pathway.\n\n[Aztec Treasure Hunt](/slots/pragmatic-play/aztec-treasure-hunt) is the closest sibling in spirit: another Aztec game built on collecting money values, though there a wild acts as the collector on a payline layout. [Aztec Bonanza](/slots/pragmatic-play/aztec-bonanza) also uses a ways system with Aztec symbols, but leans on tumbles and giant symbols instead of a pathway.\n\nThe honest downside is that the prizes sit on fixed special positions on reels 3 and 6, so a chain of Connect & Collect symbols that never reaches those spots has nothing to unlock, as the official page describes it.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswaysconcoll&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "1,875 winning ways instead of fixed paylines",
+    "Connect & Collect pathways can unlock respins, money values, jackpots, extra wilds or free spins",
+    "Quick Collects can extend a pathway to reel 6",
+    "Published max win of 4,250x",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Prizes only unlock on special positions on reels 3 and 6",
+    "Official page gives no free spins count or jackpot values",
+    "Pragmatic Play doesn't publish a volatility rating",
+    "Row count isn't stated on the official page"
+  ],
+  "image": "/thumbs/pragmatic-play/firebird-spirit.webp",
+  "related": [
+    "aztec-treasure-hunt",
+    "aztec-bonanza",
+    "lucky-lightning",
+    "mustang-gold"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/firebird-spirit/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

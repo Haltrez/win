@@ -1,0 +1,56 @@
+{
+  "slug": "peak-power",
+  "name": "Peak Power",
+  "provider": "pragmatic-play",
+  "rtp": 96.02,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-02-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Line Multipliers",
+      "description": "Any of the 10 paylines can have a multiplier attached that increases wins on that line."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three scatter symbols trigger free spins where line multipliers can rise to over 100x per winning combination."
+    }
+  ],
+  "review": "Peak Power is a Pragmatic Play slot that wires a classic ten-line layout with elemental symbols and line multipliers, and the free demo on this page runs the full game, so you can watch how those multipliers behave before you spend anything.\n\nThe theme is raw energy rather than a story. Water, fire and electricity symbols share the reels with the casino-classic bar symbols, and Pragmatic sets the game on a 5x3 grid. Wins come from matching combinations across 10 fixed paylines, which makes the paytable simple to follow.\n\nThe twist is that every line can carry a multiplier. When a win lands on a line with a multiplier attached, that win is multiplied, so the same three symbols can pay very differently depending on which line they hit. The official page doesn't explain how these multipliers are set or what range they cover in the base game, so the demo's paytable and info screens are the place to check those details.\n\nThree scatter symbols trigger the free spins round. Here the multipliers attached to winning lines can climb much higher, and Pragmatic says they can go beyond 100x per winning combination. That figure applies to a single line win; it is not a stated maximum win for the game, and the studio doesn't publish one here.\n\nPragmatic Play lists the RTP at 96.02%. The studio doesn't give a volatility rating on the official page, so we don't list one, and the page also doesn't say how many free spins the scatters award.\n\nPeak Power suits players who like straightforward line slots where one extra layer, here the line multipliers, carries the excitement. It is a weaker fit for anyone who wants cascades, collect features or a bonus buy, none of which the official page mentions.\n\nIf you like the classic look, [Fire Strike](/slots/pragmatic-play/fire-strike) is another ten-line game that keeps the bar-and-symbol style, built around a wild Fire Strike symbol. [Extra Juicy](/slots/pragmatic-play/extra-juicy) is closer in spirit: a ten-line game whose whole appeal is a multiplier that keeps building through its free spins.\n\nThe honest downside is how little the official text gives away. Without a stated spin count, multiplier range or maximum win, you'll need the demo to understand what a typical bonus round actually looks like.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10powerlines&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Every one of the 10 paylines can carry a win multiplier",
+    "Line multipliers can exceed 100x per winning combination in free spins",
+    "Simple 5x3 layout with a three-scatter bonus trigger",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play publishes no maximum win or volatility rating",
+    "Official page doesn't state how many free spins are awarded",
+    "No cascades, collect feature or bonus buy described"
+  ],
+  "image": "/thumbs/pragmatic-play/peak-power.webp",
+  "related": [
+    "fire-strike",
+    "extra-juicy",
+    "hot-to-burn-multiplier"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/peak-power/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

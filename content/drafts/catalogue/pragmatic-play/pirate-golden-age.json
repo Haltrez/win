@@ -1,0 +1,61 @@
+{
+  "slug": "pirate-golden-age",
+  "name": "Pirate Golden Age",
+  "provider": "pragmatic-play",
+  "rtp": 96.49,
+  "volatility": null,
+  "maxWin": 3000,
+  "releaseDate": "2022-09-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "pirates"
+  ],
+  "features": [
+    {
+      "name": "Mystery Coins",
+      "description": "In free spins, mystery coins land on the reels and reveal a matching symbol, then are collected and redistributed in later spins."
+    },
+    {
+      "name": "Coin Multipliers",
+      "description": "Multiple coins on the same position grant a multiplier to the mystery symbols revealed there."
+    },
+    {
+      "name": "Coin Retriggers",
+      "description": "Every five coins collected retriggers the round with 1, 2 or 3 additional spins."
+    }
+  ],
+  "review": "Pirate Golden Age is a Pragmatic Play slot about the buccaneers of the past with a coin-collecting free spins round, and the free demo on this page runs the complete game, so you can see how the mystery coins pile up before you risk any money.\n\nThe layout is a 5x3 grid with 20 paylines. Pirate symbols form the paytable, and skull wilds join them to help complete line wins. The official page describes no other base-game feature, so between bonuses this plays as a straightforward line game.\n\nThree bonus symbols unlock the free spins round, which is where the game's ideas live. During the bonus, mystery coins can land on the reels and reveal a matching symbol. Those coins are not spent once they land: they are collected and redistributed in the spins that follow. When several coins end up on the same position, that position grants a multiplier to the mystery symbols revealed, so a stack of coins in one spot is worth more than the same coins spread out. Every five coins collected also retriggers the round with one, two or three additional spins.\n\nPragmatic Play lists the RTP at 96.49% and a max win of 3,000x, and the official text names the coin retriggers as the key to reaching it. The studio doesn't give a volatility rating for this game, and the page does not say how many free spins the round starts with.\n\nIt suits players who like a bonus that builds as it goes, where each spin adds to a collection that changes the next one. It is a weaker fit for anyone who wants base-game features, since the page describes only wild-assisted line wins outside the bonus.\n\n[Pirate Gold](/slots/pragmatic-play/pirate-gold) is the obvious sibling: another pirate game, but on a 5x4 grid with 40 lines, a money-bag Respin Round and free spins where the crew turns wild. [Big Bass Bonanza](/slots/pragmatic-play/big-bass-bonanza) uses a similar collect-to-retrigger idea, where every fourth fisherman wild in the bonus adds spins.\n\nThe honest downside is that the base game is plain: with only skull wilds described, most of the game's interest is locked behind the three bonus symbols needed to start the free spins.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20mtreasure&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Mystery coins are collected and redistributed through the free spins",
+    "Stacked coins on one position add a multiplier to the revealed symbols",
+    "Every five coins retriggers with 1, 2 or 3 extra spins",
+    "Published max win of 3,000x",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Base game has only skull wilds beyond line wins",
+    "Starting number of free spins isn't stated on the official page",
+    "Pragmatic Play doesn't publish a volatility rating"
+  ],
+  "image": "/thumbs/pragmatic-play/pirate-golden-age.webp",
+  "related": [
+    "pirate-gold",
+    "captain-kraken-megaways",
+    "big-bass-bonanza"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/pirate-golden-age/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "aztec-blaze",
+  "name": "Aztec Blaze",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "expanding-symbols",
+    "progressive-multiplier",
+    "free-spins"
+  ],
+  "themes": [
+    "adventure",
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Colossal Symbols",
+      "description": "Colossal symbols can trigger at random as a 2×2 block and grow with each win they are part of, up to 4×4."
+    },
+    {
+      "name": "Colossal Multiplier",
+      "description": "Once the colossal symbol reaches 4×4, further wins with it gain an increasing multiplier of up to 10x."
+    },
+    {
+      "name": "Free Spins with Lives",
+      "description": "Two scatters trigger free spins with 5 lives, losing one on each spin without a win that includes the colossal symbol."
+    }
+  ],
+  "review": "Aztec Blaze is a Pragmatic Play slot built around a colossal symbol that grows with every win, and the free demo on this page runs the complete game, so you can watch it climb from 2×2 to 4×4 before playing for money.\n\nThe official page says the game is played across \"6×4 reels\" with 25 paylines, without spelling out which figure is reels and which is rows, so check the layout in the demo. The symbols depict various beasts, and matching combinations along the paylines award wins.\n\nThe base game's feature is the colossal symbol. It can trigger at random and change the reel sizes, starting as a 2×2 block. Each win that includes the colossal symbol makes it grow, up to a maximum of 4×4. Once it reaches that size, further wins with the colossal symbol gain an increasing multiplier of up to 10x, so the feature has two stages: first growth, then multiplier.\n\nTwo scatters trigger the free spins, one fewer than the three scatters many games ask for. The round plays like the colossal symbol feature, but with a lives system: you start with five lives, and each spin that doesn't produce a win including the colossal symbol costs one. That gives the colossal symbol more chances to grow and push its multiplier higher across the round.\n\nPragmatic Play lists the RTP at 96.50%. The studio doesn't give a volatility rating, and the official page publishes no maximum win, so none is listed here; the 10x is the colossal multiplier's ceiling, not a cap on the game.\n\nIt suits players who like a single feature they can follow from start to finish, with clear progress as the block grows. It is a weaker fit for anyone who wants variety, since the base feature and the bonus are built on the same mechanic.\n\n[Aztec Bonanza](/slots/pragmatic-play/aztec-bonanza) is an Aztec sibling that also uses oversized symbols, though there they arrive in a ways game with tumbles. [Aztec Smash](/slots/pragmatic-play/aztec-smash) keeps the Aztec setting but puts its growing multiplier on marked spots of a tumbling grid instead of on one big symbol.\n\nThe honest downside is the lives system: since every spin where the colossal symbol misses costs a life, a bonus in which it never connects reads as one that ends after five spins.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25kfruit&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Colossal symbol grows from 2×2 to 4×4 with each win it is part of",
+    "At full size, wins gain an increasing multiplier of up to 10x",
+    "Free spins trigger from just two scatters",
+    "Five lives give the colossal symbol repeated chances in the bonus",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Every spin without a colossal win costs a life in the bonus",
+    "Pragmatic Play doesn't publish volatility or a maximum win",
+    "Base game and bonus run on the same mechanic"
+  ],
+  "image": "/thumbs/pragmatic-play/aztec-blaze.webp",
+  "related": [
+    "aztec-bonanza",
+    "aztec-smash",
+    "bear-crazy"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/aztec-blaze/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "fire-archer",
+  "name": "Fire Archer",
+  "provider": "pragmatic-play",
+  "rtp": 96.07,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-01-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x5",
+  "mechanics": [
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "adventure",
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Wild Target",
+      "description": "When hit by an arrow, the Target symbol awards wilds in one of eight different directions."
+    },
+    {
+      "name": "Roaming Target Free Spins",
+      "description": "Three or more scatters start free spins where the target roams the reels and is upgraded by landing scatters."
+    },
+    {
+      "name": "Multi-Direction Wilds",
+      "description": "An upgraded target can send its wilds in multiple directions at once during the bonus."
+    }
+  ],
+  "review": "Fire Archer is a Pragmatic Play slot with a Robin Hood-style outlaw firing arrows at a wild-spraying target, and the free demo on this page runs the full game, so you can see how the target spreads its wilds before you bet.\n\nThe theme is folklore adventure. Beer tankards, bags of money and the iconic feathered hat fill a 5x5 grid, and matching combinations pay. The official page doesn't say how many lines or ways the game uses, so check the demo's paytable to see exactly how wins are counted.\n\nThe key symbol is the Target, which is a wild. When the archer hits it with an arrow, the target fires wilds out in one of eight different directions across the grid. Those extra wilds help complete wins that the regular symbols alone would miss, which is the base game's main source of excitement.\n\nAt least three scatters trigger the free spins round. Here the wild target roams across the reels instead of staying in one place, and landing more scatters during the bonus upgrades it. An upgraded target can send its wilds out in several directions at once rather than just one, filling more of the 5x5 grid with each hit. The page doesn't state how many free spins are awarded or how many upgrades are possible.\n\nPragmatic Play lists the RTP at 96.07%. The studio doesn't give a volatility rating or a maximum win on the official page, so neither is listed here.\n\nFire Archer suits players who like wild-spreading features they can follow on screen, especially in a bonus where collecting scatters visibly improves the main feature. It is a weaker fit for anyone after multipliers, since the official text doesn't mention any.\n\n[Bow of Artemis](/slots/pragmatic-play/bow-of-artemis) is another archery-themed Pragmatic Play game, but it plays very differently: an 8x8 cluster grid with tumbles and coloured modifier spots. [Excalibur Unleashed](/slots/pragmatic-play/excalibur-unleashed) keeps the legendary hero idea on a line game where wilds land as full reels and stick during free spins.\n\nThe honest downside is the missing numbers. With no published spin count, maximum win or multiplier, it's hard to judge what the upgraded target can actually deliver without trying the demo first.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25archer&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Wild Target fires wilds in one of eight directions",
+    "Roaming target in free spins upgrades as scatters land",
+    "Large 5x5 grid gives the spreading wilds plenty of room",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Pragmatic Play publishes no maximum win or volatility rating",
+    "No multipliers mentioned on the official page",
+    "Official page doesn't state the number of free spins"
+  ],
+  "image": "/thumbs/pragmatic-play/fire-archer.webp",
+  "related": [
+    "bow-of-artemis",
+    "excalibur-unleashed",
+    "knights-vs-barbarians"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/fire-archer/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "addedAt": "2026-12-18",
+  "author": "editorial-team"
+}
