@@ -37,15 +37,19 @@
       "description": "Reveal and spread symbol stacks."
     }
   ],
-  "review": "Horror on a cross-shaped 3-6-6-6-3 grid. Wilds only land on the middle reel, and one at the centre of the cross turns the whole cross wild with a x2 multiplier. xNudge, xWays and Infectious xWays add more.\n\nxActivation symbols trigger respins that unlock more of the board. Extreme volatility, 50,000x max – with a fairly high 31% hit rate.",
+  "review": "Possessed is a Nolimit City slot built around an exorcism and a cross-shaped wild area, and the free demo on this page runs the complete game, so you can see how the Cross fills up before you play for real money.\n\nThe reels are set out 3-6-6-6-3 and pay in ways. Wilds land only on the middle reel. A wild at the joint of the Cross turns the whole Cross area wild with a multiplier of 2; a wild elsewhere on the Cross turns the middle reel of the Cross wild with a matching multiplier. xWays symbols turn into two or three of the same paying symbol, and Infectious xWays turn into two and infect every other copy of that symbol on the reels to the same size.\n\nIn the base game an xActivation symbol triggers a respin. Only one can land per spin: the first activates three positions of the Cross, and each further one in the following respins activates one more. The active area is filled with a random symbol from the xCrucifix reel, and every xActivation removes that reel's lowest paying symbol.\n\nThree scatters award 9 Necromancy Spins with three Cross positions active, four award 12 Atonement Spins with four, and five award 15 Beelzebub Spins with the whole Cross active. During Necromancy and Atonement Spins, one more scatter adds a spin and upgrades the round to the next tier, and in Beelzebub Spins a scatter adds one spin. xBet costs 2.5 times the bet and makes free spins five times as likely. The stats block lists a feature buy, but the rules on the page give no prices.\n\nThe official page matches the stored 96.06% RTP, very high volatility and 50,000x maximum win. It also prints a hit frequency of about 31%, free spins at 1 in 237 and max-win odds of 1 in 12.7m.\n\nIt suits players who like bonuses that can upgrade mid-round. It is a poor fit for anyone who wants rules they can take in at a glance.\n\n[Disturbed](/slots/nolimit-city/disturbed) is a close relative, with an xNudge Wild on reel 3 and free spins that a scatter can upgrade, listing 54,391x.\n\nThe honest downside is that wilds land only on the middle reel, so the whole base game leans on a single reel for its wild action.",
   "pros": [
-    "Very high 50,000x win ceiling",
+    "Free spins upgrade a tier with each extra scatter",
+    "Wild at the Cross joint turns the whole Cross wild at x2",
+    "xActivation respins open the Cross step by step",
+    "xBet makes free spins five times as likely",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Wilds land only on the middle reel",
+    "Cross and xActivation rules take time to learn",
+    "Official page gives no bonus buy prices",
+    "xActivation symbols don't open the Cross during free spins"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=Possessed&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/possessed.webp",
@@ -54,8 +58,8 @@
     "https://nolimitcity.com/games/possessed"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

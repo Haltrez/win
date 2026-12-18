@@ -36,15 +36,19 @@
       "description": "The mechanic placements swap in the bonus."
     }
   ],
-  "review": "A twisted Christmas on a 3-3-4-4-5-5 grid, where each mechanic has its own reels: xWays on reels 1 and 2, xNudge wilds on 3 and 4, xSplit wilds on 5 and 6. In Spirit Spins, xWays and xSplit swap sides.\n\nBecause every mechanic lives on its own reels, it's much easier to follow than most xMechanics games. Extreme volatility, 12,250x max.",
+  "review": "Jingle Balls is a Nolimit City slot that turns Christmas into a twisted holiday story, and the free demo on this page runs the whole game, so you can see how its three xMechanics interact before you play for money.\n\nThe grid is shaped 3-3-4-4-5-5, and each mechanic has its own pair of reels. In the base game xWays symbols land on reels 1 and 2, revealing a random regular symbol two or three high, with all xWays in view showing the same symbol. xNudge Wilds land on reels 3 and 4 and nudge until the whole reel is covered, adding +1 to the wild multiplier per step, and several wild multipliers add together. xSplit Wilds land on reels 5 and 6 and split the symbols beside them, doubling them; a split xWays symbol has its multiplier doubled, and a split scatter in the base game becomes an expanding wild covering its reel. Regular wilds can land anywhere.\n\nThree scatters start Spirit Spins, four start Spirit Spins: All Aboard and five start Double Joy. A setup spin first decides the number of spins and the win multiplier on each of the four top character symbols. With three scatters one character is active; with four or more all of them are, and Double Joy doubles the multiplier values. The top reel can add to the active multipliers, each extra scatter gives one more spin, and collecting three scatters upgrades the round to All Aboard. During Spirit Spins xWays and xSplit swap sides.\n\nNolimit City gives the RTP as 96.10% and the max win as 12,250x, with free spins at 1 in 166 and the max win at 1 in 2.4 million. Its volatility meter reads Extreme. The Wish Upon a Star xBet adds 50% to the stake and always places a scatter on reel 2. Bonus buys run from 60x for Spirit Spins to 486x for Double Joy where allowed.\n\nIt suits fans of the xMechanics who want a version where each reel has a clear job. The extreme rating makes it a hard fit for small bankrolls.\n\n[Disturbed](/slots/nolimit-city/disturbed) mixes xWays and xNudge through Enhancer Cells at a listed 54,391x, while [The Creepy Carnival](/slots/nolimit-city/the-creepy-carnival) is a medium-volatility horror alternative capped at 1,595x. The honest downside is that a three-scatter Spirit Spins round only activates one character's multiplier.",
   "pros": [
-    "High 12,250x win ceiling",
-    "Full game playable in the official free demo"
+    "Each xMechanic has its own pair of reels, so spins are easy to follow",
+    "Character win multipliers persist for the rest of Spirit Spins",
+    "Three scatters during Spirit Spins upgrade it to All Aboard",
+    "Five-scatter Double Joy doubles every multiplier value",
+    "Studio prints free spins at 1 in 166 spins"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Extreme volatility on the studio's meter",
+    "Only one character multiplier is active in a three-scatter bonus",
+    "12,250x is a modest ceiling for an Extreme-rated game",
+    "Wish Upon a Star adds 50% to every base-game stake"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=JingleBalls&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/jingle-balls.webp",
@@ -53,8 +57,8 @@
     "https://nolimitcity.com/games/jingle-balls"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

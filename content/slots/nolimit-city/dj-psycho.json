@@ -35,15 +35,19 @@
       "description": "The global multiplier stays between spins."
     }
   ],
-  "review": "A 4x4 club cluster game where three or more touching symbols win and disappear. Crossed Symbols give transformed symbols a second value, and the xKnob turns wild and adds at least +1 to a global multiplier that sticks during Psycho Spins.\n\nThe Break symbol shakes things up. High volatility with a 25,420x max and a high 39.5% hit rate, so small wins come often while the multiplier builds. The pace fits the club setting.",
+  "review": "DJ Psycho is a Nolimit City slot set in a nightclub run by a deranged DJ, and the free demo on this page runs the complete game, so you can watch the Beat Bar fill before you decide whether the game is for you.\n\nIt plays on a 4x4 grid with cluster pays: three or more matching symbols touching horizontally or vertically win, and the winning symbols are destroyed so new ones can appear. Several feature symbols transform others into Crossed Symbols that carry a second value. On its first transformation a medium or low symbol gains an extra symbol of the same tier, and a second transformation turns it wild. Break affects itself and its horizontal and vertical neighbours, Bite its diagonal ones, and two Drop symbols transform everything on the shortest path between them. The xKnob becomes a wild and adds at least +1 to an overall multiplier on all wins, and xBPM turns wild and doubles symbol size along its row.\n\nThe Beat Bar tracks a multiplier for each coloured symbol, adding +1 every time that colour connects, and on each spin one to five colours are marked as free spins triggers. When a marked colour reaches x3, Geez Spins start with five spins, and other colours reaching x3 add two more. Reaching x5 on every colour during Geez Spins triggers Psycho Spins, where the overall multiplier is sticky and every hit brings a feature symbol in the next avalanche. Hitting x5 on all colours in the base game gives 17 Psycho Spins.\n\nNolimit City prints a 96.05% RTP, a 25,420x max win, free spins at 1 in 147 and the max win at 1 in 37 million. The volatility meter reads High. Boosted xBet costs 235% extra and makes Geez Spins three times and Psycho Spins more than seven times as likely. Bonus buys run from 50x for Geez Spins to 420x for Psycho Spins where available.\n\nIt suits players who like cluster games with a visible progress meter. The many transformation rules make it a poor pick for anyone wanting something simple.\n\n[Punk Rocker 2](/slots/nolimit-city/punk-rocker-2) is another music-themed Nolimit City game, a 6x3 ways slot with riot respins and a 30,144x listing. The honest downside is that the Beat Bar resets after every base-game round, so colour progress doesn't carry over between paid spins.",
   "pros": [
-    "Very high 25,420x win ceiling",
-    "Full game playable in the official free demo"
+    "39.54% hit frequency printed by the studio",
+    "Beat Bar shows exactly how close each colour is to the bonus",
+    "Sticky overall multiplier throughout Psycho Spins",
+    "Free spins printed at 1 in 147 spins",
+    "Cheap 50x Geez Spins buy where available"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Many transformation symbols to learn",
+    "Beat Bar progress resets every base-game round",
+    "Boosted xBet costs an extra 235%",
+    "Max win odds printed at 1 in 37 million"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=DjPsycho&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/dj-psycho.webp",
@@ -52,8 +56,8 @@
     "https://nolimitcity.com/games/dj-psycho"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -35,15 +35,19 @@
       "description": "Reveal 2–4 matching symbols."
     }
   ],
-  "review": "Office satire on 5x4. xNudge wilds land on reels 2 to 5 and gain +1 per nudge, xWays reveal two to four symbols (all the same if several land), and regular wilds turn into variants like the Green Wild, which carries a random multiplier.\n\nRated Insane, but the 9,217x cap is unusually low for that rating. Office humour with Nolimit's usual edge.",
+  "review": "Nine To Five is a Nolimit City slot that satirises office life, layoffs and all, and the free demo on this page runs the complete game, so you can learn how its two bonus multipliers move before risking anything.\n\nIt plays on 5 reels of 4 rows, and wilds, xNudge Wilds and scatters only land on reels 2 to 5. An xNudge Wild always nudges until it is fully visible, adding +1 to its multiplier per step, and once it covers the reel it can nudge a further 0 to 9 steps; several xNudge multipliers multiply with each other. Regular wilds transform into either a Green Wild, an active wild with a random 1x to 5x multiplier, or a Red Wild, which is a dead symbol. xWays symbols reveal two to four symbols of the same kind, and all xWays in view show the same symbol. A fully stacked Mega symbol in the base game can also award the max win outright.\n\nThree scatters trigger 10 Middle Management Spins. Layoff symbols raise the win multiplier by one and Lawsuit symbols lower it by one, and the total is applied at the end of the round. Overtime symbols add a spin each, and two in one spin upgrade the round. Four scatters trigger 12 Ivory Tower Spins, where each Tech Layoff adds a multiplier and doubles the value of the next one, while Ctrl+Alt+Del divides the next Tech Layoff by four. In both modes the win multiplier stays between 1 and 9999.\n\nThe official page lists a 96.03% RTP, a 9,217x max win, free spins at 1 in 237 and the max win at 1 in 150,000. Its volatility meter reads Insane, which the site stores as very high. The xBet costs an extra 10% and more than doubles the chance of a bonus. Bonus buys cost 75x and 200x, plus a 1,370x God Mode, where available.\n\nIt suits players who like multipliers built over a whole bonus and paid at the end. It is less suited to anyone chasing the huge ceilings Nolimit City is known for.\n\n[Outsourced](/slots/nolimit-city/outsourced) is the obvious office sibling, a 4x4 game with xWays and xNudge and a 5,000x cap, and [Outsourced: Payday](/slots/nolimit-city/outsourced-payday) swaps reels for a claw machine with a 10,000x ceiling. The honest downside is that Red Wilds and Lawsuit symbols can actively undo progress.",
   "pros": [
-    "Solid 9,217x win ceiling",
-    "Full game playable in the official free demo"
+    "Ivory Tower Spins double each following Tech Layoff multiplier",
+    "xNudge multipliers multiply with each other rather than add",
+    "Cheap xBet at +10% more than doubles bonus chances",
+    "Studio prints max win odds of 1 in 150,000, far shorter than its big-ceiling games",
+    "Fully stacked Mega symbol can award the max win in the base game"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Rated Insane on the studio's volatility meter",
+    "Red Wilds are dead symbols and Lawsuits cut the multiplier",
+    "9,217x is a low cap for the highest volatility label",
+    "God Mode buy costs 1,370x and buys may be removed in some markets"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=NineToFive&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/nine-to-five.webp",
@@ -52,8 +56,8 @@
     "https://nolimitcity.com/games/nine-to-five"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -32,15 +32,19 @@
       "description": "Every chest pays and may add a multiplier."
     }
   ],
-  "review": "A three-reel, one-row dungeon crawler. Any non-X symbol triggers a respin, and three in one spin awards five more. Monsters wait in a queue, each with a number of lives, and you fight them one at a time.\n\nBeaten monsters drop chests that always pay and can add features like 2x to 5x multipliers. More mini-game than slot. Extreme volatility, 11,916x max.",
+  "review": "Kill Em All is a Nolimit City slot built as a dungeon crawler, with weapons, monsters and loot chests in place of paylines, and the free demo on this page runs the complete game, the best way to learn its unusual rules.\n\nThere are three reels and a single row. Every symbol that lands triggers a respin except the X symbol, and three non-X symbols in the same spin award five respins. Each round generates a queue of monsters that you fight one at a time. Each weapon symbol deals its hit value in damage, a critical hit removes three lives, and extra damage never carries over to the next monster. A slain monster drops one or more chests, and each chest always pays and may add a feature: a 2x to 5x multiplier, extra respins or free spins, scatters, chest upgrades, double chests, a Shrink Potion that cuts the next monster to one life, or a Silver Sword that pays 1x to 15x per hit. The 4th, 8th and 12th monsters are bosses that also award persistent level-up features, such as sticky multipliers, extra chests, weapon upgrades or a Golden Sword. Killing the last monster also awards the max win.\n\nThree scatters trigger five Dungeon Smackdown Spins, and two scatters plus a Super Scatter trigger five Dungeon Domination Spins, which allow four level-up features instead of three. Base-game progress carries over, and each weapon that lands adds a spin. The official page lists boosters from 2.2x to 70x the bet and two God Mode buys, at 800x and 2,500x, that start against the last monster.\n\nThe RTP is 96.06%, Nolimit's volatility meter reads Extreme (very high in our data), and the max win is 11,916x. Nolimit lists free spins at 1 in 273 spins and a max-win probability of 1 in 350,000.\n\nIt suits players who want an arcade-style game with progress that carries through a round, not anyone who wants to understand a slot at a glance.\n\n[Outsourced: Payday](/slots/nolimit-city/outsourced-payday) is another single-row oddity, a claw-machine game with a 10,000x cap, while [Breakout](/slots/nolimit-city/breakout) offers a conventional reel set with a 20,000x ceiling.\n\nThe honest downside is the learning curve: weapons, monsters, chests, bosses and level-ups all interact, and the paytable has to be read before any of it makes sense.",
   "pros": [
-    "High 11,916x win ceiling",
-    "Full game playable in the official free demo"
+    "Unique hack-and-slash format on three reels and one row",
+    "Every chest pays, and boss kills add persistent level-ups",
+    "Killing the last monster awards the 11,916x max win",
+    "Studio prints a 1 in 350,000 max-win probability",
+    "Studio publishes a 16.74% hit frequency and free spins at 1 in 273"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Extreme volatility on Nolimit's own meter",
+    "Rules take time to learn and look nothing like a normal slot",
+    "Both free spins rounds start with only five spins",
+    "God Mode buys cost 800x and 2,500x the bet and are not offered in every market"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=KillEmAll&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/kill-em-all.webp",
@@ -49,8 +53,8 @@
     "https://nolimitcity.com/games/kill-em-all"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

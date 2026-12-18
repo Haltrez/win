@@ -32,15 +32,19 @@
       "description": "Extra spins and a carried-over top multiplier."
     }
   ],
-  "review": "Stripped right back: one symbol per spin, either a multiplier or a blank. A bonus symbol starts ten It's Alive!! Spins, where the reel count grows from one to two, then four linked reels.\n\nMore bonus symbols lead into Devour Spins, with +5 spins each and the best multiplier carried forward. Extreme volatility, 40,000x max and a hit rate under 10%. Pure risk – try it in demo.",
+  "review": "Munchies is a Nolimit City slot built around a single carnival reel and a cuddly creature that turns out to be a killer, and the free demo on this page runs the complete game, so you can try the paid reel options without any cost.\n\nThe basic setup could hardly be simpler. One reel shows one symbol per spin, and it is either a multiplier or a blank. A blank pays nothing; a multiplier pays its value times the base bet. Two Nolimit Boosters change the layout: for 4x the bet two reels become active, and for 16x the bet four reels are active. With several reels the order starts from the top-left reel, a multiplier that is higher than the next reel passes its value along to it, and all reel values are added before payout. God Mode costs 2,500x the bet and chases a 10,000x symbol on the reel.\n\nA Bonus symbol in the base game starts 10 It's Alive!! Spins. Landing a Bonus symbol during those turns them into Devour Spins, with five extra spins for each Bonus symbol, and the highest multiplier landed during the round is locked above the reel area and paid on every remaining spin.\n\nNolimit City prints a 96.00% RTP, a hit frequency of 9.95 per cent and free spins at 1 in 199 spins. The 40,000x maximum win applies only with four active reels: the official page lists 10,000x with one reel and 20,000x with two. Volatility appears only as a graphic there; our listing rates it very high.\n\nIt suits players who like a stripped-back game where each spin is a single reveal, and who want to choose for themselves how many reels to pay for. It suits less well anyone who enjoys reading a busy grid or building combinations.\n\n[Kill Em All](/slots/nolimit-city/kill-em-all) is the other minimal Nolimit design on the site, a three-reel, one-row layout with an 11,916x ceiling. [The Creepy Carnival](/slots/nolimit-city/the-creepy-carnival) shares the fairground horror setting but is a conventional 5x3 game rated medium volatility with a 1,595x cap.\n\nThe honest downside is that, with a printed hit frequency under 10%, roughly nine spins in ten pay nothing, and in single-reel mode a losing spin is just a blank.",
   "pros": [
-    "Very high 40,000x win ceiling",
+    "About as simple as a slot gets: one symbol, one result",
+    "Devour Spins lock the best multiplier and pay it on every remaining spin",
+    "Optional two- and four-reel boosters raise the ceiling to 20,000x and 40,000x",
+    "Free spins at 1 in 199 spins according to the official page",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "40,000x maximum needs the 16x-the-bet four-reel booster; one reel tops out at 10,000x",
+    "Hit frequency under 10% on the official page",
+    "Very little to look at in single-reel mode",
+    "God Mode costs 2,500x the bet"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=Munchies&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/munchies.webp",
@@ -49,8 +53,8 @@
     "https://nolimitcity.com/games/munchies"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

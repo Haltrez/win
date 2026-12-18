@@ -34,15 +34,19 @@
       "description": "A paid mode with only coins and special symbols."
     }
   ],
-  "review": "A carnival of monsters on 5x4. xSplit symbols land on reels 1 and 5, as singles or full stacks, and split the symbols in their path for more ways.\n\nThree scatters give three Chimera Spins where a middle-reel scatter becomes a sticky wild; Super Chimera Spins add a super scatter. A paid Coinage mode fills the reels with multiplier coins and specials. Extreme volatility, 20,000x max.",
+  "review": "Bizarre is a Nolimit City slot set in the farmhouse laboratory of a scientist who splices animals into mythical creatures, and the free demo on this page runs the full game, including the paid Coinage mode.\n\nThe game uses five reels of four rows. xSplit symbols land only on reels 1 and 5, either as a single symbol or a four-row stack that can be partly visible. When one lands, it splits every symbol on its row and doubles their size, then acts as a Wild.\n\nThree Scatters award 3 Chimera Spins, and a Scatter on the middle reel becomes a sticky Wild. Before the round starts, the three middle reels spin on their own: Wilds and extra-spin symbols stick and earn a respin until nothing new lands, and number symbols add their value to the spin count. A Wild split by xSplit gains a multiplier that stays for the whole feature. Two Scatters plus a Super Scatter award Super Chimera Spins, where every Scatter becomes a sticky Wild.\n\nCoinage costs 200x the bet. Only coins worth 1x to 1,000x and special symbols land: xSplit doubles coin values on its row, Collectors gather visible coins, and three Scatters collected during the mode trigger Chimera or Super Chimera Spins afterwards. There is also a 2x xBoost and a 30x Bonus Hunt mode that the studio says makes the bonus 49 times more likely.\n\nNolimit City lists a 96.06% RTP, a 20,000x max win, a hit frequency of 24.59 per cent, free spins at 1 in 304 spins and max win odds of 1 in 8.9 million. Volatility is very high in our data; the studio shows it only as a graphic.\n\nIt suits players who like sticky-wild bonuses and a choice of play modes. It is a poor fit for anyone wanting cascades or a busy base game.\n\n[Disturbed](/slots/nolimit-city/disturbed) is another Nolimit horror title with a much higher 54,391x ceiling, while [The Creepy Carnival](/slots/nolimit-city/the-creepy-carnival) is an older, medium-volatility game with a 1,595x cap.\n\nThe honest downside is the bonus length: Chimera Spins start at only three spins, so the round depends on the middle-reel spin adding more.",
   "pros": [
-    "Very high 20,000x win ceiling",
+    "xSplit stacks on reels 1 and 5 can split a whole row",
+    "Sticky Wilds keep their xSplit multipliers through the bonus",
+    "Coinage offers a separate coin-collecting mode",
+    "Studio prints hit frequency (24.59%) and max win odds (1 in 8.9 million)",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Chimera Spins start with only three spins",
+    "Free spins rate printed at only 1 in 304 spins",
+    "Coinage costs 200x the bet and is not available in every market",
+    "Very high volatility in our data – long dry spells are normal"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=Bizarre&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/bizarre.webp",
@@ -51,8 +55,8 @@
     "https://nolimitcity.com/games/bizarre"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

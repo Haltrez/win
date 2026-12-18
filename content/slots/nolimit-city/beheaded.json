@@ -34,15 +34,19 @@
       "description": "Collect souls from dropped premium symbols."
     }
   ],
-  "review": "A dark jungle on 5x4 with the Cut Reel: winning symbols and everything below them get cut away and the reels drop. A progression bar collects symbols through five levels, each adding free spins.\n\nThree Soul Wilds have their own collectors, gathering souls from dropped premium symbols. Ayahuasca Spins lead into the top-tier Tzantza Spins. Rated Insane – Nolimit's highest – with a 15,950x max. Not one for short sessions.",
+  "review": "Beheaded is a Nolimit City slot about a shipwrecked tourist hunted by a head collector, and the free demo on this page runs the complete game, so you can follow its progression bar before betting real money.\n\nThe grid is five reels of four rows with a progression bar beneath it. Cut Reel replaces the usual tumble: a winning combination and the symbols below it on each reel drop away, and new symbols fall in from above. Fallen symbols fill the bar, with wilds worth 3 points per winning symbol, high pays 2 and medium pays 1. There are five levels, needing 15, 25, 50, 80 and 110 points, and each level converts medium paying symbols into high paying ones.\n\nThree Soul Wilds collect souls from dropped high paying symbols. The Happy Soul Wild is enabled at level 1 and needs 4 souls, the Sad one at level 3 needs 10, and the Angry one at level 5 needs 18. One, two or three active Soul Wilds create a 1x1, 2x2 or 3x3 wild zone and multiply the general multiplier by 1, 2 or 3.\n\nNew levels award Ayahuasca Spins, +2 spins per level up to level 4, with three medium symbols swapped for high ones. Advancing to level 5 starts Tzantza Spins with +6 spins and every medium symbol replaced. Three dropped scatters jump straight to Tzantza Spins, with +2 spins for every level skipped. If Tzantza Spins end without the max win, Pick A Potion offers a Butterfly Bottle worth 5x to 8,000x the bet, or a Skull Bottle that gambles the whole win on the max win, with better odds the bigger the win. The bonus buy ranges from 100 to 500 times the bet.\n\nThe official page matches the stored 96.03% RTP, very high volatility and 15,950x maximum win. It prints a hit frequency of about 27%, free spins at 1 in 19 and max-win odds of 1 in 189.7k.\n\nIt suits players who like progress that builds up within a single round. It is a poor fit for anyone who prefers a plain scatter-triggered bonus.\n\n[Blood & Shadow](/slots/nolimit-city/blood-and-shadow) uses a similar idea, a Ritual Bar fed by destroyed symbols, at medium volatility with a 6,666x cap.\n\nThe honest downside is that nothing carries over between rounds: the bar starts from zero on every new spin.",
   "pros": [
-    "Very high 15,950x win ceiling",
+    "Progression bar turns medium symbols into high payers level by level",
+    "Soul Wilds create wild zones of up to 3x3 with a multiplier",
+    "Pick A Potion offers a 5x to 8,000x prize or a gamble for the max win",
+    "Bonus buy priced from 100 to 500 times the bet",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Progression bar resets every round",
+    "Soul Wilds need many dropped high symbols to activate",
+    "Skull Bottle can lose the whole bonus win",
+    "Bonus buy and Booster may be removed in some regulated markets"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=Beheaded&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/beheaded.webp",
@@ -51,8 +55,8 @@
     "https://nolimitcity.com/games/beheaded"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

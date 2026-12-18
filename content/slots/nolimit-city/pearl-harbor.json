@@ -36,15 +36,19 @@
       "description": "Clear up to ten neighbouring symbols."
     }
   ],
-  "review": "A 7x7 war game where only part of the grid starts active. Target symbols expand the active area, scatters only count inside it, and xBomb wilds can blow up as many as ten symbols around them.\n\nxSplit and xCluster add more ways to build wins. The real-world theme won't suit everyone. Extreme volatility, 41,127x max.",
+  "review": "Pearl Harbor is a Nolimit City slot based on the 1941 surprise attack, and the free demo on this page lets you try its shifting grid and cockpit bonus first.\n\nThe game is a cluster-pays slot on a 7x7 grid, but only an active area inside it is in play. When a Target symbol lands, the active area grows into a rectangle that includes it and the Target becomes a Wild. Colossal 2x2 and 3x3 symbols expand it the same way. xBomb Wilds blow away up to ten surrounding symbols, and one on the border shifts the area by a reel or row, or grows it from a corner. Exploding xBombs add +1 to the next avalanche's multiplier. xSplit swords split symbols in the direction they point and then become Wilds, and xCluster adds +1 to the multiplier for each extra unique cluster in the same avalanche. Scatters land one per reel at most and only count inside the active area.\n\nThree scatters start Dogfight, played in a cockpit with 18 dials. Dials land ( X ) or ( + ) multipliers, or nothing, and any multiplier resets the spins to three. Filling a column launches a Dogfight attack that adds its multipliers to the round multiplier if the enemy plane is hit, and filling all 18 dials sets off a Kamikaze Attack whose wheel can multiply the round total. Four scatters start TORA! TORA! TORA!, which adds Midway Pop and row-based Bomb Drops.\n\nThe xBet Banzai! option costs an extra 50% for one scatter in the middle of the active area, or 100% for two scatters on the first drop. The official page lists a 96.21% RTP, a hit frequency that works out to 1 in 5.18 spins, free spins at 1 in 229 spins and a 41,127x max win with odds of 1 in 150 million. The very high volatility rating is the site's stored figure, since Nolimit City shows volatility only as a graphic.\n\nIt suits experienced players who enjoy grid-building and multiplier maths, though the real-world setting will not sit well with everyone.\n\n[D-Day](/slots/nolimit-city/d-day) is the studio's later war game with a 55,555x cap, and [Misery Mining](/slots/nolimit-city/misery-mining) shares the 7x7 expanding-grid idea with a 70,000x ceiling.\n\nThe honest downside is that the base game only pays inside the active area, and the official page prints max win odds of 1 in 150 million.",
   "pros": [
-    "Very high 41,127x win ceiling",
+    "Target and Colossal symbols grow the active area of the 7x7 grid",
+    "Sword-shaped xSplit symbols can stack multipliers on split symbols",
+    "Cockpit bonus with Dogfight and Kamikaze multiplier attacks",
+    "41,127x maximum win on the official page",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility, with max win odds of 1 in 150 million on the official page",
+    "Official hit frequency of 1 in 5.18 spins",
+    "Bonus multiplier rules are hard to follow at first",
+    "Real-world war setting will not suit everyone"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=PearlHarbor&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/pearl-harbor.webp",
@@ -53,8 +57,8 @@
     "https://nolimitcity.com/games/pearl-harbor"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

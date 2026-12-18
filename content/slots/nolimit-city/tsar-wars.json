@@ -34,15 +34,19 @@
       "description": "+1x per avalanche."
     }
   ],
-  "review": "A 6x6 cluster battle where five or more connected symbols win and get destroyed. Symbols come in 1x1, 2x2 and 3x3 sizes, so a big symbol can complete a cluster on its own, and every new avalanche after a win adds x1 to the multiplier.\n\nxBomb and Trapped Wilds help keep sequences going, which is exactly what you want with a multiplier that climbs per avalanche. High volatility, 19,775x max.",
+  "review": "Tsar Wars is a Nolimit City slot that parodies a famous space saga with Russian revolutionaries, and the free demo on this page runs the complete game, so you can see how the Destruction meter fills before you play for money.\n\nThe grid is six by six and pays in clusters of five or more matching symbols connected horizontally or vertically. Winners are destroyed, new symbols drop in, and every new avalanche after a win raises the multiplier by x1. Symbols come in 1x1, 2x2 and 3x3 sizes. A Trapped Wild highlight can appear on any symbol; when that symbol wins or is blown up, it becomes a wild that stays for the next avalanche. Three modifiers can trigger: Wild Rush turns two to five symbols wild, Force Shift transforms one to three symbols, and xBomb Wild places one to three xBomb Wilds that explode, clear adjacent symbols and add one to the multiplier for the next collapse.\n\nThe bonus runs through a Destruction meter rather than scatters. Collecting 25 winning symbols fills it, and when the wins stop you get a Destruction Spin where all three modifiers fire at least once. Filling the meter again during that spin starts Revolution Spins: you pick one modifier and get five, six or seven spins depending on the choice, starting at x15. A Tsar Side Bonus symbol on a Destruction Spin with a full meter leads to six Tsar Side Spins where all three modifiers fire on every spin. In both rounds, 30 winning symbols in the meter add two spins and double the multiplier. Boosters cost 5x to 60x the bet.\n\nThe RTP is 96.05%, Nolimit's volatility meter reads High, and the max win is 19,775x. Nolimit lists free spins at 1 in 255 spins and a max-win probability of 1 in 400 million.\n\nIt suits players who like cascade chains and a bonus with a choice to make, less so those chasing the studio's biggest caps.\n\n[Fire in the Hole 3](/slots/nolimit-city/fire-in-the-hole-3) also uses xBomb wilds on a 6x6 grid, with a 70,000x ceiling at very high volatility, and [Gator Hunters](/slots/nolimit-city/gator-hunters) is another 2025 cascade game with a 25,000x cap.\n\nThe honest downside is the max-win probability: Nolimit itself prints 1 in 400 million, so the 19,775x cap is a theoretical ceiling rather than a realistic target.",
   "pros": [
-    "Very high 19,775x win ceiling",
-    "Full game playable in the official free demo"
+    "Avalanche multiplier grows by x1 with every new avalanche",
+    "2x2 and 3x3 big symbols can fill clusters quickly",
+    "Revolution Spins let you pick the modifier and start at x15",
+    "High rather than extreme volatility by Nolimit's own meter",
+    "Studio publishes a 21.20% hit frequency and free spins at 1 in 255"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Max-win probability printed at 1 in 400 million",
+    "19,775x cap is modest by the studio's standards",
+    "Bonus needs the Destruction meter filled twice in a row",
+    "Boosters cost up to 60x the bet and are not offered in every market"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=TsarWars&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/tsar-wars.webp",
@@ -51,8 +55,8 @@
     "https://nolimitcity.com/games/tsar-wars"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -33,15 +33,19 @@
       "description": "Removing matching symbols raises the multiplier."
     }
   ],
-  "review": "One of Nolimit's most experimental layouts: four cross-shaped sections, each with four symbols joined by a central Devil Wild. Winning symbols are removed, and symbols next to the centre can randomly turn wild.\n\nThe Cross Multiplier removes matching symbols from the other sections whenever a win happens, raising the multiplier for each one it takes. High volatility, 13,180x max. Worth a few demo spins just to understand it.",
+  "review": "Devil's Crossroad is a Nolimit City slot about making a deal at the crossroads, and the free demo on this page runs the complete game, which is worth using, because the layout works like no ordinary set of reels.\n\nInstead of reels, the play area is split into four cross sections of four symbols each, all joined at the centre by a Devil Wild. Winning symbols are removed, the rest fall towards the centre and new symbols fill the gaps. Any paying symbol next to the centre can randomly become a Cross Wild. The key rule is the Cross Multiplier: when a win happens, the same kind of symbol is also removed from the other sections that weren't part of it, and each symbol removed that way raises that section's multiplier by one. Scatters land in the centre row or column of their section; when one sits next to the centre, the rest of its section goes inactive and matching symbols are cleared from the other sections, again adding to their multipliers.\n\nFour scatters start Redemption Spins, a coin feature rather than classic free spins. It begins with three spins that reset each time a coin lands. Filling a column with coins awards a sin feature for that column on every following spin: Gluttony adds its value to all coins, Wrath multiplies a random coin, Greed collects values, Envy copies the highest value, Pride adds a coin's value to the others and Lust moves the round towards an upgrade. Upgraded Redemption Spins trigger features on rows as well as columns.\n\nThe official page lists a 96.06% RTP, a 13,180x max win, free spins at 1 in 189 and the max win at 1 in 3.9 million. The volatility meter reads High, matching the stored rating. Bonus buys cost 80x for Redemption Spins and 500x for the upgraded version, where available.\n\nIt suits players who like learning a new system and enjoy hold-and-win coin features. It is a poor match if you want standard lines or ways.\n\n[Highway to Hell](/slots/nolimit-city/highway-to-hell) shares the devilish rock theme in a more familiar 6x4 avalanche game with a 20,066x ceiling, and [Possessed](/slots/nolimit-city/possessed) also uses a cross-shaped grid but at very high volatility with 50,000x. The honest downside is that the cross layout takes real time to read, and the six sin features are hard to follow until you have watched them play out.",
   "pros": [
-    "High 13,180x win ceiling",
-    "Full game playable in the official free demo"
+    "Original cross layout with section multipliers that grow from removed symbols",
+    "Redemption Spins reset to three spins whenever a coin lands",
+    "Six different sin features once a column fills with coins",
+    "Studio prints 21.73% hit frequency and 1 in 3.9 million max win odds",
+    "High rather than extreme volatility on the studio's meter"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "The grid is hard to read at first",
+    "13,180x is a lower ceiling than many recent Nolimit City games",
+    "The bonus is a coin feature, not traditional free spins",
+    "Bonus buy may be removed in some regulated markets"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=DevilsCrossroad&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/devils-crossroad.webp",
@@ -50,8 +54,8 @@
     "https://nolimitcity.com/games/devils-crossroad"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

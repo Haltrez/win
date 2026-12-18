@@ -34,15 +34,19 @@
       "description": "Persistent multipliers and per-symbol lives."
     }
   ],
-  "review": "A prison game where every premium symbol has its own Syndicate Multiplier – when one lands, it passes its multiplier to every symbol of its type. Six or more of the same premium trigger a Chain Reaction Respin, where they stick and new ones keep adding.\n\nBreakout Spins keep the multipliers between spins, and Clearout Spins give each premium its own life counter. The multiplier-per-symbol idea is easy to follow. High volatility, 20,000x max.",
+  "review": "Breakout is a Nolimit City slot about three career criminals who refuse to stay behind bars, and the free demo on this page runs the complete game, so you can see how its per-symbol multipliers work before you play for money.\n\nThe game uses five reels of four rows. Each high-paying criminal symbol has its own Syndicate Multiplier symbol. When one lands, its value is applied to every matching high symbol, and several of the same kind add to that symbol; the levels run 2x, 3x, 5x, 10x, 25x, 50x and 100x, and they apply to the total line multiplier. Six or more of the same high symbol trigger a Chain Reaction Respin: those symbols stick while the rest respins, and another matching symbol, or six of a different high symbol, keeps it going. Nothing is paid during the respins; the total is awarded at the end, and any bonus symbols that land are collected towards the bonus.\n\nThree bonus symbols start seven Breakout Spins, where Syndicate Multipliers persist between spins and an extra bonus symbol adds three spins. A second extra bonus upgrades the remaining spins to Clearout Spins, carrying the multipliers across and adding the leftover spin count as a multiplier on a random high symbol. Four bonus symbols start Clearout Spins directly: each high symbol has one life, Kill symbols can eliminate a criminal, and its multiplier passes to the highest-paying symbol still active. The official page lists boosters at 2x, 20x and 90x the bet, plus a God Mode at 2,000x that plays for Max Win symbols worth 1,000x, 2,500x or 20,000x.\n\nThe RTP is 96.07%, Nolimit's volatility meter reads High, and the max win is 20,000x. Nolimit lists free spins at 1 in 250 spins and a max-win probability of 1 in 46 million.\n\nIt suits players who want a readable Nolimit game where each feature's logic is visible on screen. It suits less those looking for the studio's most extreme ceilings.\n\n[Bangkok Hilton](/slots/nolimit-city/bangkok-hilton), another 2025 prison game, is far busier, with Enhancer Cells and a 44,444x cap at very high volatility. [San Quentin xWays](/slots/nolimit-city/san-quentin-xways) is the studio's classic prison release with a 150,000x ceiling.\n\nThe honest downside is that the big results depend on stacked Syndicate Multipliers, and seven Breakout Spins that collect few of them end without the values that drive the game.",
   "pros": [
-    "Very high 20,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Syndicate Multipliers from 2x to 100x apply to every matching high symbol",
+    "Chain Reaction Respins hold six or more matching premiums in place",
+    "Breakout Spins can upgrade to Clearout Spins mid-round",
+    "High rather than extreme volatility by Nolimit's own meter",
+    "Studio publishes a 23.38% hit frequency and free spins at 1 in 250"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "20,000x cap is modest next to the studio's biggest games",
+    "Respin wins are held until the respin sequence ends",
+    "Bonus value depends on collecting Syndicate Multipliers",
+    "God Mode costs 2,000x the bet and boosters are not offered in every market"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=Breakout&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/breakout.webp",
@@ -51,8 +55,8 @@
     "https://nolimitcity.com/games/breakout"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

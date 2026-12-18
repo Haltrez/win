@@ -35,15 +35,19 @@
       "description": "Four power-ups, including rockets."
     }
   ],
-  "review": "The game that introduced xLoot: tanks drive around a 6x6 grid (which can grow to 9x9), collecting symbols of their own colour. Multipliers can be picked up by any character and add together.\n\nFour Tank Boosters – rockets that blast walls, for example – change the board, and xBomb, xSplit and xNudge also appear. High volatility, 25,000x max.",
+  "review": "Tanked is a Nolimit City slot in which four warlords drive tanks around the grid and blow each other up, and the free demo on this page runs the complete game, which is the best way to learn a system unlike ordinary reels.\n\nPlay starts on a 6x6 grid. Wins use what Nolimit City calls xLoot: each moving character collects symbols of its own colour, and Wilds can be collected by any of them. Multipliers on the grid can be picked up by any character, apply to all wins and add together. Characters can also carry four kinds of Tank Booster: a Rocket that hits a wall near an enemy and grows the grid, a Grenade, a Power Drill that drives to the largest matching cluster, and an Airstrike that hits up to three enemies. xBomb symbols add 1 to the overall multiplier when they explode, Barrel Bombs grow the grid, and three or four characters stuck next to each other set off a Small or Big Boom. Each character has three lives, and expansions take the grid in steps up to 9x9. xNudge and xSplit symbols also appear.\n\nThree Bonus symbols give 5 Carnage Spins, carrying over the multiplier, kill count and grid size from the base game. Four give 7 Carnage Royale spins on a 9x9 grid with +5 added to the multiplier. If every character dies in the same explosion during free spins, the rest are played as Mayhem Spins with +10 to the multiplier, and that can retrigger for another spin and another +10. Boosters cost 3x or 40x the bet, and God Mode costs 5,000x.\n\nNolimit City prints a 96.04% RTP, a 25,000x maximum win, a hit frequency of 20.17 per cent and free spins at 1 in 249 spins. Volatility appears only as a graphic there; our listing rates it high.\n\nIt suits players who enjoy a board-game feel with a lot of moving parts and like the base game setting up the bonus. It suits less well anyone who wants to read a result at a glance.\n\n[Tanked 3: First Blood 2](/slots/nolimit-city/tanked-3-first-blood-2) continues the series with a 25,584x cap, and [Fire in the Hole 3](/slots/nolimit-city/fire-in-the-hole-3) is the studio's other grid-growing game here, at 70,000x.\n\nThe honest downside is readability: with moving tanks, four boosters, bombs and life counters, it can be hard to tell why a spin paid what it did.",
   "pros": [
-    "Very high 25,000x win ceiling",
+    "Original xLoot system where tanks collect their own colour",
+    "Grid grows from 6x6 to 9x9 through rockets, barrel bombs and Big Booms",
+    "Carnage Spins carry over the base-game multiplier, kill count and grid size",
+    "Mayhem Spins add +10 to the multiplier and can retrigger",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Hard to follow why a spin paid what it did",
+    "Free spins average 1 in 249 spins according to the official page",
+    "God Mode costs 5,000x the bet",
+    "Lots of rules to learn before the game makes sense"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=Tanked&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/tanked.webp",
@@ -54,8 +58,8 @@
     "https://nolimitcity.com/games/tanked"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -34,15 +34,19 @@
       "description": "A near-miss feature for matching symbols."
     }
   ],
-  "review": "Fight night on a 3-4-3-4-3-4-3 grid with 5,184 ways and cascading wins. Wild Knockout xBombs explode in a cross around themselves, clearing space for new symbols.\n\nA Roundhouse Kick triggers when three to six of the same symbol line up without making a win – so even near-misses can turn into something. High volatility, 25,000x max and a high 32% hit rate, so it doesn't feel dead for long.",
+  "review": "The Cage is a Nolimit City slot about underground cage fighting, and the free demo on this page lets you work through its five-fight bonus ladder without staking anything.\n\nThe base game uses a 3-4-3-4-3-4-3 grid with 5,184 ways. Winning symbols explode, the rest tumble down and then to the left, and new symbols drop in. Wild Knockout xBombs substitute for everything except scatters, blow up the symbols in a cross around them and add +1 to the win multiplier for the next collapse. When three to six matching paying symbols line up diagonally without a win, a Roundhouse Kick removes them and leaves one to four Knockout xBombs in the middle of the line, so a dead spin can still turn into a chain.\n\nThree scatters start Title Fight Freespins, played on a 3-3-3-2-2-2-3-3-3 grid that pays both ways. You face five fighters in turn, landing Uppercut symbols to knock off their hit points: three for each of the first two, then four and five, and beating each one adds three spins, or five after the fourth fight. Every win also switches on a title belt booster in the middle of the grid: an x2 multiplier on low symbols, two transforms that turn low symbols into your opponent's symbol, and finally a sticky Wild. The fifth fighter has unlimited hit points, and the only way to beat him is to reach the game's 25,000x max win.\n\nThe official page lists a 96.05% RTP, a hit frequency that works out to 1 in 3.13 spins, free spins at 1 in 205 spins and a 25,000x max win with odds of 1 in 36 million. The high volatility rating is the site's stored figure, since Nolimit City shows volatility only as a graphic. Where permitted, feature buys run from 68x to 498x the bet.\n\nIt suits players who like a progression bonus with a clear goal and tumbling grids. Players who want short, simple bonus rounds may find the fight ladder slow going.\n\n[Dead Canary](/slots/nolimit-city/dead-canary) uses the same diagonal near-miss idea as Wild Mining, with a higher 65,000x ceiling, and [Fire in the Hole xBomb](/slots/nolimit-city/fire-in-the-hole-xbomb) is the studio's earlier xBomb cascade game.\n\nThe honest downside is that the best boosters only switch on after you beat the early fighters, so a bonus that stalls against the first opponent stays plain.",
   "pros": [
-    "Very high 25,000x win ceiling",
+    "Roundhouse Kick turns diagonal near-misses into one to four Knockout xBombs",
+    "Exploding xBombs raise the win multiplier for the next collapse",
+    "Title Fight Freespins add a new booster for each fighter beaten",
+    "25,000x maximum win, with every bonus aimed at beating five fighters",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "High volatility, with max win odds of 1 in 36 million on the official page",
+    "Boosters stay locked until the early fighters are beaten",
+    "Bonus grid changes shape, which takes a moment to read",
+    "Feature buys of 68x to 498x the bet are banned in some markets (e.g. Great Britain)"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=TheCage&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/the-cage.webp",
@@ -51,8 +55,8 @@
     "https://nolimitcity.com/games/the-cage"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

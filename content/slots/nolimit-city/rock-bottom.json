@@ -32,15 +32,19 @@
       "description": "Splits symbols for more ways."
     }
   ],
-  "review": "A tribal-themed game where the free spins are all about progression. Three or four scatters start Headshrinker Spins, and more scatters lead to the bigger Insanity Spins.\n\nBoth run through five stages, and each stage turns one more character symbol into a four-high stack – so the longer the bonus lasts, the heavier the reels get. xCap and xSplit add extra twists. High volatility, 19,690x max and a 31% hit rate.",
+  "review": "Rock Bottom is a Nolimit City slot that follows a character through the five stages of grief, and the free demo on this page shows how its staged free spins build.\n\nScatters can land on any reel in the base game and also act as Wilds. Three or four start five Headshrinker Spins, five start five Insanity Spins, and every nudge a scatter makes to reach the bottom row adds a spin. xSplit lands only in the base game on reels 2 to 4 and splits itself into two Wilds, along with the character symbols on its row in the middle reels and the neighbouring positions on reels 1 and 5. Characters can split up to three times, to sizes 2, 4 and 8.\n\nBoth bonuses run through five stages, each tied to a character. In Headshrinker Spins, reaching a stage expands that character to four symbols high, covering its reel. Characters whose stage hasn't been reached gain +1 symbol multiplier for every copy that lands. Each landing scatter adds a spin, and collecting five scatters moves you up a level with two extra spins. Insanity Spins work the same way, except reached characters become expanding Wilds, and when a character wins alongside one of those Wilds, both multipliers are added together.\n\nxCap: Downfall kicks in if your total win passes 1,969x the bet: you pick a hidden multiplier of 2x, 3x, 5x, 7x or 10x, which turns the 1,969x into anything from 3,938x up to the 19,690x maximum, and the round ends. xBet costs an extra 50% and always puts a scatter on reel 2. The official page lists a 96.04% RTP, a hit frequency that works out to 1 in 3.19 spins, free spins at 1 in 198 spins and a 19,690x max win with odds of 1 in 35 million. The high volatility rating is the site's stored figure, since Nolimit City shows volatility only as a graphic.\n\nIt suits players who like progression bonuses and don't mind a pick deciding the top end.\n\n[Punk Rocker](/slots/nolimit-city/punk-rocker) is an older 6x3 xWays game with a 15,072x cap, and [Dragon Tribe](/slots/nolimit-city/dragon-tribe) is a 6x4 ways game with a 27,000x ceiling.\n\nThe honest downside is that xCap resets any win above 1,969x to 1,969x times a blind pick, so a bigger win can be paid out at less.",
   "pros": [
-    "Very high 19,690x win ceiling",
+    "Five-stage free spins that expand a new character at each level",
+    "Unreached characters build symbol multipliers as they land",
+    "Scatters double as Wilds in the base game",
+    "19,690x maximum win on the official page",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "High volatility, with max win odds of 1 in 35 million on the official page",
+    "xCap replaces any win over 1,969x with a random 2x to 10x pick",
+    "Insanity Spins need five scatters",
+    "Bonus buy is banned in some markets (e.g. Great Britain)"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=RockBottom&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/rock-bottom.webp",
@@ -49,8 +53,8 @@
     "https://nolimitcity.com/games/rock-bottom"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

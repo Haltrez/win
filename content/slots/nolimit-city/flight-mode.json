@@ -32,15 +32,19 @@
       "description": "Boost the next multiplier."
     }
   ],
-  "review": "A gentler Nolimit with medium volatility. When no wins are left, bombs clear their whole row and reel, and xHole sucks symbols off the reels and spits them back out in new spots.\n\nMultiplier Increasers add their value to the next multiplier when they land. A 5,051x max is low for Nolimit, which makes this one of their most approachable modern games. 96.07% RTP.",
+  "review": "Flight Mode is a Nolimit City slot set on a budget airliner where everything that can go wrong does, and the free demo on this page runs the complete game, so you can see how the bombs and the bottom-row Max Win symbols work before you play for money.\n\nThe main reels are six wide and four high, with a row of Max Win symbols locked underneath. Winning symbols are removed and new ones fall in. The game tracks a next multiplier value, and several symbols push it up: Multiplier Increasers add 2x, 3x, 4x, 5x or 10x to it when they land, and Golden Multiplier Increasers double it. When there are no wins left, all Bombs explode and clear every regular symbol on their row and reel, and each explosion unlocks the Max Win symbol on that reel. If there are no wins, Bombs or Multiplier Increasers, xHole activates: it sucks in every symbol on the main reels, spits them out in random positions with the next multiplier value, and becomes a wild carrying that value too. Unlocking all six Max Win symbols awards the max win on its own.\n\nThree, four or five scatters trigger six, nine or twelve Flee Spins. The next-multiplier progress is kept between spins, and any Max Win symbol that is unlocked stays unlocked for the rest of the feature. The official page lists a scatter booster at 3.30x the bet, an xHole booster at 6x, Print Spins at 11x, 90x and 270x that start with 30x, 268x or 911x on each paying symbol, and a God Mode at 911x that chases all six Max Win symbols.\n\nThe RTP is 96.07%, Nolimit's volatility meter reads Medium, and the max win is 5,051x. Nolimit lists free spins at 1 in 209 spins and a max-win probability of 1 in 2.9 million.\n\nIt suits players who want a modern Nolimit game without the studio's extreme swings, and the Max Win row gives a clear goal. It suits less those who want a five-figure ceiling.\n\n[Blood & Shadow](/slots/nolimit-city/blood-and-shadow) is another medium-volatility Nolimit game, capped at 6,666x, while [Tsar Wars](/slots/nolimit-city/tsar-wars) is a cascade game with a 19,775x cap at high volatility.\n\nThe honest downside is the low ceiling: 5,051x is small for the studio, and the most direct route to it, God Mode, costs 911x the bet.",
   "pros": [
-    "Solid 5,051x win ceiling",
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "Medium volatility on Nolimit's own meter",
+    "Bombs unlock a visible row of Max Win symbols",
+    "Unlocked Max Win symbols stay open for the whole Flee Spins round",
+    "xHole reshuffles a dead board and turns into a multiplied wild",
+    "Studio publishes a 20.17% hit frequency and free spins at 1 in 209"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "5,051x max win is low for Nolimit City",
+    "Flee Spins rounds are short at six to twelve spins",
+    "God Mode costs 911x the bet",
+    "Boosters are not offered in every market"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=FlightMode&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/flight-mode.webp",
@@ -49,8 +53,8 @@
     "https://nolimitcity.com/games/flight-mode"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

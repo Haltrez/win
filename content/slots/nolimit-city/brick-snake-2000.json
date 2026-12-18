@@ -34,15 +34,19 @@
       "description": "Extra scatters become sneks in the bonus."
     }
   ],
-  "review": "A retro arcade snake game on 5x5, with pixel art and chiptune music. The Wild Snek can land anywhere and slither one to five steps in any direction except backwards, turning everything it passes wild. xWays reveal stacks of two to five matching symbols.\n\nThree or four scatters start Snek Spins (extra scatters become sneks), and five give Super Snek Spins. Rated Insane volatility, 8,110x max. One of Nolimit's most playful games.",
+  "review": "BRICK SNAKE 2000 is a Nolimit City slot that turns the old mobile phone snake game into a slot, and the free demo on this page runs the complete game, so you can watch the snake at work before you play for real.\n\nThe grid is five reels of five rows and pays in ways. xWays symbols can land on any reel in the base game and reveal a paying symbol in a stack of two to five, or 8,110 of the same kind; several xWays on one spin show the same symbol. The Moving Wild Snek lands anywhere, travels 1 to 5 steps in any direction except backwards, and turns every position it passes into a wild.\n\nThree or four scatters trigger Snek Spins and five trigger Super Snek Spins, with the third and fourth scatters turned into Sneks. The bonus is a snake game: each Snek keeps moving, wrapping around the edges, until it eats itself or a Slayer. Coins worth 1x to 5x, 10x or 100x are added to the win, multipliers of 1 to 5 or 10 raise the coin multiplier, eggs spawn a new Snek up to three at once, and an UP symbol upgrades the round to Super Snek Spins. Eating a MAXWIN coin awards 8,110x. Sticky Slayers kill a Snek, and the round ends when all Sneks die.\n\nThe official page confirms the stored 96.03% RTP, very high volatility and 8,110x maximum win, and prints a hit frequency of about 20%, free spins at 1 in 200 and max-win odds of 1 in 98k. Reaching the max win offers Double or Nothing, a 50/50 gamble for 16,220x. God Mode costs 1,689 times the bet for one spin that pays nothing or the max win, and God Mode Deluxe costs 8,360 times the bet to go straight to Double or Nothing. Boosted xBet costs only 5% extra for a scatter on reel 2 but disables the bottom row in the base game.\n\nIt suits players who like a bonus that is a real mini-game. It does not suit anyone after a conventional free spins round.\n\n[Roadkill](/slots/nolimit-city/roadkill) also uses moving wilds, Jumping Wilds that shift between rounds, and lists 11,091x at high volatility.\n\nThe honest downside is the God Mode buys: they are all-or-nothing purchases priced in the thousands of bets.",
   "pros": [
-    "Solid 8,110x win ceiling",
+    "Bonus plays as a full snake game with coins, multipliers and eggs",
+    "Moving Wild Snek leaves a trail of wilds in the base game",
+    "Boosted xBet costs only 5% extra",
+    "Optional Double or Nothing at the max win",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "8,110x cap is low for a very high volatility game",
+    "God Mode buys cost 1,689x and 8,360x and pay all or nothing",
+    "Boosted xBet disables the bottom row in the base game",
+    "Slayers end each Snek's run for good"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=BrickSnake2000&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/brick-snake-2000.webp",
@@ -51,8 +55,8 @@
     "https://nolimitcity.com/games/brick-snake-2000"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

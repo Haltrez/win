@@ -36,15 +36,19 @@
       "description": "Nudge wilds can become sticky."
     }
   ],
-  "review": "A 5x5 action game with three types of stacked xNudge wilds, each nudging into view and showing a random multiplier. The xNudge Meter adds up every multiplier on winning symbols, so you can watch what a spin is worth as it builds.\n\nThree scatters give ten Brute Spins; four give ten Super Brute Spins, where nudge wilds can stick. Paid boosters make sure one or two xNudge wilds land every spin. Insane volatility, 40,000x max.",
+  "review": "Brute Force is a Nolimit City slot in which a squad of unruly heroes fights off an alien invasion, and the free demo on this page runs the complete game, so you can see how its three kinds of nudging wilds differ before you play for money.\n\nThe game uses five reels of five rows. Everything revolves around three xNudge Wilds, which land as stacks and always nudge until fully visible. Once fully visible, each shows a random multiplier value at its base that is added to its total. The Joshua Wild adds +1 per nudge and can reach 8x, the Jason Wild adds +2 per nudge up to 21x, and the Hyper Wild adds +5 per nudge up to 51x. An xNudge Meter totals the xNudge multipliers on the winning symbols, so the value of a spin is shown as it builds.\n\nThree Scatters start 10 Brute Spins and four start 10 Super Brute Spins, where Nudge Wilds can also turn sticky and stay for the rest of the feature. The xBet booster costs 4.7x the bet, places a Scatter on reel 2 and, according to Nolimit City, makes free spins ten times as likely. Other boosters put at least one, two or four xNudge Wilds on the reels for 60x, 333x or 4,000x the bet, and bonus buys range from 100x to 800x, though the page notes these options may be removed in some regulated markets.\n\nNolimit City prints a 96.08% RTP, a 40,000x maximum win, a hit frequency of 20.60 per cent and free spins at 1 in 291 spins. Volatility appears only as a graphic there; our listing rates it very high.\n\nIt suits players who like simple rules with a lot riding on one feature, and who enjoy watching a multiplier meter climb. It suits less well anyone who wants variety in the base game, since the wilds are the whole show.\n\nThe follow-up [Brute Force: Alien Onslaught](/slots/nolimit-city/brute-force-alien-onslaught) moves to a 6x5 grid and lifts the cap to 80,000x. [Tombstone RIP](/slots/nolimit-city/tombstone-rip) is another xNudge game on the site, with a 300,000x ceiling.\n\nThe honest downside is that only the four-scatter Super Brute Spins can make wilds sticky, so a three-scatter bonus lacks the one feature that carries multipliers from spin to spin.",
   "pros": [
-    "Very high 40,000x win ceiling",
+    "Three xNudge Wild types with clear per-nudge values and caps (8x, 21x, 51x)",
+    "xNudge Meter shows the multiplier total as a spin builds",
+    "Sticky Nudge Wilds possible in Super Brute Spins",
+    "Simple rules: one core wild mechanic and two bonus tiers",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Regular Brute Spins have no sticky wilds",
+    "Free spins average 1 in 291 spins according to the official page",
+    "Wild boosters cost 60x to 4,000x the bet",
+    "Little happens in the base game without an xNudge Wild"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=BruteForce&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/brute-force.webp",
@@ -55,8 +59,8 @@
     "https://nolimitcity.com/games/brute-force"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

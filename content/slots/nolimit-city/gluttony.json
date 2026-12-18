@@ -32,15 +32,19 @@
       "description": "Bonus-only wilds with extra effects."
     }
   ],
-  "review": "A messy 5x5 food fight with two scatters: silver bells on reels 2 to 4 and golden bells elsewhere. xZone Sauce adds +1 to the multiplier of every symbol and wild around it, including diagonals, and sauces can overlap.\n\nWild Pots only show up in the bonus modes – from Order Up! to FEDCON 1 – acting as wilds with extra effects. Loud, chaotic and very Nolimit. High volatility, 32,000x max.",
+  "review": "Gluttony is a Nolimit City slot set in a greasy diner, and the free demo on this page is the easiest way to untangle its bells and bonus levels.\n\nThe game uses a 5x5 grid, and winning symbols clear in avalanches. xZone Sauce adds +1 to the multiplier of every regular paying symbol and Wild next to it, including diagonals, and several sauces can share a row but not a reel. Silver Bell scatters land only on reels 2 to 4, while Golden Bells land only on reel 3, at most one per spin. In the base game one Golden Bell starts Golden Bell Spins with two respins at x2, another lifts it to x4, and three in succession trigger FEDCON 1.\n\nThe bonus tier depends on the bell mix. Three Silver Bells give eight spins of Order Up!, one Golden and two Silver give ten spins of Double Up! at x2, and two Golden with one Silver give twelve spins of Quadruple Up! at x4. Each Golden Bell in the bonus adds two spins and raises the multiplier by x2, and one landing at x4 upgrades the round to FEDCON 1 with six extra spins. Free spins can't be retriggered. Wild Pots appear only in the bonuses, on reels 2 to 5; when one helps a win it collects nearby food symbols and stays sticky for one more hit with a bigger multiplier. In FEDCON 1 every win starts from the Fat Bastard, and a bar of 20, 30, 40 and 50 winning symbols adds spins, multiplier and a respin per level.\n\nThe official page lists a 96.09% RTP, a hit frequency that works out to 1 in 3.96 spins, free spins at 1 in 309 spins and a 32,000x max win with odds of 1 in 52 million. The high volatility rating is the site's stored figure, since Nolimit City shows volatility only as a graphic. Feature buys cost 100x to 1,000x the bet where allowed.\n\nIt suits players who enjoy layered multipliers and staged bonuses, not anyone who wants a screen they can read at a glance.\n\n[Munchies](/slots/nolimit-city/munchies) is a later multiplier-led release with a 40,000x ceiling, while [Kitchen Drama: Sushi Mania](/slots/nolimit-city/kitchen-drama-sushi-mania) is a far calmer, medium-volatility food game capped at 697x.\n\nThe honest downside is that the strongest mode, FEDCON 1, needs a chain of Golden Bells, and its rules take real effort to follow.",
   "pros": [
-    "Very high 32,000x win ceiling",
+    "xZone Sauce adds +1 to every neighbouring symbol, diagonals included",
+    "Golden Bells upgrade the bonus and double the multiplier step by step",
+    "Wild Pots collect food symbols and stay sticky with a bigger multiplier",
+    "32,000x maximum win on the official page",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "High volatility makes sessions swingy",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "High volatility, with max win odds of 1 in 52 million on the official page",
+    "Free spins are printed at 1 in 309 spins and can't be retriggered",
+    "Two scatter types and four bonus tiers make the rules dense",
+    "Feature buys of 100x to 1,000x the bet are banned in some markets (e.g. Great Britain)"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=Gluttony&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/gluttony.webp",
@@ -49,8 +53,8 @@
     "https://nolimitcity.com/games/gluttony"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -34,15 +34,19 @@
       "description": "Land on any reel and nudge into view."
     }
   ],
-  "review": "A skate park on 5x3, with an Extra Sauce Row above the reels holding multipliers of 2x, 3x, 4x and 10x. An xZone Wild landing under an active multiplier applies it to every spot around it.\n\nxNudge wilds land on any reel and nudge into view, and the new xCrash adds more chaos. Extreme volatility, 30,000x max.",
+  "review": "Skate or Die is a Nolimit City slot set in a skate park run by a would-be pro skater called Chad, and the free demo on this page runs the complete game, which is the safest place to try its all-or-nothing Crasher Game.\n\nThe game uses five reels of three rows. Above them, an Extra Sauce Row shows a value for each reel on every spin: 2x, 3x, 4x, 10x or nothing. Those multipliers connect with xNudge and xZone symbols on the reels beneath. When an xZone Wild lands under an active multiplier, it applies that multiplier to every regular paying symbol around it, horizontally, vertically and diagonally, and overlapping zones are summed. xNudge Wilds can land on any reel, nudge until fully visible and add 1 per nudge; they also take the Extra Sauce value above their reel and pick up any xZone multipliers they nudge across.\n\nThree, four or five Scatters trigger 10 Face Plant, Dead Meat or Boneyard Spins. Face Plant places one xZone Wild on every spin and Dead Meat two, while Boneyard also adds the xNudge Wild Supreme, which collects every multiplier on the Extra Sauce Row.\n\nAfter any win of 30x or more you are offered the Crasher Game: you bet the win and press stop before the skateboarder hits the ground, for anything from 30x to 30,000x. Land in the grave and the win is lost; land in a dumpster and you get the maximum. You can decline and keep the win. A fully stacked Crasher symbol in the base game pays 30x and offers the same choice. Bonus buys range from 30x to 1,000x the bet.\n\nNolimit City prints a 96.03% RTP, a 30,000x maximum win, a hit frequency of 27.75 per cent and free spins at 1 in 262 spins. Volatility appears only as a graphic there; our listing rates it very high.\n\nIt suits players who enjoy positioning multipliers and want the option of a gamble on top. It suits less well anyone who dislikes being asked to risk a win they already have.\n\n[Punk Rocker 2](/slots/nolimit-city/punk-rocker-2) shares the loud music-scene attitude, with a 30,144x cap, but uses xWays and walking wilds instead of multiplier zones.\n\nThe honest downside is that the Crasher Game is all or nothing: a grave landing wipes the whole win, so it takes discipline to say no.",
   "pros": [
-    "Very high 30,000x win ceiling",
+    "Extra Sauce Row multipliers feed both xZone and xNudge Wilds",
+    "xZone Wilds spread a multiplier to all eight surrounding positions",
+    "Three bonus tiers, with Boneyard Spins adding the xNudge Wild Supreme",
+    "Optional Crasher Game can turn any 30x+ win into up to 30,000x",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "The Crasher Game can wipe out a win entirely",
+    "Free spins average 1 in 262 spins according to the official page",
+    "Partially landed Crasher symbols make their positions dead",
+    "Multiplier interactions between rows and wilds take time to read"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=SkateOrDie&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/skate-or-die.webp",
@@ -51,8 +55,8 @@
     "https://nolimitcity.com/games/skate-or-die"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

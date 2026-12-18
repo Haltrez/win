@@ -34,15 +34,19 @@
       "description": "Remove symbols when no wins remain."
     }
   ],
-  "review": "The original 6x5 scatter-pays swamp game. Eight or more matching symbols win and drop out. Once wins stop, Eaters clear more symbols, and Revolvers fire bullets with multiplier values across the board.\n\nRevolvers only fire when there are no Eaters left and no more wins, so they're a final burst at the end of a sequence – the moment you wait for. Extreme volatility, 25,000x max.",
+  "review": "Gator Hunters is a Nolimit City slot set in a swamp where hunters chase a legendary alligator, and the free demo on this page runs the complete game, so you can watch how the Revolvers fire before you stake real money.\n\nThe grid has six reels of five rows and pays scatter-style: eight or more matching symbols anywhere win, are removed and let new symbols drop in. When no wins remain, an Eater symbol removes a random number of symbols and all their instances, then turns into a wild; the Super Eater gives that wild a 2x, 3x or 10x multiplier, and wild multipliers add up. Revolvers only fire when there are no Eaters and no more wins. Each cylinder holds bullets and empty chambers, and a bullet's value is added to the total win multiplier, which then applies to that spin's win. Bullets come in five colours, from purple (2x to 8x) up to white (1,000x and 2,000x). A Super Revolver spins again after a hit, a Super Fire Revolver makes every loaded Revolver spin again.\n\nThree bonus symbols give ten Swamp Spins with one random upgrade: an extra 2x or 10x bullet in every Revolver, Super Eaters or Super Revolvers. The total multiplier is kept through the round but only applies to spins where a Revolver hits a bullet, and two to six bonus symbols add three to fifteen spins. Four symbols give twelve Frenzy Spins with two upgrades, five give fifteen Gator Spins with three, and six give eighteen Apex Predator Spins with all upgrades and Super Fire Revolvers. Boosters cost from 2.5x to 1,200x the bet.\n\nThe RTP is 96.11%, Nolimit's volatility meter reads Extreme (very high in our data), and the max win is 25,000x. Nolimit lists free spins at 1 in 236 spins and a max-win probability of 1 in 16 million.\n\nIt suits players who enjoy the tension of Revolvers firing once the board settles, less so anyone who wants wins to build gradually.\n\n[Gator Hunters 2](/slots/nolimit-city/gator-hunters-2) returns to the swamp with more modifiers and a 30,000x cap, and [Duck Hunters](/slots/nolimit-city/duck-hunters) uses position multipliers on the same kind of 6x5 scatter grid, also capped at 30,000x.\n\nThe honest downside is that the persistent multiplier in the bonus does nothing on spins where no Revolver hits a bullet.",
   "pros": [
-    "Very high 25,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Revolver bullets range from 2x up to 2,000x",
+    "Four bonus tiers, from ten Swamp Spins to eighteen Apex Predator Spins",
+    "Total multiplier persists through the bonus",
+    "Studio publishes a 17.23% hit frequency and free spins at 1 in 236",
+    "25,000x max win with 96.11% RTP"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Extreme volatility on Nolimit's own meter",
+    "Bonus multiplier only counts on spins where a Revolver hits a bullet",
+    "Upgrades in the lower bonus tiers are random",
+    "Boosters run up to 1,200x the bet and are not offered in every market"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=GatorHunters&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/gator-hunters.webp",
@@ -53,8 +57,8 @@
     "https://nolimitcity.com/games/gator-hunters"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

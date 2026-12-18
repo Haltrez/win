@@ -35,15 +35,19 @@
       "description": "Clear a cross pattern and raise the multiplier."
     }
   ],
-  "review": "Dead Canary is a Nolimit City mining slot on an uneven 3-4-3-4-3-4 grid, with barriers blocking parts of the reels. Line up three to five matching symbols diagonally without a win and Wild Mining kicks in; scatters behind a barrier don't count until it's cleared.\n\nxBomb wilds explode in a cross around themselves, clearing symbols and boosting the multiplier. The bonus is Canary Freespins – the free spins round – and with this many moving parts the free demo is the sensible place to learn how barriers, bombs and multipliers fit together. Extreme volatility, 65,000x max, 96.02% RTP.",
+  "review": "Dead Canary is a Nolimit City slot set in the mines of an angry dwarf, and the free demo on this page is a good place to learn how its birds and vaults interact.\n\nThe base grid is 3-4-3-4-3-4. When three to five matching paying symbols line up diagonally without a win, Wild Mining removes them and leaves one to three Wild bombs in the middle of the line, and each explosion adds +1 to the win multiplier for the next collapse. xBomb Wilds substitute for everything except scatters, blow up a cross pattern around them and also add +1 to the multiplier. Scatters can land on any reel, but one behind a barrier stays out of play until unblocked, and a scatter that gets blown away reappears elsewhere in the next collapse. There are silver and gold cage scatters, and three of any kind start Canary Freespins.\n\nThe bonus switches to a 4-3-4-3-4-3-4 grid with locked vaults in the four corners. Scatters stick in place, start at 1x and collect coins, multipliers, upgrades and the rat and dwarf enhancers: silver cages collect one step away in an x-shape, gold cages in an x-shape across whole rows. Each bird has three hit points, xBombs and gas take one away, and its collected wins are only awarded when it dies, after which it respawns. Vaults collect from their three neighbours and pay at the end if an xBomb opens them. The round starts with three spins and xBombs reset it to three.\n\nThe official page lists a 96.02% RTP, a hit frequency that works out to 1 in 3.82 spins, free spins at 1 in 197 spins and a 65,000x max win with odds of 1 in 7 million. The very high volatility rating is the site's stored figure, since Nolimit City shows volatility only as a graphic. xBet costs an extra 40% and always adds a scatter and opens the first barrier, and feature buys run from 68x to 500x where allowed.\n\nIt suits patient players who like collect bonuses, not anyone after simple rules.\n\n[The Cage](/slots/nolimit-city/the-cage) reuses the diagonal near-miss idea as Roundhouse Kick with a 25,000x cap, and [Misery Mining](/slots/nolimit-city/misery-mining) is another mining game, on a 7x7 grid with a 70,000x ceiling.\n\nThe honest downside is a payout rule that takes some getting used to: a scatter's collected wins are only awarded when its bird dies.",
   "pros": [
-    "Very high 65,000x win ceiling",
+    "Wild Mining turns diagonal near-misses into Wild bombs",
+    "Gold cage scatters collect across whole rows in Canary Freespins",
+    "Corner vaults add a second source of bonus wins",
+    "65,000x maximum win on the official page",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility rating",
+    "Collected wins only pay out when a bird dies",
+    "Barriers can keep scatters out of play in the base game",
+    "Feature buys of 68x to 500x the bet are banned in some markets (e.g. Great Britain)"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=DeadCanary&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/dead-canary.webp",
@@ -52,8 +56,8 @@
     "https://nolimitcity.com/games/dead-canary"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-23",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

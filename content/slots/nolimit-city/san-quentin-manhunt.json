@@ -34,15 +34,19 @@
       "description": "Independent cells above and below each reel."
     }
   ],
-  "review": "A scatter-pays prison break on a 1-3-5-5-3-1 diamond grid. Seven or more matching symbols win and drop away, and every single position has its own Multiplier Block that grows each time that spot is part of a win.\n\nSo the middle of the diamond, where most wins pass through, is where the multipliers really build. Enhancer Cells above and below each reel spin independently. Extreme volatility, 46,532x max.",
+  "review": "San Quentin Manhunt is a Nolimit City slot in which Beefy and his gang break out of prison, and the free demo on this page runs the complete game, which is the easiest way to get used to its unusual diamond-shaped grid.\n\nThe reels form a 1-3-5-5-3-1 shape and wins are scatter pays: seven or more of the same symbol anywhere pay, are removed, and new symbols drop in. Every reel position has its own Multiplier Block. It doubles each time that position is part of a win, is hit by Cell Search or is affected by xSplit, up to 128x in the base game. Cell Search activates when there is no win, collects the lowest-paying object symbol, doubles the multipliers where it collected and turns into a Wild.\n\nLocked Enhancer Cells sit above and below each reel and spin on their own. Landing a Bonus symbol in the base game unlocks the cells on its reel. They can reveal a Prisoner or a feature: Cake Buster opens a locked position and puts a Wild there, xWays reveals two to four symbols of one kind, xSplit doubles every Multiplier Block on its reel, and Yard Dealer upgrades an object symbol.\n\nThree Bonus symbols trigger Sewer Escape Spins and four trigger Manhunt Spins. A setup mode decides the number of spins, locked reels receive sticky 2x, 4x, 8x or 16x multipliers, unlocked cells carry over from the base game, and Multiplier Blocks no longer reset. Manhunt Spins raise the block cap to 512x and add corner Enhancer Cells. Boosters cost 2x, 20x, 100x and 2,000x the bet.\n\nNolimit City lists a 96.15% RTP, a 46,532x max win, a hit frequency of 20.92 per cent, free spins at 1 in 281 spins and max win odds of 1 in 15.9 million. Volatility is very high in our data; the studio shows it only as a graphic.\n\nIt suits fans of multiplier grids who enjoy watching positions build. It is a poor fit for anyone after line-based play or a low-stress session.\n\n[San Quentin xWays](/slots/nolimit-city/san-quentin-xways) and [San Quentin 2: Death Row](/slots/nolimit-city/san-quentin-2-death-row) chase far bigger 150,000x and 200,000x ceilings; this third game trades that for a different scatter-pays design.\n\nThe honest downside is the base-game cap: Multiplier Blocks stop at 128x outside the bonus, so the biggest results depend on reaching the free spins.",
   "pros": [
-    "Very high 46,532x win ceiling",
+    "Every position keeps its own doubling multiplier",
+    "Enhancer Cells add five different features above and below the reels",
+    "Manhunt Spins lift the block cap from 128x to 512x",
+    "Studio prints hit frequency (20.92%) and max win odds (1 in 15.9 million)",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Very high volatility in our data – long dry spells are normal",
+    "Much lower ceiling than the earlier San Quentin games",
+    "Multiplier Blocks capped at 128x in the base game",
+    "Top booster costs 2,000x the bet and is not available in every market"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=SanQuentinManhunt&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/san-quentin-manhunt.webp",
@@ -51,8 +55,8 @@
     "https://nolimitcity.com/games/san-quentin-manhunt"
   ],
   "verified": true,
-  "lastVerified": "2026-11-30",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

@@ -35,15 +35,19 @@
       "description": "Carry random multipliers."
     }
   ],
-  "review": "A 5x5 fishing game with locked positions. Each scatter opens the locked spots on its reel, and Enhancer Cells above and below each reel can reveal a Fisherman Wild, Big Berta, xWays or normal symbols.\n\nFish trophies and Big Berta carry random multipliers, so opening up the grid and landing Berta in the right place is the dream. Extreme volatility, 50,000x max.",
+  "review": "Ugliest Catch is a Nolimit City slot about a fishing trip that goes badly wrong, and the free demo on this page runs the full game, so you can see how the locked grid opens up before betting real money.\n\nThe 5x5 grid starts with several locked positions, and only opened positions are active. Every scatter that lands opens the locked positions on its reel. Above and below each reel sits a locked Enhancer Cell, which can reveal a Fisherman Wild, Big Berta, an xWays symbol or a normal paying symbol; xWays only land on locked positions and reveal two to four symbols of the same kind. Fish Trophy symbols carry 2x, 5x, 25x, 100x, 250x, 1,000x or 5,000x, and Big Berta carries 100x, 250x, 1,000x or 5,000x. These values are collected by Kill N' Grill Wild Fishing, which a golden Fisherman Wild in an opened Enhancer Cell triggers in the base game, and any Fisherman Wild on an open position triggers in free spins.\n\nThree scatters start 8 Lunker Spins with six opened Enhancer Cells, four start 9 Hawg Spins with eight and five start 10 Honey Hole Spins with ten. An extra scatter in the first two modes opens two more cells and adds a spin. Every fourth Fisherman Wild raises the Troll level to 2x, 3x and then 10x and adds two spins, and collected trophy values are multiplied by that level.\n\nThe official page lists a 96.11% RTP, a 50,000x max win, free spins at 1 in 252 and the max win at 1 in 20 million. The volatility meter reads Extreme. The Boosted xBet costs 75% extra and always places a scatter on reel 2, and bonus buys range from 94x for Lunker Spins to 866x for Honey Hole Spins where available.\n\nIt suits players who know the fishing-collect format and want a much harsher version of it. Anyone looking for a gentle fishing game should avoid it.\n\n[Catfish Hunters](/slots/nolimit-city/catfish-hunters) is the site's other Nolimit City fishing game, a 5x3 with Electrical Frames, character wilds and xWays and a listed 20,000x ceiling. The honest downside is that the base game only collects fish values through a golden Fisherman Wild in an opened Enhancer Cell, so most of the collect potential waits for the bonus.",
   "pros": [
-    "Very high 50,000x win ceiling",
-    "Full game playable in the official free demo"
+    "50,000x max win",
+    "Fish Trophies and Big Berta can carry up to 5,000x each",
+    "Three bonus tiers with more Enhancer Cells opened at each level",
+    "Troll levels of 2x, 3x and 10x multiply collected trophy values",
+    "Studio prints 22.99% hit frequency and 1 in 252 free spins rate"
   ],
   "cons": [
-    "Very high volatility – long dry spells are normal",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Extreme volatility on the studio's meter",
+    "Base-game collects need a golden Fisherman Wild in an opened cell",
+    "Boosted xBet adds 75% to the stake",
+    "Honey Hole Spins buy costs 866x and buys may be removed in some markets"
   ],
   "demoUrl": "https://demo.nolimitcdn.com/loader/game-loader.html?operator=FANPAGE_DEMO&game=UgliestCatch&language=en&device=desktop",
   "image": "/thumbs/nolimit-city/ugliest-catch.webp",
@@ -52,8 +56,8 @@
     "https://nolimitcity.com/games/ugliest-catch"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }
