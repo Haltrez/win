@@ -15,7 +15,9 @@
     "hold-and-win",
     "respins",
     "jackpot",
-    "multipliers"
+    "multipliers",
+    "free-spins",
+    "bonus-buy"
   ],
   "themes": [
     "western",
@@ -32,19 +34,22 @@
     },
     {
       "name": "Multiplier wilds",
-      "description": "Wilds carry multipliers in the base game."
+      "description": "Wilds carry x2, x3 or x5 multipliers in Free Spins."
     }
   ],
-  "review": "A Trueways western with buffalo, multiplier wilds and a long-term goal. Every scatter fills a badge beside the reels; when it's full, it changes colour and unlocks a shot at the Mega jackpot in Coin Respin.\n\nCoin Respin has three jackpots, and Lightning symbols can expand it. That badge gives the base game a reason to keep watching, which most hold-and-win games lack. High volatility, 5,000x max and 96.7% RTP. Bonus roughly once every 331 spins.",
+  "review": "Grand Buffalo Hold and Win is a BGaming slot set on the plains of the Wild West, and the free demo on this page runs the complete game, so you can watch the scatter badge fill and try both bonus rounds before playing for money.\n\nThe stored data lists the game as Trueways; BGaming's page describes reels made of small, middle and big units. Wilds appear on reels 2–5 and substitute for all symbols. Every Scatter that lands also fills a Badge to the left of the reels, and once it is full it changes colour, which means the Mega jackpot is now available in Coin Respin.\n\nSix or more Coin (Fireball) symbols trigger Coin Respin. The units keep the size they had in the triggering spin, the triggering Coins stay put, and any new Coin is sticky. The round starts with 3 respins, which reset when a Coin or Lightning lands, and it ends when respins run out or all positions are filled. A Lightning symbol splits a middle or big unit in two, creating more cells for Coins. Mini and Major jackpots come from matching Coins; the Mega needs the Badge unlocked first and then all 48 positions filled.\n\nFour, five or six Scatters trigger 12, 15 or 20 Free Spins, and three to six Scatters inside the round add 5, 12, 15 or 20 more. In Free Spins every Wild carries a ×2, ×3 or ×5 multiplier, and the multipliers on a spin are added together and applied to all wins. Chance ×2 slightly raises the bet to improve the chance of both bonuses, and Buy Bonus can purchase either round.\n\nBGaming lists a 96.70% RTP, high volatility and a 5,000x maximum multiplier, matching the stored data.\n\nIt suits players who enjoy long-term goals and two different bonus styles. It is less suited to short sessions, since the Badge must be filled before the Mega jackpot is in play.\n\n[Olympus Trueways](/slots/bgaming/olympus-trueways) shares the Trueways reels, adding wild multipliers and Coin Respin jackpots, with very high volatility and the same 5,000x ceiling. [Savage Buffalo Spirit](/slots/bgaming/savage-buffalo-spirit) is the simpler buffalo game, on 10 lines with tripled free spins and a 4,684x ceiling.\n\nThe honest downside is the Mega jackpot's two-step requirement: filling the Badge and then all 48 positions.",
   "pros": [
-    "Above-average 96.70% RTP",
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "Two bonus rounds: Coin Respin and Free Spins",
+    "Free Spins wilds carry ×2, ×3 or ×5 multipliers that add up",
+    "Lightning splits units to add more Coin cells",
+    "Scatter Badge gives the base game a long-term goal",
+    "Free spins retrigger with up to 20 extra spins"
   ],
   "cons": [
     "High volatility makes sessions swingy",
-    "Bonus is rare (about 1 in 331 spins on average)",
-    "Short-session results can differ widely from the RTP"
+    "Mega jackpot needs a full Badge and all 48 positions filled",
+    "Wild multipliers only apply in Free Spins",
+    "Chance ×2 raises the stake on every spin"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/GrandBuffaloHoldAndWin/FUN?server=demo",
   "image": "/thumbs/bgaming/grand-buffalo-hold-and-win.webp",
@@ -53,8 +58,8 @@
     "https://bgaming.com/games/grand-buffalo-hold-and-win"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

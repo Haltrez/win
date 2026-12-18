@@ -35,16 +35,19 @@
       "description": "Multiple bonus purchase modes where permitted."
     }
   ],
-  "review": "Merge Up 2 in candy form, with relaxing ASMR pop sounds. Jelly bears and bubblegum stacks merge into higher levels after each win.\n\nThe new part is Booster modes, which can fill the grid with cell multipliers up to 128x from the very first spin – more potential straight away, for a higher price. Three bonus buy modes too. Very high volatility, 10,000x max and 97% RTP. Free spins are rare, around once every 409 spins.",
+  "review": "Sugar Merge Up is a BGaming slot that takes the Merge Up 2 formula into a candy world of jelly bears and bubblegum, with pop-style ASMR sounds, and the free demo on this page runs the complete game, so you can see how the merging and the Booster modes work before playing for money.\n\nFour or more adjacent matching symbols form a cluster. After the win is paid, some symbols in the cluster disappear and the rest upgrade to the next level. There are nine main levels, plus the Scatter as level 10, and the payout depends on the level and the number of merging symbols. Cells where a cluster formed are marked; a new win on a marked cell gives it a ×2 multiplier, which grows by ×2 with every further win there, up to ×128. Several multipliers in one cluster add up, and the marks last until the end of the spin.\n\nA winning cluster of level 8 symbols creates a Bubblegum. It explodes, removing the eight symbols around it, and then becomes a Scatter, while the multipliers of the cleared cells move up one stage, so ×2 becomes ×4. Three, four, five or six or more Scatters trigger 12, 15, 20 or 30 Free Spins, and three Scatters in the round add 5 more. In Free Spins the marked cells and their multipliers stay until the round ends.\n\nThe new part is the Booster modes: Random Booster adds multipliers up to ×128 on each spin, and Booster ×16 fills the grid with ×16 multipliers from the start. Where allowed, Buy Bonus offers standard Free Spins, Free Spins with a ×2 multiplier in every cell, or Free Spins with 3 to 9 bombs whose multipliers transfer into the round. Chance ×2 slightly raises the bet to improve the chance of the bonus, and is switched off while Buy Bonus or a Booster mode is active.\n\nBGaming lists a 97.00% RTP, very high volatility and a 10,000x maximum multiplier, matching the stored data.\n\nIt suits players who enjoy cascading cluster games with a visible build-up. It is a poor fit for anyone who wants a low-volatility game.\n\n[Merge Up 2](/slots/bgaming/merge-up-2) is the base game, with the same nine-level merging, very high volatility and 10,000x ceiling but no Booster modes. The original [Merge Up](/slots/bgaming/merge-up) lists a 5,000x ceiling.\n\nThe honest downside is that the base-game multipliers reset after every spin.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "High 10,000x win ceiling",
-    "Full game playable in the official free demo"
+    "High 97.00% RTP published by BGaming",
+    "Cell multipliers grow by ×2 per win up to ×128",
+    "Booster ×16 fills the grid with ×16 multipliers from the start",
+    "Free spins keep marked cells and multipliers for the whole round",
+    "High 10,000x ceiling"
   ],
   "cons": [
     "Very high volatility – long dry spells are normal",
-    "Bonus is rare (about 1 in 409 spins on average)",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Base-game cell marks reset after every spin",
+    "Chance ×2 raises the stake on every spin",
+    "Very close to Merge Up 2 apart from the Boosters"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/SugarMergeUp/FUN?server=demo",
   "image": "/thumbs/bgaming/sugar-merge-up.webp",
@@ -53,8 +56,8 @@
     "https://bgaming.com/games/sugar-merge-up"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

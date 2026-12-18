@@ -15,7 +15,7 @@
     "multipliers",
     "hold-and-win",
     "respins",
-    "free-spins"
+    "bonus-buy"
   ],
   "themes": [
     "animals",
@@ -35,14 +35,19 @@
       "description": "Eight or more '+' symbols pay in the base game."
     }
   ],
-  "review": "Little Shark under the waves, with two bonuses: Sharks & Ladders, based on the board game, and a Coin Respin hold-and-win.\n\nPink pearls carry additive multipliers (+1x up to +20x) and orange pearls multiply (2x, 3x, 5x, 10x). In the base game, eight or more '+' multipliers in one spin pay like regular symbols. Little Shark reacts to everything as it happens. Medium-high volatility, 5,000x max and 97% RTP.",
+  "review": "Shark & Spark Hold & Win is a BGaming slot that sends the friendly Little Shark under the waves with pay-anywhere wins and two separate bonus rounds, and the free demo on this page runs the full game, so you can try both bonuses before you play for money.\n\nThere are no paylines. Wins are pay-anywhere: the total number of the same symbol on screen at the end of a spin decides the win value. Multipliers come as pearls in the main game and in one of the bonuses. Pink pearls award additive values of +1x, +2x, +3x, +5x, +6x, +8x, +10x, +12x, +15x and +20x, while orange pearls give 2x, 3x, 5x and 10x boosts. In the main game, the '+' multipliers act as regular symbols and pay when eight or more appear in one spin, and their total can then be boosted by the 'x' multipliers. Little Shark reacts to in-game events.\n\nFour or more scatters trigger one of the two bonus games at random. Sharks & Ladders is inspired by tabletop games: you win a random number of dice rolls, and each roll moves Little Shark across a board where it can collect multipliers, extra rolls, ladders that act as shortcuts and boosters that move it three steps. The end of the board holds a chance at a Wheel of Fortune with prizes from 100x to 5,000x. Coin Respin is the hold-and-win round, with Bronze, Silver and Gold coins that stick, three respins that reset whenever a new coin lands, and a payout equal to all coin values added together. Either bonus can also be bought from the base game through Buy Bonus.\n\nBGaming prints an RTP of 97.00%, medium-high volatility and a 5,000x max multiplier, all matching our data.\n\nIt suits players who like variety, with two very different bonuses. It is a weaker fit for anyone who wants to pick their bonus on a natural trigger, since the scatters choose one at random.\n\n[Piggy Bank Hold&Win](/slots/bgaming/piggy-bank-hold-and-win) is a simpler coin-respin game on a small 3x3 grid with fixed jackpots. [Catch the Gold Hold and Win](/slots/bgaming/catch-the-gold-hold-and-win) pairs a hold-and-win jackpot round with free spins instead of a board game.\n\nThe honest downside is that the official page ties the 5,000x top prize to the Wheel of Fortune, which needs Little Shark to reach the end of the Sharks & Ladders board.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "Second route to big wins via respins or jackpots",
-    "Full game playable in the official free demo"
+    "97.00% RTP and medium-high volatility, both printed by BGaming",
+    "Two different bonus rounds from the same scatter trigger",
+    "Pearl multipliers pay as symbols in the base game when eight or more land",
+    "Wheel of Fortune worth 100x to 5,000x in Sharks & Ladders",
+    "Buy Bonus available for either round"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "A natural trigger picks the bonus at random",
+    "Four or more scatters are needed for either bonus",
+    "Top prize is linked to reaching the end of the Sharks & Ladders board",
+    "Two kinds of pearl multiplier take some learning"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/SharkAndSparkHoldAndWin/FUN?server=demo",
   "image": "/thumbs/bgaming/shark-and-spark-hold-and-win.webp",
@@ -51,8 +56,8 @@
     "https://bgaming.com/games/shark-spark-hold-win"
   ],
   "verified": true,
-  "lastVerified": "2026-11-23",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

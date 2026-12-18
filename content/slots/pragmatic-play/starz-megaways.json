@@ -32,13 +32,18 @@
       "description": "In free spins, expanded wild reels stay for the rest of the round."
     }
   ],
-  "review": "A gem-like space Megaways with a short feature list. Expanding wilds land in the base game, and in free spins they stick to their reel for the rest of the round.\n\nThat's where the swing comes from: a few early wild reels can turn the remaining spins into a run of big wins, while a bonus without them can pay very little. Like Starburst's style, but with much more variance. 96.48% RTP.",
+  "review": "Starz Megaways is a Pragmatic Play slot set in deep space, and the free demo on this page runs the full game, so you can see how the expanding wilds behave before you play for money.\n\nPragmatic Play's own description is only two sentences long. It calls Starz a Megaways video slot with expanding wild symbols in the base game and sticky expanding wild symbols in the free spins, and it sums the result up as a volatile, rewarding experience. That is the whole official feature list.\n\nThe Megaways reels mean the number of symbols on each reel changes from spin to spin, so the count of ways to win is not fixed. In the base game, a wild that lands expands to cover its whole reel, which can connect several ways at once. The free spins keep the same idea but make it stick: an expanded wild reel stays in place for the rest of the round. A wild reel that locks in early carries through every remaining spin, while one that arrives late has fewer spins left to help. The official page does not say how free spins are triggered or retriggered, and it mentions no bonus buy.\n\nPragmatic Play lists the RTP at 96.48%, which matches our data. The studio prints no volatility rating beyond calling the game volatile, and it does not print a maximum win. The 10,000x max win in our data comes from independent slot databases, not from the studio.\n\nIt suits players who like a simple wild mechanic on a Megaways engine and are comfortable with a bonus whose value depends on how many reels turn wild. It is less suited to anyone who wants a long feature list, a buy option or multipliers that climb.\n\n[Wild West Gold Megaways](/slots/pragmatic-play/wild-west-gold-megaways) is the closest sibling: it also locks wilds in place for the rest of its free spins, but its wilds carry multipliers, and it has a listed max win of 5,000x. [Extra Juicy Megaways](/slots/pragmatic-play/extra-juicy-megaways) takes the Megaways reels in a different direction, with a multiplier scatter, a gamble for more spins and a listed max win of 5,000x.\n\nThe honest downside is how little the studio explains: the trigger rules, spin counts and ways total are left to the in-game paytable, so the demo is the place to read them.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Wilds expand to fill their whole reel in the base game",
+    "Expanded wild reels stay in place for the rest of the free spins",
+    "96.48% RTP confirmed on the official page",
+    "Simple feature set that is quick to learn in the demo"
   ],
   "cons": [
-    "Max win shown is a third-party figure – Pragmatic Play does not publish one for this game",
-    "Short-session results can differ widely from the RTP"
+    "The 10,000x max win comes from independent slot databases, not Pragmatic Play",
+    "No volatility rating from the studio beyond calling the game volatile",
+    "Official page doesn't explain how free spins are triggered",
+    "No multipliers and no bonus buy in the official description"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs117649starz&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/starz-megaways.webp",
@@ -48,8 +53,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09",
   "maxWinSource": "third-party"

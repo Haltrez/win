@@ -9,6 +9,36 @@ classics.
 (then the most-visited slot pages not done yet)
 
 ## Done – 2026-12-18
+- pragmatic-play/starz-megaways
+- pragmatic-play/hot-to-burn
+- pragmatic-play/fruit-rainbow
+- pragmatic-play/aztec-bonanza
+- pragmatic-play/aladdin-and-the-sorcerer
+- pragmatic-play/honey-honey-honey
+- pragmatic-play/monkey-warrior
+- pragmatic-play/john-hunter-and-the-aztec-treasure
+- pragmatic-play/hot-chilli
+- pragmatic-play/pirate-gold
+- pragmatic-play/5-lions-gold
+- pragmatic-play/extra-juicy
+- pragmatic-play/john-hunter-and-the-secrets-of-da-vincis-treasure
+- pragmatic-play/5-lions
+- pragmatic-play/great-rhino
+- pragmatic-play/hercules-son-of-zeus
+- pragmatic-play/the-catfather
+- pragmatic-play/mighty-kong
+- bgaming/shark-and-spark-hold-and-win
+- bgaming/lucky-pack-2026-cup
+- bgaming/hot-rocket-5x-3x-2x
+- bgaming/ultras
+- bgaming/clash-of-gods-power-duel
+- bgaming/royal-beellion-hold-and-win
+- bgaming/bling-blitz-diamond-drop
+- bgaming/grand-buffalo-hold-and-win
+- bgaming/derby-rush
+- bgaming/temple-of-power
+- bgaming/sugar-merge-up
+- bgaming/royal-easter
 - pragmatic-play/muertos-multiplier-megaways
 - pragmatic-play/john-hunter-and-the-book-of-tut-respin
 - pragmatic-play/floating-dragon-megaways

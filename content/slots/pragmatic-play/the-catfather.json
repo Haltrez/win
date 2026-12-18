@@ -7,7 +7,7 @@
   "maxWin": null,
   "releaseDate": "2016-05-01",
   "releaseDatePrecision": "month",
-  "reels": "3x5",
+  "reels": "5x3",
   "mechanics": [
     "paylines",
     "expanding-wilds",
@@ -32,14 +32,18 @@
       "description": "All free spins wins are multiplied by 4x."
     }
   ],
-  "review": "A 2016 nine-line game run by a gang of cats, with lines paying both ways so wins land more often.\n\nWild Night can randomly drop fully expanded wilds on any combination of reels 1, 2 and 3, and every free spins win is multiplied by 4x. The headline is the RTP: a huge 98.1%, one of the highest of any slot anywhere. An older game, but brilliant for long, low-stakes demo sessions.",
+  "review": "The Catfather is a Pragmatic Play slot from 2016 about a gang of mischievous cats, with lines that pay both ways and an unusually high printed RTP, and the free demo on this page runs the full game, so you can try it before you play for money.\n\nPragmatic Play calls it a 3×5, 9-line video slot. The studio writes rows before reels, so it plays as five reels with three rows and nine paylines. The twist is that those lines pay from left to right and from right to left, which gives each of the nine lines two directions in which to form a win.\n\nIn the base game, the Wild Night feature can strike at random. When it does, wilds appear fully expanded on any combination of reels one, two and three, filling those reels and helping wins form across the left side of the grid. Because the lines pay both ways, a win can also read back from the right towards those wild reels.\n\nThe Free Spins round keeps things simple: all wins during the feature are multiplied by 4x. The official page does not say how the free spins are triggered, how many you get or whether they retrigger, and it does not mention a bonus buy.\n\nPragmatic Play prints an RTP of 98.10%, matching our data, which is very high for a slot. The studio gives no volatility rating and no max win figure, so we don't list either. Keep in mind that RTP is a long-run average, and a short session can still land a long way from it in either direction.\n\nIt suits players who like small, classic line games and want a high long-run return. It is a weaker fit for anyone after large multipliers, modern cascades or detailed feature information.\n\n[Fonzo’s Feline Fortunes](/slots/pragmatic-play/fonzos-feline-fortunes) is a newer cat-themed game with random respins and a growing retrigger multiplier in free spins. [Mighty Kong](/slots/pragmatic-play/mighty-kong) comes from the same 2016 period but uses 50 lines and a choose-your-bonus round.\n\nThe honest downside is that the feature set is thin: one random wild feature and a flat 4x free spins multiplier, with the official page giving no detail on how the bonus is reached or how long it lasts.",
   "pros": [
-    "Excellent 98.10% RTP – among the highest published",
-    "Full game playable in the official free demo"
+    "98.10% RTP printed on the official page",
+    "All nine lines pay left to right and right to left",
+    "Wild Night can expand wilds on any combination of reels 1, 2 and 3",
+    "Every free spins win is multiplied by 4x"
   ],
   "cons": [
-    "No confirmed official max win figure",
-    "Short-session results can differ widely from the RTP"
+    "Only nine paylines",
+    "Official page doesn't explain how free spins trigger or how many you get",
+    "Flat 4x multiplier with no growth during the bonus",
+    "No volatility rating or max win published by the studio"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs9catz&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/the-catfather.webp",
@@ -49,8 +53,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

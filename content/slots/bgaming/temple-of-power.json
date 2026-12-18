@@ -34,15 +34,19 @@
       "description": "Including a Super Bonus starting from 10x."
     }
   ],
-  "review": "BGaming's answer to Gates of Olympus, made with Perfect Position: a pay-anywhere grid with Zeus watching every spin and a clear, transparent multiplier system.\n\nThere are four buy options, including a Bonus with 2x to 1,000x multipliers and a Super Bonus with 10x to 1,000x. Very high volatility, 15,000x max and 96.03% RTP. Free spins about once every 372 spins.",
+  "review": "Temple of Power is a BGaming slot released with Perfect Position that sends you up Mount Olympus, where Zeus watches every spin, and the free demo on this page lets you test its multiplier system before you put money on it.\n\nThere are no paylines. Eight or more matching symbols anywhere on the 6x5 grid win, and winning symbols tumble away so new ones can drop in for consecutive wins. Above the reels sit multipliers from ×2 to ×1,000 that update with every spin in the main game. Bolt symbols activate them, and the activated values accumulate and apply when a winning tumble happens; if the spin produces no win, they aren't added. That is the transparent multiplier system BGaming refers to: you can see what is on offer before the tumble resolves.\n\nFour Scatters with Zeus's face start the Bonus round, and five start the Super Bonus. In both, a progressive total multiplier grows as multipliers are applied, with values up to ×1,000, and the multipliers above the reels keep their values throughout the round instead of resetting each spin.\n\nWhere allowed, the buy menu is wide. You can buy the Bonus round with multipliers from ×2 to ×1,000, or the Super Bonus with ×10 to ×1,000. Power Spins put at least one Bolt or Scatter symbol with multipliers from ×50 to ×1,000 on each spin. Bonus Hunt raises the chance of the Super Bonus, and +300% Bonus Boost raises the chance of the regular Bonus.\n\nBGaming lists a 96.03% RTP, very high volatility and a 15,000x maximum multiplier, matching the stored data.\n\nIt suits players who like pay-anywhere tumbling games and want to see the multipliers before they land a win. It is not a game for small budgets or players who dislike long gaps between bonuses.\n\n[Clash of Gods Power Duel](/slots/bgaming/clash-of-gods-power-duel) is the other very high volatility mythology release with buyable modes, built on a 5x5 line grid with a 10,000x ceiling. [Olympus Trueways](/slots/bgaming/olympus-trueways) keeps Zeus but swaps pay-anywhere for Trueways, wild multipliers and Coin Respin jackpots.\n\nThe honest downside is that multipliers in the main game only count when a winning tumble follows, so a Bolt on a dead spin adds nothing.",
   "pros": [
-    "High 15,000x win ceiling",
-    "Full game playable in the official free demo"
+    "Pays anywhere for 8+ symbols on a 6x5 grid, with tumbles",
+    "Multipliers above the reels are visible before they apply",
+    "Multipliers keep their values throughout free spins",
+    "Super Bonus starts multipliers at ×10",
+    "High 15,000x ceiling"
   ],
   "cons": [
     "Very high volatility – long dry spells are normal",
-    "Bonus is rare (about 1 in 372 spins on average)",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)"
+    "Bolts on a spin without a win add nothing",
+    "Five buy and boost options take time to understand",
+    "Super Bonus needs five Scatters to trigger naturally"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/GatesOfPower/FUN?server=demo",
   "image": "/thumbs/bgaming/temple-of-power.webp",
@@ -51,8 +55,8 @@
     "https://bgaming.com/games/temple-of-power"
   ],
   "verified": true,
-  "lastVerified": "2026-11-23",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

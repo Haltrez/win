@@ -15,7 +15,8 @@
     "expanding-wilds",
     "hold-and-win",
     "respins",
-    "ante-bet"
+    "ante-bet",
+    "bonus-buy"
   ],
   "themes": [
     "history"
@@ -34,14 +35,19 @@
       "description": "Collect bonus symbols to progress."
     }
   ],
-  "review": "A 100-line football-fan game, with red and blue flares in the stands. Expanding wilds on reels 2, 3 and 4 cover everything except scatters and bonus symbols.\n\nThe Hold and Win tracks your progress with stars as you collect bonus symbols, and Chance x2 doubles your bonus odds. Medium-low volatility, 5,000x max and 97% RTP, with the bonus about once every 119 spins. Same base as Hot Chilli Bells 100.",
+  "review": "Ultras is a BGaming slot about football fans rather than football, with red and blue flares lighting up the stands as rival supporters face off, and the free demo on this page runs the complete game, so you can see the Hold and Win round and its star tracker before playing for money.\n\nThe stored data lists 100 paylines; BGaming's page doesn't print a line count or grid size. In the base game, Expanding Wilds on reels 2, 3 and 4 substitute for every symbol except Scatter and Bonus symbols, and three or more Scatters pay anywhere on the reels.\n\nSix or more Bonus symbols trigger the progressive Hold and Win Bonus game, which uses Bonus symbols only and starts with 3 respins. The symbols that triggered it lock in place with their own values. At the start, three random multipliers of ×2–5, ×10 or ×15 are placed in random cells, and a Bonus symbol landing on one of those cells has its value multiplied. Every new Bonus symbol resets the respins to 3, and the round ends when the grid is full or the respins run out. Above the grid, a star-shaped progress bar counts the collected Bonus symbols: at 15, all wins are multiplied by ×2, and at 20, by ×3.\n\nTwo optional extras change the cost. Chance ×2 slightly raises the bet and doubles the chance of hitting Bonus symbols and the Hold and Win game, and Buy Bonus purchases the Hold and Win round directly at a price shown in the pop-up. The two can't be used together.\n\nBGaming lists a 97.00% RTP, medium-low volatility and a 5,000x maximum multiplier, matching the stored data, with cash wins capped at €250,000.\n\nIt suits players who prefer respin bonuses to free spins and like a visible target to aim for. It is a poor fit for anyone who wants multipliers or features in the main game beyond the wilds.\n\n[Royal Beellion Hold & Win](/slots/bgaming/royal-beellion-hold-and-win) uses almost the same structure with bees: expanding wilds on reels 2–4, a progress bar, pre-placed cell multipliers and the same 5,000x ceiling. [Soccermania](/slots/bgaming/soccermania) is the site's other football game, a 3x3 penalty-shootout slot with very high volatility and a 1,059x ceiling.\n\nThe honest downside is that the big results depend on the progress bar: the ×2 and ×3 boosts only apply once 15 or 20 Bonus symbols are on the grid.",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "Lower volatility suits longer, steadier sessions",
-    "Bonus lands relatively often (about 1 in 119 spins on average)"
+    "High 97.00% RTP published by BGaming",
+    "Star progress bar multiplies all Hold and Win wins by ×2 at 15 symbols and ×3 at 20",
+    "Three pre-placed cell multipliers up to ×15 in the bonus",
+    "Expanding Wilds on reels 2, 3 and 4",
+    "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Base game offers little beyond wilds and scatter pays",
+    "The biggest bonus boosts need 15 or 20 Bonus symbols",
+    "Chance ×2 raises the stake on every spin",
+    "Line count isn't stated on the official page"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/Ultras/FUN?server=demo",
   "image": "/thumbs/bgaming/ultras.webp",
@@ -50,8 +56,8 @@
     "https://bgaming.com/games/ultras"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

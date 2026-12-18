@@ -35,14 +35,19 @@
       "description": "Doubles the odds of triggering free spins."
     }
   ],
-  "review": "Horse racing at a deliberate pace. Horse values collect on wilds, and golden bonus symbols build towards free spins, where the multipliers climb higher than usual.\n\nThere are three bonus versions to buy: Super (multipliers up to 10x), Mega (up to 25x) and Ultra (up to 100x). Medium volatility, 5,000x max and an excellent 97.2% RTP, with free spins about once every 177 spins. If you like collect games but find Big Bass too swingy, this is a calmer ride.",
+  "review": "Derby Rush is a BGaming slot set at the race track, built around Horse symbols with cash values, and the free demo on this page runs the complete game, so you can see how the free spins multiplier ladder works before you play for money.\n\nThe stored data lists 20 paylines. Horse symbols come in three tiers: Blue worth ×0.5–0.75, Purple ×1–1.5 and Red ×2.5–5 of the bet. In the main game they can appear on any reel, and three or more on a payline pay their total value. A spin counter on the right of the board tracks how many spins you have played. Wilds don't appear in the main game at all.\n\nThree, four or five Bonus symbols trigger the Super Bonus with 10, 15 or 20 free spins. Here Wilds join the reels, substitute for everything except Bonus and Horse symbols, and collect the total value of all Horse symbols on reels 2–5. Every fourth Wild adds 10 extra free spins and a multiplier that applies to the total win of each free spin: first ×2, then ×3 and finally ×10. The extra spins play out after the first 10.\n\nWhere allowed, Buy Bonus offers three versions: Super Bonus with multipliers up to ×10, Mega Bonus up to ×25 and Ultra Bonus up to ×100. The higher two are only reachable by buying. Chance ×2 slightly raises the bet to improve the odds of free spins, and it can't be combined with Buy Bonus.\n\nBGaming lists a 97.20% RTP, medium volatility and a 5,000x maximum multiplier, matching the stored data, with cash wins capped at €250,000.\n\nIt suits players who like Wild-collect bonuses and want a high published RTP with a middle-of-the-road volatility rating. It is a weaker fit for anyone who wants action in the base game, where Horse line pays are the only extra.\n\n[Grand Buffalo Hold and Win](/slots/bgaming/grand-buffalo-hold-and-win) shares the Chance ×2 and Buy Bonus options and the 5,000x ceiling, but adds a Coin Respin round and high volatility. [Big Bucks Saloon](/slots/bgaming/big-bucks-saloon) is another 20-line BGaming game with sticky-wild free spins and a 10,000x ceiling.\n\nThe honest downside is that the naturally triggered bonus tops out at ×10, while the ×25 and ×100 ladders sit behind the Buy Bonus.",
   "pros": [
-    "Excellent 97.20% RTP – among the highest published",
+    "High 97.20% RTP published by BGaming",
+    "Every fourth Wild adds 10 spins and lifts the multiplier to ×2, ×3 and ×10",
+    "Horse symbols pay in the main game when three land on a line",
+    "Three buyable bonus tiers with multipliers up to ×100",
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the RTP"
+    "Wilds only appear during free spins",
+    "Mega and Ultra bonuses can only be bought",
+    "Natural bonus multipliers stop at ×10",
+    "Chance ×2 raises the stake on every spin"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/DerbyRush/FUN?server=demo",
   "image": "/thumbs/bgaming/derby-rush.webp",
@@ -51,8 +56,8 @@
     "https://bgaming.com/games/derby-rush"
   ],
   "verified": true,
-  "lastVerified": "2026-11-10",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

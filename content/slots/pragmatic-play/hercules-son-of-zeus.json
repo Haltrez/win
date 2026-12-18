@@ -7,7 +7,7 @@
   "maxWin": null,
   "releaseDate": "2016-12-01",
   "releaseDatePrecision": "month",
-  "reels": "4x5",
+  "reels": "5x4",
   "mechanics": [
     "paylines",
     "free-spins",
@@ -30,13 +30,18 @@
       "description": "Each scatter during the bonus adds one free spin."
     }
   ],
-  "review": "One of Pragmatic's older games – a 4x5, 50-line grid where Hercules is stacked on every reel and pays from just two symbols, so mid-sized wins across several lines come fairly often.\n\nThree Zeus symbols give free spins, where wilds are added to reels 2, 3 and 4 before each spin and every scatter adds a spin. Note the RTP is a noticeably lower 95.19%. Mostly interesting if you like older, line-heavy designs.",
+  "review": "Hercules Son of Zeus is a Pragmatic Play slot from the studio's older catalogue that stacks the Greek hero on every reel and adds wilds to the middle of the grid during free spins, and the free demo on this page runs the full game, so you can try it before you play for money.\n\nPragmatic Play describes it as a 4×5, 50-line video slot. The studio writes rows before reels, so it plays as five reels with four rows and 50 paylines. Hercules himself is stacked on all reels and pays from just two symbols upward, which means a column of the hero can touch many lines at once. The rest of the base game is ordinary line play; the official page lists no base game feature beyond the stacked hero.\n\nThree Zeus symbols award the Free Spins round. Before every free spin, wilds are added to reels two, three and four, so each spin in the bonus starts with extra help in the middle of the grid. Each scatter that lands during the round adds one more free spin, so the bonus can extend itself one spin at a time. The official page does not state how many free spins the round starts with, and it mentions no multiplier and no bonus buy.\n\nPragmatic Play prints an RTP of 95.19%, matching our data. That is on the low side for a slot and adds to the long-run cost of play. The studio gives no volatility rating and no max win figure, so we don't list either.\n\nIt suits players who like older, line-heavy designs with a simple, readable bonus. It is a weaker fit for anyone chasing multipliers or large published win ceilings, since neither appears on the official page.\n\n[Mighty Kong](/slots/pragmatic-play/mighty-kong) comes from the same era with the same 50-line layout, but uses an expanding middle-reel wild and a choose-your-bonus free spins round with multipliers. [Juicy Fruits](/slots/pragmatic-play/juicy-fruits) also has 50 paylines, but on a 5x5 grid with wilds that grow during free spins.\n\nThe honest downside is the below-average RTP: with no multiplier described in the bonus, there is little in the feature to offset the higher long-run cost, and the added wilds on three reels are the only extra the free spins bring.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Hercules is stacked on all reels and pays from two symbols",
+    "Wilds added to reels 2, 3 and 4 before every free spin",
+    "Each scatter in the bonus adds one more free spin",
+    "50 paylines on a five-reel, four-row grid"
   ],
   "cons": [
     "Below-average 95.19% RTP",
-    "No confirmed official max win figure"
+    "No multiplier described in the free spins",
+    "Official page doesn't say how many free spins the round starts with",
+    "No volatility rating or max win published by the studio"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs50hercules&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/hercules-son-of-zeus.webp",
@@ -46,8 +51,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

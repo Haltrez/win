@@ -15,7 +15,8 @@
     "paylines",
     "money-collect",
     "hold-and-win",
-    "multipliers"
+    "multipliers",
+    "jackpot"
   ],
   "themes": [
     "gems",
@@ -31,18 +32,23 @@
       "description": "Collect symbols gather the coin values on screen."
     },
     {
-      "name": "Frequent bonuses",
-      "description": "Features arrive about once every 36 spins."
+      "name": "Fixed jackpots",
+      "description": "Combined Bonus rounds can award one of five fixed jackpots."
     }
   ],
-  "review": "Gems and coins on a pay-on-line grid, with three diamond chests hanging above the reels. Collectors sweep up coin values below.\n\nThree diamond-triggered bonus games are on offer, and if two or more trigger at once they combine into one bigger bonus. The main draw is how often stuff happens – the bonus comes round roughly once every 36 spins on average. Medium-low volatility, a 3,000x cap and 96% RTP. A good one if you hate waiting for features. Follows on from Jewel Boom Super Drop.",
+  "review": "Bling Blitz Diamond Drop is a BGaming slot that packs gems, coins and three diamond-triggered bonus games onto a compact 3x3 grid, and the free demo on this page runs the complete game, so you can see how the bonuses combine before you play for money.\n\nBGaming calls it an EZreel pay-on-line game: wins come from matching symbols on a single horizontal line. Coin symbols land on all reels with instant wins of up to ×10, and three base-game Collectors gather them with a random win multiplier of up to ×100. The Collector's colour sets how many Super Spins follow: Gold gives 3, Silver 2 and Bronze 1. During Super Spins, extra multipliers can land on reels 1 and 3 and are added to the current collector multiplier.\n\nAbove the reels sit Blue, Red and Green Diamonds, each able to trigger a different bonus game. In Hold'n'Win Spins, every position on the 3x3 grid spins individually, Coins worth up to ×100 stick when they land in free spaces, and random Cell Multipliers can appear. Colossal Spins extend the playing field so a Colossal 3x3 Coin can land, and any Coin fully or partly in view pays. Jackpot Spins offer five fixed jackpots: Mini ×25, Minor ×50, Major ×100, Mega ×200 and Max ×1,000. Landing two or more different Diamonds in one spin can start a Combined Bonus, where a Jackpot Wheel can also award one of the five jackpots.\n\nBGaming lists a 96.00% RTP, medium-low volatility and a 3,000x maximum multiplier, matching the stored data, with cash wins capped at €300,000. The official page mentions no bonus buy.\n\nIt suits players who like small grids with plenty of side features and want a game where the base spin can turn into a collect sequence. It is a poor fit for anyone looking for classic free spins.\n\n[Bling Blitz Power Nudge](/slots/bgaming/bling-blitz-power-nudge) keeps the Bronze, Silver and Gold Collectors but adds a nudging middle reel and a prize ladder, with medium-high volatility and a 2,500x ceiling. [HOT ROCKET 5x 3x 2x](/slots/bgaming/hot-rocket-5x-3x-2x) uses the same five jackpot values on a nine-line stepper.\n\nThe honest downside is the single line: ordinary symbol wins only count on the single horizontal line, so much of the game's value sits in Collectors and Diamonds.",
   "pros": [
-    "Lower volatility suits longer, steadier sessions",
-    "Bonus lands relatively often (about 1 in 36 spins on average)",
-    "Second route to big wins via respins or jackpots"
+    "Three Diamond bonus games that can merge into a Combined Bonus",
+    "Collectors with win multipliers up to ×100 and up to 3 Super Spins",
+    "Five fixed jackpots up to ×1,000",
+    "Medium-low volatility rating from BGaming",
+    "Full game playable in the official free demo"
   ],
   "cons": [
-    "Short-session results can differ widely from the RTP"
+    "Only one win line on a 3x3 grid",
+    "Base-game Coins are worth at most ×10",
+    "No free spins or bonus buy on the official page",
+    "3,000x ceiling is modest next to many BGaming releases"
   ],
   "demoUrl": "https://demo.bgaming-network.com/play/BlingBlitzDiamondDrop/FUN?server=demo",
   "image": "/thumbs/bgaming/bling-blitz-diamond-drop.webp",
@@ -51,8 +57,8 @@
     "https://bgaming.com/games/bling-blitz-diamond-drop"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

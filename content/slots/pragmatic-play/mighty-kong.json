@@ -7,7 +7,7 @@
   "maxWin": null,
   "releaseDate": "2016-05-01",
   "releaseDatePrecision": "month",
-  "reels": "4x5",
+  "reels": "5x4",
   "mechanics": [
     "paylines",
     "expanding-wilds",
@@ -32,13 +32,17 @@
       "description": "Select up to 40 free spins or multipliers up to 8x."
     }
   ],
-  "review": "A 2016 50-line game about a giant gorilla. A wild landing on the middle reel expands to fill it, hitting lots of lines.\n\nThe free spins let you choose your bonus – up to 40 spins or multipliers up to 8x – so you trade spins against multiplier size. The RTP is a low 94%, so it's more expensive to play over time. Mostly interesting for the choose-your-bonus idea.",
+  "review": "Mighty Kong is a Pragmatic Play slot from 2016 that sends you into a giant gorilla's lair, with an expanding wild on the middle reel and a free spins round where you choose your own setup, and the free demo on this page runs the full game, so you can try each option before you play for money.\n\nPragmatic Play describes it as a 4×5, 50-line video slot. The studio writes rows before reels, so it plays as five reels with four rows and 50 paylines. In the base game, a wild that lands on the middle reel expands to fill the whole reel. With 50 lines running across a four-row grid, a full wild reel in the centre can contribute to many lines at once.\n\nThe bonus is a Free Spins round in which Mighty Kong takes you on a journey around the world. You select your own setup, with up to 40 free spins or a multiplier of up to 8x available, so the choice is between many spins at a small multiplier or fewer spins at a bigger one. The official page does not say what triggers the round, list each individual option or mention retriggers, and it does not mention a bonus buy.\n\nPragmatic Play prints an RTP of 94.00%, matching our data. That is low for a slot, and it means the game costs more to play over the long run than one with a higher return. The studio gives no volatility rating and no max win figure, so we don't list either.\n\nIt suits players who like old-style 50-line games and the control of picking their own free spins setup. It is a weaker fit for anyone who puts long-run return first, given the low RTP.\n\n[Hercules Son of Zeus](/slots/pragmatic-play/hercules-son-of-zeus) shares the four-row, 50-line layout but adds wilds to three reels before every free spin instead of offering a choice. [5 Lions](/slots/pragmatic-play/5-lions) uses the same pick-your-bonus idea with wild multipliers of up to 40x and an extra row in free spins.\n\nThe honest downside is the RTP: 94.00% is low by modern standards, and a single expanding wild plus a choice of free spins setups is not much feature depth to set against it.",
   "pros": [
-    "Full game playable in the official free demo"
+    "Middle-reel wild expands to fill the whole reel",
+    "Choose your bonus: up to 40 free spins or up to an 8x multiplier",
+    "50 paylines on a five-reel, four-row grid"
   ],
   "cons": [
-    "Below-average 94.00% RTP",
-    "No confirmed official max win figure"
+    "Low 94.00% RTP",
+    "Official page doesn't say how free spins trigger or list each option",
+    "Multiplier tops out at 8x",
+    "No volatility rating or max win published by the studio"
   ],
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs50kingkong&lang=en&cur=USD&jurisdiction=99",
   "image": "/thumbs/pragmatic-play/mighty-kong.webp",
@@ -48,8 +52,8 @@
     "In-game information screens (official demo)"
   ],
   "verified": true,
-  "lastVerified": "2026-11-09",
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

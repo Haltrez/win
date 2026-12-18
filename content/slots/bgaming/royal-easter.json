@@ -8,7 +8,7 @@
   "releaseDate": "2026-03-26",
   "releaseDatePrecision": "day",
   "reels": "5x3",
-  "winType": "243 paylines",
+  "winType": "243 ways",
   "hitRate": 7.05,
   "bonusRate": 241.9,
   "mechanics": [
@@ -36,17 +36,20 @@
       "description": "Buy the free spins directly or raise the chance of scatters landing."
     }
   ],
-  "review": "Royal Easter is a low-volatility BGaming slot set in a palace garden, with Fabergé eggs hidden among emerald grass on a familiar 5x3 grid with 243 ways to win. BGaming lists a 97% RTP, a 7.05 hit rate and a 500x maximum win, so the pace is steady rather than dramatic. Up to five x2 Multiplier symbols can appear on a single spin and stack together to lift payouts.\n\nFree spins switch to pay-anywhere wins, where symbols pay regardless of position. They can be triggered naturally, bought through the Buy Bonus, or made more likely with the Chance x2 option that raises the odds of landing scatters. Play the free demo to judge the rhythm; this is a slot for players who prefer frequent small wins and a refined look over max-win chasing.",
+  "review": "Royal Easter is a BGaming slot that hides Fabergé eggs among the emerald grass of a palace garden, and the free demo on this page runs the complete game, so you can see how the ×2 Multiplier symbols stack before you play for money.\n\nIt runs on a 5x3 grid, and BGaming's FAQ mentions 243 ways to win. The studio says the game was built with portrait mode in mind, so it fits phone screens. The main extra in the base game is the Multiplier symbol. It can appear anywhere on the reels and applies ×2 to the win, and when several land on one spin they are summed. Up to five can appear in a single spin.\n\nScatters can land anywhere, with a limit of one per reel. Three, four or five Scatters trigger 7, 10 or 15 Free Spins, and three or more Scatters in one spin during the round retrigger the feature. The official page doesn't describe any extra mechanics inside the free spins beyond that retrigger.\n\nTwo optional extras are listed. Chance ×2 slightly raises the bet and doubles the chance of landing Scatters. Where allowed, Buy Bonus purchases the Free Spins, and BGaming says the next spin after the purchase brings three or more Scatters to the reels. The two features can't be active at the same time.\n\nBGaming lists a 97.00% RTP, low volatility and a 500x maximum multiplier, matching the stored data, with cash wins capped at €250,000.\n\nIt suits players who want a calm classic slot with a high published RTP and simple rules. It is a poor fit for anyone chasing large single wins, because the ceiling is low by modern standards.\n\n[Lucky Lady’s Clover](/slots/bgaming/lucky-ladys-clover) is another low-volatility BGaming classic on nine lines with a gamble round, and it lists a much higher 10,000x ceiling. [Princess Royal](/slots/bgaming/princess-royal) keeps the royal theme with a 2x wild, 15 tripled free spins, high volatility and a 9,000x ceiling.\n\nThe honest downside is the 500x cap: even a bonus with several Multiplier symbols landing can't pay more than that, so the game trades upside for a steady, low-volatility rhythm.",
   "demoUrl": "https://demo.bgaming-network.com/play/RoyalEaster/FUN?server=demo",
   "pros": [
-    "Excellent 97.00% RTP – among the highest published",
-    "Lower volatility suits longer, steadier sessions",
-    "Full game playable in the official free demo"
+    "High 97.00% RTP published by BGaming",
+    "Low volatility rating from the studio",
+    "Up to five ×2 Multiplier symbols per spin, summed together",
+    "Free spins retrigger on three or more Scatters",
+    "Designed for portrait play on phones"
   ],
   "cons": [
-    "Modest 500x max win",
-    "Bonus buy is costly and banned in some markets (e.g. Great Britain)",
-    "Short-session results can differ widely from the long-term average"
+    "Low 500x maximum multiplier",
+    "Official page describes no extra free spins features beyond the retrigger",
+    "Chance ×2 raises the stake on every spin",
+    "Scatters are limited to one per reel"
   ],
   "image": "/thumbs/bgaming/royal-easter.webp",
   "related": [],
@@ -54,8 +57,8 @@
     "https://bgaming.com/games/royal-easter"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-11-23",
   "author": "editorial-team"
 }

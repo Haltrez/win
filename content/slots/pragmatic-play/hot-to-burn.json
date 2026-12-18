@@ -4,7 +4,7 @@
   "provider": "pragmatic-play",
   "rtp": 96.71,
   "volatility": null,
-  "maxWin": null,
+  "maxWin": 1000,
   "releaseDate": "2020-04-01",
   "releaseDatePrecision": "month",
   "reels": "5x3",
@@ -29,15 +29,19 @@
       "description": "Wins can reach up to 1,000x the stake."
     }
   ],
-  "review": "Hot to Burn is a nostalgic 5x3 slot from Pragmatic Play, filled with retro fruit symbols and aimed at players who prefer the basics. Matching fruits across the grid lands wins, and the maximum is 1,000x the stake.\n\nThe main extra is the star scatter. Three to five stars pay anywhere on the grid, so they count wherever they fall rather than needing a line. No bonus round is described on the official page, which makes this the plainest entry in the Hot to Burn family next to the Extreme and Hold and Spin editions. RTP is 96.71%. The Hot to Burn slot suits classic-slot fans who want quick, uncomplicated spins, and the free demo is a good way to judge whether that pace works for you.",
+  "review": "Hot to Burn is a Pragmatic Play slot built as a nostalgic fruit machine, and the free demo on this page runs the full game, so you can check whether its stripped-back pace suits you before you play for money.\n\nThe official page describes a classic 5×3 grid filled with retro fruit symbols. Wins come from matching those fruits on the grid, and the page lists only one extra on top: star scatters. Three, four or five stars pay out anywhere across the reels, so they count wherever they fall instead of needing to sit on a line. There is no free spins round, respin feature, multiplier or bonus buy in the official description, and our data lists none either, so every spin is settled on its own.\n\nThat simplicity is the point of the game. With no bonus round to chase, the highs come from a strong line of fruit or a full set of stars, and nothing carries over from one spin to the next. The official page doesn't publish the number of paylines, so check the paytable in the demo before you play for money.\n\nPragmatic Play lists the RTP at 96.71%, which matches our data. The studio publishes no volatility rating. Its page does state a ceiling, though: you can win up to 1,000x the stake on every spin, and the page calls this the game's maximum win.\n\nIt suits players who want a quick, uncomplicated fruit slot and don't miss bonus rounds. It is a poor fit for anyone who wants free spins, collect features or a high ceiling, because 1,000x is modest next to most of the studio's feature-led games.\n\nWithin the same family, [Hot to Burn Extreme](/slots/pragmatic-play/hot-to-burn-extreme) adds 40 lines and a free spins round triggered by three to five scatters, with a listed max win of 5,000x. [Hot to Burn Hold and Spin](/slots/pragmatic-play/hot-to-burn-hold-and-spin) goes further, with sticky money symbols, respins and a money wheel, and a listed max win of 20,000x. This original is the plainest of the three.\n\nThe honest downside is that there is nothing to build toward: with no feature beyond scatter pays, a run without a strong line or a set of stars has nothing else to offer.",
   "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5hotburn&lang=en&cur=USD&jurisdiction=99",
   "pros": [
-    "Above-average 96.71% RTP",
-    "Full game playable in the official free demo"
+    "Above-average 96.71% RTP confirmed on the official page",
+    "Star scatters pay anywhere on the grid, not just on lines",
+    "Official page states a clear 1,000x maximum win",
+    "Very easy to follow: fruit lines and scatters only"
   ],
   "cons": [
-    "Pragmatic Play doesn't publish a volatility rating for this game",
-    "Short-session results can differ widely from the long-term average"
+    "No free spins, respins or multipliers of any kind",
+    "Modest 1,000x ceiling",
+    "Pragmatic Play doesn't publish a volatility rating",
+    "Number of paylines isn't stated on the official page"
   ],
   "image": "/thumbs/pragmatic-play/hot-to-burn.webp",
   "related": [
@@ -48,8 +52,8 @@
     "https://www.pragmaticplay.com/en/games/hot-to-burn-slot/"
   ],
   "verified": true,
-  "lastVerified": "2026-12-13",
-  "updatedAt": "2026-12-13",
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-12-08",
   "author": "editorial-team"
 }
