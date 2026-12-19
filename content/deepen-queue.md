@@ -8,6 +8,19 @@ classics.
 ## Next
 (then the most-visited slot pages not done yet)
 
+## Done – 2026-12-19
+- big-time-gaming/bonanza-megaways
+- big-time-gaming/extra-chilli
+- big-time-gaming/white-rabbit
+- blueprint-gaming/fishin-frenzy
+- netent/dead-or-alive-2
+- netent/gonzos-quest
+- netent/starburst
+- push-gaming/big-bamboo
+- push-gaming/jammin-jars
+- push-gaming/razor-shark
+- relax-gaming/money-train-3
+
 ## Done – 2026-12-18
 - wazdan/15-coins-grand-diamond-edition
 - wazdan/eggs-of-fortune

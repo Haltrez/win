@@ -2,7 +2,7 @@
   "slug": "extra-chilli",
   "name": "Extra Chilli",
   "provider": "big-time-gaming",
-  "rtp": 96.82,
+  "rtp": 96.41,
   "volatility": "high",
   "maxWin": 20000,
   "releaseDate": "2018-05-15",
@@ -32,13 +32,18 @@
       "description": "Option to buy the bonus at a price that drops over time (where available)."
     }
   ],
-  "review": "Bonanza's spicy follow-up, with one big decision: when free spins trigger, you can gamble them on a wheel for more. Unlimited multipliers are still the core.\n\nIn the base game it plays like most Megaways – lots of small cascades, the odd decent hit when chillies line up, and long gaps between bonuses. The gamble can turn 8 spins into 24, but a miss loses the bonus completely. Try both ways in demo. High volatility, 20,000x max and a strong 96.82% RTP.",
+  "review": "Extra Chilli is a Big Time Gaming slot that moves the Bonanza formula to a Mexican market full of hot peppers, and there is no free demo on this page yet, so this review sticks to what the studio's official page and our stored data say.\n\nThe layout is classic Megaways: six reels that change height on every spin, with up to 117,649 ways to win according to Big Time Gaming. The studio says the game turns Bonanza on its head by shifting the tension from the reels stopping to the final positions of the extra reel, and it lists Dual Reactions among the features, so winning symbols are removed and replaced in a chain of cascades.\n\nTwo features set it apart. Feature Drop, in the studio's words, lets the player trigger the feature at any time, so you can buy your way into the bonus instead of waiting for it. The Free Spins Gamble is the bigger decision: when the bonus lands you can gamble for more spins, up to 24 in total. Big Time Gaming says the first gamble is a straight 50/50, every gamble after that is tilted 60/40 in the player's favour, and the free spins are locked in on the penultimate gamble. Inside the bonus, the studio confirms an unlimited multiplier, which is the reason to gamble for extra spins at all.\n\nThe numbers need care. Big Time Gaming's page prints an RTP range of 96.15% to 96.41%, depending on the version a casino runs, which is lower than the figure in our data. Volatility and maximum win are not on the official page; our data lists high volatility and a 20,000x maximum.\n\nIt suits players who enjoy making a call: gamble for a longer bonus, or take the spins you have. If you dislike the idea of risking a bonus you have already triggered, you can simply decline the gamble, but the game is built around it.\n\nCompared with [Bonanza Megaways](/slots/big-time-gaming/bonanza-megaways), the core is the same, but Bonanza has no gamble and a listed 10,000x maximum. [White Rabbit Megaways](/slots/big-time-gaming/white-rabbit) uses the same Feature Drop idea with reels that grow during the bonus.\n\nThe honest downside is the gamble itself: the first step is a coin flip by the studio's own description, so it can cost you spins.",
   "pros": [
-    "High default RTP",
-    "Gamble-for-more-spins choice"
+    "Free Spins Gamble can raise the bonus to 24 spins",
+    "Studio says gambles after the first are tilted 60/40 in the player's favour",
+    "Feature Drop lets you trigger the bonus at any time",
+    "Unlimited free spins multiplier confirmed by Big Time Gaming"
   ],
   "cons": [
-    "Gamble wheel can lose the bonus entirely"
+    "First gamble is a straight 50/50, so it can cost spins",
+    "Official RTP range of 96.15% to 96.41% is below our stored figure",
+    "No free demo on this page yet",
+    "Volatility and max win are not published on the studio's page"
   ],
   "related": [
     "bonanza-megaways",
@@ -50,8 +55,8 @@
     "Provider game sheet / in-game info screen (verify before launch)"
   ],
   "verified": false,
-  "lastVerified": null,
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

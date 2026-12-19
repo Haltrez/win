@@ -2,17 +2,18 @@
   "slug": "dead-or-alive-2",
   "name": "Dead or Alive 2",
   "provider": "netent",
-  "rtp": 96.82,
+  "rtp": 96.8,
   "volatility": "very-high",
   "maxWin": 111111,
-  "releaseDate": "2019-04-01",
+  "releaseDate": "2019-04-23",
   "reels": "5x3",
   "paylines": "9",
   "mechanics": [
     "paylines",
     "free-spins",
     "sticky-wilds",
-    "multipliers"
+    "multipliers",
+    "bonus-buy"
   ],
   "themes": [
     "western"
@@ -24,15 +25,18 @@
       "description": "Old Saloon (sticky wilds), Train Heist (multipliers) and High Noon Saloon (wild multipliers) each have different volatility."
     }
   ],
-  "review": "The western legend that set the bar for sticky-wild bonuses. There are three free spins modes to choose from, and the famous one is the High Noon Saloon – sticky wilds with multipliers, where the 111,111x max lives.\n\nIt's brutal: very few spins pay well and most bonuses are forgettable. But when High Noon lands right, it's one of the most memorable bonuses in slots. Very high volatility, 96.82% RTP. A classic for a reason.",
+  "review": "Dead or Alive 2 is a NetEnt slot that returns to the Wild West with outlaw wilds and three different free spins modes, and there is no free demo on this page yet, although NetEnt's official game page has its own Demo button.\n\nThe base game is compact: five reels, three rows and nine paylines, with the five outlaws acting as wilds that substitute for all paying symbols. Scatters pay anywhere, and NetEnt lists the scatter wins as 2x the bet for two, 4x for three, 25x for four and 2,500x for five.\n\nThree or more scatters start the free spins with 12 initial spins, and you choose one of three modes. Old Saloon applies a 2x win multiplier to every win, makes wilds sticky, and adds 5 more spins when two sticky wilds appear. High Noon Saloon also uses sticky wilds, but two wilds on the same reel turn into double multiplier wilds and three into triple multiplier wilds; a sticky wild on each reel adds 5 spins. Train Heist fills a progress bar one step per wild, raising the win multiplier up to 16x, and reaching 16 steps adds 5 more spins. NetEnt's page also lists a feature buy-in.\n\nThe numbers on the official page are worth reading closely. NetEnt prints a 96.8% RTP and a 30% hit frequency, and shows volatility on a meter rather than in words; we rate it very high. Its text says wins can reach 100,000x the bet and ties that figure to Train Heist, while the stats panel shows a 1,600x max payout. The 111,111x maximum in our data does not appear on NetEnt's page, so treat it with caution.\n\nIt suits patient players who like choosing how to take their risk and accept a base game built on just nine lines. It is a poor fit for anyone who wants regular action or a busy base game.\n\n[Wanted Dead or a Wild](/slots/hacksaw-gaming/wanted-dead-or-a-wild) also offers several western-themed free spins bonuses, with a listed 12,500x maximum and high volatility, while [Tombstone RIP](/slots/nolimit-city/tombstone-rip) goes much further on risk, with very high volatility and a 300,000x listed maximum.\n\nThe honest downside is the ceiling: NetEnt's own page gives two different maximums, so the game's true top prize is hard to pin down.",
   "pros": [
-    "111,111x max win",
-    "Three bonus choices",
-    "High RTP"
+    "Choice of three free spins modes with different multiplier rules",
+    "Scatter pays up to 2,500x for five scatters",
+    "Feature buy-in listed by NetEnt",
+    "NetEnt states wins up to 100,000x in Train Heist"
   ],
   "cons": [
-    "Extremely volatile",
-    "Only 9 paylines"
+    "Only nine paylines, so the base game is thin",
+    "NetEnt's page shows conflicting max payout figures (1,600x and 100,000x)",
+    "Our stored 111,111x is not confirmed by the studio",
+    "No free demo on this page yet"
   ],
   "related": [
     "wanted-dead-or-a-wild",
@@ -44,8 +48,8 @@
     "Provider game sheet / in-game info screen (verify before launch)"
   ],
   "verified": false,
-  "lastVerified": null,
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

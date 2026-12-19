@@ -11,7 +11,8 @@
   "mechanics": [
     "paylines",
     "free-spins",
-    "money-collect"
+    "money-collect",
+    "gamble"
   ],
   "themes": [
     "fishing"
@@ -23,13 +24,20 @@
       "description": "In free spins the fisherman collects fish values."
     }
   ],
-  "review": "The original UK fishing-collect game – the one that inspired the whole genre, Big Bass Bonanza included. Ten fixed lines and simple symbols, so every spin is easy to read.\n\nThree or more scatters start free spins, and the fun is waiting for the fisherman to land alongside fish carrying cash values. Plenty of sequels have added more features, but this is where it all started. Medium volatility, so wins come more often than in the swingy sequels. 5,000x max, 96.12% RTP.",
+  "review": "Fishin' Frenzy is a Blueprint Gaming slot that started the fisherman-collects-the-fish idea, and there is no free demo on this page yet, although Blueprint's official game page has its own demo preview for mobile and desktop.\n\nBlueprint describes it as a 10 pay line European casino style slot with free spins and a gamble. The grid is five reels by three rows with those ten lines, so a spin is easy to read even if you have never played it.\n\nThe bonus is the whole point. Three or more scatter symbols in view award up to 20 free games, according to Blueprint. During those free games, any fisherman in view catches the fish and nets the value on their tags as extra wins. The tension comes from waiting for the fisherman to land on the same spin as fish carrying good values. Outside the bonus, Blueprint offers a red/black card gamble after each winning spin, which can double a win or lose it.\n\nOn the numbers, Blueprint lists several versions: the standard game at 96.12%, which matches our data, and lower versions at 94%, 93%, 92% and 90%, so the RTP depends on which one a casino runs. The listed bet range is £0.20 to £500. Our data rates the game medium volatility, but the volatility meter on Blueprint's page shows all five of five dots filled, so the studio itself places it at the top of its own scale. The 5,000x maximum in our data is not printed on the official page.\n\nIt suits players who want a simple, line-based game with one clear bonus to aim for. Anyone who wants modern extras such as multipliers, a feature buy or a busy base game will find it bare.\n\nThe obvious comparison is [Big Bass Bonanza](/slots/pragmatic-play/big-bass-bonanza), which uses the same fisherman collect on a 5x3 grid with 10 lines but adds a retrigger ladder with multipliers and lists a 2,100x maximum.\n\nThe honest downside is that almost all of the game's value sits in the free games, and the base game offers little beyond line wins and the card gamble.",
   "pros": [
-    "The original fishing collect slot",
-    "Medium volatility"
+    "The original fisherman-collects-fish bonus",
+    "Up to 20 free games from three or more scatters",
+    "Optional red/black card gamble after each win",
+    "Standard 96.12% version confirmed by Blueprint",
+    "Simple 10-line layout that is easy to read"
   ],
   "cons": [
-    "Very basic"
+    "Lower RTP versions down to 90% exist",
+    "Blueprint's own meter rates volatility at five of five dots",
+    "No free demo on this page yet",
+    "Base game has little beyond line wins",
+    "5,000x max win is not printed on the official page"
   ],
   "related": [
     "big-bass-bonanza",
@@ -41,8 +49,8 @@
     "Provider game sheet / in-game info screen (verify before launch)"
   ],
   "verified": false,
-  "lastVerified": null,
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

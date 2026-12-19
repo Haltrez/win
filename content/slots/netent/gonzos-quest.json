@@ -4,8 +4,8 @@
   "provider": "netent",
   "rtp": 95.97,
   "volatility": "medium",
-  "maxWin": 2500,
-  "releaseDate": "2011-06-01",
+  "maxWin": 2200,
+  "releaseDate": "2010-03-15",
   "reels": "5x3",
   "paylines": "20",
   "mechanics": [
@@ -29,14 +29,18 @@
       "description": "Free spins where the avalanche multiplier goes up to 15x."
     }
   ],
-  "review": "The explorer who made cascading reels popular, long before tumble slots were everywhere. Each avalanche in a row raises the multiplier – up to 5x in the base game and 15x in Free Falls – so long chains are where the real wins come from.\n\nFree Falls trigger on three gold symbols on the first three reels and can retrigger. Medium volatility makes it easy-going for long demo sessions. The 95.97% RTP is lower than many modern games. A great way to understand cascade multipliers.",
+  "review": "Gonzo's Quest is a NetEnt slot built on a stonework grid of tumbling rocks, with the explorer Gonzo doing his trademark moonwalk after big wins, and there is no free demo on this page yet, although NetEnt's official game page has its own Demo button.\n\nThe grid is five reels by three rows with 20 paylines, but the game does not spin in the normal way. NetEnt's Avalanche feature drops the symbols into place, and when a payline wins, the winning symbols explode and new ones fall into the gaps. Each avalanche in a row raises the win multiplier by one, up to 5x in the main game, and a non-winning drop resets it. Wilds arrive as stone blocks and, unusually, can also stand in for the Free Fall scatters.\n\nThree Free Fall scatters on reels one, two and three start the Free Fall feature with 10 free spins. The multiplier ladder is bigger here, with a maximum of 15x, and more scatters during the round retrigger extra spins. That higher ladder is where the large wins come from: a long chain of avalanches during Free Falls is the game at its best. NetEnt's page does not list a feature buy.\n\nOn the numbers, NetEnt prints a 95.97% RTP, which matches our data, medium volatility, and a 41% hit frequency. Its stats panel lists a 2,200x max payout. The bet range on the page runs from €0.20 to €50.\n\nIt suits players who want a medium-risk game with one clear mechanic and a bonus that is easy to follow. If you are after a huge ceiling or a feature buy, look elsewhere.\n\n[Starburst](/slots/netent/starburst) is NetEnt's other evergreen classic and is simpler still, with expanding wilds and respins instead of a free spins round. [Bonanza Megaways](/slots/big-time-gaming/bonanza-megaways) takes the cascading idea further, with a free spins multiplier that has no upper limit and a listed 10,000x maximum at high volatility.\n\nThe honest downside is the RTP: at 95.97% it sits below many newer games, and the capped multipliers limit how far a lucky bonus can go.",
   "pros": [
-    "Historic, influential design",
-    "Medium volatility"
+    "Avalanche multiplier rises with each cascade, up to 5x in the main game",
+    "Free Falls raise the multiplier ladder to 15x",
+    "Wilds can substitute for Free Fall scatters",
+    "NetEnt publishes a 41% hit frequency and medium volatility"
   ],
   "cons": [
-    "Below-average RTP",
-    "Dated"
+    "95.97% RTP is below many newer slots",
+    "Capped multipliers and a 2,200x official max payout",
+    "No feature buy listed on NetEnt's page",
+    "No free demo on this page yet"
   ],
   "related": [
     "starburst",
@@ -48,8 +52,8 @@
     "Provider game sheet / in-game info screen (verify before launch)"
   ],
   "verified": false,
-  "lastVerified": null,
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

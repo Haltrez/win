@@ -2,10 +2,10 @@
   "slug": "starburst",
   "name": "Starburst",
   "provider": "netent",
-  "rtp": 96.09,
+  "rtp": 96.08,
   "volatility": "low",
-  "maxWin": 500,
-  "releaseDate": "2012-11-01",
+  "maxWin": 800,
+  "releaseDate": "2012-01-23",
   "reels": "5x3",
   "paylines": "10 (both ways)",
   "mechanics": [
@@ -29,14 +29,18 @@
       "description": "Lines pay left-to-right and right-to-left."
     }
   ],
-  "review": "The definition of low volatility: lots of small wins, one feature, and a 500x cap. Starburst wilds land on the middle reels, expand, and give you a respin – and wins pay both ways.\n\nIt's still the best reference for what 'low volatility' actually feels like, and it looks as clean and readable as ever. 96.09% RTP. Not a game for big wins, but a relaxing one.",
+  "review": "Starburst is a NetEnt slot set in deep space with glowing gems, gold bars and lucky sevens, and there is no free demo on this page yet, although NetEnt's official game page has its own Demo button.\n\nThe layout is about as simple as slots get: five reels, three rows and ten paylines. There is no free spins round. Everything revolves around one feature, the Starburst wild. According to NetEnt, whenever the colourful star lands it expands to cover the entire reel, substitutes for all paying symbols, and triggers a respin. Our game data adds details that NetEnt's page does not spell out: the wild appears on the three middle reels, the respins can chain up to three in a row, and the paylines pay both ways, from left to right and from right to left.\n\nThat makes the rhythm of the game easy to understand within a few spins. Line wins come from the gems, bars and sevens, and the big moments come when a wild lands, fills a reel and gives you another spin with a chance of more wilds.\n\nOn the numbers, NetEnt's page prints a 96.08% RTP, a hit frequency of 23% and an 800x max payout. That 800x ceiling comes straight from the studio's stats panel. NetEnt shows volatility as a meter rather than a word; we list it as low, which fits the small 800x ceiling. The listed bet range is €0.10 to €100.\n\nIt suits players who want a calm, readable game where the rules fit in a sentence, and anyone learning how paylines and wilds work. If you want a free spins round, multipliers or a large top prize, it will feel thin.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is a similar old-school choice with a small grid, medium volatility and an 800x listed maximum. [Gonzo's Quest](/slots/netent/gonzos-quest) is NetEnt's other classic and adds cascades, a multiplier ladder and a free spins bonus.\n\nThe honest downside is the ceiling: even NetEnt's 800x figure is small next to modern slots, so this is a game for entertainment rather than for chasing a big hit.",
   "pros": [
-    "Low volatility, frequent wins",
-    "Instantly understandable"
+    "Expanding Starburst wild fills a reel and triggers a respin",
+    "Rules are easy to learn in a few spins",
+    "NetEnt publishes a 23% hit frequency and an 800x max payout",
+    "Wins pay both ways across the ten lines"
   ],
   "cons": [
-    "500x cap",
-    "No free spins"
+    "No free spins round",
+    "800x official ceiling is low by modern standards",
+    "No multipliers anywhere in the game",
+    "No free demo on this page yet"
   ],
   "related": [
     "fire-joker",
@@ -48,8 +52,8 @@
     "Provider game sheet / in-game info screen (verify before launch)"
   ],
   "verified": false,
-  "lastVerified": null,
-  "updatedAt": "2026-11-12",
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }
