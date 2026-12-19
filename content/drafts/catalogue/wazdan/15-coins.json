@@ -1,0 +1,65 @@
+{
+  "slug": "15-coins",
+  "name": "15 Coins",
+  "provider": "wazdan",
+  "rtp": 96.07,
+  "volatility": "high",
+  "maxWin": 1000,
+  "releaseDate": "2023-06-07",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "hold-and-win",
+    "jackpot",
+    "respins",
+    "money-collect",
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Hold the Jackpot",
+      "description": "Covering the middle row starts 3 respins, with a 1,000x Grand Jackpot for covering all 15 reels."
+    },
+    {
+      "name": "Cash Infinity",
+      "description": "Pays 5x-10x and sticks to the reels until the end of the next bonus round."
+    },
+    {
+      "name": "Chance Level",
+      "description": "x2, x3 and x5 levels multiply the bet and the chance of entering the bonus by the same number."
+    }
+  ],
+  "review": "15 Coins is a Wazdan slot that moves the Coins formula onto a classic 5x3 layout of 15 separate reels, and the free demo linked from this page opens on Wazdan's own site.\n\nWazdan calls it the fifth addition to the 9 Coins series, with a Treasure theme tag and no paylines. As in the rest of the series, there are no payouts in the base game; all prizes come from the Hold the Jackpot round.\n\nTo enter the bonus you cover all the reels in the middle row with bonus symbols, which means 5 symbols. Cash symbols pay 1x-5x the bet and Cash Infinity symbols 5x-10x. Cash Infinity sticks until the end of the next bonus round, so one on the middle row leaves one fewer reel to cover. The bonus starts with 3 respins that reset whenever a symbol lands. The Collector sums Cash and Cash Infinity values and multiplies them randomly by up to 20x. Mystery symbols can become Cash, Collector, Mini, Minor or Major, and Mystery Jackpot symbols become Mini, Minor or Major Jackpots, which pay 10x, 20x and 50x. Cover all 15 reels for the Grand Jackpot of 1,000x the bet.\n\nChance Level has x2, x3 and x5 levels that multiply the bet and your chances by the same number, while symbol values stay at the base-bet level. The Unique Gamble Feature lets you play double or nothing up to seven times in a row, and Wazdan notes that even the Grand Jackpot can be gambled, quoting a possible 128000x; the listed max win stays at 1,000x. Volatility Levels, Ultra Fast Mode and a Buy Feature are also mentioned.\n\nThe official numbers are a 96.07% RTP, high volatility and a max win of 1,000x.\n\nIt suits players who want a simple bonus-only jackpot game with published jackpot values and a Chance Level with three steps. It does not suit players who need wins between bonuses.\n\nOn this site, [15 Coins Grand Diamond Edition](/slots/wazdan/15-coins-grand-diamond-edition) uses the same 15 reels with a Cash Out label and a 5,000x top prize, also at high volatility. [Hot Slot: Platinum Coins](/slots/wazdan/hot-slot-platinum-coins) is another 15-reel high-volatility option, with a 2,500x Grand Jackpot.\n\nThe honest downside is a small inconsistency on the official page: the description mentions a Buy Feature, but the Features list does not include it, so check the demo before counting on it.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/15-coins",
+  "pros": [
+    "Clear trigger: cover the 5 middle-row reels with bonus symbols",
+    "Mini, Minor and Major values (10x, 20x, 50x) are published",
+    "Chance Level with x2, x3 and x5 levels, symbol values unchanged",
+    "Collector multiplies Cash values by up to 20x"
+  ],
+  "cons": [
+    "No payouts in the base game",
+    "1,000x max win is modest for high volatility",
+    "Buy Feature is described in the text but missing from the Features list"
+  ],
+  "image": "/thumbs/wazdan/15-coins.webp",
+  "related": [
+    "15-coins-grand-diamond-edition",
+    "hot-slot-platinum-coins",
+    "16-coins-grand-platinum-edition"
+  ],
+  "sources": [
+    "https://wazdan.com/games/15-coins"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

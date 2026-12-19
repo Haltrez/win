@@ -1,0 +1,64 @@
+{
+  "slug": "hot-slot-777-coins",
+  "name": "Hot Slot: 777 Coins",
+  "provider": "wazdan",
+  "rtp": 96.16,
+  "volatility": null,
+  "maxWin": 635,
+  "releaseDate": "2023-05-11",
+  "releaseDatePrecision": "day",
+  "reels": "5 reels",
+  "mechanics": [
+    "paylines",
+    "jackpot",
+    "money-collect",
+    "ante-bet",
+    "gamble"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Cash Out",
+      "description": "Accumulates the values of all Cash symbols that appear and pays the total win."
+    },
+    {
+      "name": "9 Coins Jackpot",
+      "description": "Landing 6, 7, 8 or 9 Cash symbols awards the Mini, Minor, Major or Grand Jackpot."
+    },
+    {
+      "name": "Chance Level",
+      "description": "Gives up to 6x higher chances of winning a jackpot."
+    }
+  ],
+  "review": "Hot Slot: 777 Coins is a Wazdan slot in the retro Hot Slot series that pairs a Cash Out symbol with a jackpot for counting Cash symbols, and the free demo linked from this page opens on Wazdan's own site.\n\nWazdan calls it the 9th edition of the Hot Slot series. The Game Info box lists 5 reels, 20 lines and a Retro theme, and the page mentions a classic slot design with an atmospheric soundtrack. Unlike most Wazdan game pages, this one has only a short feature summary and no long description, so several details are missing.\n\nThe two headline features are simple. The Cash Out symbol accumulates the values of all Cash symbols that appear and pays the total win. The 9 Coins Jackpot awards a jackpot based on how many Cash symbols you land: 6 for the Mini, 7 for the Minor, 8 for the Major and 9 for the Grand. The page does not say what Cash symbols or the jackpots are worth, or whether Cash Out has to be on screen for a jackpot to pay.\n\nChance Level is described as giving up to 6x higher chances of winning a jackpot, though the page does not list the bet levels. Volatility Levels, the Unique Gamble Feature, Ultra Fast Mode and Energy Saving Mode are also in the features list. There is no Buy Feature, no free spins and no respin bonus.\n\nThe official figures are a 96.16% RTP and a max win of 635x the bet. Instead of a single volatility rating, the volatility field reads Volatility Levels, meaning you choose the setting yourself.\n\nIt suits players who want a straightforward lines game where the jackpot target is easy to grasp: count the Cash symbols. It does not suit anyone after a large ceiling, since 635x is low.\n\nOn this site, [Hot Slot: 777 Cash Out Grand Diamond Edition](/slots/wazdan/hot-slot-777-cash-out-grand-diamond-edition) builds the Cash Out idea into a sticky version with high volatility and a 3,500x top prize. [Hot Slot: 777 Gold Crown](/slots/wazdan/hot-slot-777-gold-crown) also awards jackpots by symbol count, using Scatters, with a 1,500x Grand Jackpot.\n\nThe honest downside is the thin official information. Without published Cash values or jackpot amounts, the demo is the only way to see what the game actually pays.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/hot-slot-777-coins",
+  "pros": [
+    "Easy jackpot rule: 6, 7, 8 or 9 Cash symbols award Mini, Minor, Major or Grand",
+    "Cash Out symbol collects all Cash values on screen",
+    "Chance Level gives up to 6x higher chances of a jackpot",
+    "Volatility Levels let you pick the volatility setting"
+  ],
+  "cons": [
+    "635x max win is low",
+    "Official page publishes no Cash or jackpot values",
+    "No Buy Feature, free spins or respin bonus"
+  ],
+  "image": "/thumbs/wazdan/hot-slot-777-coins.webp",
+  "related": [
+    "hot-slot-777-cash-out-grand-diamond-edition",
+    "hot-slot-777-gold-crown",
+    "hot-slot-777-diamond-crown",
+    "hot-slot-777-hold-the-jackpot"
+  ],
+  "sources": [
+    "https://wazdan.com/games/hot-slot-777-coins"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

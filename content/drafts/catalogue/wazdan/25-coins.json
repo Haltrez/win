@@ -1,0 +1,69 @@
+{
+  "slug": "25-coins",
+  "name": "25 Coins",
+  "provider": "wazdan",
+  "rtp": 96.17,
+  "volatility": "high",
+  "maxWin": 2000,
+  "releaseDate": "2024-01-26",
+  "releaseDatePrecision": "day",
+  "reels": "25 reels",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "money-collect",
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Hold the Jackpot",
+      "description": "The bonus round, with more reels to fill and a max win of 2,000x the bet."
+    },
+    {
+      "name": "Sticky to Infinity",
+      "description": "Mystery and Jackpot Mystery symbols stick to the reels until the end of the next bonus round."
+    },
+    {
+      "name": "Cluster Collector",
+      "description": "Accumulates the values of adjacent symbols and pays them out."
+    },
+    {
+      "name": "Chance Level",
+      "description": "Raise the bet for better chances of triggering the bonus round."
+    }
+  ],
+  "review": "25 Coins is a Wazdan slot from the Coins series built around a 25-reel Hold the Jackpot bonus, and the free demo linked from this page opens on Wazdan's own site, so you can see how the new Cluster Collector behaves before you spend anything.\n\nWazdan's info box lists 25 reels and 0 lines, with a Treasure theme and a release date of 26 January 2024. There are no paylines to follow: the game is about landing Bonus symbols and reaching the bonus round. Wazdan stresses that it is \"not just the next game in the series with a changed reel layout\".\n\nHold the Jackpot is the main event, returning \"with even more reels to fill\" and a max win of 2,000x the bet. Cash Infinity is described as offering \"sizable cash prizes and easier access to the bonus round\". Sticky to Infinity lets Mystery and Jackpot Mystery symbols stick to the reels until the end of the next bonus round, so what lands before the bonus still counts inside it. The Cluster Collector is the new piece: it accumulates the values of adjacent symbols and pays them out, and Wazdan says it uses the 25-reel layout to its favour.\n\nChance Level lets you increase your bet for better chances of triggering the bonus round, though the page does not say by how much. The feature list adds Volatility Levels, Buy Feature, a Gamble Feature, Ultra Fast Mode and Energy Saving Mode. What the page leaves out is the trigger rule, the respin count and the values of the smaller prizes.\n\nThe official figures are an RTP of 96.17%, high volatility and a max win of 2,000x the bet.\n\nIt suits Coins fans who want more going on during the bonus than a plain fill-the-grid round, and who like having Volatility Levels and Buy Feature to shape a session. Players who want line wins in the base game will find little here, since everything points at the bonus.\n\n[25 Coins x3000](/slots/wazdan/25-coins-x3000) keeps the 25-position grid, Sticky to Infinity and Cluster Collector but raises the top prize to 3,000x. [25 Coins Grand Gold Edition](/slots/wazdan/25-coins-grand-gold-edition) moves to very high volatility with a 2,500x ceiling.\n\nThe honest downside is that the official page never says how many symbols start Hold the Jackpot, so you go in without knowing how far the bonus is from any given spin.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/25-coins",
+  "pros": [
+    "Cluster Collector pays out the values of adjacent symbols",
+    "Sticky to Infinity carries Mystery and Jackpot Mystery symbols into the next bonus",
+    "Volatility Levels, Chance Level and Buy Feature all listed",
+    "2,000x max win from the Hold the Jackpot round"
+  ],
+  "cons": [
+    "Official page does not give the bonus trigger rule or respin count",
+    "No line wins in the base game",
+    "Lower ceiling than 25 Coins x3000 on the same grid"
+  ],
+  "image": "/thumbs/wazdan/25-coins.webp",
+  "related": [
+    "25-coins-x3000",
+    "25-coins-grand-gold-edition",
+    "20-coins",
+    "36-coins"
+  ],
+  "sources": [
+    "https://wazdan.com/games/25-coins"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

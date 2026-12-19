@@ -1,0 +1,66 @@
+{
+  "slug": "16-coins",
+  "name": "16 Coins",
+  "provider": "wazdan",
+  "rtp": 96.18,
+  "volatility": "high",
+  "maxWin": 1000,
+  "releaseDate": "2023-08-10",
+  "releaseDatePrecision": "day",
+  "reels": "4x4",
+  "mechanics": [
+    "hold-and-win",
+    "jackpot",
+    "respins",
+    "money-collect",
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Hold the Jackpot",
+      "description": "Filling the four centre reels starts 3 respins, with a 1,000x Grand Jackpot for filling all 16 reels."
+    },
+    {
+      "name": "Cash Infinity",
+      "description": "Stays fixed until the bonus game ends and pays 5x to 10x the bet."
+    },
+    {
+      "name": "Chance Level",
+      "description": "Raises the bet by 2x, 3x or 5x to improve the chance of activating the bonus, with symbol values unchanged."
+    }
+  ],
+  "review": "16 Coins is a Wazdan slot that extends the 9 Coins formula to 16 separate reels on a 4x4 grid, and the free demo linked from this page opens on Wazdan's own site.\n\nThe look is shiny coins on a green background inside a golden frame, and the Game Info box tags the theme as Treasure. There are no regular paying symbols in the base game, so every prize comes from the Hold the Jackpot round.\n\nTo enter the bonus you need to fill the four reels in the centre with any bonus symbols. Cash Infinity helps: once it lands it stays fixed until the bonus game ends, and it pays 5x to 10x the bet. Chance Level raises your bet by 2x, 3x or 5x while symbol values stay the same, and your chance of activating the bonus grows with the level you pick.\n\nHold the Jackpot starts with 3 respins that reset whenever a new symbol lands. Cash symbols pay 1x to 5x the bet, and the Collector sums Cash and Cash Infinity values and multiplies them randomly by up to 20x. Mystery symbols turn into any bonus symbol except Cash Infinity, and Mystery Jackpot symbols turn into Mini, Minor or Major Jackpots worth 10x, 20x and 50x the bet. Fill all 16 reels and you win the Grand Jackpot of 1,000x the bet.\n\nVolatility Levels, a Buy Feature, a Gamble Feature, Ultra Fast Mode and Ultra Lite Mode are also listed.\n\nThe official numbers are a 96.18% RTP, high volatility and a max win of 1,000x.\n\nIt suits players who like the Coins series and want a bigger grid than 9 or 12 reels, with jackpot values that are actually published. It does not suit anyone who wants wins between bonuses, because the base game pays nothing.\n\nOn this site, [16 Coins Grand Platinum Edition](/slots/wazdan/16-coins-grand-platinum-edition) uses the same reel count but adds Cash Out base-game prizes and a 2,500x Grand Jackpot, and [16 Coins x5000](/slots/wazdan/16-coins-x5000) raises the top prize to 5,000x, both at high volatility. 16 Coins is the plain original of that line.\n\nThe honest downside is the pairing of high volatility with a 1,000x ceiling. The later 16-reel editions on this site offer a bigger top prize for the same volatility rating.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/16-coins",
+  "pros": [
+    "Mini, Minor and Major Jackpot values (10x, 20x, 50x) are published",
+    "Collector can multiply Cash values by up to 20x",
+    "Chance Level with 2x, 3x and 5x levels",
+    "Cash Infinity stays fixed until the bonus ends and pays 5x to 10x"
+  ],
+  "cons": [
+    "Base game pays nothing",
+    "1,000x max win is modest for high volatility",
+    "Later 16-reel editions offer bigger top prizes"
+  ],
+  "image": "/thumbs/wazdan/16-coins.webp",
+  "related": [
+    "16-coins-grand-platinum-edition",
+    "16-coins-x5000",
+    "15-coins-grand-diamond-edition",
+    "bells-of-fortune"
+  ],
+  "sources": [
+    "https://wazdan.com/games/16-coins"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

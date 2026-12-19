@@ -1,0 +1,64 @@
+{
+  "slug": "12-coins",
+  "name": "12 Coins",
+  "provider": "wazdan",
+  "rtp": 96.13,
+  "volatility": "high",
+  "maxWin": 750,
+  "releaseDate": "2023-05-24",
+  "releaseDatePrecision": "day",
+  "reels": "12 reels",
+  "mechanics": [
+    "hold-and-win",
+    "jackpot",
+    "respins",
+    "money-collect",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Hold the Jackpot",
+      "description": "Four bonus symbols in the middle row start 3 respins, with a 750x Grand Jackpot for filling all 12 reels."
+    },
+    {
+      "name": "Cash Infinity",
+      "description": "Sticks to its reel until the end of the next bonus and pays 5x-10x after the round."
+    },
+    {
+      "name": "Buy Feature",
+      "description": "Five entry levels give instant access to the bonus, each with different starting symbols."
+    }
+  ],
+  "review": "12 Coins is a Wazdan slot that adds three reels to the 9 Coins formula, and the free demo linked from this page opens on Wazdan's own site.\n\nThe game uses 12 reels with no paylines and a Treasure theme tag, with gold coins rolling across the grid. No prizes can be won in the base game; everything is paid in the Hold the Jackpot bonus.\n\nTo trigger it, you need four bonus symbols in the middle row. The bonus starts with 3 respins that refresh with each new bonus symbol. Cash symbols pay 1x-5x the bet and Cash Infinity 5x-10x. Mini, Minor and Major symbols award their jackpots, the Collector gathers Cash and Cash Infinity values and multiplies them by 1x-20x, Mystery symbols change into other cash symbols except Cash Infinity, and Jackpot Mystery symbols change into one of the Jackpot symbols. Fill all 12 reels and you win the Grand Jackpot of 750x the bet.\n\nCash Infinity can land in the base game and stick to its reel until the end of the next bonus. Its prize is collected only after the bonus round ends, and according to Wazdan, one in the middle row greatly increases your chances of triggering the bonus.\n\nThe Unique Gamble Feature lets you double winnings after a bonus round with a coin toss, up to 7 times, and it can be used on the Grand Jackpot too. The Buy Feature has 5 entry levels, each with different starting symbols. Volatility Levels, Ultra Fast Mode and Big Screen Mode complete the list. There is no Chance Level in this game.\n\nThe official figures are a 96.13% RTP, high volatility and a max win of 750x.\n\nIt suits Coins fans who want a middle step between 9 and 15 reels and like choosing their Buy Feature entry level. It does not suit anyone who wants base-game action or a bet multiplier for better bonus odds.\n\nOn this site, [12 Coins Grand Platinum Edition](/slots/wazdan/12-coins-grand-platinum-edition) keeps the 12 reels but adds Cash Out and a 2,500x Grand Jackpot, and [12 Coins Grand Diamond Edition](/slots/wazdan/12-coins-grand-diamond-edition) raises the top prize to 5,000x, both at high volatility.\n\nThe honest downside is the ceiling: 750x is low for a high-volatility game, and the page does not give the Mini, Minor and Major values, so you cannot judge the jackpot ladder before playing.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/12-coins",
+  "pros": [
+    "Four bonus symbols in the middle row trigger the bonus",
+    "Collector multiplies Cash values by 1x-20x",
+    "Buy Feature with 5 entry levels and different starting symbols",
+    "Cash Infinity sticks until the end of the next bonus"
+  ],
+  "cons": [
+    "750x max win is low for high volatility",
+    "No wins in the base game",
+    "No Chance Level, and Mini, Minor and Major values are not published"
+  ],
+  "image": "/thumbs/wazdan/12-coins.webp",
+  "related": [
+    "12-coins-grand-platinum-edition",
+    "12-coins-grand-diamond-edition",
+    "12-bells"
+  ],
+  "sources": [
+    "https://wazdan.com/games/12-coins"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

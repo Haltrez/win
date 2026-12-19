@@ -1,0 +1,63 @@
+{
+  "slug": "sizzling-eggs",
+  "name": "Sizzling Eggs",
+  "provider": "wazdan",
+  "rtp": 96.12,
+  "volatility": "very-high",
+  "maxWin": 2500,
+  "releaseDate": "2022-06-08",
+  "releaseDatePrecision": "day",
+  "reels": "5 reels",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "money-collect",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "The bonus round, which the Buy Feature gives direct access to."
+    },
+    {
+      "name": "Collector symbols",
+      "description": "Symbols hidden in the eggs that the official page names as a core part of the game."
+    },
+    {
+      "name": "Collect to Infinity",
+      "description": "A collect feature that Wazdan lists for this game alongside Countdown modifiers."
+    }
+  ],
+  "review": "Sizzling Eggs is a Wazdan slot built around a Free Spins round with Collector symbols, and the free demo linked from this page opens on Wazdan's own site, which matters here because the official page is short and the demo is the best way to learn the rules.\n\nThe game sheet lists five reels and five lines, a Hot theme tag and a 2022 release. Wazdan describes a world of mysterious eggs that conceal Collector symbols, Countdown modifiers and the Collect to Infinity feature, with a closing image of rising like a phoenix from the ashes. The feature list adds Wild and Scatter symbols.\n\nFree Spins is the bonus round, and Wazdan calls it the feature that awards a shower of winnings. Collector symbols and Collect to Infinity are tied to it; on its Hot Slot: Magic Bombs page Wazdan names Sizzling Eggs among the games that already use Collect to Infinity. What the official page doesn't give is the detail: it doesn't say how many Scatters start Free Spins, how many spins are awarded, how the Collectors gather values or what the Countdown modifiers do. Treat any description of those rules elsewhere with caution and check the in-game help in the demo.\n\nBuy Feature gives direct access to Free Spins. The feature list also names the Unique Gamble Feature, Volatility Levels, Ultra Fast Mode and Energy Saving Mode, none of which are described on this page. Chance Level is not listed.\n\nWazdan prints a 96.12% RTP, Very High volatility and a maximum win of 2,500x the bet, all matching the stored data.\n\nIt suits players who like collect-style free spins on a compact five-line base game and who are comfortable with very high volatility. It is a weak choice for anyone who wants to understand the bonus maths before playing, since so little is published.\n\n[Sizzling Eggs Grand Platinum Edition](/slots/wazdan/sizzling-eggs-grand-platinum-edition) is the later edition on this site, also very high volatility, which adds a Cash Out mechanic and a 4,000x ceiling. [Eggs of Fortune](/slots/wazdan/eggs-of-fortune) keeps the five-reel, five-line frame with Collector-driven free spins, very high volatility and a 5,000x top prize. The original Sizzling Eggs has the lowest ceiling of the three.\n\nThe honest downside is the thin official description: the trigger, the spin count and how the Collectors pay are all left out, so you have to rely on the demo's rules screen.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/sizzling-eggs",
+  "pros": [
+    "Collector symbols and Collect to Infinity tied to Free Spins",
+    "Buy Feature for direct access to Free Spins",
+    "Compact five-reel, five-line layout",
+    "Volatility Levels and Gamble on the feature list"
+  ],
+  "cons": [
+    "Official page doesn't explain the Free Spins trigger or spin count",
+    "Very high volatility",
+    "2,500x ceiling is below both newer egg-themed games on this site"
+  ],
+  "image": "/thumbs/wazdan/sizzling-eggs.webp",
+  "related": [
+    "sizzling-eggs-grand-platinum-edition",
+    "eggs-of-fortune",
+    "mighty-fish-blue-marlin"
+  ],
+  "sources": [
+    "https://wazdan.com/games/sizzling-eggs"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

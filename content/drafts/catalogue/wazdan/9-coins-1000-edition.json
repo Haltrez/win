@@ -1,0 +1,65 @@
+{
+  "slug": "9-coins-1000-edition",
+  "name": "9 Coins 1000 Edition",
+  "provider": "wazdan",
+  "rtp": 96.14,
+  "volatility": "high",
+  "maxWin": 1000,
+  "releaseDate": "2022-09-29",
+  "releaseDatePrecision": "day",
+  "reels": "9 reels",
+  "mechanics": [
+    "hold-and-win",
+    "jackpot",
+    "money-collect",
+    "multipliers",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Cash Infinity",
+      "description": "Symbols that stick to the reels until Hold the Jackpot is activated and raise the chance of entering it from the middle row."
+    },
+    {
+      "name": "Hold the Jackpot",
+      "description": "Triggered by at least 3 Bonus symbols on the middle row, with a 1,000x Grand Jackpot for covering the screen."
+    },
+    {
+      "name": "Collector symbol",
+      "description": "Accumulates all Cash and Cash Infinity values and multiplies them by a random 1x to 9x."
+    }
+  ],
+  "review": "9 Coins 1000 Edition is a Wazdan slot that reworks the original 9 Coins with a Grand Jackpot of 1,000x the bet, and the free demo linked from this page opens on Wazdan's own site, so you can see how the middle row and the bonus work before you play for money.\n\nIt belongs to the Coins series, with a Treasure theme tag, and plays on nine separate reels with no paylines. Wazdan is direct about the unusual maths: unlike traditional slot machines, this game does not offer any wins in the base game.\n\nThat makes the base game a build-up. Cash Infinity symbols can land and stick to the reels until Hold the Jackpot is activated, and Wazdan says each one brings a cash prize in the bonus. Landing them on the middle row also raises the chance of entering the round, which needs at least 3 Bonus symbols of any type on the middle row.\n\nInside the bonus, Cash symbols pay 1x to 5x the bet and Cash Infinity symbols 5x to 10x. Mini, Minor and Major Jackpot symbols award their jackpots. The Collector gathers all Cash and Cash Infinity values and multiplies them by a random 1x to 9x, the Mystery symbol turns into any other Bonus symbol apart from Cash Infinity, and the Jackpot Mystery symbol becomes a Mini, Minor or Major Jackpot. Covering the whole screen awards the Grand Jackpot, which Wazdan says is twice the original game's.\n\nBuy Feature starts the bonus at any time with four entry levels, each adding extra Bonus symbols. Volatility Levels, the Unique Gamble Feature and Ultra Fast Mode are also listed. Chance Level is not.\n\nThe official figures are a 96.14% RTP, high volatility and a 1,000x maximum win, all matching the stored data.\n\nIt suits players who enjoy a pure bonus-hunting game with a Collector multiplier in the mix. It does not suit anyone who wants line wins to keep a balance moving.\n\n[Haunted Coins x5000](/slots/wazdan/haunted-coins-x5000) uses the same nine-reel frame with very high volatility and a 5,000x Grand Jackpot, while [9 Lions Hold the Jackpot](/slots/wazdan/9-lions-hold-the-jackpot) adds a second bonus round under a 750x cap.\n\nThe honest downside is that the base game pays nothing at all, so every spin that doesn't feed the bonus is a straight loss of the bet.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/9-coins-1000-edition",
+  "pros": [
+    "Collector multiplies collected values by a random 1x to 9x",
+    "Cash Infinity symbols stick until the bonus and help trigger it",
+    "Clear trigger rule: 3 Bonus symbols on the middle row",
+    "Buy Feature with four entry levels"
+  ],
+  "cons": [
+    "No wins at all in the base game",
+    "Mini, Minor and Major values are not listed on the official page",
+    "1,000x cap is modest for a high-volatility Coins game"
+  ],
+  "image": "/thumbs/wazdan/9-coins-1000-edition.webp",
+  "related": [
+    "haunted-coins-x5000",
+    "9-lions-hold-the-jackpot",
+    "9-balls",
+    "12-coins-grand-platinum-edition"
+  ],
+  "sources": [
+    "https://wazdan.com/games/9-coins-1000-edition"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

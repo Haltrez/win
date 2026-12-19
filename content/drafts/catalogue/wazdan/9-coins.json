@@ -1,0 +1,65 @@
+{
+  "slug": "9-coins",
+  "name": "9 Coins",
+  "provider": "wazdan",
+  "rtp": 96.06,
+  "volatility": "medium-high",
+  "maxWin": 500,
+  "releaseDate": "2022-07-07",
+  "releaseDatePrecision": "day",
+  "reels": "9 reels",
+  "mechanics": [
+    "hold-and-win",
+    "jackpot",
+    "money-collect",
+    "multipliers",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Cash Infinity",
+      "description": "Symbols that stick to the reels, raising the chance of Hold the Jackpot and paying 5x to 10x from the middle row."
+    },
+    {
+      "name": "Hold the Jackpot",
+      "description": "The only source of prizes, with Mini, Minor and Major Jackpots and a 500x Grand for filling every reel."
+    },
+    {
+      "name": "Collector symbol",
+      "description": "Accumulates all Cash and Cash Infinity values and multiplies them by 1x to 9x."
+    }
+  ],
+  "review": "9 Coins is the Wazdan slot that started the studio's Coins series, and the free demo linked from this page opens on Wazdan's own site, so you can see how a game with no base-game wins plays before you spend anything.\n\nThe theme is a game of heads or tails with golden coins, spread over nine separate reels. Wazdan is plain about the unusual maths: the base game offers no prizes, and everything is concentrated in the Hold the Jackpot bonus. Its page lists a long run of award nominations from 2023, including Online Slot of the Year at the Global Gaming Awards.\n\nCash Infinity symbols carry the base game. They can land and stick to the reels, which raises the chance of triggering Hold the Jackpot, and when they land on the middle row they can bring prizes of 5x to 10x the bet in the bonus. The official page doesn't state how many Bonus symbols start the round.\n\nInside the bonus, Cash symbols pay 1x to 5x the bet. The Collector gathers all Cash and Cash Infinity values and multiplies them by 1x to 9x, the Mystery symbol turns into any other Bonus symbol apart from Cash Infinity, and a third mystery symbol changes into a Mini, Minor or Major Jackpot. Those jackpot symbols can also land on their own. Filling every reel awards the Grand Jackpot of 500x the bet, which is the game's maximum win.\n\nThe Unique Gamble Feature gives a 50/50 chance to double a win, up to 7 times in a row. Volatility Levels let you choose one to three chili peppers, and Buy Feature triggers the bonus whenever you want.\n\nThe official figures are a 96.06% RTP, medium-high volatility and a 500x maximum win, all matching the stored data.\n\nIt suits players who want to try the Coins formula with less risk than the later editions. It doesn't suit anyone who needs line wins between bonuses or a big ceiling.\n\n[Magic Fruit$: Oranges](/slots/wazdan/magic-fruit-oranges) keeps nine reels but adds base-game Cash Out wins, with medium-low volatility and a 100x cap, while [Haunted Coins x5000](/slots/wazdan/haunted-coins-x5000) takes the nine-reel format to very high volatility and a 5,000x Grand Jackpot.\n\nThe honest downside is the combination of a 500x ceiling and a base game that pays nothing, so long gaps between bonuses have no line wins to soften them.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/9-coins",
+  "pros": [
+    "Cash Infinity symbols stick and raise the chance of the bonus",
+    "Collector multiplies collected values by 1x to 9x",
+    "Medium-high volatility, milder than most Coins games on this site",
+    "Gamble, Volatility Levels and Buy Feature all available"
+  ],
+  "cons": [
+    "No wins in the base game",
+    "500x maximum win is low",
+    "The official page doesn't say how many Bonus symbols trigger the round"
+  ],
+  "image": "/thumbs/wazdan/9-coins.webp",
+  "related": [
+    "magic-fruit-oranges",
+    "haunted-coins-x5000",
+    "9-balls",
+    "9-lions-hold-the-jackpot"
+  ],
+  "sources": [
+    "https://wazdan.com/games/9-coins"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

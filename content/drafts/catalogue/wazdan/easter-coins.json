@@ -1,0 +1,65 @@
+{
+  "slug": "easter-coins",
+  "name": "Easter Coins",
+  "provider": "wazdan",
+  "rtp": 96.17,
+  "volatility": "high",
+  "maxWin": 2000,
+  "releaseDate": "2026-03-20",
+  "releaseDatePrecision": "day",
+  "reels": "25 reels",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "money-collect",
+    "ante-bet",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Hold the Jackpot",
+      "description": "A bonus round where symbols remain on the reels and new ones continue to appear as the grid fills."
+    },
+    {
+      "name": "Sticky to Infinity",
+      "description": "Listed on the official page as part of this Coins game's feature set."
+    },
+    {
+      "name": "Chance Level",
+      "description": "Listed on the official page alongside Buy Feature and Volatility Levels."
+    }
+  ],
+  "review": "Easter Coins is a Wazdan slot from the Coins series with a bright Easter theme, and the free demo linked from this page opens on Wazdan's own site, so you can watch the bonus fill the grid before you play for money.\n\nWazdan describes a cheerful game of colourful eggs, lively animations and smooth gameplay. The game sheet lists 25 reels and 0 ways to win, which in the Coins series means a grid of single-symbol reels instead of paylines. The page does not lay the 25 positions out as rows and columns.\n\nEverything points towards the bonus round. Wazdan says symbols \"remain on the reels and new ones continue to appear\" during it, and that each new symbol can increase the potential reward as the grid fills with coins and prizes. The feature list ties this to Hold the Jackpot, the series' respin bonus, plus Cash Infinity, Sticky to Infinity and Cluster Collector. The page names these features but does not explain how many symbols start the bonus, how many respins you get, what the jackpot tiers pay or what Cluster Collector does here. The maximum win is 2,000x.\n\nChance Level is listed as well, along with Buy Feature, Gamble Feature, Volatility Levels, Ultra Fast Mode and Energy Saving Mode. None of them gets its own explanation on this page.\n\nThe official figures are a 96.17% RTP, high volatility and a 2,000x maximum win, matching the stored data.\n\nIt suits players who already enjoy Coins games and want the same respin-driven loop with a seasonal look. It is not the best choice for anyone who wants line wins, free spins or a detailed rulebook before they start, because the official page stays short.\n\nOn this site, [25 Coins x3000](/slots/wazdan/25-coins-x3000) uses the same 25-position count with Sticky to Infinity and a Cluster Collector, at high volatility and a 3,000x ceiling. [25 Coins Grand Gold Edition](/slots/wazdan/25-coins-grand-gold-edition) is rated very high volatility with a 2,500x top prize. Easter Coins sits below both on maximum win while keeping high volatility.\n\nThe honest downside is the thin official description: the page lists ten features but explains only the general shape of the bonus, so you will need the demo's paytable to learn the rules.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/easter-coins",
+  "pros": [
+    "Grid of 25 single-symbol reels in the Coins series style",
+    "Bonus symbols remain on the reels while new ones keep appearing",
+    "Sticky to Infinity, Cash Infinity and Cluster Collector are all listed",
+    "Chance Level, Buy Feature and Volatility Levels give control over pace and risk"
+  ],
+  "cons": [
+    "2,000x max win is lower than other 25-position Coins games on the site",
+    "Official page does not explain the bonus trigger or jackpot tiers",
+    "Cluster Collector is listed but not described"
+  ],
+  "image": "/thumbs/wazdan/easter-coins.webp",
+  "related": [
+    "25-coins-x3000",
+    "25-coins-grand-gold-edition",
+    "25-magic-plums",
+    "20-coins"
+  ],
+  "sources": [
+    "https://wazdan.com/games/easter-coins"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

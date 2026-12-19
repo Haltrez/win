@@ -1,0 +1,71 @@
+{
+  "slug": "magic-spins",
+  "name": "Magic Spins",
+  "provider": "wazdan",
+  "rtp": 96.17,
+  "volatility": "high",
+  "maxWin": 2500,
+  "releaseDate": "2022-05-12",
+  "releaseDatePrecision": "day",
+  "reels": "29 reels",
+  "mechanics": [
+    "hold-and-win",
+    "jackpot",
+    "respins",
+    "money-collect",
+    "pay-anywhere",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "fantasy",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Hold the Jackpot",
+      "description": "At least 6 Bonus symbols open the bonus, with a 2,500x Grand Jackpot for filling all 29 reels."
+    },
+    {
+      "name": "Collector and Mega Collector",
+      "description": "Get a countdown from 1 to 10 and gather Cash values from adjacent small reels until it reaches 0."
+    },
+    {
+      "name": "Collect to Infinity",
+      "description": "Collectors with the infinity sign accumulate Cash values for the entire bonus round."
+    },
+    {
+      "name": "Buy Feature",
+      "description": "Low, Standard, High and Extreme entry levels, each adding Bonus symbols."
+    }
+  ],
+  "review": "Magic Spins is a Wazdan slot with a wizard theme and an unusual 29-reel layout, and the free demo linked from this page opens on Wazdan's own site, which helps because the layout makes more sense once you see it.\n\nThe reels come in three sizes: small reels, four big corner reels and one mega central reel. Gems and card suit symbols land on the small reels and pay when you collect at least 10 symbols of a kind anywhere on the reels. A Wild substitutes for all symbols except Bonus symbols.\n\nAt least 6 Bonus symbols of any type open Hold the Jackpot. To help get there, Bonus symbols landing on the big and mega reels are kept on the reels for up to 10 Re-Spins.\n\nThe bonus uses all three reel sizes. Cash symbols on the small reels pay 1x to 5x the bet, Increasing Value Cash symbols on the corner reels 3x to 7x, and Mega Increasing Value Cash on the central reel 5x to 10x. Collector symbols on the corner reels and Mega Collectors in the middle get a random countdown from 1 to 10 and gather Cash values from the adjacent small reels until it reaches 0; with Collect to Infinity they keep collecting for the whole round. Mini, Minor and Major Jackpot symbols can land, and Magic Mystery on the central reel can become those, a Magic Jackpot or a Mega Collector. Filling all 29 reels awards the Grand Jackpot of 2,500x the bet.\n\nBuy Feature offers Low, Standard, High and Extreme entry levels, each with additional Bonus symbols. Volatility Levels, the Unique Gamble Feature, Ultra Fast Mode and Mega Symbols are also listed.\n\nWazdan prints a 96.17% RTP, high volatility and a 2,500x maximum win, all matching the stored data.\n\nIt suits players who enjoy layered collector bonuses and don't mind learning a new layout. Anyone who prefers plain lines or a quick rule set should look elsewhere.\n\n[Throne of Elements: Platinum](/slots/wazdan/throne-of-elements-platinum) is the closest relative on this site, a 25-reel grid with high volatility and a 2,500x ceiling, where reels unlock as you play. [Cash Grotto](/slots/wazdan/cash-grotto) uses highlighted central reels on 24 positions, with high volatility and a 1,500x cap.\n\nThe honest downside is complexity paired with missing numbers: the page introduces a Magic Jackpot but never says what it, or the Mini, Minor and Major, are worth.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/magic-spins",
+  "pros": [
+    "Unusual 29-reel layout with small, big and mega reels",
+    "Bonus symbols on big and mega reels held for up to 10 Re-Spins",
+    "Collectors and Mega Collectors with countdowns, plus Collect to Infinity",
+    "Buy Feature with four entry levels"
+  ],
+  "cons": [
+    "Magic, Mini, Minor and Major Jackpot values are not published",
+    "Many symbol types make the rules slow to learn",
+    "High volatility"
+  ],
+  "image": "/thumbs/wazdan/magic-spins.webp",
+  "related": [
+    "throne-of-elements-platinum",
+    "cash-grotto",
+    "ox-coin",
+    "25-coins-x3000"
+  ],
+  "sources": [
+    "https://wazdan.com/games/magic-spins"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}
