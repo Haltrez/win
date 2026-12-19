@@ -23,7 +23,7 @@
     },
     {
       "name": "Prayer Hands",
-      "description": "Decide how many wheel sections activate."
+      "description": "A Prayer Hand reveals 1–3 wheel sections to activate, and a Divine Prayer Hand activates all three."
     },
     {
       "name": "Total Win Bar",
@@ -52,7 +52,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-12-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

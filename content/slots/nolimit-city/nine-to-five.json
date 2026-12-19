@@ -24,7 +24,7 @@
   "features": [
     {
       "name": "xNudge Wilds",
-      "description": "On reels 2–5, +1 per nudge."
+      "description": "On reels 2–5, +1 per nudge, and several xNudge Wild multipliers multiply each other."
     },
     {
       "name": "Wild variants",
@@ -57,7 +57,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-12-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

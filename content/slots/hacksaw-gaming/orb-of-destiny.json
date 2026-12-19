@@ -12,7 +12,9 @@
     "paylines",
     "expanding-wilds",
     "multipliers",
-    "free-spins"
+    "free-spins",
+    "respins",
+    "bonus-buy"
   ],
   "themes": [
     "fantasy"
@@ -24,7 +26,7 @@
     },
     {
       "name": "Orb symbols",
-      "description": "Add extra multipliers to a landed Lady Fortune."
+      "description": "Reveal 1–3 and add that many random multipliers to all Lady Fortune reels on the grid."
     },
     {
       "name": "Additive multipliers",
@@ -54,7 +56,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-12-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

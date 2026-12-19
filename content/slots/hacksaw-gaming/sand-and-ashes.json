@@ -17,7 +17,8 @@
     "paylines",
     "multipliers",
     "reel-modifiers",
-    "free-spins"
+    "free-spins",
+    "respins"
   ],
   "themes": [
     "egypt"
@@ -29,7 +30,7 @@
     },
     {
       "name": "Sandstorms",
-      "description": "Nudge every scarab wild on the grid to form new winning lines."
+      "description": "During respins, a Sandstorm nudges all symbols one reel to the left."
     },
     {
       "name": "Bonus game",
@@ -58,7 +59,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-12-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "addedAt": "2026-11-11",
   "author": "editorial-team"
 }

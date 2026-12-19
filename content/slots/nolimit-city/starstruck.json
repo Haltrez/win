@@ -23,7 +23,7 @@
     },
     {
       "name": "Hot Zone",
-      "description": "A Starstruck symbol on reel 2 triggers the feature."
+      "description": "A Starstruck symbol in the middle position of reel 2 triggers the pick bonus."
     },
     {
       "name": "High hit rate",
@@ -52,7 +52,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-12-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

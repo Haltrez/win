@@ -17,7 +17,8 @@
   "mechanics": [
     "ways",
     "expanding-symbols",
-    "free-spins"
+    "free-spins",
+    "bonus-buy"
   ],
   "themes": [
     "asian",
@@ -35,6 +36,10 @@
     {
       "name": "Stack Spins bonus",
       "description": "10 free spins with improved Stackways odds."
+    },
+    {
+      "name": "Super Stack Spins",
+      "description": "Four FS symbols start 10 free spins in which only the Revealing Stackways symbol, stacking 5 to 10 high, can land."
     }
   ],
   "review": "Ronin Stackways is a Hacksaw Gaming slot set in feudal Japan, with wandering samurai and a calm valley backdrop, and the free demo on this page runs the complete game so you can see how its stacks behave before you spend anything.\n\nThe grid is 5x4 and wins pay as ways, up to 100,000 of them. That figure only comes into reach through the Stackways symbol, which drives every phase of the game. The Normal Stackways symbol fills its reel with 2 to 4 identical symbols, while the Revealing version stacks 5 to 10 high. Hacksaw's page is specific about the rule behind it: stacking only happens if it creates at least one winning combination, and the symbol picked is the one that gives the longest win, with a random choice if two are tied. A Stackways symbol never fills a reel with a stack that pays nothing.\n\nThree FS symbols in the base game start the Stack Spins Bonus with 10 free spins and better odds of Stackways symbols dropping. Two FS symbols during the round add 2 spins and three add 4. Four FS symbols at once start Super Stack Spins instead: again 10 free spins, but only the Revealing Stackways symbol can appear, with the same retrigger rules. The Bonus Buy menu also lists BonusHunt FeatureSpins, which cost 3 times your stake and give 5x better odds of landing one of the two bonuses.\n\nThe official GAME DATA block is mild by this studio's standards: volatility 2 out of 5, a 5,000x max win and a top RTP of 96.35%. The same block lists versions at 94.33%, 92.24% and 88.23%, so the copy you load elsewhere may not run the top setting, and the game's info screen shows which one you have.\n\nIt suits players who find most Hacksaw releases too harsh and want a calmer ways game. It does not suit anyone chasing five-figure multipliers.\n\n[Mayan Stackways](/slots/hacksaw-gaming/mayan-stackways) uses the same Stackways idea on a 5x4 grid but is stored as medium-high volatility with a 10,000x max, so it is the sharper of the two.\n\nThe honest downside is the ceiling. At 5,000x it is lower than most Hacksaw slots, and the official page lists no multipliers in any feature, so even a strong Super Stack Spins round depends entirely on ways wins.",
@@ -59,7 +64,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-12-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

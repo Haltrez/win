@@ -10,11 +10,11 @@
   "reels": "6x3",
   "hitRate": 3.99,
   "mechanics": [
-    "ways",
     "multipliers",
     "free-spins",
     "xnudge",
-    "bonus-buy"
+    "bonus-buy",
+    "paylines"
   ],
   "themes": [
     "fantasy",
@@ -56,7 +56,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-12-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

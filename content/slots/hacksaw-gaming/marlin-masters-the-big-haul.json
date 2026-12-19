@@ -10,7 +10,8 @@
   "mechanics": [
     "paylines",
     "money-collect",
-    "free-spins"
+    "free-spins",
+    "multipliers"
   ],
   "themes": [
     "fishing"
@@ -21,12 +22,12 @@
       "description": "Wins come from regular paylines plus Hacksaw's LootLine wins."
     },
     {
-      "name": "5×4 grid",
-      "description": "A classic five-reel, four-row layout."
+      "name": "Fisherman multipliers",
+      "description": "Fishermen collect every Marlin on the grid and can multiply the collected values by x1 to x20."
     },
     {
-      "name": "10,000x max win",
-      "description": "Hacksaw's stated top prize for the game."
+      "name": "Big Haul Bar",
+      "description": "In the bonus games, every fourth Fisherman that lands reaches an upgrade with extra free spins and a higher minimum Fisherman multiplier."
     }
   ],
   "review": "Marlin Masters: The Big Haul is a Hacksaw Gaming slot about Big Bob and his boat Bettsy the Beaut, and the free demo on this page runs the complete game, so you can see how its LootLines and Fishermen fit together without spending anything.\n\nIt's a 5-reel, 4-row game with paylines and LootLine wins. Marlin symbols carry cash values from 1x to 1000x the bet and come in normal and Golden versions. A LootLine forms when Marlins make a winning payline, and it pays the values on those Marlins. When a Golden Marlin is part of a LootLine, it spreads its value to every normal Marlin on the grid before the win is paid.\n\nFisherman symbols collect every Marlin on the grid once line and LootLine wins are done. Normal Fishermen can land with multipliers from x1 to x20, applied to everything they collect. A Golden Fisherman acts last and collects the Marlins plus the totals gathered by the other Fishermen, and only one can be on the grid at a time.\n\nThree FS scatters trigger Don't Be Koi with 8 free spins. A Big Haul Bar moves one step for each Fisherman that lands, and every fourth Fisherman reaches an upgrade that adds 8 spins and raises the minimum Fisherman multiplier to x2, then x4, then x10. Four scatters start Catch Me If You Can with 10 spins, a x2 minimum from the start and stronger upgrades up to x15. Five scatters trigger the hidden Hooked on Paradise, where Sticky Fishermen stay on the grid all round and one is there from the first spin.\n\nHacksaw states the max win as 10,000x, reachable in all game modes. No RTP is printed, and the medium volatility rating comes from independent slot databases, not the studio.\n\nIt suits fans of collect games with a progression bar. It is less suited to players who want the action in the base game, since the upgrades only exist in the bonuses.\n\nCompared with the original [Marlin Masters](/slots/hacksaw-gaming/marlin-masters), it adds Golden Marlins and a Golden Fisherman and lifts the stored ceiling from 7,500x. [Le Fisherman](/slots/hacksaw-gaming/le-fisherman) takes a different route with Golden Squares and buckets.\n\nThe honest downside is that Marlins pay nothing without a Fisherman or a LootLine, so a spin can show big values that are never collected.",
@@ -53,7 +54,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-12-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "addedAt": "2026-11-11",
   "author": "editorial-team",
   "volatilitySource": "third-party"

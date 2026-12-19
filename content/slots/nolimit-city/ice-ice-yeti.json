@@ -11,8 +11,7 @@
   "mechanics": [
     "ways",
     "grid-expansion",
-    "respins",
-    "free-spins"
+    "respins"
   ],
   "themes": [
     "animals"
@@ -53,7 +52,8 @@
   ],
   "verified": true,
   "lastVerified": "2026-12-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
-  "addedAt": "2026-11-09"
+  "addedAt": "2026-11-09",
+  "reels": "5x7"
 }

@@ -16,7 +16,10 @@
   "mechanics": [
     "paylines",
     "multipliers",
-    "reel-modifiers"
+    "reel-modifiers",
+    "bonus-buy",
+    "free-spins",
+    "cascades"
   ],
   "themes": [
     "food",
@@ -58,7 +61,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-12-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }
