@@ -1,0 +1,62 @@
+{
+  "slug": "win-replay",
+  "name": "Win & Replay",
+  "provider": "wazdan",
+  "rtp": 96.99,
+  "volatility": "medium",
+  "maxWin": 500,
+  "releaseDate": "2014-09-08",
+  "releaseDatePrecision": "day",
+  "reels": "3 reels",
+  "mechanics": [
+    "respins",
+    "multipliers",
+    "paylines",
+    "gamble"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Wild with Respin",
+      "description": "After the Wild helps form a win, that line is locked and a free Respin is awarded."
+    },
+    {
+      "name": "x2 Wall Multiplier",
+      "description": "Landing a 3x3 combination doubles the win."
+    },
+    {
+      "name": "Volatility Levels",
+      "description": "Wazdan's adjustable volatility setting is on the feature list."
+    }
+  ],
+  "review": "Win & Replay is a three-reel retro Wazdan slot with BARs, Sevens and a Wild that locks a line for a respin, and the free demo linked from this page opens on Wazdan's own site, so you can try the respin mechanic before you bet real money.\n\nWazdan's game sheet lists 3 reels and 5 lines, a Retro theme and a release date of 8 September 2014. The symbols are the classic fruit-machine set of BARs and Sevens, and wins land on those five lines.\n\nTwo features shape the game. The first is Wild with Respin: the Wild symbol helps you form a winning combination, after which that line gets locked and a free Respin is awarded, so the next spin plays out with the winning line held in place. The second is the x2 Wall Multiplier, which doubles your winnings after landing a 3x3 combination. The page doesn't say whether a respin can repeat or what each wall pays, so the paytable in the demo is worth a look.\n\nThe feature list also names a Gamble Feature, Volatility Levels, Ultra Fast Mode and Energy Saving Mode. Volatility Levels is Wazdan's adjustable risk setting, although the game sheet itself rates the game as medium. There is no Chance Level or Buy Feature.\n\nThe official numbers are an RTP of 96.99%, medium volatility and a max win of 500x the bet.\n\nIt suits players who like short, simple three-reel sessions with something a little extra on top, here the respin after a Wild win. Anyone chasing big multipliers or a full bonus round will find 500x and a five-line layout limiting.\n\nAmong similar Wazdan games on the site, [Magic Fruits Dice](/slots/wazdan/magic-fruits-dice) uses the same three reels and five paylines with no feature beyond its joker and a 40x ceiling. [Mighty Crown: Empire of Gold](/slots/wazdan/mighty-crown-empire-of-gold) keeps the three-reel frame but adds a Bonus Game with stacking multipliers and very high volatility.\n\nThe honest downside is the ceiling: 500x is modest, so the respin and the wall multiplier make spins livelier without lifting the top prize far.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/win-replay",
+  "pros": [
+    "Wild wins lock the line and award a free Respin",
+    "x2 Wall Multiplier doubles a 3x3 combination",
+    "Volatility Levels listed for adjusting risk",
+    "Simple 3-reel, 5-line classic layout"
+  ],
+  "cons": [
+    "500x max win is modest",
+    "No free spins or bonus round",
+    "Page doesn't say whether respins can repeat"
+  ],
+  "image": "/thumbs/wazdan/win-replay.webp",
+  "related": [
+    "magic-fruits-dice",
+    "mighty-crown-empire-of-gold",
+    "mighty-symbols-sevens"
+  ],
+  "sources": [
+    "https://wazdan.com/games/win-replay"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

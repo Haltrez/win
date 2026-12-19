@@ -1,0 +1,62 @@
+{
+  "slug": "vegas-reels-ii",
+  "name": "Vegas Reels II",
+  "provider": "wazdan",
+  "rtp": 96.16,
+  "volatility": "high",
+  "maxWin": 3000,
+  "releaseDate": null,
+  "releaseDatePrecision": null,
+  "reels": "3 reels",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "gamble"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Bonus Spins with x3 Multiplier",
+      "description": "Each empty combination on the payline raises a counter; at 10, Bonus Spins start and all wins in them are multiplied by x3."
+    },
+    {
+      "name": "Retro Slot",
+      "description": "A neon Las Vegas look on 3 reels and a single payline."
+    },
+    {
+      "name": "Volatility Levels",
+      "description": "Wazdan's adjustable risk setting, listed on the features list."
+    }
+  ],
+  "review": "Vegas Reels II is a one-line retro Wazdan slot with neon Las Vegas styling, and the free demo linked from this page opens on Wazdan's own site, so you can watch its bonus counter build before you bet real money.\n\nWazdan's game info lists 3 reels and a single payline, with the theme tagged as Retro. The official page leans on minimalistic design, bright streets and old-school symbols. Wins come from lining up those symbols on the one payline, and the page says the line is highly paid to make up for being the only one.\n\nThe bonus is unusual and clearly explained. Each time a spin produces an empty combination on the payline, a bonus counter goes up. When it reaches 10, Bonus Spins start, and every win collected during the feature is multiplied by x3. Losing spins are therefore not wasted entirely: each one pushes you closer to the bonus, which gives the game a visible sense of progress.\n\nWazdan does not say how many Bonus Spins are awarded. The features list also includes the Unique Gamble Feature, Volatility Levels, Ultra Fast Mode and Energy Saving Mode, so you can adjust the risk setting and the speed of play.\n\nThe official figures are an RTP of 96.16%, high volatility and a max win of 3,000x the bet. That is a big ceiling for one line, and the high rating fits: with a single payline, the gap between an empty spin and a strong hit is wide.\n\nIt suits players who like the simplest possible layout and enjoy watching a meter fill toward a bonus. It is not for anyone who wants steady small wins across many lines or a modern bonus round with collect symbols.\n\nOn this site, [Mighty Crown: Empire of Gold](/slots/wazdan/mighty-crown-empire-of-gold) is a step up in complexity, a three-reel, five-line game with a Bonus symbol feature, very high volatility and a 1,500x max win. [Magic Fruits Dice](/slots/wazdan/magic-fruits-dice) sits at the other extreme, with no bonus and a 40x cap. Vegas Reels II offers a higher ceiling than both while keeping to one line.\n\nThe honest downside is that the bonus counter is driven by losing spins: you have to sit through 10 empty combinations to reach each Bonus Spins round, and the page does not say how long that round lasts once it starts.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/vegas-reels-ii",
+  "pros": [
+    "Bonus counter turns empty spins into progress toward the bonus",
+    "All Bonus Spins wins are multiplied by x3",
+    "3,000x max win on a single payline",
+    "Volatility Levels on the features list"
+  ],
+  "cons": [
+    "Ten empty combinations are needed for each bonus",
+    "Number of Bonus Spins is not stated",
+    "Only one payline, with no extra symbols such as wilds named"
+  ],
+  "image": "/thumbs/wazdan/vegas-reels-ii.webp",
+  "related": [
+    "mighty-crown-empire-of-gold",
+    "magic-fruits-dice",
+    "mighty-symbols-sevens"
+  ],
+  "sources": [
+    "https://wazdan.com/games/vegas-reels-ii"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

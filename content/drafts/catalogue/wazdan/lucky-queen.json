@@ -1,0 +1,64 @@
+{
+  "slug": "lucky-queen",
+  "name": "Lucky Queen",
+  "provider": "wazdan",
+  "rtp": 96.17,
+  "volatility": "medium-low",
+  "maxWin": 4500,
+  "releaseDate": "2015-04-23",
+  "releaseDatePrecision": "day",
+  "reels": "5 reels",
+  "mechanics": [
+    "free-spins",
+    "progressive-multiplier",
+    "multipliers",
+    "paylines",
+    "gamble"
+  ],
+  "themes": [
+    "adventure",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Free Spins with Increasing Multiplier",
+      "description": "Free spins come with an x2 multiplier that landing a Multiplier symbol can increase further."
+    },
+    {
+      "name": "Queen Wild",
+      "description": "The Queen is the Wild and substitutes for other paying symbols."
+    },
+    {
+      "name": "Palace Scatter",
+      "description": "The Queen's palace is the game's Scatter symbol."
+    }
+  ],
+  "review": "Lucky Queen is a jungle-themed Wazdan slot from 2015 built around a free spins round with a growing multiplier, and the free demo linked from this page opens on Wazdan's own site, so you can explore the Queen's kingdom before you bet anything.\n\nThe story is set deep in the Amazonian forest, where a queen rules over the animal kingdom from a hidden temple. Wazdan's game sheet lists 5 reels and 20 paylines, an \"Around the World\" theme and a release date of 23 April 2015, and the page describes the reels as full of colourful, animated symbols.\n\nThe Queen herself is the Wild and substitutes for other paying symbols, while her palace is the Scatter. The main event is Free Spins with Increasing Multiplier: the round comes with an x2 multiplier, and landing a Multiplier symbol during it can raise that multiplier further. The page doesn't say how many Scatters start the round, how many free spins it gives or how high the multiplier can climb, so check the in-game paytable in the demo before relying on any of those details.\n\nThe feature list adds a Unique Gamble Feature, Ultra Fast Mode and Energy Saving Mode. No Chance Level, Buy Feature or Volatility Levels are listed, so the only way into free spins is through the base game.\n\nThe official numbers are an RTP of 96.17%, low-medium volatility and a max win of 4500x the bet, which Wazdan highlights as the reward for players who \"garner the Queen's favour\".\n\nIt suits players who enjoy a free spins round where the multiplier can build, without the extra rules of jackpots or collectors. It is a poor fit for anyone who wants to buy the bonus or tune the risk level, since neither option is listed.\n\nFor comparison, [Mighty Hot: Amazonia](/slots/wazdan/mighty-hot-amazonia) shares the jungle setting but has no free spins, relying on walls of symbols and a 1,500x top prize. [Magic Of The Ring](/slots/wazdan/magic-of-the-ring) offers a high-volatility free spins format built on an expanding symbol rather than a multiplier.\n\nThe honest downside is that the official page leaves out the trigger rules and the number of spins, so the bonus is only half documented.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/lucky-queen",
+  "pros": [
+    "Free Spins start with an x2 multiplier that Multiplier symbols can raise",
+    "4500x max win paired with low-medium volatility",
+    "Queen Wild substitutes for other paying symbols",
+    "Colourful Amazonian jungle setting"
+  ],
+  "cons": [
+    "Page doesn't say how many Scatters trigger the bonus",
+    "Number of free spins not given",
+    "No Buy Feature, Chance Level or Volatility Levels"
+  ],
+  "image": "/thumbs/wazdan/lucky-queen.webp",
+  "related": [
+    "mighty-hot-amazonia",
+    "magic-of-the-ring",
+    "mighty-wild-jaguar"
+  ],
+  "sources": [
+    "https://wazdan.com/games/lucky-queen"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

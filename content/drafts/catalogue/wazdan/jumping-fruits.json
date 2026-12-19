@@ -1,0 +1,59 @@
+{
+  "slug": "jumping-fruits",
+  "name": "Jumping Fruits",
+  "provider": "wazdan",
+  "rtp": 96.4,
+  "volatility": "medium-low",
+  "maxWin": 81,
+  "releaseDate": "2017-09-15",
+  "releaseDatePrecision": "day",
+  "reels": "3x3",
+  "mechanics": [
+    "paylines",
+    "reel-modifiers",
+    "gamble"
+  ],
+  "themes": [
+    "fruit",
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Nudge Feature",
+      "description": "Fruits can move back to form a better combination, randomly turning a non-winning spin into a win."
+    },
+    {
+      "name": "Unique Gamble Feature",
+      "description": "Pick the leaf hiding a fruit rather than a larva to double a win, up to seven times in a row."
+    }
+  ],
+  "review": "Jumping Fruits is a 3D fruit slot from Wazdan, and the free demo linked from this page opens on Wazdan's own site, so you can watch the Nudge Feature move the reels before you bet real money.\n\nOranges, lemons, watermelons, strawberries and other cartoon fruits bounce around a classic three-by-three screen. Wazdan's game info lists 3 reels and 27 lines, a Food theme tag and a release date of 15 September 2017, and the description confirms you see 9 symbols at once on 3 horizontal and 3 vertical rows.\n\nThe one feature on the reels is the Nudge Feature. When a spin is heading for no win, the fruits can move back to form a better combination, so a non-winning spin may be randomly turned into a win. Wazdan's own summary puts it exactly that way: randomly, not on every losing spin. There is no Wild, no Scatter and no free spins round described on the official page.\n\nThe gamble mode is available after every win. You pick one of two leaves; one hides a fruit and the other a larva. A correct pick doubles the win, a wrong one loses it, and you can gamble up to seven times in a row. The feature list also includes Volatility Levels, Ultra Fast Mode and Energy Saving Mode. There is no Buy Feature and no Chance Level.\n\nThe official numbers are an RTP of 96.4%, low-medium volatility and a maximum win of 81x the bet.\n\nIt suits players who like classic fruit games and want small, steady action with a little help from the nudge. It is not for anyone hunting large wins: the ceiling is tiny.\n\n[Magic Fruits Dice](/slots/wazdan/magic-fruits-dice) is a similar low-medium volatility fruit game from Wazdan with a 40x cap and a special joker symbol instead of a nudge. [Magic Fruit$: Oranges](/slots/wazdan/magic-fruit-oranges) is also low-medium volatility but adds a hold-and-win round and goes up to 100x.\n\nThe honest downside is the 81x maximum win, which caps even a perfect result at a small multiple of the bet.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/jumping-fruits",
+  "pros": [
+    "Nudge Feature can turn a losing spin into a win",
+    "27 lines on a compact 3x3 screen",
+    "Gamble can double a win up to seven times",
+    "Low-medium volatility for calm sessions"
+  ],
+  "cons": [
+    "Max win of only 81x the bet",
+    "No Wild, Scatter or free spins",
+    "No Buy Feature or Chance Level",
+    "Nudge is random, not on every losing spin"
+  ],
+  "image": "/thumbs/wazdan/jumping-fruits.webp",
+  "related": [
+    "magic-fruits-dice",
+    "magic-fruit-oranges",
+    "magic-fruit-cherries"
+  ],
+  "sources": [
+    "https://wazdan.com/games/jumping-fruits"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

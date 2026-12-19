@@ -1,0 +1,62 @@
+{
+  "slug": "lucky-fortune",
+  "name": "Lucky Fortune",
+  "provider": "wazdan",
+  "rtp": 96.3,
+  "volatility": "medium",
+  "maxWin": 4650,
+  "releaseDate": null,
+  "releaseDatePrecision": null,
+  "reels": "5 reels",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "gamble"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Wild with x2 Multiplier",
+      "description": "The fortune teller substitutes for all symbols except the Scatter and doubles each win it contributes to."
+    },
+    {
+      "name": "Free Spins with x3 Multiplier",
+      "description": "A free spins round whose wins carry an x3 multiplier."
+    },
+    {
+      "name": "Unique Gamble Feature",
+      "description": "Wazdan's optional gamble on a win, listed on the official page."
+    }
+  ],
+  "review": "Lucky Fortune is a Wazdan slot built around a fortune teller and her crystal ball, and the free demo linked from this page opens on Wazdan's own site, so you can watch the Wild and the Free Spins at work before you bet real money.\n\nWazdan's game info lists 5 reels and 20 lines, with the theme tagged as Magic. The official page promises swift animations and colourful graphics, and the gameplay is a standard line slot: matching symbols across the 20 lines pay, and a small set of extras does the rest.\n\nThe best-explained piece is the Wild. The fortune teller with a crystal ball substitutes for all other symbols apart from the Scatter, and it doubles each win it contributes to, so any line it completes pays x2.\n\nThe bonus is Free Spins with an x3 Multiplier, and the features list also names a Scatter. Wazdan does not say how many Scatters start the round or how many free spins it gives, so the firm detail is the one in the feature's name: wins in the round carry an x3 multiplier. The list also includes the Unique Gamble Feature, Ultra Fast Mode and Energy Saving Mode, none of which is described further on the page.\n\nThe official figures are an RTP of 96.3%, medium volatility and a max win of 4,650x the bet. For a 20-line game with no jackpot ladder, that is a generous ceiling, and the medium rating places it between Wazdan's gentle retro titles and its high-volatility bonus games.\n\nIt suits players who want a traditional five-reel line slot with one simple bonus and a Wild that does more than substitute. It is less suited to anyone who wants hold and win respins, collect symbols or a Buy Feature, since none of those appear on the features list.\n\n[Magic Of The Ring](/slots/wazdan/magic-of-the-ring) uses the same 5-reel, 20-line format but builds its free spins around an expanding symbol, with high volatility and a 5,150x top win. [Mighty Hot: 777](/slots/wazdan/mighty-hot-777) keeps things even simpler, with Scatter wins, medium volatility and a 2,500x max win.\n\nThe honest downside is how little the official page says about the bonus itself: there is no Scatter count, no free spin total and no detail on the Gamble Feature, so the demo is the only way to learn how the round plays before you commit money.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/lucky-fortune",
+  "pros": [
+    "Wild doubles every win it helps complete",
+    "Free Spins carry an x3 multiplier",
+    "4,650x max win is high for a 20-line game",
+    "Medium volatility sits between Wazdan's retro and bonus-heavy titles"
+  ],
+  "cons": [
+    "Official page does not say how many Scatters trigger Free Spins",
+    "Number of free spins is not stated",
+    "No Buy Feature, Chance Level or jackpots"
+  ],
+  "image": "/thumbs/wazdan/lucky-fortune.webp",
+  "related": [
+    "magic-of-the-ring",
+    "mighty-hot-777",
+    "book-of-faith"
+  ],
+  "sources": [
+    "https://wazdan.com/games/lucky-fortune"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

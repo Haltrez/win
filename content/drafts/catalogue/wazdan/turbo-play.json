@@ -1,0 +1,61 @@
+{
+  "slug": "turbo-play",
+  "name": "Turbo Play",
+  "provider": "wazdan",
+  "rtp": 96.1,
+  "volatility": null,
+  "maxWin": 300,
+  "releaseDate": null,
+  "releaseDatePrecision": null,
+  "reels": "3 reels",
+  "mechanics": [
+    "paylines",
+    "reel-modifiers",
+    "gamble"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Reels Blocking",
+      "description": "Lets players lock two reels for another spin."
+    },
+    {
+      "name": "Wild",
+      "description": "Substitutes for any of the five lowest-paying symbols on the third reel."
+    },
+    {
+      "name": "Volatility Levels",
+      "description": "Wazdan's adjustable risk setting, listed on the features list."
+    }
+  ],
+  "review": "Turbo Play is a one-line retro Wazdan slot with a road-trip theme, and the free demo linked from this page opens on Wazdan's own site, so you can try its reel blocking before you bet real money.\n\nWazdan's game info lists 3 reels and a single payline, with the theme tagged as Retro. The page promises classic fruit symbols and straightforward gameplay, framed as a car-garage road trip, and wins come from lining up symbols on that one line.\n\nTwo features shape the game. Reels Blocking lets you lock two reels for another spin, which Wazdan says gives players control over their gameplay and adds an element of strategy. One natural use is holding two matching symbols and spinning the remaining reel again. The Wild is more limited than in most slots: the page says it substitutes for any of the five lowest-paying symbols on the third reel, so it cannot stand in for the top symbols.\n\nThe features list adds the Unique Gamble Feature, Volatility Levels, Ultra Fast Mode and Energy Saving Mode. There are no free spins, bonus rounds or jackpots.\n\nThe official figures are an RTP of 96.1% and a max win of 300x the bet. Wazdan's info box gives the volatility as medium-high, and Volatility Levels lets you change the setting.\n\nIt suits players who like a hands-on element, since locking reels is a decision you make rather than something the game does for you. It does not suit anyone after free spins, a bonus game or a big top prize.\n\nOn this site, [Mighty Crown: Empire of Gold](/slots/wazdan/mighty-crown-empire-of-gold) is the closest classic with a real bonus: three reels, five lines, Bonus symbols that turn into wilds, very high volatility and a 1,500x max win. [Magic Fruits Dice](/slots/wazdan/magic-fruits-dice) is even plainer than Turbo Play, with no bonus and a 40x cap. Turbo Play is the only one of the three that lets you hold reels.\n\nThe honest downside is the 300x max win, a low ceiling that limits what any single hit can pay, even with the Wild and the reel locks working in your favour.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/turbo-play",
+  "pros": [
+    "Reels Blocking lets you lock two reels for another spin",
+    "Adds a decision-making element to a one-line game",
+    "Volatility Levels on the features list",
+    "Simple retro layout that is quick to learn"
+  ],
+  "cons": [
+    "300x max win is low",
+    "Wild covers only the five lowest-paying symbols",
+    "No free spins, bonus round or jackpots"
+  ],
+  "image": "/thumbs/wazdan/turbo-play.webp",
+  "related": [
+    "mighty-crown-empire-of-gold",
+    "magic-fruits-dice",
+    "mighty-hot-777"
+  ],
+  "sources": [
+    "https://wazdan.com/games/turbo-play"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

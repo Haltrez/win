@@ -1,0 +1,62 @@
+{
+  "slug": "fruit-mania",
+  "name": "Fruit Mania",
+  "provider": "wazdan",
+  "rtp": 96.59,
+  "volatility": "high",
+  "maxWin": 1000,
+  "releaseDate": "2014-09-08",
+  "releaseDatePrecision": "day",
+  "reels": "9 reels",
+  "mechanics": [
+    "free-spins",
+    "reel-modifiers",
+    "gamble"
+  ],
+  "themes": [
+    "fruit"
+  ],
+  "features": [
+    {
+      "name": "Block Symbols Mode",
+      "description": "Lets players lock symbols on the reels for the following spins."
+    },
+    {
+      "name": "Diamond Bonus",
+      "description": "Filling the Diamond Bonus Matrix Table awards 9 Bonus Spins in which diamonds lock until the end."
+    },
+    {
+      "name": "Lotto Bonus",
+      "description": "Three lotto symbols on the three middle reels start a pick-one-of-three ticket game for an instant cash prize."
+    }
+  ],
+  "review": "Fruit Mania is a 2014 Wazdan slot that sets a fruit orchard on nine reels and adds two bonus games, and the free demo linked from this page opens on Wazdan's own site, so you can see how Block Symbols Mode works before you bet anything.\n\nWazdan's game sheet lists 9 reels and no paylines, a Food theme and a release date of 8 September 2014. The design is a colourful retro garden of fruit, and the page leans on nostalgic slot style.\n\nThe signature mechanic is Block Symbols Mode, which lets you lock symbols on the reels for the following spins. That puts part of each decision in your hands. The page doesn't say how many symbols can be locked or whether locking affects the bet, so check the rules in the demo.\n\nThere are two bonus games. The Lotto Bonus is a simple pick-and-click game triggered by drawing three lotto symbols on the three middle reels; you choose one of three lotto tickets, and it awards an instant cash prize. The Diamond Bonus is a longer build: fill the entire Diamond Bonus Matrix Table with diamond icons and the game awards 9 Bonus Spins. During those spins, every diamond that appears on the reels locks in place and stays until the Bonus Spins end.\n\nThe feature list also names a Unique Gamble Feature, Volatility Levels, Ultra Fast Mode and Energy Saving Mode. There is no Chance Level or Buy Feature, so both bonuses have to be reached through play.\n\nThe official numbers are an RTP of 96.59%, high volatility and a max win of 1000x the bet. Wazdan's page ties that top prize to Block Symbols Mode.\n\nIt suits players who want some control over the reels and like a long-term goal such as the Diamond table. It is a poor fit for anyone who wants a hands-off game, because deciding which symbols to lock is part of the play.\n\nOn this site, [Magic Fruit$: Oranges](/slots/wazdan/magic-fruit-oranges) also puts fruit on nine reels but builds around a Hold the Jackpot round with a 100x ceiling. [Magic Fruit$: Cherries](/slots/wazdan/magic-fruit-cherries) pairs fruit with a Cash Out symbol and medium volatility.\n\nThe honest downside is that the page leaves out how fast the Diamond table fills and what the locked diamonds pay, so the biggest feature is the least documented.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/fruit-mania",
+  "pros": [
+    "Block Symbols Mode lets you lock symbols for the following spins",
+    "Diamond Bonus awards 9 Bonus Spins with locking diamonds",
+    "Lotto Bonus pick-and-click awards an instant cash prize",
+    "Volatility Levels listed on the official page"
+  ],
+  "cons": [
+    "High volatility with a 1000x ceiling",
+    "Page doesn't explain how the Diamond table fills",
+    "No Buy Feature or Chance Level",
+    "Locking decisions make it less hands-off than a classic"
+  ],
+  "image": "/thumbs/wazdan/fruit-mania.webp",
+  "related": [
+    "magic-fruit-oranges",
+    "magic-fruit-cherries",
+    "9-balls"
+  ],
+  "sources": [
+    "https://wazdan.com/games/fruit-mania"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

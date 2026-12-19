@@ -1,0 +1,68 @@
+{
+  "slug": "cube-mania",
+  "name": "Cube Mania",
+  "provider": "wazdan",
+  "rtp": 96.43,
+  "volatility": null,
+  "maxWin": 1400,
+  "releaseDate": "2013-07-28",
+  "releaseDatePrecision": "day",
+  "reels": "4 reels",
+  "mechanics": [
+    "paylines",
+    "cascades",
+    "free-spins",
+    "multipliers",
+    "gamble"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Cascading Reels",
+      "description": "Winning symbols blow up and are replaced by icons from above, creating new winning opportunities."
+    },
+    {
+      "name": "Mystery Bonus",
+      "description": "Three or more question-mark Mystery symbols anywhere on the reels award a win of up to x200."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or four Scatters anywhere on the reels award 15 or 30 Free Spins."
+    },
+    {
+      "name": "x2 Wall Multiplier",
+      "description": "Covering the reels with the same symbol triggers a cash award that is multiplied by 2."
+    }
+  ],
+  "review": "Cube Mania is a 1980s arcade-style slot from Wazdan that packs cascading reels, a mystery prize and free spins onto 4 reels, and the free demo linked from this page opens on Wazdan's own site, so you can see the cascades work before betting real money.\n\nWazdan designed it to look like a classic '80s arcade machine, with retro audiovisuals and a time-machine pitch. The game info lists 4 reels and 9 lines, a Retro theme tag and a release date of 28 July 2013. Wins pay along the 9 lines.\n\nThe core mechanic is Cascading Reels. After a winning combination, the winning symbols blow up and are replaced by icons dropping from above, which can create new wins from the same spin.\n\nThree other features sit on top. The Mystery Bonus symbol, a question mark, awards a win of up to x200 when at least three land anywhere on the reels. Free Spins come from Scatters: three anywhere award 15 Free Spins and four award 30. The x2 Wall Multiplier pays when the reels are covered with the same symbol, triggering a large cash award that is then doubled.\n\nThe feature list also names Volatility Levels, a Gamble Feature, Ultra Fast Mode and Energy Saving Mode. There is no Buy Feature or Chance Level.\n\nThe official numbers are an RTP of 96.43% and a maximum win of 1,400x the bet. Wazdan lists the volatility simply as Standard rather than giving a low-to-high rating, so we have not assigned one.\n\nIt suits players who like a busy retro game with several small mechanics working together, and anyone curious about Wazdan's older catalogue. Players who want a modern jackpot round or a buyable bonus will not find one here.\n\n[Magic Fruits Dice](/slots/wazdan/magic-fruits-dice) is the bare-bones retro option on this site, with no bonus round, medium-low volatility and a 40x cap. [Mighty Hot: 777](/slots/wazdan/mighty-hot-777) also pays its biggest wins for a full wall of one symbol, with medium volatility and a 2,500x max win.\n\nThe honest downside is the missing detail: the page does not say what the wall award is worth before it is doubled, or whether free spins can be retriggered.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/cube-mania",
+  "pros": [
+    "Cascading Reels can chain extra wins from one spin",
+    "15 or 30 Free Spins for three or four Scatters",
+    "Mystery Bonus pays up to x200 for three question marks",
+    "x2 Wall Multiplier doubles the full-screen award"
+  ],
+  "cons": [
+    "Only 9 lines on 4 reels",
+    "Volatility listed only as Standard",
+    "Wall award value not given on the official page",
+    "No Buy Feature or Chance Level"
+  ],
+  "image": "/thumbs/wazdan/cube-mania.webp",
+  "related": [
+    "magic-fruits-dice",
+    "mighty-hot-777",
+    "mighty-crown-empire-of-gold"
+  ],
+  "sources": [
+    "https://wazdan.com/games/cube-mania"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}
