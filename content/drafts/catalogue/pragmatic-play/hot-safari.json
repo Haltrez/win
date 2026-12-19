@@ -1,0 +1,62 @@
+{
+  "slug": "hot-safari",
+  "name": "Hot Safari",
+  "provider": "pragmatic-play",
+  "rtp": 96.17,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2016-05-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "expanding-symbols",
+    "multipliers",
+    "respins",
+    "free-spins"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Hot 6th Reel",
+      "description": "The sixth reel can multiply your win or award the super wild, which triggers a respin full of wilds."
+    },
+    {
+      "name": "Expanding Lion",
+      "description": "When the lion hits on the middle row, it calls on the pack and expands to fill the whole reel."
+    },
+    {
+      "name": "Free Spins",
+      "description": "The Scatter awards 10 free spins in which the Super Wild can be triggered."
+    }
+  ],
+  "review": "Hot Safari is a Pragmatic Play slot set on the African savannah with a lion pride and an extra sixth reel, and the free demo on this page runs the full game, so you can see what that sixth reel adds before you play for money.\n\nThe official page describes a 25-line video slot that it writes as 3×5, which in Pragmatic Play's usual notation means five reels of three rows, with the special sixth reel alongside them. Wins form along the 25 lines. The lion drives the base game: when it hits on the middle row, it calls on the pack and expands to fill the whole reel. The official wording says it expands horizontally, which doesn't quite fit a symbol filling a reel from top to bottom, so the demo is the place to see exactly how it behaves.\n\nThe sixth reel is the game's hook. Its job is to multiply your win or award the super wild, and the super wild triggers a respin full of wilds.\n\nFree spins come from the Scatter: hunting it down awards 10 free spins, and the Super Wild can be triggered during them too. The page doesn't say how many scatters you need, whether the spins can be retriggered or whether a bonus buy exists.\n\nPragmatic Play lists the RTP at 96.17%. The studio doesn't give a volatility rating and publishes no maximum win for this game, so neither is quoted here.\n\nIt suits players who like an extra reel of modifiers sitting next to a simple payline game. It is a weaker fit for anyone who wants a long or layered bonus, since the free spins are a fixed 10 spins with the same Super Wild chance as the base game.\n\n[Great Rhino](/slots/pragmatic-play/great-rhino) is the studio's other classic safari game, with stacked rhinos, 10 free spins in which the rhinos turn wild and a sticky Super Respin. [Savannah Legend](/slots/pragmatic-play/savannah-legend) is the newer savannah option, with multiplier wilds on a 5×4 grid and a Special Lion feature.\n\nThe honest downside is that the sixth reel, the headline feature, is the least explained part of the official page: there is nothing on what its multipliers are worth or how the super wild is awarded, so you only learn what it can do by playing the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25safari&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Sixth reel can multiply wins or award the super wild",
+    "Super wild triggers a respin full of wilds",
+    "Lion on the middle row expands to fill the whole reel",
+    "10 free spins in which the Super Wild can still trigger",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page gives no multiplier values for the sixth reel",
+    "Free spins are a fixed 10 spins with no retrigger mentioned",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/hot-safari.webp",
+  "related": [
+    "great-rhino",
+    "savannah-legend",
+    "cheetah-wild"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/hot-safari-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "5-lions-dance",
+  "name": "5 Lions Dance",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-09-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x4",
+  "mechanics": [
+    "ways",
+    "multipliers",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "asian",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Lion Dance Multiplier Reel",
+      "description": "Dancing lions transform reels 1 and 2 into a single expanded reel that holds only multipliers."
+    },
+    {
+      "name": "Lion Head Free Spins",
+      "description": "In the Free Spins Round, all Lion head symbols turn into another random Lion symbol and pay again on the new symbol's paytable."
+    },
+    {
+      "name": "1024 Ways",
+      "description": "Wins are counted across 1024 ways rather than fixed paylines."
+    }
+  ],
+  "review": "5 Lions Dance is a Pragmatic Play slot that turns the Chinese lion dance into a 1024-ways game, and the free demo on this page lets you watch both of its lion features before you put any money on it.\n\nPragmatic Play calls it a 4×5 videoslot with 1024 ways to win. Since 1024 ways only works out as five reels of four rows, the grid is listed here as 5x4. Wins are counted across those ways rather than along a fixed set of paylines. The official page doesn't print the paytable or the ways rules, so check those in the demo's information screen.\n\nThe base game feature is the dance itself. The lions dance across the screen and transform reels 1 and 2 into a single expanded reel that holds only multipliers. The page doesn't say what triggers the dance, which multiplier values that reel can show or exactly how they apply to wins, so this review doesn't guess.\n\nThe bonus is the Free Spins Round. In it, all Lion head symbols turn into another random Lion symbol and then pay again according to the new symbol's paytable. The page gives no trigger and no number of free spins.\n\nPragmatic Play lists the RTP at 96.50%. The studio doesn't give a volatility rating for this game and publishes no maximum win, so neither is listed here.\n\nIt suits players who like Asian-themed games with ways rather than lines and a bonus built around symbols paying twice. It is a weaker fit if you want every rule spelled out before you start, because both features leave key numbers to the demo.\n\nWithin the series, [5 Lions](/slots/pragmatic-play/5-lions) is the original lion game, with a lion wild that multiplies base game wins and a choice of free spins options. [5 Lions Gold](/slots/pragmatic-play/5-lions-gold) puts multiplier wilds on every spin and adds a golden reels jackpot to its free spins. 5 Lions Dance swaps the wild multipliers for its merged multiplier reel and the lion head transformation.\n\nThe honest downside is the missing detail. The official page names the multiplier reel and the transforming lion heads but gives no trigger, spin count or multiplier range for either, so you can't judge what the features are worth without spending time in the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs1024lionsd&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "1024 ways to win on a five-reel, four-row grid",
+    "Lion dance merges reels 1 and 2 into a reel that holds only multipliers",
+    "Lion head symbols transform and pay again in the free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page gives no trigger or spin count for the free spins",
+    "Multiplier values on the merged reel aren't published",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/5-lions-dance.webp",
+  "related": [
+    "5-lions",
+    "5-lions-gold",
+    "5-lions-reborn"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/5-lions-dance/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

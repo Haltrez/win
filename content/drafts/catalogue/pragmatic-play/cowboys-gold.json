@@ -1,0 +1,57 @@
+{
+  "slug": "cowboys-gold",
+  "name": "Cowboys Gold",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-10-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "money-collect",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Renegade Symbol",
+      "description": "The Renegade Symbol adds all money values on the screen and awards them."
+    },
+    {
+      "name": "Free Spins",
+      "description": "At least 3 Bonus Symbols award up to 25 Free Spins with a max multiplier of 5x."
+    }
+  ],
+  "review": "Cowboys Gold is a Pragmatic Play slot set in the wild west, where bandits chase gold and a Renegade symbol collects money values, and the free demo on this page lets you ride along before you bet any real money.\n\nPragmatic Play calls it a \"3×5 videoslot with 10 paylines\". The studio tends to write its grids rows-first, so this most likely means five reels of three rows, but the page doesn't confirm it, so the demo is the place to check. Wins are paid along ten fixed lines.\n\nThe money mechanic is the heart of the game. Money symbols carry values, and the Renegade Symbol adds up all money values on the screen and awards them. The official page doesn't say whether the Renegade appears in the base game, the free spins or both, or what values the money symbols can show.\n\nThe bonus starts when at least 3 Bonus Symbols land, awarding up to 25 Free Spins. Those spins come with a multiplier that reaches a maximum of 5x. Pragmatic Play doesn't explain how the number of spins is decided or how the multiplier climbs to its 5x limit.\n\nThe RTP is listed at 96.50%. Pragmatic Play talks about \"a massive win potential\" but publishes no maximum win figure, and the studio doesn't give a volatility rating, so neither is quoted here.\n\nCowboys Gold suits players who like simple line games with a collect symbol and a free spins round with a clear trigger. It is a weaker fit for anyone who wants a bonus buy, cascading reels or large multipliers, since the official multiplier stops at 5x.\n\n[Wild West Gold](/slots/pragmatic-play/wild-west-gold) shares the wild west setting but swaps money collection for multiplier wilds that become sticky during free spins. [Big Bass Bonanza](/slots/pragmatic-play/big-bass-bonanza) is the better known collect game, with ten paylines and a fisherman wild that collects every fish value in its free spins, for players who like the same kind of money mechanic in a fishing theme.\n\nThe honest downside is the missing detail: the page names the Renegade Symbol and the free spins but gives no money values, no explanation of the multiplier and no grid confirmation, so most of the specifics have to come from the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10cowgold&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Renegade Symbol adds all money values on the screen",
+    "At least 3 Bonus Symbols trigger up to 25 Free Spins",
+    "Free spins multiplier reaches up to 5x",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official multiplier stops at 5x",
+    "No money symbol values or maximum win published",
+    "Official page doesn't say when the Renegade Symbol can appear or give a volatility rating"
+  ],
+  "image": "/thumbs/pragmatic-play/cowboys-gold.webp",
+  "related": [
+    "wild-west-gold",
+    "big-bass-bonanza",
+    "mustang-gold",
+    "wild-west-gold-megaways"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/cowboys-gold/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

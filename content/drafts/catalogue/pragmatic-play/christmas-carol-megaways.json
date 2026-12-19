@@ -1,0 +1,63 @@
+{
+  "slug": "christmas-carol-megaways",
+  "name": "Christmas Carol Megaways",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-11-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "megaways",
+    "ways",
+    "tumble",
+    "progressive-multiplier",
+    "free-spins",
+    "bonus-buy"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Tumble Multiplier",
+      "description": "In the Free Spins Feature every tumble increases the multiplier by 1x, up to a maximum of 10x."
+    },
+    {
+      "name": "Free Spins",
+      "description": "The round offers up to 23 frozen Free Spins."
+    },
+    {
+      "name": "Buy Feature",
+      "description": "The free spins round can be bought using the Buy Feature option."
+    }
+  ],
+  "review": "Christmas Carol Megaways is a Pragmatic Play slot inspired by the story of the three Christmas Ghosts of the Past, the Present and the Future, and the free demo on this page lets you try its climbing free spins multiplier before you bet real money.\n\nPragmatic Play bills it as a videoslot with 200,704 ways to win, so symbols pay in ways across the reels rather than on fixed lines. The official page doesn't explain how the reel heights change from spin to spin, so the demo is the place to see the layout in motion.\n\nThe game uses tumbles: winning symbols are cleared away and new ones fall in, which can chain several wins from one spin. The page ties the main feature to that mechanic, because in the Free Spins Feature every tumble increases the multiplier by 1x.\n\nThe free spins round offers up to 23 Free Spins, which the page describes as \"frozen\" without explaining what that means for play. The multiplier climbs by 1x with each tumble and reaches a maximum of 10x. A Buy Feature lets you purchase the round directly instead of waiting for it to trigger. Pragmatic Play doesn't say what triggers the free spins in the base game, what decides the number of spins or what the buy costs.\n\nThe RTP is listed at 96.50%. The studio doesn't give a volatility rating, and no maximum win is published, so neither is quoted here.\n\nIt suits players who like Megaways grids with tumbles and a bonus where the multiplier builds with each tumble. It is a weaker fit for anyone who wants a simple lines game, or who prefers a multiplier that can keep growing, since this one stops at 10x.\n\n[Great Rhino Megaways](/slots/pragmatic-play/great-rhino-megaways) is the closest relative, combining Megaways reels and tumbles with a bonus multiplier that rises by 1x per tumble win, in an African wildlife setting. [Santa's Xmas Rush](/slots/pragmatic-play/santas-xmas-rush) suits players who want a Christmas theme with tumbles but prefer a cluster-paying grid.\n\nThe honest downside is the capped multiplier and the thin official detail: the free spins multiplier stops at 10x, and the page leaves out the trigger and how the \"frozen\" spins work, so you need the demo to understand the round fully.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20xmascarol&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "200,704 ways to win with tumbles",
+    "Every tumble raises the free spins multiplier by 1x",
+    "Up to 23 Free Spins",
+    "Buy Feature to purchase the round directly",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spins multiplier is capped at 10x",
+    "Official page doesn't explain the trigger or the 'frozen' free spins",
+    "No volatility rating or maximum win published"
+  ],
+  "image": "/thumbs/pragmatic-play/christmas-carol-megaways.webp",
+  "related": [
+    "great-rhino-megaways",
+    "santas-xmas-rush",
+    "madame-destiny-megaways"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/christmas-carol-megaways/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

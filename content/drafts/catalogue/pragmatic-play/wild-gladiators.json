@@ -1,0 +1,59 @@
+{
+  "slug": "wild-gladiators",
+  "name": "Wild Gladiators",
+  "provider": "pragmatic-play",
+  "rtp": 96.17,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Win Multiplier Reel",
+      "description": "An extra reel next to the 25-line grid multiplies all wins by up to 10x."
+    },
+    {
+      "name": "Super Wild Feature",
+      "description": "One Wild symbol lands on every reel."
+    },
+    {
+      "name": "Free Spins Round",
+      "description": "Awards up to 10 free spins with up to 10x multiplier at every spin."
+    }
+  ],
+  "review": "Wild Gladiators is a Pragmatic Play slot set in the Colosseum, with an extra reel of win multipliers beside the main grid, and the free demo on this page lets you try the whole arena before you bet real money.\n\nPragmatic Play describes the layout as \"3×5 + Win Multiplier reel\" with 25 lines. Read the usual way, that is five reels of three rows with a separate multiplier reel alongside, but because of that extra reel no single grid size is listed here. Wins pay along the 25 lines, and the official page says all wins are multiplied by up to 10x through the Win Multiplier reel. It doesn't list the smaller values on that reel or how they are weighted, so 10x is a ceiling rather than something to expect on a typical win.\n\nThe Super Wild feature is the base game highlight. When it plays, the official page says one Wild symbol lands on every reel. With a Wild on each of the five reels, line wins become far easier to complete on that spin. The page doesn't say how the feature is triggered.\n\nThe Free Spins Round can award up to 10 free spins, with a multiplier of up to 10x on every spin. As with the base game, these are upper figures, and the page doesn't give the trigger or the smallest number of spins the round can award.\n\nPragmatic Play lists the RTP at 96.17%. The studio doesn't give a volatility rating for this game and publishes no maximum win, so neither is listed here.\n\nIt suits players who like a multiplier on every spin rather than only in the bonus, and a simple lines game with a historical setting. It is a weaker fit if you want detailed rules, as the official page leaves the triggers and multiplier values to the demo.\n\n[Aztec Gems](/slots/pragmatic-play/aztec-gems) uses the same idea on a smaller scale: a classic three-reel grid with a fourth reel of multiplier symbols. [Eye of Spartacus](/slots/pragmatic-play/eye-of-spartacus) shares the gladiator theme but builds it around expanding multiplier wilds on a much larger grid.\n\nThe honest downside is that every multiplier figure on the official page is an \"up to\" number. Without the full set of values on the Win Multiplier reel or the free spins multiplier, the demo is the only way to see what those multipliers add in practice.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25gladiator&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Win Multiplier reel can multiply all wins by up to 10x",
+    "Super Wild feature lands a Wild on every reel",
+    "Up to 10 free spins with up to 10x multiplier on every spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "All multiplier figures are 'up to' values with no breakdown",
+    "Triggers for Super Wild and the free spins aren't published",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/wild-gladiators.webp",
+  "related": [
+    "aztec-gems",
+    "eye-of-spartacus"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/wild-gladiators-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

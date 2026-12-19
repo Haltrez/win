@@ -1,0 +1,56 @@
+{
+  "slug": "eye-of-the-storm",
+  "name": "Eye of the Storm",
+  "provider": "pragmatic-play",
+  "rtp": 96.71,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-01-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "expanding-wilds",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Expanding Wild",
+      "description": "The Wild symbol can expand, covering the entire reel."
+    },
+    {
+      "name": "Progressive Free Games",
+      "description": "The sandstorm Free Games mode replaces low paying symbols with high paying ones."
+    }
+  ],
+  "review": "Eye of the Storm is a Pragmatic Play slot that sends you after a queen's treasure as a sandstorm gathers, and the free demo on this page lets you try its expanding wilds and progressive free games without spending any money.\n\nPragmatic Play calls it a \"10-payline videoslot\", so wins are paid on fixed lines rather than ways or clusters. The official page doesn't state the grid size, so open the paytable in the demo to check the layout and the symbol values.\n\nThe base game has one headline feature: the Wild symbol can expand, covering the entire reel. A wild that stretches over a whole reel sits on every row of that reel at once, which can complete line wins that a single wild position would miss. The page doesn't say whether every wild expands or only some of them, or what decides it.\n\nThe bonus is a progressive Free Games mode themed on the sandstorm. As it runs, low paying symbols are replaced with high paying ones, so the reels become more valuable as the round goes on. Pragmatic Play doesn't say how many free games are awarded, what triggers the round, or how many symbols get upgraded and at what pace.\n\nThe RTP is listed at 96.71%. The studio doesn't give a volatility rating, and no maximum win is published, so neither is quoted here.\n\nIt suits players who like a classic lines game where the bonus builds over time instead of handing out one fixed setup. It is a weaker fit for anyone who wants multipliers, money symbols or a bonus buy, none of which the official page mentions.\n\n[Eye of Cleopatra](/slots/pragmatic-play/eye-of-cleopatra) is another queen-themed lines game with wilds and free spins on a taller grid, and it suits players who want a similar setting. [Joker's Jewels Wild](/slots/pragmatic-play/jokers-jewels-wild) uses the same idea of a wild that covers a whole reel, but in a retro jewel setting with paying scatters.\n\nThe honest downside is the missing detail around the free games: the round's whole appeal is the upgrade from low to high paying symbols, yet the official page gives no trigger, spin count or upgrade pattern, so you can only judge it by playing the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10eyestorm&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Wild symbol can expand to cover the entire reel",
+    "Progressive Free Games mode replaces low paying symbols with high paying ones",
+    "Simple 10-payline structure",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page gives no trigger or spin count for the free games",
+    "No grid size or maximum win published",
+    "Pragmatic Play doesn't give a volatility rating"
+  ],
+  "image": "/thumbs/pragmatic-play/eye-of-the-storm.webp",
+  "related": [
+    "eye-of-cleopatra",
+    "jokers-jewels-wild",
+    "book-of-golden-sands"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/eye-of-the-storm/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

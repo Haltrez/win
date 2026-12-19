@@ -1,0 +1,57 @@
+{
+  "slug": "voodoo-magic",
+  "name": "Voodoo Magic",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-12-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x4",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Spooky Symbols",
+      "description": "The spooky symbols on the reels can award 10x the bet."
+    },
+    {
+      "name": "Mystery Symbol Free Spins",
+      "description": "The Free Spins mode plays 5 Free Spins with Mystery Symbols transforming into character symbols."
+    }
+  ],
+  "review": "Voodoo Magic is a Pragmatic Play slot where black magic has taken over the reels with spooky symbols, and the free demo on this page lets you try its mystery-symbol free spins without spending any money.\n\nPragmatic Play describes it as a \"5×4 videoslot with 40 paylines\", which reads as five reels of four rows with wins paid along forty fixed lines. The extra row gives more room for line wins than a standard three-row game.\n\nThe symbols are the main draw in the base game. Pragmatic Play says the spooky symbols can award 10x your bet, which gives a sense of the top line prizes, though the full paytable in the demo is the place to see each symbol's value. The page describes no other base-game feature, so the base game is mostly about lining up symbols across the paylines.\n\nThe bonus is a Free Spins mode with 5 Free Spins. During the round, Mystery Symbols transform into character symbols, revealing the game's characters wherever they land. The page doesn't say whether they all turn into the same character. Pragmatic Play frames the round as a chance to win up to 50x the bet. That is the official figure for the free spins feature, not a published maximum win for the game, and Pragmatic Play doesn't list a max win here. The page doesn't say how the free spins are triggered or whether they can be retriggered.\n\nThe RTP is listed at 96.50%. The studio doesn't give a volatility rating, so none is quoted here.\n\nVoodoo Magic suits players who like a compact horror-themed lines game with a short, simple bonus. It is a weaker fit for anyone who wants long free spins rounds, multipliers or large published win figures, since the official numbers here are modest.\n\n[Devilicious](/slots/pragmatic-play/devilicious) offers another dark-themed lines game, with a wheel that sets its free spins and extra wilds roaming the reels during the bonus. [Haunted Crypt](/slots/pragmatic-play/haunted-crypt) suits players who want a horror setting with a more involved bonus, built on electrified frames and growing wild multipliers.\n\nThe honest downside is the size of the bonus: only 5 Free Spins, no stated trigger and an official top figure of 50x for the round, so it may feel slight next to Pragmatic Play's bigger feature games.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs40voodoo&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "40 paylines on a 5x4 grid",
+    "Mystery Symbols transform into character symbols during the free spins",
+    "Simple structure that is quick to learn",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Only 5 Free Spins in the bonus",
+    "Official free spins figure tops out at 50x the bet",
+    "No free spins trigger, volatility rating or maximum win published"
+  ],
+  "image": "/thumbs/pragmatic-play/voodoo-magic.webp",
+  "related": [
+    "devilicious",
+    "haunted-crypt",
+    "madame-destiny",
+    "zombie-carnival"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/voodoo-magic/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

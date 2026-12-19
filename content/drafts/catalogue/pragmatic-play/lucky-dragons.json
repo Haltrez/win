@@ -1,0 +1,60 @@
+{
+  "slug": "lucky-dragons",
+  "name": "Lucky Dragons",
+  "provider": "pragmatic-play",
+  "rtp": 95.19,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2016-07-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "free-spins"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Stacked Dragons",
+      "description": "The stacked dragons pay from two of a kind and up."
+    },
+    {
+      "name": "Wild-Adding Free Spins",
+      "description": "In the free spins, one wild symbol is added on reels 2, 3 and 4 before every spin."
+    },
+    {
+      "name": "Scatter Extra Spins",
+      "description": "Each scatter that hits during the free spins awards one more free spin."
+    }
+  ],
+  "review": "Lucky Dragons is a Pragmatic Play slot with a soaring-dragon East Asian theme, and the free demo on this page runs the full game, so you can watch the stacked dragons and the free spins wilds before you play for money.\n\nThe official page describes a 50-line video slot and writes the grid as 4×5, which in Pragmatic Play's usual notation points to five reels of four rows, though the page doesn't confirm it. The dragons are stacked and pay from two of a kind and up, so a pair of dragon symbols on a line already counts as a win. The page says you can win up to 40,000 when you hit them all, but it gives no unit for that figure and doesn't present it as a maximum win for the game.\n\nThe bonus is the FREE SPINS feature. Before every spin in the round, one WILD symbol is added on reels 2, 3 and 4, which gives the middle three reels extra wild coverage on each spin. Each SCATTER that hits during the round awards one more free spin, so the round can extend itself. The page doesn't say how many scatters start the free spins, how many spins you get at the start or whether the added wilds stay on the reel strips for the rest of the round. There is no mention of multipliers or a bonus buy.\n\nPragmatic Play lists the RTP at 95.19%. The studio doesn't give a volatility rating and publishes no maximum win for this game, so neither is quoted here.\n\nIt suits players who like plenty of paylines and small line wins, since the dragons pay from two of a kind. It is a weaker fit for anyone chasing multipliers or a published ceiling, because the official page has neither.\n\n[Happy Dragon](/slots/pragmatic-play/happy-dragon) takes the same theme onto a compact 3x4x3 grid, with an expanding dragon wild and two multiplier reels. [Dragon Gold 88](/slots/pragmatic-play/dragon-gold-88) is the modern take on dragon gold, with a scatter nudge respin, pre-bonus modifiers and money-collect free spins on 10 paylines.\n\nThe honest downside is the RTP: 95.19% is on the low side for a modern slot, and with no published rules for starting the free spins, the cost of reaching the bonus is hard to judge before you try the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs50chinesecharms&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Stacked dragons pay from two of a kind",
+    "Extra wilds added on reels 2, 3 and 4 before every free spin",
+    "Each scatter in the free spins awards one more spin",
+    "50 paylines",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "95.19% RTP is on the low side",
+    "No multipliers mentioned on the official page",
+    "Official page gives no trigger or starting spin count for the free spins",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/lucky-dragons.webp",
+  "related": [
+    "happy-dragon",
+    "dragon-gold-88",
+    "lucky-drums-88"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/lucky-dragons-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

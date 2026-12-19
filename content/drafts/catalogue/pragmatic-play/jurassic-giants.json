@@ -1,0 +1,63 @@
+{
+  "slug": "jurassic-giants",
+  "name": "Jurassic Giants",
+  "provider": "pragmatic-play",
+  "rtp": 96.03,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2017-06-01",
+  "releaseDatePrecision": "month",
+  "reels": "6x4",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "4096 ways",
+      "description": "A 4×6 grid where wins form across 4096 ways instead of fixed lines."
+    },
+    {
+      "name": "Stacked scatter free spins",
+      "description": "Stacked scatter symbols on all reels can win up to 250 free spins."
+    },
+    {
+      "name": "Beast multiplier",
+      "description": "When the T-Rex and Mammoth meet in the free spins, they multiply the total win of the spins by up to 4x."
+    }
+  ],
+  "review": "Jurassic Giants is a prehistoric Pragmatic Play slot from 2017 that pits a T-Rex against a Mammoth across 4096 ways to win, and the free demo on this page runs the full game, so you can see its free spins round before you play for money.\n\nPragmatic Play describes it as a 4×6, 4096 ways to win videoslot. Four rows across six reels is what multiplies out to 4096, so it plays as six reels of four rows. Matching symbols on neighbouring reels form wins instead of fixed paylines. The official page doesn't print the paytable or the full symbol list, so the demo is where to check what each beast pays.\n\nThe scatter symbols are stacked on all reels, and hitting those stacked scatters is what opens the free spins. The official page says the round can award up to 250 free spins. It doesn't say how many scatters are needed or how the spin count is set, so treat 250 as a ceiling.\n\nThe free spins are also where the two giants meet. When the T-Rex and the Mammoth meet in the round, they multiply the total win of the spins by up to 4x. The page doesn't explain what counts as the beasts meeting or how the multiplier value is set, and it mentions no bonus buy.\n\nPragmatic Play lists the RTP at 96.03%. The studio doesn't give a volatility rating for this game and publishes no maximum win, so neither is listed here.\n\nIt suits players who like ways-to-win grids and a free spins round with one multiplier on the final total. It's a weaker fit for anyone who wants modern extras such as cascades or a bonus buy, or who likes clear rules on the official page.\n\n[Buffalo King](/slots/pragmatic-play/buffalo-king) uses the same six-reel, four-row shape with an animal theme, but puts its multipliers on wilds during the free spins. [Dino Drop](/slots/pragmatic-play/dino-drop) keeps the Jurassic setting and swaps free spins for respins with sticky wild reels.\n\nThe honest downside is how little the official page explains: both the 250 free spins and the 4x multiplier are upper limits, and with no stated trigger or multiplier rule you'll need the demo to see how the round actually plays out.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs4096jurassic&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "4096 ways to win on a six-reel, four-row grid",
+    "Stacked scatters on all reels open the free spins",
+    "Free spins can run to as many as 250 spins",
+    "Beasts meeting in the round multiply the total bonus win by up to 4x",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say how many scatters trigger the free spins",
+    "Multiplier rule for the beasts meeting isn't explained",
+    "Pragmatic Play doesn't publish volatility or a maximum win",
+    "No bonus buy mentioned"
+  ],
+  "image": "/thumbs/pragmatic-play/jurassic-giants.webp",
+  "related": [
+    "buffalo-king",
+    "dino-drop",
+    "great-rhino"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/jurassic-giants-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

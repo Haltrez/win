@@ -1,0 +1,61 @@
+{
+  "slug": "joker-king",
+  "name": "Joker King",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "reel-modifiers",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Joker Wild Transform",
+      "description": "Each time a Wild hits, the Joker selects a random symbol and transforms it into a Wild."
+    },
+    {
+      "name": "Scatter Multiplier",
+      "description": "The Scatter symbol comes with a multiplier of up to 25x."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Up to 20 Free Spins are played with multipliers and the Wild Symbols feature active."
+    }
+  ],
+  "review": "Joker King is a Pragmatic Play slot built around a sparkling stage show and a scheming Joker who turns symbols into wilds, and the free demo on this page lets you watch his tricks before you bet any real money.\n\nPragmatic Play describes it as a \"25-payline videoslot\", so wins come from matching symbols along fixed lines. The official page doesn't give the grid size, so the paytable inside the demo is the place to check the layout and what each symbol pays.\n\nThe base game revolves around the wild. Each time a Wild hits, the Joker selects a random symbol and transforms it into a Wild as well, so a single wild landing can put extra wilds on the screen. The official text doesn't say how many positions that transformation covers, so watching a few spins in the demo is the best way to see how much it changes a screen.\n\nThe Scatter is the Joker's other trick, and it comes with a multiplier of up to 25x. That figure belongs to the scatter symbol, not to the game as a whole, and Pragmatic Play doesn't publish a maximum win for Joker King.\n\nThe bonus is a Free Spins mode with up to 20 Free Spins. The spins come with multipliers, and the Wild Symbols feature stays active, so the Joker keeps converting symbols into wilds throughout the round. The page doesn't say how many scatters trigger it or how the multipliers are set.\n\nThe RTP is listed at 96.50%. The studio doesn't give a volatility rating for this game, so none is quoted here.\n\nJoker King suits players who like a straightforward lines game with one clear base-game hook and a free spins round that keeps that hook running. It is a weaker fit for anyone who wants cascading grids, bonus buys or detailed published figures.\n\n[Joker's Jewels](/slots/pragmatic-play/jokers-jewels) keeps the joker theme but strips it back to a retro jewel game where bonus scatters pay anywhere on the grid. [Joker's Jewels Wild](/slots/pragmatic-play/jokers-jewels-wild) spreads its wilds differently, with joker wilds that expand to cover the whole reel each time they land.\n\nThe honest downside is how little the official page gives away: there is no trigger for the free spins, no free spins multiplier values and no maximum win, so the demo is the only way to see how the bonus is set up.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25jokerking&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Each Wild that hits turns a random symbol into a Wild",
+    "Scatter carries a multiplier of up to 25x",
+    "Up to 20 Free Spins with multipliers and the Wild Symbols feature active",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say how the free spins are triggered",
+    "No free spins multiplier values or maximum win published",
+    "Pragmatic Play doesn't give a volatility rating"
+  ],
+  "image": "/thumbs/pragmatic-play/joker-king.webp",
+  "related": [
+    "jokers-jewels",
+    "jokers-jewels-wild",
+    "wild-wild-joker",
+    "6-jokers"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/joker-king/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

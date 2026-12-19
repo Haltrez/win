@@ -1,0 +1,59 @@
+{
+  "slug": "romeo-and-juliet",
+  "name": "Romeo and Juliet",
+  "provider": "pragmatic-play",
+  "rtp": 96.18,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2016-05-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "walking-wilds",
+    "respins",
+    "free-spins",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Moving Wilds",
+      "description": "Romeo and Juliet are wild symbols that always move towards each other, and each movement triggers a free respin."
+    },
+    {
+      "name": "Sticky Wild Reel Free Spins",
+      "description": "When the two wilds meet they trigger free spins, and the reel where they met fills with wilds and stays sticky for the whole round."
+    }
+  ],
+  "review": "Romeo and Juliet is a Pragmatic Play slot built around Shakespeare's star-crossed lovers, and the free demo on this page runs the complete game, so you can watch the two wilds close the distance between them before you play for money.\n\nPragmatic Play describes it as a \"3×5, 25 lines videoslot\". The page doesn't say which figure is the reels and which is the rows, so no grid is stored here and the demo is the place to confirm the layout. Wins are formed along those 25 lines; the official text doesn't describe the symbols.\n\nRomeo and Juliet are both wild symbols, and they always move towards each other. Each movement triggers a free respin, so every step the pair take brings another spin. When they finally meet, they trigger the free spins round, and the reel where they met fills with wilds and stays sticky for the whole round. That locked reel of wilds is the main event, because it can complete line wins on every free spin until the round ends.\n\nThe official page leaves several gaps. It doesn't say how the two wilds first land, how many free spins the round awards, or whether any multiplier applies, and it mentions no bonus buy. Check the paytable in the demo before relying on any of those details.\n\nPragmatic Play lists the RTP at 96.18%. The studio doesn't give a volatility rating for this game and publishes no maximum win, so neither is listed here.\n\nIt suits players who like a single, easy-to-follow story where each respin visibly moves the feature forward, on a classic line-based layout. It is a weaker fit for anyone who wants tumbles, a bonus buy or a stated top prize.\n\n[Ra vs Osiris](/slots/pragmatic-play/ra-vs-osiris) uses a similar idea in a newer package: during its free spins, expanding wilds become walking wild multipliers that award respins as they move one reel to the left. [Angel vs Sinner](/slots/pragmatic-play/angel-vs-sinner) also sets two opposing figures on the reels and keeps its expanding wilds sticky for the whole bonus.\n\nThe honest downside is how little the official page explains. Beyond the moving wilds and the sticky wild reel, it gives no free spin count and no maximum win, so you have to open the demo to learn what the bonus is actually worth.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25romeoandjuliet&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Two moving wilds award a free respin with every step they take",
+    "Meeting wilds start free spins with a full reel of sticky wilds",
+    "96.18% RTP listed by Pragmatic Play",
+    "Simple, story-driven feature that is easy to follow",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page gives no free spin count or maximum win",
+    "Pragmatic Play doesn't publish a volatility rating",
+    "'3×5' grid wording doesn't say which figure is the reels",
+    "No bonus buy mentioned"
+  ],
+  "image": "/thumbs/pragmatic-play/romeo-and-juliet.webp",
+  "related": [
+    "ra-vs-osiris",
+    "angel-vs-sinner",
+    "the-dog-house"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/romeo-and-juliet-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

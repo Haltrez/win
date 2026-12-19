@@ -1,0 +1,57 @@
+{
+  "slug": "mysterious-egypt",
+  "name": "Mysterious Egypt",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-12-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "expanding-symbols",
+    "free-spins"
+  ],
+  "themes": [
+    "egypt"
+  ],
+  "features": [
+    {
+      "name": "Mystery Expanding Symbol",
+      "description": "A mystery symbol chosen randomly at every spin can expand vertically."
+    },
+    {
+      "name": "Free Spins",
+      "description": "The Free Spins play with two mystery expanding symbols that can pay even on non-adjacent positions."
+    }
+  ],
+  "review": "Mysterious Egypt is a Pragmatic Play slot about the expansion of an ancient Egyptian empire, and the free demo on this page lets you see its expanding mystery symbols in action before you bet real money.\n\nPragmatic Play describes it as a \"5×3 videoslot with 10 paylines and a high volatility\", which reads as five reels of three rows with wins paid along ten fixed lines. Unlike many Pragmatic Play pages, this one does give a volatility rating, and the studio rates the game as high volatility.\n\nThe base game is built on a mystery symbol. At every spin, one symbol is chosen randomly as the mystery symbol, and it can expand vertically to fill its reel. A symbol that covers a full reel counts on every row of that reel, which can complete line wins that single symbols wouldn't. The page doesn't say exactly when the expansion happens or how many of the symbol are needed.\n\nThe Free Spins build on that idea by playing with two mystery expanding symbols instead of one. Pragmatic Play adds that these symbols can pay even on non-adjacent positions, so they don't need to sit on neighbouring reels from the left to count. The official text doesn't give the trigger, the number of free spins or any multiplier.\n\nThe RTP is listed at 96.50%, and Pragmatic Play doesn't publish a maximum win for this game.\n\nIt suits players who like the classic expanding-symbol formula and are comfortable with a game the studio itself rates as high volatility. It is a weaker fit for anyone who prefers lower-volatility play or wants a feature they can buy straight away, since the page mentions no buy option.\n\n[Book of Golden Sands](/slots/pragmatic-play/book-of-golden-sands) takes the expanding-symbol idea onto a 729-ways grid with expansions that grow the number of ways paid. [Book of Tut Megaways](/slots/pragmatic-play/book-of-tut-megaways) brings a base-game expansion and an expanding symbol in its free spins to a Megaways grid, for players who want the same mechanic with more ways to win.\n\nThe honest downside is the short official description: it explains the expanding symbols well, but says nothing about how the free spins are triggered or how many you get, so the demo's paytable is needed to fill in the gaps.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs10wildtut&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "A randomly chosen mystery symbol can expand vertically at every spin",
+    "Free Spins play with two mystery expanding symbols",
+    "Expanding symbols can pay on non-adjacent positions",
+    "Official page states the volatility (high)",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Studio rates it high volatility, which won't suit cautious bankrolls",
+    "No free spins trigger or spin count published",
+    "No maximum win published"
+  ],
+  "image": "/thumbs/pragmatic-play/mysterious-egypt.webp",
+  "related": [
+    "book-of-golden-sands",
+    "book-of-tut-megaways",
+    "eye-of-cleopatra"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/mysterious-egypt/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}
