@@ -5,7 +5,7 @@ description: "The low-volatility slots on Scatter Drop with a provider-published
 category: comparisons
 author: editorial-team
 publishedAt: 2026-12-14
-updatedAt: 2026-12-14
+updatedAt: 2026-12-19
 relatedCategories: [low-volatility-slots, high-rtp-slots, medium-volatility-slots]
 relatedSlots: [1429-uncharted-seas, lucky-ladys-clover, toki-time, aztec-magic-deluxe, disco-party, jumanji-bonanza, le-football-fan, turning-totems]
 faq:
@@ -14,7 +14,7 @@ faq:
   - q: "Do low-volatility slots have a better RTP?"
     a: "Not as a rule, but the ones on our site happen to sit high. Of the slots in our table, Thunderkick publishes 98.6% for 1429 Uncharted Seas and BGaming 97.31% for Lucky Lady's Clover. RTP and volatility are set separately by the studio; check both on the slot page."
   - q: "Can you win big on a low-volatility slot?"
-    a: "The ceiling is lower. Most low-volatility slots on our site cap between 150x and 5,000x the stake, with Turning Totems (9,986x), Lucky Lady's Clover (10,000x) and Starry Adventure (25,000x) the exceptions. Those caps are provider figures and are reached very rarely."
+    a: "The ceiling is lower. Most low-volatility slots on our site cap between 150x and 5,000x the stake, with Lucky Lady's Clover (10,000x) and Starry Adventure (25,000x) the exceptions. Those caps are provider figures and are reached very rarely."
   - q: "Which volatility is best for a long session?"
     a: "Low or medium-low. With the same RTP, a low-volatility slot spreads its returns across more spins, so a fixed budget lasts longer on average. It does not change the expected loss, only how smoothly it arrives."
 ---
@@ -50,13 +50,13 @@ All figures are the provider's published RTP and max win as recorded on each slo
 | [Aztec Magic Deluxe](/slots/bgaming/aztec-magic-deluxe) | BGaming | Low | 96.96% | 5,000x |
 | [Le Football Fan](/slots/hacksaw-gaming/le-football-fan) | Hacksaw Gaming | Medium-low | 96.41% | 2,500x |
 | [Mighty Symbols: Sevens](/slots/wazdan/mighty-symbols-sevens) | Wazdan | Medium-low | 96.17% | 2,000x |
-| [Turning Totems](/slots/thunderkick/turning-totems) | Thunderkick | Low | 96.1% | 9,986x |
+| [Turning Totems](/slots/thunderkick/turning-totems) | Thunderkick | Low | 96.1% | 998.6x |
 
 Thunderkick dominates the low end of our catalogue: 14 of the 27 slots rated plainly "low" by their provider are Thunderkick titles, most with no bonus buy and a max win under 2,000x. BGaming supplies the classic-style fruit and card games with gamble rounds. The two AdvantPlay titles show how wide the band is: Jumanji Bonanza caps at 150x, Starry Adventure at 25,000x, yet both carry a low or medium-low label from the studio.
 
 ## How to pick between them
 
-Start with the max win, because it tells you what the studio means by "low". A 150x or 670x cap (Jumanji Bonanza, 1429 Uncharted Seas) signals a game where almost all of the return comes from base-game wins. A low rating with a 10,000x cap (Lucky Lady's Clover, Turning Totems) means the base game is gentle but a rare feature can still produce a large result, so expect slightly longer flat spells.
+Start with the max win, because it tells you what the studio means by "low". A 150x or 670x cap (Jumanji Bonanza, 1429 Uncharted Seas) signals a game where almost all of the return comes from base-game wins. A low rating with a 10,000x cap (Lucky Lady's Clover) means the base game is gentle but a rare feature can still produce a large result, so expect slightly longer flat spells.
 
 Next, check RTP on the slot page. 1429 Uncharted Seas at 98.6% and Lucky Lady's Clover at 97.31% are the standouts; Turning Totems and the Wazdan and Hacksaw entries sit around 96%. Over a long session that gap is small per spin but adds up.
 
