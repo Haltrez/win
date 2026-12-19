@@ -1,0 +1,70 @@
+{
+  "slug": "fortune-reels",
+  "name": "Fortune Reels",
+  "provider": "wazdan",
+  "rtp": 96.12,
+  "volatility": "high",
+  "maxWin": 2100,
+  "releaseDate": "2021-07-27",
+  "releaseDatePrecision": "day",
+  "reels": "6 reels",
+  "mechanics": [
+    "ways",
+    "cascades",
+    "expanding-wilds",
+    "hold-and-win",
+    "jackpot",
+    "money-collect",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Sack symbol",
+      "description": "Awards an extra prize in the base game, accumulated from up to 5 Bonus symbols."
+    },
+    {
+      "name": "Expanding Wild",
+      "description": "Wilds may expand towards the top of the reel and substitute for other symbols."
+    },
+    {
+      "name": "Hold the Jackpot",
+      "description": "Six Bonus symbols start a 27-reel bonus with 3 re-spins, and filling every spot awards the Grand Jackpot of 1,000x the bet."
+    },
+    {
+      "name": "Golden Ox Coin",
+      "description": "Collects the Golden Coin values on the reels below and multiplies them randomly by 1x to 9x."
+    }
+  ],
+  "review": "Fortune Reels is an oriental Wazdan slot made to celebrate the Chinese Year of the Ox, and the free demo linked from this page opens on Wazdan's own site, so you can see the cascades and the Hold the Jackpot round before you play for money.\n\nIt runs on 6 reels with 46,656 ways to win and Cascading Reels, and the reels are packed with traditional Chinese lucky symbols. In the base game, Wilds can expand towards the top of the reel and substitute for other symbols. The Sack symbol gives the base game its own extra: it can award a prize accumulated from up to 5 Bonus symbols.\n\nSix Bonus symbols activate Hold the Jackpot with 3 re-spins that reset whenever a new symbol appears, on a 27-reel layout. Golden Coins land only on the small bottom reels and pay 1x to 10x the bet. The top row has three spots for Special Bonus symbols: Jackpot Coins for the Mini, Minor and Major, Golden Ox Coins that collect the Golden Coin values below and multiply them randomly by 1x to 9x, Money Trees that add 3 to 8 Golden Coins to the reels below, and Mystery symbols that open one by one at the end. Filling all 27 spots pays the Grand Jackpot of 1,000x the bet plus the wins from the symbols on the reels.\n\nThe feature list names Buy Feature, the Unique Gamble Feature, Volatility Levels and Ultra Fast Mode; there is no Chance Level.\n\nWazdan prints a 96.12% RTP, high volatility and a 2,100x maximum win.\n\nIt suits players who like ways-to-win base games with something happening between bonuses, thanks to the cascades, expanding Wilds and the Sack. It is less suited to anyone who wants a Chance Level or a simple layout.\n\n[Prosperity Reels](/slots/wazdan/prosperity-reels) looks like a close twin: the same 6 reels and 46,656 ways, a Sack symbol and an Expanding Wild, high volatility and a 2,100x ceiling. [Ox Coin](/slots/wazdan/ox-coin) is another ox-themed Asian jackpot game, rated high volatility with a 2,500x top prize.\n\nThe honest downside is that the official page explains the bonus far better than the 2,100x maximum: the Grand Jackpot is 1,000x, and the page doesn't say how the rest of the ceiling is reached.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/fortune-reels",
+  "pros": [
+    "46,656 ways to win with Cascading Reels",
+    "Sack symbol pays a prize from up to 5 Bonus symbols in the base game",
+    "Golden Ox Coins collect and multiply values by 1x to 9x",
+    "Money Trees add 3 to 8 Golden Coins in the bonus"
+  ],
+  "cons": [
+    "No Chance Level on the feature list",
+    "Grand Jackpot is 1,000x, well below the 2,100x maximum",
+    "Very close to Prosperity Reels, which is already on the site"
+  ],
+  "image": "/thumbs/wazdan/fortune-reels.webp",
+  "related": [
+    "prosperity-reels",
+    "ox-coin",
+    "9-lions-hold-the-jackpot"
+  ],
+  "sources": [
+    "https://wazdan.com/games/fortune-reels"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

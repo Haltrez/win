@@ -1,0 +1,72 @@
+{
+  "slug": "jelly-reels",
+  "name": "Jelly Reels",
+  "provider": "wazdan",
+  "rtp": 96.22,
+  "volatility": "very-high",
+  "maxWin": 2500,
+  "releaseDate": "2021-11-18",
+  "releaseDatePrecision": "day",
+  "reels": "8 reels",
+  "mechanics": [
+    "ways",
+    "cascades",
+    "hold-and-win",
+    "jackpot",
+    "respins",
+    "money-collect",
+    "multipliers",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "candy",
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Cascading Wins",
+      "description": "Winning symbols disappear after a win and new symbols fall into their place."
+    },
+    {
+      "name": "Mega Symbols",
+      "description": "Symbols can land in blocks of 2x2 or 3x3 of a kind."
+    },
+    {
+      "name": "Hold the Jackpot",
+      "description": "At least 6 Bonus symbols start a 40-reel bonus with 3 re-spins, and filling every spot awards the 2,500x Grand Jackpot."
+    },
+    {
+      "name": "Silver Coins",
+      "description": "They collect the Golden and Silver Coin values on the reels below and multiply them randomly by up to 5x."
+    }
+  ],
+  "review": "Jelly Reels is a candy-coloured Wazdan slot with cascading wins and a 40-reel Hold the Jackpot round, and the free demo linked from this page opens on Wazdan's own site, so you can see how the jellies fall before you play for money.\n\nThe 8 reels are filled with wobbly jelly sevens, bears, stars, lemons, raspberries, watermelons, grapes and cherries. Wazdan's description promises 16,777,216 ways to win, while the info box reads 8 reels and 8 ways, so check the in-game rules. Mega symbols arrive in 2x2 or 3x3 blocks of one kind, Wilds help complete combinations, and after a win the winning symbols disappear so new ones can fall into their place.\n\nAt least 6 Bonus symbols trigger the bonus. Landing 3, 4 or 5 instead triggers a paid re-spin with those symbols held, giving another try at six. The bonus starts with 3 re-spins that reset whenever a new symbol lands, on a new layout of 40 reels. Golden Coins land on the small bottom reels and pay 1x to 5x the bet, and Snake symbols move through the reels adding Golden Coins or doubling their value. On the big top reels, Jackpot Coins award the Mini, Minor or Major, Silver Coins collect the Golden and Silver Coin values below and multiply them randomly by up to 5x, and Mystery symbols turn into any Bonus symbol. Filling every spot awards the Grand Jackpot of 2,500x the bet.\n\nBuy Feature enters the bonus at any time with a Volatility Level of your choice, and the Gamble game doubles a win up to 7 times in a row if you pick the right coin colour. Ultra Fast Mode is also listed; Chance Level is not.\n\nWazdan prints a 96.22% RTP, very high volatility and a 2,500x maximum win.\n\nIt suits players who want a busy base game with cascades and big symbols as well as a deep jackpot round. Cautious players should look elsewhere, because the very high volatility rating points to bigger swings.\n\n[Mighty Wild: Gorilla](/slots/wazdan/mighty-wild-gorilla) is the obvious comparison: also 8 reels, very high volatility and a 2,500x ceiling. [Magic Fruit$: Cherries](/slots/wazdan/magic-fruit-cherries) is a far gentler fruit option, rated medium volatility with a 500x top prize.\n\nThe honest downside is the paid re-spin: it holds 3 to 5 Bonus symbols for one more try, but it costs extra and the page doesn't say how much.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/jelly-reels",
+  "pros": [
+    "Cascading wins and Mega symbols in 2x2 or 3x3 blocks",
+    "Silver Coins collect values and multiply them by up to 5x",
+    "Snake symbols add Golden Coins or double their value",
+    "Grand Jackpot of 2,500x for filling the 40-reel bonus grid"
+  ],
+  "cons": [
+    "Very high volatility",
+    "Paid re-spin cost is not stated on the official page",
+    "Info box and description disagree on the ways count"
+  ],
+  "image": "/thumbs/wazdan/jelly-reels.webp",
+  "related": [
+    "mighty-wild-gorilla",
+    "magic-fruit-cherries",
+    "25-magic-plums"
+  ],
+  "sources": [
+    "https://wazdan.com/games/jelly-reels"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "prosperity-pearls",
+  "name": "Prosperity Pearls",
+  "provider": "wazdan",
+  "rtp": 96.15,
+  "volatility": "very-high",
+  "maxWin": 4000,
+  "releaseDate": "2021-05-25",
+  "releaseDatePrecision": "day",
+  "reels": "25 reels",
+  "mechanics": [
+    "hold-and-win",
+    "jackpot",
+    "respins",
+    "money-collect",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "asian",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Hold the Jackpot",
+      "description": "Six White Pearls start the bonus with 3 re-spins, and filling all 25 reels awards the Grand Jackpot of 1,000x the bet."
+    },
+    {
+      "name": "Golden and Black Pearls",
+      "description": "Golden Pearls collect White Pearl values, while Black Pearls collect White, Golden and Black Pearl values and double them."
+    },
+    {
+      "name": "Paid re-spin",
+      "description": "Three, four or five White Pearls in the base game lock in place for one more paid re-spin."
+    }
+  ],
+  "review": "Prosperity Pearls is an underwater oriental Wazdan slot built on pearls and dragons, and the free demo linked from this page opens on Wazdan's own site, so you can watch the White Pearls gather before you play for money.\n\nIt is a 25-reel, matrix-style game with eight regular symbols: three-legged toads, koi fish, pots of gold, golden coins and A, K, Q and J. A Wild substitutes for all symbols except the special ones, and a blue dragon invites you into the bonus. The page doesn't explain how base-game wins are counted on the grid, so check the demo's paytable.\n\nWhite Pearls are the Bonus symbols, and six of them trigger Hold the Jackpot. Landing three, four or five in the base game locks them in place for one more paid re-spin. The bonus starts with 3 re-spins, and each new Bonus symbol resets the counter to 3. White Pearls pay 1x to 10x the bet, Jackpot Pearls award the Mini, Minor and Major, Golden Pearls collect the White Pearl values, Black Pearls collect White, Golden and Black Pearl values and double them, and Mystery symbols turn into any Pearl symbol and open one by one at the end. Filling all 25 reels awards the Grand Jackpot of 1,000x the bet, and every prize, Jackpots included, is added up at the end of the round.\n\nWazdan says the Buy Feature is available in some jurisdictions. Volatility Levels, the Unique Gamble Feature and Ultra Fast Mode are on the list; Chance Level is not.\n\nWazdan prints a 96.15% RTP, very high volatility and a 4,000x maximum win.\n\nIt suits players who like a Coins-style grid but want collector symbols that stack value inside the bonus. Players who want steadier results should skip it, as the very high volatility rating points to bigger swings.\n\n[25 Coins Grand Gold Edition](/slots/wazdan/25-coins-grand-gold-edition) uses the same 25-reel count and is also rated very high volatility, with a 2,500x ceiling. [Prosperity Reels](/slots/wazdan/prosperity-reels) keeps the prosperity name but switches to a 6-reel ways layout, rated high volatility with a 2,100x top prize.\n\nThe honest downside is the paid re-spin after three to five White Pearls: the page doesn't say what it costs, and the Grand Jackpot is only 1,000x of the 4,000x headline.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/prosperity-pearls",
+  "pros": [
+    "Black Pearls collect White, Golden and Black Pearl values and double them",
+    "Golden Pearls collect all White Pearl values",
+    "All prizes, Jackpots included, are added together at the end of the bonus",
+    "4,000x maximum win"
+  ],
+  "cons": [
+    "Very high volatility",
+    "Cost of the paid re-spin is not stated",
+    "Buy Feature only in some jurisdictions",
+    "Grand Jackpot is 1,000x, far below the 4,000x maximum"
+  ],
+  "image": "/thumbs/wazdan/prosperity-pearls.webp",
+  "related": [
+    "25-coins-grand-gold-edition",
+    "prosperity-reels",
+    "throne-of-elements-platinum"
+  ],
+  "sources": [
+    "https://wazdan.com/games/prosperity-pearls"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

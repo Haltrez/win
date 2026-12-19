@@ -1,0 +1,66 @@
+{
+  "slug": "unicorn-reels",
+  "name": "Unicorn Reels",
+  "provider": "wazdan",
+  "rtp": 96.14,
+  "volatility": "very-high",
+  "maxWin": 1000,
+  "releaseDate": "2021-01-27",
+  "releaseDatePrecision": "day",
+  "reels": "5 reels",
+  "mechanics": [
+    "hold-and-win",
+    "jackpot",
+    "respins",
+    "paylines",
+    "scatter-pays",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Unicorn Jackpot Game",
+      "description": "Five or more Unicorns open a 5×5 grid with three resetting respins to collect as many Unicorns as possible."
+    },
+    {
+      "name": "Jackpots",
+      "description": "Minor at 15 Unicorns (100x the bet), Major at 20 (300x) and Grand when all 25 fields are filled (1,000x)."
+    },
+    {
+      "name": "Scatter Symbol",
+      "description": "Scatters pay anywhere on the reels instead of along the 10 paylines."
+    }
+  ],
+  "review": "Unicorn Reels is a Wazdan slot set in an enchanted forest with a Hold the Jackpot round called the Unicorn Jackpot Game, and the free demo linked from this page opens on Wazdan's own site, so you can see how the 25-field bonus grid works before you bet.\n\nThe base game runs on 5 reels and 10 paylines, filled with lucky symbols such as four-leaf clovers, magic orbs and horseshoes. Wilds substitute for other symbols and are also the highest-paying symbol. Scatters pay anywhere on the reels rather than on a line.\n\nFive or more Unicorns trigger the bonus. The round moves to a 5×5 grid of 25 separate fields, and you get three respins, with the count resetting every time a Unicorn lands. The round ends when the respins run out or every field holds a Unicorn, and you then receive a prize based on how many Unicorns you collected, shown on a paytable.\n\nThree jackpots sit on top of that. Fifteen Unicorns reach the Minor Jackpot of 100x the bet, twenty reach the Major Jackpot of 300x, and filling all 25 fields awards the Grand Jackpot of 1,000x, which is also the game's max win.\n\nBuy Feature lets you purchase the Unicorn Jackpot Game whenever you want. The feature list also includes Volatility Levels, the Unique Gamble Feature and Ultra Fast Mode.\n\nThe official figures are an RTP of 96.14%, very high volatility and a 1,000x max win.\n\nIt suits players who enjoy collect-and-fill bonuses with clear milestones, because the jackpot thresholds are printed on the page. It is a poor fit for anyone who wants a large ceiling, since very high volatility here comes with a fairly modest top prize.\n\nOn this site, [25 Coins Grand Gold Edition](/slots/wazdan/25-coins-grand-gold-edition) also builds its bonus around 25 positions and is rated very high volatility, but reaches 2,500x. [Mighty Wild: Jaguar](/slots/wazdan/mighty-wild-jaguar) is a high-volatility respin game with a smaller 750x top prize.\n\nThe honest downside is the pairing of very high volatility with a 1,000x cap: the biggest prize needs every one of the 25 fields filled, and the page does not list what smaller Unicorn counts pay.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/unicorn-reels",
+  "pros": [
+    "Jackpot thresholds are printed: 15, 20 and 25 Unicorns",
+    "Respins reset to three with every Unicorn collected",
+    "Scatters pay anywhere and Wilds are the top-paying symbol",
+    "Buy Feature to start the Unicorn Jackpot Game at any time"
+  ],
+  "cons": [
+    "Very high volatility for a 1,000x ceiling",
+    "Grand Jackpot needs all 25 fields filled",
+    "Prizes for smaller Unicorn counts are not listed on the official page"
+  ],
+  "image": "/thumbs/wazdan/unicorn-reels.webp",
+  "related": [
+    "25-coins-grand-gold-edition",
+    "mighty-wild-jaguar",
+    "prosperity-reels",
+    "12-bells"
+  ],
+  "sources": [
+    "https://wazdan.com/games/unicorn-reels"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

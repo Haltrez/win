@@ -1,0 +1,65 @@
+{
+  "slug": "gem-splitter",
+  "name": "Gem Splitter",
+  "provider": "wazdan",
+  "rtp": 96.27,
+  "volatility": "high",
+  "maxWin": 9000,
+  "releaseDate": "2021-01-19",
+  "releaseDatePrecision": "day",
+  "reels": "5 reels",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "reel-modifiers",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Symbol Splitter",
+      "description": "A randomly selected symbol can split vertically, horizontally or 2×2; vertical splits add ways and horizontal splits raise payouts."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Scatters award 10 Free Spins in which symbols split into the 2×2 arrangement."
+    },
+    {
+      "name": "Buy Feature",
+      "description": "Purchases entry to any bonus round at any time."
+    }
+  ],
+  "review": "Gem Splitter is a 5-reel Wazdan slot built around a Symbol Splitter mechanic, and the free demo linked from this page opens on Wazdan's own site, so you can see how the splits change the ways to win before you bet.\n\nThe theme is a straightforward hunt for gems and jewels. Wazdan's info box lists 5 reels and 243 ways to win, so matching symbols pay on adjacent reels rather than fixed lines. A gem-styled Wild substitutes for all symbols except Scatters and special symbols.\n\nOn any spin, one randomly selected symbol can split into one of five possible combinations: vertically, horizontally or in a 2×2 arrangement. A vertical split adds ways to win, while a horizontal split raises the payout of winning combinations. Combined with Wazdan's Multiways mechanics, the page says this can lift the count to 59049 ways.\n\nThree or more Scatters trigger 10 Free Spins. Throughout the round, symbols split into the 2×2 arrangement, which Wazdan calls the most favourable one, and a special symbol adds 3 more free spins each time it lands.\n\nBuy Feature lets you purchase entry to any bonus round at any time, and the Unique Gamble Feature offers a pick between treasure troves to double a win. Volatility Levels and Ultra Fast Mode are also listed.\n\nThe official figures are an RTP of 96.27%, high volatility and a max win of 9,000x the bet.\n\nIt suits players who like ways games with something changing on each spin and who are comfortable with high volatility in pursuit of a big ceiling. Players who prefer simple line games, or a bonus they can read at a glance, may find the split rules fiddly.\n\nAmong Wazdan games on this site, [Eggs of Fortune](/slots/wazdan/eggs-of-fortune) shares the gem theme and a free spins focus, with very high volatility and a 5,000x top prize. [Book of Faith](/slots/wazdan/book-of-faith) is another high-volatility free spins game, also capped at 5,000x, so Gem Splitter has the higher ceiling of the three.\n\nThe honest downside is that the official page doesn't say how the five split types are chosen or how each one pays, so the jump from 243 to 59049 ways is the best case rather than a typical spin.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/gem-splitter",
+  "pros": [
+    "Symbol Splitter can change any spin, with five ways to split",
+    "Up to 59049 ways to win, according to the official page",
+    "Free Spins use the 2×2 split throughout the round",
+    "Special symbols add 3 free spins each time they land",
+    "9,000x max win is the highest of the free spins games compared here"
+  ],
+  "cons": [
+    "The page doesn't explain how split types are chosen or how each one pays",
+    "High volatility",
+    "Ways counts and split rules take a while to read"
+  ],
+  "image": "/thumbs/wazdan/gem-splitter.webp",
+  "related": [
+    "eggs-of-fortune",
+    "book-of-faith",
+    "12-coins-grand-diamond-edition",
+    "magic-of-the-ring"
+  ],
+  "sources": [
+    "https://wazdan.com/games/gem-splitter"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

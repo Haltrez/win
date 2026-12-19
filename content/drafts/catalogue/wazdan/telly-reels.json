@@ -1,0 +1,67 @@
+{
+  "slug": "telly-reels",
+  "name": "Telly Reels",
+  "provider": "wazdan",
+  "rtp": 96.19,
+  "volatility": "low",
+  "maxWin": 1400,
+  "releaseDate": "2020-10-08",
+  "releaseDatePrecision": "day",
+  "reels": "5 reels",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "sticky-wilds",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "classic",
+    "fruit"
+  ],
+  "features": [
+    {
+      "name": "Free Spins with the Wheel of Fortune",
+      "description": "Three or more Scatters award 10 Free Spins, and a bonus wheel first picks an extra feature for the round."
+    },
+    {
+      "name": "Telly Bonus Spins",
+      "description": "Filling the bonus table with stars gives 10 spins with 5 Wilds locked on the reels."
+    },
+    {
+      "name": "Mini Telly Bonus",
+      "description": "Aligning all five sliders awards a random prize of up to 10x the bet."
+    }
+  ],
+  "review": "Telly Reels is a retro TV-themed Wazdan slot with a wheel that picks an extra feature for its free spins, and the free demo linked from this page opens on Wazdan's own site, so you can watch the wheel spin before you bet.\n\nThe reels sit inside an old-school television. Wazdan's info box lists 5 reels and 20 paylines, and the symbols are the classic retro set: fruits, sevens, bells and BARs, plus a Wild and a Scatter.\n\nThree or more Scatters trigger 10 Free Spins, but first you spin a bonus wheel that decides what is added to the round: 5 or 10 extra free spins, a x2, x3 or x5 multiplier on all wins, 3, 4 or 5 Random Wilds on every spin, or an Infinite Multiplier. If the wheel stops on the \"FREE SPINS\" field, the round plays with no extra feature.\n\nTwo more bonuses run alongside. Filling the bonus table with star symbols triggers Telly Bonus Spins, 10 paid spins with 5 Wilds locked on the reels, placed to match the positions of the sliders. Those sliders drive the Mini Telly Bonus: line all five up and you win a random prize of up to 10x the bet.\n\nBuy Feature lets you purchase any bonus whenever you like. Volatility Levels lets you choose low, standard or high volatility, and the Unique Gamble Feature and Ultra Fast Mode are also listed.\n\nThe official figures are an RTP of 96.19%, low volatility and a max win of 1,400x the bet.\n\nIt suits players who like retro fruit games but want more going on than plain line wins, and who are happy with a lower ceiling in exchange for low volatility. It will disappoint anyone chasing big multipliers.\n\nAmong Wazdan games on this site, [Hot Slot: 777 Gold Crown](/slots/wazdan/hot-slot-777-gold-crown) is another retro fruit game, rated medium-low with a 1,500x top prize, while [Mighty Hot: 777](/slots/wazdan/mighty-hot-777) keeps things simpler with medium volatility and a 2,500x cap.\n\nThe honest downside is that the wheel can land on plain Free Spins with nothing added, and the page doesn't say how the wheel's outcomes are weighted, so the best version of the bonus is never certain.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/telly-reels",
+  "pros": [
+    "Bonus wheel adds extra spins, multipliers, Random Wilds or an Infinite Multiplier",
+    "Telly Bonus Spins lock 5 Wilds on the reels for 10 spins",
+    "Mini Telly Bonus pays a random prize up to 10x the bet",
+    "Low volatility, with Volatility Levels to adjust it",
+    "Buy Feature for any bonus"
+  ],
+  "cons": [
+    "1,400x max win is modest",
+    "The wheel can land on Free Spins with no extra feature",
+    "Wheel weighting is not given on the official page"
+  ],
+  "image": "/thumbs/wazdan/telly-reels.webp",
+  "related": [
+    "hot-slot-777-gold-crown",
+    "mighty-hot-777",
+    "hot-slot-777-diamond-crown",
+    "magic-fruits-dice"
+  ],
+  "sources": [
+    "https://wazdan.com/games/telly-reels"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

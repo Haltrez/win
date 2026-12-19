@@ -1,0 +1,70 @@
+{
+  "slug": "dwarfs-fortune",
+  "name": "Dwarfs Fortune",
+  "provider": "wazdan",
+  "rtp": 96.16,
+  "volatility": "high",
+  "maxWin": 2500,
+  "releaseDate": "2022-03-09",
+  "releaseDatePrecision": "day",
+  "reels": "5 reels",
+  "mechanics": [
+    "hold-and-win",
+    "jackpot",
+    "respins",
+    "money-collect",
+    "multipliers",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "fantasy",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Increasing Value Sticky Bonus symbols",
+      "description": "They stick to the reels for up to 9 re-spins and increase in value with every spin, helping trigger Hold the Jackpot."
+    },
+    {
+      "name": "Hold the Jackpot",
+      "description": "Six Bonus symbols of any type start the bonus, and collecting all 20 awards the Grand Jackpot of 2,500x the bet."
+    },
+    {
+      "name": "Collector symbol",
+      "description": "Lands on the top row and collects the values of Cash and Increasing Value Cash symbols on the reels below, up to 9 times."
+    },
+    {
+      "name": "Buy Feature",
+      "description": "Starts Hold the Jackpot at any time, with four entry levels that each add Bonus symbols."
+    }
+  ],
+  "review": "Dwarfs Fortune is a Wazdan slot that sends you down a gem-lined mine in search of a Hold the Jackpot bonus, and the free demo linked from this page opens on Wazdan's own site, so you can watch the minecarts deliver their symbols before you play for money.\n\nThe game runs on 5 reels set over a dimly lit mine, with shiny gem symbols as the regular pays. Wazdan's description says you need 5 symbols of a kind for a win, while the info box lists no paylines, so check the demo's paytable for how base-game wins are counted. Minecarts roll across the top row bringing Wilds, Multiplier symbols of up to x7 on the total win, and other Bonus symbols.\n\nSix Bonus symbols of any type trigger Hold the Jackpot. Increasing Value Sticky Bonus symbols help you get there: they stick to the reels for up to 9 re-spins and grow in value with every spin. In the bonus, diamond-shaped Cash symbols pay up to 15x the bet, and golden Increasing Value Cash symbols rise in value with every re-spin. Special symbols land only on the top row: Jackpot symbols for the Mini, Minor and Major, Mystery symbols that turn into any Bonus symbol, Dwarfs Mystery symbols that always end in a Jackpot, and Collector symbols that gather the Cash values on the reels below, up to 9 times. Collecting all 20 Bonus symbols awards the Grand Jackpot of 2,500x the bet.\n\nBuy Feature starts the bonus at any time with a choice of four entry levels, each adding extra Bonus symbols. Volatility Levels, the Unique Gamble Feature and Ultra Fast Mode are also listed. There is no Chance Level.\n\nWazdan prints a 96.16% RTP, high volatility and a 2,500x maximum win.\n\nIt suits players who like a Hold the Jackpot round with more moving parts than the plain Coins formula. It is a poor fit for anyone after free spins or a lighter, steadier game.\n\n[Cash Grotto](/slots/wazdan/cash-grotto) is the closest relative, another underground treasure hunt rated high volatility, with a 1,500x top prize and a Chance Level. [Mighty Wild: Gorilla](/slots/wazdan/mighty-wild-gorilla) also uses Collector symbols and reaches 2,500x, but it is rated very high volatility.\n\nThe honest downside is that the Grand Jackpot needs all 20 Bonus symbols, and the official page says little about base-game wins beyond the 5-of-a-kind rule.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/dwarfs-fortune",
+  "pros": [
+    "Increasing Value Sticky Bonus symbols stay for up to 9 re-spins and grow each spin",
+    "Collector symbols gather Cash values from the reels below, up to 9 times",
+    "Multiplier symbols of up to x7 can land on the top row",
+    "Buy Feature with four bonus entry levels"
+  ],
+  "cons": [
+    "Grand Jackpot needs all 20 Bonus symbols",
+    "No Chance Level on the feature list",
+    "Base-game win rules are only loosely described on the official page"
+  ],
+  "image": "/thumbs/wazdan/dwarfs-fortune.webp",
+  "related": [
+    "cash-grotto",
+    "mighty-wild-gorilla",
+    "throne-of-elements-platinum"
+  ],
+  "sources": [
+    "https://wazdan.com/games/dwarfs-fortune"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

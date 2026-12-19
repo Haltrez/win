@@ -1,0 +1,68 @@
+{
+  "slug": "choco-reels",
+  "name": "Choco Reels",
+  "provider": "wazdan",
+  "rtp": 96.22,
+  "volatility": "medium-high",
+  "maxWin": 9500,
+  "releaseDate": "2020-08-26",
+  "releaseDatePrecision": "day",
+  "reels": "6 reels",
+  "mechanics": [
+    "ways",
+    "cascades",
+    "grid-expansion",
+    "free-spins",
+    "progressive-multiplier",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "food",
+    "candy"
+  ],
+  "features": [
+    {
+      "name": "Increasing Ways with Multi Level Wins",
+      "description": "Each win unlocks 2 of the 12 blocked positions and replaces winning symbols, up to 6 times, raising the ways from 2403 to 46,656."
+    },
+    {
+      "name": "Choco Spins Bonus",
+      "description": "Unlocking every position in the base game awards 6 Free Spins with a multiplier rising each spin up to x6."
+    },
+    {
+      "name": "Free Spins with Infinite Multiplier",
+      "description": "Three or more Scatters award 10 Free Spins where the multiplier rises by 1 after every win."
+    }
+  ],
+  "review": "Choco Reels is a chocolate-themed Wazdan slot where the grid opens up as you win, and the free demo linked from this page opens on Wazdan's own site, so you can watch the blocked positions clear before you bet.\n\nThe game uses 6 reels and a ways system with a twist. A spin starts with 12 corner positions blocked by chocolate and 2403 ways to win. Each win unlocks 2 positions, and the winning symbols disappear so new ones fall into place; this can repeat up to 6 times, at which point every field is open and the count reaches 46,656 ways. A Bug symbol can also unlock two positions on a spin with no win.\n\nOpening the whole grid in the base game triggers the Choco Spins Bonus: 6 Free Spins with a Win Multiplier that grows after every spin up to x6, all played on 46,656 ways.\n\nThe second bonus is Scatter-driven. Three or more Scatters award 10 Free Spins with an Infinite Multiplier that rises by 1 after every win, again on the full grid. Special symbols add 3, 5 or 7 extra free spins, so the multiplier can keep climbing.\n\nBuy Feature lets you purchase either feature at any time. The list also includes Volatility Levels, the Unique Gamble Feature, Ultra Fast Mode and Ultra Lite Mode.\n\nThe official figures are an RTP of 96.22%, medium-high volatility and a max win of 9,500x the bet.\n\nIt suits players who enjoy cascading ways games where each win changes the board, and who like having two routes into a bonus. Players who want a simple fixed grid will find the unlocking rules busy.\n\nAmong Wazdan games on this site, [Prosperity Reels](/slots/wazdan/prosperity-reels) also runs on 6 reels and 46,656 ways but builds around Hold the Jackpot, with high volatility and a 2,100x top prize. [Sizzling Eggs Grand Platinum Edition](/slots/wazdan/sizzling-eggs-grand-platinum-edition) shares the food theme and a free spins focus, with very high volatility and a 4,000x cap.\n\nThe honest downside is that Wazdan's info box lists the game as \"6 / 6\" under reels and ways, which doesn't match the 2403 to 46,656 ways described further down the same page, so check the demo's rules screen.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/choco-reels",
+  "pros": [
+    "Each win unlocks 2 positions, growing from 2403 to 46,656 ways",
+    "Winning symbols drop away so one spin can chain several wins",
+    "Bug symbol can unlock positions even without a win",
+    "Two bonuses: Choco Spins up to x6 and Free Spins with an Infinite Multiplier",
+    "9,500x max win with medium-high volatility"
+  ],
+  "cons": [
+    "The official info box lists '6 / 6', which conflicts with the ways described",
+    "Choco Spins needs the whole grid opened in the base game",
+    "Unlocking rules take some learning"
+  ],
+  "image": "/thumbs/wazdan/choco-reels.webp",
+  "related": [
+    "prosperity-reels",
+    "sizzling-eggs-grand-platinum-edition",
+    "santas-gifts-frenzy",
+    "25-magic-plums"
+  ],
+  "sources": [
+    "https://wazdan.com/games/choco-reels"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

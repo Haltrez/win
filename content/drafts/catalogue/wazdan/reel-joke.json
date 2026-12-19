@@ -1,0 +1,66 @@
+{
+  "slug": "reel-joke",
+  "name": "Reel Joke",
+  "provider": "wazdan",
+  "rtp": 96.2,
+  "volatility": "medium-low",
+  "maxWin": 9500,
+  "releaseDate": "2021-01-12",
+  "releaseDatePrecision": "day",
+  "reels": "6 reels",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "progressive-multiplier",
+    "reel-modifiers",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Free Spins with Moving Reels",
+      "description": "Three or more Scatters award 10 Free Spins in which the reels move one position to the right after each win, bringing in new symbols."
+    },
+    {
+      "name": "Infinite Multiplier with Initial Value",
+      "description": "Each win adds x1 to an Initial Multiplier of x3, x5, x7 or x9."
+    },
+    {
+      "name": "Special symbols",
+      "description": "During Free Spins they award 3, 4 or 5 extra spins."
+    }
+  ],
+  "review": "Reel Joke is a retro Wazdan slot with a joker host and a free spins round that stacks moving reels on a growing multiplier, and the free demo linked from this page opens on Wazdan's own site, so you can see how the multiplier climbs before you bet.\n\nWazdan pitches this one on simplicity. The info box lists 6 reels and 20 paylines, and the reels hold eight classic casino symbols, a Scatter that pays on its own and a Wild that replaces any symbol except the Scatter and special symbols.\n\nThree or more Scatters trigger 10 Free Spins with Moving Reels and an Infinite Multiplier with Initial Value. The round starts from one of four Initial Multipliers, x3, x5, x7 or x9, set by an Initial Multiplier symbol. Every winning combination adds x1 on top of that starting value. After each win, the Joke character moves the reels one position to the right, which brings four new symbols in and a chance at another win, so a single spin can chain several wins while the multiplier keeps growing. Special symbols during the round add 3, 4 or 5 extra free spins, and the page says the multiplier can increase without limit.\n\nBuy Feature lets you purchase any available bonus. The feature list also includes Volatility Levels, the Unique Gamble Feature, Ultra Fast Mode and Ultra Lite Mode.\n\nThe official figures are an RTP of 96.2%, low-medium volatility and a max win of 9,500x the bet.\n\nThat mix is the interesting part. It suits players who want a calm retro base game but still like the idea of a bonus with a high ceiling. Players who want lots of side features or a jackpot round will find little else here.\n\nAmong Wazdan games on this site, [Hot Slot: 777 Gold Crown](/slots/wazdan/hot-slot-777-gold-crown) has the same medium-low volatility rating with a 1,500x top prize, and [Mighty Symbols: Sevens](/slots/wazdan/mighty-symbols-sevens) is also medium-low with a 2,000x cap. Reel Joke reaches far higher than either.\n\nThe honest downside is that almost all of the upside sits in one free spins round, and the official page doesn't say how the Initial Multiplier symbol is chosen, so the starting value of x3 to x9 is down to luck.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/reel-joke",
+  "pros": [
+    "Free Spins start from an Initial Multiplier of x3, x5, x7 or x9",
+    "Multiplier rises by x1 with every win and has no stated cap",
+    "Moving Reels bring in new symbols after each win in the bonus",
+    "Low-medium volatility with a 9,500x max win",
+    "Paying Scatter and a simple 20-line base game"
+  ],
+  "cons": [
+    "Nearly all the upside is in a single free spins round",
+    "The page doesn't say how the Initial Multiplier is chosen",
+    "No jackpot or second bonus feature"
+  ],
+  "image": "/thumbs/wazdan/reel-joke.webp",
+  "related": [
+    "hot-slot-777-gold-crown",
+    "mighty-symbols-sevens",
+    "mighty-hot-777",
+    "magic-fruits-dice"
+  ],
+  "sources": [
+    "https://wazdan.com/games/reel-joke"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "sonic-reels",
+  "name": "Sonic Reels",
+  "provider": "wazdan",
+  "rtp": 96.24,
+  "volatility": "medium",
+  "maxWin": 5400,
+  "releaseDate": "2020-07-15",
+  "releaseDatePrecision": "day",
+  "reels": "6 reels",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "multipliers",
+    "reel-modifiers",
+    "bonus-buy",
+    "gamble"
+  ],
+  "themes": [
+    "fruit",
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "3, 4, 5 or 6 Scatters award 10, 15, 20 or 25 Free Spins."
+    },
+    {
+      "name": "Right Speaker Bonus",
+      "description": "Collecting 5 Right Speaker symbols means that on a spin with no win, 1, 2 or 3 reels might move left and new symbols are drawn to form a win."
+    },
+    {
+      "name": "Left Speaker Bonus",
+      "description": "Collecting 5 pumpkins makes the reels move right after each win, raising the win multiplier up to x5."
+    }
+  ],
+  "review": "Sonic Reels is a retro fruit slot from Wazdan with two speaker bonuses that rearrange the reels, and the free demo linked from this page opens on Wazdan's own site, so you can watch the pumpkin speakers fill up before you bet.\n\nThe look mixes classic fruits with loud colours and heavy sound effects. Wazdan's info box lists 6 reels and 729 ways to win, so matching symbols pay on adjacent reels. A Wild substitutes for other symbols.\n\nScatters trigger Free Spins: 3, 4, 5 or 6 of them award 10, 15, 20 or 25 free spins.\n\nThe two speaker bonuses are collected in the base game. Five Right Speaker symbols trigger the Right Speaker Bonus: when a spin produces no win, 1, 2 or 3 reels might be moved to the left and new symbols drawn on the emptied reels to create a winning combination. Five pumpkins, the Left Speaker symbols, trigger the Left Speaker Bonus: after a win the reels move one position to the right, new symbols land on the first reel, and the win multiplier rises with each move up to x5. Wazdan says both bonuses can run at the same time and both can be active during Free Spins.\n\nBuy Feature is listed, together with the Unique Gamble Feature and Ultra Fast Mode. The longer description also mentions Volatility Levels, although it is missing from the feature list on the same page.\n\nThe official figures are an RTP of 96.24%, medium volatility and a max win of 5,400x the bet.\n\nIt suits players who like retro fruit games with active modifiers and a middle-of-the-road volatility rating. Players who want a jackpot round, or a single clear bonus, may find the two collectors and free spins a lot to track.\n\nAmong Wazdan games on this site, [Mighty Hot: 777](/slots/wazdan/mighty-hot-777) shares the retro fruit style and medium volatility, with a 2,500x cap and no bonus round. [Hot Slot: 777 Diamond Crown](/slots/wazdan/hot-slot-777-diamond-crown) is rated medium-high with a 5,000x top prize. Sonic Reels sits just above both on ceiling.\n\nThe honest downside is that the official page doesn't say how long each speaker bonus lasts once triggered or whether collected speaker symbols carry over, so the pace of the base game is hard to judge from the text.",
+  "demoUrl": null,
+  "demoLink": "https://wazdan.com/games/sonic-reels",
+  "pros": [
+    "Free Spins scale with Scatters: 10, 15, 20 or 25 spins",
+    "Right Speaker Bonus can move reels to turn a losing spin into a win",
+    "Left Speaker Bonus raises the multiplier up to x5 as reels move",
+    "Both speaker bonuses can run together and during Free Spins",
+    "Medium volatility with a 5,400x max win"
+  ],
+  "cons": [
+    "Duration of the speaker bonuses is not stated",
+    "Volatility Levels is described but missing from the feature list",
+    "No jackpot round"
+  ],
+  "image": "/thumbs/wazdan/sonic-reels.webp",
+  "related": [
+    "mighty-hot-777",
+    "hot-slot-777-diamond-crown",
+    "hot-slot-777-gold-crown",
+    "magic-fruits-dice"
+  ],
+  "sources": [
+    "https://wazdan.com/games/sonic-reels"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}
