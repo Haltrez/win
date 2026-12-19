@@ -1,0 +1,61 @@
+{
+  "slug": "asgard",
+  "name": "Asgard",
+  "provider": "pragmatic-play",
+  "rtp": 96.48,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-05-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "reel-modifiers",
+    "expanding-wilds"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Thor and Odin",
+      "description": "Thor transforms royals to wild and Odin drops expanded wilds onto the reels."
+    },
+    {
+      "name": "Loki and Freyja",
+      "description": "Loki triggers mystery stacked symbols and Freyja adds random wilds to the reels."
+    },
+    {
+      "name": "Free Spins",
+      "description": "One of the four blessings stays active for the whole duration of the free spins round."
+    }
+  ],
+  "review": "Asgard is a Pragmatic Play slot built around four Norse gods who each bring a different reel modifier, and the free demo on this page runs the full game, so you can watch all four blessings land before you play for money.\n\nPragmatic Play describes it as a \"3 x 5, 25 lines videoslot\". The studio writes rows before reels, so it plays as five reels of three rows, with wins formed on 25 lines. The page doesn't list the symbols or their payouts beyond mentioning royals, so the demo's paytable is the place to check values.\n\nThe base game runs on four god features. Thor transforms the royal symbols into wilds. Loki triggers mystery stacked symbols. Freyja adds random wilds to the reels, and Odin drops expanded wilds. The official text doesn't say how each blessing is triggered or what the mystery stacks turn into, so those details are for the demo to confirm.\n\nThe Free Spins feature takes one of those four blessings and keeps it active for the whole duration of the round, so every spin of the bonus carries the same god's modifier. The page doesn't state how the free spins are triggered, how many spins are awarded or whether the round can be extended, and it mentions no buy feature.\n\nPragmatic Play lists the RTP at 96.48%. The studio doesn't give a volatility rating on this page and doesn't publish a maximum win, so neither is quoted here.\n\nIt suits players who like a traditional line game where the base game does something on its own, with four different modifiers in place of one. It is a weaker fit for anyone who wants a headline top prize up front, or for players looking for tumbles and a bonus buy, neither of which the official page mentions.\n\n[Power of Thor Megaways](/slots/pragmatic-play/power-of-thor-megaways) covers the same mythology with a Megaways engine, tumbles and a hammer that turns the symbols below it wild, and it has a listed 5,000x maximum win. [Fury of Odin Megaways](/slots/pragmatic-play/fury-of-odin-megaways) also uses mystery symbols, with a multiplier that rises on each win in its bonus.\n\nThe honest downside is that the bonus hands you one blessing, not all four. Whichever god is active stays for the whole round, and nothing on the page suggests you get to choose, so a round may run on a modifier you would not have picked.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25asgard&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Four separate god features: Thor, Loki, Freyja and Odin",
+    "Free spins keep one blessing active for the whole round",
+    "Wilds arrive three ways: transformed royals, random wilds and expanded wilds",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Only one of the four blessings is active in free spins",
+    "Official page doesn't say how free spins trigger or how many are awarded",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/asgard.webp",
+  "related": [
+    "power-of-thor-megaways",
+    "fury-of-odin-megaways",
+    "gates-of-valhalla",
+    "book-of-vikings"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/asgard-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

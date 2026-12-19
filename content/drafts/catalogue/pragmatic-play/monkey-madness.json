@@ -1,0 +1,62 @@
+{
+  "slug": "monkey-madness",
+  "name": "Monkey Madness",
+  "provider": "pragmatic-play",
+  "rtp": 96.53,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2017-11-01",
+  "releaseDatePrecision": "month",
+  "reels": "3x3",
+  "mechanics": [
+    "paylines",
+    "multipliers"
+  ],
+  "themes": [
+    "classic",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Wild Monkey",
+      "description": "The monkey is wild, and when one substitutes it triples the win."
+    },
+    {
+      "name": "Two Monkeys",
+      "description": "Hitting two monkeys multiplies the win by 9x."
+    },
+    {
+      "name": "Three Monkeys",
+      "description": "Three monkeys deliver up to 1000x your bet."
+    }
+  ],
+  "review": "Monkey Madness is a classic three-reel Pragmatic Play slot where everything turns on a wild monkey that multiplies wins, and the free demo on this page lets you try the full game before you play for money.\n\nPragmatic Play describes it as a \"3×3, 9 lines classic slot\", so it is a small grid of three reels and three rows with nine lines to win on. The official page lists no other symbols and no paytable beyond the monkey, so the demo is where to check what the regular symbols pay.\n\nThe monkey is the wild, and the page describes three steps. When one monkey substitutes in a win, it triples that win. Hit two monkeys and the win is multiplied by 9x. Three monkeys on a line deliver up to 1000x your bet. With only three reels, that last case is a line made entirely of wilds, and the page gives it as a payout, not as a multiplier.\n\nThat is the whole feature set as far as the official text goes. It mentions no free spins, no bonus round, no respins and no buy feature. Each spin stands on its own, and the monkey is the only thing that changes a result.\n\nPragmatic Play lists the RTP at 96.53%. The studio doesn't give a volatility rating on this page and doesn't publish a maximum win for the game. The 1000x figure is the most the page quotes for three monkeys; it isn't labelled as an overall cap, so it is not listed as one here.\n\nIt suits players who want a quick, readable game with one rule to remember and nothing to wait for. It is a weaker fit for anyone who enjoys bonus rounds, since the page describes none, or who likes five reels and long feature sequences.\n\n[Lucky Tiger](/slots/pragmatic-play/lucky-tiger) uses the same 3x3 shape with five paylines, and adds respins and a full-screen multiplier. [Gem Trio](/slots/pragmatic-play/gem-trio) has a multiplying wild of its own, alongside free spins with modifiers.\n\nThe honest downside is the narrow design. With no bonus described, a session is nine lines and a wild, and players who want variety will run out of new things to see quickly.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs9madmonkey&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "One substituting monkey wild triples the win",
+    "Two monkeys multiply the win by 9x",
+    "Three monkeys deliver up to 1000x the bet",
+    "Simple 3x3 layout with nine lines",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins or bonus round described on the official page",
+    "The wild monkey is the only feature",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/monkey-madness.webp",
+  "related": [
+    "lucky-tiger",
+    "gem-trio",
+    "lucky-monkey",
+    "master-gems"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/monkey-madness-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

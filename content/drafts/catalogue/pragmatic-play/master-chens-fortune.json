@@ -1,0 +1,56 @@
+{
+  "slug": "master-chens-fortune",
+  "name": "Master Chen’s Fortune",
+  "provider": "pragmatic-play",
+  "rtp": 96.48,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "multipliers"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Both-Ways Wins",
+      "description": "Wins are paid left to right and right to left on 9 lines."
+    },
+    {
+      "name": "Wild Master Chen",
+      "description": "The Wild Master Chen multiplies all wins by 2x."
+    }
+  ],
+  "review": "Master Chen’s Fortune is a Pragmatic Play slot where lines pay in both directions and Master Chen is the wild, and the free demo on this page runs the complete game, so you can see what the 2x wild does to a win before you play for money.\n\nPragmatic Play describes it as a \"3×5, 9 lines videoslot\". The page doesn't say which figure is the reels and which is the rows, so no grid is stored here and the demo is the place to confirm the layout. The official text doesn't list the symbols.\n\nTwo rules set the game apart. The first is that you win left to right and right to left, so each of the 9 lines can start from either edge of the grid. The page doesn't say how a combination that fills a whole line is treated. The second is the wild: in the studio's words, the Wild Master Chen \"multiplies all wins by 2x\". The page doesn't spell out whether that covers only the wins the wild takes part in or which reels the wild can land on, and the paytable in the demo settles both. Nothing else is described. There is no mention of free spins, a scatter, a bonus game or a bonus buy, so as far as the official text goes every spin is settled in the base game.\n\nPragmatic Play lists the RTP at 96.48%. The studio doesn't give a volatility rating for this game and publishes no maximum win, so neither is listed here.\n\nIt suits players who want an uncomplicated line game with quick spins and one easy rule to remember. It is a weaker fit for anyone who wants a bonus round or a stated top prize.\n\n[The Catfather](/slots/pragmatic-play/the-catfather) has the same skeleton, nine lines that pay left to right and right to left, and builds more on top of it: random fully expanded wilds in the base game and a free spins round. [Three Star Fortune](/slots/pragmatic-play/three-star-fortune) also pays both ways and gives each of its expanding wilds a free respin.\n\nThe honest downside is the absence of any bonus round in the official description. With only both-ways lines and a doubling wild to work with, every spin plays the same way, and with no maximum win printed you can't tell from the page what its best spin looks like.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs9chen&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Wins pay left to right and right to left",
+    "Wild Master Chen multiplies all wins by 2x",
+    "Simple 9-line format",
+    "96.48% RTP listed by Pragmatic Play",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins or bonus round described on the official page",
+    "No maximum win or volatility rating published",
+    "Only 9 lines",
+    "'3×5' grid wording doesn't say which figure is the reels"
+  ],
+  "image": "/thumbs/pragmatic-play/master-chens-fortune.webp",
+  "related": [
+    "the-catfather",
+    "three-star-fortune",
+    "lucky-panda"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/master-chens-fortune-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

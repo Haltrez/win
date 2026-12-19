@@ -1,0 +1,57 @@
+{
+  "slug": "tree-of-riches",
+  "name": "Tree of Riches",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-08-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Respin Until You Win",
+      "description": "Wild symbols trigger a respin feature that continues until a win lands."
+    },
+    {
+      "name": "Win Multiplier",
+      "description": "When the respin feature hits, wins are multiplied by up to 10x."
+    }
+  ],
+  "review": "Tree of Riches is a stripped-back slot from Pragmatic Play, released in 2019, and the free demo on this page runs the complete game, so you can see how its wild respins and multiplier work before you play for money.\n\nThe layout is about as small as a slot gets. Pragmatic Play calls it \"the 1×3 videoslot\", and since the studio tends to write rows before reels, that points to three reels with a single row. The page doesn't spell it out, so no grid size is stored here and the demo is the place to confirm it. The page also gives no payline count, and the only symbols it names are the money bags you are told to stack and the Wild.\n\nEverything the page describes hangs on that Wild. Wild symbols trigger a feature the studio calls respin until you win: the reels spin again and keep going until a winning combination lands, so a triggered feature ends on a win. When it hits, the win is multiplied by up to 10x.\n\nThe page doesn't say how the multiplier is chosen, which values sit below 10x, or how many Wilds are needed for the trigger, so those details are best checked in the demo's paytable. The 10x is a multiplier applied to a win, not a maximum win for the game.\n\nPragmatic Play lists the RTP at 96.50%. The studio gives no volatility rating and no top win for Tree of Riches, so neither is quoted here.\n\nIt suits players who want the shortest possible ruleset: one small grid, one feature and a multiplier at the end of it. It is a poor fit for anyone who wants free spins, a bonus round or a buy feature, because the official page mentions none of them, and for anyone who likes a screen full of symbols.\n\n[Master Gems](/slots/pragmatic-play/master-gems) works on a similar idea, with a winning wild on reel three that triggers a multiplier on the total win. [Lucky Tiger](/slots/pragmatic-play/lucky-tiger) is the step up in size, a 3×3 game with five paylines, its own respin feature and a multiplier for a grid covered by one symbol.\n\nThe honest downside is the lack of variety. On the official description there is a single feature and nothing else, so every session comes down to the same event: land the Wild, respin to a win and see which multiplier arrives.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs1fortunetree&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Wild symbols trigger respins that continue until a win lands",
+    "Wins from the feature are multiplied by up to 10x",
+    "One feature on a tiny grid, so the rules take seconds to learn",
+    "96.50% RTP listed by Pragmatic Play",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "A single feature and no free spins or bonus round described",
+    "Pragmatic Play doesn't publish volatility or a maximum win",
+    "Official page gives no payline count or paytable",
+    "Very small grid with little happening between features"
+  ],
+  "image": "/thumbs/pragmatic-play/tree-of-riches.webp",
+  "related": [
+    "master-gems",
+    "lucky-tiger",
+    "lucky-fortune-tree",
+    "777-rush"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/tree-of-riches-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

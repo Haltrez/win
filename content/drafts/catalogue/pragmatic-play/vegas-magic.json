@@ -1,0 +1,62 @@
+{
+  "slug": "vegas-magic",
+  "name": "Vegas Magic",
+  "provider": "pragmatic-play",
+  "rtp": 96.08,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "tumble",
+    "progressive-multiplier",
+    "multipliers"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Tumbling Feature",
+      "description": "The magician gets new symbols out of the hat to replace winning ones."
+    },
+    {
+      "name": "Increasing Multipliers",
+      "description": "Multipliers increase at every tumble."
+    },
+    {
+      "name": "25 Lines",
+      "description": "Pragmatic Play describes the game as a 3×5, 25 lines, collapsible videoslot."
+    }
+  ],
+  "review": "Vegas Magic is a Pragmatic Play slot set at a Vegas magic show, and the free demo on this page runs the complete game, so you can watch the magician pull new symbols out of the hat before you play for money.\n\nPragmatic Play describes it as a \"3×5, 25 lines, collapsible videoslot\". The page doesn't say which figure is the reels and which is the rows, so no grid is stored here and the demo is the place to confirm the layout. Wins are formed along the 25 lines; the official text doesn't describe the symbols or mention a wild.\n\n\"Collapsible\" refers to the tumbling feature, and it is the heart of the game. When a spin wins, the magician gets new symbols out of the hat to replace the winning ones, which gives the same spin another chance to pay. If the new symbols complete another win, the process repeats, and the page says the multipliers increase at every tumble. The page doesn't print the multiplier values or say whether they have a limit. It also describes no free spins round, no scatter and no bonus buy; as far as the official text goes, the tumbles and their rising multipliers are the whole feature set.\n\nPragmatic Play lists the RTP at 96.08%. The studio doesn't give a volatility rating for this game and publishes no maximum win, so neither is listed here.\n\nIt suits players who like tumbling reels but still want fixed paylines to follow. It is a weaker fit for anyone who wants a separate bonus round to aim for or a stated top prize.\n\n[Phoenix Forge](/slots/pragmatic-play/phoenix-forge) is the closest sibling on the site. It also tumbles wins on paylines and raises multipliers with every tumble, but it attaches those multipliers to marked hot spot cells and adds a free spins round triggered by three or more phoenix symbols. [Starlight Wins](/slots/pragmatic-play/starlight-wins) also raises a win multiplier with each tumble, on a ways-to-win layout with a free spins bonus.\n\nThe honest downside is that everything rides on chains of tumbles. The official page mentions no free spins or other bonus to break up the base game, and it gives neither the multiplier values nor a maximum win, so the page alone can't tell you how far a long chain goes.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20vegasmagic&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Winning symbols are replaced by new ones on every tumble",
+    "Multipliers increase at every tumble",
+    "Tumbling wins on 25 fixed lines",
+    "The main feature is active on every spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins or bonus round described on the official page",
+    "Multiplier values aren't printed",
+    "No maximum win or volatility rating published",
+    "'3×5' grid wording doesn't say which figure is the reels"
+  ],
+  "image": "/thumbs/pragmatic-play/vegas-magic.webp",
+  "related": [
+    "phoenix-forge",
+    "starlight-wins",
+    "bloody-dawn"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/vegas-magic-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "jade-butterfly",
+  "name": "Jade Butterfly",
+  "provider": "pragmatic-play",
+  "rtp": 96.47,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-06-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x4",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "asian",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "1024 Ways",
+      "description": "Pragmatic Play describes the game as a 4 x 5, 1024 ways to win videoslot."
+    },
+    {
+      "name": "Individual Reel Bets",
+      "description": "Players can create their own strategy by betting on individual reels."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Triggering the Free Spins feature awards 13 free spins with a 3x multiplier."
+    }
+  ],
+  "review": "Jade Butterfly is a Pragmatic Play slot with 1024 ways to win and an unusual reel-by-reel bet, and the free demo on this page runs the complete game, so you can try betting on individual reels before you play for money.\n\nPragmatic Play calls it a \"4 x 5, 1024 ways to win videoslot\". In a ways game, 1024 is four positions multiplied across five reels, so the layout is five reels with four rows. Wins count across those ways instead of along fixed paylines. The official text doesn't list the symbols or mention a wild.\n\nThe unusual part is the bet. In the studio's words, you \"create your own winning strategy by betting on individual reels\". The page stops there. It doesn't explain what happens on a reel you choose not to bet on, how that changes the 1024 ways or what it does to the cost of a spin, so this is the first thing to test in the demo.\n\nThe bonus is plainer. When you trigger the Free Spins feature, you get 13 free spins with a 3x multiplier. Both figures are fixed in the official description: there is no \"up to\" in front of either. The page doesn't say what triggers the round, whether it can be retriggered or whether a bonus buy exists.\n\nPragmatic Play lists the RTP at 96.47%. The studio doesn't give a volatility rating for this game and publishes no maximum win, so neither is listed here.\n\nIt suits players who like ways-to-win games and want some say in how their bet is spread across the reels, with a bonus whose terms are known before it starts. It is a weaker fit for anyone who wants escalating multipliers, tumbles or a stated top prize.\n\n[Monkey Warrior](/slots/pragmatic-play/monkey-warrior) is another ways game from the studio, with 243 ways, a respin round and free spins that use only high-value symbols. [Buffalo King](/slots/pragmatic-play/buffalo-king) handles multipliers differently: instead of one fixed multiplier for the whole bonus, each wild in its free spins carries its own.\n\nThe honest downside is that the official page doesn't explain its own headline idea. Betting on individual reels is offered as a strategy, but the page gives no rules for it, no trigger for the free spins and no maximum win, so the demo has to answer the questions the description raises.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs1024butterfly&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "1024 ways to win on five reels",
+    "Option to bet on individual reels",
+    "Free Spins feature awards 13 free spins with a 3x multiplier",
+    "96.47% RTP listed by Pragmatic Play",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't explain how betting on individual reels works",
+    "Free spins trigger is not stated",
+    "No maximum win or volatility rating published",
+    "Fixed 3x multiplier does not grow during the bonus"
+  ],
+  "image": "/thumbs/pragmatic-play/jade-butterfly.webp",
+  "related": [
+    "monkey-warrior",
+    "buffalo-king",
+    "5-lions"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/jade-butterfly-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

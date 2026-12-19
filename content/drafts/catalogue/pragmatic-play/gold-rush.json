@@ -1,0 +1,59 @@
+{
+  "slug": "gold-rush",
+  "name": "Gold Rush",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2017-12-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "free-spins"
+  ],
+  "themes": [
+    "adventure",
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Stacked Dynamite Wilds",
+      "description": "The prospector uses stacks of wild dynamite on the reels."
+    },
+    {
+      "name": "Progressive Free Spins",
+      "description": "Collecting gold nuggets during free spins advances the level."
+    },
+    {
+      "name": "Top Prospectors",
+      "description": "Each new level brings more top prospectors to the hunt."
+    }
+  ],
+  "review": "Gold Rush is a Pragmatic Play slot about a prospector working a gold mine, with stacked dynamite wilds and a free spins round that levels up as you collect nuggets, and the free demo on this page lets you play the full game before you risk any money.\n\nPragmatic Play describes it as a \"3 x 5, 25 lines videoslot\". The studio writes rows before reels, so it plays as five reels of three rows with wins on 25 lines. In the base game the page mentions one thing: the jolly prospector uses stacks of wild dynamite on the reels, so the wild arrives stacked and can cover several positions on a reel.\n\nThe bonus is the Progressive Free Spins round. The page frames it as going deeper inside the mine: you collect gold nuggets during the round to advance the level, and each advance brings more top prospectors to the hunt. That reads as more of the prospector symbol joining the reels as the level rises, though the page doesn't put it in those words.\n\nWhat the official text leaves out is the detail. It doesn't say how the free spins are triggered, how many spins you start with, how many nuggets each level takes or how many levels there are. It mentions no buy feature. The demo's rules screen is the place to check all of that.\n\nPragmatic Play lists the RTP at 96.5%. The studio doesn't give a volatility rating on this page and doesn't publish a maximum win, so neither is quoted here.\n\nIt suits players who like a bonus with a sense of progress, where what you collect early changes the spins that follow. It is a weaker fit for anyone who wants multipliers, respins or jackpots, none of which the official page describes.\n\n[Dynamite Diggin Doug](/slots/pragmatic-play/dynamite-diggin-doug) is the nearest relative on the site: another 5x3 mining game where collected dynamite boosts the winning symbols and the free spins come in three types. [Mining Rush](/slots/pragmatic-play/mining-rush) moves the theme to a 7x7 cluster grid with mines that level up.\n\nThe honest downside follows from the progressive design. The better version of the round sits behind the nuggets, so free spins that collect few of them stay on the early levels, and the page gives no figure for how many it takes to move on.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25goldrush&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Progressive Free Spins advance in levels as gold nuggets are collected",
+    "Each level brings more top prospectors into the round",
+    "Stacks of wild dynamite in the base game",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spins that collect few nuggets stay on the early levels",
+    "Official page gives no trigger, spin count or nugget targets",
+    "Pragmatic Play doesn't publish volatility or a maximum win"
+  ],
+  "image": "/thumbs/pragmatic-play/gold-rush.webp",
+  "related": [
+    "dynamite-diggin-doug",
+    "mining-rush",
+    "wild-west-gold"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/gold-rush-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

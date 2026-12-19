@@ -1,0 +1,65 @@
+{
+  "slug": "fairytale-fortune",
+  "name": "Fairytale Fortune",
+  "provider": "pragmatic-play",
+  "rtp": 96.52,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-03-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "gamble"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Bonus Feature",
+      "description": "The Bonus awards one out of four different games, including a spin of the Wheel of Fortune."
+    },
+    {
+      "name": "Progressive Free Spins",
+      "description": "You gather points and stack the wilds as the free spins go on."
+    },
+    {
+      "name": "Super Wilds and Raining Wilds",
+      "description": "One version collects all wild symbols for a Super Wilds Free Spin, and another showers wild symbols during Raining Wilds Free Spins."
+    },
+    {
+      "name": "Bonus Gamble",
+      "description": "Big bonus game wins can be gambled up to 5x."
+    }
+  ],
+  "review": "Fairytale Fortune is a Pragmatic Play slot with stacked wilds and a bonus that leads to one of four different games, and the free demo on this page runs the complete game, so you can see each of them before you play for money.\n\nPragmatic Play calls it a \"3×5, 15 lines videoslot\". The studio writes rows before reels, so it plays as five reels of three rows with wins on 15 lines. The setting is what the page calls a world of legends, and in the base game the wilds are stacked.\n\nThe main event is the Bonus feature, where you can win one out of four different games. The first is a spin of the Wheel of Fortune. The second is the Progressive Free Spins, where you gather points and stack the wilds as the round goes on. The third is a Super Wilds Free Spin, which the page describes as collecting all wild symbols for a single spin. The fourth is the Raining Wilds Free Spins, built around a shower of wild symbols. The official text doesn't say how the Bonus is triggered, how the game is selected or how many spins each version awards.\n\nThere is also a gamble step: the page says the big bonus game wins can be gambled up to 5x. It doesn't explain the odds or what a failed gamble costs, so read the in-game rules first.\n\nPragmatic Play lists the RTP at 96.52%. The studio doesn't give a volatility rating here and doesn't publish a maximum win; the 5x figure is the gamble limit, not a ceiling for the game.\n\nIt suits players who enjoy variety in a bonus and don't mind that the round changes from one trigger to the next. It is a weaker fit for anyone who prefers a single, predictable free spins round or who dislikes gamble features.\n\n[Wheel of Happiness](/slots/pragmatic-play/wheel-of-happiness) works on a similar idea, with three scatters spinning a wheel for one of four awards. [Aladdin and the Sorcerer](/slots/pragmatic-play/aladdin-and-the-sorcerer) is another fantasy line game on five reels, built on random wilds and sticky multiplier wilds in its free spins.\n\nThe honest downside is that the Bonus awards one game out of four and the page gives no hint that you choose, so the round you were hoping for may not be the one you get, and no values are published for any of them.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs15fairytale&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Bonus feature leads to one of four different games",
+    "Stacked wilds in the base game",
+    "Three separate wild-based free spins variants plus a Wheel of Fortune",
+    "Bonus game wins can be gambled up to 5x",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "The page doesn't suggest you can pick which of the four games you get",
+    "No trigger rules or spin counts on the official page",
+    "Pragmatic Play doesn't publish volatility or a maximum win",
+    "The gamble step puts a bonus win you already hold at risk"
+  ],
+  "image": "/thumbs/pragmatic-play/fairytale-fortune.webp",
+  "related": [
+    "wheel-of-happiness",
+    "aladdin-and-the-sorcerer",
+    "dwarf-and-dragon"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/fairytale-fortune-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

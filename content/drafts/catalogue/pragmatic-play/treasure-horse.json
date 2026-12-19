@@ -1,0 +1,57 @@
+{
+  "slug": "treasure-horse",
+  "name": "Treasure Horse",
+  "provider": "pragmatic-play",
+  "rtp": 96.52,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-12-01",
+  "releaseDatePrecision": "month",
+  "reels": "3x3",
+  "mechanics": [
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Treasure Horse Free Spins",
+      "description": "Catching the three Treasure Horses awards 8 free spins."
+    },
+    {
+      "name": "4th Reel Multiplier",
+      "description": "During the free spins a 4th reel multiplies the total win."
+    }
+  ],
+  "review": "Treasure Horse is a Pragmatic Play slot played on a compact 3×3 grid, and the free demo on this page runs the complete game, so you can chase the three Treasure Horses and see the extra reel at work before you play for money.\n\nPragmatic Play's official description is short. It calls the game a \"3×3 videoslot\", three reels with three rows, and asks you to chase after the treasure horses. It doesn't list the number of paylines, the other symbols or any wild, so the paytable in the demo is the place to check how base-game wins are counted.\n\nThe one feature the page does explain is the bonus. Catch the three Treasure Horses and you earn 8 free spins. During those spins a 4th reel is in play, and it multiplies the total win. That fourth reel is the whole point of the round: the three main reels still decide whether a spin wins, and the extra reel decides how much the win is worth. The page doesn't print the multiplier values on the 4th reel, doesn't say where the three horses have to land, and doesn't mention retriggers or a bonus buy.\n\nPragmatic Play lists the RTP at 96.52%. The studio doesn't give a volatility rating for this game and publishes no maximum win, so neither is listed here.\n\nIt suits players who like small three-reel games where a spin can be read at a glance and a single bonus carries the excitement. It is a weaker fit for anyone who wants tumbles, expanding grids, a stack of modifiers or a stated top prize.\n\n[Aztec Gems](/slots/pragmatic-play/aztec-gems) is the closest relative on the site. It is also a 3x3 game with a fourth reel of multipliers, but there the multiplier reel is part of every spin and there are no free spins, while Treasure Horse keeps its extra reel for the bonus. [Jelly Candy](/slots/pragmatic-play/jelly-candy) puts a similar idea on a horizontal reel above a 3×3 grid with five paylines, again without a free spins round.\n\nThe honest downside is that the base game, as the official page describes it, offers nothing to watch for apart from the horses. No wild, respin or modifier is mentioned, and the multiplier reel only comes into play once the 8 free spins have been triggered, so the stretch between bonuses is plain three-reel spinning.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs18mashang&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Three Treasure Horses award 8 free spins",
+    "A 4th reel multiplies the total win during the free spins",
+    "Compact 3×3 grid that is quick to read",
+    "96.52% RTP listed by Pragmatic Play",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Multiplier reel is described only for the free spins, not the base game",
+    "Official page doesn't print the multiplier values or the number of paylines",
+    "No maximum win or volatility rating published",
+    "No bonus buy mentioned"
+  ],
+  "image": "/thumbs/pragmatic-play/treasure-horse.webp",
+  "related": [
+    "aztec-gems",
+    "jelly-candy",
+    "hot-chilli"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/treasure-horse-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

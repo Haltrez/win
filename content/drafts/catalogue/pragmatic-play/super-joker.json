@@ -1,0 +1,63 @@
+{
+  "slug": "super-joker",
+  "name": "Super Joker",
+  "provider": "pragmatic-play",
+  "rtp": 96.52,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-08-01",
+  "releaseDatePrecision": "month",
+  "reels": "3x3",
+  "mechanics": [
+    "paylines",
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Respin Until You Win",
+      "description": "Stacked symbols trigger a respin feature that continues until a win lands."
+    },
+    {
+      "name": "Multiplier Wheel",
+      "description": "When a full screen hits, the multiplier wheel feature lets you move up to a high multiplier."
+    },
+    {
+      "name": "3×3, 5 Lines",
+      "description": "The official page describes a 3×3 videoslot with five lines."
+    }
+  ],
+  "review": "Super Joker is a classic three-reel slot from Pragmatic Play, released in 2019, and the free demo on this page runs the complete game, so you can see how its respins and multiplier wheel behave before you play for money.\n\nPragmatic Play calls it a 3×3, 5 lines videoslot: three reels of three rows with five paylines to land wins on. The official page doesn't list the symbols or print the paytable, so the demo's info screens are the place to check what each line pays.\n\nWhat the page does describe is a chain of two features. Symbols come stacked, and stacked symbols trigger a feature the studio calls respin until you win. The name tells you the outcome: the reels spin again and keep going until a win lands, so a triggered feature ends on a win. The page doesn't say how many stacks are needed to start it or which reels hold while the others spin, so check the demo for the exact rule.\n\nThe second step is the multiplier wheel. When a full screen hits, the multiplier wheel feature begins, and in the studio's words you \"move up to a high multiplier\". The page doesn't spell out the full-screen condition any further, though on a 3×3 grid it means all nine positions, and it gives no values for the wheel, so no multiplier figures are quoted here.\n\nPragmatic Play lists the RTP at 96.52%. The studio gives no volatility rating and no maximum win for this game, so neither is stated here.\n\nSuper Joker suits players who like old-style three-reel pacing: few lines, a short ruleset and one clear target, the full screen. It is a weaker fit for anyone who wants free spins, a bonus buy or a long feature round, since the official page mentions none of them.\n\nThe closest sibling on the site is [Lucky Tiger](/slots/pragmatic-play/lucky-tiger), another 3×3 game with five paylines, where a grid covered by one symbol multiplies all winning lines and a respin feature sits alongside it. [777 Rush](/slots/pragmatic-play/777-rush) strips the format down further, to a 3×3 grid with a wild 7 and line pays.\n\nThe honest downside is how little is published. With no wheel values, no top win and no volatility rating, you can't judge what the full screen is worth without opening the paytable in the demo first.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5spjoker&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Stacked symbols trigger a respin that keeps going until a win lands",
+    "A full screen leads to a separate multiplier wheel feature",
+    "Short ruleset on a 3×3 grid with five lines",
+    "96.52% RTP listed by Pragmatic Play",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page gives no values for the multiplier wheel",
+    "No free spins or bonus buy described",
+    "Pragmatic Play doesn't publish volatility or a maximum win",
+    "Only five paylines on a small grid"
+  ],
+  "image": "/thumbs/pragmatic-play/super-joker.webp",
+  "related": [
+    "lucky-tiger",
+    "777-rush",
+    "jokers-jewels",
+    "hot-to-burn-multiplier"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/super-joker-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

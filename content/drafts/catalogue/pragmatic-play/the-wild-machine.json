@@ -1,0 +1,62 @@
+{
+  "slug": "the-wild-machine",
+  "name": "The Wild Machine",
+  "provider": "pragmatic-play",
+  "rtp": 96.52,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-02-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x5",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-wilds",
+    "sticky-wilds",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "The Professor's Machine",
+      "description": "When the Professor starts his machine, Wild symbols appear to create wins with up to 7 symbols."
+    },
+    {
+      "name": "Expanded Wilds Free Spins",
+      "description": "One of the two free spins rounds you can choose is played with Expanded Wilds."
+    },
+    {
+      "name": "Sticky Wilds Free Spins",
+      "description": "The other free spins round is played with Sticky Wilds, giving a different volatility."
+    }
+  ],
+  "review": "The Wild Machine is a Pragmatic Play slot themed on alchemy, where a Professor's contraption throws extra wilds onto the reels, and the free demo on this page lets you try both of its free spins modes at no cost.\n\nThe official page describes it as a 5×5, 40 lines videoslot, so wins are paid on 40 paylines across a five-by-five grid. The symbols and their values aren't listed there; the paytable in the demo has them.\n\nThe headline feature belongs to the Professor. When he starts his machine, Wild symbols appear from nowhere, to create wins with up to 7 symbols. That last detail is worth a second look, because a five-reel grid would normally stop at five of a kind. The page doesn't explain how a win reaches seven symbols or what the machine does to the layout while it runs, and it doesn't say what sets the machine off, so watch for it in the demo.\n\nThe bonus is a choice. In the studio's words you choose your volatility in the Free Spins rounds, with Expanded Wilds or Sticky Wilds. So there are two versions of the round, one built on wilds that expand and one on wilds that stay in place, and the pick changes how swingy the round is. The page doesn't state the trigger, the number of spins or which option is the more volatile.\n\nPragmatic Play lists the RTP at 96.52%. It publishes no maximum win and no overall volatility rating for this game, so neither is listed here.\n\nIt suits players who like wild-heavy games and want some say over how the bonus behaves. It is a weaker fit for players who want multipliers or a published top prize.\n\nOn this site, [Forging Wilds](/slots/pragmatic-play/forging-wilds) is the nearest match for the sticky side, with wilds that stick for a random number of bonus spins. [Mighty Kong](/slots/pragmatic-play/mighty-kong) shares the choose-your-bonus idea and has a middle-reel wild that expands to fill the reel.\n\nThe honest downside is that the choice is made half blind: the official page tells you the two free spins modes differ in volatility but not by how much or in which direction.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs40madwheel&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "The Professor's machine adds Wild symbols for wins with up to 7 symbols",
+    "Choice of free spins with Expanded Wilds or Sticky Wilds",
+    "40 paylines on a 5×5 grid",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say which free spins option is more volatile",
+    "How a 5×5 grid produces seven-symbol wins isn't explained",
+    "No maximum win or volatility rating published"
+  ],
+  "image": "/thumbs/pragmatic-play/the-wild-machine.webp",
+  "related": [
+    "forging-wilds",
+    "mighty-kong",
+    "killer-night"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/the-wild-machine-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

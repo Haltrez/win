@@ -1,0 +1,63 @@
+{
+  "slug": "caishens-gold",
+  "name": "Caishen's Gold",
+  "provider": "pragmatic-play",
+  "rtp": 97.08,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2017-08-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "ways",
+    "jackpot",
+    "free-spins"
+  ],
+  "themes": [
+    "asian",
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Caishen Wild",
+      "description": "Caishen is wild, and every time it is on the screen it can randomly award the Jackpot Bonus Game."
+    },
+    {
+      "name": "Jackpot Bonus Game",
+      "description": "You pick and reveal items to win one of the awards."
+    },
+    {
+      "name": "Free Spins",
+      "description": "In Free Spins, all small value symbols are removed from the reel strips."
+    }
+  ],
+  "review": "Caishen's Gold is a Pragmatic Play slot built around the Chinese God of Wealth, with 243 ways to win, a pick-and-reveal jackpot game and free spins played on richer reels, and the free demo on this page runs the complete game.\n\nThe official page describes a \"3×5, 243 ways to win video slot\". Because 243 ways only works out with five reels showing three symbols each, the grid is listed here as five reels by three rows. There are no fixed paylines: a ways game pays for matching symbols on adjacent reels whatever row they land on.\n\nCaishen himself is the wild. Every time he is on the screen he can randomly award the Jackpot Bonus Game, where you pick and reveal items to win one of the awards. The trigger is random, not tied to a set number of symbols. The page doesn't name the awards, say how many there are or give their values.\n\nThe second feature is Free Spins. During the round, all small value symbols are removed from the reel strips, so every combination that lands is built from the better-paying part of the paytable. The page doesn't state the trigger or the number of spins, and it mentions no buy feature.\n\nPragmatic Play lists the RTP at 97.08%, an above-average figure. The studio doesn't give a volatility rating on the page and publishes no maximum win, so neither is listed here.\n\nIt suits players who like an Asian prosperity theme, the flexibility of ways wins and a jackpot game that can appear without warning. It is a weaker fit for anyone who wants to know the size of the prizes up front, or who prefers bonuses that build through collection instead of arriving at random.\n\n[Caishen’s Cash Pots](/slots/pragmatic-play/caishens-cash-pots) brings the same god to a money-collect game, where collect symbols on reel five gather money symbols and three pots can randomly trigger free spins. [Dragon Tiger Fortunes](/slots/pragmatic-play/dragon-tiger-fortunes) also pairs free spins with jackpots, but hands them out from a wheel started by bonus symbols.\n\nThe honest downside is that the jackpot game can't be worked towards: it is awarded at random when a wild is in view, and the official page doesn't say what the awards are worth, so there is no way to judge from the page how much the pick game adds.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs243fortune&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Above-average 97.08% RTP",
+    "243 ways to win instead of fixed paylines",
+    "Caishen wild can randomly award the Jackpot Bonus Game",
+    "All small value symbols are removed from the reels in free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't state the jackpot award values",
+    "Jackpot Bonus Game is awarded at random, so it can't be worked towards",
+    "Pragmatic Play doesn't publish volatility or a maximum win",
+    "Free spins trigger and spin count aren't given on the page"
+  ],
+  "image": "/thumbs/pragmatic-play/caishens-gold.webp",
+  "related": [
+    "caishens-cash-pots",
+    "dragon-tiger-fortunes",
+    "dragon-gold-88"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/caishens-gold-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

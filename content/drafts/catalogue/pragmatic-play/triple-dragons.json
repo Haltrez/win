@@ -1,0 +1,55 @@
+{
+  "slug": "triple-dragons",
+  "name": "Triple Dragons",
+  "provider": "pragmatic-play",
+  "rtp": 96.51,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-10-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "respins"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Wild Dragon Stack",
+      "description": "A stack of three vertical dragons turns into wild symbols."
+    },
+    {
+      "name": "Respin Until You Win",
+      "description": "The wild dragon stack initiates the \"Respin until you win\" feature."
+    }
+  ],
+  "review": "Triple Dragons is a Pragmatic Play slot built around three lucky dragons and a single respin feature, and the free demo on this page runs the complete game, so you can see a dragon stack turn wild before you play for money.\n\nThe official description is two sentences long and covers only the feature. It doesn't state the grid size, the number of paylines or the other symbols, so no grid is stored here and the paytable in the demo is the place to check how ordinary wins are counted.\n\nThe feature works like this. When a spin brings a stack of three vertical dragons, one above the other, they turn into wild symbols and the \"Respin until you win\" feature is initiated. As its name says, the reels then keep respinning until a win lands, so the feature ends on a paying spin. The page doesn't say whether the wild dragons stay in place while the other positions respin, or whether more than one stack can turn wild at the same time. It mentions no free spins round, no multiplier and no bonus buy, so as far as the official text goes this respin is the entire feature set.\n\nPragmatic Play lists the RTP at 96.51%. The studio doesn't give a volatility rating for this game and publishes no maximum win, so neither is listed here.\n\nIt suits players who want a stripped-back game with one clear thing to watch for, and who prefer a short feature to a long bonus round. It is a weaker fit for anyone who wants free spins, multipliers or a published top prize.\n\n[Lucky Tiger](/slots/pragmatic-play/lucky-tiger) is a comparable small-format game on the site: its respin feature reduces a 3×3 grid to wilds, blanks and one chosen symbol and carries on while new ones land. [Three Star Fortune](/slots/pragmatic-play/three-star-fortune) ties respins to wilds on a five-reel layout, where each expanding wild triggers a free respin and the chain runs until no more wilds hit.\n\nThe honest downside is how little there is, both in the game and on its page. One feature carries everything, and the official text leaves out the grid, the paylines and the size of the prizes, so you have to open the demo to learn what a wild dragon stack is actually worth.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5trdragons&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "A stack of three vertical dragons turns into wild symbols",
+    "\"Respin until you win\" keeps respinning until a win lands",
+    "One simple feature that is easy to follow",
+    "96.51% RTP listed by Pragmatic Play",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't state the grid size or the number of paylines",
+    "No free spins round or multiplier mentioned",
+    "No maximum win or volatility rating published",
+    "A single feature carries the whole game"
+  ],
+  "image": "/thumbs/pragmatic-play/triple-dragons.webp",
+  "related": [
+    "lucky-tiger",
+    "lucky-tiger-gold",
+    "three-star-fortune"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/triple-dragons-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

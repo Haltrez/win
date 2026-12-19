@@ -1,0 +1,58 @@
+{
+  "slug": "dance-party",
+  "name": "Dance Party",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-03-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x3",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "progressive-multiplier",
+    "multipliers"
+  ],
+  "themes": [
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Progressive Multiplier Free Spins",
+      "description": "During the free spins round the win multiplier increases at every spin, up to 30x."
+    },
+    {
+      "name": "243 Ways",
+      "description": "The game is a 3×5 videoslot with 243 ways to win."
+    }
+  ],
+  "review": "Dance Party is a Pragmatic Play slot set on a nightclub dance floor, with a free spins round whose win multiplier climbs as the spins go by, and the free demo on this page lets you see how far it gets before you play for real.\n\nThe official page describes it as a 3×5, 243 ways to win videoslot. The 243 figure is three symbols on each of five reels, so the grid is five reels wide and three rows high, and wins are counted in ways instead of on fixed paylines. The symbols aren't listed on the page; the demo's paytable shows them.\n\nEverything the page says about features concerns the bonus, which it calls the Progressive Multiplier Free Spins round. Once the party starts, the win multiplier increases at every spin, up to 30x. So the round gets more valuable the longer it runs, with later spins played at a higher multiplier than earlier ones. The page doesn't state what triggers the round, how many free spins are awarded or the size of each step, and it describes no base game feature at all.\n\nPragmatic Play lists the RTP at 96.50%. It publishes no maximum win and no volatility rating for this game, so neither is listed here. The 30x is the top of the multiplier ladder, not a maximum win.\n\nIt suits players who like a bonus that builds, where the last spins of the round carry the most weight. It is a weaker fit for anyone who wants things happening in the base game, since the official page puts all of the action in the free spins.\n\nOther party games on this site take different routes. [DJ Neko](/slots/pragmatic-play/dj-neko) has a DJ symbol that can trigger eight free spins at random, in a round where only money symbols and blanks land. [Vampy Party](/slots/pragmatic-play/vampy-party) builds its multiplier within a single spin, doubling it with each consecutive tumble.\n\nThe honest downside is the dependence on one round. With no base game feature described, a session that doesn't reach the Progressive Multiplier Free Spins has nothing but plain ways wins to offer.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs243dancingpar&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Win multiplier increases at every free spin, up to 30x",
+    "243 ways to win on five reels",
+    "Simple rules with one bonus to learn",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page describes no base game feature",
+    "Free spins trigger and spin count aren't stated",
+    "No maximum win or volatility rating published"
+  ],
+  "image": "/thumbs/pragmatic-play/dance-party.webp",
+  "related": [
+    "dj-neko",
+    "vampy-party",
+    "idol-pop-fever",
+    "club-tropicana-happy-hour"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/dance-party-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

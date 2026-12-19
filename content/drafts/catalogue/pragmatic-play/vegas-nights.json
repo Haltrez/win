@@ -1,0 +1,62 @@
+{
+  "slug": "vegas-nights",
+  "name": "Vegas Nights",
+  "provider": "pragmatic-play",
+  "rtp": 96.03,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2017-09-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "paylines",
+    "respins",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "EXTRA WILDS",
+      "description": "Finding the golden chip awards the EXTRA WILDS feature, where all the royals are turned wild for three respins."
+    },
+    {
+      "name": "Free Spins Wild Multipliers",
+      "description": "In the Free Spins feature, all wilds multiply the win by 2x or 3x for a maximum multiplier of 81x."
+    },
+    {
+      "name": "25 Lines",
+      "description": "The official page describes the game as a 3×5, 25 line video slot."
+    }
+  ],
+  "review": "Vegas Nights is a casino-floor slot from Pragmatic Play with 25 paylines, a respin feature that turns the royals wild and free spins with multiplying wilds, and the free demo on this page lets you try the whole game without spending anything.\n\nThe official page calls it a \"3×5, 25 line video slot\". The studio's older pages tend to put rows first, so that most likely means five reels of three rows, but the page doesn't say, so the grid is left unlisted here. Wins are paid on 25 lines, and the theme is a night at the gaming tables.\n\nA golden chip is the key to the base game. Finding it awards the EXTRA WILDS feature, in which all the royals are turned wild for three respins. The page doesn't say how many chips are needed or where they have to land.\n\nThe Free Spins feature changes what wilds do instead of how many there are. All wilds multiply the win by 2x or 3x, and the page gives a maximum multiplier of 81x. That ceiling is only reachable if the multipliers of several wilds in one win are multiplied together, although the page doesn't spell out the rule, and it doesn't give the trigger or the number of spins either. Note that 81x is a cap on the multiplier, not a maximum win. No buy feature is mentioned.\n\nPragmatic Play lists the RTP at 96.03%. The studio doesn't give a volatility rating and publishes no maximum win for this game, so neither is listed here.\n\nIt suits players who like traditional line slots where wilds do the heavy lifting in both features. It is a weaker fit for anyone looking for collection mechanics, jackpots or a bonus with several stages.\n\n[Gold Party 2 – After Hours](/slots/pragmatic-play/gold-party-2-after-hours) also lets wild multipliers multiply together, but builds its bonus around a four-grid Money Respin instead of free spins. [Good Luck & Good Fortune](/slots/pragmatic-play/good-luck-and-good-fortune) is closer in shape: a payline game where a wild doubles any win it joins and free spins carry a random multiplier.\n\nThe honest downside is that the feature with the biggest stated number, the 81x multiplier, needs several multiplying wilds in one win during free spins, and the page gives no indication of how hard that is to reach or what the game can pay at most.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs25vegas&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "EXTRA WILDS feature turns all the royals wild for three respins",
+    "Free spins wilds multiply wins by 2x or 3x",
+    "Wild multipliers can reach a combined 81x in free spins",
+    "25 paylines",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't give the triggers or the number of free spins",
+    "Pragmatic Play doesn't publish volatility or a maximum win",
+    "The 81x figure is a multiplier cap, not a top prize",
+    "No buy feature is mentioned"
+  ],
+  "image": "/thumbs/pragmatic-play/vegas-nights.webp",
+  "related": [
+    "gold-party-2-after-hours",
+    "good-luck-and-good-fortune",
+    "big-bass-vegas-double-down-deluxe"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/vegas-nights-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

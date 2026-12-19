@@ -1,0 +1,55 @@
+{
+  "slug": "jungle-gorilla",
+  "name": "Jungle Gorilla",
+  "provider": "pragmatic-play",
+  "rtp": 96.57,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-08-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "multipliers"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Reel Multiplier",
+      "description": "A special multiplier increases the wins of the reel it applies to."
+    },
+    {
+      "name": "Scatter Symbol",
+      "description": "The scatter increases the reel multiplier up to a maximum of 5x."
+    }
+  ],
+  "review": "Jungle Gorilla is a Pragmatic Play slot set deep in the jungle and built around a reel multiplier that scatter symbols push upward, and the free demo on this page runs the full game so you can watch that multiplier at work before playing for money.\n\nThe official page is brief. It describes the game as a 5×3 videoslot, which reads as five reels with three rows, and it gives no payline or ways count, so the paytable inside the demo is the place to check how wins are formed. The setting is the wilderness, with the gorilla of the title and a jungle that, in the studio's words, hides all sorts of mysteries.\n\nThe one feature the page describes is a special multiplier that increases the wins of the reel. The scatter symbol is the key to it: according to Pragmatic Play, the scatter increases the reel multiplier, up to a maximum of 5x. That is the whole explanation. The page doesn't say how many scatters each step takes, whether the multiplier resets between spins, or whether there is a separate free spins round, so treat those as questions to settle in the demo and not as facts.\n\nPragmatic Play lists the RTP at 96.57%. No maximum win is published, so none is listed here. The page's blurb calls the game highly volatile, but the game info shows no formal volatility rating, so we don't assign one either.\n\nIt suits players who like a simple setup with one clear thing to watch, here the multiplier on each reel. It is a weaker fit for anyone who wants layered bonus rounds or a published top prize to aim at.\n\nAmong the studio's other jungle games, [Mighty Kong](/slots/pragmatic-play/mighty-kong) pairs its ape with 50 paylines, an expanding wild on the middle reel and a bonus where you choose between free spins and multipliers. [Jumbo Safari](/slots/pragmatic-play/jumbo-safari) puts a prize above the reels for each of its animals, the gorilla included, and lets those prizes grow on spins that miss.\n\nThe honest downside is the ceiling on the feature itself: the reel multiplier stops at 5x, and the official page describes nothing else that could lift a win beyond it.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs20gorilla&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Scatter symbols raise a reel multiplier up to 5x",
+    "Simple 5×3 layout that is easy to follow",
+    "96.57% RTP as listed by Pragmatic Play",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Reel multiplier is capped at 5x",
+    "Official page doesn't mention a free spins round",
+    "No maximum win or formal volatility rating published",
+    "Paylines aren't stated on the official page"
+  ],
+  "image": "/thumbs/pragmatic-play/jungle-gorilla.webp",
+  "related": [
+    "mighty-kong",
+    "jumbo-safari",
+    "congo-cash"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/jungle-gorilla-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

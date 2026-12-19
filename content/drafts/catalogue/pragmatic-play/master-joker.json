@@ -1,0 +1,54 @@
+{
+  "slug": "master-joker",
+  "name": "Master Joker",
+  "provider": "pragmatic-play",
+  "rtp": 96.46,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-01-01",
+  "releaseDatePrecision": "month",
+  "reels": "5x1",
+  "mechanics": [
+    "multipliers"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Joker on Reel 3",
+      "description": "Hitting the Joker on reel 3 lets you win anywhere, with multipliers of up to 100x."
+    },
+    {
+      "name": "Single-Row Layout",
+      "description": "The game is a 1×5 videoslot, with one row across five reels."
+    }
+  ],
+  "review": "Master Joker is a Pragmatic Play slot stripped down to a single row of five reels, where a Joker on the middle reel brings multipliers of up to 100x, and the free demo on this page lets you try it without spending anything.\n\nThe official page calls it a 1×5 videoslot and talks about spinning the wheels. Because it goes on to mention reel 3, the layout reads as five reels with one symbol showing on each, which is about as small as a video slot gets. There is no payline or ways count on the page; the demo's paytable shows what counts as a win.\n\nThe page gives one line on the feature: hit the Joker on reel 3 to win anywhere, with multipliers up to 100x. So the Joker is tied to the third reel, the centre of the row, and when it lands there it brings a multiplier that can go as high as 100x. The page doesn't explain how the multiplier is picked, what the smaller values are or exactly what winning anywhere covers. It mentions no free spins, no respins and no other bonus.\n\nPragmatic Play lists the RTP at 96.46%. It publishes no maximum win and no volatility rating for this game, so neither is listed here. The 100x is the top multiplier, not a maximum win.\n\nIt suits players who want a bare-bones game with one symbol to hope for and nothing to learn. It is a weaker fit for anyone who likes bonus rounds, big grids or features that build over several spins.\n\nThe studio's other joker games on this site are fuller. [Joker's Jewels](/slots/pragmatic-play/jokers-jewels) uses a 5×3 grid with the joker as its top symbol and bonus scatters that pay anywhere on the grid. [Wild Booster](/slots/pragmatic-play/wild-booster) is the closer cousin on mechanics, with a wild that can randomly add a multiplier, plus free spins tiers that Master Joker's page doesn't mention having.\n\nThe honest downside is how narrow it is: the only feature the official page describes depends on one symbol landing on one reel, and there is nothing else described to carry a session between Jokers.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs1masterjoker&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Joker on reel 3 brings multipliers of up to 100x",
+    "Single-row, five-reel layout that is quick to follow",
+    "96.46% RTP as listed by Pragmatic Play",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Only one feature is described, tied to a single reel",
+    "No free spins or bonus round mentioned on the official page",
+    "No maximum win or volatility rating published"
+  ],
+  "image": "/thumbs/pragmatic-play/master-joker.webp",
+  "related": [
+    "jokers-jewels",
+    "wild-booster",
+    "jokers-revenge"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/master-joker-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

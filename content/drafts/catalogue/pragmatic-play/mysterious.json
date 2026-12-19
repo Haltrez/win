@@ -1,0 +1,62 @@
+{
+  "slug": "mysterious",
+  "name": "Mysterious",
+  "provider": "pragmatic-play",
+  "rtp": 96.5,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-02-01",
+  "releaseDatePrecision": "month",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "multipliers",
+    "walking-wilds",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "crime"
+  ],
+  "features": [
+    {
+      "name": "Lord, Lady and Baron",
+      "description": "The Lord brings multipliers, the Lady brings Mystery Symbols and the Baron brings Infectious Wilds."
+    },
+    {
+      "name": "Free Spins Choice",
+      "description": "You choose your own free spins, with roaming Wilds or a multiplier of up to 12x."
+    },
+    {
+      "name": "Variable Reels",
+      "description": "The reel size varies, giving up to 4096 ways to win."
+    }
+  ],
+  "review": "Mysterious is a Pragmatic Play slot with a puzzle-solving theme, three character features and a choice of free spins, and the free demo on this page lets you test both bonus options before putting money on it.\n\nThe official page describes it as a videoslot with a variable reel size and up to 4096 ways to win. In other words the reels don't hold a fixed number of symbols, and the number of ways changes with them, topping out at 4096. The page doesn't give the number of reels or the range of reel heights, so no grid is listed here.\n\nThree characters each bring something different. Hunting the Lord is where you grab multipliers. Meeting the Lady brings Mystery Symbols, which the page credits with creating big wins. The Baron brings Infectious Wilds. The page names these features without explaining what sets each one off or what the Infectious Wilds actually do, so the demo is where to see them in motion.\n\nThe bonus arrives at what the studio calls the fateful hour, and you choose your own free spins. One option comes with roaming Wilds; the other comes with a multiplier of up to 12x. That 12x is a multiplier limit within the bonus, not a maximum win. Pragmatic Play lists the RTP at 96.50%. It publishes no maximum win and no volatility rating for this game, so neither is listed here.\n\nIt suits players who like variety, with several modifiers in rotation and a real decision to make when the bonus lands. It is a weaker fit for players who prefer one simple mechanic and a fixed grid.\n\nTwo games already on this site sit close to it. [The Alter Ego](/slots/pragmatic-play/the-alter-ego) is another ways game with reels that change height and mystery symbols that transform into the same symbol. [Rat Royale](/slots/pragmatic-play/rat-royale) also hands the player a choice, offering three versions of its bonus.\n\nThe honest downside is that there is a lot going on and little explained: three base features and two bonus modes get one line each on the official page, so it takes time in the demo to learn which free spins option suits you.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs4096mystery&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Up to 4096 ways to win on variable reels",
+    "Three character features: multipliers, Mystery Symbols and Infectious Wilds",
+    "Choice of free spins with roaming Wilds or a multiplier up to 12x",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say how any feature is triggered",
+    "No fixed grid is stated",
+    "No maximum win or volatility rating published"
+  ],
+  "image": "/thumbs/pragmatic-play/mysterious.webp",
+  "related": [
+    "the-alter-ego",
+    "rat-royale",
+    "great-ghosts",
+    "madame-destiny"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/mysterious-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

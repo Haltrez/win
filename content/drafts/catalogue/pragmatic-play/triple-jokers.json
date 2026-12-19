@@ -1,0 +1,62 @@
+{
+  "slug": "triple-jokers",
+  "name": "Triple Jokers",
+  "provider": "pragmatic-play",
+  "rtp": 96.47,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-03-01",
+  "releaseDatePrecision": "month",
+  "reels": "3x3",
+  "mechanics": [
+    "paylines",
+    "respins"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Joker Respins",
+      "description": "When you hit 3 jokers on a reel, you respin until you win."
+    },
+    {
+      "name": "Stacked Symbols",
+      "description": "All symbols are stacked on the reels."
+    },
+    {
+      "name": "3×3, 5 Lines",
+      "description": "The official page describes a 3×3 videoslot with five lines."
+    }
+  ],
+  "review": "Triple Jokers is a three-reel classic slot from Pragmatic Play, released in 2019, and the free demo on this page runs the complete game, so you can watch its joker respins play out before you play for money.\n\nPragmatic Play describes it as a 3×3, 5 lines videoslot, which means three reels of three rows with five paylines. All symbols are stacked, so a reel can stop showing the same symbol in every position, and on a grid this small that is how the lines fill up. The official page doesn't list the symbols or print the paytable, so check the demo's info screens for what each line pays.\n\nThe game has one feature, and the page states it in a single line: when you hit 3 jokers on a reel, you respin until you win. The respins then continue until a winning combination lands, so a triggered feature ends on a win of some size.\n\nTwo details are left open. The page doesn't say whether the joker reel holds in place during the respins, and it doesn't say outright that the jokers substitute for other symbols. Its tagline is \"Hunt the Wilds\", which points towards the jokers being wild, but that is a tagline and not a rule, so confirm it in the demo's paytable.\n\nPragmatic Play lists the RTP at 96.47%. The studio gives no volatility rating and no maximum win for this game, so neither is quoted here.\n\nTriple Jokers suits players who want a short ruleset: five lines, stacked symbols and one respin trigger to watch for. It is the wrong pick for anyone looking for free spins, multipliers or a bonus buy, because the official page describes none of those.\n\nFor comparison, [Lucky Tiger](/slots/pragmatic-play/lucky-tiger) uses the same 3×3, five-payline layout but adds a multiplier for a grid covered by one symbol on top of its respin feature. [777 Rush](/slots/pragmatic-play/777-rush) is the plainer option, a 3×3 game built on a wild 7 and line pays with no respins described.\n\nThe honest downside is that a respin feature ending on a win says nothing about the size of that win. The page tells you the respins stop when a win lands, not that the win is a large one, and with no top prize published there is no official figure to measure it against.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vs5trjokers&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "Three jokers on a reel trigger respins that continue until a win lands",
+    "All symbols are stacked on the 3×3 grid",
+    "One feature and five lines make the rules quick to learn",
+    "96.47% RTP listed by Pragmatic Play",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Only one feature described, with no free spins or multipliers",
+    "Pragmatic Play doesn't publish volatility or a maximum win",
+    "Official page doesn't list the symbols or the paytable",
+    "The respin feature ends on a win of any size, large or small"
+  ],
+  "image": "/thumbs/pragmatic-play/triple-jokers.webp",
+  "related": [
+    "lucky-tiger",
+    "777-rush",
+    "jokers-jewels",
+    "hot-to-burn"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/triple-jokers-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}

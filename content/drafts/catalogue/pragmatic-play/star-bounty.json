@@ -1,0 +1,63 @@
+{
+  "slug": "star-bounty",
+  "name": "Star Bounty",
+  "provider": "pragmatic-play",
+  "rtp": 96.61,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-09-01",
+  "releaseDatePrecision": "month",
+  "reels": "6x4",
+  "mechanics": [
+    "ways",
+    "tumble",
+    "free-spins",
+    "bonus-buy"
+  ],
+  "themes": [
+    "space",
+    "sci-fi"
+  ],
+  "features": [
+    {
+      "name": "Missile Symbol",
+      "description": "The Missile Symbol targets symbols on the reels and turns them into wilds."
+    },
+    {
+      "name": "Tumbling Reels",
+      "description": "Symbols come tumbling down the reels on a grid with 4096 ways to win."
+    },
+    {
+      "name": "Free Spins",
+      "description": "More free spins can be added at the beginning of the feature, and a Buy Free Spins option is available."
+    }
+  ],
+  "review": "Star Bounty is a Pragmatic Play slot that sends a crew of space pirates after an intergalactic bounty, and the free demo on this page lets you try its tumbling reels and Missile wilds without spending anything.\n\nThe official page calls it a 4×6 videoslot with 4096 ways to win. That number works out as four symbols on each of six reels, so the grid is six reels wide and four rows high, and wins are counted in ways instead of fixed paylines. The page doesn't list the symbols or how many of a kind are needed, so the demo's paytable covers that.\n\nThree things are described. First, symbols come tumbling down the reels, the tumble mechanic Pragmatic Play uses in many of its games, where winning symbols clear and new ones drop into the gaps. Second, there is a Missile Symbol: in the studio's words you calibrate an out-of-this-world weapon and target symbols to turn them into wilds. Third, there is a free spins feature, and more free spins can be added at the beginning of it. A Buy Free Spins option is also mentioned for players who want to go straight to the round, where the option is offered.\n\nThe page leaves out the trigger for the free spins, the number of spins awarded and the price of the buy. Pragmatic Play lists the RTP at 96.61%. It publishes no maximum win and no volatility rating for this game, so neither is listed here.\n\nIt suits players who like ways games with tumbles and a wild-making modifier, and anyone who prefers to buy into a bonus. It is less suited to players who want fixed paylines or a clearly published top prize.\n\nFor comparison, [Alien Invaders](/slots/pragmatic-play/alien-invaders) is another of the studio's space games, built on exploding scatters and a multiplier that grows as symbols are destroyed. [Cosmic Clusters!](/slots/pragmatic-play/cosmic-clusters) swaps ways for cluster pays on a 6×6 grid and adds a wild to a random position after every tumble win.\n\nThe honest downside is how much has to be found out by playing: the official page names the Missile Symbol and the Buy Free Spins option but gives no figures for either, so you can't size up the bonus before opening the demo.",
+  "demoUrl": "https://demogamesfree.pragmaticplay.net/gs2c/openGame.do?gameSymbol=vswayshive&lang=en&cur=USD&jurisdiction=99",
+  "pros": [
+    "4096 ways to win across six reels",
+    "Missile Symbol targets symbols and turns them into wilds",
+    "More free spins can be added at the start of the feature",
+    "Buy Free Spins option for direct access to the round",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page gives no free spins count or trigger",
+    "Price of the Buy Free Spins option isn't stated",
+    "No maximum win or volatility rating published"
+  ],
+  "image": "/thumbs/pragmatic-play/star-bounty.webp",
+  "related": [
+    "alien-invaders",
+    "cosmic-clusters",
+    "starz-megaways"
+  ],
+  "sources": [
+    "https://www.pragmaticplay.com/en/games/star-bounty-slot/"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "author": "editorial-team"
+}
