@@ -7,7 +7,7 @@
   "maxWin": 5000,
   "releaseDate": "2026-04-28",
   "releaseDatePrecision": "day",
-  "winType": "60 paylines",
+  "winType": "20–100 paylines (selectable)",
   "hitRate": 6.76,
   "mechanics": [
     "paylines",
@@ -15,7 +15,9 @@
     "respins",
     "multipliers",
     "jackpot",
-    "expanding-wilds"
+    "expanding-wilds",
+    "bonus-buy",
+    "ante-bet"
   ],
   "themes": [
     "animals"
@@ -34,7 +36,7 @@
       "description": "Fixed prizes inside the bonus."
     }
   ],
-  "review": "Royal Beellion Hold & Win is a BGaming slot set in a golden royal hive, and the free demo on this page runs the complete game, so you can see how the bee-collecting bonus and its mystery symbols work before playing for money.\n\nThe stored data lists 60 paylines, but BGaming's page describes Lines Choice: you pick 20, 40, 60, 80 or 100 active lines per spin, and more lines mean a higher minimum bet. Wilds substitute for everything except Scatter and Bee symbols, and a Wild on reels 2–4 that is part of a winning combination expands to cover the whole reel. Three or more Scatters pay anywhere.\n\nSix or more Bee symbols trigger the Hold & Win game, played with Bee and Progressive Mystery symbols only and starting with 3 respins. The trigger bees lock in place with their values, three multipliers from ×2 to ×5 are chosen at random for positions on the grid, and a Bonus symbol landing on one of those positions gets that multiplier. Each new symbol resets the respins to 3, and the round ends when the grid fills or the respins run out.\n\nThe progress bar is what makes it more than a standard coin round. When the bee count reaches 10, 15 or 20, the last symbol landed becomes a Progressive Mystery symbol and turns into one of five results: an unchanged Bee, a Bee with a higher value, a prize (Mini ×10, Minor ×25, Major ×100 or Grand ×500), a Collect symbol, or a ×2 or ×3 multiplier on all Bees. If it sits on a multiplier cell, that multiplier applies to its value at the end.\n\nChance ×2 slightly raises the bet to double the chance of Scatters and the bonus, and Buy Bonus can purchase either Chance ×2 or the Hold & Win game. BGaming lists a 97.00% RTP, medium-low volatility and a 5,000x maximum multiplier, matching the stored data.\n\nIt suits players who like Hold & Win games with prize symbols and some control over stake size. It is less suited to fans of free spins.\n\n[Ultras](/slots/bgaming/ultras) is its near twin with football fans: the same expanding wilds on reels 2–4, a progress bar and a 5,000x ceiling, but with bigger pre-placed multipliers and no mystery symbols.\n\nThe honest downside is that the mystery upgrades only start once 10 Bees are on the grid.",
+  "review": "Royal Beellion Hold & Win is a BGaming slot set in a golden royal hive, and the free demo on this page runs the complete game, so you can see how the bee-collecting bonus and its mystery symbols work before playing for money.\n\nBGaming's page describes Lines Choice: you pick 20, 40, 60, 80 or 100 active lines per spin, and more lines mean a higher minimum bet. Wilds substitute for everything except Scatter and Bee symbols, and a Wild on reels 2–4 that is part of a winning combination expands to cover the whole reel. Three or more Scatters pay anywhere.\n\nSix or more Bee symbols trigger the Hold & Win game, played with Bee and Progressive Mystery symbols only and starting with 3 respins. The trigger bees lock in place with their values, three multipliers from ×2 to ×5 are chosen at random for positions on the grid, and a Bonus symbol landing on one of those positions gets that multiplier. Each new symbol resets the respins to 3, and the round ends when the grid fills or the respins run out.\n\nThe progress bar is what makes it more than a standard coin round. When the bee count reaches 10, 15 or 20, the last symbol landed becomes a Progressive Mystery symbol and turns into one of five results: an unchanged Bee, a Bee with a higher value, a prize (Mini ×10, Minor ×25, Major ×100 or Grand ×500), a Collect symbol, or a ×2 or ×3 multiplier on all Bees. If it sits on a multiplier cell, that multiplier applies to its value at the end.\n\nChance ×2 slightly raises the bet to double the chance of Scatters and the bonus, and Buy Bonus can purchase either Chance ×2 or the Hold & Win game. BGaming lists a 97.00% RTP, medium-low volatility and a 5,000x maximum multiplier, matching the stored data.\n\nIt suits players who like Hold & Win games with prize symbols and some control over stake size. It is less suited to fans of free spins.\n\n[Ultras](/slots/bgaming/ultras) is its near twin with football fans: the same expanding wilds on reels 2–4, a progress bar and a 5,000x ceiling, but with bigger pre-placed multipliers and no mystery symbols.\n\nThe honest downside is that the mystery upgrades only start once 10 Bees are on the grid.",
   "pros": [
     "High 97.00% RTP published by BGaming",
     "Progressive Mystery symbols at 10, 15 and 20 Bees can become prizes, Collects or multipliers",
@@ -56,7 +58,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-12-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

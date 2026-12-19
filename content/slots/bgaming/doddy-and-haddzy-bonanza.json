@@ -24,8 +24,8 @@
   ],
   "features": [
     {
-      "name": "Viking pay anywhere",
-      "description": "Refilling reels with Viking-themed symbols."
+      "name": "Pay anywhere with refills",
+      "description": "Wins count matching symbols anywhere on the screen, and winning symbols are replaced by refills until no new wins form."
     },
     {
       "name": "2x–100x multipliers",
@@ -57,7 +57,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-12-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

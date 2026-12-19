@@ -20,12 +20,12 @@
   ],
   "features": [
     {
-      "name": "Card-pack bonus",
-      "description": "3+ scatters open a bonus where you choose a pack and reveal a footballer with a multiplier."
+      "name": "Card-pick bonus",
+      "description": "Three or more scatters start a bonus where you pick one of five hidden cards to reveal a footballer whose multiplier applies to your stake."
     },
     {
-      "name": "Four pack tiers",
-      "description": "Random, Bronze, Silver and Gold packs, with Gold offering multipliers up to 9,990x."
+      "name": "Four Buy Bonus options",
+      "description": "The bonus can be bought as Random, Bronze, Silver or Gold, with Bronze up to 999x, Silver up to 2,997x and Gold up to 9,990x."
     },
     {
       "name": "Bonus buy",
@@ -53,7 +53,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-12-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
   "addedAt": "2026-11-10"
 }

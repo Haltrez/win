@@ -13,7 +13,6 @@
   "bonusRate": 207.82,
   "mechanics": [
     "paylines",
-    "expanding-wilds",
     "free-spins",
     "hold-and-win",
     "respins",
@@ -25,8 +24,8 @@
   ],
   "features": [
     {
-      "name": "Variable-size wilds",
-      "description": "Catdiana becomes a small, medium or full-reel wild."
+      "name": "Catdiana wild",
+      "description": "Catdiana appears as the wild and substitutes for all symbols except Scatters and Coins."
     },
     {
       "name": "Ark scatter free spins",
@@ -35,6 +34,10 @@
     {
       "name": "Coin Respin jackpots",
       "description": "Six coins unlock a respin round with three jackpots."
+    },
+    {
+      "name": "Blazing reels",
+      "description": "In free spins reels 2, 3 and 4 join into one special reel with a spinning Giant Symbol for the whole round."
     }
   ],
   "review": "Catdiana is a BGaming slot that sends a cat explorer into an ancient temple, and the free demo on this page runs the complete game, so you can try both the free spins and the Coin Respin jackpots without signing up.\n\nCatdiana herself is the Wild, substituting for every symbol in a winning line except Scatters and Coins. Free spins come from the Ark Scatters: three on reels 1, 3 and 5 in the main game award 5 free spins, and three more during the round add extra spins, with no limit on retriggers. The free spins have their own twist, called Blazing reels. Reels 2, 3 and 4 join into one special reel with a spinning Giant Symbol, which stays for the whole round and gives extra chances at instant wins.\n\nThe second route is the Coin Respin, available in both the main game and the bonus. Six or more Coins trigger it, and during the respins only Coins can land; the more you collect, the bigger the win. Three jackpots sit on top. Mini and Major are won by landing the matching Mini or Major Jackpot Coin, while the Mega Jackpot needs all 15 Coins on the reels.\n\nBGaming's spec table gives a 95.3% RTP, medium-high volatility and a 2,500x maximum multiplier, the same figures as our data and the FAQ. That RTP is lower than many newer BGaming games, which is worth knowing before you choose it.\n\nIt suits players who like having two separate bonus routes, free spins and a hold-and-win style respin, in one classic-looking game. It does not suit anyone who prioritises RTP or wants a very large ceiling.\n\nThe closest sibling is [Elvis Frog in Vegas](/slots/bgaming/elvis-frog-in-vegas): the same Coin Respin with Mini, Major and Mega jackpots, the same medium-high rating, the same 2,500x top win and the same RTP, with a Las Vegas frog instead of a temple cat. [Golden Pride](/slots/bgaming/golden-pride) is the choice for a much higher 15,360x ceiling built on a single respin feature.\n\nThe honest downside is the return: at 95.3%, it sits below most of the studio's recent releases for a game whose ceiling is modest.",
@@ -59,7 +62,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-12-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

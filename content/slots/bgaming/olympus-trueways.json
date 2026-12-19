@@ -14,11 +14,9 @@
     "ways",
     "multipliers",
     "free-spins",
-    "progressive-multiplier",
     "hold-and-win",
     "respins",
     "jackpot",
-    "money-collect",
     "bonus-buy"
   ],
   "themes": [
@@ -30,12 +28,12 @@
       "description": "Constantly shifting ways to win."
     },
     {
-      "name": "Accumulating wild multipliers",
-      "description": "2x, 3x and 5x wilds add together through the free spins."
+      "name": "Wild multipliers",
+      "description": "In free spins each wild carries x2, x3 or x5, and the multipliers on a spin are added together and applied to all its wins."
     },
     {
       "name": "Coin Respin jackpots",
-      "description": "Three jackpots with a Zeus Collect symbol."
+      "description": "Coin Respin has Mini, Major and Mega jackpots, and the Mega must first be unlocked by filling Zeus's lightning with scatters."
     }
   ],
   "review": "Olympus Trueways is a BGaming slot in which Zeus watches over shifting Trueways reels, and the free demo on this page runs the full game, so you can try both its free spins and its Coin Respin before you play for money.\n\nThe Trueways reels change shape from spin to spin, so the number of ways is never fixed. Wilds land on reels 2–5 and substitute for all symbols. Four, five or six scatters start 12, 15 or 20 free spins. Every scatter also fills the lightning bolt in Zeus's hand, and once it is full it changes colour, which means the Mega jackpot can now be won in Coin Respin.\n\nIn free spins, each wild carries an x2, x3 or x5 multiplier. The multipliers on a spin are added together, and the total applies to all of that spin's wins. Three to six scatters during the round add 5, 12, 15 or 20 more spins.\n\nSix or more coins trigger Coin Respin, which keeps the reel units as they were on the triggering spin. All coins are sticky, and the round starts with three respins that reset whenever a coin or Lightning symbol drops into a unit. Lightning splits middle and big units in two, adding cells. If it lands in a small cell, a random larger unit splits instead and the original coin is copied into both halves. Coin values are added up at the end. Mini and Major coins award those jackpots, while the Mega needs the meter unlocked and all 48 positions filled.\n\nBuy Bonus purchases either free spins or Coin Respin where permitted.\n\nBGaming lists the RTP at 96.70%, very high volatility and a 5,000x maximum multiplier, matching our data, with a €250,000 cash cap and a release date of 21 May 2025.\n\nIt suits players who want two bonuses and a goal in the Zeus meter. It is a poor fit for anyone after a simple, steady game.\n\n[Tramp Day Trueways](/slots/bgaming/tramp-day-trueways) uses nearly the same engine but needs no unlocking for its Mega jackpot and adds Chance x2. [Elvis Frog Trueways](/slots/bgaming/elvis-frog-trueways) has a similar Lightning symbol and three-jackpot Coin Respin. Both are listed at 5,000x.\n\nThe honest downside is the lock on the Mega jackpot: before Zeus's bolt is full, even a screen full of coins can't award it, and the page doesn't print jackpot values.",
@@ -60,7 +58,7 @@
   ],
   "verified": true,
   "lastVerified": "2026-12-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
   "addedAt": "2026-11-09"
 }

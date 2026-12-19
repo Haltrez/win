@@ -29,6 +29,10 @@
     {
       "name": "Position multipliers",
       "description": "Winning positions gain multipliers that grow during nudges."
+    },
+    {
+      "name": "Free spins",
+      "description": "Three or more scatters award at least 10 free spins, where Powernudge triggers on every win and multipliers stay until the round ends."
     }
   ],
   "review": "Sugar Supreme Powernudge is a Pragmatic Play slot that combines candy cluster pays with the studio's Powernudge mechanic, and the free demo on this page runs the complete game, so you can see how the nudges and position multipliers work before you play for money.\n\nThe grid is 6×6, and a win needs at least five identical symbols landing in a cluster on the same spin. Pragmatic Play says the largest cluster, over 15 symbols, pays up to 100 times the bet.\n\nPowernudge may trigger at random when a winning cluster lands in the base game. Every reel holding at least one winning symbol nudges down, a new symbol appears at the top of the grid, and any new winning combinations pay. Winning positions gain a multiplier during the feature: it starts at x1 and rises by +1 each time another winning symbol lands on that spot during the same Powernudge, so a run of nudges can stack value on a few squares.\n\nThree or more scatters trigger free spins with at least 10 games. In the bonus, Powernudge triggers on every winning combination rather than at random, and the position multipliers stay in place until the round ends. Three more scatters during the round add another 10 free games. The official page does not mention a bonus buy.\n\nPragmatic Play prints an RTP of 96.09%, matching our data. No volatility rating is published, so we list none. Our data gives a 5,000x max win, but the official game page doesn't print one, so treat it with some caution; the 100x on the page is the top cluster payout, not the ceiling.\n\nIt suits players who like cluster games where multipliers build on fixed spots, and who want the bonus to be a clear upgrade over the base game. It is less suited to anyone after big one-off multipliers, since the values here grow one step at a time.\n\n[Sweet Powernudge](/slots/pragmatic-play/sweet-powernudge) uses the same nudging idea on a pay-anywhere grid with multipliers on reel five and a 4,000x max in our data. [Sugar Rush](/slots/pragmatic-play/sugar-rush) is the cluster game to try if you want spot multipliers that double rather than add.\n\nThe honest downside is that in the base game Powernudge is only a possibility after a win, and the multipliers only carry over between spins in the bonus, so base-game multipliers have less room to build.",
@@ -54,7 +58,8 @@
   ],
   "verified": true,
   "lastVerified": "2026-12-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "author": "editorial-team",
-  "addedAt": "2026-11-09"
+  "addedAt": "2026-11-09",
+  "maxWinSource": "third-party"
 }
