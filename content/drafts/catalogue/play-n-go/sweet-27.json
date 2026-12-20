@@ -1,0 +1,70 @@
+{
+  "slug": "sweet-27",
+  "name": "Sweet 27",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2017-06-27",
+  "releaseDatePrecision": "day",
+  "reels": "3x3",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "walking-wilds",
+    "progressive-multiplier",
+    "gamble"
+  ],
+  "themes": [
+    "candy",
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "27 ways",
+      "description": "Any combination of three matching symbols on adjacent reels in the 3x3 grid pays."
+    },
+    {
+      "name": "Rolling Wild Free Spins",
+      "description": "A Wild on the third reel awards two Free Spins and rolls one reel to the left on each new Free Spin while still substituting."
+    },
+    {
+      "name": "Rising multiplier",
+      "description": "A new Wild on the rightmost reel adds two more Free Spins, up to 20 in a row, and the prize multiplier increases by one on each subsequent Free Spin."
+    },
+    {
+      "name": "Gamble round",
+      "description": "An optional round where you guess the colour or suit of a secret card."
+    }
+  ],
+  "review": "Sweet 27 is a Play'n GO slot that fills a 3x3 grid with candy canes and chocolate, and the free demo on this page runs the full game, so you can watch the wild roll across the reels before you play for money.\n\nPlay'n GO's page describes 27 ways to win on the 3x3 grid: any combination of three matching symbols on adjacent reels pays, with no lines to pick. The symbols are sugar-coated fruit, chocolate BARs and candy-striped 7s. After a win you can enter the optional Gamble round and guess the colour or the suit of a secret card to boost the prize.\n\nThe feature is built around the third reel. Each time a Wild appears on reel three, you win two Free Spins. On each new Free Spin that Wild rolls over to the adjacent reel to the left, still substituting for other symbols as it goes, so it crosses the grid over successive spins. If a new Wild lands on the rightmost reel during the round, it grants two more Free Spins, up to a total of 20 Free Spins in a row. On top of that, the factor that multiplies your prize increases by one on each subsequent Free Spin, so a long chain of retriggers builds its own multiplier.\n\nThe page doesn't print the starting multiplier, what happens when the rolling Wild leaves the first reel, or any figure for the top win. Play'n GO's page doesn't publish RTP, volatility or max win for Sweet 27; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like compact three-reel games with a feature that rewards keeping a round alive, and the walking wild makes each spin of the bonus easy to follow. It is a weaker fit for anyone who wants a scatter-triggered bonus with a fixed number of spins.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the same-studio comparison: another 3x3 Play'n GO game, but with five paylines, a respin and a multiplier wheel instead of free spins. [Burning Chilli 243](/slots/bgaming/burning-chilli-243) is a food-themed ways game on a larger layout with scatter-triggered free spins.\n\nThe honest downside is that the free spins come two at a time, so the rising multiplier only matters if new Wilds keep landing on the rightmost reel.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=sweet27&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "27 ways to win on a 3x3 grid",
+    "A Wild on reel three awards two Free Spins and walks left on each spin",
+    "New Wilds on the rightmost reel add two spins each, up to 20",
+    "Prize multiplier rises by one on each subsequent Free Spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Free spins arrive two at a time",
+    "Official page doesn't print the starting multiplier",
+    "No scatter-triggered bonus"
+  ],
+  "image": "/thumbs/play-n-go/sweet-27.webp",
+  "related": [
+    "fire-joker",
+    "burning-chilli-243",
+    "sugar-mix"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/sweet-27"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "27 ways"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "matsuri",
+  "name": "Matsuri",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2017-03-22",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-wilds",
+    "walking-wilds"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Festival Mask free spins",
+      "description": "Three Festival Masks on reels 1, 3 and 5 award eight free spins, and each additional mask adds two more."
+    },
+    {
+      "name": "Walking lantern wilds",
+      "description": "During free spins the lantern expands to cover its reel and moves one reel to the left on each subsequent spin until it fades."
+    },
+    {
+      "name": "Kingyo sukui bonus",
+      "description": "Three goldfish on reels 2, 3 and 4 start the fish-scooping game, worth up to 500 times your total bet."
+    }
+  ],
+  "review": "Matsuri is a Play'n GO slot built around a Japanese summer festival, and the free demo on this page runs the full game, so you can try the goldfish-scooping bonus before you play for money.\n\nPlay'n GO describes a 5-reel game with 25 lines, where you line up festivalgoers and treats such as dango dumplings, takoyaki and kakigori. The page doesn't print the number of rows, so the grid is left unstated here. The paper lantern is the wild and substitutes for all ordinary symbols.\n\nFree spins come from the Festival Masks. When three of them appear on reels 1, 3 and 5, you win a sequence of eight free spins, and each additional mask that appears during the round means a further two free spins. The lantern changes character in the bonus: it expands into a wall of light covering its entire reel, and with each subsequent spin these lanterns move one reel to the left until they fade off the grid, so an expanded wild on reel 5 works for several spins on its way across.\n\nThe second bonus is kingyo sukui, the festival fish-scooping game. When three goldfish surface on reels 2, 3 and 4, you take a delicate paper scooper and gently catch each goldfish, winning up to 500 times your total bet in bonus winnings.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Matsuri; the game's own info screen shows the RTP of the version you are playing. The 500 times figure is the cap on the scooping bonus, not a stated ceiling for the whole game. The page doesn't say how many scoops you get or what ends the fish game.\n\nIt suits players who like position-specific triggers and a walking expanding wild in the bonus, and anyone drawn to the festival setting. It is a weaker fit for players who want win multipliers, as none are described.\n\n[Kingyo Riches](/slots/advantplay/kingyo-riches) is the thematic comparison: a goldfish-pond game on 5x3 reels with 20 paylines where multiplier wilds and sticky wilds drive the free spins. [Moon Princess](/slots/play-n-go/moon-princess) is Play'n GO's anime-styled 5x5 grid game with cascades, a different Japanese setting from the same studio.\n\nThe honest downside is that both triggers are position-locked: masks must land on reels 1, 3 and 5 and goldfish on reels 2, 3 and 4, so the right symbols in the wrong places do nothing.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=matsuri&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three masks on reels 1, 3 and 5 award eight free spins, plus two per extra mask",
+    "Lantern wilds expand to full reels in free spins and walk left each spin",
+    "Goldfish-scooping bonus pays up to 500 times the total bet",
+    "25 lines on five reels",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Both bonuses need symbols on specific reels",
+    "No win multipliers described",
+    "Official page doesn't print the number of rows"
+  ],
+  "image": "/thumbs/play-n-go/matsuri.webp",
+  "related": [
+    "kingyo-riches",
+    "moon-princess",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/matsuri"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "25 paylines"
+}

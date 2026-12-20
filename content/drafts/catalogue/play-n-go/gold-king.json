@@ -1,0 +1,61 @@
+{
+  "slug": "gold-king",
+  "name": "Gold King",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-02-25",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-symbols"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Super Stack",
+      "description": "Each reel is loaded with stacks of a random ordinary symbol on every spin, increasing the chance of a win involving that symbol."
+    },
+    {
+      "name": "Free Super Spins",
+      "description": "Three Gold Kings in scattered positions award 10 Free Super Spins, and Gold Kings on Super Spins grant additional free spins."
+    },
+    {
+      "name": "Expanding Premiums",
+      "description": "In the free spins every reel carries Super Stacks of the wild plus one card symbol, and the crown, amulet and gold bar expand to cover their reel when they can create a win."
+    }
+  ],
+  "review": "Gold King is a Play'n GO slot about a king with the Midas touch who is ready to pass his wealth to a worthy guest, and the free demo on this page runs the full game, so you can see the Super Stacks before you play for money.\n\nThe reels carry gold bars, gold crowns, gold amulets and other gold-framed symbols, with a gold-tinged rose as the wild. Wins pay along 20 lines. Play'n GO's page doesn't state the number of rows, so check the demo for the exact grid.\n\nThe base-game feature is the Super Stack. On every spin, each reel is loaded with stacks of one random ordinary symbol, which raises the chance of a line win involving that symbol. Beyond that, the base game is a straightforward line slot with a wild.\n\nThree Gold Kings scattered anywhere on the reels award 10 Free Super Spins, and Gold Kings that land during the spins grant additional free spins. The free spins change two things. First, every reel is loaded with Super Stacks of the wild plus one of the A, K, Q, J or 10 symbols. Second, the high-paying crown, amulet and gold bar symbols expand to cover their entire reel whenever doing so creates a winning combination. The page mentions no multipliers.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Gold King; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like stacked-symbol line games where the free spins add expanding premiums rather than multipliers, and anyone who wants a simple rule set. It isn't for players who want cascades, collects or a published ceiling to aim at.\n\n[The Hand of Midas](/slots/pragmatic-play/the-hand-of-midas) takes the same golden-touch legend into sticky-wild free spins with multiplier wilds, and [Book of Dead](/slots/play-n-go/book-of-dead) is the same studio's 5x3 game where one chosen symbol expands during its free spins.\n\nThe honest downside is that the premium symbols only expand when the expansion completes a win, so a crown on one reel with nothing to pair it with stays a single symbol.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=goldking&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Super Stacks of a random symbol load every reel on every spin",
+    "10 Free Super Spins with wild stacks on every reel",
+    "Crown, amulet and gold bar symbols expand to full reels in the free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the number of rows",
+    "Premium symbols only expand when it creates a win",
+    "No multipliers described"
+  ],
+  "image": "/thumbs/play-n-go/gold-king.webp",
+  "related": [
+    "book-of-dead",
+    "the-hand-of-midas",
+    "legacy-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/gold-king"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "20 paylines"
+}

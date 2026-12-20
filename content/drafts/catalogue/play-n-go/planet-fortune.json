@@ -1,0 +1,63 @@
+{
+  "slug": "planet-fortune",
+  "name": "Planet Fortune",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-01-24",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "sticky-wilds",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "sci-fi",
+    "space"
+  ],
+  "features": [
+    {
+      "name": "Magnetic Mayhem",
+      "description": "An extra spin that can trigger on any spin, where two adjacent reels spin in sync and display two-by-two or three-by-three mega-symbols."
+    },
+    {
+      "name": "Wild Robot Free Spins",
+      "description": "Hitting 3-5 Wild Robots anywhere on the reels triggers a sequence of 10 free spins."
+    },
+    {
+      "name": "Sticky Robots",
+      "description": "The Wild Robots remain in place on free spins until their batteries need recharging."
+    }
+  ],
+  "review": "Planet Fortune is a Play'n GO slot that takes a retro view of the space age, and the free demo on this page runs the full game, so you can see the Magnetic Mayhem spin and the sticky Wild Robots before you play for money.\n\nPlay'n GO describes a five-reel game with 40 lines, and a win needs 3 to 5 matching symbols along a line. The page doesn't state the number of rows, so check the demo's paytable. The Wild Robot substitutes for any ordinary symbol.\n\nThe base-game feature is Magnetic Mayhem, an extra spin that can trigger on any spin. During it, two adjacent reels spin in sync and show mega-symbols sized two by two or three by three, which can pull in bigger line wins across both reels.\n\nThree to five Wild Robots anywhere on the reels trigger 10 free spins. The robots stay in place for the free spins, and the page says they remain until their batteries need recharging, which is Play'n GO's way of saying the sticky period is limited. The page gives no exact duration, no multipliers and no retrigger, so the demo is the place to check how long the robots hold.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Planet Fortune; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like 40-line games with a modest feature set and a sticky-wild bonus, and anyone who likes a retro sci-fi look. It isn't for players who want multipliers, cascades or a long list of modifiers.\n\n[Cosmic Voyager](/slots/thunderkick/cosmic-voyager) is another space slot built on wild scatters that trigger a bonus, with expanding symbols in its free spins, and [OOF The Goldmine Planet](/slots/bgaming/oof-the-goldmine-planet) is a 5x3 space game whose free spins make every win sticky.\n\nThe honest downside is the vagueness around the sticky wilds: the page says they stay until their batteries run down, so you don't know from the official text whether they last the whole round.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=planetfortune&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "40 lines with wins from 3 to 5 matching symbols",
+    "Magnetic Mayhem syncs two reels with two-by-two or three-by-three mega-symbols",
+    "Three to five Wild Robots trigger 10 free spins and stay in place",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the number of rows",
+    "How long the sticky robots hold isn't spelled out",
+    "No multipliers or retrigger described"
+  ],
+  "image": "/thumbs/play-n-go/planet-fortune.webp",
+  "related": [
+    "reactoonz",
+    "cosmic-voyager",
+    "oof-the-goldmine-planet"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/planet-fortune"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "40 paylines"
+}

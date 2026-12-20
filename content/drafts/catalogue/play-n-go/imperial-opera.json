@@ -1,0 +1,65 @@
+{
+  "slug": "imperial-opera",
+  "name": "Imperial Opera",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-03-06",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "asian",
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Showcase Feature",
+      "description": "On every spin a stack of one randomly selected symbol, any except the Scatter, is added to the reels."
+    },
+    {
+      "name": "Crescendo Feature",
+      "description": "Randomly activated in the base game, one or two reels are filled entirely with Wild symbols."
+    },
+    {
+      "name": "Harmony Feature",
+      "description": "Two or three reels spin in unison showing the same symbols; with three reels the Golden Gong Mega Scatter can appear and a full 3x3 Mega Scatter triggers the Free Spins."
+    },
+    {
+      "name": "Free Spins",
+      "description": "10 Free Spins where reels two, three and four spin synchronously with 3x3 Mega Symbols; the Golden Gong Mega Scatter adds 10 more spins."
+    }
+  ],
+  "review": "Imperial Opera is a Play'n GO slot staged in a Chinese opera house with traditional and modern melodies, and the free demo on this page runs the full game, so you can see the reels sync up in the Harmony Feature before you play for money.\n\nThe symbols are card suits in elegant designs, the opera's star performers and a gong that serves as the Free Spins Scatter. Play'n GO's page doesn't state the grid or the number of paylines, so check the demo's paytable, although the 3x3 Mega Symbols described below mean the reels are at least three rows high.\n\nThree features run in the base game. The Showcase Feature adds a stack of one randomly selected symbol to the reels on every spin, any symbol except the Scatter. The Crescendo Feature can fire at random and fills one or two reels entirely with Wilds. The Harmony Feature makes two or three reels spin in unison and show the same symbols, and when it covers three reels the Golden Gong Mega Scatter can appear. Land the entire 3x3 Mega Scatter and the Free Spins round starts.\n\nThe Free Spins award 10 spins. Reels two, three and four spin synchronously, showing identical symbols along with 3x3 Mega Symbols of all the characters and the Golden Gong Mega Scatter. Landing the Mega Scatter again retriggers the round, adding 10 more Free Spins. The page mentions no multipliers.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Imperial Opera; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a lively base game, since the Showcase stack is there on every spin and two random features sit on top of it, and anyone who enjoys synced-reel slots. It isn't for players who want multipliers or a bonus that triggers from ordinary scatters.\n\n[Fortune Cats Golden Stacks!!](/slots/thunderkick/fortune-cats-golden-stacks) is another Asian-themed line game built on stacked symbols with a bonus that expands the play area, and [Dragon Gold 88](/slots/pragmatic-play/dragon-gold-88) takes a Far East theme into money-collect free spins.\n\nThe honest downside is the trigger: the free spins need a full 3x3 Mega Scatter, which can only appear when the Harmony Feature has already taken up three reels, so the bonus is two random events deep.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=imperialopera&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Showcase Feature adds a stack of one symbol on every spin",
+    "Crescendo Feature fills one or two reels with Wilds at random",
+    "Free spins sync reels two to four with 3x3 Mega Symbols, plus a 10-spin retrigger",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the grid or payline count",
+    "Free spins only trigger via a 3x3 Mega Scatter inside the Harmony Feature",
+    "No multipliers described"
+  ],
+  "image": "/thumbs/play-n-go/imperial-opera.webp",
+  "related": [
+    "fortune-cats-golden-stacks",
+    "dragon-gold-88",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/imperial-opera"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

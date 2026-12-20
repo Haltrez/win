@@ -1,0 +1,63 @@
+{
+  "slug": "multifruit-81",
+  "name": "Multifruit 81",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2017-05-22",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "multipliers",
+    "expanding-wilds"
+  ],
+  "themes": [
+    "fruit",
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Joker Wild multipliers",
+      "description": "Two Joker Wilds apply a x2 Multiplier, three apply x5, and four Jokers unlock x1000 your total bet."
+    },
+    {
+      "name": "Highlighted reel",
+      "description": "On every spin a random reel is highlighted, and a Joker Wild landing there expands to cover all three places on the reel."
+    },
+    {
+      "name": "81 ways",
+      "description": "Matching symbols on adjacent reels pay across 81 ways."
+    }
+  ],
+  "review": "Multifruit 81 is a Play'n GO slot that gives the classic joker fruit machine 81 ways to win, and the free demo on this page runs the full game, so you can see the highlighted reel and expanding Joker before you play for money.\n\nPlay'n GO's page describes 81 ways to win, so matching symbols on adjacent reels pay regardless of row, with no paylines to choose. The page doesn't print the number of reels or rows, though it does say an expanding Joker covers all three places on a reel, so each reel has three positions; the full grid is left unstated here and the demo shows it at once. Plums and other fruit fill the reels alongside the Joker.\n\nThe Joker is the Wild and substitutes for any symbol, turning what might have been a non-winning combination into a winner. He also carries the multipliers. Two Joker Wilds apply a x2 Multiplier to your win, three apply a x5 Multiplier, and four Jokers unlock a prize of x1000 your total bet. On every spin a random reel is highlighted, and if a Joker Wild lands on the highlighted reel he expands to cover all three places on that reel, creating more ways to win.\n\nThat is the whole feature set: no free spins, no gamble and no bonus buy are described. The x1000 figure is a prize for four Jokers, not a stated maximum win for the game, so no ceiling is listed here. Play'n GO's page doesn't publish RTP, volatility or max win for Multifruit 81; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who want a quick fruit game with no bonus round to wait for, where every spin can produce a multiplied win. It is a weaker fit for anyone who wants free spins or a feature with some build-up.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the same-studio comparison: a 3x3 joker game with five paylines, a respin and a multiplier wheel. [All-Star Fruits](/slots/bgaming/all-star-fruits) is another fruit game that pays by ways rather than lines, but it adds scatter-triggered free spins with randomised multipliers.\n\nThe honest downside is that the big moments depend on several Jokers landing at once: a single Joker only substitutes, and the x1000 prize needs four of them.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=multifruit81&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "81 ways to win with no paylines to choose",
+    "Two or three Joker Wilds multiply the win by x2 or x5",
+    "Four Jokers pay x1000 the total bet",
+    "A Joker on the highlighted reel expands to cover it",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "No free spins or gamble",
+    "Multipliers need two or more Jokers at once",
+    "Official page doesn't print the number of reels"
+  ],
+  "image": "/thumbs/play-n-go/multifruit-81.webp",
+  "related": [
+    "fire-joker",
+    "all-star-fruits",
+    "joker-queen"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/multifruit-81"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "81 ways"
+}

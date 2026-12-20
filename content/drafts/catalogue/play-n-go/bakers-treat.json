@@ -1,0 +1,59 @@
+{
+  "slug": "bakers-treat",
+  "name": "Baker's Treat",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-04-11",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "reel-modifiers",
+    "expanding-wilds"
+  ],
+  "themes": [
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Treat Tokens",
+      "description": "Collect a special treat token for every stack of three rich desserts that lands on the designated reel; every trio of identical tokens triggers one of five Flour Power features."
+    },
+    {
+      "name": "Flour Power",
+      "description": "Five features that can add extra wild symbols, fully Wild reels and more."
+    },
+    {
+      "name": "Bake-Off Round",
+      "description": "Triggered when each of the five richest desserts lands on its appropriate reel; the five Flour Power features play consecutively and carry over, with extra spins up to a total of ten."
+    }
+  ],
+  "review": "Baker's Treat is a Play'n GO slot set at an afternoon tea in an English country garden, and the free demo on this page runs the full game, so you can see the Flour Power features and the Bake-Off round before you play for money.\n\nThe reels carry blueberry pie, strawberry sponge and macarons from a bake-off dessert table, and the Triple Berry Layer Cake is the wild. Play'n GO's page doesn't state the grid, the number of paylines or how wins pay, so check the demo's paytable for those details.\n\nThe base-game feature works through tokens. Each time a stack of three rich desserts lands on its designated reel, you collect a special treat token. Every trio of identical tokens triggers one of five Flour Power features. The page names extra wild symbols and fully Wild reels among them and says \"and more\", without listing all five, so the demo is the place to see each one.\n\nThe Bake-Off round triggers when each of the five richest desserts lands in at least one position on its appropriate reel. In the round, a spin for each of the five Flour Power features is played in turn, and each feature carries over to the next spin, so the last spin runs with all of them active. You can win an extra Bake-Off spin for each stack of matching desserts that lands on the correct reel, up to a total of ten spins. The page mentions no multipliers.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Baker's Treat; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like collection mechanics that build towards a feature over several spins and a bonus that stacks its modifiers. It isn't for anyone who wants multipliers or a conventional scatter-triggered free spins round.\n\n[Wildies](/slots/pragmatic-play/wildies) is another cake-shop slot, built on wild respins with multiplier wilds, and [Freds Food Truck](/slots/hacksaw-gaming/freds-food-truck) is a food slot whose bonus builds a global multiplier.\n\nThe honest downside is that the page leaves two of the five Flour Power features unnamed and gives no payline count, so you only learn the full shape of the game by playing the demo.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=bakerstreat&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Treat tokens collect from dessert stacks and trigger Flour Power features",
+    "Bake-Off round stacks all five Flour Power features spin by spin",
+    "Extra Bake-Off spins for matching dessert stacks, up to ten in total",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the grid or payline count",
+    "Only some of the five Flour Power features are named",
+    "No multipliers described"
+  ],
+  "image": "/thumbs/play-n-go/bakers-treat.webp",
+  "related": [
+    "wildies",
+    "freds-food-truck",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/bakers-treat"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

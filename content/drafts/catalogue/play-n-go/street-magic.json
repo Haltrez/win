@@ -1,0 +1,64 @@
+{
+  "slug": "street-magic",
+  "name": "Street Magic",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-09-12",
+  "releaseDatePrecision": "day",
+  "reels": "5x4",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "sticky-wilds",
+    "expanding-wilds",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Magician Performance",
+      "description": "Two Magician Scatters trigger one random trick: the Wild Shuffle adds extra Wilds, the Expanding Man creates two wild reels and the Transporting Man adds a third Scatter to trigger free spins."
+    },
+    {
+      "name": "Sticky Wild Magician",
+      "description": "A Wild Magician landing during any Free Spin sticks to the reels until all of the spins are over."
+    },
+    {
+      "name": "Free Spins Retrigger",
+      "description": "The Wild Magician gives a chance to re-trigger a new set of Free Spins during the feature."
+    }
+  ],
+  "review": "Street Magic is a Play'n GO slot that follows a street Magician through his signature tricks, and the free demo on this page runs the full game, so you can see the three Magician Performances before you play for money.\n\nPlay'n GO describes a 5x4 grid with 20 fixed paylines, and wins form by matching symbols from left to right. The Magician does double duty: he is the Scatter that unlocks his performances and the Wild that fills in winning combinations.\n\nThe base-game feature triggers on two Magician Scatters. When they land, the Magician performs one of three tricks chosen at random. The Wild Shuffle adds extra Wilds to the reels. The Expanding Man expands the two Scatters into two full wild reels. The Transporting Man adds a third Scatter, which triggers the free spins.\n\nThe page doesn't state how many free spins a trigger awards, so check the demo for the count. What it does explain is the sticky Wild: if a Wild Magician lands during any free spin, he stays on the reels until all the spins are over, and he can also retrigger a new set of Free Spins during the feature. No multipliers are described, so the bonus is about stacking sticky Wilds over the spins.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Street Magic; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a base game with regular small modifiers, since two Scatters are enough to make something happen, and anyone who enjoys sticky-wild free spins. It isn't the pick for players who want multipliers or a published ceiling to aim at.\n\n[Magicious](/slots/thunderkick/magicious) is another stage-magic slot, built on an expanding wild that brings a respin rather than free spins, while [Book of Dead](/slots/play-n-go/book-of-dead) is the same studio's 5x3 line game with ten free spins and an expanding symbol.\n\nThe honest downside is that only one of the three two-Scatter tricks leads to the free spins; the other two give you a single improved spin and then the game moves on.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=streetmagic&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Two Scatters are enough to trigger one of three Magician tricks",
+    "Expanding Man turns both Scatters into full wild reels",
+    "Wild Magicians stay in place for the rest of the free spins and can retrigger",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state how many free spins a trigger awards",
+    "Only one of the three tricks leads into the free spins",
+    "No multipliers described"
+  ],
+  "image": "/thumbs/play-n-go/street-magic.webp",
+  "related": [
+    "book-of-dead",
+    "magicious",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/street-magic"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "20 paylines"
+}

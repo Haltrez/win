@@ -1,0 +1,68 @@
+{
+  "slug": "mermaids-diamond",
+  "name": "Mermaid's Diamond",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2017-09-19",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "expanding-wilds",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "fantasy",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Expanding mermaid wild",
+      "description": "Whenever two or more mermaid symbols appear on the same reel, she stretches out to cover the entire reel."
+    },
+    {
+      "name": "Poseidon wilds",
+      "description": "Poseidon may randomly create extra wild symbols on any spin, and may generate a fifth chest when only four appear."
+    },
+    {
+      "name": "Treasure chest free spins",
+      "description": "Five chest symbols let you open a chosen chest for up to 25 free spins, with three or more chests on a free spin adding three or more spins."
+    },
+    {
+      "name": "Trident Wilds",
+      "description": "Collecting five diamond symbols during free spins summons special Trident Wilds."
+    }
+  ],
+  "review": "Mermaid's Diamond is a Play'n GO slot that dives to the seabed for rubies, emeralds and diamonds, and the free demo on this page runs the full game, so you can watch the mermaid stretch across a reel before you play for money.\n\nThere are no paylines. Play'n GO's page says you win when matching symbols appear on adjacent reels starting from either the leftmost or the rightmost reel, which gives 720 ways to win on each spin. The page doesn't print the number of reels or the shape of the grid, so that is left unstated here; the demo shows it at a glance. Squid and rays swim among the jewels, and the mermaid is the wild.\n\nTwo base-game features involve her and the sea god. Whenever two or more mermaid symbols land on the same reel, she stretches out her fishtail and covers the entire reel. Poseidon may also wield his trident to randomly create extra wild symbols on any spin.\n\nFree spins come from treasure chests. When five chest symbols appear anywhere on the grid, you unlock a chosen chest to reveal up to 25 free spins. If only four chests land, Poseidon may intervene and generate the fifth. During the round, collecting five diamond symbols summons the sea god to generate special Trident Wilds, and uncovering three or more chests on any free spin extends the sequence by three or more spins.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Mermaid's Diamond; the game's own info screen shows the RTP of the version you are playing. It also doesn't say what the Trident Wilds do differently from ordinary wilds or how many chests you choose from.\n\nIt suits players who like both-ways ways pays, expanding wilds and a bonus with a collection running inside it. It is a weaker fit for anyone who wants multipliers, as the page doesn't mention any.\n\n[Mermaid’s Treasure Trove](/slots/pragmatic-play/mermaids-treasure-trove) is the thematic comparison: the same ocean floor, but as a cluster game with tumbles and growing wild multipliers. [Miss Cherry Fruits](/slots/bgaming/miss-cherry-fruits) is a simpler game that also pays in both directions, with 20 lines and expanding wild respins.\n\nThe honest downside is the trigger: five chests are needed for free spins, and the four-chest rescue depends on a random intervention rather than a rule you can count on.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=mermaidsdiamond&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "720 ways that pay from the leftmost or the rightmost reel",
+    "Two or more mermaids on one reel expand to cover it",
+    "Poseidon can add random wilds on any spin",
+    "Chest pick awards up to 25 free spins, extendable by three or more",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Five chests are needed to trigger free spins",
+    "No multipliers described",
+    "Official page doesn't print the number of reels or rows"
+  ],
+  "image": "/thumbs/play-n-go/mermaids-diamond.webp",
+  "related": [
+    "mermaids-treasure-trove",
+    "miss-cherry-fruits",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/mermaids-diamond"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "720 ways"
+}

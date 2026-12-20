@@ -1,0 +1,63 @@
+{
+  "slug": "fu-er-dai",
+  "name": "FU ER DAI",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2017-11-03",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "expanding-wilds",
+    "respins",
+    "free-spins"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Expanding dragon wild",
+      "description": "When the wild dragon lands on an inner reel it becomes a wild dragon girl who expands to cover the entire reel, paying on the current spin and on the free re-spin that follows."
+    },
+    {
+      "name": "Win Spins",
+      "description": "Two or more expanded wilds trigger five free Win Spins, each landing at least one winning combination."
+    },
+    {
+      "name": "Win Spin extension",
+      "description": "More wild dragon ladies during the sequence can take it up to 20 Win Spins in a row."
+    }
+  ],
+  "review": "FU ER DAI is a Play'n GO slot about the pampered rich kids of modern Asia, and the free demo on this page runs the full game, so you can watch the dragon wild expand before you play for money.\n\nThe page styles the name as Fu Er Dai in its intro, and the reels match the theme: pricey gold watches, sleek cell phones and other status symbols pay along ten lines on five reels. Play'n GO doesn't print the number of rows, so the grid is left unstated here. The wild is a red-eyed dragon, and when it lands on an inner reel it transforms into a wild dragon girl who expands to cover the entire reel, revealing her dragon tattoo. The expanded wild counts on the current spin and on a free re-spin that follows.\n\nTwo or more of these expanded wilds trigger a sequence of five free Win Spins. Play'n GO defines a Win Spin as a spin on which at least one winning combination lands. More wild dragon ladies can appear during the sequence, extending it to as many as 20 Win Spins in a row.\n\nThe official page doesn't say which reels count as inner reels, whether the expanded wild stays in place for the re-spin, or how many extra Win Spins each new lady adds, so those points are for the demo to answer. Play'n GO's page doesn't publish RTP, volatility or max win for the game; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like expanding-wild games where the bonus is a short run of spins that each deliver something. It is a weaker fit for anyone who wants multipliers or a pick bonus, as the page describes neither, and the glamour theme won't be to everyone's taste.\n\n[Dragon's Gold 100](/slots/bgaming/dragons-gold-100) is a comparison on the wild: an Asian-themed BGaming game whose dragon wild expands over its reel, played across one hundred lines with a card gamble. [Casino Win Spin](/slots/nolimit-city/casino-win-spin) is another game built on a win-spin idea, with Hot Zones on reels 2 and 4 deciding which feature you get.\n\nThe honest downside is that the whole game rests on the dragon landing on an inner reel: without that transformation there is no expansion, no re-spin and no route into the Win Spins.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=fuerdai&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Dragon wild on an inner reel expands to cover the whole reel",
+    "Expanded wild is followed by a free re-spin",
+    "Two or more expanded wilds trigger five Win Spins",
+    "Win Spins can extend to 20 in a row",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the number of rows or name the inner reels",
+    "No multipliers or pick bonus described",
+    "Everything depends on the dragon landing on an inner reel"
+  ],
+  "image": "/thumbs/play-n-go/fu-er-dai.webp",
+  "related": [
+    "dragons-gold-100",
+    "casino-win-spin",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/fu-er-dai"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "10 paylines"
+}

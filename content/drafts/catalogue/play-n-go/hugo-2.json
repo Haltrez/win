@@ -1,0 +1,62 @@
+{
+  "slug": "hugo-2",
+  "name": "Hugo 2",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2017-11-22",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Hugo wild",
+      "description": "Hugo is the wild symbol and substitutes for ordinary symbols on the game's ten lines."
+    },
+    {
+      "name": "Beaver free spins",
+      "description": "Three beavers anywhere on the reels award ten free spins, and the Beaver Cleaver feature can retrigger them for up to 20 in a row."
+    },
+    {
+      "name": "Bags, coins and key pick",
+      "description": "Collecting bags and coins generates extra wilds and special symbols, and the round ends with a choice of key to open the chest of gold."
+    }
+  ],
+  "review": "Hugo 2 is a Play'n GO slot sequel starring the troll from the 1990s video games, and the free demo on this page runs the full game, so you can ride the mine trolley through the free spins before you play for money.\n\nPlay'n GO describes a 5-reel railway journey with ten lines. The page doesn't print the number of rows, so the grid is left unstated here. Hugo himself is the wild symbol, substituting for ordinary symbols to help complete line wins, while the trolley rolls toward the treasure in the background.\n\nThree beavers anywhere on the reels trigger a sequence of ten free spins. Through the Beaver Cleaver feature the sequence can be retriggered, up to 20 free spins in a row. Along the way you collect bags and coins, which the page says generate extra wilds and special symbols that can greatly multiply your winnings. The free spins end with a final challenge: you pick the key that opens the chest of gold to retrieve the grand prize.\n\nThe official page stops there. It doesn't say what the special symbols are, how large the multipliers can get, what the grand prize is worth or how many keys there are to choose from, so those details belong to the demo's paytable rather than this page. Play'n GO's page doesn't publish RTP, volatility or max win for Hugo 2 either; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who remember the character and want a light adventure slot with a straightforward ten-line base game and a pick at the end of the bonus. It is a weaker fit for anyone who wants hard numbers before they spin, since the page gives so few.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the same-studio comparison: another 5-reel, ten-line Play'n GO game whose ten free spins rely on one expanding symbol instead of collected bags and coins. [Treasure Explorer](/slots/bgaming/treasure-explorer) sends a different explorer through ruins with cascading wins and a progressive multiplier map.\n\nThe honest downside is how much is left unsaid: the collection, the special symbols and the key pick are all described in a sentence or two each, so you only learn their real value by playing.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=hugotwo&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three beavers anywhere award ten free spins",
+    "Beaver Cleaver retriggers up to 20 free spins in a row",
+    "Bags and coins collected in the bonus add wilds and special symbols",
+    "Key pick for the chest of gold at the end of the free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the number of rows",
+    "No values given for the multipliers, special symbols or grand prize",
+    "Base game has only a wild beyond the ten lines"
+  ],
+  "image": "/thumbs/play-n-go/hugo-2.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "treasure-explorer"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/hugo-2"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "10 paylines"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "dragon-maiden",
+  "name": "Dragon Maiden",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-11-14",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "respins",
+    "free-spins",
+    "grid-expansion"
+  ],
+  "themes": [
+    "fantasy",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Dragon Scatters and Re-Spins",
+      "description": "Two Dragon scatters freeze on the reels and trigger re-spins until no more Dragon symbols appear; three or more Dragons award 8 Free Spins."
+    },
+    {
+      "name": "Reel Expansion",
+      "description": "During the Free Spins every Dragon scatter expands its reel one symbol at a time, up to a maximum of 6 symbols high."
+    },
+    {
+      "name": "Golden Free Spins",
+      "description": "Each reel that hits the maximum height gives one Golden Free Spin at the end of the round, played on a 5x6 reel set with 7,776 pay ways."
+    }
+  ],
+  "review": "Dragon Maiden is a Play'n GO slot about Geneth, a heroine who can command a dragon with a single word, and the free demo on this page runs the full game, so you can watch the reels grow before you play for money.\n\nThe official page keeps the setting to a few lines: a realm ruled by a mighty dragon, a courageous maiden who can control it, and hidden treasures to unlock. It doesn't state the base grid or the starting number of pay ways; what it does say is that the bonus plays on a 5x6 reel set with 7,776 pay ways, so wins come from matching symbols on adjacent reels rather than fixed lines. Check the demo's paytable for the base layout.\n\nThe base-game feature is Dragon Scatters and Re-Spins. Land two Dragon scatters anywhere and they freeze in place while the reels re-spin, and the re-spins continue until no more Dragon symbols appear. If you have three or more Dragons when the re-spins stop, you get 8 Free Spins.\n\nDuring the Free Spins every Dragon scatter that lands expands its reel by one symbol, up to a maximum of 6 symbols high. Each reel that reaches that height earns one Golden Free Spin, played at the end of the round. Golden Free Spins run on the fully expanded 5x6 reels with 7,776 ways. The page mentions no multipliers and no retrigger of the 8 spins themselves, so the Golden Free Spins are the only extension it describes.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Dragon Maiden; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy a build-up inside the bonus, where each scatter visibly changes the grid, and anyone who likes respin triggers rather than a plain three-scatter hit. It isn't for players who want multipliers or a bonus that can be reached in a single spin.\n\n[Pink Elephants Trinity](/slots/thunderkick/pink-elephants-trinity) is another ways game whose grid expands inside the bonus, starting from 4,096 ways, and [Ways of Athena](/slots/thunderkick/ways-of-athena) grows its pay ways during free spins in a similar fashion.\n\nThe honest downside is the two-step trigger: you need two frozen Dragons and then a third during the re-spins before the free spins even begin, and a reel only earns a Golden Free Spin if it reaches the full six symbols.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=dragonmaiden&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Two Dragon scatters freeze and re-spin until no more Dragons land",
+    "Every Dragon in the free spins grows its reel, up to 6 symbols high",
+    "Golden Free Spins play on the full 5x6 reels with 7,776 ways",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the base grid or starting ways",
+    "Free spins need two frozen Dragons and then a third during re-spins",
+    "No multipliers described anywhere in the game"
+  ],
+  "image": "/thumbs/play-n-go/dragon-maiden.webp",
+  "related": [
+    "book-of-dead",
+    "pink-elephants-trinity",
+    "ways-of-athena"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/dragon-maiden"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Ways (up to 7,776)"
+}

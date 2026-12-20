@@ -1,0 +1,64 @@
+{
+  "slug": "sizzling-spins",
+  "name": "Sizzling Spins",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-07-23",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "respins",
+    "free-spins",
+    "multipliers",
+    "grid-expansion"
+  ],
+  "themes": [
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Blocker Wilds and Hot Reels",
+      "description": "Convert Blocker symbols into Wilds to trigger re-spins and activate the Hot Reels; convert all your reels and your winnings are multiplied by two."
+    },
+    {
+      "name": "Chilli Free Spins",
+      "description": "Chilli Scatter symbols award up to 12 free spins, during which the win multiplier can increase by up to 5 times."
+    },
+    {
+      "name": "Expanded Reels",
+      "description": "The reels expand on Free Spins, increasing the number of pay ways to over a thousand."
+    }
+  ],
+  "review": "Sizzling Spins is a Play'n GO slot that sets a barbecue on fire, and the free demo on this page runs the full game, so you can see the Blocker symbols turn into Wilds before you play for money.\n\nPlay'n GO describes a 5-reel game with 243 pay ways, so wins come from matching symbols on adjacent reels rather than along fixed lines. The page doesn't state the number of rows in the base game, so check the demo's paytable for the layout.\n\nThe base-game feature is built around Blocker symbols. Converting a Blocker into a Wild triggers a re-spin and activates the Hot Reels, and if you convert all of your reels, your winnings are multiplied by two. The page doesn't say exactly how a Blocker converts, so the demo is the place to watch the sequence.\n\nThe Chilli Scatter triggers the free spins, with up to 12 free spins on offer. During the round the win multiplier can increase by up to 5 times, and the reels expand, which Play'n GO says lifts the number of pay ways to over a thousand. The page gives no exact figure for the expanded ways, no multiplier steps and no retrigger, so expect to learn those details in the demo.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Sizzling Spins; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like ways games with a respin feature running through the base game and a multiplier that grows during free spins. It is a weaker fit for anyone who wants the rules spelled out before playing, because the official description is brief on how each piece works.\n\n[Burning Chilli 243](/slots/bgaming/burning-chilli-243) is another 243-ways food slot with scatter-triggered free spins and multipliers, and [Backyard Grill](/slots/bgaming/backyard-grill) covers the same cookout theme with pay-anywhere symbols and random multipliers.\n\nThe honest downside is how little the page explains: the Blocker conversion, the Hot Reels and the expanded ways are all named but not spelled out, so you are relying on the demo's paytable to understand the game.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=sizzlingspins&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "243 pay ways in the base game",
+    "Blocker-to-Wild conversions trigger re-spins and Hot Reels",
+    "Converting every reel doubles your winnings",
+    "Up to 12 free spins with a multiplier that can rise to 5 times",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't explain how a Blocker converts or how the Hot Reels work",
+    "Expanded ways in free spins are only given as 'over a thousand'",
+    "No retrigger described"
+  ],
+  "image": "/thumbs/play-n-go/sizzling-spins.webp",
+  "related": [
+    "burning-chilli-243",
+    "backyard-grill",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/sizzling-spins"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "243 ways"
+}

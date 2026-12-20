@@ -1,0 +1,62 @@
+{
+  "slug": "iron-girl",
+  "name": "Iron Girl",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-10-03",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "respins",
+    "sticky-wilds",
+    "multipliers"
+  ],
+  "themes": [
+    "sci-fi",
+    "space"
+  ],
+  "features": [
+    {
+      "name": "Villain Re-Spins",
+      "description": "Capturing a villain or Wild triggers a re-spin, and each re-spin that adds another Villain or Wild triggers more until none are added."
+    },
+    {
+      "name": "Villain Collection Meter",
+      "description": "Eight sticky Villains add two Iron Girl Wilds, ten multiply the final re-spin win by 2, twelve by 3 and fourteen by 5."
+    },
+    {
+      "name": "Iron Armour Feature",
+      "description": "Can trigger at random on a regular spin with no Wilds and no wins, replacing up to 5 symbols with Wilds."
+    }
+  ],
+  "review": "Iron Girl is a Play'n GO slot that sends an armoured bounty hunter after the galaxy's most wanted aliens, and the free demo on this page runs the full game, so you can see how the Villain re-spins chain together before you play for money.\n\nPlay'n GO names four villains, Quake, Shia, Slith and Thunder, and wins come from matching 3, 4 or 5 symbols across the paylines. The page doesn't give the payline count or the grid, so check the demo's paytable.\n\nThe main feature runs from the base game. On any spin you can capture a villain along with any Wilds that land, and that capture triggers a re-spin. Every re-spin that adds another matching Villain or Wild to the reels triggers a further re-spin, and the sequence continues until a re-spin adds no new Villain or Wild.\n\nEach captured Villain fills the Villain Collection Meter, and the meter pays out at the end of the re-spins. With eight sticky Villains, two Iron Girl Wilds are added at random to the reels. Ten sticky Villains multiply the total win of the final Villain re-spin by 2, twelve multiply it by 3, and fourteen multiply it by 5, which the page sums up as a multiplier of up to 5x.\n\nThere is also the Iron Armour Feature, which can fire at random on any regular spin that has no Wilds and no wins. It replaces up to 5 symbols with Wilds. The page describes no free spins round and no scatter, so the re-spins are the whole bonus.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Iron Girl; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like respin games where a chain builds on screen, and anyone who prefers a feature that can start on any spin to a scatter hunt. It isn't the game for players who want free spins or a separate bonus round.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the same studio's compact respin game, where two stacked reels earn the third a re-spin, while [Starburst](/slots/netent/starburst) is the classic space slot where an expanding wild triggers a respin.\n\nThe honest downside is that the multipliers need a long chain: the first multiplier step only arrives at ten sticky Villains, so a chain that stops short of that pays with no multiplier at all.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=irongirl&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Villain and Wild captures trigger re-spins that keep chaining",
+    "Collection Meter adds Wilds at eight Villains and multipliers up to 5x",
+    "Iron Armour Feature can turn up to 5 symbols Wild on a dead spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the grid or payline count",
+    "No free spins round, only re-spins",
+    "Multipliers only start at ten sticky Villains"
+  ],
+  "image": "/thumbs/play-n-go/iron-girl.webp",
+  "related": [
+    "fire-joker",
+    "starburst",
+    "steamrunners"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/iron-girl"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

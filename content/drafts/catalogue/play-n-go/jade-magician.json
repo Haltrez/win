@@ -1,0 +1,67 @@
+{
+  "slug": "jade-magician",
+  "name": "Jade Magician",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2017-01-25",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Wild x2 Symbol",
+      "description": "Replaces ordinary symbols and makes winning combinations worth double the regular value."
+    },
+    {
+      "name": "Second Chance",
+      "description": "With only two Jade Magician symbols, choose one of the four elements for a chance at additional free spins or an instant prize."
+    },
+    {
+      "name": "Jade Magician Free Spins",
+      "description": "Three scattered Jade Magicians award 5 free spins and she transforms into a wild."
+    },
+    {
+      "name": "Extended Free Spins",
+      "description": "During free spins the Jade Magician can extend the sequence by one, two or five spins, up to 50 consecutive spins."
+    }
+  ],
+  "review": "Jade Magician is a Play'n GO slot built on the four classical elements, and the free demo on this page runs the full game, so you can see the doubling wild and the extending free spins before you play for money.\n\nPlay'n GO describes a 5x3 game with 15 paylines, where dragons, phoenixes and other mystical symbols form line wins, with fire, air, earth and water as the backdrop. The Wild x2 Symbol replaces ordinary symbols, and any winning combination it helps weave together is worth double the regular value, so the wild pulls its weight in the base game rather than waiting for a bonus.\n\nThe Jade Magician herself is the scatter. When she appears in any three scattered positions, she awards 5 free spins and transforms into a wild symbol for the round. During free spins she can extend the sequence by one, two or five spins at a time, allowing you to play up to 50 consecutive spins. Even two Jade Magician symbols count for something: the Second Chance feature lets you choose one of the four elements displayed on screen for a chance to win additional free spins or an instant prize.\n\nThe page doesn't say what triggers each extension, how big the instant prize can be, or whether the doubling wild keeps doubling during free spins. Play'n GO's page doesn't publish RTP, volatility or max win for Jade Magician; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a traditional 5x3 payline game with a wild that doubles wins and a bonus that can run long from a small start. It is a weaker fit for anyone who wants a large fixed award, since the round begins with only 5 spins and everything beyond that depends on extensions.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the same-studio comparison: a 5x3 game with ten paylines whose ten free spins rely on an expanding symbol rather than a doubling wild. [Princess Royal](/slots/bgaming/princess-royal) also pairs a 2x princess wild with a free spins round, with all wins tripled during its 15 free spins.\n\nThe honest downside is the modest starting award: 5 free spins is a short run, and the headline 50 depends on the magician extending the sequence again and again.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=jademagician&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wild x2 Symbol doubles any win it completes",
+    "Three Jade Magicians award 5 free spins and she turns wild",
+    "Extensions of one, two or five spins can take the round to 50",
+    "Second Chance pick with only two Jade Magician symbols",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Free spins start at only 5",
+    "Official page doesn't say what triggers each extension",
+    "Instant prize size isn't printed"
+  ],
+  "image": "/thumbs/play-n-go/jade-magician.webp",
+  "related": [
+    "book-of-dead",
+    "princess-royal",
+    "legacy-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/jade-magician"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "15 paylines"
+}

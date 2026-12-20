@@ -1,0 +1,62 @@
+{
+  "slug": "prosperity-palace",
+  "name": "Prosperity Palace",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2017-10-04",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "gamble"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Jade dragon wild",
+      "description": "The lucky jade dragon is wild and helps create winning combinations on the ten lines."
+    },
+    {
+      "name": "Gamble round",
+      "description": "An optional round where you multiply a prize by correctly guessing the colour or suit of a secret card."
+    },
+    {
+      "name": "Golden Buddha free spins",
+      "description": "Three Golden Buddha symbols anywhere award ten free spins, during which Buddha goes wild."
+    }
+  ],
+  "review": "Prosperity Palace is a Play'n GO slot set in a serene Asian palace garden, and the free demo on this page runs the full game, so you can see Buddha go wild in the free spins before you play for money.\n\nPlay'n GO frames it around Buddha's reminder that a jug fills drop by drop: on each spin you fill your jug with joy by matching kindly koi and other symbols of pleasure and prosperity along ten lines on five reels. The page doesn't print the number of rows, so the grid is left unstated here. The lucky jade dragon is the wild and substitutes to help create winning combinations.\n\nThe base game has one extra: an optional Gamble round, where you can multiply a prize by correctly guessing the colour or the suit of a secret card. The bonus is triggered by the Golden Buddha. Whenever three of them appear anywhere on the reels, you win a series of ten free spins, and during those spins Buddha loses his legendary composure and goes wild, so the free spins have a second wild symbol working alongside the jade dragon.\n\nThat is the complete feature list on the official page. There is no multiplier, no retrigger mentioned, no expanding symbol and no bonus buy, and the page doesn't say what the Golden Buddha pays or whether it still appears as a scatter inside the round. Play'n GO's page doesn't publish RTP, volatility or max win for Prosperity Palace; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who want a calm, traditional ten-line game with a simple scatter trigger and a card gamble, and newcomers who want to learn how line wins and free spins work without a dozen modifiers. It is a weaker fit for anyone after rising multipliers or a feature-heavy bonus.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the same-studio comparison: another ten-line Play'n GO game with ten free spins and a card gamble, where an expanding symbol gives the bonus its edge. [Dragon Gold 88](/slots/pragmatic-play/dragon-gold-88) takes a Far East theme onto a 5x3 grid with ten paylines but adds money collects and a scatter respin.\n\nThe honest downside is that the free spins add only a second wild, so the bonus plays much like the base game with an extra substitute symbol rather than a step up in scale.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=prosperitypalace&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three Golden Buddhas anywhere award ten free spins",
+    "Buddha becomes a second wild during the free spins",
+    "Optional card Gamble on wins",
+    "Simple ten-line base game with a jade dragon wild",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "No multipliers, retriggers or expanding symbols described",
+    "Official page doesn't print the number of rows",
+    "Free spins add only a second wild"
+  ],
+  "image": "/thumbs/play-n-go/prosperity-palace.webp",
+  "related": [
+    "book-of-dead",
+    "dragon-gold-88",
+    "dragons-gold-100"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/prosperity-palace"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "10 paylines"
+}

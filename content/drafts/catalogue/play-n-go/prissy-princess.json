@@ -1,0 +1,66 @@
+{
+  "slug": "prissy-princess",
+  "name": "Prissy Princess",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2017-02-22",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cascades",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "fantasy",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Treasure Chest",
+      "description": "Each shattered tower unlocks one of five locks; opening all five reveals 3x, 5x, 10x, 25x or 100x the total bet, or 2x, 3x, 4x or 5x the total cascade win."
+    },
+    {
+      "name": "Dragon's Breath",
+      "description": "After a spin with no win the dragon may convert up to three symbols into Wilds."
+    },
+    {
+      "name": "Dragon's Pride",
+      "description": "A reel stacked with knights becomes a stacked Wild for that spin."
+    },
+    {
+      "name": "Tournament",
+      "description": "Three Banner Scatters start a tournament where you back one of three knights or the dragon in each category for a prize."
+    }
+  ],
+  "review": "Prissy Princess is a Play'n GO slot about a princess waiting in a tower and the knights trying to reach her, and the free demo on this page runs the full game, so you can watch the towers tumble before you play for money.\n\nWinning combinations knock the towers down: the symbols in a win shatter, more symbols cascade into place, and one spin can pay several times. Play'n GO's page doesn't print the grid size or how many symbols form a win, so both are left unstated here; the demo answers them.\n\nEach tower that breaks unlocks one of the five locks on the Treasure Chest. Open all five and the chest reveals a random reward: either 3x, 5x, 10x, 25x or 100x the total bet, or 2x, 3x, 4x or 5x the total win from the crumbling towers. The page doesn't say whether the locks carry over between spins.\n\nThe dragon supplies two modifiers. Dragon's Breath can follow a spin with no winning combination, when the dragon spews fire across the reels and randomly converts up to three symbols into Wilds. Dragon's Pride triggers if a reel becomes stacked with any combination of knights: the dragon descends on them and turns the reel into a stacked Wild for that spin.\n\nThe Tournament is the fourth feature: collect three different Banner Scatters and you bet on which of the three knights or the dragon will prevail in each category, earning a higher prize the better your chosen competitor places. If your pick finishes last, the tournament ends.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Prissy Princess; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like cascading grids with several random modifiers and a bonus that asks for a decision. It is a weaker fit for anyone who wants a conventional free spins round, as there isn't one on the page.\n\n[Moon Princess](/slots/play-n-go/moon-princess) is the same-studio comparison: a 5x5 cascading grid where three princesses supply the modifiers and clearing the grid earns free spins. [Dragon's Domain](/slots/hacksaw-gaming/dragons-domain) also pairs a knight with a dragon on a cascading grid, with multiplier wilds instead of a treasure chest.\n\nThe honest downside is that the Tournament can end on your first wrong pick, so the feature you collect three scatters for may be over in a moment.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=prissyprincess&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Cascading towers let one spin pay several times",
+    "Treasure Chest pays 3x to 100x the bet or 2x to 5x the cascade win",
+    "Dragon's Breath adds up to three Wilds after a losing spin",
+    "Tournament bonus with a pick between three knights and the dragon",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the grid size",
+    "No free spins round",
+    "Tournament ends as soon as your pick finishes last"
+  ],
+  "image": "/thumbs/play-n-go/prissy-princess.webp",
+  "related": [
+    "moon-princess",
+    "dragons-domain",
+    "rise-of-olympus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/prissy-princess"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

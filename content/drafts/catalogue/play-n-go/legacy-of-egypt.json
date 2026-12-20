@@ -1,0 +1,59 @@
+{
+  "slug": "legacy-of-egypt",
+  "name": "Legacy of Egypt",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-04-24",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "egypt"
+  ],
+  "features": [
+    {
+      "name": "Wheel of the Gods",
+      "description": "Three Scatters unlock the wheel, which selects a random number of Free Spins between 3 and 20."
+    },
+    {
+      "name": "Changing Multiplier",
+      "description": "A Multiplier between x2 and x10 is revealed at the top of the reels and changes on every Free Spin."
+    },
+    {
+      "name": "Pyramid Spins",
+      "description": "Two Wild Scatters during Free Spins award up to 8 Pyramid Spins that keep the triggering spin's Multiplier; three or more Wild Scatters double the wheel values."
+    }
+  ],
+  "review": "Legacy of Egypt is a Play'n GO slot set on the Nile among pharaohs, Cleopatra and Anubis, and the free demo on this page runs the full game, so you can spin the Wheel of the Gods before you play for money.\n\nPlay'n GO's page doesn't describe the grid, the number of paylines or how base-game wins are formed, so check the demo's paytable for those. What it does explain in detail is the bonus, which is built around a wheel.\n\nThree Scatters on the reels unlock the Wheel of the Gods. The wheel picks a random number of Free Spins between 3 and 20. A Multiplier is then shown at the top of the reels, somewhere between x2 and x10, and it changes on every Free Spin, so each spin plays with its own multiplier.\n\nThe second layer is the Pyramid Spins. Landing two Wild Scatters during Free Spins triggers them, and the Wheel of the Gods awards up to 8 Pyramid Spins. Each Pyramid Spin retains the Multiplier from the Free Spin that triggered it, so a trigger on an x10 spin locks in x10 for the whole set. If three or more Wild Scatters trigger or retrigger the Pyramid Spins, the values on the wheel are doubled. Once the Pyramid Spins end, any remaining Free Spins continue.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Legacy of Egypt; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like multiplier-driven free spins with a wheel to decide the terms, and anyone who enjoys a feature within a feature. It isn't for players who want a base-game mechanic, since the page describes nothing outside the bonus.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the same studio's 5x3 Egyptian game with ten paylines and an expanding symbol in its free spins, and [Legacy of Dead](/slots/play-n-go/legacy-of-dead) refines that formula with up to three expanding symbols.\n\nThe honest downside is that the multiplier is re-drawn on every Free Spin, so the value a win gets is down to that spin's draw, and only the Pyramid Spins let you hold a good multiplier for more than one spin.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=legacyofegypt&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wheel of the Gods awards between 3 and 20 free spins",
+    "A multiplier between x2 and x10 applies on every free spin",
+    "Pyramid Spins lock in the triggering spin's multiplier for up to 8 spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't describe the grid, paylines or any base-game feature",
+    "The multiplier changes every free spin, so a good value isn't held",
+    "No retrigger of the main free spins described"
+  ],
+  "image": "/thumbs/play-n-go/legacy-of-egypt.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "rise-of-olympus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/legacy-of-egypt"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

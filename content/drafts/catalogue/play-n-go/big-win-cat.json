@@ -1,0 +1,62 @@
+{
+  "slug": "big-win-cat",
+  "name": "Big Win Cat",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2017-11-06",
+  "releaseDatePrecision": "day",
+  "reels": "3x3",
+  "mechanics": [
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "asian",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Wild Big Win Cat",
+      "description": "The Big Win Cat is the Wild and helps create winning combinations."
+    },
+    {
+      "name": "Free Re-Spins",
+      "description": "When matching symbols cover any two of the three reels, the third reel spins again while the other two stay in place."
+    },
+    {
+      "name": "Wheel of Multipliers",
+      "description": "When the same symbol fills all nine positions, the cat spins the wheel for up to x10 your regular prize."
+    }
+  ],
+  "review": "Big Win Cat is a Play'n GO slot set in an Asian novelty shop, and the free demo on this page runs the full game, so you can see how the three-reel Free Re-Spin behaves before you play for money.\n\nThe shelves are lined with flowery fans, pigs, goldfish and other collectibles, with the lucky cat as the star. Play'n GO's page describes three reels and nine positions, which makes it a 3x3 grid, though it doesn't print a line count, so the number of paylines is left unstated here; the demo's paytable shows it. The Big Win Cat is the Wild and substitutes to help form winning combinations.\n\nTwo features sit on top of that. Whenever matching symbols stack up to cover any two of the three reels, you are granted a Free Re-Spin on the reel that doesn't have any matching symbols: the two stacked reels stay in place while the third spins again, giving a second chance at a full screen. The Wheel of Multipliers is the full-house reward. When the same symbol fills all nine positions, with Wilds able to substitute, the cat spins the wheel and you can win up to 10x your regular prize instantly.\n\nThat is the whole feature set on the official page: no free spins, no gamble and no bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win for Big Win Cat; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who want a fast, readable fruit-machine rhythm with a lucky-cat coat of paint and results that are clear as soon as the reels stop. It is a weaker fit for anyone who wants a long bonus round, because the biggest moment is a single wheel spin.\n\nStructurally it is a close relative of [Fire Joker](/slots/play-n-go/fire-joker), Play'n GO's 3x3 game where two stacked reels earn a respin and a full screen spins a multiplier wheel of up to 10x; the official pages of both describe the same pair of features. [Maneki 88 Gold](/slots/bgaming/maneki-88-gold) uses the same lucky-cat theme but on a ways layout with free spins and jackpots.\n\nThe honest downside is that the wheel tops out at 10x the prize and it only appears after a full screen of one symbol, so the game's upside is modest by design.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=bigwincat&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Compact 3x3 grid that is easy to follow",
+    "Free Re-Spin when two of the three reels are covered by matching symbols",
+    "Wheel of Multipliers pays up to 10x the prize on a full house",
+    "Wilds can substitute in the full-house check",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "No free spins round",
+    "Wheel multiplier tops out at 10x",
+    "Official page doesn't print the number of paylines"
+  ],
+  "image": "/thumbs/play-n-go/big-win-cat.webp",
+  "related": [
+    "fire-joker",
+    "maneki-88-gold",
+    "maneki-88-fortunes"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/big-win-cat"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

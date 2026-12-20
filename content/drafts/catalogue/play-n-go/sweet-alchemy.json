@@ -1,0 +1,68 @@
+{
+  "slug": "sweet-alchemy",
+  "name": "Sweet Alchemy",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-03-21",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "grid-expansion"
+  ],
+  "themes": [
+    "candy",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Cluster Pays",
+      "description": "Connect a cluster of four or more matching candies in the 5x5 grid; winning clusters melt away and candies above fall into place."
+    },
+    {
+      "name": "Sugar Rush Meter",
+      "description": "Every symbol in every winning cluster fills the meter, and reaching a certain number of symbols in a round releases features."
+    },
+    {
+      "name": "Free Round Spells",
+      "description": "On the 9x9 grid the alchemist casts Mixed Candy to shuffle, Sweet Surprise to make 7-12 candies wild and Sugar Bomb to blast away 7-15 candies."
+    },
+    {
+      "name": "Chocolate Bonus Round",
+      "description": "Select chocolate pips until three matching elixirs show your prize, across three levels worth from two to ten times your bet."
+    }
+  ],
+  "review": "Sweet Alchemy is a Play'n GO slot of candies and chocolate-covered symbols run by an alchemist, and the free demo on this page runs the full game, so you can watch the Sugar Rush meter fill before you play for money.\n\nPlay'n GO describes a 5x5 grid with cluster pays: connect four or more matching candies and the cluster wins. Winning clusters melt away and the candies above fall into the gaps, so one round can pay more than once.\n\nEvery symbol in every winning cluster feeds the Sugar Rush meter, and when the meter reaches certain counts within a round, features are released. The page doesn't list which features the meter unlocks in the main game or the counts needed, so check the demo.\n\nThe free round moves to a 9x9 grid, where the goal is to collect clusters, especially clusters involving two specific candies, to trigger the bonus round. The alchemist casts three spells along the way: Mixed Candy shuffles the candies on the grid, Sweet Surprise turns 7-12 candies wild, and Sugar Bomb blasts away 7-15 candies so new symbols drop in.\n\nCollecting candies of two sorts opens the chocolate-covered bonus round, a pick game. You select chocolate pips until three matching elixirs appear, and they show your prize. The bonus has three levels, each offering a bigger prize, from two to ten times your bet. Play the bonus round three times and a treasure chest opens, paying an extra 15% of all winnings accumulated in the main game since the chest was last opened. The two-to-ten-times prize is the bonus pick, not a maximum win for the game.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Sweet Alchemy; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like cluster grids with a meter that leads somewhere and a pick bonus at the end. It isn't for anyone who wants multipliers or free spins in the usual sense.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the same studio's 7x7 cluster game, where wins charge Gargantoon, and [Sugar Rush](/slots/pragmatic-play/sugar-rush) is a candy cluster slot with multiplier spots that double on repeat wins.\n\nThe honest downside is that the bonus pick tops out at ten times your bet, so the real upside has to come from the 9x9 grid clusters themselves.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=sweetalchemy&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Cluster pays from four matching candies with cascading wins",
+    "Sugar Rush meter releases features as winning symbols are counted",
+    "Free round on a 9x9 grid with three alchemist spells",
+    "Treasure chest pays 15% of accumulated main-game winnings",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't list which features the meter unlocks or the counts needed",
+    "Bonus pick prize tops out at ten times your bet",
+    "No multipliers described"
+  ],
+  "image": "/thumbs/play-n-go/sweet-alchemy.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "sugar-rush"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/sweet-alchemy"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

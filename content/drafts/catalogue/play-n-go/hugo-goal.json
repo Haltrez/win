@@ -1,0 +1,61 @@
+{
+  "slug": "hugo-goal",
+  "name": "Hugo Goal",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-05-30",
+  "releaseDatePrecision": "day",
+  "reels": "3x3",
+  "mechanics": [
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "adventure",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Free Kick Re-Spin",
+      "description": "When you don't land a win, two matching character symbols earn one free re-spin, and the action replays until you win or hit a hat-trick of symbols."
+    },
+    {
+      "name": "Penalty Shoot-Out",
+      "description": "A full house of all nine matching symbols, with or without wilds, starts five penalty kicks where you choose an area of the goal for Hugo to guard."
+    },
+    {
+      "name": "Golden Trophy",
+      "description": "Save all five goals to win the Golden Trophy and multiply all your bonus winnings by 10."
+    }
+  ],
+  "review": "Hugo Goal is a Play'n GO slot that puts the three-toed troll Hugo on the football pitch, and the free demo on this page runs the full game, so you can see the Free Kick re-spins and the Penalty Shoot-Out before you play for money.\n\nPlay'n GO calls it a 3-reel slot game and refers to all nine symbols on the reels, so the layout is a 3x3 grid. The page doesn't state a payline count or say how many symbols make a line win, so check the demo's paytable. Hugo is the wild and substitutes for all ordinary symbols.\n\nThe base-game feature is the Free Kick. When a spin produces no win but two of the same character symbols line up, you get one free re-spin as a second chance. The page says the action replays over and over until you win or until you land a hat-trick of symbols, so a non-winning spin with two matching characters can lead to a run of re-spins.\n\nThe bonus is the Penalty Shoot-Out, triggered by a full house: all nine symbols on the reels match, with or without the help of wilds. You then choose an area of the goal for Hugo to guard on each of five penalty kicks, trying to stop opponents like Afskylia and Don Croco from scoring. Save all five and you win the Golden Trophy, which multiplies all your bonus winnings by 10. The page doesn't say what a partial set of saves pays.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Hugo Goal; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like small, quick three-reel games with a re-spin to keep dead spins alive, and fans of the Hugo character. It isn't for players who want free spins, a big grid or a published ceiling.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the same studio's 3x3 game, where two stacked reels earn the third a re-spin and a full screen of one symbol starts a multiplier wheel, while [Football Fever](/slots/advantplay/football-fever) is a 5x3 football slot with free games and multiplier symbols.\n\nThe honest downside is that the only bonus needs a full screen of nine matching symbols, which is the hardest result a 3x3 game can ask for.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=hugogoal&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Free Kick re-spin replays non-winning spins with two matching characters",
+    "Penalty Shoot-Out bonus with five kicks to save",
+    "Saving all five kicks multiplies the bonus winnings by 10",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the payline count",
+    "The bonus needs all nine symbols to match",
+    "No free spins round"
+  ],
+  "image": "/thumbs/play-n-go/hugo-goal.webp",
+  "related": [
+    "fire-joker",
+    "football-fever",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/hugo-goal"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "sea-hunter",
+  "name": "Sea Hunter",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2017-12-13",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "fishing",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Cannon power-up",
+      "description": "Hitting two or more winning spins in a row powers up the cannon and the aquatic animals transform and go wild."
+    },
+    {
+      "name": "Win Spin",
+      "description": "After six consecutive wins you get a free Win Spin that lands at least one winning combination, with the total prize multiplied by a factor of up to 15."
+    },
+    {
+      "name": "Underwater mine wild",
+      "description": "The mine is wild and helps complete combinations on the five lines."
+    }
+  ],
+  "review": "Sea Hunter is a Play'n GO slot that takes a three-reel fruit-machine format underwater, and the free demo on this page runs the full game, so you can see how the cannon charges up before you play for money.\n\nPlay'n GO describes it as a three-reel game with five lines, and on each spin the goal is to collect three matching sea creatures on any of them. The page doesn't print the number of rows, so the grid is left unstated here. An underwater mine is the wild and substitutes to help form combinations.\n\nThe features are built around consecutive wins rather than scatters. Hitting two or more winning spins in a row powers up a cannon, which then discharges what the page calls explosive undersea features: the aquatic animals transform themselves and go wild, so a run of wins can keep improving the symbols on the reels. After six consecutive wins you receive a free Win Spin, which Play'n GO defines as a spin that lands at least one winning combination, and the total prize from it is multiplied by a factor of up to 15.\n\nThat is the whole feature set on the official page. There are no free spins, no bonus buy and no gamble described, and the page gives no detail on how the animals transform or how the final multiplier is chosen. Play'n GO's page doesn't publish RTP, volatility or max win for Sea Hunter; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a compact three-reel game with a streak mechanic they can follow from spin to spin. It is a weaker fit for anyone who wants a conventional free spins round or a big headline multiplier, as the Win Spin factor tops out at 15.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the closest same-studio comparison: another three-reel Play'n GO game with five paylines, where a respin and a multiplier wheel do the work instead of a win streak. [Big Bass Bonanza 3 Reeler](/slots/pragmatic-play/big-bass-bonanza-3-reeler) puts a fishing theme on a 3x3 grid with five paylines but relies on money symbols and free spins.\n\nThe honest downside is that everything is tied to consecutive wins, so the Win Spin and its multiplier sit behind six wins in a row and a dry spell leaves the base game with nothing but line wins.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=seahunter&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three-reel layout with five lines that is easy to read",
+    "Two wins in a row power the cannon and animals go wild",
+    "Six consecutive wins award a Win Spin with a multiplier of up to 15",
+    "Streak mechanic instead of a scatter hunt",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "No free spins round",
+    "Official page doesn't print the number of rows",
+    "The page doesn't explain how the animals transform or how the multiplier is chosen"
+  ],
+  "image": "/thumbs/play-n-go/sea-hunter.webp",
+  "related": [
+    "fire-joker",
+    "big-bass-bonanza-3-reeler",
+    "octo-attack"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/sea-hunter"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "5 paylines"
+}

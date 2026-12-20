@@ -1,0 +1,61 @@
+{
+  "slug": "house-of-doom",
+  "name": "House of Doom",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-03-12",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "expanding-wilds",
+    "free-spins"
+  ],
+  "themes": [
+    "horror",
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Hellgate",
+      "description": "One reel is randomly highlighted on each spin, and a Wild landing on it expands to replace all other symbols on that reel."
+    },
+    {
+      "name": "Doom Spins",
+      "description": "Three House of Doom Scatters on reels 1, 3 and 5 award 10 Free Doom Spins, with two to five highlighted reels where Wilds expand and extra spins for three or more Wild House of Doom symbols."
+    },
+    {
+      "name": "Skulls of Abyss",
+      "description": "Three Skull Bonus symbols on reels 2, 3 and 4 start a pick game with x1, x2 and x3 total bet pick-again prizes and x5, x20 or free spins end symbols."
+    }
+  ],
+  "review": "House of Doom is a Play'n GO slot set in a haunted house guarded by the Seer, and the free demo on this page runs the full game, so you can meet the Hellgate and the Skulls of Abyss before you play for money.\n\nThe Seer is the Wild and substitutes for every symbol except the Scatter; two or more adjacent wilds on an active line also form a win. The house is the Scatter and a skull is the Bonus symbol. Play'n GO's page doesn't state the grid or the number of lines, so check the demo's paytable.\n\nHellgate runs on every spin: one reel is randomly highlighted, and a Wild landing on it expands to cover the whole reel.\n\nScatters appear only on reels 1, 3 and 5, and three of them award 10 Free Doom Spins. In the feature the house becomes a Wild House of Doom, an extra wild, and three or more of them give one additional free spin per symbol. Between two and five reels are highlighted on each free spin, always including one of reels 1, 3 or 5, and a Wild or Wild House of Doom on a highlighted reel expands across it. The Bonus symbol doesn't appear in Free Spins.\n\nSkulls of Abyss is a pick game started by three Skull Bonus symbols, which appear only on reels 2, 3 and 4. Pick-again skulls pay x1, x2 or x3 total bet and let you continue; the end symbols are a House of Doom Scatter that starts the free spins, or x5 and x20 total bet prizes.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for House of Doom; the game's own info screen shows the RTP of the version you are playing. The page says the free spins can be retriggered \"up to the maximum win\" without giving a figure, so that wording is unclear.\n\nIt suits players who like expanding wilds and a pick bonus with a route into free spins. It isn't for anyone who wants multipliers.\n\n[The Count](/slots/hacksaw-gaming/the-count) is a vampire slot whose Bloody Wilds expand downward with multipliers, while [The Crypt](/slots/nolimit-city/the-crypt) raises dead music legends on a six-reel cascading grid with expanding xNudge wilds.\n\nThe honest downside is that Hellgate needs the Wild to land on one specific highlighted reel, so a Wild anywhere else in the base game is just an ordinary substitute.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=houseofdoom&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Hellgate expands the Wild when it lands on the highlighted reel",
+    "10 Free Doom Spins with two to five highlighted reels for expanding wilds",
+    "Skulls of Abyss pick game can pay x20 total bet or start the free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the grid or line count",
+    "Retrigger wording 'up to the maximum win' gives no figure",
+    "No multipliers in the free spins"
+  ],
+  "image": "/thumbs/play-n-go/house-of-doom.webp",
+  "related": [
+    "the-count",
+    "the-crypt",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/house-of-doom"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}
