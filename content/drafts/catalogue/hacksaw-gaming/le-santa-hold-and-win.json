@@ -1,0 +1,72 @@
+{
+  "slug": "le-santa-hold-and-win",
+  "name": "Le Santa Hold & Win",
+  "provider": "hacksaw-gaming",
+  "rtp": 96.0,
+  "volatility": "medium",
+  "maxWin": 2500,
+  "releaseDate": null,
+  "winType": null,
+  "mechanics": [
+    "paylines",
+    "hold-and-win",
+    "jackpot"
+  ],
+  "themes": [
+    "crime",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Coin symbols",
+      "description": "Three or more Coin symbols or Jackpot Markers, or a mix of both, pay cash prizes after all regular wins."
+    },
+    {
+      "name": "Jackpot Markers",
+      "description": "When part of a win, they award one of four jackpot prizes with a value based on your current bet."
+    },
+    {
+      "name": "Rainbow Fortune Hold & Win",
+      "description": "1 Rainbow starts Hold & Win spins with 3 refilling lives, Coins, Jackpot Markers, Bag of Gold and Clover symbols."
+    },
+    {
+      "name": "Rainbow Epic Drop Hold & Win",
+      "description": "1 Epic Rainbow starts Hold & Win spins with 3 refilling lives, a full grid of Special symbols and 1 Bag of Gold from the start."
+    }
+  ],
+  "review": "Le Santa Hold & Win is a Hacksaw Gaming slot in which Smokey, dressed as a sneaky elf, goes after wrapped gifts through coins, jackpots and two Hold & Win games, and the free demo on this page lets you see how the refilling lives work before you play for real.\n\nThis is a paylines game, though the official page prints neither the number of lines nor the grid size, so we store neither. Regular line wins are paid first. After that, if three or more Coin symbols or Jackpot Markers land on the grid, in any combination of the two, they pay as a separate win. Coin values are cash prizes paid as a multiple of your bet. Each Jackpot Marker that is part of such a win awards one of four jackpot prizes, with a value based on your current bet.\n\nBoth bonus rounds are triggered by a single symbol. One Rainbow starts Rainbow Fortune Hold & Win, a round of Hold & Win spins with 3 refilling lives in which Coins, Jackpot Markers, Bag of Gold and Clover symbols can land. One Epic Rainbow starts Rainbow Epic Drop Hold & Win, which also has 3 refilling lives but begins with a full grid of Special symbols and 1 Bag of Gold symbol in place from the start. The page mentions no free spins and no bonus buy.\n\nHacksaw rates the volatility 3 out of 5 and prints a 2,500x max win. The top RTP version is 96%, with 94%, 92% and 86% versions also listed, so check the info screen before real-money play. The page gives no release date, so we do not state one.\n\nIt suits players who want a mid-volatility game where coins and jackpots pay on top of line wins. It does not suit anyone chasing the large ceilings of the cluster-based Le games.\n\n[Le Bandit Hold & Win](/slots/hacksaw-gaming/le-bandit-hold-and-win) is the obvious twin, with the same coin wins, Jackpot Markers, two Rainbow-triggered rounds and the same stored 2,500x max win. Hacksaw's own intro for this game even names the Bandit version by mistake. [Le Santa](/slots/hacksaw-gaming/le-santa) is the Christmas game with Golden Squares and Santa Sacks instead.\n\nThe honest downside is how little is explained: the page does not say what the Bag of Gold and Clover symbols do, and it does not print the four jackpot values, so read the in-game rules first.",
+  "demoUrl": "https://static-live.hacksawgaming.com/2961/{version}/index.html?language=en&channel=desktop&gameid=2961&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
+  "pros": [
+    "Coins and Jackpot Markers pay as a separate win after regular line wins",
+    "Two Hold & Win rounds, each started by a single Rainbow or Epic Rainbow",
+    "Rainbow Epic Drop begins with a full grid of Special symbols and 1 Bag of Gold",
+    "Volatility 3 out of 5, per Hacksaw's game data",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "2,500x max win is low for a Le game",
+    "Bag of Gold and Clover roles are not explained on the official page",
+    "The four jackpot values are not printed",
+    "Plays very much like Le Bandit Hold & Win",
+    "RTP versions go as low as 86%"
+  ],
+  "image": "/thumbs/hacksaw-gaming/le-santa-hold-and-win.webp",
+  "related": [
+    "le-bandit-hold-and-win",
+    "le-santa",
+    "the-jade-path-hold-and-win"
+  ],
+  "sources": [
+    "https://www.hacksawgaming.com/games/le-santa-hold%26win"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "rtpVariants": [
+    94.0,
+    92.0,
+    86.0
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "gnawn-gold",
+  "name": "Gnaw'n Gold",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-06-25",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "money-collect",
+    "multipliers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Persistent Trail",
+      "description": "Each Collector that lands in the base game advances the trail one segment, permanently unlocking up to five Instant Prize Collectors."
+    },
+    {
+      "name": "Beaver Spins",
+      "description": "Three Scatters award 10 spins, and landing three Collectors moves the feature up a level for five more spins and an upgraded Multiplier."
+    },
+    {
+      "name": "Mega Beaver Spins",
+      "description": "After the trail is complete, two Scatters plus the Mega Beaver Spins symbol award five spins with only Instant Prizes and Collectors."
+    }
+  ],
+  "review": "Gnaw'n Gold is a Play'n GO slot about a beaver defending his forest from a lumberjack bear, and the free demo on this page runs the full game, so you can see how the Collectors unlock before you play for money.\n\nBarry Beaver had a peaceful woodland until Tim Bear arrived with a hard hat and a saw. Play'n GO's page doesn't state the grid or how regular wins pay; its description is all about Collectors and Instant Prizes.\n\nThe Persistent Trail is active in the base game, with the first Collector unlocked from the start. Each time a Collector lands on the reels, the trail advances by one segment. Move far enough and new Collector types are permanently unlocked, up to five different Instant Prize Collectors in total, each with its own function. The page doesn't explain what each of the five does or how long the trail is.\n\nThree Scatter symbols trigger Beaver Spins, which begin with 10 spins. All Collectors unlocked in the base game can appear, and Scatters do not. Landing three Collectors during the round moves it up a level, and each new level adds five more spins and upgrades the Multiplier.\n\nMega Beaver Spins become possible once the trail has been completed in the base game. They are triggered by two Scatter symbols together with the Mega Beaver Spins symbol and start with five spins. Only Instant Prizes and Collectors appear, every spin brings a Collector, and all five Collectors show up across the feature in random order.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win, so none is listed here; the game's own info screen shows the RTP of the version you are playing. The page prints no Instant Prize values or multiplier sizes either.\n\nIt suits players who like a base game that unlocks more over time. It is a weaker fit for short visits, since the top bonus needs the whole trail completed first.\n\n[Eager Beavers](/slots/thunderkick/eager-beavers) is the other beaver game on the site, a 6-reel slot with random reel heights and a Cash Bonus Game about building, upgrading and collecting. [Beware Of Bear](/slots/thunderkick/beware-of-bear) covers the bear side with respins and expanding wilds on 20 paylines.\n\nThe honest downside is how much the official page leaves out: it names five Collectors and a Multiplier but gives no functions or values.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=gnawngold&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Persistent Trail permanently unlocks up to five Instant Prize Collectors",
+    "Beaver Spins start with 10 spins and add five more per level",
+    "Every Mega Beaver Spin brings a Collector",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Mega Beaver Spins need the whole trail completed first",
+    "Functions of the five Collectors are not explained",
+    "No Instant Prize values, multiplier sizes or grid are given"
+  ],
+  "image": "/thumbs/play-n-go/gnawn-gold.webp",
+  "related": [
+    "eager-beavers",
+    "beware-of-bear",
+    "mustang-gold"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/gnawn-gold"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

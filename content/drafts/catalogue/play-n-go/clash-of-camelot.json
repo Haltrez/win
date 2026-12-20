@@ -1,0 +1,67 @@
+{
+  "slug": "clash-of-camelot",
+  "name": "Clash of Camelot",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-11-24",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "expanding-wilds",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "fantasy",
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Wild Multipliers",
+      "description": "Arthur and Mordred serve as Wilds, and the game offers Wild Multipliers up to x100."
+    },
+    {
+      "name": "Expanded Wilds",
+      "description": "Both Arthur and Mordred morph into Expanded Wilds when landed on a specific reel."
+    },
+    {
+      "name": "Clash of Camelot",
+      "description": "When Arthur and Mordred engage in a sword fight, Sticky Wilds appear."
+    },
+    {
+      "name": "Free Spins choice",
+      "description": "You pick your Multiplier and the number of Free Spins to play with."
+    }
+  ],
+  "review": "Clash of Camelot is a Play'n GO slot in which King Arthur fights Mordred for the throne of Camelot, and the free demo on this page runs the full game, so you can try its Free Spins choice before you play for money.\n\nThe story picks up as Arthur returns from battling to recover the Diamonds of the Realm and finds that Mordred has stolen his throne. The official page is brief. It does not state the grid size, the number of paylines or how wins are counted, and it does not say what triggers the Free Spins.\n\nWhat it does describe is a game about wilds. Both Arthur and Mordred serve as Wilds, and each morphs into an Expanded Wild when landed on a specific reel; the page does not say which reel belongs to which character. The headline is Wild Multipliers of up to x100. When Arthur and Mordred engage in a sword fight, the event that gives the game its name, Sticky Wilds appear.\n\nThe Free Spins round is a choice. You decide which way to fight by picking your Multiplier and the number of Free Spins to play with. The page gives no list of the options on offer, so the demo is where to see what each combination looks like.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The x100 figure is the top Wild Multiplier, not a maximum win.\n\nIt suits players who like to decide how their bonus plays and who enjoy wild-driven games. It is a weaker fit for anyone who wants the rules spelled out in advance, because so much is left to the game's own help screens.\n\n[Excalibur Unleashed](/slots/pragmatic-play/excalibur-unleashed) covers the same legend with wild reels that carry random multipliers and turn sticky in its free spins. [Knights vs Barbarians](/slots/pragmatic-play/knights-vs-barbarians) shares the duel idea: its Battle scatter makes two sides clash, and the winning side awards a random multiplier. Clash of Camelot combines the two approaches, with rival wilds that expand, multiply and stick when they meet.\n\nThe honest downside is the thin official description. With no trigger, no spin counts and no multiplier options published, you cannot weigh the Free Spins choice until you have reached it in the demo.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=clashofcamelot&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wild Multipliers of up to x100",
+    "You pick the Multiplier and the number of Free Spins",
+    "Arthur and Mordred both become Expanded Wilds on a specific reel",
+    "Sticky Wilds appear when the two engage in a sword fight",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free Spins trigger is not explained on the official page",
+    "Multiplier and spin options are not listed",
+    "Grid size and paylines are not stated either",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/clash-of-camelot.webp",
+  "related": [
+    "excalibur-unleashed",
+    "knights-vs-barbarians",
+    "sword-of-arthur"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/clash-of-camelot"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

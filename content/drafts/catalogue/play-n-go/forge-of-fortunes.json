@@ -1,0 +1,64 @@
+{
+  "slug": "forge-of-fortunes",
+  "name": "Forge of Fortunes",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-08-11",
+  "releaseDatePrecision": "day",
+  "reels": "3x1",
+  "mechanics": [
+    "respins"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "3x1 reels",
+      "description": "The game is set on a 3x1 set of reels and tasks you with matching three gold symbols repeatedly until you achieve the maximum smelted prize."
+    },
+    {
+      "name": "Forging Re-Spins",
+      "description": "Achieving the maximum smelted prize triggers Forging Re-Spins, with the potential to multiply the bet by x2500."
+    },
+    {
+      "name": "Conveyor belt",
+      "description": "After a losing spin the player gets another chance but is knocked lower on the conveyor belt, which displays cash values."
+    },
+    {
+      "name": "Extra life",
+      "description": "A flashing red light indicates an extra life by restarting the Re-Spins."
+    }
+  ],
+  "review": "Forge of Fortunes is a Play'n GO slot that strips the game down to a 3x1 set of reels inside a gold-smelting forge, and the free demo on this page runs the full game, so you can see how the conveyor belt works before you play for money.\n\nThe theme is mining and metalwork. Precious metals are smelted in the heat of the forge to create treasures, while worthless rocks set you back. With three reels and one row there is a single line of symbols, and the task is to match three gold symbols repeatedly until you achieve the maximum smelted prize.\n\nA conveyor belt displays cash values and works as a ladder. According to the official page, reaching the maximum smelted prize triggers the Forging Re-Spins, with the potential to multiply the bet by x2500. A losing spin does not end things outright: you are given another chance but are knocked lower on the conveyor belt. There is also an in-game modifier in which a flashing red light signals an extra life by restarting the Re-Spins. The page adds that players are likely to find themselves with more spins than expected from their initial bet, thanks to the Forging Re-Spins.\n\nThe page does not explain how many steps the conveyor belt has, what the cash values are or exactly how each gold match moves you along it.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The x2500 figure is given as the potential of the Forging Re-Spins, not as a stated maximum win.\n\nIt suits players who like minimal, fast games with a clear goal and no bonus round to wait for. It is a poor fit for anyone who wants wilds, scatters and a big grid, none of which the page mentions.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is Play'n GO's better-known small-format game, a 3x3 classic with a re-spin when two stacked reels miss. [Big Bass Bonanza 3 Reeler](/slots/pragmatic-play/big-bass-bonanza-3-reeler) shows another studio shrinking a formula to a 3x3 grid while keeping its free spins. Forge of Fortunes is smaller than both.\n\nThe honest downside is the lack of variety. With one row and one goal, every spin asks the same question, gold or rock.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=forgeoffortunes&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Unusual 3x1 set of reels with a single goal",
+    "Forging Re-Spins can multiply the bet by x2500",
+    "A losing spin gives another chance, lower on the conveyor belt",
+    "Flashing red light gives an extra life by restarting the Re-Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Very little variety on a single row",
+    "No free spins, wilds or scatters are described",
+    "Conveyor belt steps and cash values are not listed on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/forge-of-fortunes.webp",
+  "related": [
+    "fire-joker",
+    "big-bass-bonanza-3-reeler",
+    "gem-trio"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/forge-of-fortunes"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

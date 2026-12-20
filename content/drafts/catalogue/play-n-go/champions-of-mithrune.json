@@ -1,0 +1,61 @@
+{
+  "slug": "champions-of-mithrune",
+  "name": "Champions of Mithrune",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-09-01",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Champion features",
+      "description": "Each Champion triggers a feature, from Gorm upgrading one to five symbols to Wilds to Olc transforming reels two, three or four into Wild reels."
+    },
+    {
+      "name": "Mini game",
+      "description": "Collecting three orbs (Scatters) triggers a mini game where three of each Champion's tokens unlock that Champion for Free Spins."
+    },
+    {
+      "name": "Powered-up Free Spins",
+      "description": "Three potions increase the Multiplier and three Scatters earn more Free Spins, and more unlocked Champions make the round more high-powered."
+    }
+  ],
+  "review": "Champions of Mithrune is a Play'n GO slot in which five fantasy heroes defend their kingdom against the Dark Lord Duran, and the free demo on this page runs the full game, so you can see each Champion's power before you play for money.\n\nThe Champions are a clan of chosen protectors who must open a portal to Duran's shadowy kingdom and defeat him. The official page does not state the grid size or how wins are counted.\n\nEach Champion triggers a feature tied to their powers. Syn the Shapeshifter transforms high-paying symbols. Gorm the Barbarian picks one to five symbols at random and upgrades them to Wilds. Silvana the Ranger shoots four to seven Wilds onto the reels. Olc the Goblin transforms reels two, three or four, and sometimes a mix of all three, into Wild reels. Anastina the Sorcerer casts a colossal cluster of the same symbol into the reels. The page does not say what sets each power off.\n\nThe bonus begins with a mini game, triggered by collecting three orbs, which are the Scatters. In it you need three of each Champion's tokens to unlock that Champion for the Free Spins. Collecting three potions increases your Multiplier, and collecting three Scatters earns more Free Spins. The mini game exists to power up the round that follows: the more Champions you unlock, the more high-powered the Free Spins. The number of spins and the size of the Multiplier are not given.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy character-driven games where the bonus is assembled piece by piece, less so those who want one clear feature.\n\nPlay'n GO has used characters with powers before. [Moon Princess](/slots/play-n-go/moon-princess) has three princesses who transform symbols, add wilds or zap symbols away on a 5x5 grid, and [Rise of Olympus](/slots/play-n-go/rise-of-olympus) gives Zeus, Hades and Poseidon a modifier each. Champions of Mithrune raises the cast to five and puts a collecting mini game in front of its Free Spins.\n\nThe honest downside is that the strength of the Free Spins is settled before they start. A mini game that unlocks few Champions leads into a weaker round.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=championsofmithrune&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Five Champions, each with a different feature",
+    "Olc can turn reels two, three and four into Wild reels",
+    "Mini game unlocks Champions, Multipliers and extra Free Spins",
+    "Silvana shoots four to seven Wilds onto the reels",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free Spins strength depends on the mini game before them",
+    "Number of Free Spins and Multiplier size are not stated",
+    "Grid size and paylines are not stated on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/champions-of-mithrune.webp",
+  "related": [
+    "moon-princess",
+    "rise-of-olympus",
+    "dungeon-quest"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/champions-of-mithrune"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "athena-ascending",
+  "name": "Athena Ascending",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-12-01",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Three Owl Scatters trigger Free Spins that continue so long as a Wild is present on the reels."
+    },
+    {
+      "name": "Ascending Multiplier Wilds",
+      "description": "Multiplier Wilds ascend during the Free Spins, with each Wild getting stronger on each Free Spin."
+    },
+    {
+      "name": "Multiplier potential",
+      "description": "Winning combinations can be multiplied by up to x64, up from x27 in the original Rise of Athena."
+    }
+  ],
+  "review": "Athena Ascending is a Play'n GO slot built around the Greek goddess of war and a set of Multiplier Wilds that grow during the bonus, and the free demo on this page runs the full game, so you can watch the wilds ascend before you play for money.\n\nPlay'n GO presents it as the follow-up to its 2020 title Rise of Athena. Athena appears as the city's protectress, renowned for her wisdom and prowess. The official page does not state the grid size, the number of paylines or how base-game wins are counted, so the demo's paytable is the place to check.\n\nThe feature description is short but specific. Three Owl Scatters trigger the Free Spins round. Instead of naming a fixed number of spins, the page says the Free Spins continue so long as a Wild is present on the reels, which makes the length of the round depend on the wilds themselves. The page also says Wilds appear in one out of every three spins.\n\nThose wilds are Multiplier Wilds, and the new idea is that they ascend during the Free Spins: each Wild gets stronger on each Free Spin. Play'n GO compares the result with the original game, where winning combinations could be multiplied by up to x27. In Athena Ascending that rises to x64. The page does not give the starting value of a Wild, how much it grows per spin or whether Wilds hold their position between spins.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The x64 figure is the top multiplier on a winning combination, not a maximum win.\n\nIt suits players who like a bonus that can keep itself going and who accept that such a round can also be short. Players who want a set spin count will prefer [Wisdom of Athena](/slots/pragmatic-play/wisdom-of-athena), a 5x6 pay-anywhere grid whose 10 free spins hold their multipliers for the whole round. Within Play'n GO's own catalogue, [Rise of Olympus](/slots/play-n-go/rise-of-olympus) takes Greek myth to a cascading 5x5 grid with three god powers.\n\nThe honest downside is the open-ended bonus. Because Free Spins last only while a Wild is on the reels, the round has no set length to fall back on, and the page gives no minimum.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=athenaascending&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Multiplier Wilds get stronger on each Free Spin",
+    "Winning combinations can be multiplied by up to x64",
+    "Free Spins continue as long as a Wild is on the reels",
+    "Official page says Wilds appear in one out of every three spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No set number of Free Spins, so the round can end quickly",
+    "Starting Wild values and growth steps are not stated",
+    "Grid size and paylines are not stated on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/athena-ascending.webp",
+  "related": [
+    "rise-of-olympus",
+    "wisdom-of-athena",
+    "spear-of-athena",
+    "gates-of-olympus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/athena-ascending"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

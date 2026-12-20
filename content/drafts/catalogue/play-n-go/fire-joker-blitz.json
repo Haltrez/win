@@ -1,0 +1,66 @@
+{
+  "slug": "fire-joker-blitz",
+  "name": "Fire Joker Blitz",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-08-28",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "money-collect",
+    "respins",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Coin Collect",
+      "description": "Coin symbols land with different multipliers and are collected when paired with a collect symbol."
+    },
+    {
+      "name": "Re-Spin Chance",
+      "description": "Landing two collect symbols without any Coin Scatters triggers a Re-Spin."
+    },
+    {
+      "name": "Fire Blitz Mode",
+      "description": "A Fire Joker Collector Symbol lands on every spin, and it is the only time the x150 payout gold symbol can land."
+    },
+    {
+      "name": "Free Spins Feature",
+      "description": "A progression meter tied to Feature Scatters unlocks stages with bigger multipliers and additional Free Spins."
+    }
+  ],
+  "review": "Fire Joker Blitz is a Play'n GO slot that brings the flaming joker back in a coin-collecting game, and the free demo on this page runs the full game, so you can see how the collect symbols work before you play for money.\n\nThe setting is Casino Blaze, where Fire Joker tempts players with talk of a Blazing Jackpot. The official page reads as if written for operators more than players, and it leaves out the grid size, how line wins pay and what the Blazing Jackpot is worth.\n\nCoin Collect is the core. Coin symbols land with different multipliers, and when one is paired with a collect symbol, which the page calls a Pig Collect symbol, the coins are collected. Landing two collect symbols without any Coin Scatters triggers a Re-Spin. When no collector is present, Coin Scatters are still gathered into the Golden Joker above the reels, but Play'n GO says outright that this is purely visual.\n\nFire Blitz Mode places a Fire Joker Collector Symbol on every spin, and it is the only time the gold symbol with the x150 payout can land. The page doesn't say how the mode starts.\n\nThe Free Spins feature puts high-value and low-paying symbols at the centre and adds a progression meter tied to Feature Scatters. Progress on it unlocks new stages with bigger multipliers and additional Free Spins. Again, the page gives no trigger, no starting spin count and no multiplier values.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who liked the original's look and want more going on. It is a poor fit for anyone who prefers a game whose rules fit on one screen.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the plain original on the site, a 3x3 game with five paylines, a third-reel respin and a multiplier wheel, with volatility listed as medium. [Wild Wild Joker](/slots/pragmatic-play/wild-wild-joker) from Pragmatic Play is closer in mechanics: wild pairs on its outer reels collect connected money symbols, and it has its own free spins round.\n\nThe honest downside is the thin documentation: the two biggest features, Fire Blitz Mode and Free Spins, are described without a trigger, so the demo is the only way to learn how you reach them.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=firejokerblitz&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Coin symbols with multipliers are collected when a collect symbol lands",
+    "Two collect symbols without Coin Scatters trigger a Re-Spin",
+    "Fire Blitz Mode puts a Fire Joker Collector Symbol on every spin",
+    "Free Spins unlock stages with bigger multipliers and additional spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page gives no trigger for Fire Blitz Mode or Free Spins",
+    "Golden Joker coin gathering is purely visual",
+    "Grid, line wins and the Blazing Jackpot value are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/fire-joker-blitz.webp",
+  "related": [
+    "fire-joker",
+    "wild-wild-joker",
+    "joker-mask"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/fire-joker-blitz"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

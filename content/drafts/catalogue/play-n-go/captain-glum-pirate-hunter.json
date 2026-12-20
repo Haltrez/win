@@ -1,0 +1,68 @@
+{
+  "slug": "captain-glum-pirate-hunter",
+  "name": "Captain Glum: Pirate Hunter",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-05-04",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "walking-wilds",
+    "sticky-wilds",
+    "multipliers"
+  ],
+  "themes": [
+    "pirates",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Ship Wilds",
+      "description": "On each spin the Ship Wilds move randomly across the reels, and the Golden Flagship Wild becomes a permanent Wild."
+    },
+    {
+      "name": "Captain's Due",
+      "description": "Landing two Scatters triggers the feature and unlocks Connecting Wilds."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Skull Scatters trigger 10 Free Spins, a showdown where a Multiplying Mortar sinks the Pirate Queen's ships."
+    },
+    {
+      "name": "Multiplying Chest",
+      "description": "Besting the Pirate Queen's score lets you choose between three chests for a x1, x2 or x10 multiplying win."
+    }
+  ],
+  "review": "Captain Glum: Pirate Hunter is a Play'n GO slot that puts you on the side of the pirate hunters, and the free demo on this page runs the full game, so you can watch the Ship Wilds sail around the reels before you play for money.\n\nCaptain Glum and his warships are hunting for Skull Island, hoping to get there before the Pirate Queen does. Play'n GO's page mentions paylines but doesn't state how many there are or the size of the grid, so check the paytable in the demo.\n\nThe base game is built on moving Wilds. On each spin the Ship Wilds move randomly across the reels. The Pirate Hunter ship Wild can also replace Scatters, and the page says this creates both horizontal and vertical wins. If you land the Golden Flagship Wild, it becomes a permanent Wild on the reels. Landing two Scatters triggers the Captain's Due feature, which unlocks Connecting Wilds; the page describes them only as casting a wide net over the reels.\n\nThree Skull Scatters trigger the Free Spins round with 10 spins. It plays as a showdown between the pirates and the pirate hunters, in which a Multiplying Mortar is used to sink the Pirate Queen's ships and steal their loot. If you best the Pirate Queen's score you are awarded the Multiplying Chest, a choice between three chests that can give a x1, x2 or x10 multiplying win. The page doesn't explain how the score is counted, what the Mortar's multiplier is or what Connecting Wilds do in detail.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like Wilds that are always in motion and a bonus with a clear opponent to beat. It is a weaker fit for anyone who wants the rules spelled out before the first spin, because the official description leaves gaps.\n\n[Pirate Gold](/slots/pragmatic-play/pirate-gold) is a more conventional pirate game, a 5x4 lines slot with money-bag respins and a wild crew in free spins. [1429 Uncharted Seas](/slots/thunderkick/1429-uncharted-seas) is the calmer option at sea, with expanding wilds and a short feature list.\n\nThe honest downside is the chest pick at the end: beating the Pirate Queen can still leave you with the x1 chest, which adds nothing to the win.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=piratehunter&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Ship Wilds move randomly across the reels on each spin",
+    "Golden Flagship Wild becomes a permanent Wild",
+    "Two Scatters are enough to trigger the Captain's Due feature",
+    "Beating the Pirate Queen's score awards a chest pick worth up to x10",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Chest pick can land on x1",
+    "Official page doesn't state the grid or number of paylines",
+    "Connecting Wilds and the Multiplying Mortar are barely explained"
+  ],
+  "image": "/thumbs/play-n-go/captain-glum-pirate-hunter.webp",
+  "related": [
+    "pirate-gold",
+    "1429-uncharted-seas",
+    "pirate-treasure-hunt"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/captain-glum-pirate-hunter"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

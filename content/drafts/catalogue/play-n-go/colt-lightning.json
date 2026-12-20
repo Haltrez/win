@@ -1,0 +1,62 @@
+{
+  "slug": "colt-lightning",
+  "name": "Colt Lightning",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-02-16",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "respins",
+    "free-spins",
+    "grid-expansion",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Colt Strike",
+      "description": "On a random spin the animated electric colt charges out of the reels and adds more Colt symbols to them."
+    },
+    {
+      "name": "Colt Re-spins",
+      "description": "A horseshoe on the third reel expands the reels by one reel height and awards a Re-spin, repeating up to a max of three times."
+    },
+    {
+      "name": "Super Colt Spins",
+      "description": "Three Scatters trigger Free Spins in which the Colt symbol changes colour and is worth double what it was before."
+    }
+  ],
+  "review": "Colt Lightning is a Play'n GO slot about a wild horse struck by lightning on the open plains, and the free demo on this page runs the full game, so you can watch its three linked features before you play for money.\n\nA thunderstorm rolls in, a Wild Horse absorbs the electric power of the strike, and that horse becomes the source of the game's fortune. The official page does not state the grid size, the number of paylines or how base-game wins are counted, so the demo's paytable is the place to check those.\n\nThree features do the work, and they are built to overlap. Colt Strike can play out on a random spin: the animated electric colt charges out of the reels and adds more Colt symbols to them. Colt Re-spins are triggered when a horseshoe lands on the third reel. The reels expand by one reel height and a Re-spin follows, and this keeps happening while a horseshoe continues to land on the third reel, to a maximum of three times. Colt Strike can fire during these Re-spins as well.\n\nSuper Colt Spins is the Free Spins feature. Three Scatters trigger it, the Colt symbol changes colour and becomes worth double what it was before, and both Colt Strike and Colt Re-spins can still play out during the round. The page does not say how many Free Spins are awarded or whether the round can be re-triggered.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a game built around one symbol and features that stack. It is a weaker fit for anyone who wants cash prizes on the reels or a jackpot, because the official page describes neither.\n\n[Mustang Gold](/slots/pragmatic-play/mustang-gold) is a different kind of horse slot, built on money symbols that pay only when a Collect symbol lands on reel five. [Wolf Gold](/slots/pragmatic-play/wolf-gold) pairs a 5x3 layout with a money respin feature. Colt Lightning instead adds one symbol in numbers to reels that grow taller.\n\nThe honest downside is how much the official page leaves out. There is no grid, no Free Spins count and no payout figure, so you are learning the basics from the demo.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=coltlightning&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Colt Strike adds more Colt symbols to the reels on random spins",
+    "Re-spins expand the reels by one reel height, up to three times",
+    "Colt symbol is worth double during Super Colt Spins",
+    "All three features can combine in the Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Number of Free Spins is not stated on the official page",
+    "Grid size and paylines are not stated either",
+    "Reel expansion stops after three Re-spins",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/colt-lightning.webp",
+  "related": [
+    "mustang-gold",
+    "wolf-gold",
+    "grand-mustang"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/colt-lightning"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

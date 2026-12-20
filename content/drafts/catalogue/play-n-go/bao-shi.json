@@ -1,0 +1,57 @@
+{
+  "slug": "bao-shi",
+  "name": "Bao Shi",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-10-09",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "asian",
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Lioras Blessings",
+      "description": "Triggered at random, Blessings place Coin Wilds with multipliers on the reels and can transform symbols into upgraded versions."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three, four or five Gong symbols award eight, twelve or fifteen spins with upgraded Lioras symbols and additional Coin Wilds."
+    }
+  ],
+  "review": "Bao Shi is a Play'n GO slot about a stone lion god woken by drums and gongs, and the free demo on this page runs the full game, so you can see how the Coin Wilds behave before you play for money.\n\nThe story is set in the mist-shrouded mountains of ancient China, where Lioras, the Lion God of Prosperity, guards a forgotten temple. A greedy warlord's spell trapped him in stone, and only the sound of the Gong can break it. The official page says symbols land across five reels, but it doesn't give the number of rows or say whether wins pay on lines or ways.\n\nThe base game has one named feature. Lioras Blessings trigger at random and place Coin Wilds on the reels. Each Coin Wild carries a multiplier, and the page says they combine for bigger outcomes. Symbols can also transform during a Blessing, upgrading in look and in payout.\n\nGong symbols trigger Free Spins: three, four or five Gongs award eight, twelve or fifteen spins. The round uses upgraded Lioras symbols and additional Coin Wilds, and Play'n GO says the Coin Wild multipliers can reach greater heights here.\n\nWhat the page leaves out is most of the detail. It gives no multiplier values, doesn't say how the multipliers combine, and doesn't mention whether Free Spins can be retriggered. Play'n GO's page doesn't publish RTP, volatility or max win either; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who want a straightforward Asian-themed game with wild multipliers and a single free spins round. It is a poor fit for anyone looking for layered mechanics, because the two features above are all the page describes.\n\n[5 Lions Gold](/slots/pragmatic-play/5-lions-gold) from Pragmatic Play is built on a similar idea, with multiplier wilds on every spin, a choice of seven free spins options and a jackpot layer in the bonus. [5 Lions Megaways](/slots/pragmatic-play/5-lions-megaways) moves that lion series onto Megaways reels, where the number of ways to win changes with every spin.\n\nThe honest downside is that the base-game action depends on a random trigger: without a Lioras Blessing, the page describes no other base feature at all.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=baoshi&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Lioras Blessings add Coin Wilds with multipliers at random in the base game",
+    "Three, four or five Gongs award eight, twelve or fifteen Free Spins",
+    "Free Spins use upgraded Lioras symbols and additional Coin Wilds",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Only one base-game feature, and it triggers at random",
+    "Official page gives no Coin Wild multiplier values",
+    "Rows and win type are not stated on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/bao-shi.webp",
+  "related": [
+    "moon-princess",
+    "5-lions-gold",
+    "5-lions-megaways"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/bao-shi"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

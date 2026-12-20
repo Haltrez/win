@@ -1,0 +1,71 @@
+{
+  "slug": "crabbys-gold-iii",
+  "name": "Crabby's Gold III",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-12-03",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "money-collect",
+    "hold-and-win",
+    "respins",
+    "expanding-wilds",
+    "walking-wilds",
+    "sticky-wilds",
+    "gamble",
+    "ante-bet"
+  ],
+  "themes": [
+    "pirates",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Coin Collect",
+      "description": "Coin Pouch Scatters on reels 1 and 6 collect all Coin Scatters in view, which reveal x0.5 to x25 of the total bet."
+    },
+    {
+      "name": "Treasure Trail",
+      "description": "Each Compass Scatter advances the trail one segment, and every 6 segments unlock one of five special Wilds or the Crabby's Cove mode."
+    },
+    {
+      "name": "Hold'n Spin",
+      "description": "A full Treasure Chest starts 3 re-spins that reset when a new Coin Scatter lands, with coins revealing x1 to x30 at the end."
+    },
+    {
+      "name": "Doubloon or Nothing",
+      "description": "After Hold'n Spin a single-spin gamble has a 50% chance to double the win or lose it, up to 4 times in a row."
+    }
+  ],
+  "review": "Crabby's Gold III is a Play'n GO slot that sends a pirate along a Treasure Trail of coins and upgraded wilds, and the free demo on this page runs the full game, so you can follow the trail before you play for money.\n\nThe official page doesn't state the grid or how regular wins pay, though it refers to reels 1 and 6. Coin Pouch Scatters on those reels collect every Coin Scatter in view, each worth x0.5 to x25 of the total bet, and two pouches collect the coins twice. Coins that land without a pouch go to the Treasure Chest, and when it fills, Hold'n Spin begins: 3 re-spins that reset each time a new coin lands, with coins revealing x1 to x30 at the end.\n\nEach Compass Scatter moves the Treasure Trail one segment, and every 6 segments bring an upgrade: one of five special Wilds or the Crabby's Cove mode. Wild types include an Expanding Sticky Wild with 3 re-spins, an Expanding Walking Wild with up to 10 re-spins and a Mega 2x2 Wild, and wilds can carry x2 or x3 multipliers. Crabby's Cove has three Treasure Chests and adds green, purple and blue coins that collect, multiply and boost.\n\nAfter Hold'n Spin you can keep the win or play Doubloon or Nothing, a single spin with a 50% chance to double it or lose it all, up to 4 times in a row. The GO ULTRA bet option doubles coin collections and Hold'n Spin wins; its cost isn't stated.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win, so none is listed here; the game's own info screen shows the RTP of the version you are playing. It quotes win caps under GO ULTRA, including 250x the total bet for the gamble, but in unclear wording, so they are not treated as the game's top win.\n\nIt suits players who enjoy long-term progress. It is a weaker fit if you like to change bet size, because each bet level keeps its own trail.\n\n[Pirate Gold](/slots/pragmatic-play/pirate-gold) is a plainer pirate respin game, where eight money bags start the Respin Round on a 5×4 grid. [Captain Kraken Megaways](/slots/pragmatic-play/captain-kraken-megaways) uses a collect symbol on reel six much as the Coin Pouch works here.\n\nThe honest downside is the gamble: one losing spin of Doubloon or Nothing removes the entire Hold'n Spin win.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=crabbysgold3&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Two Coin Pouch Scatters collect the coins twice",
+    "Treasure Trail unlocks five special Wilds and the Crabby's Cove mode",
+    "Crabby's Cove adds collect, multiply and boost coins to Hold'n Spin",
+    "Trail progress is saved per bet",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Doubloon or Nothing can lose the whole Hold'n Spin win on one spin",
+    "Win caps quoted for GO ULTRA are worded unclearly",
+    "Grid and regular win type are not described"
+  ],
+  "image": "/thumbs/play-n-go/crabbys-gold-iii.webp",
+  "related": [
+    "pirate-gold",
+    "captain-kraken-megaways",
+    "bones-bounty"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/crabbys-gold-iii"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

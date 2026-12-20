@@ -1,0 +1,71 @@
+{
+  "slug": "crabbys-gold-ii",
+  "name": "Crabby's Gold II",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-07-02",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "money-collect",
+    "hold-and-win",
+    "respins",
+    "expanding-wilds",
+    "walking-wilds",
+    "sticky-wilds",
+    "gamble",
+    "ante-bet"
+  ],
+  "themes": [
+    "pirates",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Cash Collection",
+      "description": "A Cash Collect symbol on reel 1 or 6 with one or more Coin symbols collects all Coin Scatters in view, worth x0.5 up to x25 of the total base bet."
+    },
+    {
+      "name": "Treasure Trail",
+      "description": "Compass Scatters fill a five-position trail that awards a Wild Re-Spin with an Expanding Sticky Wild, Expanding Walking Wild or Mega 2x2 Wild."
+    },
+    {
+      "name": "Hold'n Spin",
+      "description": "When the Treasure Chest bursts, 3 re-spins begin and reset with each new sticky Coin Scatter, which reveal x1 up to x30 at the end."
+    },
+    {
+      "name": "Doubloon or Nothing",
+      "description": "After Hold'n Spin a one-spin gamble doubles or loses the winnings and can be played up to 4 times in succession."
+    }
+  ],
+  "review": "Crabby's Gold II is a Play'n GO slot set in a pirate world of coin collecting and special wild re-spins, and the free demo on this page runs the full game, so you can fill the Treasure Trail before you play for money.\n\nThe official page doesn't state the grid or how regular wins pay. Cash Collection triggers in the base game when a Cash Collect symbol lands on reel 1 or 6 together with one or more Coin symbols. Each Cash Collect symbol collects all Coin Scatters in view, which reveal multipliers from x0.5 up to x25 of the total base bet.\n\nCoins that aren't collected go to the Treasure Chest, and when it bursts, Hold'n Spin begins with 3 re-spins that reset each time a new Coin Scatter lands. Only coins land; they stay sticky and reveal multipliers from x1 up to x30 at the end. The page says all winnings are doubled at the end, and separately that the GO ULTRA enhanced bet doubles Hold'n Spin winnings and base-game Cash Collection; whether those are the same doubling is unclear.\n\nEach Compass Scatter adds one position to the Treasure Trail, up to a maximum of five, and a full trail awards a Wild Re-Spin with an Expanding Sticky Wild, an Expanding Walking Wild or a Mega 2x2 Wild. The walking wild moves left with up to 10 re-spins, and wilds can carry x2 or x3 multipliers. Trail progress is saved per bet.\n\nAfter Hold'n Spin you can gamble the win in Doubloon or Nothing, one spin where the majority of Double Coins or Wipe Coins decides. It can be played up to 4 times in succession and is capped at 250x the total bet with GO ULTRA active.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win, so none is listed here; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a short collection goal, since the trail needs only five Compass Scatters, and is a weaker fit for anyone who wants free spins, which the page doesn't describe.\n\n[Captain Kraken Megaways](/slots/pragmatic-play/captain-kraken-megaways) is the closest pirate game here, with money symbols claimed by a collect symbol on reel six. [Pirate Gold](/slots/pragmatic-play/pirate-gold) is a plainer money-bag respin game.\n\nThe honest downside is that special Wilds and Cash Collection exist only in the base game.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=crabbysgold2&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Treasure Trail fills after five Compass Scatters and awards a special Wild Re-Spin",
+    "Three special Wilds: Expanding Sticky, Expanding Walking and Mega 2x2",
+    "Hold'n Spin coins reveal multipliers from x1 up to x30",
+    "Trail progress is saved per bet",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Doubloon or Nothing can lose the whole Hold'n Spin win",
+    "Cash Collection and special Wilds are only available in the base game",
+    "Unclear whether the Hold'n Spin doubling needs the GO ULTRA bet"
+  ],
+  "image": "/thumbs/play-n-go/crabbys-gold-ii.webp",
+  "related": [
+    "captain-kraken-megaways",
+    "pirate-gold",
+    "bones-bounty"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/crabbys-gold-ii"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "fox-mayhem",
+  "name": "Fox Mayhem",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-07-06",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "hold-and-win",
+    "respins",
+    "money-collect"
+  ],
+  "themes": [
+    "animals",
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "3, 4 or 5 Scatter Symbols award 10, 12 or 15 Free Spins with a random x2, x5, x10 or x20 multiplier applied once the round concludes."
+    },
+    {
+      "name": "Prize Collection",
+      "description": "3 or more food symbols start a lock-and-spin-style bonus with three lives, where each symbol that lands adds its value to the pot and replenishes all lives."
+    }
+  ],
+  "review": "Fox Mayhem is a Play'n GO slot about Freddie Fox and his plan for a farmer's prize pig, and the free demo on this page runs the full game, so you can try both of its bonus rounds before you play for money.\n\nThe county fair is around the corner and the farmer is busy fattening his pig, while Freddie has a plan of his own. The game plays on 5x3 reels with 20 paylines, and the base game is about landing winning combinations on those lines. Play'n GO's page describes no base-game modifier beyond the two bonus triggers.\n\nLanding 3, 4 or 5 Scatter Symbols rewards you with 10, 12 or 15 Free Spins. At the start of the round a random multiplier is selected from x2, x5, x10 and x20, and the page says it amplifies your win once the round concludes. So the multiplier is known from the first spin but applied at the end.\n\nThe second feature is Prize Collection, which comes to life when you land 3 or more food symbols. It is a lock-and-spin-style bonus with three lives. Each time no symbols land on the reels, you lose a life. When a symbol does land, it is added to the pig's food bucket, its value is added to the Prize Collection pot and all lives are replenished. The round ends when all three lives are lost, after which the wins are claimed. The page doesn't give the food symbol values, say whether Free Spins can be retriggered or mention any jackpot.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a simple 20-line game with two clearly different bonuses. It is a weaker fit for anyone who wants cascades, expanding reels or modifiers in the base game.\n\n[Pig Farm](/slots/pragmatic-play/pig-farm) is the nearest match in theme and structure, with a farmyard money respin whose counter also resets when a new symbol lands, alongside giant-reel free spins. [Piggy Bank Hold&Win](/slots/bgaming/piggy-bank-hold-and-win) squeezes a comparable coin-collecting bonus onto a 3x3 grid.\n\nThe honest downside is the spread on the Free Spins multiplier: the gap between x2 and x20 is wide and the draw is random, so two rounds with the same wins can end very differently.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=foxmayhem&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "3, 4 or 5 Scatters award 10, 12 or 15 Free Spins",
+    "Free Spins multiplier of x2, x5, x10 or x20 is selected at the start of the round",
+    "Prize Collection replenishes all three lives whenever a symbol lands",
+    "Clear 5x3 layout with 20 paylines",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Free Spins multiplier is random, from x2 up to x20",
+    "No base-game modifiers are described",
+    "Food symbol values are not stated on the official page"
+  ],
+  "image": "/thumbs/play-n-go/fox-mayhem.webp",
+  "related": [
+    "pig-farm",
+    "piggy-bank-hold-and-win",
+    "wolf-gold"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/fox-mayhem"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "20 paylines"
+}

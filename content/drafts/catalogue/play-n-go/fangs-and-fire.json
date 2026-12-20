@@ -1,0 +1,66 @@
+{
+  "slug": "fangs-and-fire",
+  "name": "Fangs & Fire",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-11-27",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "grid-expansion"
+  ],
+  "themes": [
+    "asian",
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Link'n GO",
+      "description": "Two or more Gongs in an unbroken horizontal line reveal numbers or arrows that boost values, and adjacent Gongs merge and award instantly."
+    },
+    {
+      "name": "Celestial Gong Bonus",
+      "description": "With at least one Gong in view and no feature active, three to ten Gongs can be added at random."
+    },
+    {
+      "name": "Prowler and Serpent Bonuses",
+      "description": "Three or more Prowler Scatters give three re-spins on a 5x3 grid, while three or more Serpent Scatters expand the reels to 5x7."
+    },
+    {
+      "name": "Serpent & Prowler Bonus",
+      "description": "Any five Scatters with both beasts open a 5x7 grid with three re-spins where rows unlock and 34 Gongs award the Mythical Prize."
+    }
+  ],
+  "review": "Fangs & Fire is a Play'n GO slot guarded by two spirit beasts, a striped Prowler and a fiery Serpent, and the free demo on this page runs the full game, so you can see how the Gongs link up before you play for money.\n\nThe setting is a spirit world where the two guardians watch over hidden treasure, and a golden Gong is the symbol that matters. In the Link'n GO feature, two or more Gongs in an unbroken horizontal line each reveal numbers or arrows that boost values, and adjacent Gongs merge and award their rewards instantly. If at least one Gong is in view but no feature has activated, the Celestial Gong Bonus can strike and add three to ten Gongs at random.\n\nThree bonuses build on that. Three or more Prowler Scatters start the Prowler Bonus: three re-spins on a 5x3 grid, with each new Gong resetting the counter. Three or more Serpent Scatters expand the reels to a 5x7 grid where every position spins independently and Gongs join together for instant wins. Any five Scatters that include both beasts open the Serpent & Prowler Bonus, a 5x7 grid with three re-spins where only the lower rows are active at first. More Gongs unlock more rows, and filling 34 Gongs awards the Mythical Prize.\n\nThe page never says how ordinary symbol wins pay, states the base grid only indirectly through the bonus descriptions, and puts no value on the Mythical Prize. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy coin-style respin rounds and like having more than one route into them. It is a poor fit for anyone who wants a conventional free spins round, because none is described.\n\n[Chests of Cai Shen](/slots/pragmatic-play/chests-of-cai-shen) from Pragmatic Play is the closest match on the site: a 5x3 game where three coloured chests each lead to their own Hold & Spin variant. [Lucky Drums 88](/slots/pragmatic-play/lucky-drums-88) uses two drums that collect coins and can play its Hold & Spin on one or two 5x3 grids.\n\nThe honest downside is how far away the top prize sits: it needs five Scatters showing both beasts and then 34 Gongs on a grid whose upper rows have to be unlocked first.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=fangsandfire&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three separate bonuses, each triggered by its own Scatter mix",
+    "Celestial Gong Bonus can add three to ten Gongs when no feature has activated",
+    "Serpent Bonus expands the reels to a 5x7 grid",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Mythical Prize needs 34 Gongs and its value is not stated",
+    "No conventional free spins round is described",
+    "Official page doesn't explain how ordinary symbol wins pay",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/fangs-and-fire.webp",
+  "related": [
+    "chests-of-cai-shen",
+    "lucky-drums-88",
+    "dragon-age-hold-and-win",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/fangs-and-fire"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

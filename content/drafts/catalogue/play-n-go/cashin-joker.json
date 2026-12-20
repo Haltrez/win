@@ -1,0 +1,62 @@
+{
+  "slug": "cashin-joker",
+  "name": "Cashin' Joker",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-07-17",
+  "releaseDatePrecision": "day",
+  "reels": "3x1",
+  "mechanics": [
+    "multipliers",
+    "respins",
+    "grid-expansion"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Numbers",
+      "description": "Digits drop onto the reels and combine into a number that is multiplied by your bet, so 8-8-0 is an 880x win."
+    },
+    {
+      "name": "Re-Spin",
+      "description": "When reel 3 lands blank and reels 1 and 2 show numbers with the first non-zero, reel 3 can randomly spin again."
+    },
+    {
+      "name": "X-Tra Cashin' Reel",
+      "description": "A Joker landing anywhere expands the grid from 3x1 to 4x1, adding a reel on the left with more high-value digits."
+    }
+  ],
+  "review": "Cashin' Joker is a Play'n GO slot that swaps symbols and paylines for digits that spell out your win, and the free demo on this page runs the full game, so you can see how the numbers combine before you play for money.\n\nIt starts as a classic three-reel game on a 3x1 grid, hosted by a joker with a crooked grin. There are no lines to match. Multiplier Numbers drop onto the reels, and your win is the number they form multiplied by your bet. Play'n GO's example is 8-8-0, which makes an 880x win.\n\nThe Re-Spin can trigger at random when the third reel lands blank while reels 1 and 2 show Multiplier Numbers and the first is not zero. Only reel 3 spins again. The page stresses that the Re-Spin is not certain.\n\nThe main feature is the X-Tra Cashin' Reel. A Joker landing anywhere expands the grid from 3x1 to 4x1 by adding a new reel on the left, with more high-value digits in the mix. The first reel shows no blanks during this feature. While it runs, the Joker stays away and Re-Spins are switched off. The page says the win multiplier can go all the way up to 10800x.\n\nThe page doesn't say how long the X-Tra Cashin' Reel lasts or which digits each reel carries. Play'n GO's page doesn't publish RTP or volatility either; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who want instant, readable results with no paytable to learn. It is a poor fit for anyone who wants free spins or a bonus round with several stages, because the page describes neither.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the studio's more traditional joker game, a 3x3 layout with five paylines where a third-reel respin plays a similar second-chance role. [Joker X Love](/slots/bgaming/joker-x-love) from BGaming also reveals a multiplier on a separate three-reel machine, but only inside its bonus game, while its base game stays a 3x3 fruit machine.\n\nThe honest downside is that the Re-Spin is random and limited: it needs a blank third reel after two numbers, it may not trigger even then, and it is switched off during the four-reel feature.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=cashinjoker&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Digits on the reels combine into the win multiplier, so 8-8-0 pays 880x",
+    "A Joker expands the grid from 3x1 to 4x1 with a new reel on the left",
+    "Win multiplier can reach 10800x according to the official page",
+    "No blanks on the first reel during the X-Tra Cashin' Reel",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Re-Spin is random and unavailable during the X-Tra Cashin' Reel",
+    "No free spins or multi-stage bonus described",
+    "Official page doesn't say how long the fourth reel stays",
+    "Play'n GO's page doesn't publish RTP or volatility"
+  ],
+  "image": "/thumbs/play-n-go/cashin-joker.webp",
+  "related": [
+    "fire-joker",
+    "joker-x-love",
+    "joker-vs-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/cashin-joker"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

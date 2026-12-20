@@ -1,0 +1,66 @@
+{
+  "slug": "game-of-gladiators-uprising",
+  "name": "Game of Gladiators: Uprising",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-01-26",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "respins",
+    "free-spins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Gladiators Oath",
+      "description": "Triggered when a Scatter or Wild lands on the reels, it can cause Re-Spins with a fighter."
+    },
+    {
+      "name": "Special moves",
+      "description": "Spartacus adds 3-5 Wilds, Bellica adds 2-3 full reels of Wilds and Emperor Gaius adds 2 or 3 Multiplier Wilds."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Landing two or more gladiators triggers Free Spins, capped at 100, where a fighter's health bar determines the final outcome."
+    },
+    {
+      "name": "Guess the Victor",
+      "description": "Pick who you believe will win the battle, and a correct prediction can multiply net prizes 5x."
+    }
+  ],
+  "review": "Game of Gladiators: Uprising is a Play'n GO slot that sends Spartacus back into the gladiator pit against the battle-hardened Bellica, and the free demo on this page runs the full game, so you can see how the fights are settled before you play for money.\n\nThe tyrannical Emperor Gaius watches over the arena and is the third lead character. The official page does not state the grid size or how wins are counted, so check the paytable in the demo for both.\n\nThe base-game feature is Gladiators Oath, triggered when a Scatter or Wild lands on the reels. The page says this can cause Re-Spins with a fighter, and each of the three leads has a special move. Spartacus adds between 3 and 5 Wilds to the reels. Bellica adds 2 to 3 full reels of Wilds. Emperor Gaius adds 2 or 3 Multiplier Wilds. The page does not say what values those multipliers carry or how a fighter is chosen.\n\nFree Spins are triggered by landing two or more gladiators on the reels. The round is framed as a duel: each fighter has a health bar, and the page says that bar, or the lack of it, determines the final outcome. The Free Spins are described as capped at 100. Guess the Victor adds a decision of your own. You pick who you believe will win the battle, and if you predict correctly your net prizes can be multiplied 5x over.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a bonus with a story and a choice to make along the way. It is less suited to anyone who wants a bonus with fixed rules, since the fight and your prediction both shape what the round pays.\n\n[Eye of Spartacus](/slots/pragmatic-play/eye-of-spartacus) puts a Roman gladiator on a 5x5 grid, where he expands to fill a reel with a random multiplier. [Reign of Rome](/slots/hacksaw-gaming/reign-of-rome) is the more mathematical take on the setting, with Tribute symbols whose values combine along a winning line.\n\nThe honest downside is that the top of the bonus hangs on a guess. The 5x boost applies only if you pick the right fighter, so a wrong prediction leaves that multiplier unused.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=goguprising&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three characters, each with a different special move",
+    "Bellica adds 2-3 full reels of Wilds",
+    "Guess the Victor can multiply net prizes 5x",
+    "Free Spins are capped at 100, according to the official page",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "The 5x boost depends on predicting the winner of the battle",
+    "Multiplier Wild values are not stated on the official page",
+    "Grid size and paylines are not stated either",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/game-of-gladiators-uprising.webp",
+  "related": [
+    "eye-of-spartacus",
+    "reign-of-rome",
+    "knights-vs-barbarians"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/game-of-gladiators-uprising"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "free-reelin-joker-1000",
+  "name": "Free Reelin' Joker 1000",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-05-25",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "respins",
+    "grid-expansion"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Number wins",
+      "description": "The reels show 0s, 1s, 2s and 5s and you win the amount that appears across them, such as 520 coins for a 5, a 2 and a 0."
+    },
+    {
+      "name": "Expanding Reels",
+      "description": "When the Joker lands the reels expand horizontally by one, with the first reel always displaying a 1 and a maximum prize of 1000."
+    },
+    {
+      "name": "Free Re-Spins",
+      "description": "Landing three zeros on a spin during the base game awards a free re-spin."
+    }
+  ],
+  "review": "Free Reelin' Joker 1000 is a Play'n GO slot that pays whatever number its reels spell out, and the free demo on this page runs the full game, so you can see the digits line up before you play for money.\n\nPlay'n GO calls it the follow-up to Free Reelin' Joker and describes it as an expanding video slot with straightforward gameplay. Instead of matching pictures, the reels show 0s, 1s, 2s and 5s, and you win the amount that appears across them. The page's own example is a 5 on the first reel followed by a 2 and a 0, which wins 520 coins.\n\nTwo features sit on top of that. When the Joker lands, the reels expand horizontally by one. The first reel then always displays a 1 and the following reels can be blank or 0, so a zero on the second, third and fourth reels spells out the maximum prize of 1000. The second feature is the Free Re-Spin: land three zeros on a spin during the base game and you receive a free re-spin.\n\nThat is everything the official page describes. It doesn't state the grid size, though its wording suggests three reels growing to four. It also doesn't say what the coin amounts are worth against your bet or what a blank does to a result, so the demo's paytable is the place to check.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win as a multiple of the bet; the game's own info screen shows the RTP of the version you are playing. The 1000 on the page is a prize in coins, not a bet multiple.\n\nIt suits players who want a quick, readable game with no bonus rounds to learn, and newcomers who find paytables confusing. It is a weaker fit for anyone who wants free spins, multipliers or a long feature.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the studio's other joker game on the site, a 3x3 fruit machine with five paylines, a respin and a multiplier wheel. [Piggy Bank Gold](/slots/advantplay/piggy-bank-gold) is a comparable mini slot where the prize is shown on the winning symbol itself.\n\nThe honest downside is the lack of depth: with four digits, one expanding reel and a re-spin, there is little left to discover after the first few minutes.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=freereelinjoker1000&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wins are simply the number shown across the reels",
+    "Joker expands the reels by one for a shot at the 1000 maximum prize",
+    "Three zeros in the base game award a free re-spin",
+    "Quick to understand with no bonus rounds to learn",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win as a bet multiple",
+    "No free spins or multipliers",
+    "Official page doesn't state the grid size or coin value",
+    "Very little variety beyond the digits"
+  ],
+  "image": "/thumbs/play-n-go/free-reelin-joker-1000.webp",
+  "related": [
+    "fire-joker",
+    "piggy-bank-gold",
+    "joker-vs-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/free-reelin-joker-1000"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "colt-lightning-inferno",
+  "name": "Colt Lightning Inferno",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-05-07",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "hold-and-win",
+    "respins",
+    "grid-expansion",
+    "jackpot",
+    "multipliers"
+  ],
+  "themes": [
+    "animals",
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Lightning Blaze",
+      "description": "A Horseshoe on reel three adds Fire Frames that transform into one animal symbol, with between three and 20 frames in the base game."
+    },
+    {
+      "name": "Fire Free Spins",
+      "description": "Three Fire Ball Scatters on reels two, three and four award eight Free Spins with one extra row and a Super Colt that pays double."
+    },
+    {
+      "name": "Hold N' Load",
+      "description": "A 5x8 coin round starts with three re-spins that reset on every Bonus Inferno Coin while rows five to eight unlock."
+    },
+    {
+      "name": "Extra Boost",
+      "description": "During Hold N' Load, Extra Boost adds between three and five additional multipliers to symbol positions."
+    }
+  ],
+  "review": "Colt Lightning Inferno is a Play'n GO slot that sends a flaming horse across a burning frontier, and the free demo on this page runs the full game, so you can try both the Fire Free Spins and the coin round before you play for money.\n\nThe page describes ways to win without giving a number and doesn't state the base grid. When the Horseshoe lands on reel three, Lightning Blaze places Fire Frames on symbol positions and turns them all into one animal symbol; in the base game between three and 20 frames can appear.\n\nThree Fire Ball Scatters on reels two, three and four start Fire Free Spins with eight spins. The reels expand by one row, the Colt becomes the Super Colt and pays double, and each additional Fire Ball Scatter adds one spin, up to a maximum of 47. Fire Frames stay locked for the rest of the feature, and after the final spin every frame transforms into one animal symbol.\n\nBonus Inferno Coins are collected by the Inferno Core and can trigger Hold N' Load. The grid becomes a 5x8 layout with the bottom four rows active, and three re-spins reset each time a coin lands. Rows five to eight unlock at three, ten, fifteen and twenty coins. Coins carry Reward Boosts of x1 to x5, Power Boosts of MINI x10, MINOR x25, MAJOR x250 and GRAND x1000, or a Mystery Boost that reveals one of the two. Extra Boost can add three to five more multipliers, and values on the same position combine. The GRAND is paid for landing it directly or for filling every position.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win, so none is listed here; the game's own info screen shows the RTP of the version you are playing. The GRAND x1000 is a coin prize, not a stated ceiling.\n\nIt suits players who want two different bonuses in one game. It is a weaker fit for anyone who prefers a fixed grid and a single feature.\n\n[Grand Mustang](/slots/bgaming/grand-mustang) pairs a horse theme with free spins and a coin respin round on a fixed 5x3 grid. [Great Ghosts!](/slots/pragmatic-play/great-ghosts) shares the idea of unlocking extra rows as money symbols collect.\n\nThe honest downside is the vague trigger for Hold N' Load: the page never says how many coins start the main coin round.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=coltlightninginferno&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Fire Free Spins start with eight spins and can reach a maximum of 47",
+    "Fire Frames stay locked through the free spins and all transform after the final spin",
+    "Hold N' Load expands to a 5x8 layout as rows five to eight unlock",
+    "Super Colt pays double during Fire Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Trigger requirement for Hold N' Load is not stated",
+    "Number of ways to win and the base grid are not given",
+    "Free spins extend by only one spin per extra Fire Ball Scatter"
+  ],
+  "image": "/thumbs/play-n-go/colt-lightning-inferno.webp",
+  "related": [
+    "grand-mustang",
+    "mustang-gold",
+    "wolf-gold",
+    "great-ghosts"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/colt-lightning-inferno"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

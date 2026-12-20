@@ -1,0 +1,64 @@
+{
+  "slug": "buildin-bucks",
+  "name": "Buildin' Bucks",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-09-12",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Feature Wheel",
+      "description": "A special Scatter on the middle reel activates a wheel with six possible features, including Minor, Major and Grand instant prizes."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Hard Hat scatters trigger Free Spins, where each Hard Hat creates a frame around its position."
+    },
+    {
+      "name": "Frame Upgrades",
+      "description": "Additional Hard Hats in the same position upgrade a frame from Wood to Brick and finally to Gold."
+    },
+    {
+      "name": "Leprechaun Demolition",
+      "description": "At the end of the Free Spins all framed positions turn into houses, which the Leprechaun demolishes to reveal Instant Prizes."
+    }
+  ],
+  "review": "Buildin' Bucks is a Play'n GO slot that mixes fairy tales with a bustling construction site, and the free demo on this page runs the full game, so you can watch the houses go up before you play for money.\n\nThree builders, the Brickie, the Chippie and the Welder, put up and upgrade homes while a tricky Leprechaun tries to knock them down, offering instant prizes in return. The official page doesn't state the grid size or how base-game wins are formed, so the demo's paytable is the place to check those.\n\nThe base-game feature is the Feature Wheel. A special Scatter on the middle reel activates it, and the wheel can land on one of six features: Minor, Major and Grand instant prizes, plus three character features tied to the building materials. The page doesn't print the prize values or explain what each character feature does.\n\nFree Spins start when three or more Hard Hat scatters land. The page names Wood, Brick and Gold-powered versions of the round and says five Scatters create five Golden Frames, but the sentence linking scatter counts to each version is garbled, so treat the exact mapping as unconfirmed. During the round each Hard Hat creates a frame around its position. A further Hard Hat on the same position upgrades the frame from Wood to Brick and finally to Gold. The Feature Wheel changes too, and can add up to five extra Free Spins.\n\nWhen the spins end, every framed position turns into a house, and the Leprechaun demolishes them to reveal Instant Prizes; the one example the page gives is a x25 Multiplier.\n\nPlay'n GO's page doesn't publish an RTP, a volatility rating or a maximum win for this game; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy a bonus with visible progress and one big reveal. It is a weaker fit for anyone who wants prize values in writing first.\n\n[Brick House Bonanza](/slots/pragmatic-play/brick-house-bonanza) from Pragmatic Play is strikingly close: squares upgrade from straw to wood to brick, and a wolf blows the houses down to reveal prizes. [Better Barn House Bonanza](/slots/pragmatic-play/better-barn-house-bonanza) is its farm version.\n\nThe honest downside is that the reveal decides everything, and the page doesn't say what Wood, Brick or Gold houses can pay.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=buildinbucks&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Hard Hat frames upgrade from Wood to Brick to Gold during Free Spins",
+    "Feature Wheel can award Minor, Major or Grand instant prizes",
+    "Five Scatters create five Golden Frames",
+    "Feature Wheel can add up to five extra Free Spins during the bonus",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Instant prize values for the houses and the wheel aren't printed",
+    "Official text is unclear on which scatter count gives Wood, Brick or Gold spins",
+    "Grid size and paylines aren't stated on the official page"
+  ],
+  "image": "/thumbs/play-n-go/buildin-bucks.webp",
+  "related": [
+    "brick-house-bonanza",
+    "better-barn-house-bonanza",
+    "bigger-barn-house-bonanza"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/buildin-bucks"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

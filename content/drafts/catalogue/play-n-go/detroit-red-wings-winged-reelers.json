@@ -1,0 +1,62 @@
+{
+  "slug": "detroit-red-wings-winged-reelers",
+  "name": "Detroit Red Wings Winged Reelers",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-11-16",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "free-spins",
+    "jackpot"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Gold Re-Spins",
+      "description": "6 Gold Coins trigger 3 Re-Spins that reset with each new coin, with values from 1x to 1000x the total bet and a 1000x Jackpot for filling all spaces."
+    },
+    {
+      "name": "Mega Free Spins",
+      "description": "3 Scatter symbols on reels 1, 3 and 5 trigger 5 spins with a Mega Symbol reel that settles in a random position each spin, re-triggerable up to a cap of 45 spins."
+    },
+    {
+      "name": "Mega Gold Coin",
+      "description": "During Mega Free Spins it breaks down into 9 Gold Coins and initiates the Gold Re-Spins."
+    }
+  ],
+  "review": "Detroit Red Wings Winged Reelers is a Play'n GO slot themed on the Detroit Red Wings ice hockey team, and the free demo on this page runs the full game, so you can try both the Gold Re-Spins and the Mega Free Spins before you play for money.\n\nPlay'n GO's page describes two features and little else. It doesn't state the grid size or the number of paylines, though the free spins trigger refers to reels 1, 3 and 5. It also says no Wild symbols or Wild features are described for the game, which is unusual, so check the demo's paytable.\n\nGold Re-Spins start when 6 Gold Coins land on the reels. You begin with 3 Re-Spins, and each Gold Coin that lands resets the count to 3. Only Gold Coins can land during the feature, with values from 1x to 1000x the total bet. If all symbol spaces fill with Gold Coins, a Jackpot worth 1000x the total bet is awarded and the feature ends; otherwise it ends when no new Gold Coin lands within the 3 Re-Spins.\n\nLanding 3 Scatter symbols on reels 1, 3 and 5 triggers 5 Mega Free Spins. A Mega Symbol reel moves horizontally across the reels and settles in a random position for each spin. Landing the Mega Scatter re-triggers the round with 5 more spins, up to a cap of 45. Landing the Mega Gold Coin breaks it into 9 Gold Coins and starts the Gold Re-Spins, after which the remaining Free Spins resume.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The 1000x Jackpot is the prize for filling every space with coins, not a stated ceiling for the game.\n\nIt suits hockey fans and players who like coin respin rounds with simple rules. It is a weaker fit for anyone who wants base-game modifiers, because none are described.\n\n[Wolf Gold](/slots/pragmatic-play/wolf-gold) is the long-running reference for this format, with six or more moons starting three resetting respins and giant symbols in its free spins. [Pig Farm](/slots/pragmatic-play/pig-farm) is closer still: six money symbols for the respins and a giant reel in the free spins.\n\nThe honest downside is the five-spin bonus, which is short unless a Mega Scatter extends it.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=detroitredwings&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Gold Coins carry values from 1x to 1000x the total bet",
+    "Filling every space with Gold Coins awards a 1000x Jackpot",
+    "Mega Gold Coin breaks into 9 Gold Coins during Mega Free Spins",
+    "Free Spins can be re-triggered up to a cap of 45 spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Mega Free Spins start with only 5 spins",
+    "No Wild symbols or base-game modifiers are described",
+    "Grid size and paylines are not stated on the official page"
+  ],
+  "image": "/thumbs/play-n-go/detroit-red-wings-winged-reelers.webp",
+  "related": [
+    "wolf-gold",
+    "pig-farm",
+    "golden-football"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/detroit-red-wings-winged-reelers"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

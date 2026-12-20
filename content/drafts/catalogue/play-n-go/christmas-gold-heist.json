@@ -1,0 +1,71 @@
+{
+  "slug": "christmas-gold-heist",
+  "name": "Christmas Gold Heist",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-11-24",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "hold-and-win",
+    "respins",
+    "grid-expansion",
+    "jackpot",
+    "expanding-wilds",
+    "multipliers"
+  ],
+  "themes": [
+    "fantasy",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Brumble & Jingles Upgrade",
+      "description": "Brumble turns all Wilds into Expanding Wilds and Jingles gives all Wilds a random multiplier from x2 to x100."
+    },
+    {
+      "name": "Mystery Presents",
+      "description": "Mystery Presents reveal the same regular symbol, with a chance for individual presents to reveal a Wild or Gift Coin."
+    },
+    {
+      "name": "Hold'N Grow",
+      "description": "Four or more Gift Coins start 3 resetting re-spins with sticky coins while the reel area expands from 5x3 up to 5x8."
+    },
+    {
+      "name": "Hold'N Win",
+      "description": "A Bonus Gift Coin triggers a 3x3 round with 3 re-spins whose total becomes the Bonus Gift Coin's value."
+    }
+  ],
+  "review": "Christmas Gold Heist is a Play'n GO slot in which Finn Merry chases the gift thieves Brumble and Jingles through a festive coin game, and the free demo on this page runs the full game, so you can watch the reels grow before you play for money.\n\nThe page mentions paylines without a number and doesn't state the base grid. Mystery Presents can land on any base spin and all reveal the same regular symbol, though single presents can show a Wild or a Gift Coin. When Brumble appears, all Wilds become Expanding Wilds; Jingles gives every Wild a random multiplier from x2 to x100; together they produce Expanding Wilds with the highest multiplier in each column. Multipliers on the same payline are summed.\n\nGift Coins carry x1 to x5 of the total bet or one of five fixed prizes: Mini x10, Minor x25, Major x100, Mega x250 and Grand x1000. Four or more on the reels trigger Hold'N Grow, which starts with 3 re-spins that reset whenever a new coin lands. Coins are sticky and the reel area grows from 5x3 up to 5x8 as they are collected. A Bonus Gift Coin opens Hold'N Win, a separate 3x3 round with its own 3 re-spins; the total collected there becomes that coin's value back in Hold'N Grow. Hold'N Grow ends when the re-spins are used or every space is filled, paying the sum of the coins multiplied by the total bet.\n\nSpins with 1 to 3 Gift Coins feed the GO Collect meter, described as purely visual, which can also trigger Hold'N Grow with 1 to 3 random Gift Coins.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win, so none is listed here; the game's own info screen shows the RTP of the version you are playing. The Grand x1000 is a coin prize, not a ceiling for the game.\n\nIt suits players who like layered respin rounds and is a weaker fit for anyone who wants free spins, which the page doesn't describe.\n\n[Le Santa](/slots/hacksaw-gaming/le-santa) is another Christmas theft story, built on Golden Squares and Santa Sacks. [Great Ghosts!](/slots/pragmatic-play/great-ghosts) has the nearest mechanic: respins where collecting money symbols unlocks up to four extra rows.\n\nThe honest downside is that the page doesn't say how many Gift Coins unlock each extra row, so the difficulty of reaching the full 5x8 area is unknown.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=christmasgoldheist&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Jingles gives Wilds random multipliers from x2 to x100",
+    "Hold'N Grow expands the reel area from 5x3 up to 5x8",
+    "Hold'N Win runs as a separate 3x3 round inside the main feature",
+    "Five fixed coin prizes from Mini x10 to Grand x1000",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "No free spins round is described",
+    "GO Collect meter is described as purely visual",
+    "Number of paylines and the coin counts for extra rows are not given"
+  ],
+  "image": "/thumbs/play-n-go/christmas-gold-heist.webp",
+  "related": [
+    "le-santa",
+    "great-ghosts",
+    "luckys-wild-pub",
+    "3-lucky-monkeys-hold-and-win"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/christmas-gold-heist"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

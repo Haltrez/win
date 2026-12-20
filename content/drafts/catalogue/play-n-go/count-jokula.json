@@ -1,0 +1,64 @@
+{
+  "slug": "count-jokula",
+  "name": "Count Jokula",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-10-27",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "respins",
+    "multipliers",
+    "progressive-multiplier",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "horror",
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Shapeshifter",
+      "description": "On non-winning spins, symbols are transformed into a bat-themed Wild to aid in creating winning paylines."
+    },
+    {
+      "name": "Re-Spins",
+      "description": "The Re-Spin mechanic nets the player up to seven Re-Spins, increasing the Multiplier with every Re-Spin."
+    },
+    {
+      "name": "Re-Spins of Evil",
+      "description": "A winning combo with the Joker present in the middle of the reels triggers the Re-Spins of Evil."
+    }
+  ],
+  "review": "Count Jokula is a Play'n GO slot that dresses a classic joker game in a vampire's cape for Halloween, and the free demo on this page runs the full game, so you can see both of its features before you play for money.\n\nThe setting is the creepy castle of the Count himself, a new joker with a spooky side. The official page calls it a classic slot with two unique features, fit for a wide range of players, and says the objective is to obtain three matching symbols. It refers to winning paylines but does not state the grid size or how many lines there are.\n\nThe first feature is the Shapeshifter. On non-winning spins it sees symbols transformed into a bat-themed Wild to aid in creating winning paylines, so a spin that missed gets another chance to pay. The second is the Re-Spin mechanic, which nets the player up to seven Re-Spins and increases the Multiplier with every Re-Spin. If you land a winning combo with the Joker present in the middle of the reels, the Re-Spins of Evil are triggered, which the page says ups the potential even further.\n\nThe page does not give the multiplier values or say how the Re-Spins of Evil differ from ordinary Re-Spins. It mentions no Scatter and no free spins round of any kind.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like short, simple rounds and classic three-symbol wins with a little extra on top. It is not for anyone who wants a long bonus round or a large grid.\n\n[Fire Joker](/slots/play-n-go/fire-joker), from the same studio, is the obvious comparison: a 3x3 classic with a Respin of Fire when two stacked reels miss and a Wheel of Multipliers for a full screen of one symbol. Count Jokula builds its multiplier step by step across a run of Re-Spins instead of on a wheel. For a vampire theme on a modern grid, [Le Vampire](/slots/hacksaw-gaming/le-vampire) pays in clusters and adds a collect mechanic.\n\nThe honest downside is the lack of numbers. The page describes a Multiplier that rises over up to seven Re-Spins but never says where it starts or how high it goes, and there is nothing beyond those two features to change the pace.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=countjokula&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Shapeshifter turns symbols into Wilds on non-winning spins",
+    "Up to seven Re-Spins with a Multiplier that rises each time",
+    "Re-Spins of Evil trigger on a win with the Joker in the middle",
+    "Simple objective of three matching symbols",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins round is described",
+    "Multiplier values are not stated on the official page",
+    "Grid size and number of paylines are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/count-jokula.webp",
+  "related": [
+    "fire-joker",
+    "le-vampire",
+    "jokers-jewels"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/count-jokula"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

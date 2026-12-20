@@ -1,0 +1,63 @@
+{
+  "slug": "banana-rush",
+  "name": "Banana Rush",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-11-25",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "hold-and-win",
+    "respins",
+    "money-collect"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Reward Spins",
+      "description": "Three, four or five Scatters award 9, 12 or 15 Reward Spins, and Banana Baskets add spins and extra or upgraded Modifiers."
+    },
+    {
+      "name": "Modifier Wheel",
+      "description": "On entry the wheel grants Win Multiplier, Banana Upgrade or Basket Boost for the round."
+    },
+    {
+      "name": "Gorilla Collect & Hold & Win",
+      "description": "The Gorilla collects Bananas that land without a Basket, which can start re-spins that reset whenever more Bananas land."
+    }
+  ],
+  "review": "Banana Rush is a Play'n GO slot about a banana-hoarding Gorilla and his jungle helpers, and the free demo on this page runs the full game, so you can see how the Modifier Wheel changes the bonus before you play for money.\n\nThe cast is a mischievous monkey, a wise parrot, a grinning gator and a day-dreaming hippo. Leafy Wilds help complete wins, the Gorilla is the Scatter, and Bananas and Banana Baskets are the special symbols. The official page doesn't state the grid size or the number of paylines.\n\nThree, four or five Scatters award 9, 12 or 15 Reward Spins. On entry, the Modifier Wheel grants one feature for the round: Win Multiplier multiplies all wins, Banana Upgrade replaces lower-value Bananas with higher-value ones, and Basket Boost raises the number of Banana Baskets that appear. Collecting Banana Baskets during Reward Spins adds more spins and brings extra or upgraded Modifiers.\n\nThe second feature starts from the Gorilla. When Bananas land without a Basket, he collects them, and there is then a chance that the Hold & Win bonus begins. You start with re-spins that reset whenever more Bananas land, and only Bananas can appear until the feature ends. Filling every position pays a special award on top of the Bananas gathered.\n\nThe page gives no value for the Bananas, the win multiplier or the special award, and it doesn't say how many re-spins the Hold & Win starts with. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like collect-style games with two separate bonuses and a round that can be extended. It is a weaker fit for anyone who wants every rule on the table first, since the Hold & Win is described only as a chance after a collect.\n\n[Mighty Wild: Gorilla](/slots/wazdan/mighty-wild-gorilla) from Wazdan is built around Collector symbols that stay for up to 10 spins and has two bonus rounds, with volatility listed as very high. [3 Lucky Monkeys Hold & Win](/slots/bgaming/3-lucky-monkeys-hold-and-win) is a 5x3, 20-payline game where three pots power up a coin respin bonus.\n\nThe honest downside is that the Modifier Wheel decides which feature you get, so two Reward Spins rounds of the same length can play very differently depending on the Modifier you start with.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=bananarush&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three, four or five Scatters award 9, 12 or 15 Reward Spins",
+    "Banana Baskets add spins and extra or upgraded Modifiers during the round",
+    "Separate Hold & Win bonus with re-spins that reset when Bananas land",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Modifier Wheel picks the feature for you",
+    "Hold & Win is only a chance after the Gorilla collects",
+    "Official page gives no Banana values, multiplier size or grid",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/banana-rush.webp",
+  "related": [
+    "mighty-wild-gorilla",
+    "3-lucky-monkeys-hold-and-win",
+    "lucky-monkey"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/banana-rush"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

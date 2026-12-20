@@ -1,0 +1,63 @@
+{
+  "slug": "buildin-even-more-bucks",
+  "name": "Buildin' Even More Bucks",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-06-11",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "respins",
+    "jackpot",
+    "grid-expansion"
+  ],
+  "themes": [
+    "irish",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Wheel",
+      "description": "Landing 1 or 2 Hard Hat Scatters can trigger the Wheel, which awards character features, instant prizes or a second Wheel with prizes up to x500 total base bet."
+    },
+    {
+      "name": "Character Features",
+      "description": "A character on the Wheel awards 6 re-spins with no retriggers in which Scatters build frames that upgrade when the grid is full."
+    },
+    {
+      "name": "Magic Spins",
+      "description": "Three or more Hard Hat Scatters award 6 free spins on a 5x5 reel set, with +1 spin per Magic Spin Coin up to a maximum of 78."
+    }
+  ],
+  "review": "Buildin' Even More Bucks is a Play'n GO slot in which Lenny the Leprechaun and three helpers hunt for a family treasure by building frames on the reels, and the free demo on this page runs the full game, so you can watch the frames upgrade before you play for money.\n\nThe page doesn't state the base grid or how regular wins pay, and its Wilds section says only that no specific Wild feature is mentioned. Hard Hat Scatters drive everything else.\n\nLanding 1 or 2 Hard Hat Scatters gives Lenny a chance to spin the Wheel. It can award a character feature such as Woody Elf Spins, pay an instant prize, or unlock a second Wheel where the Major, Grand and Ultra Prizes run up to x500 of the total base bet.\n\nA character feature awards 6 re-spins with no retriggers. Scatters build that character's frames, which upgrade from wood to brick to gold (or bronze to silver to gold), but only when the grid is full. Fill the grid with gold frames, land one more Scatter, and x100 of the total base bet is paid immediately.\n\nThree or more Hard Hat Scatters in the base game trigger Magic Spins: 6 free spins on reels expanded to 5x5. You start with wooden, brick or gold frames for 3, 4 or 5 Scatters. A Magic Spin Coin inside any frame adds +1 spin, up to a maximum of 78, and prizes increase with frame quality.\n\nGO ULTRA! raises the Mini, Minor, Major, Grand and Ultra prize values and the full-grid payouts without changing triggers; the page's wording on the exact boost is unclear.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win, so none is listed here; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like build-and-upgrade bonuses. It is a weaker fit for anyone who wants printed values, because frame prizes aren't listed.\n\n[Better Barn House Bonanza](/slots/pragmatic-play/better-barn-house-bonanza) works on the same principle, marking scatter positions in straw and upgrading them to wood and brick. [Lucky’s Wild Pub](/slots/pragmatic-play/luckys-wild-pub) is another Irish-themed game, built around a single respin feature.\n\nThe honest downside is the slow upgrade rule in the character features: frames improve only once the whole grid is full, and 6 re-spins with no retriggers leave limited time to get there.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=buildinevenmorebucks&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Magic Spins expand the reels to 5x5 and can extend to a maximum of 78 spins",
+    "Four or five Scatters start Magic Spins with brick or gold frames",
+    "A full grid of gold frames plus one more Scatter pays x100 of the total base bet",
+    "Wheel can unlock a second Wheel with prizes up to x500",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Wheel presentation does not reflect actual probabilities",
+    "Frames in character features upgrade only when the grid is full",
+    "Frame prize values and the base grid are not printed"
+  ],
+  "image": "/thumbs/play-n-go/buildin-even-more-bucks.webp",
+  "related": [
+    "better-barn-house-bonanza",
+    "brick-house-bonanza",
+    "luckys-wild-pub"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/buildin-even-more-bucks"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

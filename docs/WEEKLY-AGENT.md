@@ -70,6 +70,14 @@ not new pages, so they never count toward the cap (owner, 7 Dec: "deepen AND rel
 Drafts prepared by another session sit in `content/drafts/catalogue/<provider>/` with `_reviews.json`: publish those first,
 oldest first, before running discover again.
 
+Draft queue notes (added 20 Dec 2026):
+- **Publish order across studios:** new Hacksaw releases first (they are current releases), then Pragmatic Play, then
+  Wazdan, then Play'n GO. Within Play'n GO publish by `releaseDate`, newest first (not alphabetical).
+- **Play'n GO drafts carry `rtp`, `volatility` and `maxWin` as `null`.** playngo.com's game pages do not print them, and
+  we don't guess or copy them from third-party sites. The pages show "not published" and the reviews say so. Fill a value
+  in only from an official Play'n GO source that prints it.
+- Play'n GO thumbnails are built from the official hero image and logo (the studio publishes no square tile).
+
 ## 1. New slots (target: ~90–100 per week under the 120 cap – follow the catalogue order above)
 
 ```bash

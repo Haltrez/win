@@ -1,0 +1,70 @@
+{
+  "slug": "book-of-dead-go-collect",
+  "name": "Book of Dead GO Collect",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-02-26",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-symbols",
+    "hold-and-win",
+    "respins",
+    "jackpot",
+    "gamble"
+  ],
+  "themes": [
+    "egypt",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Tomb Scatter & Free Spins",
+      "description": "Three or more Tomb Scatters trigger 10 Free Spins with one Expanding Symbol, re-triggerable up to a maximum of 80 spins."
+    },
+    {
+      "name": "GO Collect",
+      "description": "Gold Staters attached to base-game symbols fill the GO Collect meter and can help unlock the Treasure Vault."
+    },
+    {
+      "name": "Treasure Vault",
+      "description": "A coin chamber with 3 Re-Spins where only Staters land and any new Stater resets the Re-Spins to 3."
+    },
+    {
+      "name": "Treasure Gamble",
+      "description": "A single spin decides whether the Vault total is doubled or lost, and it can be taken up to four times in succession."
+    }
+  ],
+  "review": "Book of Dead GO Collect is a Play'n GO slot that takes Rich Wilde back to the Book of Dead and adds a coin-collecting route to a Treasure Vault, and the free demo on this page runs the full game, so you can try both bonuses before you play for money.\n\nRich Wilde has traced the Book to a sunken temple full of Gold Coins called Staters. The page mentions paylines but doesn't state the grid or the number of lines.\n\nThe Tomb Scatter is both Scatter and Wild, substituting for all symbols and paying anywhere. Three or more in the base game trigger 10 Free Spins. One symbol, never the Scatter, is chosen as the Expanding Symbol, and when enough land it expands to cover its reels and pays regardless of paylines. Free Spins can be re-triggered up to a maximum of 80 spins.\n\nIn the base game, Gold Staters may appear attached to symbols other than the Tomb Scatter. Each collected Stater fills the GO Collect meter and can help unlock the Treasure Vault; the page gives no number needed. When the Vault opens, the reels switch to a coin chamber with 3 Re-Spins. Only Staters land: regular ones worth x1 to x5 and Bonus Staters tagged Mini, Minor, Major or Grand. Any new Stater resets the Re-Spins to 3, and when the grid is full or the spins run out, all values combine. The optional Treasure Gamble follows: a single spin of Brilliant and Broken coins decides whether the Vault total is doubled or lost, up to four times in succession.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win, so none is listed here; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who know the original and want a second way into a bonus. It is a weaker fit if you want the coins to matter in Free Spins, where Staters don't appear.\n\nThe original [Book of Dead](/slots/play-n-go/book-of-dead) has the same expanding-symbol free spins on a 5x3 layout without the coin round and is listed here with a 5,000x maximum win; no such figure is printed for this version. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) is the alternative for more than one expanding symbol.\n\nThe honest downside is the Treasure Gamble's all-or-nothing design: a losing spin forfeits the whole Vault total.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=bookofdeadgc&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Keeps the Book of Dead free spins with an Expanding Symbol",
+    "Free Spins can be re-triggered up to a maximum of 80 spins",
+    "Treasure Vault adds a coin round with 3 resetting Re-Spins",
+    "Treasure Gamble is optional",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "A losing Treasure Gamble spin forfeits the whole Vault total",
+    "Staters don't appear during Free Spins",
+    "Mini, Minor, Major and Grand values are not printed"
+  ],
+  "image": "/thumbs/play-n-go/book-of-dead-go-collect.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "book-of-kingdoms"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/book-of-dead-go-collect"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

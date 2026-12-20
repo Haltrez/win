@@ -1,0 +1,61 @@
+{
+  "slug": "easter-eggspedition",
+  "name": "Easter Eggspedition",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-03-28",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "money-collect"
+  ],
+  "themes": [
+    "animals",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Scatter feature",
+      "description": "Every spin carries the possibility of a scatter feature that raises the chances of activating the Bonus Feature."
+    },
+    {
+      "name": "Bonus Feature",
+      "description": "Three Easter Egg Baskets award three Free Spins, and the feature ends after three consecutive spins without a Bunny or an Easter Egg landing."
+    },
+    {
+      "name": "Cash Pot",
+      "description": "Bunny symbols add Instant Prizes to the Cash Pot, which Benny Bunny awards and the Fox resets."
+    }
+  ],
+  "review": "Easter Eggspedition is a Play'n GO slot that follows Benny Bunny and a sly Fox on an egg hunt, and the free demo on this page runs the full game, so you can see how the Cash Pot is won or stolen before you play for money.\n\nThe setting is an enchanting valley full of chocolate eggs. Play'n GO's page says three or more matching symbols make a standard win, but it doesn't state the grid size or the number of paylines, so check the paytable in the demo. It adds that every spin carries the possibility of a scatter feature that raises the chances of activating the bonus, without explaining how that feature works.\n\nThe Bonus Feature is where the detail is, although the wording is muddled in places. Getting three Easter Egg Baskets on the bonus feature reels awards three Free Spins. The page compares what follows to the Hold & Spin rounds in other Play'n GO games. When all symbols except the Basket have been removed from the reels, one of four Bunny symbol types appears from the Basket and adds an Instant Prize to your Cash Pot. The feature ends after three consecutive spins without a Bunny or an Easter Egg landing.\n\nWhat happens to the pot depends on two characters. If you get the Benny Bunny symbol, the Cash Pot is awarded. If you get the Fox, he steals the winnings and the pot is reset. If both appear at the same time, Benny fights off the Fox, the Cash Pot is paid and the spins reset to three. The page doesn't list the Instant Prize values or explain the four Bunny types.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like hold-and-spin bonuses with some jeopardy attached. It is a weaker fit for anyone who wants every collected prize to be banked.\n\n[3 Magic Eggs](/slots/pragmatic-play/3-magic-eggs) is another egg-collecting game with a three-respin hold and win round, where prizes stick once they land. [Le Bunny](/slots/hacksaw-gaming/le-bunny) offers a different Easter bunny on a 6x5 cascading grid.\n\nThe honest downside is the Fox: a Cash Pot built up over the feature can be reset by a single symbol, and the official text is too loose to show how likely that is.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=eastereggspedition&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Bonus Feature builds a Cash Pot from Instant Prizes",
+    "Benny Bunny pays the Cash Pot and beats the Fox when both appear",
+    "Spins reset to three when Benny fights off the Fox",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "The Fox symbol resets the Cash Pot",
+    "Official description of the Bonus Feature is muddled",
+    "Grid size and paylines are not stated on the official page"
+  ],
+  "image": "/thumbs/play-n-go/easter-eggspedition.webp",
+  "related": [
+    "3-magic-eggs",
+    "le-bunny",
+    "royal-easter"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/easter-eggspedition"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

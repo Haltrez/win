@@ -1,0 +1,65 @@
+{
+  "slug": "bubblin-riches",
+  "name": "Bubblin' Riches",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-10-16",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "hold-and-win",
+    "respins",
+    "sticky-wilds",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "fishing",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Greedy Goldfish Collection",
+      "description": "The Goldfish gobbles Coin Scatters and can burst at any moment for a random prize of 20x, 50x, 100x or 1,000x your total bet."
+    },
+    {
+      "name": "Lock'n Gold",
+      "description": "Six Coin Scatters start re-spins where only coins land, each flipping to a 1x to 10x multiplier, with an instant 500x for a full grid."
+    },
+    {
+      "name": "Reward Spins & Wheel Bonus",
+      "description": "Three or more Fish Scatters spin a wheel for up to 30 spins and a starting multiplier, extendable to a maximum of 65 spins."
+    }
+  ],
+  "review": "Bubblin' Riches is a Play'n GO slot starring a greedy Goldfish that swallows golden coins, and the free demo on this page runs the full game, so you can see all three features before you play for money.\n\nThe Goldfish floats above the reels on an underwater reef and gobbles up Coin Scatters as they land, growing with each gulp. The official page doesn't state the grid size or how line wins pay, so the demo's paytable is the place to check those.\n\nThe Greedy Goldfish Collection is the base-game hook. At any moment the stack can tip over and award a random prize of 20x, 50x, 100x or 1,000x your total bet. Play'n GO is clear that the pile's size is purely visual, so a big stack is not a sign that a prize is close.\n\nSix Coin Scatters trigger Lock'n Gold, a sticky feature where only coins appear. Each coin lands face-down and flips at the end to reveal a multiplier from 1x to 10x. New coins reset the re-spins to three, and filling the entire grid with Coin Scatters is an instant 500x payout.\n\nThree or more Fish Scatters launch the Reward Spins. A wheel first sets the number of spins and the starting multiplier, with up to 30 spins on offer. Wild Multipliers add to the total win multiplier above the reels, the intro mentions sticky Wilds in this round, and Fish Scatters add more spins up to a maximum of 65.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The 1,000x and 500x figures are single-feature prizes, not a ceiling for the game.\n\nIt suits players who like a base game with something to watch and two distinct bonuses. It is a weaker fit for anyone who dislikes coin respin rounds. [Big Bass – Hold & Spinner](/slots/pragmatic-play/big-bass-hold-and-spinner) pairs fishing free spins with a coin respin bonus on a 5x3 grid, and [Kingyo Riches](/slots/advantplay/kingyo-riches) is a goldfish-pond game with 5x3 reels, 20 paylines, multiplier wilds and sticky wilds.\n\nThe honest downside is that the Goldfish builds tension without information: because the pile is only visual, nothing on screen tells you how near a prize is.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=bubblinriches&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Goldfish can award a random prize of 20x, 50x, 100x or 1,000x your total bet",
+    "Lock'n Gold coins reveal multipliers from 1x to 10x, with 500x for a full grid",
+    "Reward Spins can be extended up to a maximum of 65",
+    "Wild Multipliers add to a total win multiplier during Reward Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Goldfish coin pile is purely visual and gives no clue to timing",
+    "Official page doesn't state the grid or how line wins pay",
+    "Lock'n Gold multipliers are capped at 10x per coin",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/bubblin-riches.webp",
+  "related": [
+    "big-bass-hold-and-spinner",
+    "kingyo-riches",
+    "big-bass-bonanza"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/bubblin-riches"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

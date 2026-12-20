@@ -1,0 +1,70 @@
+{
+  "slug": "3-blades-and-blessings",
+  "name": "3 Blades & Blessings",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-02-12",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "grid-expansion",
+    "jackpot",
+    "money-collect"
+  ],
+  "themes": [
+    "asian",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Collect Free Spins",
+      "description": "The green chest awards 7 spins where Prize Coins display instant prizes that are collected as soon as they appear."
+    },
+    {
+      "name": "Boost Free Spins",
+      "description": "The purple chest awards 7 spins on a 5x5 grid with 40 paylines where all standard payline wins are doubled."
+    },
+    {
+      "name": "Bonus Free Spins",
+      "description": "The red chest awards 7 spins where Bonus Coins reveal extra Free Spins or Minor, Major and Grand Bonus prizes."
+    },
+    {
+      "name": "Super and Mega Free Spins",
+      "description": "Two chests triggering together combine their effects, and all three award Mega Free Spins on a 5x5 reel set with 40 paylines."
+    }
+  ],
+  "review": "3 Blades & Blessings is a Play'n GO slot about a masked ninja hunting three golden chests, and the free demo on this page runs the full game, so you can see each chest's free spins before you play for money.\n\nAn Emperor forged the chests for Wisdom, Power and Wealth, and they hover above the reels as the Collect, Boost and Bonus Chests. Green, purple and red Coins land anywhere and fly to the matching chest. The page is clear that this collection is purely visual with no accumulating value: any chest may randomly trigger its feature. It gives no base grid or line count.\n\nEach chest awards 7 free spins. Collect Free Spins add Prize Coins showing instant prizes, and all visible prizes are collected whenever they appear. Boost Free Spins expand the reels to a 5x5 grid with 40 paylines and double all standard payline wins. Bonus Free Spins bring Bonus Coins that reveal +1 Free Spin or count towards sets awarding Minor, Major and Grand Bonus prizes. Collect and Boost spins cannot be retriggered.\n\nTwo chests can trigger together for Super Free Spins, which merge both effects over 7 spins: Collect & Boost gives Prize Coins on the 5x5 set with doubled line wins, Boost & Bonus gives expanded reels with Bonus Coins, and Bonus & Collect lets both coin types land. All three chests award Mega Free Spins: 7 spins on the 5x5 grid with 40 paylines, both coin types and doubled payline wins, while Coin prizes keep their usual values.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win, so none is listed here; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like variety, since seven different free spins modes can come up. It is a weaker fit for anyone who wants visible progress towards a bonus.\n\n[3 Lucky Monkeys Hold & Win](/slots/bgaming/3-lucky-monkeys-hold-and-win) uses a similar trio, with Expand, Collect and Boost pots feeding a respin bonus. [3 Magic Eggs](/slots/pragmatic-play/3-magic-eggs) has three coloured eggs that randomly trigger respins with up to three modifiers.\n\nThe honest downside is that the chests look like meters but aren't: the coins have no accumulating value and features trigger at random, so a chest that looks full tells you nothing about when a feature will start.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=3bladesandblessings&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three chests give Collect, Boost and Bonus Free Spins of 7 spins each",
+    "Boost Free Spins use a 5x5 grid with 40 paylines and doubled payline wins",
+    "Two or three chests can trigger together for Super or Mega Free Spins",
+    "Bonus Coins can add +1 Free Spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Coin collection into the chests is purely visual",
+    "Collect, Boost and Super Free Spins cannot be retriggered",
+    "Prize Coin and Minor, Major and Grand values are not printed"
+  ],
+  "image": "/thumbs/play-n-go/3-blades-and-blessings.webp",
+  "related": [
+    "3-lucky-monkeys-hold-and-win",
+    "3-magic-eggs",
+    "3-dancing-monkeys",
+    "luckys-wild-pub"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/3-blades-and-blessings"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

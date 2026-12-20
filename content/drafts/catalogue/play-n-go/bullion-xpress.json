@@ -1,0 +1,61 @@
+{
+  "slug": "bullion-xpress",
+  "name": "Bullion Xpress",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-09-25",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "multipliers",
+    "money-collect",
+    "free-spins"
+  ],
+  "themes": [
+    "western"
+  ],
+  "features": [
+    {
+      "name": "The M-Counter",
+      "description": "Symbols with attached Multipliers are collected into a single Multiplier that boosts the total win for that round."
+    },
+    {
+      "name": "Fortune Frenzy",
+      "description": "On a spin with no win the train may halt, and you collect the values from four of its Bronze, Silver, Gold or Mystery carriages."
+    },
+    {
+      "name": "Bonus Blitz",
+      "description": "Three or more Bonus Symbols on reels two to five shift the grid to 8 columns and 2 rows, where carriages pay when a Multiplier lands beneath them."
+    }
+  ],
+  "review": "Bullion Xpress is a Play'n GO slot about a legendary gold train that rolls in above the reels, and the free demo on this page runs the full game, so you can see how the carriages pay before you play for money.\n\nThe world is one of steam, steel and speculation, with the train's carriages carrying rewards on every spin. The official page doesn't state the base grid or how line wins pay; it says only that Bonus Symbols land on reels two to five.\n\nThe M-Counter is the base-game engine. Each time symbols with attached Multipliers land, it collects them into a single Multiplier that boosts your total win for that round. A spin with no win can still matter: the train may halt and trigger Fortune Frenzy, where you collect the values from four of its carriages. Each is Bronze, Silver, Gold or Mystery, and a filled M-Counter can make those values worth more.\n\nThree or more Bonus Symbols across reels two to five unlock Bonus Blitz, which changes the grid into an 8-column, 2-row display. On each spin the train rolls in while the bottom row shifts into place, and a carriage pays only when a Multiplier lands beneath it. Five carriages appear here: Bronze, Silver, Gold, Mystery and a Re-Spin carriage that can extend the round with extra spins. The higher the Multiplier, the bigger the carriage's payout.\n\nThe page gives no carriage values, no Multiplier range and no spin count for Bonus Blitz. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like prize-collecting bonuses with an unusual layout. It is a poor fit for anyone who wants a traditional free spins round on the normal reels.\n\n[Money Train 2](/slots/relax-gaming/money-train-2) from Relax Gaming is the obvious comparison, a 5x4 slot with 40 paylines whose Money Cart respin bonus uses persistent special symbols, with volatility listed as very high. [Train to Rio Grande](/slots/bgaming/train-to-rio-grande) from BGaming is far simpler, built around one safe-cracking bonus.\n\nThe honest downside is that in Bonus Blitz the carriages do nothing on their own: a carriage with no Multiplier beneath it doesn't pay.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=bullionxpress&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "M-Counter combines landed Multipliers into one that boosts the round's total win",
+    "Fortune Frenzy can trigger on a spin with no win",
+    "Bonus Blitz switches to an 8-column, 2-row display with five carriage types",
+    "Re-Spin carriage can extend Bonus Blitz with extra spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Carriages in Bonus Blitz pay only when a Multiplier lands beneath them",
+    "Official page gives no carriage values or Multiplier range",
+    "Base grid and line wins are not described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/bullion-xpress.webp",
+  "related": [
+    "money-train-2",
+    "money-train-3",
+    "train-to-rio-grande"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/bullion-xpress"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

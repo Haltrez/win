@@ -1,0 +1,64 @@
+{
+  "slug": "boat-bonanza-down-under",
+  "name": "Boat Bonanza Down Under",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-04-18",
+  "releaseDatePrecision": "day",
+  "reels": "5x4",
+  "mechanics": [
+    "free-spins",
+    "money-collect",
+    "multipliers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "fishing"
+  ],
+  "features": [
+    {
+      "name": "Instant Prize Collection",
+      "description": "At random in the base game, the fisherman above the reels catches the Instant Prize fish on the reel below, a Mystery Prize, or every fish along the reels with Surf'n Catch."
+    },
+    {
+      "name": "Free Spins pick",
+      "description": "Three or more Scatter Symbols activate Free Spins after you choose one of eight fish hiding an Enhancement such as more Catch Symbols or more Free Spins."
+    },
+    {
+      "name": "Free Spins trail",
+      "description": "Alternating points on the trail award another pick enhancement or a retrigger with an increasing multiplier."
+    }
+  ],
+  "review": "Boat Bonanza Down Under is a Play'n GO slot that takes the studio's fishing fleet to the Australian coast, and the free demo on this page runs the full game, so you can watch the snoozing fisherman at work before you play for money.\n\nThe game is played on 5x4 reels, and wins come from combinations of matching symbols. Play'n GO's page doesn't say how many paylines there are, so check the paytable in the demo.\n\nThe base game has its own feature, Instant Prize Collection. A fisherman drifts along the top of the reels and can snag an Instant Win Prize at random, in one of three ways. He might catch all the Instant Prize fish on the reel below him. He might pull up a Mystery Prize from below the reels, which the page admits could just be a piece of trash. Or the Surf'n Catch feature sends him back to the first reel and pulls him along each reel to the right, catching every Instant Prize fish on the way.\n\nThree or more Scatter Symbols in the base game activate the Free Spins. First you choose one of eight fish, each hiding an Enhancement for the round, ranging from more Catch Symbols to more Free Spins. A Free Spins trail runs across the top of the reels during the round, and at alternating points along it you get either another pick enhancement or a retrigger, with a multiplier that increases with each retrigger. The page doesn't say how many spins you start with, how you advance along the trail or how high the multiplier goes.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like fishing slots but want prizes to be collectable outside the bonus. It is a weaker fit for anyone who wants a published ceiling before they start.\n\n[Big Bass Splash](/slots/pragmatic-play/big-bass-splash) also upgrades its free spins before they begin, though its modifiers are random where this game lets you pick. [Big Boat Big Catch](/slots/bgaming/big-boat-big-catch) shares the 5x4 layout and extends its free spins with rising multipliers.\n\nThe honest downside is that the base-game catches happen at random, and the page describes no other way to collect Instant Prize fish outside the bonus.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=bonanzadownunder&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Fisherman can collect Instant Prize fish at random in the base game",
+    "Surf'n Catch pulls him across every reel to catch all Instant Prize fish",
+    "Pick one of eight fish for a Free Spins Enhancement",
+    "Retriggers come with an increasing multiplier",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Base-game catches are triggered at random",
+    "A Mystery Prize can turn out to be a piece of trash",
+    "Official page doesn't state paylines, spin counts or multiplier values"
+  ],
+  "image": "/thumbs/play-n-go/boat-bonanza-down-under.webp",
+  "related": [
+    "big-bass-splash",
+    "big-boat-big-catch",
+    "big-bass-bonanza",
+    "fishin-frenzy"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/boat-bonanza-down-under"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

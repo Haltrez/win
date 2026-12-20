@@ -1,0 +1,67 @@
+{
+  "slug": "boat-bonanza-croconile",
+  "name": "Boat Bonanza CrocoNile!",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-05-01",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "money-collect",
+    "hold-and-win",
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "fishing",
+    "egypt"
+  ],
+  "features": [
+    {
+      "name": "Catch Feature",
+      "description": "Up to two boats can activate and collect the Instant Prize values from the Catch Symbols beneath them."
+    },
+    {
+      "name": "Croc Carnage",
+      "description": "Triggered randomly during the Catch Feature, crocodiles cross the reels and upgrade Catch Symbols to higher values."
+    },
+    {
+      "name": "Croc'N Spin",
+      "description": "Landing 3 or 4 Croc Coins triggers a re-spin with those coins locked in place."
+    },
+    {
+      "name": "Sobek's Rage",
+      "description": "Five Croc Coins start a Lock'n Spin bonus whose re-spins lock more Croc Coins and Catch Symbols and reveal multipliers from x2 to x10."
+    }
+  ],
+  "review": "Boat Bonanza CrocoNile!, a Play'n GO slot, sends Captain Jim and Jane Bonanza up the Nile after river treasure, and the free demo on this page runs the full game, so you can see both boats at work before you play for money.\n\nTheir treasure hunt turns into a fight with crocodiles and the Curse of Sobek, the deity guarding the river's riches. The official page doesn't state the grid size or how ordinary wins are formed, so the demo's paytable is the place to check those.\n\nIn the Catch Feature, up to two boats can activate and collect the Instant Prize values from the Catch Symbols beneath them. The Blue Boat may drop a Depth Charge, which collects an Instant Prize from a Catch Symbol hidden beneath the reels. The Red Boat can fire a Spear Shot, which picks a random Catch Symbol elsewhere on the reels and awards its value immediately. Croc Carnage can trigger randomly during the Catch Feature: crocodiles cross the reels and upgrade Catch Symbols to higher values.\n\nThe bonus is built on Croc Coins. Landing 3 or 4 of them triggers Croc'N Spin, a re-spin with those coins locked in place. Five Croc Coins activate Sobek's Rage, a Lock'n Spin round whose re-spins lock additional Croc Coins and Catch Symbols into place and reveal multipliers from x2 to x10 for the collected Instant Prizes. The page doesn't say how many re-spins the round starts with, and it describes no free spins round.\n\nPlay'n GO's page doesn't publish an RTP, a volatility rating or a maximum win for this game; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like collect mechanics with plenty of small events. It is a weaker fit for anyone who wants a classic free spins round.\n\n[Big Bass – Hold & Spinner](/slots/pragmatic-play/big-bass-hold-and-spinner) from Pragmatic Play is the nearest relative on the site, pairing fisherman free spins with a coin respin bonus on a 5x3 grid. [Big Bass Amazon Xtreme](/slots/pragmatic-play/big-bass-amazon-xtreme) also takes its fishing to a jungle river, but lets you choose modifiers before its free spins.\n\nThe honest downside is that Catch Symbols pay through the boats, so a prize that lands away from an active boat may go uncollected.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=bonanzacroconile&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Two boats with different extras: Depth Charge and Spear Shot",
+    "Croc Carnage upgrades Catch Symbols to higher values",
+    "Sobek's Rage locks coins and reveals multipliers from x2 to x10",
+    "Croc'N Spin gives a re-spin when 3 or 4 Croc Coins land",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "No free spins round described on the official page",
+    "Official page doesn't state the grid size or the number of re-spins in the bonus",
+    "Catch Symbols need a boat to collect them"
+  ],
+  "image": "/thumbs/play-n-go/boat-bonanza-croconile.webp",
+  "related": [
+    "big-bass-hold-and-spinner",
+    "big-bass-amazon-xtreme",
+    "big-bass-bonanza"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/boat-bonanza-croconile"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

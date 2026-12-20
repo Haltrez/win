@@ -1,0 +1,61 @@
+{
+  "slug": "beasts-of-fire-maximum",
+  "name": "Beasts of Fire Maximum",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-10-24",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "grid-expansion",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals",
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Charging Fire Beasts",
+      "description": "On any spin a herd of buffalo can charge the screen and add extra Buffalo symbols to the reels."
+    },
+    {
+      "name": "Expanding Reels",
+      "description": "Each Scatter that lands expands the reels by another row while the other reels continue to spin."
+    },
+    {
+      "name": "Maximum Burning Spins",
+      "description": "Three Scatters activate free spins on reels expanded to their maximum height and stacked with Fire Beasts."
+    }
+  ],
+  "review": "Beasts of Fire Maximum is a Play'n GO slot about meteor-charged buffalo on the Great Plains, and the free demo on this page runs the full game, so you can watch the reels grow before you play for money.\n\nPlay'n GO calls it the latest instalment of its Beasts of Fire games. The page doesn't state the starting grid, the maximum height or how wins are counted, so the demo's paytable is the place to check those.\n\nScatters drive that change. Each Scatter symbol that lands expands the reels by another row, creating new positions for wins while the other reels continue to spin. Three Scatters activate the free spins, which the page calls both Maximum Burning Spins and Maximum Free Spins. If the free spins don't trigger, the reels shrink back down again, so a near miss still plays out on taller reels for that one spin.\n\nThe base game has one more feature. Charging Fire Beasts can trigger on any spin: a herd of buffalo charges towards the screen and adds extra Buffalo symbols to the reels.\n\nIn the free spins the reels expand to their maximum height and are stacked with Fire Beasts. The page doesn't say how many free spins are awarded, whether they can be retriggered, or whether any multiplier applies.\n\nPlay'n GO's page doesn't publish an RTP, a volatility rating or a maximum win for this game; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like an animal game with a simple idea: taller reels and more of the top symbol. It is a weaker fit for anyone who wants multiplier wilds or a bonus with several stages.\n\n[Buffalo King](/slots/pragmatic-play/buffalo-king) from Pragmatic Play is the obvious comparison, a 6x4 buffalo game where three to six bonus symbols award between 8 and 100 free spins with multiplier wilds. [Release the Bison](/slots/pragmatic-play/release-the-bison) on a 5x4 grid uses a wheel to set its free spins and sends a travelling bison wild across the board.\n\nThe honest downside is how little the official page reveals about the bonus: no spin count, no retrigger rule and no multiplier, so the free spins can only be judged in the demo.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=beastsoffiremaximum&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Each Scatter expands the reels by another row during the spin",
+    "Charging Fire Beasts can add extra Buffalo symbols on any spin",
+    "Free spins play on reels at their maximum height, stacked with Fire Beasts",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the number of free spins or any retrigger",
+    "Grid size and maximum reel height aren't stated on the official page",
+    "No multipliers described in the bonus"
+  ],
+  "image": "/thumbs/play-n-go/beasts-of-fire-maximum.webp",
+  "related": [
+    "buffalo-king",
+    "release-the-bison",
+    "buffalo-rush"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/beasts-of-fire-maximum"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

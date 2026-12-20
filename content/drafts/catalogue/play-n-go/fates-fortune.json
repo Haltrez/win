@@ -1,0 +1,67 @@
+{
+  "slug": "fates-fortune",
+  "name": "Fate's Fortune",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-07-16",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "expanding-wilds",
+    "sticky-wilds",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "mythology",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Barrage Bonus",
+      "description": "On the 20th spin, collected Ulysses symbols become arrows that strike random positions and may turn them into Wilds or Expanding Wilds."
+    },
+    {
+      "name": "Poseidon's Wrath",
+      "description": "Three Scatters start Poseidon's Wheel at Level One, four start it one step higher and five award Mythical Free Spins immediately."
+    },
+    {
+      "name": "Free Spins",
+      "description": "The Barrage Bonus triggers on every spin where the shield counter holds value, creating Wilds, Expanding Wilds and Sticky Wilds."
+    },
+    {
+      "name": "Mythical Free Spins",
+      "description": "Sticky Expanding Wilds are added to the possible arrow outcomes."
+    }
+  ],
+  "review": "Fate's Fortune is a Play'n GO slot that pits Ulysses against Poseidon on a storm-hit voyage home, and the free demo on this page runs the full game, so you can see the arrow barrage land before you play for money.\n\nThe setting is Greek myth at sea: towering waves, furious skies and a god who keeps interfering with the reels. Play'n GO's page doesn't state the grid or say whether wins pay on lines or ways.\n\nIn the base game, every Ulysses symbol you collect feeds a shield counter that builds towards the Barrage Bonus. When the 20th spin arrives, the collected symbols turn into arrows that strike random reel positions and may transform them into Wilds or Expanding Wilds. The feature runs on a fixed cycle, not a trigger symbol.\n\nPoseidon's Wrath is the route to the bonus. Scatters that don't trigger a feature can still be collected by the sea god for a chance to activate his Wheel. Three Scatters start the Wheel at Level One, four start it one step higher, and five award Mythical Free Spins immediately. The page doesn't list what the Wheel holds at each level.\n\nFree Spins trigger the Barrage Bonus on every spin where the shield counter holds value, and the arrows can create Wilds, Expanding Wilds and Sticky Wilds. Mythical Free Spins add Sticky Expanding Wilds to the possible outcomes. Scatters can add extra spins in both modes. The page doesn't say how many spins either round starts with.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win, so none is listed here; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like wild-heavy free spins and a base game with a countdown to watch. It is a weaker fit for anyone looking for win multipliers or coin prizes, because the page mentions neither.\n\n[Rise of Olympus](/slots/play-n-go/rise-of-olympus) is the studio's other Greek game, a 5x5 cascading grid where Poseidon is one of three gods with a random modifier. [Zeus vs Hades – Gods of War](/slots/pragmatic-play/zeus-vs-hades) is closer in mechanics, with expanding wilds that become sticky in its free spins.\n\nThe honest downside is the pacing of the base game: the Barrage Bonus arrives on the 20th spin, so the nineteen spins before it pass without the game's signature feature.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=fatesfortune&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Barrage Bonus turns collected Ulysses symbols into arrows on the 20th spin",
+    "Free Spins fire the barrage on every spin where the shield counter holds value",
+    "Five Scatters award Mythical Free Spins immediately",
+    "Mythical Free Spins add Sticky Expanding Wilds",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Base-game barrage only arrives on the 20th spin",
+    "Number of free spins is not stated",
+    "Grid, win type and the Wheel's contents are not described"
+  ],
+  "image": "/thumbs/play-n-go/fates-fortune.webp",
+  "related": [
+    "rise-of-olympus",
+    "zeus-vs-hades",
+    "release-the-kraken-2"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/fates-fortune"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

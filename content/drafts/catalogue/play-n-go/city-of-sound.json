@@ -1,0 +1,63 @@
+{
+  "slug": "city-of-sound",
+  "name": "City of Sound",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-06-05",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "free-spins",
+    "multipliers",
+    "money-collect"
+  ],
+  "themes": [
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Gold Re-Spins",
+      "description": "Six or more Gold Records lock with random multiplier values, the re-spins reset with each new record, and a full screen unlocks the Golden Prize."
+    },
+    {
+      "name": "Gold Record Stack",
+      "description": "Outside the Re-Spins, Gold Records are collected into a stack that can topple for an unexpected win."
+    },
+    {
+      "name": "Mega Free Spins",
+      "description": "Three Scatters award five spins with a 3x3 Mega Symbol on each, retriggerable by a Mega Scatter up to 45 total spins."
+    }
+  ],
+  "review": "City of Sound is a Play'n GO slot set in the '90s Britpop boom, and the free demo on this page runs the full game, so you can try the Gold Re-Spins and Mega Free Spins before you play for money.\n\nThe story follows two brothers who start out rehearsing in their mum's house and dream of sold-out arenas. Golden vinyls are the symbols that matter. The official page doesn't state the grid size or how line wins pay.\n\nSix or more Gold Records trigger the Gold Re-Spins. Each Gold Record holds a random multiplier value and locks in place, and the re-spins reset every time a new one lands. Filling the screen with Gold Records unlocks the Golden Prize. A Gold Record Case can also land; the page calls it rare, and it sums the value of every record already in view.\n\nOutside the Re-Spins, Gold Records are collected into the Gold Record Stack. When the stack topples you could score an unexpected win, and the intro says it can drop at any time.\n\nThree Scatter Symbols trigger five Mega Free Spins. Each spin brings a Mega Symbol that covers a 3x3 space in a random position. A Mega Scatter retriggers the round, up to 45 total spins, and a Mega Gold Record explodes into nine individual Gold Records and starts a Gold Re-Spins session inside the bonus.\n\nThe page puts no value on the Golden Prize or the record multipliers. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like coin-style respins and oversized symbols with a music theme. It is a weaker fit for anyone who wants a long free spins round from the start, since the trigger awards only five. [Beast Band](/slots/bgaming/beast-band) from BGaming pairs eight free spins with a Disk Respin that six or more Disk symbols trigger, and [Elvis Frog in Vegas](/slots/bgaming/elvis-frog-in-vegas) runs a Coin Respin plus five free spins with a Giant symbol on a 5x3 grid with 25 paylines.\n\nThe honest downside is the short bonus: five Mega Free Spins is a small opening allowance, and extending it depends on landing a Mega Scatter.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=cityofsound&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Six or more Gold Records trigger re-spins that reset with each new record",
+    "Gold Record Case sums the value of every record in view",
+    "Mega Symbols cover a 3x3 space on every Mega Free Spin",
+    "Mega Gold Record starts Gold Re-Spins inside the free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Mega Free Spins start with only five spins",
+    "Value of the Golden Prize is not stated",
+    "Official page doesn't describe the grid or line wins",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/city-of-sound.webp",
+  "related": [
+    "beast-band",
+    "elvis-frog-in-vegas",
+    "punk-rocker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/city-of-sound"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

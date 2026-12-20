@@ -1,0 +1,61 @@
+{
+  "slug": "gates-of-troy",
+  "name": "Gates of Troy",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-09-15",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "mythology",
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Landing three Scatters gets the player inside the gates to the Free Spins."
+    },
+    {
+      "name": "Fiery-frame Wilds",
+      "description": "Wilds that land during the Free Spins are highlighted with a fiery frame and are added back to the reels."
+    },
+    {
+      "name": "Trojan Horse tracker",
+      "description": "The Trojan Horse at the top of the reels tracks the Free Spins, and at the tenth Free Spin all the Wilds are added back to the reels."
+    }
+  ],
+  "review": "Gates of Troy is a Play'n GO slot that retells the Trojan Horse story, with Greek soldiers trying to get inside the city walls, and the free demo on this page runs the full game, so you can see how its wilds return before you play for money.\n\nThe Trojan War has raged for ten years, and 20 soldiers wait inside a giant wooden horse offered as a gift. Play'n GO describes the game as a classic slot and a continuation of its Greek mythology saga. The official page does not state the grid size, the number of paylines or how wins are counted, and it describes no base-game feature beyond the hunt for Scatters.\n\nThree Scatters open the gates to the Free Spins. During the round, Wilds that land are highlighted with a fiery frame and are added back to the reels later in the feature; the page's wording on exactly when is unclear. The Trojan Horse at the top of the reels tracks the number of Free Spins, and at the tenth Free Spin all the Wilds are added back to the reels. The round is therefore built towards one spin, when the marked Wilds return together.\n\nThe page does not say whether Wilds carry multipliers, whether the round can be re-triggered or whether it runs beyond ten spins.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a bonus with a clear build-up and a single big moment. It is a weaker fit for anyone who wants an active base game, since the official page puts all of its detail into the Free Spins.\n\n[Rise of Olympus](/slots/play-n-go/rise-of-olympus) is Play'n GO's other Greek game on the site, a cascading 5x5 grid with three god powers. [Gates of Olympus](/slots/pragmatic-play/gates-of-olympus) shares the idea of a bonus that accumulates, adding each multiplier to a running total for the rest of its free spins. Gates of Troy accumulates wilds instead and releases them at a set point.\n\nThe honest downside is how much rides on a single spin. The page puts the return of all Wilds at the tenth Free Spin, so a round that has marked few Wilds by then has little to bring back.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=gatesoftroy&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wilds that land in Free Spins are added back to the reels",
+    "All Wilds return together at the tenth Free Spin",
+    "Trojan Horse tracker shows progress through the round",
+    "Simple three-Scatter trigger",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Bonus is built around one spin, the tenth",
+    "No base-game feature is described on the official page",
+    "Grid size and paylines are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/gates-of-troy.webp",
+  "related": [
+    "rise-of-olympus",
+    "gates-of-olympus",
+    "wisdom-of-athena"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/gates-of-troy"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

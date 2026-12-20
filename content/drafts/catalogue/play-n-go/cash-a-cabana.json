@@ -1,0 +1,62 @@
+{
+  "slug": "cash-a-cabana",
+  "name": "Cash-a-Cabana",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-01-05",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "expanding-wilds",
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Copa Girls Expanding Wild",
+      "description": "When the Copa Girls Expanding Wild hits the stage in the base game, the spin pays a win with an x2 multiplier."
+    },
+    {
+      "name": "Cabana Show",
+      "description": "Three Scatters award 10 Free Spins, each further Scatter adds two, and re-triggers go up to 30 Free Spins."
+    },
+    {
+      "name": "Progressive Win Multipliers",
+      "description": "In the Cabana Show every Expanding Wild that hits the reel activates one multiplier, up to x20."
+    }
+  ],
+  "review": "Cash-a-Cabana is a Play'n GO slot set in a nightclub where the Copa Girls take the stage as expanding wilds, and the free demo on this page runs the full game, so you can follow the multiplier panel before you play for money.\n\nThe setting is a front-row seat at what the game calls the hottest club in town, with cocktails, dim lights and a Host who introduces the dancers. The official page does not state the grid size or the number of paylines.\n\nThe Copa Girls are the Expanding Wild. According to the page, when they hit the stage in the base game the spin pays a win with an x2 multiplier. The Host is the Scatter, and collecting three Scatters unlocks the Cabana Show, which is the Free Spins feature.\n\nThe Cabana Show starts with 10 Free Spins. Each Scatter that lands adds two more, and re-triggers can take the round up to 30 Free Spins. The feature is built on a progression of Win Multipliers, shown on a panel above the reel: every Expanding Wild that hits the reel activates one multiplier, up to x20. The page does not list the steps between the first multiplier and x20, so the panel in the demo is the thing to watch.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The x20 figure is the top of the multiplier panel, not a published maximum win.\n\nIt suits players who like a bonus with a visible ladder to climb and are happy with a light-hearted stage-show theme. It is less suited to players who want several different features, since the page describes one wild and one bonus round.\n\n[Carnival Queen 2](/slots/thunderkick/carnival-queen-2) is the closest party-themed relative on the site, a six-reel game with random reel heights and a multiplier that persists through its free spins. [Excalibur Unleashed](/slots/pragmatic-play/excalibur-unleashed) builds its bonus on wilds in a comparable way, with wild multiplier reels that stay for the whole round. Cash-a-Cabana is simpler: one expanding wild and a single multiplier track.\n\nThe honest downside is that everything depends on one symbol. Each step on the multiplier panel needs an Expanding Wild, so a Cabana Show without the Copa Girls has nothing to move the multiplier.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=cashacabana&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Expanding Wild pays with an x2 multiplier in the base game",
+    "Cabana Show starts with 10 Free Spins and can reach 30",
+    "Each Expanding Wild activates one multiplier, up to x20",
+    "Progress panel above the reel shows the multiplier track",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Multiplier progress depends entirely on Expanding Wilds landing",
+    "Only one bonus round is described",
+    "Grid size and paylines are not stated on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/cash-a-cabana.webp",
+  "related": [
+    "carnival-queen-2",
+    "excalibur-unleashed",
+    "eye-of-spartacus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/cash-a-cabana"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "barn-busters",
+  "name": "Barn Busters",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-01-22",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Double Wheel",
+      "description": "One or two Big Bell Scatters may trigger a wheel that awards an Instant Prize, a Sheep feature or an Upgrade to a second wheel."
+    },
+    {
+      "name": "Sheep Character Features",
+      "description": "A Sheep character awards six re-spins with no retrigger in which Big Bell Scatters become Hay, Wood or Gold Frames."
+    },
+    {
+      "name": "Barn Spins",
+      "description": "Three or more Big Bell Scatters award six Barn Spins, retriggerable up to a cap of 80, with starting Frames set by the scatter count."
+    },
+    {
+      "name": "Frames Into Barns",
+      "description": "When Barn Spins end, Hay barns reveal 2x to 5x, Wood barns 6x to 12.5x and Gold barns 15x to 25x."
+    }
+  ],
+  "review": "Barn Busters is a Play'n GO slot in which three sheep build barns while a wolf huffs and puffs, and the free demo on this page runs the full game, so you can watch the frames turn into barns before you play for money.\n\nThe page doesn't state the grid or how regular wins pay. In the base game, one or two Big Bell Scatters may trigger the Double Wheel. The first wheel can pay an Instant Prize, start a Sheep feature or land on Upgrade, which unlocks a second wheel with bigger Instant Prize segments and more Sheep features.\n\nA Sheep feature gives six re-spins with no retrigger. The triggering scatters set the starting Frames, and Big Bell Scatters landing during the feature become that sheep's Frames: Hay for Cashmere, Wood for Woollyhammer and Gold for Banksie. Frames upgrade only when the grid is full, Hay to Wood to Gold. If the reels are filled with Gold Frames and another scatter lands, it pays x100 immediately.\n\nThree or more Big Bell Scatters trigger Barn Spins: six spins, retriggered by three or more scatters up to a cap of 80. Three scatters give 3 Hay Frames, four give 4 Wood Frames and five give 5 Gold Frames, and the Prize Wheel can add +1, +3 or +5 spins. Scatters create and upgrade Frames, and one landing on a Gold Frame builds or upgrades elsewhere. When the round ends, the Frames become barns that reveal multiplier prizes: 2x to 5x for Hay, 6x to 12.5x for Wood and 15x to 25x for Gold.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win, so none is listed here; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a bonus where every scatter visibly improves the final payout, and is a weaker fit for anyone who wants wild features, which the page doesn't mention.\n\n[Better Barn House Bonanza](/slots/pragmatic-play/better-barn-house-bonanza) runs on the same blueprint, with scatter positions that upgrade from straw to wood to brick and reveal prizes. [Brick House Bonanza](/slots/pragmatic-play/brick-house-bonanza) is the three-little-pigs version, where a wolf blows the houses down to show what each is worth.\n\nThe honest downside is that barn prizes are printed only as ranges, and the page doesn't say what the multipliers apply to or list the Instant Prize values.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=barnbusters&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Barn Spins can be retriggered up to a cap of 80",
+    "Five scatters start Barn Spins with 5 Gold Frames",
+    "Gold barns reveal 15x to 25x multiplier prizes",
+    "Double Wheel can upgrade to a second wheel with bigger Instant Prizes",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Sheep re-spins cannot be retriggered",
+    "Hay barns reveal only 2x to 5x",
+    "Grid, win type and Instant Prize values are not described"
+  ],
+  "image": "/thumbs/play-n-go/barn-busters.webp",
+  "related": [
+    "better-barn-house-bonanza",
+    "bigger-barn-house-bonanza",
+    "brick-house-bonanza"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/barn-busters"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

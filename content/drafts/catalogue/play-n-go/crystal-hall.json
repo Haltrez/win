@@ -1,0 +1,62 @@
+{
+  "slug": "crystal-hall",
+  "name": "Crystal Hall",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-02-13",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "grid-expansion",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "classic",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Lightning Blaze",
+      "description": "A Poker Chip symbol on reel three lights up Neon Frames that transform into high-paying symbols."
+    },
+    {
+      "name": "Fortune Roll",
+      "description": "Three Scatters on reels two, three and four reveal Instant Prizes of up to x200 the total bet."
+    },
+    {
+      "name": "Crystal Free Spins",
+      "description": "Eight free spins on reels one row taller, where Crystal symbols add sticky Neon Frames that all transform into one high-paying symbol after the final spin."
+    }
+  ],
+  "review": "Crystal Hall is a Play'n GO slot set inside a lavish hall of shimmering jewels, and the free demo on this page runs the full game, so you can see how the Neon Frames work before you play for money.\n\nPlay'n GO files it under its Classic theme, and the symbols named on the page fit that: Poker Chips, Horseshoes, Crystals and Scatters. The page doesn't state the grid size or the number of paylines, so the demo's paytable is the place to check the layout.\n\nThe base-game feature is Lightning Blaze. Landing a Poker Chip symbol on reel three sets it off: Neon Frames light up positions on the reels and transform into high-paying symbols.\n\nTwo features are tied to Scatters. Fortune Roll is described as landing three Scatters on reels two, three and four, and it reveals Instant Prizes of up to x200 your total bet. Crystal Free Spins is described with the same trigger: three Scatters on reels two, three and four award eight free spins. The page doesn't explain how the game chooses between them. Its introduction mentions Horseshoe symbols alongside Scatters, which may be the answer, but that is not spelled out.\n\nIn Crystal Free Spins the reels expand by one row. Each Crystal symbol that lands adds random Neon Frames, and these stick for the rest of the feature. After the final spin, all Neon Frames transform into one high-paying symbol together. The feature can be retriggered, and each additional Scatter awards an extra free spin.\n\nPlay'n GO's page doesn't publish an RTP, a volatility rating or a maximum win for this game; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy a bonus that builds towards a single reveal. It is a weaker fit for anyone who wants multipliers, since the page describes none.\n\n[Wild Heart](/slots/bgaming/wild-heart) from BGaming uses a related idea on a 5x4 grid, where framed cells turn wild at the end of a 10-spin cycle. [Miss Cherry Wild Frames](/slots/bgaming/miss-cherry-wild-frames) applies the same cycle to a fruit game.\n\nThe honest downside is that the free spins are back-loaded: the sticky frames only transform once the final spin is over, so a round where few Crystal symbols land has little to transform.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=crystalhall&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Eight Crystal Free Spins on reels one row taller",
+    "Neon Frames stick through free spins and transform into one high-paying symbol at the end",
+    "Fortune Roll reveals Instant Prizes of up to x200 the total bet",
+    "Each additional Scatter in free spins adds an extra spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page gives Fortune Roll and Crystal Free Spins the same trigger without explaining the difference",
+    "Grid size and paylines aren't stated on the official page",
+    "Sticky Neon Frames only transform after the final free spin"
+  ],
+  "image": "/thumbs/play-n-go/crystal-hall.webp",
+  "related": [
+    "wild-heart",
+    "miss-cherry-wild-frames",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/crystal-hall"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

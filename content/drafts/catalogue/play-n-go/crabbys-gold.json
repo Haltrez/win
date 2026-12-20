@@ -1,0 +1,71 @@
+{
+  "slug": "crabbys-gold",
+  "name": "Crabby's Gold",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-05-08",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "money-collect",
+    "hold-and-win",
+    "respins",
+    "gamble",
+    "multipliers",
+    "expanding-wilds",
+    "sticky-wilds",
+    "walking-wilds"
+  ],
+  "themes": [
+    "pirates",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Coin Collect",
+      "description": "Multiplier Coins can drop on any spin and pay instantly when a Coin Pouch Scatter lands on reel one or six; otherwise they go into the Treasure Chest."
+    },
+    {
+      "name": "Treasure Chest Hold'n Spin",
+      "description": "Can trigger randomly as the chest fills, with three Re-Spins that reset whenever a Coin lands and sticky multipliers of up to x30."
+    },
+    {
+      "name": "Doubloon or Nothing",
+      "description": "Gamble the winnings up to four times: more Double Coins than Wipe Coins doubles the prize, and a wipe-out loses it."
+    },
+    {
+      "name": "Rum Barrel Meter",
+      "description": "Every six Rum Bottles unlock a new Wild stage, from Standard Wilds up to Mega 2x2 Wilds."
+    }
+  ],
+  "review": "Crabby's Gold is a Play'n GO slot set in a sun-soaked pirate's bay where a coin-hoarding crab guards the loot, and the free demo on this page runs the full game, so you can try the coin collect and the gamble before you play for money.\n\nThe page doesn't state the grid or how ordinary wins pay; the only clue is that Coin Pouch Scatters land on reels one or six. Coins bearing multipliers may drop on any spin. If a Coin Pouch Scatter lands on reel one or six in the same spin, the coins pay as instant wins. If no pouch shows, Crabby keeps them in his Treasure Chest.\n\nTreasure Chest Hold'n Spin can trigger randomly as the chest fills up. You get three Re-Spins, and the count resets every time a Coin lands. The grid fills with sticky multipliers of up to 30x, and the total is revealed at the end. After collecting, you can try Doubloon or Nothing: land more Double Coins than Wipe Coins and the prize doubles, but a wipe-out sends you back to the base game with nothing. The gamble can be taken up to four times.\n\nRum Bottles fill the Rum Barrel Meter, and every six bottles unlock a new stage with a new type of Wild: standard, multiplier wilds of x2, x3 or x5, expanding multiplier wilds, sticky wilds with re-spins, expanding walking wilds and finally mega 2x2 wilds. Only one type appears at a time, and unlocked stages stay unlocked even if you take a break.\n\nPlay'n GO's page doesn't publish an RTP, a volatility rating or a maximum win for this game; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like long-term progress and several features running at once. It is a weaker fit for anyone who wants one simple bonus.\n\n[Captain Kraken Megaways](/slots/pragmatic-play/captain-kraken-megaways) uses a similar idea, with money symbols that pay only when a collect symbol lands on reel six, plus a respins bonus. [Pirate Gold](/slots/pragmatic-play/pirate-gold) is a plainer pirate game on a 5x4 grid with a money-bag respin round and free spins.\n\nThe honest downside is the gamble: Doubloon or Nothing is all or nothing, so a full Hold'n Spin haul can be wiped out by one losing round.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=crabbysgold&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Coins pay instantly when a Coin Pouch Scatter lands on reel one or six",
+    "Hold'n Spin resets to three Re-Spins each time a Coin lands, with sticky multipliers up to x30",
+    "Rum Barrel Meter unlocks six Wild stages that stay unlocked",
+    "Optional Doubloon or Nothing gamble, up to four times",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Doubloon or Nothing can wipe out the whole Hold'n Spin prize",
+    "Official page doesn't state the grid size or how ordinary wins pay",
+    "Only one type of Wild appears at a time"
+  ],
+  "image": "/thumbs/play-n-go/crabbys-gold.webp",
+  "related": [
+    "captain-kraken-megaways",
+    "pirate-gold",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/crabbys-gold"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

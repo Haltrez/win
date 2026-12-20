@@ -1,0 +1,69 @@
+{
+  "slug": "chambers-of-ancients",
+  "name": "Chambers of Ancients",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-03-14",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-wilds",
+    "hold-and-win",
+    "respins"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Chambers and Keys",
+      "description": "Each high-paying symbol is connected to a Chamber and its key, and three of the same Key unlock that Chamber."
+    },
+    {
+      "name": "Hold and Spin Bonus Game",
+      "description": "3x3 bonus reels give three spins that reset with each new coin, with Collectors, Multipliers, Value Raisers and Mystery Symbols among the coins."
+    },
+    {
+      "name": "Expanding Wilds",
+      "description": "Any Wild that lands fully expands and can bring a Master Key that unlocks all Chambers at once."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Scatter Symbols award up to 12 spins with an increased chance of Keys appearing."
+    }
+  ],
+  "review": "Chambers of Ancients is a Play'n GO slot about unlocking the vault where the gods hid their wealth, and the free demo on this page runs the full game, so you can see how the keys and Chambers connect before you play for money.\n\nThe game is a 5x3 layout with 10 paylines. Each high-paying symbol is connected to one of the vault's Chambers and to the key that unlocks it, and these symbols come with a bonus value too. Any Wild that lands fully expands, and Play'n GO's page says this does not affect the key in any way. Wilds also have a chance of bringing a special Master Key.\n\nLanding three of the same Key unlocks that Chamber and starts its Hold and Spin Bonus Game. Each Chamber reveals 3x3 bonus reels where only blank spaces and coins can land. Three spins are given, and the count resets with each new coin. Every coin has a value or a special function, and the page names Collectors, Multipliers, Value Raisers and Mystery Symbols. If all the spots are filled, the grid is cleared, the values are awarded and a fresh start is triggered. Three Master Keys unlock every Chamber in order of value.\n\nThree or more Scatter Symbols in the base game unlock the Free Spins round, with up to 12 spins depending on the number of Scatters. The Hold and Spin games can be triggered during Free Spins too, with an increased chance of Keys appearing. The page doesn't say how many Chambers there are, how they differ or what the coins are worth.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like hold-and-spin bonuses and want more than one version of the round. It is a weaker fit for anyone after a simple line game, because the key system takes a while to read.\n\n[Rise of Olympus](/slots/play-n-go/rise-of-olympus) is Play'n GO's other gods game on the site, a 5x5 cascading grid with three god powers. [Olympus Trueways](/slots/bgaming/olympus-trueways) pairs free spins with a coin respin round that also starts at three respins and resets.\n\nThe honest downside is that everything of note sits behind the keys: the base game as described is 10 paylines with expanding Wilds, so spins without keys have little else going on.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=chambersofancients&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three matching Keys unlock a Chamber with its own Hold and Spin Bonus Game",
+    "Three Master Keys unlock every Chamber in order of value",
+    "Wilds fully expand without affecting their keys",
+    "Free Spins award up to 12 spins with an increased chance of Keys",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't say how many Chambers there are or how they differ",
+    "Key and Chamber system takes time to read",
+    "Coin values and special coin effects are not detailed"
+  ],
+  "image": "/thumbs/play-n-go/chambers-of-ancients.webp",
+  "related": [
+    "rise-of-olympus",
+    "olympus-trueways",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/chambers-of-ancients"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "10 paylines"
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "bull-in-a-rodeo",
+  "name": "Bull in a Rodeo",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-08-25",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "mechanics": [
+    "free-spins",
+    "expanding-wilds",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals",
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Happy Benny",
+      "description": "If Benny is Happy, two to six Wilds will be added to the reels."
+    },
+    {
+      "name": "Proud Benny",
+      "description": "The Special Bull Wild expands to fill the reel it landed on, with the potential for an additional one to four Stacked Wilds."
+    },
+    {
+      "name": "Freedom Round",
+      "description": "Landing the Locked Gate Scatter and the Bull Scatter on the same spin triggers the round, and the Bull smashes the Gate as Wilds fill the reels."
+    },
+    {
+      "name": "Rodeo Bull Wilds",
+      "description": "In Freedom Spins, three additional Rodeo Bull Wilds are added to the reels at the end of each Bull feature."
+    }
+  ],
+  "review": "Bull in a Rodeo is a Play'n GO slot starring Benny the Bull, whose mood decides which feature plays on a 5x5 grid, and the free demo on this page runs the full game, so you can see each mood in action before you play for money.\n\nAfter a series of wrong turns, Benny and his fellow bulls are trapped in a rodeo and plotting a bold exit. The official page calls the game a 5x5 online slot but does not say how wins are counted on that grid.\n\nThe core mechanics rest on Benny's mood, which can be Happy, Proud or Angry, and the features adapt accordingly. If Benny is Happy, two to six Wilds are added to the reels. If he is feeling Proud, the Special Bull Wild expands to fill the reel it has landed on, creating the potential for an additional one to four Stacked Wilds. The page names the Angry mood but never says what it does.\n\nThe bonus is the Freedom Round. It is triggered by landing the Locked Gate Scatter and the Bull Scatter on the same spin: the Bull smashes the Gate and Wilds fill the reels. During the Freedom Spins, all the Bull features play out exactly as they do in the base game, but at the end of each feature three additional Rodeo Bull Wilds are added to the reels. The page does not say how many Freedom Spins are awarded.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like wild-heavy games with a cartoon lead. It is a weaker fit for anyone who wants multipliers or cash prizes, since the official page mentions neither.\n\n[Fighting Bull](/slots/advantplay/fighting-bull) is the closest match on the site, another 5x5 bull game, where a charging Bull turns the Matador into a wild. [Lucky Bull](/slots/pragmatic-play/lucky-bull) goes a different way, with money symbols and a Hold & Spin feature.\n\nThe honest downside is the two-symbol trigger. The Freedom Round needs the Locked Gate Scatter and the Bull Scatter on the same spin, and the page describes no reward for landing only one of them.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=bullinarodeo&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Benny's mood changes which feature plays",
+    "Happy mood adds two to six Wilds to the reels",
+    "Proud mood expands the Special Bull Wild to fill its reel",
+    "Freedom Spins add three Rodeo Bull Wilds after each feature",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Freedom Round needs two different Scatters on the same spin",
+    "The Angry mood is named but not explained on the official page",
+    "Number of Freedom Spins is not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/bull-in-a-rodeo.webp",
+  "related": [
+    "fighting-bull",
+    "lucky-bull",
+    "mustang-gold"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/bull-in-a-rodeo"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

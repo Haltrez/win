@@ -1,0 +1,62 @@
+{
+  "slug": "boat-bonanza-colossal-catch",
+  "name": "Boat Bonanza Colossal Catch",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-08-24",
+  "releaseDatePrecision": "day",
+  "reels": "5x4",
+  "mechanics": [
+    "free-spins",
+    "money-collect",
+    "multipliers"
+  ],
+  "themes": [
+    "fishing"
+  ],
+  "features": [
+    {
+      "name": "Fishing Boats",
+      "description": "Two boats above the reels are activated at random and haul in any Instant Win fish from the reel directly below them."
+    },
+    {
+      "name": "Colossal Catch",
+      "description": "If both boats land on the same reel, all Instant Win fish symbols present on the reels are swept up."
+    },
+    {
+      "name": "Colossal Catch Multiplier",
+      "description": "In Free Spins, a Swordfish caught by a boat increases the meter above the reels, bringing multipliers and additional Free Spins."
+    }
+  ],
+  "review": "Boat Bonanza Colossal Catch is a Play'n GO slot about a fleet of two fishing boats, and the free demo on this page runs the full game, so you can see how the boats line up over the reels before you play for money.\n\nThe game uses 5x4 reels, and regular wins come from aligning symbol combinations across them. Play'n GO's page doesn't say how many paylines there are, so check the paytable in the demo.\n\nThe two fishing boats sit on top of the reels and are the heart of the game. They are activated at random, and when that happens each boat hauls in any Instant Win fish from the reel directly below it. If both boats land on the same reel, the Colossal Catch feature sweeps up all the Instant Win fish symbols present on the reels.\n\nThree or more Scatter symbols unlock what the page calls a progressive Free Spins round. The boats remain active on each spin of the round, and when both align on the same reel the Colossal Catch catches all the Catch Symbols on the reels and adds their value to the round's total. The Swordfish symbol is exclusive to Free Spins. If a boat catches it, the Colossal Catch Multiplier meter above the reels increases, bringing multipliers and additional Free Spins. The page doesn't state how many spins you start with, what the fish are worth or the steps on the multiplier meter.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like fishing slots and want the collect mechanic to be live in the base game as well as the bonus. It is a weaker fit for anyone who prefers a collector symbol that lands on the reels in plain view, since here the boats above decide.\n\n[Big Bass Bonanza](/slots/pragmatic-play/big-bass-bonanza) is the well-known alternative, where fish values only count once free spins begin and a fisherman wild does the collecting. [Big Boat Big Catch](/slots/bgaming/big-boat-big-catch) uses the same 5x4 layout with a multiplier that rises as its free spins are extended.\n\nThe honest downside is position: as described, a boat reaches only the fish on the reel beneath it, so fish elsewhere on the reels go uncaught unless both boats meet.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=colossalcatch&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Two fishing boats can collect Instant Win fish in the base game",
+    "Colossal Catch sweeps up every Instant Win fish when both boats share a reel",
+    "Swordfish raises the Colossal Catch Multiplier meter in Free Spins",
+    "Swordfish catches also bring additional Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Boats are activated at random",
+    "A single boat only reaches the reel directly below it",
+    "Official page doesn't state paylines, spin counts or multiplier values"
+  ],
+  "image": "/thumbs/play-n-go/boat-bonanza-colossal-catch.webp",
+  "related": [
+    "big-boat-big-catch",
+    "big-bass-bonanza",
+    "fishin-frenzy"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/boat-bonanza-colossal-catch"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

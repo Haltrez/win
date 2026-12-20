@@ -1,0 +1,62 @@
+{
+  "slug": "canine-carnage",
+  "name": "Canine Carnage",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-11-03",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "money-collect",
+    "multipliers"
+  ],
+  "themes": [
+    "dogs",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Splitter Wilds",
+      "description": "Splitter Wilds divide every symbol, apart from Scatters, in two, creating more ways to achieve potential wins."
+    },
+    {
+      "name": "Free Spins choice",
+      "description": "Three Scatters trigger Free Spins and the player chooses from three types, all with their own rewards."
+    },
+    {
+      "name": "Cash Pot collection",
+      "description": "When a Collector Symbol lands, the Cash Pot is awarded and reset to zero, while Multipliers build up throughout Free Spins."
+    }
+  ],
+  "review": "Canine Carnage is a Play'n GO slot that follows Mutt and his gang of dogs across a dystopian wasteland, and the free demo on this page runs the full game, so you can try each of its three Free Spins types before you play for money.\n\nThe goal of the story is the Canine Canyon, a safe haven full of treasure that rival dogs want for themselves. The official page calls it a classic online slot and says there are 13 Symbols on the reels, including x3 Multipliers, but it does not state the grid size or how wins are counted.\n\nThe feature the page singles out is the Splitter Wild. It divides every symbol, apart from Scatters, in two, which the page says means even more ways to achieve potential wins. How many extra symbols or ways that creates is not explained.\n\nLanding three Scatters triggers the Free Spins and unlocks the Cash Collection abilities. You choose from three types of Free Spins, all with their own rewards, though the page does not describe the three. It does explain the collecting. The round has a Cash Pot, and when a Collector Symbol lands the Cash Pot is awarded and reset to zero. Multipliers do not reset and build up throughout the Free Spins. The Bulldog with a Bow Cash Collection Symbol can also be activated, and the page says prizes can be doubled in multiple ways, as players receive an instant payout as well as an additional Cash Pot payout.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like collect-style bonuses and a choice of Free Spins. It is less suited to anyone who prefers a single, simple round.\n\n[The Dog House](/slots/pragmatic-play/the-dog-house) is the simpler dog slot, a 5x3 game where multiplier wilds turn sticky in free spins. [The Dog House – Muttley Crew](/slots/pragmatic-play/the-dog-house-muttley-crew) moves that idea to a 5x5 cluster grid. Canine Carnage goes another way, with a cash pot to collect and wilds that split symbols instead of sticking.\n\nThe honest downside is that the page names three types of Free Spins without describing any of them, so the choice at the start of the bonus is a blind one until you have tried each in the demo.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=caninecarnage&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Splitter Wilds divide every symbol except Scatters in two",
+    "Choice of three types of Free Spins",
+    "Multipliers do not reset and build up throughout Free Spins",
+    "Cash Pot is awarded each time a Collector Symbol lands",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "The three Free Spins types are not described on the official page",
+    "Cash Pot resets to zero after every collection",
+    "Grid size and paylines are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/canine-carnage.webp",
+  "related": [
+    "the-dog-house",
+    "the-dog-house-muttley-crew",
+    "lucky-dog"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/canine-carnage"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

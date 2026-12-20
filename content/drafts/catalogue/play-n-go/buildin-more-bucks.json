@@ -1,0 +1,64 @@
+{
+  "slug": "buildin-more-bucks",
+  "name": "Buildin' More Bucks",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-12-11",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "respins",
+    "free-spins"
+  ],
+  "themes": [
+    "fantasy",
+    "irish"
+  ],
+  "features": [
+    {
+      "name": "Double Wheel",
+      "description": "Hard Hat Scatters can spin an outer Wheel of character features and instant prizes, and its Upgrade segment unlocks a second Wheel with bigger prizes."
+    },
+    {
+      "name": "Character Features",
+      "description": "Woody Elf, Grout Bricky and Fairy Mary Spins each award re-spins in which Hard Hats lay frames of that character's material."
+    },
+    {
+      "name": "Frame Upgrades",
+      "description": "Frames upgrade from wood to brick to gold once the grid is filled, and a Hard Hat landing on a full gold grid pays an instant prize."
+    },
+    {
+      "name": "Magic Spins",
+      "description": "Three or more Hard Hat Scatters start a round where frames are built or upgraded and turn into prize houses at the end."
+    }
+  ],
+  "review": "Buildin' More Bucks is a Play'n GO slot that sends a leprechaun foreman and his fairy-tale building crew back to the site, and the free demo on this page runs the full game, so you can watch the frames go up before you play for money.\n\nLenny the Leprechaun runs the scaffolding while three specialists do the work: Woody Elf handles timber, Grout Bricky lays brick and Fairy Mary adds gold. The Hard Hat Scatter drives every feature. The official page doesn't state the grid size or how ordinary wins pay.\n\nWhen Hard Hat Scatters land, Lenny can set the Double Wheel spinning. The outer Wheel holds character features and instant prizes, and an Upgrade segment unlocks a second Wheel with bigger prizes. Play'n GO adds that the Wheel visuals do not represent probabilities.\n\nWoody Elf Spins, Grout Bricky Spins and Fairy Mary Spins each award a set of re-spins. The triggering Hard Hats lay the first frames in that character's material, and any Hard Hat that lands during the re-spins becomes the active frame type. Frames upgrade only once the whole grid is filled with the current material, from wood to brick to gold. A Hard Hat landing on reels covered in gold pays an instant prize.\n\nThree or more Hard Hat Scatters trigger Magic Spins, which start with wooden, brick or gold frames already in place depending on how many Scatters opened the round. Every Hard Hat builds or upgrades a frame, and when the round ends the frames turn into houses that each reveal an instant prize. The Wheel can top up Magic Spins during the round.\n\nThe page gives no spin counts and no prize values. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a visible build-up across a feature. It is a weaker fit for anyone who wants plain line play. [Le Prechaun](/slots/hacksaw-gaming/le-prechaun) chases leprechaun gold on a 6x5 cluster grid where winning positions turn into Golden Squares, while [Leprechaun's Fortune](/slots/advantplay/leprechauns-fortune) keeps to 5x3 reels, 10 paylines and a single coin collection.\n\nThe honest downside is the all-or-nothing upgrade rule: frames move up a material only when the grid is completely filled, so a round that ends a few frames short stays at the lower level.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=buildinmorebucks&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Frames upgrade from wood to brick to gold as the grid fills",
+    "Double Wheel can unlock a second Wheel with bigger prizes",
+    "Magic Spins end with every frame turning into a house that reveals an instant prize",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Frames upgrade only when the whole grid is filled with the current material",
+    "Official page gives no spin counts or prize values",
+    "Grid size and base-game wins are not described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/buildin-more-bucks.webp",
+  "related": [
+    "moon-princess",
+    "le-prechaun",
+    "leprechauns-fortune"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/buildin-more-bucks"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

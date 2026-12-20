@@ -1,0 +1,69 @@
+{
+  "slug": "fate-of-dead-blitzways",
+  "name": "Fate of Dead Blitzways",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-10-02",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "cascades",
+    "multipliers",
+    "free-spins",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "egypt",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Blitzways Dynamic Reels",
+      "description": "Each spin reshapes the grid, with reels displaying between 2 and 7 symbols for up to 16,807 ways to win."
+    },
+    {
+      "name": "Cluster Cascades",
+      "description": "Matching symbols across three or more adjacent reels win, then vanish so new symbols can cascade in."
+    },
+    {
+      "name": "Wild Creation & Multipliers",
+      "description": "Wilds appear with every win, and a Wild used in a win is replaced by a Multiplier Wild."
+    },
+    {
+      "name": "Sticky Free Spins",
+      "description": "Three Scatters start a round with a Wild locked in a random position, and every extra Scatter adds another spin."
+    }
+  ],
+  "review": "Fate of Dead Blitzways is a Play'n GO slot that reopens an Egyptian tomb on reels that change shape with every spin, and the free demo on this page runs the full game, so you can see the Blitzways grid at work before you play for money.\n\nThe setting is a forgotten chamber of sealed sarcophagi, sacred relics and eternal flames. Each spin reshapes the grid, with reels showing between 2 and 7 symbols, which creates up to 16,807 ways to win. Wins form when matching symbols connect across three or more adjacent reels. Winning symbols then vanish and new ones cascade in, so one spin can pay several times.\n\nWilds are created by wins. With every win, Wilds appear, and if a win uses a Wild, its replacement becomes a Multiplier Wild. The page says the more Wilds a win uses, the stronger the multiplier, though it prints no values.\n\nThree Scatters start the Sticky Free Spins. A Wild appears in a random position and stays locked for the whole round, and every extra Scatter adds another spin. The page doesn't say how many spins the round starts with.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The page also calls the win system Cluster Cascades while describing wins across adjacent reels, so read it as a ways game.\n\nIt suits players who like changing reel heights and chains of cascades. It is a weaker fit for fans of the studio's book games who expect an expanding symbol, because none is described here.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the obvious reference: a fixed 5x3 game with ten paylines and a free spins round built on one expanding symbol. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) keeps that layout and adds extra expanding symbols for bigger triggers. Fate of Dead Blitzways shares the tomb theme but plays very differently, with cascades and wild multipliers in place of the book.\n\nThe honest downside is the missing detail: with no multiplier values and no starting spin count on the page, you have to open the paytable to judge the bonus.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=fateofdeadblitzways&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Reels show between 2 and 7 symbols for up to 16,807 ways to win",
+    "Winning symbols vanish and new ones cascade in",
+    "Wilds used in a win are replaced by Multiplier Wilds",
+    "A Wild stays locked in place throughout the Sticky Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Starting number of free spins is not stated",
+    "No Multiplier Wild values on the official page",
+    "No expanding symbol, unlike the studio's book games",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/fate-of-dead-blitzways.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "magic-mummy-megaways"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/fate-of-dead-blitzways"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Up to 16,807 ways"
+}

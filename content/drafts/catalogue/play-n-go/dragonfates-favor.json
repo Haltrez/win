@@ -1,0 +1,62 @@
+{
+  "slug": "dragonfates-favor",
+  "name": "Dragonfate's Favor",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-05-22",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "walking-wilds",
+    "sticky-wilds",
+    "free-spins",
+    "multipliers",
+    "respins"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Walking Wilds",
+      "description": "Goldar, the Dragon Wild, walks across the reels."
+    },
+    {
+      "name": "Free Spins with Multipliers",
+      "description": "Three or more Scatters trigger Free Spins, where Hatchling Wilds stick to the reels with x2 or x3 multipliers."
+    },
+    {
+      "name": "Re-Spins",
+      "description": "Re-Spins activate when Goldar lands fully on the reels."
+    }
+  ],
+  "review": "Dragonfate's Favor is a Play'n GO slot about a lost Dragon Amulet and the dragons trying to find their way home, and the free demo on this page runs the full game, so you can watch the walking wilds before you play for money.\n\nThe story follows Goldar and a group of young Hatchlings as they search for the amulet that could restore the power of the Alpha Dragon. The official page doesn't state the grid size, the number of paylines or how base-game wins are formed, so the demo's paytable is the place to check those.\n\nWhat the page does explain is the role of the wilds. Goldar is the Dragon Wild, and he walks across the reels instead of disappearing after one spin. When Goldar lands fully on the reels, Re-Spins activate. The page doesn't give his size or say how many re-spins follow.\n\nThree or more Scatters trigger the Free Spins feature. During the round the Hatchling Wilds join in: they stick to the reels and carry a multiplier of x2 or x3. The page doesn't say how many free spins are awarded, whether the round can be retriggered, or how the multipliers combine when more than one Hatchling is part of the same win.\n\nPlay'n GO's page doesn't publish an RTP, a volatility rating or a maximum win for this game; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like following a wild as it moves across the screen and a bonus where sticky multiplier wilds build up. It is a weaker fit for anyone who wants the numbers up front, because the official page leaves most of them out.\n\n[Golden Genie And The Walking Wilds](/slots/nolimit-city/golden-genie) from Nolimit City is the closest match on the site: a 5x3 game whose bonus lasts as long as a walking genie wild remains on the reels, with multipliers that grow with each step. [Dwarf & Dragon](/slots/pragmatic-play/dwarf-and-dragon) from Pragmatic Play keeps the dragon's-hoard theme on a 5x4 grid but relies on splitting symbols and multiplier egg wilds.\n\nThe honest downside is that the Hatchling multipliers stop at x3, a modest figure for a multiplier wild, and the page gives no sign of anything larger.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=dragonfatesfavor&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Goldar the Dragon Wild walks across the reels",
+    "Hatchling Wilds stick during Free Spins with x2 or x3 multipliers",
+    "Re-Spins activate when Goldar lands fully on the reels",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the grid, the paylines or the number of free spins",
+    "Hatchling multipliers are limited to x2 or x3",
+    "Number of re-spins isn't given on the official page"
+  ],
+  "image": "/thumbs/play-n-go/dragonfates-favor.webp",
+  "related": [
+    "golden-genie",
+    "dwarf-and-dragon",
+    "aiko-and-the-wind-spirit"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/dragonfates-favor"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

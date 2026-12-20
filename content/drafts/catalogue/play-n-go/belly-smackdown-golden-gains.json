@@ -1,0 +1,67 @@
+{
+  "slug": "belly-smackdown-golden-gains",
+  "name": "Belly Smackdown Golden Gains",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-12-10",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "hold-and-win",
+    "respins",
+    "grid-expansion"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Mystery Gates",
+      "description": "Three, four or five scatters award 8, 18 or 28 free spins on a 5x3 reel setup with Mystery Gate symbols and no retriggers."
+    },
+    {
+      "name": "Hold N' Spin",
+      "description": "Six or more coins start 3 resetting respins on a 5x8 layout where landing coins count down the padlocks on four locked rows."
+    },
+    {
+      "name": "Coin Clone",
+      "description": "With one to five coins on the reels, one coin can be cloned at random to reach six and trigger Hold N' Spin."
+    },
+    {
+      "name": "Sumo Stash",
+      "description": "A Sumo Stash coin triggers 4 to 8 belly slaps, each adding 0.4x to 20x the total bet to that coin."
+    }
+  ],
+  "review": "Belly Smackdown Golden Gains is a Play'n GO slot about a faded sumo champion eating his way back to the top, and the free demo on this page runs the full game, so you can see both bonus rounds before you play for money.\n\nThe hero is Tomo, who wrestles dumplings and sprints towards ramen stalls with the spirit of his old mentor as a guide. Play'n GO's page doesn't state the base grid or how regular wins pay.\n\nThree or more scatters trigger Mystery Gates, which awards 8 free spins for three scatters, 18 for four and 28 for five. The round uses a 5x3 reel setup with Mystery Gate symbols that land stacked or singly, and it has no retriggers.\n\nCoins are the second route. Six or more in the base game or in Mystery Gates start Hold N' Spin, and a random Coin Clone can get there from one to five coins by cloning one until there are six. The round moves to a 5x8 layout with four locked rows and 3 respins, which reset whenever a coin lands on an open reel. Coins count down the padlocks, and a row opens at zero. When the respins run out or the reels are full, the coins are revealed and paid. A Sumo Stash coin sets off 4 to 8 belly slaps, each adding from 0.4x up to 20x the total bet. If Hold N' Spin began inside Mystery Gates, the remaining free spins resume afterwards.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win, so none is listed here; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like coin respin rounds with rows to unlock. It is a weaker fit for anyone who wants progress they can bank: the Sumo Scale meter above the reels is described as a visual progression that does not affect probabilities.\n\n[Great Ghosts!](/slots/pragmatic-play/great-ghosts) is the closest match here, a respin game where collecting money symbols unlocks up to four extra rows. [Sumo Supreme Megaways](/slots/pragmatic-play/sumo-supreme-megaways) takes the sport to a Megaways board with tumbles and a reel-weight mechanic.\n\nThe honest downside is the gap in the official description: it doesn't print ordinary coin values or say what Mystery Gate symbols reveal, so the worth of a typical Hold N' Spin is unknown until you open the paytable.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=bellysmackdown&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Mystery Gates awards 8, 18 or 28 free spins for 3, 4 or 5 scatters",
+    "Hold N' Spin grows to a 5x8 layout as padlocked rows unlock",
+    "Free spins left over are resumed after a Hold N' Spin triggered inside Mystery Gates",
+    "Sumo Stash slaps add 0.4x to 20x the total bet each",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Sumo Scale meter is visual only and does not affect probabilities",
+    "Mystery Gates cannot be retriggered",
+    "Base grid, win type and ordinary coin values are not described"
+  ],
+  "image": "/thumbs/play-n-go/belly-smackdown-golden-gains.webp",
+  "related": [
+    "moon-princess",
+    "sumo-supreme-megaways",
+    "great-ghosts",
+    "3-lucky-monkeys-hold-and-win"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/belly-smackdown-golden-gains"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

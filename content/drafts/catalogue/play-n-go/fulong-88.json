@@ -1,0 +1,61 @@
+{
+  "slug": "fulong-88",
+  "name": "Fulong 88",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-05-02",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "free-spins",
+    "ante-bet"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Golden Symbols",
+      "description": "Each of the five higher-paying symbols can be activated at the side of the reels, adding to the bet and boosting its payouts by up to x25 of their standard values."
+    },
+    {
+      "name": "Fulong's Fortune",
+      "description": "The Gold Coin Scatter has a chance to start a bonus where hidden prizes are revealed until three of a kind are found."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Scatter Symbols give 10 spins with all low-paying symbols removed and Wild Symbols that always split."
+    }
+  ],
+  "review": "Fulong 88 is a Play'n GO slot set in the lair of a golden dragon, and the free demo on this page runs the full game, so you can test how the Golden Symbols change your bet before you play for money.\n\nThe game plays on 5x3 reels. Play'n GO's page doesn't say how many paylines or ways there are, so check the demo's paytable for how wins line up.\n\nThe main decision is made at the side of the reels. Each of the five higher-paying symbols can be activated there, which transforms all of its matching symbols on the reels into Golden versions. Every symbol you activate adds to the bet placed, and in return its payouts are boosted by up to x25 of their standard values. Each activated Golden Symbol also unlocks one Instant Prize, and those prizes are won through the Fulong's Fortune bonus.\n\nFulong's Fortune comes from the Gold Coin Scatter, which can land on any spin and has a chance to activate the bonus. You then reveal hidden prizes until three of a kind are found, and that prize is awarded. Three Scatter Symbols activate the Free Spins with 10 spins. All low-paying symbols are removed for the round, Wild Symbols always split, and a Gold Coin Scatter that lands during the round activates Fulong's Fortune every time. The page doesn't list the Instant Prize values, the cost of each Golden Symbol or exactly what a split Wild does.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like choosing how much of the paytable to boost and who want a pick bonus that can appear on any spin. It is a weaker fit for anyone who prefers one fixed bet with nothing to configure.\n\n[Maneki 88 Fortunes](/slots/bgaming/maneki-88-fortunes) works on the same idea, with one to five golden symbols setting the total bet and a pick round that ends when three matching jackpots are found. [Dragon Gold 88](/slots/pragmatic-play/dragon-gold-88) is a simpler 5x3 dragon game built on collect-style free spins.\n\nThe honest downside is the cost of the Golden Symbols: as the page describes it, each Instant Prize is unlocked only by activating a symbol, which raises the bet, so playing with none active leaves those prizes locked.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=fulong88&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Five higher-paying symbols can be turned Golden for payouts boosted by up to x25",
+    "Fulong's Fortune pick bonus can activate on any spin",
+    "Free Spins remove all low-paying symbols for 10 spins",
+    "Gold Coin Scatter always activates Fulong's Fortune during Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Each activated Golden Symbol adds to the bet",
+    "Instant Prizes are unlocked only by activating Golden Symbols",
+    "Official page doesn't state paylines or the Instant Prize values"
+  ],
+  "image": "/thumbs/play-n-go/fulong-88.webp",
+  "related": [
+    "maneki-88-fortunes",
+    "dragon-gold-88",
+    "maneki-88-gold"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/fulong-88"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

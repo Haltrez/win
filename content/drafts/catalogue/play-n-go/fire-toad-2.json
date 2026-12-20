@@ -1,0 +1,66 @@
+{
+  "slug": "fire-toad-2",
+  "name": "Fire Toad 2",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-09-02",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "respins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Toad Upgrade",
+      "description": "Exactly two Scatters in the base game evolve all lower-paying Toad symbols into the upgraded form shown in the carousel."
+    },
+    {
+      "name": "Golden Lilypad",
+      "description": "Appearing at random on reel three, it splits the Toad on it into two symbols when paired with a winning Toad combination."
+    },
+    {
+      "name": "Free Spins Choice",
+      "description": "Three or more Scatters let you pick the Normal Upgrade Trail with more spins or the Best Upgrade Trail with Toads at max level."
+    },
+    {
+      "name": "Inferno Spins",
+      "description": "Five Inferno Scatters collected in Free Spins award three respins where landing Toads lock and those on Golden Lilypads split at the end."
+    }
+  ],
+  "review": "Fire Toad 2 is a Play'n GO slot set in a volcanic lagoon where toads evolve into higher-paying forms, and the free demo on this page runs the full game, so you can try both free spins trails before you play for money.\n\nThe theme is transformation, from tadpole to toad king, among bubbling springs and glowing lily pads. The page mentions payways but doesn't state the grid size or the number of ways.\n\nTwo base-game features lead in. Landing exactly two Scatter Symbols triggers the Toad Upgrade, which evolves all lower-paying Toad symbols into the upgraded form shown in the carousel. The Golden Lilypad can appear at random on reel three and activates alongside a winning Toad combination; the Toad on it then splits and counts as two symbols.\n\nThree or more Scatters unlock Free Spins with a choice. The Normal Upgrade Trail starts at level one with all Toad types in play and gives more spins with gradual evolution. The Best Upgrade Trail gives fewer spins, but only the highest-paying Toads are on the reels from the start. In both, reel three always holds active Golden Lilypads. Landing three, four or five Scatters during the round adds three, four or five spins, up to a maximum of 60, and each re-trigger removes the lowest Toad type remaining.\n\nCollecting five Inferno Scatters during Free Spins unlocks Inferno Spins: three respins where any Toad that lands locks in place, after which all Toads on Golden Lilypads split.\n\nThe page doesn't say how many spins each trail awards. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like choosing between more spins and stronger symbols. It is a weaker fit for anyone who wants multipliers, since the page describes none. [Tai the Toad](/slots/hacksaw-gaming/tai-the-toad) from Hacksaw Gaming is a 5x5 game where toads reveal Wilds or Gold Coins, and [Tiny Toads](/slots/pragmatic-play/tiny-toads) from Pragmatic Play puts three toads above the reels with values that insects raise, plus nine free spins.\n\nThe honest downside is that the base-game upgrade needs exactly two Scatters, one short of the bonus, so it works as a consolation more than a feature you can build towards.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=firetoad2&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Choice between more spins or starting with only the highest-paying Toads",
+    "Golden Lilypad splits a Toad so it counts as two symbols",
+    "Re-triggers add spins up to a maximum of 60 and remove the lowest Toad type",
+    "Inferno Spins lock every Toad that lands over three respins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Base-game Toad Upgrade needs exactly two Scatters",
+    "Number of spins on each trail is not stated",
+    "No win multipliers described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/fire-toad-2.webp",
+  "related": [
+    "tai-the-toad",
+    "tiny-toads",
+    "frog-grog"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/fire-toad-2"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

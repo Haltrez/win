@@ -1,0 +1,73 @@
+{
+  "slug": "eclipse-princess",
+  "name": "Eclipse Princess",
+  "provider": "hacksaw-gaming",
+  "rtp": 96.0,
+  "volatility": "medium",
+  "maxWin": 5000,
+  "releaseDate": "2026-12-15",
+  "winType": "Cluster pays",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins"
+  ],
+  "themes": [
+    "fantasy",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Lunar Zone",
+      "description": "The 2x Lunar Zone covers the centre 2x2 area, multiplies any win touching it and increases by 1x after every cascade."
+    },
+    {
+      "name": "Full Moon symbol",
+      "description": "Landing inside the Lunar Zone, it expands the zone across the entire grid for the rest of the spin and transforms into a Wild."
+    },
+    {
+      "name": "Brightside Blessing",
+      "description": "3 FS award 10 free spins where the Lunar Zone moves and Night Bloom symbols can increase its multiplier."
+    },
+    {
+      "name": "Darkside Destiny",
+      "description": "4 FS award 10 free spins with a 3x3 Lunar Zone and a Wild Booster symbol that can add Wild symbols."
+    }
+  ],
+  "review": "Eclipse Princess is a Hacksaw Gaming slot about twin sisters Diana and Amaya, one of light and one of dark, dancing toward the Lunar Palace under a changing moon, and the free demo on this page lets you watch the Lunar Zone build its multiplier before you play for real.\n\nWins pay in clusters and the game uses cascades, though Hacksaw's page does not print the grid size, so we store none. The centre 2x2 area of the grid is the Lunar Zone, which starts each spin at 2x. Any win touching the zone is multiplied by it. The multiplier rises by 1x after every cascade and also grows for each winning symbol inside the zone, then resets on the next spin.\n\nThe Full Moon symbol is the one to watch. If it lands inside the Lunar Zone, the zone expands across the entire grid for the rest of the spin and the Full Moon turns into a Wild. If it lands outside the zone, it is a non-paying symbol and does nothing.\n\nThree or more FS symbols landing together in the base game trigger one of two bonus games. Three start Brightside Blessing, 10 free spins in which the Lunar Zone moves and Night Bloom symbols can push its multiplier higher. Four start Darkside Destiny, 10 free spins with a larger 3x3 Lunar Zone and a Wild Booster symbol that can add Wilds. The page does not mention a bonus buy.\n\nHacksaw rates the volatility 3 out of 5 and prints a 5,000x max win. The top RTP version is 96%, and the page also lists 94%, 92% and 86% versions, so check the game's info screen before real-money play. The release date is given as 15 December 2026.\n\nIt suits players who want a mid-volatility cluster game in which one small area of the grid does the multiplying. It does not suit anyone chasing the studio's biggest ceilings.\n\n[Dusk Princess](/slots/hacksaw-gaming/dusk-princess) and [Rainbow Princess](/slots/hacksaw-gaming/rainbow-princess) are the closest siblings on the site: both are cluster games with cascades, and both carry a stored 10,000x max win, double this one's.\n\nThe honest downside is the ceiling: 5,000x is modest next to those two, and the page does not say how much each winning symbol adds to the zone or how high the multiplier can go.",
+  "demoUrl": "https://static-live.hacksawgaming.com/2830/{version}/index.html?language=en&channel=desktop&gameid=2830&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
+  "pros": [
+    "Lunar Zone multiplier starts at 2x and rises by 1x with every cascade",
+    "A Full Moon inside the zone spreads it across the whole grid and turns Wild",
+    "Two 10-spin bonus games that change how the Lunar Zone behaves",
+    "Volatility 3 out of 5, per Hacksaw's game data",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "5,000x max win is half the stored ceiling of Dusk Princess and Rainbow Princess",
+    "A Full Moon outside the Lunar Zone is a non-paying symbol",
+    "Lunar Zone multiplier resets on the next spin",
+    "RTP versions go as low as 86%"
+  ],
+  "image": "/thumbs/hacksaw-gaming/eclipse-princess.webp",
+  "related": [
+    "dusk-princess",
+    "rainbow-princess",
+    "sun-princess"
+  ],
+  "sources": [
+    "https://www.hacksawgaming.com/games/eclipse-princess"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "rtpVariants": [
+    94.0,
+    92.0,
+    86.0
+  ]
+}

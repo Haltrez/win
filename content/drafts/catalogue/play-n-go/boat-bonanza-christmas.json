@@ -1,0 +1,66 @@
+{
+  "slug": "boat-bonanza-christmas",
+  "name": "Boat Bonanza Christmas",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-11-19",
+  "releaseDatePrecision": "day",
+  "reels": "5x4",
+  "mechanics": [
+    "money-collect",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "fishing"
+  ],
+  "features": [
+    {
+      "name": "Festive Fishing Boats",
+      "description": "Two randomly activated boats scoop up any Instant Win fish from the reel directly beneath them."
+    },
+    {
+      "name": "Mega Catch Feature",
+      "description": "When both boats land on the same reel, all Instant Win fish symbols on the reels are collected."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Scatters unlock Free Spins, where the boats remain active throughout each spin."
+    },
+    {
+      "name": "Mega Catch Multiplier",
+      "description": "In Free Spins, a boat catching the Swordfish raises the Mega Catch Multiplier meter, awarding extra multipliers and more Free Spins."
+    }
+  ],
+  "review": "Boat Bonanza Christmas is a Play'n GO slot that takes two festively decorated fishing boats out onto icy winter waters, and the free demo on this page runs the full game, so you can watch the boats cast their nets before you play for money.\n\nThe game plays on 5x4 reels filled with wintery symbols, including baubles of marine creatures. Play'n GO's page says you match symbols across the reels but doesn't give the number of paylines, so the demo's paytable is the place to check how wins are counted.\n\nThe feature that defines the game sits above the reels. Two holiday-themed fishing boats are activated at random, and an active boat scoops up any Instant Win fish from the reel directly beneath it. When both boats land on the same reel, the Mega Catch Feature starts and sweeps up every Instant Win fish symbol on the reels.\n\nThree or more Scatter symbols unlock the Free Spins round. Here the boats remain active on every spin, and the Mega Catch Feature can trigger again whenever both boats share a reel, adding all Catch Symbol values to the round's total. The Swordfish appears only in Free Spins. If a boat catches it, the Mega Catch Multiplier meter above the reels increases, awarding extra multipliers and more Free Spins. The page doesn't say how many free spins the round starts with or how high the multiplier meter goes.\n\nPlay'n GO's page doesn't publish an RTP, a volatility rating or a maximum win for this game; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like collect-style fishing games and want the collecting to happen in the base game too. It is a weaker fit for anyone who dislikes seasonal dressing or wants published figures for the bonus.\n\n[Bigger Bass Blizzard – Christmas Catch](/slots/pragmatic-play/bigger-bass-blizzard-christmas-catch) from Pragmatic Play is a winter fishing game on the same 5x4 grid size, where fisherman wilds collect fish values only during free spins. [Christmas Big Bass Bonanza](/slots/pragmatic-play/christmas-big-bass-bonanza) does the same on a 5x3 grid with 10 paylines.\n\nThe honest downside is position: fish pay through the boats, so an Instant Win fish on a reel with no active boat above it is left behind unless a Mega Catch lands.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=xmasboatbonanza&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Two boats collect Instant Win fish in the base game as well as in Free Spins",
+    "Mega Catch sweeps up every Instant Win fish when both boats share a reel",
+    "Boats stay active on every free spin",
+    "Swordfish raises the Mega Catch Multiplier and adds Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Boats activate at random in the base game",
+    "Official page doesn't state the number of free spins or the multiplier values",
+    "Number of paylines isn't stated on the official page"
+  ],
+  "image": "/thumbs/play-n-go/boat-bonanza-christmas.webp",
+  "related": [
+    "bigger-bass-blizzard-christmas-catch",
+    "christmas-big-bass-bonanza",
+    "big-bass-bonanza"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/boat-bonanza-christmas"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

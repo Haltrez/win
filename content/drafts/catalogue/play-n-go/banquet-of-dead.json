@@ -1,0 +1,68 @@
+{
+  "slug": "banquet-of-dead",
+  "name": "Banquet of Dead",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-03-07",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-symbols",
+    "gamble"
+  ],
+  "themes": [
+    "egypt",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Seven spins with a randomly chosen special Expanding Symbol, re-triggered by three or more Scatter symbols for three additional spins, up to 25."
+    },
+    {
+      "name": "Expanding Symbols",
+      "description": "With two high-paying or three low-paying special symbols on the reels, the special symbol expands to cover all three positions after regular wins are paid."
+    },
+    {
+      "name": "Symbol Removal",
+      "description": "Each time the expansion is activated, the lowest-valued symbol is removed from the reels before the next spin."
+    },
+    {
+      "name": "Gamble Round",
+      "description": "Guess a card's colour to multiply a win or its suit to quadruple it, up to five times in a row and a maximum of 2500 coins."
+    }
+  ],
+  "review": "Banquet of Dead is a Play'n GO slot set in the tomb of Queen Nitocris, and the free demo on this page runs the full game, so you can watch the Symbol Removal feature thin out the reels before you play for money.\n\nIt is a new entry in the studio's Dead series, with 10 paylines and standard wins from three or more symbols. Play'n GO's page doesn't state the grid size, though it describes a symbol expanding over all three positions on a reel.\n\nThe Free Spins follow the series formula. A regular paying symbol, never the Scatter, is chosen at random to act as the special Expanding Symbol. Seven spins are given, and three or more Scatter symbols re-trigger the round with three additional spins, up to 25. The expansion needs two high-paying or three low-paying special symbols on the reels. After regular wins have been awarded, the special symbol expands to cover its reels, and expanded symbols can pay with gaps between them.\n\nSymbol Removal is the new idea. Each time the expansion is activated, the lowest-valued symbol is removed from the reels before the next spin, and this continues until all the smaller symbols have gone. If the symbol removed is the current special symbol, a new one is selected at random from those that remain. The background changes to match each level of removal.\n\nAn optional Gamble round lets you guess a card's colour to multiply a win, or its suit to quadruple it, up to five times in a row and to a maximum of 2500 coins. The page doesn't say how many Scatters trigger the Free Spins in the first place.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who know book-style games and want a bonus that improves as it goes. It is a weaker fit for anyone who wants a busy base game.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the original, with ten free spins and one expanding symbol fixed for the round. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) adds extra expanding symbols for bigger triggers.\n\nThe honest downside is the short bonus: seven spins is not long for the removal feature to work through the smaller symbols, so much depends on re-triggers.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=banquetofdead&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Symbol Removal strips out the lowest-valued symbol each time the expansion is activated",
+    "Expanding special symbol pays with gaps between reels",
+    "Re-triggers add three Free Spins, up to 25",
+    "Optional Gamble round on any win",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Free Spins start with only seven spins",
+    "Official page doesn't say how the Free Spins are triggered",
+    "Gamble wins are limited to a maximum of 2500 coins"
+  ],
+  "image": "/thumbs/play-n-go/banquet-of-dead.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "book-of-hidden-tombs"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/banquet-of-dead"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "10 paylines"
+}

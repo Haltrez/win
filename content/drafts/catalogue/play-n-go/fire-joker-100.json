@@ -1,0 +1,56 @@
+{
+  "slug": "fire-joker-100",
+  "name": "Fire Joker 100",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-05-29",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "classic",
+    "fruit"
+  ],
+  "features": [
+    {
+      "name": "Re-Spin of Fire",
+      "description": "When two reels are stacked with the same symbol and no win lands, the third reel is given a re-spin."
+    },
+    {
+      "name": "Wheel of Fire",
+      "description": "All three reels stacked with the same symbol spin a multiplier wheel that can boost the win by up to x100."
+    }
+  ],
+  "review": "Fire Joker 100 is a Play'n GO slot that brings the grinning Fire Joker back to a set of classic fruits and stacked symbols, and the free demo on this page runs the full game, so you can see the re-spin and the multiplier wheel before you play for money.\n\nPlay'n GO presents it as a hotter take on the original: the same blazing backdrop and signature stacked symbols, now with a reworked reel of multipliers and a re-spin mechanic. The feature text refers to three reels throughout, but the page never states the number of rows or how many lines pay, so the demo's paytable is the place to confirm the layout.\n\nTwo features carry the game. Re-Spin of Fire steps in when two reels are stacked with the same symbol and no win lands: the third reel is given a re-spin. The page adds one detail for the case where two reels are eligible, saying the higher-value symbol holds while the other reel gets the re-spin. Wheel of Fire triggers when all three reels are stacked with the same symbol. The Joker then spins a multiplier wheel that can boost that win by up to 100x.\n\nThe official page mentions no free spins, no scatter and no bonus buy, and it doesn't list the other values on the wheel. Play'n GO's page doesn't publish an RTP, a volatility rating or a maximum win for this game; the game's own info screen shows the RTP of the version you are playing. The 100x belongs to the wheel alone and is not a stated ceiling for the game.\n\nIt suits players who like quick three-reel games where the result is clear the moment the reels stop. It is a weaker fit for anyone who wants free spins, a long bonus round or a long build-up.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the original on a 3x3 grid, with the same pair of features but a wheel that goes up to 10x and an 800x maximum win in our listing. [Joker X Love](/slots/bgaming/joker-x-love) from BGaming is another 3x3 fruit game, where a separate three-reel machine reveals the bonus multiplier.\n\nThe honest downside is that the wheel is the only route to a big result, and it needs all three reels stacked with one symbol. Until that happens the game offers ordinary wins and re-spins.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=firejoker100&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wheel of Fire can multiply a full-stack win by up to 100x",
+    "Re-Spin of Fire gives a second chance when two stacked reels miss",
+    "Only two features to learn on a simple three-reel game",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "No free spins or bonus round described on the official page",
+    "The wheel needs all three reels stacked with the same symbol",
+    "Official page doesn't state the rows or the number of paylines"
+  ],
+  "image": "/thumbs/play-n-go/fire-joker-100.webp",
+  "related": [
+    "fire-joker",
+    "joker-x-love",
+    "joker-vs-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/fire-joker-100"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

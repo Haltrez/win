@@ -1,0 +1,60 @@
+{
+  "slug": "boat-bonanza",
+  "name": "Boat Bonanza",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-10-13",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "money-collect"
+  ],
+  "themes": [
+    "fishing"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Three Scatters introduce Free Spins, where Collector Boats are randomly highlighted above the Instant Prizes and reel them to the surface."
+    },
+    {
+      "name": "Mega Catch",
+      "description": "Two highlighted boats on the same reel cast the net across the entire grid, collecting all Instant Prizes on the reels."
+    },
+    {
+      "name": "Golden Lobster",
+      "description": "Catching a Golden Lobster can multiply the total bet by x1000."
+    }
+  ],
+  "review": "Boat Bonanza is a Play'n GO slot that takes a fishing trip into choppy waters, with Collector Boats hauling up instant prizes, and the free demo on this page runs the full game, so you can see the Mega Catch before you play for money.\n\nThe official page calls it a classic online slot. It does not state the grid size, the number of paylines or how base-game wins are counted, and it describes no base-game feature, so everything below happens in the bonus.\n\nThree Scatters bring in the Free Spins. During the round, Instant Prizes lie in wait on the reels and Collector Boats above them are highlighted at random. A highlighted boat reels the prizes below it to the surface for the player to collect. If two boats land on the same reel when highlighted, the Mega Catch feature is triggered and the net is cast across the entire grid. In Mega Catch, all Instant Prizes on the reels are collected and added to the player's pot. A player who catches a Golden Lobster can multiply the total bet by x1000.\n\nThe page does not say how many Free Spins are awarded, whether they can be re-triggered, what values the Instant Prizes carry or how the Golden Lobster turns up.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The x1000 figure is the Golden Lobster prize, not a published maximum win.\n\nIt suits players who enjoy collect-style fishing games and want a twist on the usual fisherman. It is a weaker fit for anyone who wants the base game to hold their interest, since the official page describes none of it.\n\n[Big Bass Bonanza](/slots/pragmatic-play/big-bass-bonanza) is the benchmark for the genre, a 5x3 game where a fisherman wild collects every fish value on screen during free spins. [Big Boat Big Catch](/slots/bgaming/big-boat-big-catch) uses the same fisherman-and-fish idea on a 5x4 layout. Boat Bonanza swaps the fisherman for boats that sit above the reels, and adds a whole-grid collect as its top event.\n\nThe honest downside is that the collecting is confined to the Free Spins. Outside the bonus, the page gives the boats and prizes nothing to do, and inside it the grid-wide Mega Catch needs two highlighted boats on the same reel.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=boatbonanza&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Collector Boats reel in Instant Prizes during Free Spins",
+    "Mega Catch collects every Instant Prize on the grid",
+    "Golden Lobster can multiply the total bet by x1000",
+    "A different take on the fishing-collect format",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Number of Free Spins is not stated on the official page",
+    "No base-game feature is described",
+    "Mega Catch needs two highlighted boats on the same reel",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/boat-bonanza.webp",
+  "related": [
+    "big-bass-bonanza",
+    "big-boat-big-catch",
+    "fishin-frenzy"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/boat-bonanza"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

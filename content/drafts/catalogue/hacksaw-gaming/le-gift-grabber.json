@@ -1,0 +1,72 @@
+{
+  "slug": "le-gift-grabber",
+  "name": "Le Gift Grabber",
+  "provider": "hacksaw-gaming",
+  "rtp": 96.0,
+  "volatility": "medium",
+  "maxWin": 15000,
+  "releaseDate": "2026-11-26",
+  "winType": "Cluster pays",
+  "mechanics": [
+    "cluster-pays",
+    "money-collect",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "crime"
+  ],
+  "features": [
+    {
+      "name": "Golden Squares",
+      "description": "If a Rainbow is present, Golden Squares reveal Coins, Clovers, Santa Sacks or Global Santa Sacks."
+    },
+    {
+      "name": "Santa Sacks",
+      "description": "Santa Sacks collect prizes within a 3x3 area, and Global Santa Sacks collect them across the entire grid."
+    },
+    {
+      "name": "Epic Rainbow",
+      "description": "Reveals Special symbols on all positions on the grid, activating them the same way as a Rainbow."
+    },
+    {
+      "name": "Three bonus games",
+      "description": "3 FS award 8 free spins, while 4 or 5 FS award 10 free spins in Sticky Fingers or the hidden epic bonus Christmas Cave Rave."
+    }
+  ],
+  "review": "Le Gift Grabber is a Christmas Eve slot from Hacksaw Gaming about a thief in elf clothes who comes down the chimney with a claw grabber, and the free demo on this page lets you watch its Golden Squares reveal their prizes before you play for real.\n\nWins pay in clusters; the page does not print the grid size, so we store none. Winning positions turn into glowing Golden Squares. If a Rainbow symbol is present, the squares reveal Coins, Clovers, Santa Sacks or Global Santa Sacks. Coins award cash prizes, and Clovers boost nearby Coins or all Coins. A Santa Sack collects the prizes within a 3x3 area, while a Global Santa Sack collects them across the entire grid. An Epic Rainbow goes further: it reveals Special symbols on every position, then activates them the same way a Rainbow does.\n\nThree or more FS symbols landing together trigger one of three bonus games. According to the page, three FS give Naughty by Night with 8 free spins, four give Sticky Fingers with 10, and five give the hidden epic bonus, Christmas Cave Rave, also with 10. No bonus buy is mentioned.\n\nHacksaw rates the volatility 3 out of 5 and prints a 15,000x max win. The top RTP version is 96%, with 94%, 92% and 86% versions also listed, so check the info screen before real-money play. The release date is given as 26 November 2026.\n\nIt suits players who know the Le games and enjoy collect mechanics where a single Rainbow sets off several payouts. It does not suit anyone who wants a plain reel game.\n\n[Le Santa](/slots/hacksaw-gaming/le-santa) is the earlier Christmas entry, with Santa Sacks and Jackpot Boxes. [Le Fisherman](/slots/hacksaw-gaming/le-fisherman) is closer in structure: its Buckets and Global Buckets collect across a 3x3 area or the whole grid, and its stored max win is the same 15,000x.\n\nThe honest downside is the official bonus text. It describes an Ice Bar that awards extra spins and minimum Fisherman Multipliers, Ice Marlins that stay active once activated, and a Fisherman and Marlin on every spin of Christmas Cave Rave. None of those terms appear in the feature list, and they read like wording carried over from a fishing game, so treat the bonus details as unconfirmed until you have seen them in the demo.",
+  "demoUrl": "https://static-live.hacksawgaming.com/2811/{version}/index.html?language=en&channel=desktop&gameid=2811&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
+  "pros": [
+    "Santa Sacks collect prizes in a 3x3 area and Global Santa Sacks across the whole grid",
+    "Epic Rainbow reveals Special symbols on every position",
+    "Three bonus games, from three, four or five FS symbols",
+    "15,000x max win at 3 out of 5 volatility, per Hacksaw's game data",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official bonus descriptions use fishing terms that do not match the game",
+    "Golden Squares reveal nothing unless a Rainbow is present",
+    "Coin values are not listed on the official page",
+    "RTP versions go as low as 86%"
+  ],
+  "image": "/thumbs/hacksaw-gaming/le-gift-grabber.webp",
+  "related": [
+    "le-santa",
+    "le-fisherman",
+    "le-prechaun",
+    "le-bandit"
+  ],
+  "sources": [
+    "https://www.hacksawgaming.com/games/le-gift-grabber"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "rtpVariants": [
+    94.0,
+    92.0,
+    86.0
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "lead-for-lunch",
+  "name": "Lead for Lunch",
+  "provider": "hacksaw-gaming",
+  "rtp": 96.27,
+  "volatility": "very-high",
+  "maxWin": 10000,
+  "releaseDate": "2026-07-23",
+  "winType": null,
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "cascades",
+    "free-spins"
+  ],
+  "themes": [
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Chambers",
+      "description": "Poker Chips activate when a win is on the grid, triggering the chamber above their reel to reveal a number between 1 and 9."
+    },
+    {
+      "name": "Poker Chip Wilds",
+      "description": "Activated Poker Chip symbols transform into Wilds."
+    },
+    {
+      "name": "Draw or Die",
+      "description": "3 FS award 8 free spins with an increased chance of landing Poker Chip symbols."
+    },
+    {
+      "name": "No Aim, No Fame",
+      "description": "4 FS award 10 free spins with 1 Poker Chip symbol landing on every spin."
+    }
+  ],
+  "review": "Lead for Lunch is a Hacksaw Gaming slot set in a one-street western town under the midday sun, where every spin is framed as a duel, and the free demo on this page lets you see how the Multiplier Chambers combine before you play for real.\n\nIt is a paylines game; the official page prints neither the line count nor the grid size, so we store neither. The key symbol is the Poker Chip. When a win is on the grid, Poker Chips activate: each one triggers the Multiplier Chamber above its reel and then transforms into a Wild. An activated chamber reveals a number between 1 and 9 and stays active during Row Cascades. Once all Row Cascades are complete, wins are multiplied by what the page calls the combined number formed by consecutive active chambers. That wording suggests neighbouring chambers are read together as one number instead of being added up, but the page gives no worked example.\n\nThree or more FS symbols landing together trigger one of two bonus games. Three FS start Draw or Die, 8 free spins with an increased chance of landing Poker Chip symbols. Four FS start No Aim, No Fame, 10 free spins in which one Poker Chip symbol lands on every spin. The page does not mention a bonus buy.\n\nHacksaw rates the volatility 5 out of 5, the top of its scale, and prints a 10,000x max win. The top RTP version is 96.27%, and the page also lists 94.39%, 92.18% and 86.28% versions, so check the info screen before real-money play. The release date is given as 23 July 2026.\n\nIt suits players who are comfortable with the studio's highest volatility rating and want a multiplier built from several reels at once. It does not suit anyone looking for steady, smaller wins.\n\n[Duel at Dawn](/slots/hacksaw-gaming/duel-at-dawn) is the nearest western sibling, a 5x5 payline game where duelling wild reels carry the multipliers and the stored max win is 15,000x. [Wanted Dead or a Wild](/slots/hacksaw-gaming/wanted-dead-or-a-wild) is the older classic, with three bonuses to this game's two.\n\nThe honest downside is that, as the page describes it, a Poker Chip only activates when a win is already on the grid, and the Row Cascade rules are left unexplained.",
+  "demoUrl": "https://static-live.hacksawgaming.com/2395/{version}/index.html?language=en&channel=desktop&gameid=2395&mode=2&token=demo&currency=EUR&partner=demo&env=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi&realmoneyenv=https%3A%2F%2Frgs-demo.hacksawgaming.com%2Fapi",
+  "pros": [
+    "Multiplier Chambers reveal numbers from 1 to 9 and combine into one final win multiplier",
+    "Activated Poker Chips transform into Wilds",
+    "No Aim, No Fame lands one Poker Chip on every free spin",
+    "10,000x max win, per Hacksaw's game data",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Volatility 5 out of 5, the top of Hacksaw's scale",
+    "Poker Chips only activate when a win is on the grid",
+    "Row Cascades and the combined-number rule are not fully explained on the official page",
+    "RTP versions go as low as 86.28%"
+  ],
+  "image": "/thumbs/hacksaw-gaming/lead-for-lunch.webp",
+  "related": [
+    "duel-at-dawn",
+    "wanted-dead-or-a-wild",
+    "bullets-and-bounty",
+    "le-cowboy"
+  ],
+  "sources": [
+    "https://www.hacksawgaming.com/games/lead-for-lunch"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-18",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "rtpVariants": [
+    94.39,
+    92.18,
+    86.28
+  ]
+}

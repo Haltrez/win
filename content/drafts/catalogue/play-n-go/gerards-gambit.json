@@ -1,0 +1,69 @@
+{
+  "slug": "gerards-gambit",
+  "name": "Gerard's Gambit",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-04-27",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "respins",
+    "sticky-wilds",
+    "free-spins",
+    "multipliers",
+    "gamble",
+    "grid-expansion"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Expanding Reel",
+      "description": "The reel starts as a 3x1 with one payline and grows to 3x2 at Level 3, 3x3 at Level 5, 4x3 at Level 7 and 5x3 at Level 9."
+    },
+    {
+      "name": "Re-Spins",
+      "description": "From Level 3, landing 2 Wilds triggers a Re-Spin with those Wilds sticky, and from Level 4 another Wild re-triggers it."
+    },
+    {
+      "name": "Free Spins",
+      "description": "On Levels 6, 8 and 10, Free Spin Scatters award five Free Spins in which every Wild that lands is sticky and each extra Scatter adds one spin."
+    },
+    {
+      "name": "Gamble",
+      "description": "Winning spins can be gambled on a Multiplier Wheel up to x10, a Hi-lo card game or a Coin Flip up to x8."
+    }
+  ],
+  "review": "Gerard's Gambit is a Play'n GO slot that follows Gerard Wilde, the black sheep of the Wilde family, through ten levels on a reel set that grows as you progress, and the free demo on this page runs the full game, so you can see the level system before you play for money.\n\nThe adventure runs from the dunes of Egypt to the lost temples of the Mexican rainforests, but the structure is the real hook. You start on Level 1 with a 3x1 reel and one payline, and each completed level brings new targets, symbols and bonus features. Every two levels the reel expands: 3x2 at Level 3, 3x3 at Level 5, 4x3 at Level 7 and finally 5x3 at Level 9. Paylines are added along the way, though the page gives neither their number nor the level objectives.\n\nFeatures unlock in steps. From Level 3, two Wilds trigger a Re-Spin in which those Wilds are sticky, and from Level 4 another Wild re-triggers it. On Levels 5, 7 and 9 the Bonus Scatters are active: one on reel 2 awards an x20 bet payout at Level 5, a second on reel 3 can offer x60 at Level 7, and a third takes the potential to x100 at Level 9. Levels 6, 8 and 10 swap them for Free Spin Scatters. Five Free Spins need one Scatter on Level 6, two on Level 8 and three on Level 10; every Wild that lands is sticky, and each extra Scatter adds one spin.\n\nAny winning spin can be gambled three ways: a Multiplier Wheel with x2, x4, x6, x8 or x10, a Hi-lo card game worth x2 then x4, or a Coin Flip up to x8.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The x100 figure belongs to the Level 9 Bonus Scatters, not the whole game.\n\nIt suits players who want a sense of progression, and the page pitches the early levels at beginners. Anyone who wants every feature from the first spin should look at [Book of Dead](/slots/play-n-go/book-of-dead), where Rich Wilde gets a fixed 5x3 layout and an expanding-symbol free spins round.\n\nThe honest downside is the slow start: one row and one payline at Level 1, no Re-Spins until Level 3 and no Free Spins until Level 6.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=gerardsgambit&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Ten levels that add symbols, paylines and features as you progress",
+    "Reel grows from 3x1 at Level 1 to 5x3 at Level 9",
+    "Sticky Wilds in both the Re-Spins and the Free Spins",
+    "Three gamble games with multipliers up to x10",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Starts on a single row with one payline",
+    "Free Spins are not available before Level 6",
+    "Level objectives and payline counts are not listed on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/gerards-gambit.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "gonzos-quest"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/gerards-gambit"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

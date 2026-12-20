@@ -1,0 +1,71 @@
+{
+  "slug": "gemix-100",
+  "name": "Gemix 100",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-08-29",
+  "releaseDatePrecision": "day",
+  "reels": "7x7",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "progressive-multiplier",
+    "reel-modifiers",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "gems",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Cluster wins",
+      "description": "Winning clusters of five or more gemstones pay on the 7x7 grid."
+    },
+    {
+      "name": "Crystal Charge",
+      "description": "Wins fill the Crystal Charge Meter, and at 25 symbols it unleashes Nova Blast, Crystal Warp, Light Beam or Chain Lightning."
+    },
+    {
+      "name": "Win Multiplier",
+      "description": "Every win adds to the Win Multiplier for that round, which can reach 100x and resets on a new spin."
+    },
+    {
+      "name": "World Wilds",
+      "description": "On non-winning rounds the Miner can add up to 10 Wilds, the Princess can spread Wilds from edge to edge and the Wizard can create up to four Sticky Wilds."
+    }
+  ],
+  "review": "Gemix 100 is a Play'n GO slot played on a 7x7 grid of gemstones, and the free demo on this page runs the full game, so you can watch the Win Multiplier climb before you play for money.\n\nThe setting is the GEMIX Kingdom, with the Wizard, the Miner and the Princess returning as hosts. There are no paylines: a win is a cluster of five or more gemstones. Winning symbols are destroyed and new ones drop onto the grid, so one spin can produce a run of wins.\n\nThat matters because of the Win Multiplier. Every win in a round adds to it, it resets when a new spin starts, and Play'n GO says it can reach 100x. A pattern also appears behind the symbols on each spin, and every winning symbol destroyed above a pattern square lights that square up. Light the whole pattern before the round ends and the Win Multiplier rises by 5x and the game shifts to a new world.\n\nThe Crystal Charge Meter fills by the number of gems in each winning cluster. At 25 symbols it releases one of four features: Nova Blast, Crystal Warp, Light Beam or Chain Lightning, each of which destroys or transforms symbols in its own way. If the meter reaches 35 before a feature is triggered, the round Supercharges and the multiplier for all wins is doubled.\n\nEach world has its own World Wilds, which have a chance to appear on non-winning rounds. The Miner can dig up to 10 Wilds onto the grid, the Princess spreads Wilds from edge to edge, and the Wizard creates up to four Sticky Wilds.\n\nThe page describes no free spins round. Play'n GO's page doesn't publish an RTP, a volatility rating or a maximum win for this game; the game's own info screen shows the RTP of the version you are playing. The 100x is a multiplier limit, not a stated top win.\n\nIt suits players who like busy grids where everything builds inside one spin. It is a weaker fit for anyone who wants a separate bonus round.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the closest sibling, another Play'n GO 7x7 cluster grid built around charging a meter. [Moon Princess](/slots/play-n-go/moon-princess) uses a smaller 5x5 grid and adds free spins.\n\nThe honest downside is that the multiplier resets on every new spin, so nothing carries over.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=gemix100&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Win Multiplier builds with every win in a round and can reach 100x",
+    "Four Crystal Charge features release when the meter reaches 25 symbols",
+    "Clearing the pattern adds 5x to the Win Multiplier and changes world",
+    "World Wilds have a chance to appear on non-winning rounds",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Win Multiplier resets on every new spin",
+    "No free spins round described on the official page",
+    "Several overlapping meters and features to follow"
+  ],
+  "image": "/thumbs/play-n-go/gemix-100.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "rise-of-olympus",
+    "crystal-clusters"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/gemix-100"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

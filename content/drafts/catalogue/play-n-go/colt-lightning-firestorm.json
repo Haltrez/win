@@ -1,0 +1,64 @@
+{
+  "slug": "colt-lightning-firestorm",
+  "name": "Colt Lightning Firestorm",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-05-23",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "grid-expansion",
+    "reel-modifiers",
+    "multipliers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Wild Lightning Blaze",
+      "description": "A Horseshoe symbol on the third reel ignites 3-20 Fire Frames that transform standard symbols into high-paying variants."
+    },
+    {
+      "name": "Blazing Fire Free Spins",
+      "description": "The game area expands to a 5x5 layout with Fire Colt symbols that double rewards, and all Fire Frames ignite on the final spin."
+    },
+    {
+      "name": "Instant Prizes",
+      "description": "Landing three Scatter symbols can trigger an Instant Prize, which the official page gives as x200 your max bet."
+    }
+  ],
+  "review": "Colt Lightning Firestorm is a Play'n GO slot about a storm-charged wild horse, and the free demo on this page runs the full game, so you can see the Fire Frames ignite before you play for money.\n\nPlay'n GO bills it as the sequel to Colt Lightning, released the year before. The official page says the base game has 1024 payways, a ways-to-win setup in place of fixed paylines. It does not state the size of the base grid.\n\nThe base-game feature is Wild Lightning Blaze. A Horseshoe symbol landing on the third reel triggers it, and the Super Colt then ignites between 3 and 20 Fire Frames across the game, transforming standard symbols into high-paying variants. Separately, landing three Scatter symbols can trigger an Instant Prize, which the page gives as x200 \"your max bet\", an odd phrase that the game's paytable should clear up.\n\nIn Blazing Fire Free Spins the game area expands to a 5x5 layout and reveals Fire Colt symbols that double your rewards. Each scatter that lands awards extra spins, and Horseshoes can create up to four Fire Frames. All the frames ignite on the final spin, so the round is built around one closing payoff. The page doesn't say how the free spins are triggered, how many you start with or how many ways the 5x5 layout has.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like ways games where a feature can arrive on an ordinary spin and who enjoy a bonus that saves its biggest moment for the end. It is a weaker fit for anyone who wants steady line wins or a multiplier that climbs spin by spin.\n\n[Buffalo Rush](/slots/advantplay/buffalo-rush) is the closest match on the site, another animal slot with 1,024 ways on a 5x4 layout, built around an expanding symbol and multiplier wilds in place of frames. [Mustang Gold](/slots/pragmatic-play/mustang-gold) keeps the horses but swaps the storm for a simple collect mechanic and a jackpot reveal.\n\nThe honest downside is that the free spins lean on their last spin: as the page describes it, the Fire Frames ignite only at the end, so a round that gathers few frames has little to fall back on.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=coltlightningfirestorm&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Horseshoe on the third reel ignites 3-20 Fire Frames in the base game",
+    "Free spins expand the game area to a 5x5 layout",
+    "Fire Colt symbols double rewards during free spins",
+    "1024 payways in the base game",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Fire Frames in free spins ignite only on the final spin",
+    "Official page doesn't state the base grid or how free spins are triggered",
+    "Instant Prize wording (x200 \"your max bet\") is unclear"
+  ],
+  "image": "/thumbs/play-n-go/colt-lightning-firestorm.webp",
+  "related": [
+    "buffalo-rush",
+    "mustang-gold",
+    "wolf-gold"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/colt-lightning-firestorm"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "1024 ways"
+}
