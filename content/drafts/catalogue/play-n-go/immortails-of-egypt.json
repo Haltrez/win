@@ -1,0 +1,64 @@
+{
+  "slug": "immortails-of-egypt",
+  "name": "ImmorTails of Egypt",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-09-22",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "expanding-wilds",
+    "free-spins",
+    "multipliers",
+    "grid-expansion"
+  ],
+  "themes": [
+    "egypt",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Kitten transformations",
+      "description": "Meters above Bastet, Sekhmet and Mafdet show how many kittens are about to be transformed into Expanding Wilds, up to all five reels."
+    },
+    {
+      "name": "Free Spins",
+      "description": "The reels expand from 5x3 to 5x4 during the Free Spins."
+    },
+    {
+      "name": "Treasure chest Multiplier",
+      "description": "A Multiplier shown as a locked treasure chest applies in the Free Spins and bursts open when wins are achieved."
+    }
+  ],
+  "review": "ImmorTails of Egypt is a Play'n GO slot that puts three kittens named after Egyptian deities up against the serpent Apep, and the free demo on this page runs the full game, so you can watch the kittens grow into Expanding Wilds before you play for money.\n\nBastet, Sekhmet and Mafdet are the stars, each able to harness the power of the deity they are named after, with Apep trying to steal their treasures. The grid is 5x3 in the base game, and the official page does not state the number of paylines or how wins are formed, so the demo's paytable is the place to check that.\n\nThe main feature is symbol transformation. The three cats sit at the top of the grid with meters above them, so you can see how close each is to transforming its kittens into Expanding Wilds. The page says it is possible to have all five reels covered by Expanding Wilds, which is the top end of the feature. The conflict between the snake and the kittens plays out on the grid with animated scuffles.\n\nDuring the Free Spins the reels expand from 5x3 to 5x4, and a Multiplier is applied, shown as a locked treasure chest that bursts open when wins land. The page does not say what triggers the Free Spins, how many spins are awarded, what the Multiplier values are or how the meters fill. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a feature they can watch building across spins, and anyone who wants an Egyptian theme played for laughs. It is a weaker fit for players who want to know the bonus trigger before they start, because this page never gives it.\n\n[Cleocatra](/slots/pragmatic-play/cleocatra) is the other cat-queen Egyptian game on the site, a line slot with a listed 5,000x maximum win whose sticky-wild free spins run for 8, 12 or 16 spins. [Book of Dead](/slots/play-n-go/book-of-dead) is Play'n GO's own Egyptian benchmark, a 5x3 ten-payline game with a listed 5,000x maximum win and a single expanding symbol.\n\nThe honest downside is that the official description is almost entirely about presentation: the meters, the scuffles and the chest are described, but the rules behind them, from the trigger to the multiplier values, are not.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=immortails&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Meters above the three cats show progress towards Expanding Wild transformations",
+    "All five reels can be covered by Expanding Wilds",
+    "Reels expand from 5x3 to 5x4 in the Free Spins with a Multiplier applied",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page never says what triggers the Free Spins or how many there are",
+    "No Multiplier values stated",
+    "No paylines or ways stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/immortails-of-egypt.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "cleocatra",
+    "book-of-cats"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/immortails-of-egypt"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

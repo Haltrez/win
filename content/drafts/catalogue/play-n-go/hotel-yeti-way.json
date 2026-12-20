@@ -1,0 +1,68 @@
+{
+  "slug": "hotel-yeti-way",
+  "name": "Hotel Yeti-Way",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": 30000,
+  "releaseDate": "2021-07-15",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "multipliers",
+    "sticky-wilds",
+    "respins"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Dynamic Payways",
+      "description": "4,096 payways in the base game that players can push to 262,144 as symbols split."
+    },
+    {
+      "name": "Bungee Jumping",
+      "description": "A Free Spins feature that increases the chance of getting four Stacked Wilds."
+    },
+    {
+      "name": "Surfing",
+      "description": "Up to eight Wilds are added to the grid with each surf during Free Spins."
+    },
+    {
+      "name": "Scuba Diving",
+      "description": "Sharks stick on the reels and award further re-spins."
+    }
+  ],
+  "review": "Hotel Yeti-Way is a Play'n GO slot that sends the abominable snowman on a beach holiday, and the free demo on this page runs the full game, so you can see the payways split before you play for money.\n\nThe yeti has packed his bags for a sunny island of bungee jumping, scuba diving and lounging by the pool. Play'n GO calls it a dynamic payways game: there are 4,096 payways in the base game, and as symbols split the count can climb to 262,144. The page says players have the chance to win up to 30,000x their bet, which is the one hard figure it prints. It gives no grid size and doesn't explain what makes a symbol split or how the ways are counted.\n\nThe bonus is a Free Spins round with three features to unlock on the reels, and payway Multipliers are active on every free spin. Bungee Jumping increases the chance of getting four Stacked Wilds. Surfing adds up to eight Wilds to the grid with each surf. Scuba Diving puts sharks on the reels, where they stick and award further re-spins.\n\nThat is the whole official description. The page doesn't say how the Free Spins are triggered, how many spins you get, how the three features are unlocked, or what the payway Multipliers are worth, so the demo is the only way to learn how the round is reached. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like high ways counts and don't mind discovering the rules in play. It is a weaker fit for anyone who wants to read how a bonus works before trying it, because this page gives less detail than most Play'n GO releases.\n\n[Ice Ice Yeti](/slots/nolimit-city/ice-ice-yeti) is the other yeti on the site, a 5x7 grid that opens up as ice blocks break and reaches 16,807 ways, with a listed 8,820x maximum. [Yeti Quest](/slots/pragmatic-play/yeti-quest) is a simpler 5x3 payline game with multiplier symbols.\n\nThe honest downside is the thinness of the official information: with no stated trigger or spin count for the bonus, you can't judge from the page how the three holiday features are reached.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=hotelyetiway&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "4,096 payways in the base game rising to 262,144 as symbols split",
+    "Official page states a top win of 30,000x the bet",
+    "Payway Multipliers active on every Free Spin",
+    "Sticky sharks award further re-spins in Scuba Diving",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say how Free Spins are triggered or how many are awarded",
+    "No explanation of what makes symbols split",
+    "Grid size and multiplier values aren't given",
+    "Play'n GO's page doesn't publish RTP or volatility"
+  ],
+  "image": "/thumbs/play-n-go/hotel-yeti-way.webp",
+  "related": [
+    "ice-ice-yeti",
+    "yeti-quest",
+    "carnival-queen-reborn"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/hotel-yeti-way"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Dynamic Payways (4,096 to 262,144)"
+}

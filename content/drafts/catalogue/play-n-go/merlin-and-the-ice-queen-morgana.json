@@ -1,0 +1,63 @@
+{
+  "slug": "merlin-and-the-ice-queen-morgana",
+  "name": "Merlin and the Ice Queen Morgana",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-11-25",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "expanding-wilds",
+    "multipliers",
+    "free-spins",
+    "expanding-symbols"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Expanding Wild Multiplier",
+      "description": "Morgana is a Special Wild that can land as one, two or fully stacked symbols on a reel, and once fully stacked she activates the Multiplier."
+    },
+    {
+      "name": "Scatter Wild",
+      "description": "Merlin's staff serves as a Scatter Wild as he casts his spells across the reels."
+    },
+    {
+      "name": "Special Expanding Symbol",
+      "description": "Before Free Spins start a symbol is randomly selected to expand throughout the session whenever enough symbols for a win are present, without needing to be adjacent."
+    }
+  ],
+  "review": "Merlin and the Ice Queen Morgana is a Play'n GO slot that turns the wizard's former apprentice into a frost-bound villain, and the free demo on this page runs the full game, so you can watch Morgana's stacked wild build before you play for money.\n\nThe story has Morgana fleeing Camelot after her brother Arthur's coronation and claiming a frozen wasteland as her own. Play'n GO's page doesn't give the grid size or the number of lines; it does refer to a \"win line\", which points to a line-based game rather than ways or clusters.\n\nTwo special symbols carry the base game. Merlin's staff is a Scatter Wild, a symbol that does both jobs as he casts spells across the reels. Morgana is a Special Wild that can land as one symbol, two symbols or a fully stacked reel, and once a reel is fully stacked with her the Multiplier activates. The page calls this an Expanding Wild Multiplier but doesn't say how large the multiplier is or whether it grows.\n\nBefore the Free Spins start, one symbol is picked at random to be the Special Expanding Symbol for the whole session. It expands only when enough of that symbol are present for a win, and they don't need to be adjacent to form a win line. What the page doesn't say is how the free spins are triggered or how many you get. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like the expanding-symbol bonus of a book game but want a stacked wild and a multiplier working in the base game too. It is a weaker fit for anyone who wants to know the bonus numbers in advance.\n\nThe obvious in-house comparison is [Book of Dead](/slots/play-n-go/book-of-dead), the 5x3, ten-line Play'n GO game whose free spins also pick one random expanding symbol, with a listed 5,000x maximum win. For the Arthurian setting, [Sword of Arthur](/slots/thunderkick/sword-of-arthur) pairs expanding symbols with a rising multiplier on ten paylines, with a listed 10,000x ceiling.\n\nThe honest downside is that the multiplier depends on Morgana filling an entire reel; a single or double stack of her symbol is just a wild, so a session without a full stack leaves the headline feature idle.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=icequeenmorgana&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Morgana lands as one, two or a fully stacked Special Wild, and a full stack activates the Multiplier",
+    "Merlin's staff doubles as Scatter and Wild",
+    "A random Special Expanding Symbol is chosen for the whole Free Spins session",
+    "Expanding symbols don't need to be adjacent to form a win line",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Page doesn't say how the Free Spins are triggered or how many you get",
+    "Size of the Expanding Wild Multiplier isn't stated",
+    "Grid size and number of lines aren't on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/merlin-and-the-ice-queen-morgana.webp",
+  "related": [
+    "book-of-dead",
+    "sword-of-arthur",
+    "excalibur-unleashed",
+    "legacy-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/merlin-and-the-ice-queen-morgana"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

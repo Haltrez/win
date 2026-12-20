@@ -1,0 +1,70 @@
+{
+  "slug": "wild-falls-2",
+  "name": "Wild Falls 2",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-12-15",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "sticky-wilds",
+    "multipliers",
+    "respins",
+    "grid-expansion",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "western",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Gold Rush",
+      "description": "A randomly triggered feature that turns all Chests into Gold Chests for that spin and the following re-spins."
+    },
+    {
+      "name": "Reel extension",
+      "description": "Catching one or two chests lifts the fog and extends the reel height by one or two rows."
+    },
+    {
+      "name": "River of Gold",
+      "description": "Three Chests start free spins where Chests are Sticky Wilds that fall one space with every spin, with no fixed spin limit."
+    },
+    {
+      "name": "Super River of Gold",
+      "description": "Three Gold Chests start free spins where the sticky Gold Chests carry 2x to 5x Win Multipliers that increase up to 9x each time one falls."
+    }
+  ],
+  "review": "Wild Falls 2 is a Play'n GO slot that sends the miner and his donkey back down the Yukon River for the Klondike Gold Rush, and the free demo on this page runs the full game, so you can ride the River of Gold before you play for money.\n\nIt is the sequel to Wild Falls and keeps the mechanics of the original. The official page does not state the base grid or the number of paylines, only that the reel height grows during play, so check the demo's paytable.\n\nThe Chest is the key symbol, acting as both Wild and Scatter. The Gold Rush feature triggers at random and turns every Chest into a Gold Chest, a Win Multiplier and Scatter symbol, for that spin and its re-spins. Catching one or two Chests extends the reel height by one or two rows. Collecting more chests powers the Rapid Re-spins feature, which leads into the free spins.\n\nThree Chests send you down the River of Gold, where the Chests act as Sticky Wilds that fall one space down with every spin. Three Gold Chests send you down the Super River of Gold instead: the Gold Chests carry Win Multipliers between 2x and 5x, act as Sticky Wilds, and the multiplier increases every time a Gold Chest falls, up to 9x. In either river the number of free spins is unlimited: you keep spinning until no chests remain.\n\nThe page does not say how many re-spins the Rapid Re-spins award or how high the reels can grow. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a bonus that runs on its own momentum. It is a weaker fit for players who want a fixed spin count, because the round ends as soon as the falling Chests clear the bottom row.\n\n[Dead or Alive 2](/slots/netent/dead-or-alive-2) is the Western sticky-wild benchmark on the site, a 5x3 nine-payline game with a listed 111,111x maximum win. [Rusty & Curly](/slots/hacksaw-gaming/rusty-and-curly) is a gentler 5x4 Western with a listed 10,000x maximum win whose Wild Posters lose a heart on each respin.\n\nThe honest downside is that unlimited cuts both ways: a river feature that collects no new Chests ends once the starting ones drop off the bottom, and the page gives no average length.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=wildfalls2&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Free spins in either river feature are unlimited while chests remain on the reels",
+    "Gold Chests carry 2x to 5x Win Multipliers that increase up to 9x as they fall",
+    "Catching one or two chests extends the reel height by one or two rows",
+    "Random Gold Rush feature turns every Chest into a Gold Chest",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Round ends as soon as the falling Chests leave the reels",
+    "Official page doesn't state the base grid or paylines",
+    "Rapid Re-spins are named without a spin count",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/wild-falls-2.webp",
+  "related": [
+    "dead-or-alive-2",
+    "rusty-and-curly",
+    "gold-rush-johnny-cash",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/wild-falls-2"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "mega-don",
+  "name": "Mega Don",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-07-28",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "fishing",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Free Spins with symbol upgrades",
+      "description": "Three Scatters unlock Free Spins and symbol upgrades, and more Scatters at the trigger mean more Free Spins and upgrades."
+    },
+    {
+      "name": "Retriggers",
+      "description": "Landing more Scatters during the Free Spins unlocks Retriggers that keep adding to the symbol transformations."
+    }
+  ],
+  "review": "Mega Don is a Play'n GO slot that pits Leopard, Hammerhead and Great White sharks against each other for the ocean's spoils, and the free demo on this page runs the full game, so you can see the symbol upgrades before you play for money.\n\nThe theme is deep-sea rivalry: every shark for themself, with other predators circling. Play'n GO files it under Fishing, but there is no angler and no fishing gear in the description; the page describes a shark hunt. The official page does not state the grid, the number of paylines or how wins are formed, so the demo's paytable is the place to check those.\n\nPlay'n GO sums the game up as symbol transformation and progression. Three Scatters trigger the Free Spins and a round of symbol upgrades, and the more Scatters that land, the more Free Spins and the more upgrades you receive. Inside the round, landing more Scatters unlocks Retriggers, and each retrigger keeps adding to the symbol transformations, so a long round means a grid that has been upgraded further than a short one.\n\nThat is the full extent of the official description. The page does not say how many Free Spins each Scatter count awards, which symbols are upgraded or into what, how many upgrade steps there are, how many Scatters a retrigger needs, or whether any multiplier is involved. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like free spins rounds that build on themselves, where each retrigger improves the reels rather than just adding spins. It is a weaker fit for anyone who wants a money-collect fishing game, because the page describes nothing of the kind.\n\n[Razor Shark](/slots/push-gaming/razor-shark) is the shark comparison on the site, a 5x4 game with 20 paylines and a listed 50,000x maximum win built on mystery stacks and a progressive free spins multiplier. [Big Bass Bonanza](/slots/pragmatic-play/big-bass-bonanza) is the fishing game most players will measure it against, a 5x3 ten-payline collect slot with a listed 2,100x maximum win.\n\nThe honest downside is how little the official page tells you: in a few short paragraphs it names the mechanic and the trigger and stops, so almost everything about the round has to be learned from the demo.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=megadon&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "More Scatters at the trigger mean more Free Spins and more symbol upgrades",
+    "Retriggers keep adding to the symbol transformations",
+    "Three shark species as the headline symbols",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page gives no spin counts, upgrade details or multipliers",
+    "No grid or paylines stated",
+    "Not a money-collect fishing game despite the Fishing label",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/mega-don.webp",
+  "related": [
+    "razor-shark",
+    "big-bass-bonanza",
+    "shark-park",
+    "reactoonz"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/mega-don"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

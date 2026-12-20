@@ -1,0 +1,66 @@
+{
+  "slug": "motley-crue",
+  "name": "Mötley Crüe",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-12-22",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "walking-wilds",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Wild Side",
+      "description": "Stacked Wilds that land on the fifth reel work their way backwards until a winning combination is reached."
+    },
+    {
+      "name": "Kickstart My Heart",
+      "description": "Randomly multiplies wins during Wild Side."
+    },
+    {
+      "name": "Live Wire",
+      "description": "Triggers on any random spin and adds random Wilds to the reels."
+    },
+    {
+      "name": "Shout at the Devil",
+      "description": "Three Pentagram Scatters reveal a pentagram with numbers at each point, and three matching numbers set the number of Free Spins."
+    }
+  ],
+  "review": "Mötley Crüe is a Play'n GO slot built around the glam rock band of the same name, and the free demo on this page runs the full game, so you can see the Wild Side stacked wilds and the pentagram bonus before you play for money.\n\nThe band is the theme, and the official page promises pyrotechnics, a roller-coaster drum set and a night out in the '80s. It does not state the grid, the number of paylines or how wins are formed, so check the demo's paytable. What it does list is a set of named features, three of them in the base game.\n\nWild Side brings Stacked Wilds that land on the fifth reel and work their way backwards until a winning combination is reached, a walking wild in all but name. Kickstart My Heart can randomly multiply wins while Wild Side is active. Live Wire triggers on any random spin and adds random Wilds to the reels.\n\nShout at the Devil is the bonus. Three Pentagram Scatters trigger it and reveal a pentagram with a number at each point; landing three of the same number decides how many Free Spins you get. During the Free Spins, the page says a music video plays once the Lips symbol lands on reels 2, 3 or 4.\n\nThe page does not say what the Kickstart My Heart multipliers are, how many Wilds Live Wire adds, what numbers the pentagram can show, or whether the round can be retriggered. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who want a rock-themed slot with plenty of base-game movement. It is a weaker fit for players who want the bonus spelled out, because the free spins count depends on a pick whose range the page leaves open.\n\n[Crank It Up](/slots/pragmatic-play/crank-it-up) is the closest music comparison on the site, a 5x3 nightclub game with a listed 10,000x maximum win where repeat wilds on marked spots build multipliers. [Punk Rocker](/slots/nolimit-city/punk-rocker) is the louder alternative, a 6x3 game with a listed 15,072x maximum win and expanding Molotov Wilds.\n\nThe honest downside is that the page says the stacked wilds land \"occasionally\", a word with no number attached, so its lead base-game feature is the one it gives no figure for.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=motleycrue&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three base-game features: Wild Side stacked wilds, Kickstart My Heart multipliers and Live Wire random Wilds",
+    "Stacked Wilds walk backwards from the fifth reel until a win forms",
+    "Pentagram pick decides the number of Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't state the grid, paylines or any multiplier values",
+    "Free spins count depends on a pick with no stated range",
+    "No retrigger described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/motley-crue.webp",
+  "related": [
+    "crank-it-up",
+    "punk-rocker",
+    "snoop-dogg-dollars",
+    "feel-the-beat"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/m-tley-cr-e"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "dr-toonz",
+  "name": "Dr. Toonz",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-09-09",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "cascades",
+    "multipliers",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "sci-fi"
+  ],
+  "features": [
+    {
+      "name": "Quantumeter",
+      "description": "Starts with zero to two charges each spin, gains one per winning cascade and activates when it reaches three, with a colour chosen at random."
+    },
+    {
+      "name": "Colour effects",
+      "description": "Blue adds two to six Wilds, Yellow transforms five to eight symbols into another symbol, and Red removes all one-eyed symbols and adds two Wilds."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three, four, five or six Scatters award 10, 15, 20 or 25 Free Spins; the feature cannot be retriggered."
+    },
+    {
+      "name": "Reel Multipliers",
+      "description": "On every Free Spin one or more reels carry an x2 Multiplier, with up to six active and wins multiplied up to x64."
+    }
+  ],
+  "review": "Dr. Toonz is a Play'n GO slot that introduces the scientist who created the Reactoonz, and the free demo on this page runs the full game, so you can watch the Quantumeter charge before you play for money.\n\nThe setting is Dr Richard Toonz's undersea lab, where the Reactoonz were first made. Play'n GO calls it a dynamic payways grid slot with up to 262,144 ways to win. Winning symbols are removed and new aliens cascade into the empty positions, so one spin can pay several times. The page doesn't give the grid size, and its sentence about matching clusters is garbled, so whether wins count as clusters or as ways isn't clear from the official wording; the demo's paytable settles it.\n\nThe Quantumeter is the base-game engine. It starts each spin with zero to two charges, every winning cascade adds one, and three charges fill it. Once full, it activates after all wins are collected, and it can charge up once per spin. Each charge has a colour chosen at random. Blue is Quantum Wilds, adding two to six Wilds. Yellow is Metamorphosis, transforming five to eight symbols into another symbol, Wilds and Scatters excluded. Red is Disintegration, which removes all one-eyed symbols and adds two Wilds.\n\nThree, four, five or six Scatters award 10, 15, 20 or 25 Free Spins, and the round cannot be retriggered. The Quantumeter starts each free spin with one or two charges. On every free spin, one or more reels carry an x2 Multiplier that doubles the winning number of symbols on that reel; up to six can activate, multiplying the win up to 64x.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who liked Reactoonz but wanted a free spins round. It is a weaker fit for anyone who prefers a simple pay model.\n\n[Reactoonz](/slots/play-n-go/reactoonz) runs on a 7x7 cluster grid where wins charge the Gargantoon, and it has no free spins; its listed maximum is 4,570x. Dr. Toonz swaps that single giant for a three-charge meter with three colour effects and adds a bonus with reel multipliers.\n\nThe honest downside is the garbled official description of how wins form, which leaves the pay model to be worked out in the demo rather than read on the page.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=drtoonz&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Up to 262,144 ways to win with cascading symbols",
+    "Quantumeter fills in three charges and fires one of three random colour effects",
+    "Free spins pay up to 64x through reel multipliers",
+    "Three to six Scatters award 10 to 25 Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page's sentence on how clusters pay is garbled",
+    "Free Spins cannot be retriggered",
+    "Grid size isn't given on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/dr-toonz.webp",
+  "related": [
+    "reactoonz",
+    "carnival-queen-reborn",
+    "crystal-quest-arcane-tower"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/dr-toonz"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Dynamic Payways (up to 262,144 ways)"
+}

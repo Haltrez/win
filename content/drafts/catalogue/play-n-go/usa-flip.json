@@ -1,0 +1,63 @@
+{
+  "slug": "usa-flip",
+  "name": "USA Flip",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-11-17",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "respins",
+    "walking-wilds",
+    "expanding-wilds"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "The round starts with 15 Free Spins and the course flips from side to side, putting the high-paying stacks on Reels 1 and 2 and the Walking and Expanding Wilds on the left."
+    },
+    {
+      "name": "Near Win Re-spin",
+      "description": "A stack on Reel 1 or 4 with the same symbol on Reel 2 but not Reel 3 awards a Re-spin for a second try."
+    },
+    {
+      "name": "Stacked symbols",
+      "description": "In the base game the high-paying symbols are stacked in larger formations on Reels 4 and 5."
+    }
+  ],
+  "review": "USA Flip is a Play'n GO slot starring Flip, a stunt-biking bald eagle performing in a packed stadium, and the free demo on this page runs the full game, so you can see the course flip and the Near Win Re-spin before you play for money.\n\nThe theme is extreme sports with a patriotic mascot. The official page does not state the grid, the number of paylines or how wins are formed, so the demo's paytable is the place to check those. What it does describe is a stacked-symbol game: in the base game the high-paying symbols are stacked in larger formations on Reels 4 and 5.\n\nThe Free Spins feature starts with 15 Free Spins. During the round the course flips from side to side, which moves the high-paying stacks onto Reels 1 and 2 and puts the Walking and Expanding Wilds on the left side. The page does not say what triggers the Free Spins, how many Scatters are needed, or whether the round can be retriggered.\n\nThe Near Win Re-spin is the second feature. Whenever a stack of symbols lands on Reel 1 or Reel 4 and the same symbol lands on Reel 2 but not on Reel 3, you receive a Re-spin for a second try at completing the win.\n\nThe page gives no multiplier values, does not say how the Walking Wild moves or how far the Expanding Wild expands, and names no Scatter. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like stacked-symbol slots with wilds that move, and anyone who enjoys a light sports theme. It is a weaker fit for players who want the bonus trigger spelled out.\n\n[Golden Genie And The Walking Wilds](/slots/nolimit-city/golden-genie) is the walking-wild comparison on the site, a 5x3 game listed with a 9,583x maximum win where the walking genies carry growing multipliers. [Release the Bison](/slots/pragmatic-play/release-the-bison) is a 5x4 game with a listed 3,000x maximum win in which a bison wild travels across the board during free spins.\n\nThe honest downside is how much the page withholds: it describes two features in detail but never says how the bonus is triggered, so you need the demo's paytable to learn something as basic as the Scatter.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=usaflip&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Free Spins start with 15 spins and flip the high-paying stacks to Reels 1 and 2",
+    "Near Win Re-spin gives a second try when Reels 1 or 4 and Reel 2 match but Reel 3 misses",
+    "Walking and Expanding Wilds appear during the Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page never says what triggers the Free Spins",
+    "No grid, paylines or multiplier values stated",
+    "No retrigger described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/usa-flip.webp",
+  "related": [
+    "golden-genie",
+    "release-the-bison",
+    "heart-of-tiki",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/usa-flip"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

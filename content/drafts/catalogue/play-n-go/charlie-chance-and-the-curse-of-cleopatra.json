@@ -1,0 +1,70 @@
+{
+  "slug": "charlie-chance-and-the-curse-of-cleopatra",
+  "name": "Charlie Chance and the Curse of Cleopatra",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-09-30",
+  "releaseDatePrecision": "day",
+  "reels": "6x6",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "multipliers",
+    "free-spins",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "egypt"
+  ],
+  "features": [
+    {
+      "name": "Cascade multiplier",
+      "description": "Three cascades in a row increase the Multiplier by +1 to a maximum of x3, resetting between game rounds, with up to a x10 Multiplier in the Free Spins round."
+    },
+    {
+      "name": "Charlie Chance Mega Wild",
+      "description": "During cascades the Mega Wild becomes sticky, destroys any low-paying symbols touching him after wins are paid, and substitutes for all symbols except Scatters."
+    },
+    {
+      "name": "Scarab Wilds",
+      "description": "On random spins, five to eight Scarab Wilds fly onto the grid and substitute for all symbols except Scatters."
+    },
+    {
+      "name": "Synchronised reels",
+      "description": "Synchronised reels increase the chance of striking large clusters and of finding Charlie."
+    }
+  ],
+  "review": "Charlie Chance and the Curse of Cleopatra is a Play'n GO slot that sends the studio's umbrella-carrying gentleman into a pharaoh's tomb, and the free demo on this page runs the full game, so you can watch the cascades build the multiplier before you play for money.\n\nCharlie wakes Cleopatra from her slumber with a futuristic relic and is transported to her tomb. Play'n GO's page describes a 6x6 cascading grid slot with cluster pays, so wins come from connected matching symbols that are removed so new ones fall in. Synchronised reels increase the chance of landing large clusters and of finding Charlie.\n\nThe multiplier is built by cascades. Three cascades in a row raise it by +1, to a maximum of x3, and it resets between game rounds. In the Free Spins round the multiplier runs up to x10, and the page says this gives \"the chance to x5500 your bet\". The page doesn't say how the Free Spins are triggered.\n\nThe aim is to find Charlie so that Cleopatra's powers are freed and she can destroy large areas of the grid and turn Charlie into a Mega Wild. During the cascades the Charlie Chance Mega Wild becomes sticky: any low-paying symbols touching him are destroyed, and he then substitutes for all symbols except Scatters. On random spins, five to eight Scarab Wilds fly onto the grid and substitute for everything except Scatters.\n\nThe 5,500x is tied to the free spins multiplier sentence and never called a maximum win, so no max win is listed here. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like Egyptian cluster games with a visible multiplier and a character to chase. It is a weaker fit for anyone who wants a bonus with stated trigger rules.\n\n[Hand of Anubis](/slots/hacksaw-gaming/hand-of-anubis) is the closest match on the site, a 6x6 Egyptian cluster slot where multipliers grow on marked positions, with a listed 10,000x maximum win. Play'n GO's own [Reactoonz](/slots/play-n-go/reactoonz) shows the studio's cluster style on a larger 7x7 grid.\n\nThe honest downside is that the base-game multiplier tops out at x3 and resets every round, so the bigger numbers live in a free spins round the page doesn't explain how to reach.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=curseofcleopatra&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "6x6 cascading grid with cluster pays and synchronised reels",
+    "Three cascades in a row add +1 to the multiplier, up to x3 in the base game and x10 in Free Spins",
+    "Sticky Charlie Chance Mega Wild destroys touching low-paying symbols and substitutes for everything but Scatters",
+    "Five to eight Scarab Wilds fly onto the grid on random spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Page doesn't say how the Free Spins are triggered or how many you get",
+    "Base-game multiplier is capped at x3 and resets between rounds",
+    "The x5500 figure is tied to the free spins multiplier, not stated as a maximum win",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/charlie-chance-and-the-curse-of-cleopatra.webp",
+  "related": [
+    "hand-of-anubis",
+    "reactoonz",
+    "heart-of-cleopatra",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/charlie-chance-and-the-curse-of-cleopatra"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

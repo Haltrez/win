@@ -1,0 +1,61 @@
+{
+  "slug": "pilgrim-of-dead",
+  "name": "Pilgrim of Dead",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-01-19",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "expanding-symbols"
+  ],
+  "themes": [
+    "egypt",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Book of Life Free Spins",
+      "description": "Three or more tomb Scatters reveal the Book of Life and award a Special Expanding symbol for the free spins."
+    },
+    {
+      "name": "Golden sticky symbol",
+      "description": "The chosen symbol turns into a golden sticky symbol when it lands on a reel during the round, and it can expand."
+    },
+    {
+      "name": "Re-roll",
+      "description": "A gift from the gods lets you re-roll the chosen symbol, but only once."
+    }
+  ],
+  "review": "Pilgrim of Dead is a Play'n GO slot that sends a pilgrim through the pharaohs' tombs after the Book of Life, and the free demo on this page runs the full game, so you can see the sticky expanding symbol and the one-off re-roll before you play for money.\n\nIt is the next entry in Play'n GO's Dead series, with the Book of Life as the object of the search. The official page does not state the grid, the number of paylines or how base-game wins are formed, and it describes no base-game feature, so check the demo's paytable.\n\nThree or more tomb Scatters reveal the Book of Life and start the Free Spins. At that point a Special Expanding symbol is chosen, which is the standard book-slot setup. The twist is in how it behaves: when the chosen symbol lands on a reel during the round it turns into a golden sticky symbol, so it stays in place, and the sticky symbol can also expand, so the round builds up rather than starting over on each spin.\n\nThe second twist is the re-roll. If you do not like the symbol chosen first, a gift from the gods lets you re-roll it, but only once. The page does not say whether the re-roll is offered on every trigger.\n\nIt also leaves out the number of free spins, whether the round can be retriggered, what the Scatter pays and whether any multiplier is involved. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who know the book formula and want a version where the special symbol accumulates on the reels instead of appearing and vanishing. It is a weaker fit for anyone who finds book slots repetitive, since the base game is the same wait for three Scatters.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the original: a 5x3 ten-payline game with a listed 5,000x maximum win, where the expanding symbol is chosen once and is never sticky. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) adds more expanding symbols for four or five Scatters at the trigger, and the site lists the same 5,000x maximum win for it.\n\nThe honest downside is the single re-roll: it can swap a low symbol for a lower one, and once used there is no going back.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=pilgrimofdead&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Chosen symbol turns into a golden sticky symbol when it lands in the free spins",
+    "Sticky symbols can expand as well as stay in place",
+    "One re-roll of the chosen symbol if you dislike the first pick",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Only one re-roll, and it can land on a worse symbol",
+    "Official page doesn't state the grid, paylines or the number of free spins",
+    "No base-game feature described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/pilgrim-of-dead.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "dawn-of-kings",
+    "book-of-cats"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/pilgrim-of-dead"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

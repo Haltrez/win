@@ -1,0 +1,69 @@
+{
+  "slug": "candy-island-princess",
+  "name": "Candy Island Princess",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-06-03",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "respins",
+    "expanding-symbols",
+    "multipliers"
+  ],
+  "themes": [
+    "candy",
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Candy Splash",
+      "description": "A 3 of a kind winning combination of one Contestant symbol on a payline makes that Contestant expand and pay out on all 5 paylines."
+    },
+    {
+      "name": "Behind the Scenes",
+      "description": "Landing 3 Camera Scatters pays 1 of 6 instant wins: 5x, 10x, 20x, 80x, 500x or 2000x the bet."
+    },
+    {
+      "name": "Lucky Re-Spin and Free Spins",
+      "description": "2 Ticket Scatters re-spin the remaining reel; 3 Ticket Scatters trigger Free Spins that can be retriggered up to 5 times."
+    },
+    {
+      "name": "Jelly Jiggle Delight",
+      "description": "At the end of every Free Spin session, choose 1 of 3 options for a random chance at an x2 Multiplier applied to the whole session."
+    }
+  ],
+  "review": "Candy Island Princess is a Play'n GO slot styled as a sweet-themed game show on three reels, and the free demo on this page runs the full game, so you can see Candy Splash expand a contestant before you play for money.\n\nPlay'n GO lists the themes as Festive, Asian and Food, and describes a 3-Reel Video Slot with 5 fixed paylines; the row count isn't stated. The symbol set is a Ticket Scatter, a Camera Scatter, three Contestant symbols and four Candy symbols.\n\nCandy Splash is the base-game feature. A three-of-a-kind winning combination of one Contestant symbol on a payline makes that Contestant expand and pay on all five paylines. Mixed Contestant wins don't trigger it in the base game. Three Camera Scatters anywhere trigger Behind the Scenes, which pays one of six instant wins: 5x, 10x, 20x, 80x, 500x or 2,000x the bet. That 2,000x is a feature prize, not a stated maximum win for the game.\n\nTwo Ticket Scatters trigger the Lucky Re-Spin, where the reel without a Ticket re-spins for a chance at a third. Three Ticket Scatters anywhere start the Free Spins. In the round, mixed Contestant combinations can also trigger Candy Splash, Ticket Scatters are added to the reels on the last free spin, and the round can be retriggered up to five times. Jelly Jiggle Delight closes every Free Spins session: you choose one of three options for a random chance at an x2 Multiplier that applies to the whole session.\n\nThe page doesn't say how many free spins are awarded. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like compact three-reel games with more going on than a plain fruit machine. It is a weaker fit for anyone who wants ways or a wide grid, since everything here runs across five fixed lines.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is Play'n GO's best-known three-reel game, a 3x3 fruit slot with a re-spin and multiplier wheel and a listed 800x maximum. [Sugar Mix](/slots/bgaming/sugar-mix) is a 5x3, 20-line candy slot with an unusual seven-scatter trigger.\n\nThe honest downside is that the session multiplier is decided by a pick at the end: Jelly Jiggle Delight gives only a random chance at the x2, so a long free spins session can finish without it.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=candyislandprincess&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Candy Splash expands a Contestant symbol to pay on all five paylines",
+    "Behind the Scenes pays an instant 5x to 2,000x the bet from three Camera Scatters",
+    "Lucky Re-Spin gives a second chance at the third Ticket Scatter",
+    "Free Spins can be retriggered up to five times",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Jelly Jiggle Delight gives only a random chance at the x2 session Multiplier",
+    "Number of free spins isn't stated on the official page",
+    "Five fixed paylines on three reels is a narrow pay model",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/candy-island-princess.webp",
+  "related": [
+    "fire-joker",
+    "sugar-mix",
+    "candy-monsta"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/candy-island-princess"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "5 paylines"
+}

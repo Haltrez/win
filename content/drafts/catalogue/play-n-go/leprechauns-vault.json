@@ -1,0 +1,63 @@
+{
+  "slug": "leprechauns-vault",
+  "name": "Leprechaun's Vault",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": 9000,
+  "releaseDate": "2022-08-04",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "free-spins",
+    "sticky-wilds",
+    "multipliers"
+  ],
+  "themes": [
+    "irish",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Vault-door Free Spins",
+      "description": "Code numbers stored on the vault door add up to the total number of Free Spins awarded."
+    },
+    {
+      "name": "Golden middle reels",
+      "description": "In the vault the three middle reels are set in gold, and any Wild landing there becomes a Sticky Wild for the rest of the feature."
+    },
+    {
+      "name": "Wild Multipliers",
+      "description": "Wild Multipliers can land during the feature."
+    }
+  ],
+  "review": "Leprechaun's Vault is a Play'n GO slot about Larkin, a Leprechaun whose vault keys have been stolen by the fairies of the fen, and the free demo on this page runs the full game, so you can see the code numbers on the vault door before you play for money.\n\nPlay'n GO describes it as a classic 5x3 reel slot and an easy-to-understand adventure. The official page does not state the number of paylines or how wins are formed, so check the demo's paytable. The theme is Irish luck gone wrong: Larkin's vault is full of magical treasures, but he cannot get in without your help.\n\nThe page is explicit about one figure: the game has the potential to award 9,000x your total bet, stored here as the maximum win.\n\nThe whole game points at the Free Spins. Individual code numbers are stored on the vault door, and they add up to the total number of Free Spins you receive, which Play'n GO calls a new take on a classic feature. The page does not say how the numbers are collected or what range they cover.\n\nInside the vault the three middle reels are set in gold. Any Wild that lands on those reels becomes a Sticky Wild for the rest of the feature, and the page also mentions Wild Multipliers landing during the round. It does not give the multiplier values, say whether the round can be retriggered, or describe how the Free Spins are triggered beyond the vault-door numbers.\n\nPlay'n GO's page doesn't publish RTP or volatility; the game's own info screen shows the RTP of the version you are playing. The 9,000x figure is the one number the page does print.\n\nIt suits players who like sticky-wild free spins on a traditional layout and a game they can learn in a few spins. It is a weaker fit for players who want base-game features, because the page describes none.\n\n[Pot of Fortune](/slots/pragmatic-play/pot-of-fortune) is the closest comparison on the site, a 5x4 Irish game whose trigger symbols turn into wilds that stay until its eight free spins end. [Gaelic Gold](/slots/nolimit-city/gaelic-gold) is the compact alternative, a 3x3 game with a listed 9,837x maximum win built on nudging multiplier wilds.\n\nThe honest downside is that the sticky Wilds are confined to the middle three reels, so a Wild on the first or fifth reel helps once and is gone.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=leprechaunsvault&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Official page states the potential to award 9,000x the total bet",
+    "Vault-door code numbers add up to the number of Free Spins",
+    "Wilds on the three golden middle reels stick for the rest of the feature",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Sticky Wilds only on the middle three reels",
+    "Official page doesn't say how the Free Spins are triggered or how many the numbers can total",
+    "No base-game feature described",
+    "Play'n GO's page doesn't publish RTP or volatility"
+  ],
+  "image": "/thumbs/play-n-go/leprechauns-vault.webp",
+  "related": [
+    "pot-of-fortune",
+    "gaelic-gold",
+    "leprechauns-fortune",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/leprechauns-vault"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "sisters-of-the-sun",
+  "name": "Sisters of the Sun",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-09-02",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "multipliers",
+    "free-spins",
+    "reel-modifiers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "egypt",
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Goddess Power",
+      "description": "On random non-winning spins the active goddess transforms or destroys symbols on the grid; in Free Spins it triggers on every non-winning spin."
+    },
+    {
+      "name": "Eye of Ra",
+      "description": "Increases the Win Multiplier by +1 in the base game, and during the Free Spins the number on the eye is doubled."
+    },
+    {
+      "name": "Sisterhood",
+      "description": "Landing one Scatter triggers a free round where all three goddesses perform their powers; clearing the grid here triggers Free Spins."
+    },
+    {
+      "name": "Grid clear bonus",
+      "description": "Clearing the grid outside Sisterhood awards 50x the total bet, further multiplied by the active Win Multiplier."
+    }
+  ],
+  "review": "Sisters of the Sun is a Play'n GO slot about three Egyptian goddesses who share the power of Ra, and the free demo on this page runs the full game, so you can watch each goddess act before you play for money.\n\nRa has given his descendants Sekhmet, Hathor and Bastet a gift each, and the page suggests you stay on their good side. The Scatter is a scroll and the Wild is a sun. Play'n GO lists the game as a Grid Slot but doesn't give the grid size or say how wins are formed, so the demo's paytable is where to look.\n\nEach goddess has a feature that either transforms or destroys symbols on the grid, and the active goddess appears on the grid to show which power is coming. Goddess Power triggers on random non-winning spins in the base game; during Free Spins it triggers on every non-winning spin. The page doesn't describe what each individual goddess does.\n\nThe Eye of Ra raises the Win Multiplier by +1 in the base game, and during Free Spins the number shown on the eye is doubled. Landing a single Scatter triggers Sisterhood, a free round in which all three goddesses perform their powers at once. Clearing the grid during Sisterhood triggers the Free Spins, and in that round you choose which goddess helps. Clearing the grid anywhere except in Sisterhood pays 50x the total bet, further multiplied by the active Win Multiplier.\n\nThe page gives no number of free spins and doesn't say how the Win Multiplier resets. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoyed Play'n GO's three-character grid games and want an Egyptian version. It is a weaker fit for players who want paylines and a conventional scatter bonus.\n\n[Rise of Olympus](/slots/play-n-go/rise-of-olympus) is the template: a 5x5 grid, three gods whose powers fire after dead spins, free spins for clearing the grid and a listed 5,000x maximum win. [Moon Princess](/slots/play-n-go/moon-princess) does the same with three princesses. Sisters of the Sun follows that formula closely, though its page explains the individual powers less fully.\n\nThe honest downside is that the official text describes the goddess powers only in general terms, so the one thing that distinguishes the three sisters has to be learned by playing.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=sistersofthesun&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Goddess Power fires on random non-winning spins and on every non-winning free spin",
+    "Sisterhood puts all three goddess powers into one free round from a single Scatter",
+    "Clearing the grid pays 50x the total bet times the active Win Multiplier",
+    "You choose the goddess who helps in Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't describe what each goddess's power actually does",
+    "Number of free spins isn't stated",
+    "Grid size and pay model aren't given on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/sisters-of-the-sun.webp",
+  "related": [
+    "rise-of-olympus",
+    "moon-princess",
+    "legacy-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/sisters-of-the-sun"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

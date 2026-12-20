@@ -1,0 +1,62 @@
+{
+  "slug": "diamonds-of-the-realm",
+  "name": "Diamonds of the Realm",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-08-12",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "multipliers",
+    "free-spins",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "adventure",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Win Multipliers",
+      "description": "Activated randomly on any spin with x2, x5, x10 and x100 values; a win on that spin is multiplied by the active Win Multipliers."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Diamonds award five initial Free Spins with the Win Multiplier always active, starting at x2."
+    },
+    {
+      "name": "Diamond collection",
+      "description": "Six, 12 and 18 Diamonds in the free spins raise the Win Multiplier to x5, x10 and x100, and each interval adds five more Free Spins."
+    }
+  ],
+  "review": "Diamonds of the Realm is a Play'n GO slot set in a Camelot under threat from Morgan and Mordred, and the free demo on this page runs the full game, so you can see how the Win Multipliers behave before you play for money.\n\nThe villains have stolen the realm's diamonds, and you ride with King Arthur, Queen Guinevere, Lancelot, Gawain and Galahad to get them back. The official page gives no grid size and no payline count, so the demo's paytable is where to check how wins pay. Wilds substitute for every symbol except the Diamond, which is the Scatter.\n\nThe base game turns on Win Multipliers, which can activate at random on any spin with values of x2, x5, x10 or x100. If a winning combination forms on that spin, the win is multiplied by the active Win Multipliers. The page doesn't say how many can be active at once or whether they combine, and the sentence that introduces them runs on from the Wild rule, so the official wording is a little untidy here.\n\nThree or more Diamonds award five initial Free Spins, and the Win Multiplier is always active in the round, starting at x2. Collecting Diamonds during the free spins steps it up: six Diamonds raise it to x5, 12 raise it to x10 and 18 raise it to x100, and each of those thresholds also adds five more Free Spins. The page doesn't say whether Diamonds keep counting after 18.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a bonus with a visible ladder to climb, where every Diamond moves you towards a bigger multiplier. It is a weaker fit for anyone who wants a long round from the start, since you begin with only five spins and must collect Diamonds to extend them.\n\n[Sword of Arthur](/slots/thunderkick/sword-of-arthur) is the closest Arthurian slot on the site, a 10-line game with expanding symbols and a rising multiplier and a listed 10,000x maximum win. [Excalibur Unleashed](/slots/pragmatic-play/excalibur-unleashed) grows multipliers on sticky wild reels instead of through a collection count.\n\nThe honest downside is the short starting round: five free spins is not much time to find six Diamonds, so a bonus can end at x2 before the ladder has begun.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=diamondsoftherealm&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Random Win Multipliers of x2, x5, x10 or x100 in the base game",
+    "Win Multiplier is always active in Free Spins, starting at x2",
+    "Six, 12 and 18 Diamonds raise the multiplier to x5, x10 and x100",
+    "Each Diamond threshold adds five more Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Only five initial Free Spins",
+    "Official page doesn't say whether several Win Multipliers can combine",
+    "Grid size and paylines aren't given on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/diamonds-of-the-realm.webp",
+  "related": [
+    "sword-of-arthur",
+    "excalibur-unleashed",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/diamonds-of-the-realm"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

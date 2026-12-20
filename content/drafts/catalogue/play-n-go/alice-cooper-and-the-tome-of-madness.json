@@ -1,0 +1,64 @@
+{
+  "slug": "alice-cooper-and-the-tome-of-madness",
+  "name": "Alice Cooper and the Tome of Madness",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-10-07",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "music",
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Cluster pays with cascades",
+      "description": "Four or more connected symbols form a cluster; winning symbols are removed and new symbols drop in until no new winning combinations can be created."
+    },
+    {
+      "name": "The Insane Asylum and The Dungeon",
+      "description": "On a non-winning spin, the Insane Asylum transforms all high-paying symbols into the same high-paying symbol, while the Dungeon transforms all low-paying symbols into various high-paying symbols."
+    },
+    {
+      "name": "The Chamber of Horrors and The Temptation Room",
+      "description": "The Chamber of Horrors destroys symbols to leave behind Wilds, and the Temptation Room adds a Wild to the grid and transforms symbols into the same symbol."
+    }
+  ],
+  "review": "Alice Cooper and the Tome of Madness is a Play'n GO slot that locks the shock-rock frontman inside a cursed journal, and the free demo on this page runs the full game, so you can see the four realities trigger before you play for money.\n\nThe story has Alice Cooper finding a blank journal in an eerie bookstore, buying it to write his memoir, and discovering that the pages fill themselves with stories of other Coopers in parallel dimensions. The aim of the game, in Play'n GO's words, is to free Alice from his chains.\n\nIt is a grid slot with cluster pays. Four or more connected matching symbols form a cluster, the winning symbols are removed from the grid and new symbols drop in to refill it, and this continues until no new winning combination can be made. The page doesn't give the grid dimensions or the paytable.\n\nThe base-game features are four realities, and one of them can trigger on a non-winning spin. The Insane Asylum transforms all high-paying symbols into the same high-paying symbol. The Dungeon transforms all low-paying symbols into various high-paying symbols. The Chamber of Horrors destroys symbols and leaves Wilds behind. The Temptation Room adds a Wild to the grid and transforms symbols into the same symbol.\n\nThat is the full extent of the official description. There is no mention of free spins, a multiplier or how the goal of freeing Alice is reached, so the demo has to tell you whether there is a bonus beyond the four realities. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like cluster games with random helpers between wins, and Alice Cooper fans. It is a weaker fit for anyone who wants paylines or a clearly described bonus.\n\nThe nearest in-house relative is [Reactoonz](/slots/play-n-go/reactoonz), Play'n GO's 7x7 cluster game where winning clusters charge the Gargantoon, with a listed 4,570x maximum win. For music and horror together, [DJ Psycho](/slots/nolimit-city/dj-psycho) is a 4x4 cluster slot built on a global multiplier that stays between spins in its bonus.\n\nThe honest downside is that all four realities depend on a losing spin and a random trigger: there is nothing described here that you can build towards.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=alicecooper&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Clusters of four or more connected symbols win, with cascades until no new win forms",
+    "Four realities can trigger on a non-winning spin: Insane Asylum, Dungeon, Chamber of Horrors and Temptation Room",
+    "Chamber of Horrors destroys symbols and leaves Wilds behind",
+    "Alice Cooper theme with a horror-story framing",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins, multiplier or bonus round described on the official page",
+    "Grid dimensions aren't stated",
+    "All four realities rely on a random trigger after a losing spin",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/alice-cooper-and-the-tome-of-madness.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "dj-psycho",
+    "esqueleto-explosivo-3"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/alice-cooper-and-the-tome-of-madness"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

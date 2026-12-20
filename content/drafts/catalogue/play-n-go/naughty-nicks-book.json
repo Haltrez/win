@@ -1,0 +1,66 @@
+{
+  "slug": "naughty-nicks-book",
+  "name": "Naughty Nick's Book",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-12-08",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "expanding-symbols",
+    "gamble",
+    "grid-expansion"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Sixth-reel Free Spins",
+      "description": "Three or more Naughty or Nice book Scatters award eight Free Spins, and Eric Elf tears open a sixth reel on the right of the grid."
+    },
+    {
+      "name": "Expanding Symbol",
+      "description": "A random symbol is chosen as a special Expanding Symbol when the round begins."
+    },
+    {
+      "name": "Retrigger",
+      "description": "Three more Scatters on any reel add 8 more Free Spins."
+    },
+    {
+      "name": "Gamble",
+      "description": "Pick a hidden card's colour to double a win or its suit to quadruple it."
+    }
+  ],
+  "review": "Naughty Nick's Book is a Play'n GO slot that hands the Christmas story to a crooked Santa and his rambunctious friends, and the free demo on this page runs the full game, so you can see Eric Elf tear open the sixth reel before you play for money.\n\nThe theme is Christmas gone wrong, with Naughty Nick delivering tricks rather than treats. Under the seasonal paint it is a book slot. The official page does not state the base grid or the number of paylines, only that a sixth reel opens during the bonus, so check the demo's paytable for the starting layout and how wins are formed.\n\nThree or more Naughty or Nice books (the Scatter) on any reel trigger the Free Spins. Eric Elf then tears open a sixth reel on the right-hand side of the grid, and the round starts with eight Free Spins. Another three Scatters on any reel retrigger it, and each retrigger adds 8 more Free Spins. When the round begins, a random symbol is chosen as a special Expanding Symbol, which the page says helps form more winning combinations.\n\nA Gamble feature is also included: after a win you can pick a hidden card's colour to double it or its suit to quadruple it. The page does not say how many times it can be repeated.\n\nIt also leaves out how the Expanding Symbol behaves, whether the sixth reel pays like the others, and what the Scatter pays. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who know the book formula and want a seasonal version with one structural change, the extra reel, plus a gamble. It is a weaker fit for players who find expanding-symbol games too dependent on a single bonus, because the page describes no base-game feature.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the Play'n GO original: a 5x3 ten-payline game with a listed 5,000x maximum win, ten free spins and its own card gamble. [Book of Golden Sands](/slots/pragmatic-play/book-of-golden-sands) is the comparison for the wider grid, a 6x3 game paying across 729 ways with a listed 10,000x maximum win.\n\nThe honest downside is that the sixth reel only exists inside the bonus, so the base game is a standard wait for three books with nothing of its own to hold your attention.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=naughtynicksbook&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "A sixth reel opens on the right for the Free Spins",
+    "Eight Free Spins to start, with 8 more for every retrigger",
+    "Gamble feature doubles on colour or quadruples on suit",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Sixth reel exists only inside the bonus",
+    "Official page doesn't state the base grid or paylines",
+    "No base-game feature described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/naughty-nicks-book.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "book-of-golden-sands",
+    "santas-slay"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/naughty-nicks-book"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

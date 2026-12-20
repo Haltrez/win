@@ -1,0 +1,61 @@
+{
+  "slug": "legacy-of-inca",
+  "name": "Legacy of Inca",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-02-02",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "history",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Wheel of the Gods Free Spins",
+      "description": "Three Temple Scatters trigger a wheel that awards between 1 and 20 free spins."
+    },
+    {
+      "name": "Wild bar",
+      "description": "A bar above the reels decides how many Wilds land on the middle three reels each free spin, up to a maximum of 9."
+    },
+    {
+      "name": "Temple Spins",
+      "description": "Two or more Temple Scatters during the round bring the wheel back for an additional 3 to 8 free spins."
+    }
+  ],
+  "review": "Legacy of Inca is a Play'n GO slot that heads into the Incan temple of Coricancha for a King's treasure, and the free demo on this page runs the full game, so you can spin the Wheel of the Gods before you play for money.\n\nPlay'n GO pitches it at fans of its own Legacy of Egypt and Legacy of Dead: sacred coins, a storied temple and the promise of eternal glory. The official page does not state the grid, the number of paylines or how base-game wins are formed, and it describes no base-game feature, so check the demo's paytable.\n\nThe bonus is the Wheel of the Gods Free Spins. Three Temple Scatters trigger it, and instead of a fixed award the wheel decides how many free spins you get, anywhere from 1 to 20. That range is the defining trait of the game: the same trigger can hand you a single spin or twenty.\n\nA bar sits above the reels during the round and sets how many Wilds land on the middle three reels on each free spin, up to a maximum of 9 Wilds. The page does not say how the bar is set, only that the gods decide. Temple Spins are the retrigger: two or more Temple Scatters during the round bring the wheel back for an additional 3 to 8 free spins.\n\nThe page gives no multiplier, no figure for what the Wilds or Scatters pay, and nothing on whether the Wilds stick. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like the book-style free spins routine with a wheel adding suspense, and anyone who enjoyed the earlier Legacy games. It is a weaker fit for players who dislike a bonus that can be over in a single spin.\n\n[Legacy of Dead](/slots/play-n-go/legacy-of-dead) is the natural comparison: a 5x3 ten-payline game with a listed 5,000x maximum win, where more scatters at the trigger add more expanding symbols. [Mayan Stackways](/slots/hacksaw-gaming/mayan-stackways) covers the same lost-temple ground on a 5x4 ways grid with a listed 10,000x maximum win.\n\nThe honest downside is the 1-to-20 wheel: a low result turns the whole trigger into a near-nothing bonus, and the page offers no information on how the outcomes are weighted.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=legacyofinca&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wheel of the Gods can award up to 20 free spins from a single trigger",
+    "Up to 9 Wilds can land on the middle three reels on each free spin",
+    "Temple Spins retrigger adds 3 to 8 more free spins for two or more Scatters",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "The wheel can award as little as 1 free spin",
+    "Official page doesn't state the grid, paylines or any base-game feature",
+    "No multipliers described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/legacy-of-inca.webp",
+  "related": [
+    "legacy-of-dead",
+    "book-of-dead",
+    "mayan-stackways",
+    "aztec-magic-deluxe"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/legacy-of-inca"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

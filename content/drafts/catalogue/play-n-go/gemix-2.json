@@ -1,0 +1,69 @@
+{
+  "slug": "gemix-2",
+  "name": "Gemix 2",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-07-08",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "reel-modifiers",
+    "multipliers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "gems",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Crystal Charge",
+      "description": "25 winning symbols fill the first half of the meter and trigger Chain Lightning, Light Beam, Crystal Warp or Nova Blast."
+    },
+    {
+      "name": "Super Charge",
+      "description": "50 winning symbols activate all four Crystal Charge effects simultaneously with an x2 Multiplier."
+    },
+    {
+      "name": "Multiplier retriggers",
+      "description": "Each additional 50 winning symbols retriggers Super Charge and raises the multiplier by x2, up to x20."
+    },
+    {
+      "name": "Worlds and patterns",
+      "description": "Each of four worlds has two patterns to complete by winning on the indicated grid positions to move on to the next world."
+    }
+  ],
+  "review": "Gemix 2 is a Play'n GO slot and the sequel to its earlier gem-hunting game GEMIX, and the free demo on this page runs the full game, so you can watch the Crystal Charge Meter fill before you play for money.\n\nThe G-Nome returns with the Sky Knight, the Princess and the Wizard, and the job is to gather gemstones and carry them from world to world. Wins come from clusters of five or more matching symbols. Winning gems are removed, new symbols fill the grid and the cascades continue until no more wins form. The page doesn't give the grid size.\n\nAll wins in a round feed the Crystal Charge Meter. When 25 winning symbols fill the first half, one of four Crystal Charge effects fires. Chain Lightning has two corner symbols shoot an electrical arc that transforms the symbols it hits into one of the corner symbols. Light Beam fires rays vertically and horizontally from one symbol and transforms everything in that row and column. Crystal Warp picks a symbol and warps it and all its matches into other symbols. Nova Blast explodes a symbol, removing its neighbours in a seven-symbol-diameter blast and leaving a core cluster of a single symbol.\n\nCollecting 50 winning symbols Super Charges the reels, firing all four effects at once alongside an x2 Multiplier. Each further 50 winning symbols retriggers it and raises the multiplier by x2 each time, up to x20. On top of that sit four worlds, each with two patterns completed by winning on the marked grid positions; finishing a world's patterns moves you to the next and, the page says, secures additional wins, without saying what those are worth.\n\nThere are no free spins on the official page. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like layered progression, meters and patterns on top of cascading clusters. It is a weaker fit for anyone who wants a scatter-triggered bonus.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is Play'n GO's other charge-meter cluster game, with a listed 4,570x maximum. [Crystal Clusters](/slots/bgaming/crystal-clusters) is a 7x7 gem grid whose cell multipliers grow to x128, capped at 5,000x.\n\nThe honest downside is that the page leaves the pattern rewards undefined, so the world-hopping layer is a goal without a stated prize.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=gemix2&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Four Crystal Charge effects at 25 winning symbols",
+    "Super Charge fires all four effects at once with an x2 Multiplier",
+    "Multiplier climbs by x2 per retrigger up to x20",
+    "Four worlds with two patterns each add a layer of progression",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins described on the official page",
+    "Pattern rewards aren't quantified",
+    "Grid size isn't given on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/gemix-2.webp",
+  "related": [
+    "reactoonz",
+    "crystal-clusters",
+    "merge-up"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/gemix-2"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

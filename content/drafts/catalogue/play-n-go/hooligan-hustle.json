@@ -1,0 +1,63 @@
+{
+  "slug": "hooligan-hustle",
+  "name": "Hooligan Hustle",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-12-16",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "multipliers",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "crime"
+  ],
+  "features": [
+    {
+      "name": "Rumble Row",
+      "description": "Screens above each reel activate on random spins and award one of three modifiers: x2 Multiplier, Wild Reel or Double Trouble."
+    },
+    {
+      "name": "Splitting symbols",
+      "description": "Any symbol except the Scatter can split, and reel payway multipliers increase the number of ways to win on each spin."
+    },
+    {
+      "name": "Three free spin features",
+      "description": "Three Free Spin features labelled with British slang: Lairy!, Riot! and Anarchy!."
+    }
+  ],
+  "review": "Hooligan Hustle is a Play'n GO slot that takes football's match day off the pitch and into the stands, and the free demo on this page runs the full game, so you can watch the Rumble Row screens light up before you play for money.\n\nPlay'n GO's page sells it on \"high-action, humour, and hooligans\" and tags it under Sports, Entertainment and IP Games without saying what it is licensed from. It doesn't state the grid size or a fixed number of ways either. What it does describe is the pay model: symbols can split, and reel payway multipliers raise the number of ways to win on each spin. Any symbol can be split, with the single exception of the Scatter.\n\nThe base-game feature is Rumble Row. Above each reel sits a screen, and on random spins a screen activates and awards one of three modifiers: an x2 Multiplier, a Wild Reel or Double Trouble. The page names Double Trouble without explaining it, so the demo is the place to see what it does.\n\nThere are three free spin features, labelled with British slang: Lairy!, Riot! and Anarchy!. The page lists the names and nothing more, so how you trigger each one, how many spins they award and how they differ is left to the paytable. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like ways games where the ways count moves from spin to spin and who enjoy a laddish football theme with a comic edge. It is a weaker fit if you want to know what the bonus does before you spin, since the page explains the modifiers but not the free spins.\n\nFor the theme, [Le Hooligan](/slots/hacksaw-gaming/le-hooligan) puts Hacksaw's mascot in the stands on match day, but it is a cluster game with a collect mechanic and a listed 10,000x maximum win. For the mechanic, [xWays Hoarder xSplit®](/slots/nolimit-city/xways-hoarder) is the closest match, a 5x3 ways game where xSplit Wilds split every symbol to their left, with a listed 11,030x top prize.\n\nThe honest downside is that Rumble Row is random: whether a screen lights up, and which of the three modifiers it hands you, is decided for you, and the page gives no hint of how the free spin features are reached.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=hooliganhustle&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Rumble Row screens above each reel award an x2 Multiplier, a Wild Reel or Double Trouble on random spins",
+    "Splitting symbols and reel payway multipliers raise the number of ways to win on every spin",
+    "Any symbol except the Scatter can be split",
+    "Three differently named free spin features: Lairy!, Riot! and Anarchy!",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Page names the three free spin features without saying how they trigger or differ",
+    "Double Trouble modifier is named but not explained",
+    "Official page doesn't state the grid size or the number of ways",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/hooligan-hustle.webp",
+  "related": [
+    "le-hooligan",
+    "xways-hoarder",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/hooligan-hustle"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Ways to win (splitting symbols)"
+}

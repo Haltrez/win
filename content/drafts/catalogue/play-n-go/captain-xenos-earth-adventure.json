@@ -1,0 +1,60 @@
+{
+  "slug": "captain-xenos-earth-adventure",
+  "name": "Captain Xeno's Earth Adventure",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-12-30",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways"
+  ],
+  "themes": [
+    "sci-fi",
+    "space"
+  ],
+  "features": [
+    {
+      "name": "Dynamic Payways",
+      "description": "Symbols split to create more ways to win, up to 32,768 ways in this game."
+    },
+    {
+      "name": "Changing backgrounds",
+      "description": "As the game progresses the background changes to show the story moving forward, until it becomes stars to show the ship has been fixed."
+    },
+    {
+      "name": "Repair features",
+      "description": "Players may experience Electric Shock, Emergency Wilds and Engine Recharge, features labelled in relation to fixing the ship."
+    }
+  ],
+  "review": "Captain Xeno's Earth Adventure is a Play'n GO slot about a space pirate stranded on Earth with a broken ship, and the free demo on this page runs the full game, so you can see the backgrounds change as the repair progresses before you play for money.\n\nCaptain Xeno and his crew are on the run after their latest conquest, their ship is falling apart, and the nearest planet is Earth. They have to fix it before the locals discover them, and Play'n GO builds the game around that repair job: as play progresses the background changes to show the story moving on, until it finally turns to stars to mark the ship fixed and the mission complete.\n\nThe pay model is Dynamic Payways, which in this game works by splitting symbols. A split symbol counts as more than one, so the number of ways to win grows with each split, up to 32,768 ways on a single spin. The page doesn't state the base grid or the starting number of ways, and it doesn't say what causes a symbol to split.\n\nThree features are named: Electric Shock, Emergency Wilds and Engine Recharge. The page says they help move the plot forward and are labelled to match the repair of the ship, but it gives no mechanics for any of them. There is no mention of free spins or a Scatter. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy a story-driven slot where the screen visibly changes as you go, and who like ways games with a count that moves from spin to spin. It is a weaker fit if you want to know what the features do before spinning, because this page tells you their names and nothing else.\n\nAmong Play'n GO's games on this site, [Reactoonz](/slots/play-n-go/reactoonz) is the closest in tone, a cartoon alien game on a 7x7 cluster grid with a listed 4,570x maximum win. [Toshi Ways Club](/slots/hacksaw-gaming/toshi-ways-club) is a ways game with a retro sci-fi look where winning positions keep revealing new symbols.\n\nThe honest downside is that the official page explains the pay model and the plot but none of the three named features, so you go into the demo knowing the story better than the game.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=captxenosadventure&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Dynamic Payways splits symbols to open up to 32,768 ways to win",
+    "Backgrounds change as the story progresses, ending in a starfield when the ship is fixed",
+    "Three themed features: Electric Shock, Emergency Wilds and Engine Recharge",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Electric Shock, Emergency Wilds and Engine Recharge are named but not explained",
+    "Page doesn't say what causes symbols to split",
+    "No mention of free spins, a Scatter or the base grid",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/captain-xenos-earth-adventure.webp",
+  "related": [
+    "reactoonz",
+    "toshi-ways-club",
+    "xways-hoarder"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/captain-xenos-earth-adventure"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Dynamic Payways (up to 32,768 ways)"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "moon-princess-christmas-kingdom",
+  "name": "Moon Princess: Christmas Kingdom",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-12-02",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cascades",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Girl Power",
+      "description": "Triggered randomly on an initial spin with no winning combination; the princess visible on the grid plays her power."
+    },
+    {
+      "name": "Love, Star and Storm",
+      "description": "Love transforms all symbols matching a random pick into a different symbol type, Star adds one or two Wilds, and Storm removes two types of symbols from the grid."
+    },
+    {
+      "name": "Clear Grid Prize",
+      "description": "Clearing the entire grid of symbols awards 50x the total bet plus the multiplier earned on that spin."
+    }
+  ],
+  "review": "Moon Princess: Christmas Kingdom is a Play'n GO slot that sends Love, Star and Storm into a snowy realm in search of a magical fox, and the free demo on this page runs the full game, so you can see the Girl Powers fire before you play for money.\n\nPlay'n GO files it as a grid slot, but the page doesn't restate the grid size or how a win is formed, so the paytable in the demo is the place for that. The original [Moon Princess](/slots/play-n-go/moon-princess) on this site is a 5x5 game where three or more connected matching symbols win and are removed so new ones drop in, with a listed 5,000x maximum win, and the Christmas page describes the same three princess powers.\n\nThe base game runs on Girl Power. It triggers at random on an initial spin when no winning combination is made, and whichever princess is visible on the grid plays her power. Love chooses a random symbol and transforms all matching symbols into a different symbol type. Star adds one or two Wild symbols to the grid. Storm removes two types of symbols from the grid.\n\nClearing the grid of every symbol pays the Clear Grid Prize, worth 50x the total bet plus the multiplier earned on that spin. The official sentence is garbled at that point (\"plus whatever the multiplier the earns on that spin\"), so how the multiplier is applied to the prize is best checked in the game. The page doesn't mention free spins, the Trinity feature or how the multiplier climbs during cascades. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who already like the Moon Princess formula and want a festive version with the same three helpers. It's a poor fit for players who want paylines or a bonus round described up front. [Rise of Olympus](/slots/play-n-go/rise-of-olympus) is the studio's Greek-god take on the same 5x5 grid, with three gods in place of the princesses and the same 5,000x listed ceiling.\n\nThe honest downside is that the official page describes nothing that isn't already in the original game, so anyone who knows the base version is being offered a change of scenery more than a change of play.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=christmaskingdom&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Girl Power fires on a non-winning spin: Love transforms symbols, Star adds one or two Wilds, Storm removes two symbol types",
+    "Clearing the whole grid pays the Clear Grid Prize of 50x the total bet plus the spin's multiplier",
+    "Cascading grid play in a snowy Christmas setting",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't state the grid size or how wins are formed",
+    "Page doesn't mention free spins or the Trinity feature at all",
+    "Clear Grid Prize sentence on the official page is garbled",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/moon-princess-christmas-kingdom.webp",
+  "related": [
+    "moon-princess",
+    "rise-of-olympus",
+    "reactoonz"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/moon-princess-christmas-kingdom"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

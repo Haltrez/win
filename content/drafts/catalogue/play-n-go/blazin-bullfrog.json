@@ -1,0 +1,65 @@
+{
+  "slug": "blazin-bullfrog",
+  "name": "Blazin' Bullfrog",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-07-01",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "ways",
+    "respins",
+    "expanding-wilds",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "animals",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Blazin' Re-Spin",
+      "description": "Every time a Scatter lands on reel 2, 3 or 4, Scatter symbols turn into expanding Wild Scatter symbols and a re-spin follows."
+    },
+    {
+      "name": "Wild Scatter",
+      "description": "Substitutes for all symbols and is sticky during the Blazin' Re-Spin, with a chance for more to land during the feature."
+    },
+    {
+      "name": "243 payways",
+      "description": "A 5 by 3 video slot with 243 payways."
+    }
+  ],
+  "review": "Blazin' Bullfrog is a Play'n GO slot built around a fire-breathing frog and a single re-spin feature, and the free demo on this page runs the full game, so you can see the Blazin' Re-Spin before you play for money.\n\nThe official page is brief: a frog like no other is turning up the heat, and the listed themes are Animals and Jewels. Play'n GO describes the game as a 5 by 3 video slot with 243 payways, so wins are formed by matching symbols on adjacent reels rather than along fixed lines.\n\nThere is one feature. Every time a Scatter lands on reel 2, 3 or 4, the Blazin' Re-Spin triggers and the Scatter symbols turn into expanding Wild Scatter symbols. The Wild Scatter substitutes for all symbols and stays sticky for the re-spin, and the page says there is a chance to land more expanding Wild Scatters during the re-spin. The feature cannot be retriggered, so one re-spin is all a trigger gives you.\n\nThat is the complete description. The page mentions no free spins, no multipliers, no bonus buy and no jackpot, and it doesn't say whether a Scatter on reels 1 or 5 does anything. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who want a quick, uncomplicated 243-way game where the only thing to watch for is a Scatter in the middle three reels. It is a weaker fit for anyone who plays for a free spins round, because there isn't one on the official page.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the natural Play'n GO comparison: a 3x3 game whose Respin of Fire also hinges on one re-spin, with a listed 800x maximum win. [Tiny Toads](/slots/pragmatic-play/tiny-toads) is the other frog slot on the site, a payline game with walking wilds and a nine-spin bonus that gives it more to do than Blazin' Bullfrog.\n\nThe honest downside is how little there is here: a single non-retriggerable re-spin is the whole feature set, so sessions can feel repetitive once you've seen it fire a few times.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=blazinbullfrog&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Clear 5x3 layout with 243 payways",
+    "Scatters on reels 2, 3 or 4 turn into expanding Wild Scatters",
+    "More expanding Wild Scatters can land during the re-spin",
+    "Wild Scatters stay sticky for the re-spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Blazin' Re-Spin cannot be retriggered",
+    "No free spins, multipliers or bonus buy on the official page",
+    "Official description is very short",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/blazin-bullfrog.webp",
+  "related": [
+    "fire-joker",
+    "tiny-toads",
+    "frog-grog"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/blazin-bullfrog"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "243 ways"
+}

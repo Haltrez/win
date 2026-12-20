@@ -1,0 +1,69 @@
+{
+  "slug": "shamrock-miner",
+  "name": "Shamrock Miner",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-12-29",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "grid-expansion",
+    "money-collect",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "irish",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Dynamite Free Spins",
+      "description": "Three, four or five Dynamite Stick Scatters award 10, 15 or 20 Free Spins."
+    },
+    {
+      "name": "Miners' carts",
+      "description": "Each Leprechaun Wild adds a diamond to the carts, and every fourth one retriggers with 10 more spins, raises the Win Multipliers and adds a row up to a 5x7 grid."
+    },
+    {
+      "name": "Win Multipliers",
+      "description": "Filling all 12 carts takes the Win Multipliers up to 30x."
+    },
+    {
+      "name": "Diamond multiplier",
+      "description": "A random 1x to 10x multiplier can appear above the reels and multiplies a Diamond's cash value when it lines up with a Wild."
+    }
+  ],
+  "review": "Shamrock Miner is a Play'n GO slot that sends a Leprechaun underground after diamonds instead of a pot of gold, and the free demo on this page runs the full game, so you can watch the miners' carts fill before you play for money.\n\nThe theme is Irish luck with a mining twist. Diamonds carry cash values, and on any spin a random multiplier between 1x and 10x can appear above the reels; if a Diamond and a Wild line up on a Win Multiplier reel, the Diamond's cash value is multiplied. The official page does not state the base grid or the number of paylines, only that the reels expand to a 5x7 maximum during the bonus, so check the demo's paytable for the starting layout.\n\nDynamite Sticks are the Scatter. Three award 10 Free Spins, four award 15 and five award 20. During the round the Leprechaun acts as the Wild, and every Leprechaun that lands adds a diamond to the miners' carts. Every fourth Leprechaun retriggers the feature with another 10 Free Spins, increases the Win Multipliers and adds a row to the top of the reels. In total 12 carts can be filled, and the Win Multipliers increase up to 30x for filling every cart.\n\nThe page does not say what the Diamond values are, what the base grid is, or how the multiplier steps between retriggers. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a free spins round with a visible progression towards a bigger grid and a bigger multiplier. It is a weaker fit for players who want a busy base game, because the random multiplier is the only base-game extra the page describes, and Play'n GO itself calls it a simple game.\n\n[Le Prechaun](/slots/hacksaw-gaming/le-prechaun) is the Irish comparison on the site, a 6x5 cluster game with a listed 15,000x maximum win where position multipliers double with each win. [Gaelic Gold](/slots/nolimit-city/gaelic-gold) is the compact alternative, a 3x3 game with a listed 9,837x maximum win built around nudging multiplier wilds.\n\nThe honest downside is how far the top end sits: the 30x multiplier needs all 12 carts filled, retriggers only arrive with every fourth Leprechaun, and the page gives nothing on how many Wilds a round produces.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=shamrockminer&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three, four or five Dynamite Scatters award 10, 15 or 20 Free Spins",
+    "Every fourth Leprechaun Wild retriggers, raises the Win Multipliers and adds a row, up to 5x7",
+    "Win Multipliers increase up to 30x for filling all 12 carts",
+    "Random 1x to 10x multiplier above the reels can multiply Diamond cash values",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Top multiplier needs every one of the 12 carts filled",
+    "Official page doesn't state the base grid or paylines",
+    "Little happens in the base game beyond the random multiplier",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/shamrock-miner.webp",
+  "related": [
+    "le-prechaun",
+    "gaelic-gold",
+    "leprechauns-fortune",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/shamrock-miner"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

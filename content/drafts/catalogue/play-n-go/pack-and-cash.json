@@ -1,0 +1,69 @@
+{
+  "slug": "pack-and-cash",
+  "name": "Pack & Cash",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-06-24",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "cascades",
+    "progressive-multiplier",
+    "multipliers",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Right-to-left cascades",
+      "description": "Winning combinations are removed and new symbols cascade in from the right, with the win multiplier increasing by one each time winning symbols are removed."
+    },
+    {
+      "name": "Express Packages",
+      "description": "Between 3 and 8 mystery symbols can appear on any initial spin and all transform into the same random symbol, Scatter excepted."
+    },
+    {
+      "name": "Special Delivery",
+      "description": "On a non-winning spin or cascade, Extra Wild or Symbol Remover plays to produce a new win, with a limit of 3 effects per spin."
+    },
+    {
+      "name": "Free Spins",
+      "description": "3 or more Scatters award between 3 and 20 initial spins based on their positions, the multiplier carries over without a cap, and the total is capped at 75 free spins."
+    }
+  ],
+  "review": "Pack & Cash is a Play'n GO slot about parcels on a delivery line, and the free demo on this page runs the full game, so you can watch the right-to-left cascades before you play for money.\n\nPlay'n GO describes a 5-reel video slot with 1,024 payways; the page doesn't give the row count. Symbols arrive from right to left, winning combinations are removed and new symbols cascade in from the right, repeating while new wins form. Only the highest win per symbol is paid. A win multiplier rises by one every time winning symbols are removed and resets before each spin, except when Free Spins are triggered. The Wild substitutes for all symbols but the Scatter.\n\nExpress Packages are mystery symbols that appear at random on any initial spin, including free spins. Between 3 and 8 can land, all revealing the same random symbol, never a Scatter. Special Delivery triggers at random when a spin or cascade produces no win: one of two effects plays, and Play'n GO says it produces a new winning combination, with up to three effects per spin. Extra Wild adds one Wild on the first three reels from the left. Symbol Remover clears random symbols other than Wilds and Scatters; the multiplier rises only for the win that follows, not for the removal.\n\nThree or more Scatters trigger Free Spins, and the count depends on where the Scatters sit: each horizontal right-step a Scatter takes awards one spin, so the initial award ranges from 3 to 20. The multiplier carries over and resets only when the feature ends, with no maximum. Additional spins are awarded per Scatter by the same rule, up to a cap of 75 free spins.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like an uncapped multiplier and a free spins count that can run long. It is a weaker fit for anyone who wants the multiplier to persist in the base game.\n\n[Crystal Quest: Arcane Tower](/slots/thunderkick/crystal-quest-arcane-tower) is the closest match, a 4096-way avalanche game with an uncapped multiplier and a listed 15,000x maximum win. [Moon Princess](/slots/play-n-go/moon-princess) raises its multiplier with every drop.\n\nThe honest downside is that the multiplier resets before every base-game spin, so outside the bonus a long cascade chain builds value that vanishes next spin.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=packandcash&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Win multiplier rises by one with every cascade and has no maximum in Free Spins",
+    "Free Spins award 3 to 20 initial spins depending on Scatter positions, up to 75 in total",
+    "Special Delivery adds a Wild or removes symbols on non-winning spins",
+    "Express Packages reveal 3 to 8 matching mystery symbols",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Multiplier resets before every base-game spin",
+    "Row count isn't given on the official page",
+    "Delivery theme is plainer than most Play'n GO releases",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/pack-and-cash.webp",
+  "related": [
+    "crystal-quest-arcane-tower",
+    "moon-princess",
+    "carnival-queen-reborn"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/pack-and-cash"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "1,024 ways"
+}

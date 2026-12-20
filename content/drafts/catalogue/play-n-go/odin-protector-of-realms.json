@@ -1,0 +1,62 @@
+{
+  "slug": "odin-protector-of-realms",
+  "name": "Odin Protector of Realms",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-07-29",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Ring Charge Metre",
+      "description": "Winning symbols charge the meter; 30, 70 and 120 symbols activate the Bronze, Silver and Gold Forged features, and the meter resets at the end of the round."
+    },
+    {
+      "name": "Forged Ring",
+      "description": "Fills a pattern around the centre of the grid with the centre symbol, creating a cluster of at least seven (Bronze), 12 to 19 (Silver) or 20 to 37 (Gold) symbols."
+    },
+    {
+      "name": "Odin's Ability",
+      "description": "On non-winning spins Wisdom upgrades the central symbol, Power destroys two random symbol types and Glory awards two to eight random Wilds."
+    }
+  ],
+  "review": "Odin Protector of Realms is a Play'n GO slot in which Odin alone is left to defend Asgard, and the free demo on this page runs the full game, so you can watch the Ring Charge Metre fill before you play for money.\n\nThor, Heimdall, Loki and Freya are away fighting for the other realms, so Odin holds the Hex Gate with his forged ring staff. Symbols drop into a grid and five or more connected symbols form a cluster win. Only the highest win in a cluster is paid, winning clusters are removed and new symbols cascade into the gaps. The page doesn't give the grid size.\n\nEvery winning symbol is sent to the Ring Charge Metre: 30 symbols activate Bronze Forged, 70 activate Silver Forged and 120 activate Gold Forged. Completed features join a queue and fire once there are no further wins, and the meter resets at the end of the game round. Each Forged Ring feature fills a pattern around the centre of the grid with the centre symbol to create a new winning cluster: Bronze makes a cluster of at least seven symbols, Silver 12 to 19, and Gold 20 to 37.\n\nOdin's Ability adds three random helps on non-winning spins. Wisdom upgrades the central symbol to a high-paying symbol or a Wild before a Forged Ring fires, and picks a higher one if it is already high-paying. Power destroys two random symbol types, and can only happen when you are within five symbols of the next charge level with no more wins on the grid. Glory awards two to eight random Wilds on a non-winning round.\n\nThe page describes no free spins at all. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a single-round meter game where everything happens within one spin's cascades. It is a weaker fit for anyone who plays for a scatter-triggered bonus.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the closest Play'n GO relative, a 7x7 cluster game whose wins charge the Gargantoon, with a listed 4,570x maximum. [Loki's Riches](/slots/pragmatic-play/lokis-riches) is a 7x7 Norse cluster slot that includes free spins.\n\nThe honest downside is that the meter resets every round, so the 120 symbols for Gold Forged must all come from a single spin's cascades.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=odinprotectorofrealms&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Ring Charge Metre unlocks Bronze, Silver and Gold Forged features at 30, 70 and 120 symbols",
+    "Gold Forged creates a cluster of 20 to 37 symbols from the centre symbol",
+    "Odin's Wisdom can upgrade the centre symbol to a high-payer or Wild before a Forged Ring",
+    "Glory adds two to eight Wilds on non-winning rounds",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins described on the official page",
+    "Meter resets at the end of every game round",
+    "Grid size isn't given on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/odin-protector-of-realms.webp",
+  "related": [
+    "reactoonz",
+    "lokis-riches",
+    "rise-of-olympus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/odin-protector-of-realms"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

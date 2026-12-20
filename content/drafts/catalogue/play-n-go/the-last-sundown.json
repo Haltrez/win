@@ -1,0 +1,55 @@
+{
+  "slug": "the-last-sundown",
+  "name": "The Last Sundown",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-11-11",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways"
+  ],
+  "themes": [
+    "sci-fi"
+  ],
+  "features": [
+    {
+      "name": "Dynamic Payways",
+      "description": "The base game starts with 243 ways to win and the activation of splitting symbols increases that to 59,049 ways."
+    },
+    {
+      "name": "Story symbols",
+      "description": "The Wild represents the treasure Rae and Devin want to redistribute, the Scatter a health pack for the sick, and other symbols the characters' weapons."
+    }
+  ],
+  "review": "The Last Sundown is a Play'n GO slot set in a wasteland where two siblings take on the warlords who control what's left, and the free demo on this page runs the full game, so you can watch the ways count jump when symbols split before you play for money.\n\nEarth is finished, resources are in the hands of the warlords Tuco and Lauro, and Rae and Devin plan to overthrow them and redistribute what they hoard. The symbols carry the story: the Wild is the treasure the siblings want to share out, the Scatter is a health pack for the sick, and the other symbols are the characters' weapons, drawn in a futuristic-meets-makeshift style that the page itself compares to Mad Max.\n\nThe engine is Dynamic Payways. The base game starts with 243 ways to win, and the page doesn't print the grid behind that number. When splitting symbols activate, a symbol divides into more than one, and the number of ways rises with it, up to 59,049. The page doesn't say how many pieces a symbol splits into, how many symbols can split at once, or what causes the split in the first place.\n\nThat is as far as the official page goes. It doesn't explain what the Scatter triggers, whether there are free spins, or how the Wild interacts with the splits. It describes the game as fast paced and built for edge-of-your-seat entertainment. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like ways games where a single spin can open far more combinations than the base layout, and who enjoy a post-apocalyptic look. It's a weaker fit if you want a bonus you understand before you spin, since the page explains the pay model and nothing else.\n\nFor a similar feel, [Brute Force](/slots/nolimit-city/brute-force) is a Nolimit City ways game about heroes fighting an alien invasion on a 5x5 layout, built on nudging multiplier wilds rather than splits, with a listed 40,000x maximum win. Play'n GO's own [Reactoonz](/slots/play-n-go/reactoonz) is the studio's best-known sci-fi game here, a 7x7 cluster slot with a listed 4,570x ceiling.\n\nThe honest downside is how little the page commits to: beyond the two ways figures, every question about features and triggers is left to the paytable.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=thelastsundown&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Dynamic Payways starts at 243 ways and splitting symbols raise it to 59,049",
+    "Wild, Scatter and weapon symbols all tie into the Mad Max-style story",
+    "Fast-paced ways game with a post-apocalyptic look",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Page doesn't explain what triggers symbol splits",
+    "No description of what the Scatter does or whether there are free spins",
+    "Grid size isn't printed on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/the-last-sundown.webp",
+  "related": [
+    "reactoonz",
+    "brute-force",
+    "xways-hoarder"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/the-last-sundown"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Dynamic Payways (243 to 59,049 ways)"
+}

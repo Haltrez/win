@@ -1,0 +1,61 @@
+{
+  "slug": "free-reelin-joker",
+  "name": "Free Reelin' Joker",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-06-17",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "grid-expansion",
+    "paylines",
+    "multipliers"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Two Jokers",
+      "description": "Free Reelin' Joker and Golden Joker are Wilds that substitute for all symbols; the Golden Joker can land only once per game round."
+    },
+    {
+      "name": "Golden Joker double",
+      "description": "The Golden Joker can double a win when it is part of a winning line."
+    },
+    {
+      "name": "Free Reelin' Fun",
+      "description": "A win including at least one Joker adds a reel to the initial three, and more reels follow while each one increases the win, up to three additional reels."
+    }
+  ],
+  "review": "Free Reelin' Joker is a Play'n GO slot that starts on three reels and grows wider when a Joker joins a win, and the free demo on this page runs the full game, so you can watch the extra reels appear before you play for money.\n\nThe setting is a funhouse, and the official page introduces the Free Reelin' Joker as the roaming brother of the Joker sisters and the newest member of Play'n GO's Joker family. The page describes an initial three reels and wins on lines, but it doesn't give the number of rows or paylines, so the demo's paytable is the place to confirm the layout.\n\nTwo Wilds share the reels. The Free Reelin' Joker and the Golden Joker both substitute for all symbols. The Golden Joker can double a win when it forms part of a winning line, and it can land only once in a game round.\n\nFree Reelin' Fun is the reel expansion feature. It triggers whenever a win includes at least one Joker, but not when that win is a Mixed Win. An additional reel is added to the initial three; if that reel increases the size of the win, another is added, up to a maximum of three additional reels. When a new reel fails to add anything, the feature ends and the wins are evaluated. The round then closes and the next spin starts back on three reels.\n\nThat is the complete feature list. The page mentions no free spins, no Scatters and no bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like compact Joker games with one clear twist and short rounds. It is a weaker fit for anyone who wants a free spins round or a multiplier beyond the Golden Joker's double.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the obvious relative, a 3x3 game whose Respin of Fire and multiplier wheel carry a listed 800x maximum win. [Joker vs Joker](/slots/bgaming/joker-vs-joker) keeps a 3x3, five-line layout but adds free spins with duelling multipliers.\n\nThe honest downside is that the expansion stops the moment a new reel fails to improve the win, so a promising spin can end at four reels rather than six.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=freereelinjoker&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Reels expand from three up to six when a Joker is part of a win",
+    "Golden Joker can double a win when part of a winning line",
+    "Both Jokers substitute for all symbols",
+    "Short rounds that reset to three reels every spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins, Scatters or bonus buy on the official page",
+    "Expansion ends as soon as an added reel doesn't improve the win",
+    "Rows and payline count aren't given on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/free-reelin-joker.webp",
+  "related": [
+    "fire-joker",
+    "joker-vs-joker",
+    "joker-x-love"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/free-reelin-joker"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

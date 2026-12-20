@@ -1,0 +1,63 @@
+{
+  "slug": "legion-gold",
+  "name": "Legion Gold",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-02-09",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "respins",
+    "hold-and-win",
+    "multipliers"
+  ],
+  "themes": [
+    "history",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Mega Free Spins",
+      "description": "Three or more Lion Scatters start the free spins, and a Mega Coin landing during the round unlocks the Gold Re-Spins."
+    },
+    {
+      "name": "Gold Re-Spins",
+      "description": "Six Coins or a Mega Coin symbol trigger re-spins that aim to fill the grid with Multiplying Wild coins."
+    },
+    {
+      "name": "Three lives",
+      "description": "Each spin that lands no coin costs one of three lives, and the round ends when they are gone."
+    }
+  ],
+  "review": "Legion Gold is a Play'n GO slot that marches a Roman garrison off in search of coins, and the free demo on this page runs the full game, so you can see the Gold Re-Spins and their three lives before you play for money.\n\nThe theme is the Roman army on a gold hunt: lions, prized coins and a promise that there is no place like Rome. The official page does not state the grid size, the number of paylines or how base-game wins are formed, so the demo's paytable is the place to check those.\n\nTwo features carry the page. Three or more Lion Scatters start the Mega Free Spins. If a Mega Coin symbol lands during that round, it unlocks the Gold Re-Spins, and the page says this lets a Mega symbol land anywhere on the reels.\n\nThe Gold Re-Spins can also be reached from the base game. Landing six Coins, or a single Mega Coin symbol, triggers them, and the aim is to fill the grid with Multiplying Wild coins. You start with three lives and lose one each time a spin lands no coin, so the round ends when the lives run out; the page describes no other ending.\n\nThe page does not say how many free spins the Mega Free Spins award, what the Multiplying Wild coins multiply or by how much, whether the Mega symbol pays or substitutes, or how the free spins can be retriggered. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a hold-and-win style coin round with a visible countdown. It is a weaker fit for players who want every number spelled out before they spin, because this page gives almost none.\n\n[Legion X](/slots/nolimit-city/legion-x) is a 5x3 Nolimit City game listed with a 31,000x maximum win and a far more aggressive design. [Wolf Gold](/slots/pragmatic-play/wolf-gold) is the closer mechanical match: its moon respins also use three respins that reset when a new money symbol lands, the same lives idea Legion Gold uses with coins.\n\nThe honest downside is that the Gold Re-Spins depend on a six-coin or Mega Coin landing that the page gives no odds or values for, so you are spinning towards a round whose worth you cannot judge from the official description.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=legiongold&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Gold Re-Spins can be reached from the base game or from inside the Mega Free Spins",
+    "Three lives give the coin round a clear structure",
+    "Multiplying Wild coins are the target of the re-spin round",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't state the grid, paylines or the number of free spins",
+    "No values given for the Multiplying Wild coins",
+    "Six Coins are needed to trigger the re-spins from the base game",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/legion-gold.webp",
+  "related": [
+    "legion-x",
+    "eye-of-spartacus",
+    "wolf-gold",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/legion-gold"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

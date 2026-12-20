@@ -1,0 +1,65 @@
+{
+  "slug": "ghost-of-dead",
+  "name": "Ghost of Dead",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-09-16",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "expanding-symbols",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "egypt"
+  ],
+  "features": [
+    {
+      "name": "Canopus Scatter",
+      "description": "Can appear on any spin, may turn into a Spectral Canopus Scatter, and both act as Wilds that substitute for other symbols."
+    },
+    {
+      "name": "Ghost Spin",
+      "description": "On a random spin the pharaoh casts a Ghost Spin where a randomly chosen Special Expanding Symbol expands to cover its reel if that creates a win."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Canopus Scatters unlock Free Spins where you choose your Expanding Symbol; three or more Scatters retrigger with the same symbol."
+    },
+    {
+      "name": "Awakened Free Spins",
+      "description": "Three or more Spectral Scatters unlock a round where you choose the Special Expanding Symbol and the Ghost picks a new symbol for each Free Spin."
+    }
+  ],
+  "review": "Ghost of Dead is a Play'n GO slot that sends you into the tomb of the pharaoh Unas, and the free demo on this page runs the full game, so you can meet the ghost before you play for money.\n\nThe backstory draws on Akh, the Egyptian belief that vitality and essence combine after death into a living spirit that can take any form. Unas has woken and uses his magic to guide mortals to his hidden riches. The reels carry Ancient Egyptian motifs. The page gives no grid size and doesn't say how wins are paid, so the demo's paytable is the place to check both.\n\nThe Canopus Scatter can appear on any spin and may turn into a Spectral Canopus Scatter; both also act as Wilds. On any random spin the pharaoh can leap from the reels and cast a Ghost Spin, where a Special Expanding Symbol is chosen at random and expands to cover its reel, but only if doing so creates a winning combination.\n\nThree Canopus Scatters unlock the Free Spins, and here you choose the Expanding Symbol yourself. Landing another three or more Scatters retriggers the round with the same symbol. Three or more Spectral Scatters open the Awakened Free Spins instead: you still pick a Special Expanding Symbol, and the Ghost picks a new symbol for every free spin on top of it.\n\nThe page doesn't say how many free spins either round awards, nor whether expanded symbols pay on any position. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like book-style expanding symbol bonuses and want a say in which symbol expands. It is a weaker fit for anyone who wants multipliers or a collect feature, since the page mentions neither.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the obvious comparison: it picks the expanding symbol at random, awards ten free spins and carries a listed 5,000x maximum win. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) adds an expanding symbol for each extra scatter. Ghost of Dead's answer is the player's choice plus the Awakened round's extra symbol.\n\nThe honest downside is that the whole game rests on expanding symbols: with no multipliers described, a free spins round where your chosen symbol fails to land has nothing else to fall back on.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=ghostofdead&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "You choose the Expanding Symbol in both free spins rounds",
+    "Awakened Free Spins add a second expanding symbol picked by the Ghost on every spin",
+    "Ghost Spin can expand a symbol at random in the base game",
+    "Canopus Scatters double as Wilds",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say how many free spins are awarded",
+    "No multipliers or collect features described",
+    "Grid size and pay model aren't given on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/ghost-of-dead.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "hand-of-anubis"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/ghost-of-dead"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

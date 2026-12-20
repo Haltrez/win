@@ -1,0 +1,63 @@
+{
+  "slug": "invading-vegas",
+  "name": "Invading Vegas",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-01-12",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "respins",
+    "walking-wilds",
+    "expanding-wilds"
+  ],
+  "themes": [
+    "space",
+    "sci-fi"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Three Flying Saucer Scatters award 12 Free Spins with the possibility of retriggers."
+    },
+    {
+      "name": "Flip the Strip",
+      "description": "During the free spins a Walking Wild moves left and the reels rotate 180 degrees, so the last reel becomes the first."
+    },
+    {
+      "name": "Lock On Re-Spin",
+      "description": "Full matching stacks on Reels 1 and 2 with no match on Reel 3 trigger a re-spin of Reel 3, where stacked Wilds can become Walking Wilds moving right."
+    }
+  ],
+  "review": "Invading Vegas is a Play'n GO slot that lands a flying saucer full of aliens on the Las Vegas Strip, and the free demo on this page runs the full game, so you can watch the reels flip before you play for money.\n\nThe theme borrows Vegas mainstays from the '80s and '90s and lets the aliens treat the city as their playground. The official page does not state the grid, the number of paylines or how base-game wins are formed, so check the demo's paytable; what it does make clear is that the game is built on stacked symbols.\n\nThree Flying Saucers (the Scatter) trigger the Free Spins with 12 spins to start, and retriggers are possible. The round's signature move is the flip: a Walking Wild moves to the left, and the reels rotate 180 degrees so that the last reel becomes the first. Your stacked symbols change position, which the page says is meant to improve the chance of a win.\n\nThe Lock On Re-Spin is the base-game feature. If a full stack of a symbol covers Reel 1 and a full stack of the same symbol (or Wilds) covers Reel 2, but Reel 3 has no match, Reel 3 re-spins for a second shot at the win. During this feature, stacked Wilds can turn into Walking Wilds covering the whole reel, moving to the right this time, while every other reel re-spins.\n\nThe page does not say how many Scatters retrigger the round, how many spins a retrigger adds, or whether a Walking Wild carries a multiplier. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like stacked-symbol slots where a near miss gets a second try, and a weaker fit for players who want multipliers or a collect feature, because the page describes neither.\n\n[Golden Genie And The Walking Wilds](/slots/nolimit-city/golden-genie) is the closest comparison on the site, a 5x3 game listed with a 9,583x maximum win whose walking wilds carry growing multipliers. [Reactoonz](/slots/play-n-go/reactoonz) is Play'n GO's other alien game, a 7x7 cluster slot with a listed 4,570x maximum win.\n\nThe honest downside is that the Lock On Re-Spin needs two full matching stacks on the first two reels before it fires, a demanding setup the page gives no frequency for.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=invadingvegas&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Free Spins start with 12 spins and can be retriggered",
+    "Reels rotate 180 degrees during the bonus, moving your stacked symbols",
+    "Lock On Re-Spin gives Reel 3 a second try when the first two reels match",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Lock On Re-Spin needs full matching stacks on both of the first two reels",
+    "Official page doesn't state the grid, paylines or retrigger details",
+    "No multipliers described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/invading-vegas.webp",
+  "related": [
+    "reactoonz",
+    "golden-genie",
+    "alien-invaders",
+    "heart-of-tiki"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/invading-vegas"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "charlie-chance",
+  "name": "Charlie Chance",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-06-10",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "multipliers",
+    "respins",
+    "free-spins",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Multiplier reel",
+      "description": "A Wild win creates a highlighted reel; a Multiplier reel spins horizontally above and its value is awarded to all wins created from that reel."
+    },
+    {
+      "name": "Second Chance Re-Spins",
+      "description": "2 or more Scatters hold their reels and re-spin the rest, repeating each time another Scatter lands until no more arrive."
+    },
+    {
+      "name": "Three Free Spins tiers",
+      "description": "3, 4 or 5 Scatters award Flaming (x2, x3, x5), Inferno (x5, x6, x8) or Hellfire (x8, x9, x25) Free Spins."
+    },
+    {
+      "name": "Moving Wilds",
+      "description": "In all Free Spins any Wild that lands is kept for the whole feature and moves to a different random position on each spin."
+    }
+  ],
+  "review": "Charlie Chance is a Play'n GO slot with a horror theme in which Charlie is trying to get out of hot water, and the free demo on this page runs the full game, so you can see the Multiplier reel spin before you play for money.\n\nPlay'n GO describes a 5-reel Dynamic Payways game with 243 payways; the page doesn't give the row count. It says the Dynamic Payways give more ways to win with every spin, without explaining how the count changes.\n\nIn the base game, a Wild win creates a highlighted reel. A Multiplier reel then appears above the reels and spins horizontally, and whichever Multiplier stops above the highlighted reel is applied to every win created from that reel. The page doesn't list the base-game multiplier values.\n\nTwo or more Scatters trigger the Second Chance Re-Spins. The reels holding Scatters are locked and the rest re-spin; if another Scatter lands, that reel locks too and the remaining reels spin again, and this continues until no new Scatter lands. Three Scatters award the Flaming Free Spins, four award the Inferno Free Spins and five award the Hellfire Free Spins. In each round the Multiplier reel still rewards wins from the highlighted reel, with values of x2, x3 and x5 in Flaming, x5, x6 and x8 in Inferno, and x8, x9 and x25 in Hellfire. In all three rounds, any Wild that lands is kept for the whole feature, moving to a different random position on every spin.\n\nThe page doesn't say how many free spins each tier awards. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a re-spin that can upgrade a bonus before it starts, since more Scatters mean a hotter multiplier set. It is a weaker fit for anyone who wants multipliers to apply to every win rather than to one reel.\n\n[Hellmageddon](/slots/hacksaw-gaming/hellmageddon) is the other inferno on the site, a ways game with two free spins modes and a listed 10,000x maximum win. [Haunted Reels](/slots/bgaming/haunted-reels) is a 3,125-way horror slot whose Wilds carry their own multipliers.\n\nThe honest downside is that the Multiplier only ever applies to wins from the single highlighted reel, so a big multiplier landing above a reel with no winning symbols does nothing.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=charliechance&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Multiplier reel spins above a highlighted reel after any Wild win",
+    "Second Chance Re-Spins lock Scatter reels and keep spinning while Scatters keep landing",
+    "Three free spins tiers with multipliers up to x25 in Hellfire Free Spins",
+    "Wilds are kept for the whole free spins feature and move each spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Multipliers apply only to wins from the highlighted reel",
+    "Official page doesn't say how many free spins each tier awards",
+    "Row count and base-game multiplier values aren't given",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/charlie-chance.webp",
+  "related": [
+    "hellmageddon",
+    "haunted-reels",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/charlie-chance"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "243 ways (Dynamic Payways)"
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "hugo-carts",
+  "name": "Hugo Carts",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-08-26",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "respins",
+    "multipliers",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "fantasy",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Character Re-Spins",
+      "description": "Any character or character combination triggers a Re-Spin, with characters released in quick succession as if chasing each other."
+    },
+    {
+      "name": "Hugolina, Hugo and Scylla",
+      "description": "Hugolina adds two to five symbol Multipliers up to 10x, Hugo drops two to five golden nugget Wilds and Scylla casts five to nine mystery symbols."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three, four or five dynamite Scatters award seven, nine or 11 Free Spins with one randomised character playing out on every spin."
+    },
+    {
+      "name": "Don Croco",
+      "description": "May enter randomly on any base-game spin to throw two dynamite Scatters onto the reels."
+    }
+  ],
+  "review": "Hugo Carts is a Play'n GO slot that puts the troll from the Hugo franchise into a mine-cart race, and the free demo on this page runs the full game, so you can see the chase of re-spins before you play for money.\n\nHugo and his friends race around a mine grabbing gold while Scylla and Don Croco try to take it. Play'n GO says the game gives more ways to win with every spin, 1,024 by default, and that the Multipliers build bigger wins. The page gives no grid size and doesn't explain how the ways count rises above 1,024.\n\nThe re-spin feature is the heart of the base game. Any character, or combination of characters, triggers a Re-Spin, and the page describes the characters being released in quick succession so they appear to chase each other. Hugolina lands on reel two and adds two to five symbol Multipliers of up to 10x. Hugo lands on reel three and drops two to five golden nugget Wilds. Scylla lands on reel four and casts five to nine mystery symbols. The feature cannot be retriggered.\n\nThree, four or five dynamite Scatters award seven, nine or 11 Free Spins. Don Croco can also enter at random on any base-game spin and throw two dynamite Scatters onto the reels. At the start of Free Spins one character is chosen at random to play their feature on every free spin. Landing three or more Scatters retriggers the round and picks another character, until all three have appeared, after which no further retriggers are available.\n\nThe page doesn't say how many spins a retrigger adds or how the mystery symbols are revealed. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like character-driven modifiers and a bonus whose shape changes with each retrigger. It is a weaker fit if you want a fixed, predictable bonus, since the helping character is random.\n\n[Moon Princess](/slots/play-n-go/moon-princess) is Play'n GO's other three-character game, on a 5x5 cascading grid with a listed 5,000x maximum win. [Buffalo Rush](/slots/advantplay/buffalo-rush) is a 5x4, 1,024-way game whose multiplier wilds resemble Hugolina's symbol Multipliers.\n\nThe honest downside is that the base-game re-spin cannot be retriggered, so a character landing without a second one to follow is a single event rather than a chain.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=hugocarts&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Any character triggers a Re-Spin with its own modifier",
+    "Hugolina adds two to five symbol Multipliers of up to 10x",
+    "Don Croco can throw two dynamite Scatters onto the reels at random",
+    "Each retrigger brings in a new character until all three have featured",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Base-game Re-Spin cannot be retriggered",
+    "Which character helps in Free Spins is random",
+    "Grid size isn't given and the page doesn't explain how ways rise above 1,024",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/hugo-carts.webp",
+  "related": [
+    "moon-princess",
+    "buffalo-rush",
+    "pink-elephants-2-reborn"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/hugo-carts"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "1,024 ways by default"
+}

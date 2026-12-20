@@ -1,0 +1,67 @@
+{
+  "slug": "agent-of-hearts",
+  "name": "Agent of Hearts",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-08-19",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "reel-modifiers",
+    "free-spins"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Cluster pays",
+      "description": "Clusters of five or more matching symbols win, only the highest win in a cluster is paid, and winning symbols are removed before new ones cascade in."
+    },
+    {
+      "name": "Random Heart Wilds",
+      "description": "On any non-winning spin four to seven Heart Wilds can be added, substituting for all symbols except Keys."
+    },
+    {
+      "name": "Agent features",
+      "description": "Collecting six of an Agent symbol unlocks Cupcake Splat, Smokin' Phat, Grinning Cat or Mad Hat, each removing or transforming symbols on the grid."
+    },
+    {
+      "name": "Queen's Heart Free Spin",
+      "description": "Three Keys in one spin award a single free spin where all four Agent features play in sequence before a 3x2 Mega Wild lands."
+    }
+  ],
+  "review": "Agent of Hearts is a Play'n GO slot that knights you as the Queen of Hearts' agent and sends you after three stolen keys, and the free demo on this page runs the full game, so you can see the Agent features at work before you play for money.\n\nThe cast is Wonderland's: the Dormouse, the Caterpillar, the Cheshire Cat, the Mad Hatter and the White Rabbit. Symbols drop into a grid and the aim is the biggest cluster you can make, five or more matching symbols. Only the highest win in a cluster is paid, winning symbols are removed and new ones cascade in. The page doesn't give the grid size.\n\nOn any non-winning spin, four to seven Random Heart Wilds can be added to the grid; they substitute for everything except Keys. Agent symbols are collected when they form part of a win, and six unlock that Agent's feature. The White Rabbit can also appear at random and unlock one instantly. Agent features play after the cascades finish, in a fixed order if several are unlocked: Cupcake Splat, Smokin' Phat, Grinning Cat, Mad Hat. They cannot be retriggered and reset at the start of each spin.\n\nCupcake Splat has the Dormouse run down the grid leaving cupcake bombs that remove or transform the symbols beneath. Smokin' Phat has the Caterpillar blow one to three diagonal smoke trails with the same effect. Grinning Cat lays the Cheshire Cat's grin over the grid. The Mad Hatter drops six to nine hats that spin, remove adjacent symbols and transform the one underneath.\n\nCollect three Keys in one spin for the Queen's Heart Free Spin, a single free spin in which all four Agent features play in sequence; when the cascades end, the Queen's Heart Mega Wild sets off the Random Heart Wilds and lands as a 3x2 Mega Wild. Keys are removed, so it cannot be retriggered.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like Reactoonz-style grids with several modifiers. It is a weaker fit for anyone who wants a long free spins round.\n\n[Reactoonz](/slots/play-n-go/reactoonz) charges one giant modifier rather than four agents and lists a 4,570x maximum. [Alice WonderLuck](/slots/bgaming/alice-wonderluck) is a payline take on the same story.\n\nThe honest downside is that the bonus is one spin long.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=agentofhearts&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Four Agent features that remove or transform symbols after the cascades",
+    "Four to seven Random Heart Wilds can land on any non-winning spin",
+    "White Rabbit can unlock an Agent feature instantly",
+    "Queen's Heart Free Spin stacks all four features plus a 3x2 Mega Wild",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "The Queen's Heart bonus is a single free spin and cannot be retriggered",
+    "Agent features reset at the start of each spin",
+    "Grid size isn't given on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/agent-of-hearts.webp",
+  "related": [
+    "reactoonz",
+    "alice-wonderluck",
+    "white-rabbit"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/agent-of-hearts"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

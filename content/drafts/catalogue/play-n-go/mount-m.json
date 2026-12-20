@@ -1,0 +1,63 @@
+{
+  "slug": "mount-m",
+  "name": "Mount M",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-09-08",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "grid-expansion",
+    "respins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Three Scatters start the Free Spins, where the middle three reels can expand."
+    },
+    {
+      "name": "Icy block orbs",
+      "description": "Every Wild places orbs into the first icy block, and five orbs add a new icy block reel; when the ice shatters the high-paying symbols become Mammoths and one Free Spin is granted."
+    },
+    {
+      "name": "Glowing re-spin",
+      "description": "A Wild landing while the middle reels glow awards a re-spin that unlocks one to four reel expansions and upgrades the same number of animal symbols."
+    }
+  ],
+  "review": "Mount M is a Play'n GO slot that climbs a mammoth-shaped mountain where prehistoric men worship the great beast, and the free demo on this page runs the full game, so you can see the icy block reels shatter before you play for money.\n\nPlay'n GO points fans of Buffalo-style games at it: huge stacked mammoth symbols on a snowy background, with the goal of unlocking every reel extension and upgrading every symbol to a Mammoth. The official page does not state the base grid, the paylines or ways, or how base-game wins are formed, so check the demo's paytable.\n\nThree Scatters take you into the Free Spins, where the middle three reels can expand. Every Wild that lands places one or more orbs into the first icy block, and once that block holds five orbs a new icy block reel is added. The page's wording here is unclear: it refers to \"the potential of eight additional reels\", which does not fit a three-reel expansion, so the exact number of extensions is left off this page. When the ice shatters and a reel expands, the high-paying symbols transform into Mammoths and one Free Spin is granted.\n\nThere is a second route. If a Wild lands while the middle reels are glowing you get a re-spin, and during it one to four reel expansions are unlocked, with the same number of animal symbols upgraded to Mammoths.\n\nThe page does not say how many free spins the trigger awards, whether the round can be retriggered, or whether any multiplier is involved. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like Buffalo-style stacked-symbol games with a progression system on top. It is a weaker fit for players who want a clearly defined bonus, because the official wording on the reel extensions is muddled.\n\n[Buffalo King](/slots/pragmatic-play/buffalo-king) is the straight Buffalo comparison, a 6x4 game where three to six bonus symbols award between 8 and 100 free spins with multiplier wilds. [Buffalo Hunter](/slots/nolimit-city/buffalo-hunter) is a 5x4 game with a listed 12,647x maximum win and a choice of two bonus modes.\n\nThe honest downside is that each reel expansion grants only one extra Free Spin, so a round that expands slowly runs out before the Mammoth upgrades have much grid to work on.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=mountm&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wilds fill icy blocks with orbs, and five orbs add a new reel extension",
+    "Each expansion upgrades the high-paying symbols to Mammoths and grants one Free Spin",
+    "Glowing-reel re-spin can unlock one to four expansions at once",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official wording on the number of reel extensions is unclear",
+    "No grid, paylines or free spins count stated",
+    "Only one extra Free Spin per expansion",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/mount-m.webp",
+  "related": [
+    "buffalo-king",
+    "buffalo-rush",
+    "buffalo-hunter",
+    "wolf-gold"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/mount-m"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}
