@@ -1,0 +1,63 @@
+{
+  "slug": "mission-cash",
+  "name": "Mission Cash",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-09-19",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-wilds",
+    "respins"
+  ],
+  "themes": [
+    "crime",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Wandering Crosshair",
+      "description": "Moves across the reels as they spin and settles on a target that decides whether Take the Shot or Free Spins begins."
+    },
+    {
+      "name": "Take the Shot",
+      "description": "Agent Red or Agent Blue caught in the Crosshair expands to fill the reel and is held while the other reels respin, retriggering until all reels could be expanded Wilds."
+    },
+    {
+      "name": "Bonus Free Spins",
+      "description": "The Crosshair landing on the silenced pistol Scatter awards 8 free spins in which all agents become expanded Wilds, with 8 more spins when another Scatter is found."
+    }
+  ],
+  "review": "Mission Cash is a Play'n GO slot styled on 1960s spy films, and the free demo on this page runs the full game, so you can see the Wandering Crosshair pick its targets before you play for money.\n\nPlay'n GO describes a 5-reel game with 20 paylines, inspired by James Bond and The Man from U.N.C.L.E., with four agents in red, blue, green and purple as the high-paying symbols. Wins come from three or more matching symbols along a line. The page doesn't state the row count. The agent symbols can also act as Wilds, and a silenced pistol is the Scatter.\n\nThe feature engine is the Wandering Crosshair, which moves across the reels as they spin and settles on a target. If it catches Agent Red or Agent Blue, Take the Shot starts: that agent expands to fill the reel and is held while the rest of the reels respin, and the Crosshair moves to another reel to pick a new target. Finding Red or Blue again retriggers it, and the page says this can continue until every reel is filled with expanded Wilds. If the Crosshair lands on Agent Purple, Agent Green or a low-paying symbol, the feature ends.\n\nIf the Crosshair settles on the Scatter, Free Spins begin with 8 free spins. During the round, Take the Shot turns all four agents into expanded Wilds rather than just Red and Blue, and if the Crosshair finds another Scatter you get 8 more spins. The page lists no multipliers.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Mission Cash; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like expanding-wild respins and a bonus that can be reached through the same mechanic that drives the base game. Anyone who wants multipliers or a conventional three-Scatter trigger will find it works differently.\n\n[Phoenix DuelReels](/slots/hacksaw-gaming/phoenix-duelreels) is another game where a symbol expands into a full wild reel and sets off respins, with multipliers that Mission Cash lacks, while [Wild in the Box](/slots/bgaming/wild-in-the-box) is a simpler 20-payline game with expanding joker wilds in its free spins.\n\nThe honest downside is that everything depends on where the Crosshair lands: a spin where it finds Purple, Green or a low symbol ends the feature immediately, and the page says nothing about base-game pays without it.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=missioncash&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Take the Shot expands an agent into a full Wild reel and respins the rest",
+    "Respins can keep retriggering until all reels are expanded Wilds",
+    "Free Spins make all four agents expand, with 8 more spins per Scatter found",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the number of rows",
+    "No multipliers described anywhere in the game",
+    "The feature ends as soon as the Crosshair finds Purple, Green or a low symbol"
+  ],
+  "image": "/thumbs/play-n-go/mission-cash.webp",
+  "related": [
+    "phoenix-duelreels",
+    "wild-in-the-box",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/mission-cash"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "20 paylines"
+}

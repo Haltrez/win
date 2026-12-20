@@ -1,0 +1,69 @@
+{
+  "slug": "wild-frames",
+  "name": "Wild Frames",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-12-18",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "classic",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Frames",
+      "description": "A Wild landing creates a sticky Frame that stays until the cascades end and a new spin starts; a Wild dropping into a Frame gets a multiplier upgrade for any cluster it joins."
+    },
+    {
+      "name": "Random Wilds",
+      "description": "4 to 6 Wilds can be randomly added to the grid after a non-winning spin."
+    },
+    {
+      "name": "Charge Meter",
+      "description": "Each removed symbol adds one charge, and 20, 40 or 60 charges award Transform, Wildcard and Shatter in order before the meter resets for the next spin."
+    },
+    {
+      "name": "Transform, Wildcard and Shatter",
+      "description": "Transform turns all high-paying symbols into one type, Wildcard adds 3 to 6 Wilds, and Shatter removes all low-paying symbols and starts a cascade."
+    }
+  ],
+  "review": "Wild Frames is a Play'n GO slot that puts classic casino symbols on a cascading cluster grid, and the free demo on this page runs the full game, so you can watch the Charge Meter fill before you play for money.\n\nPlay'n GO files it under Jewels, but describes the symbols as a classic casino set with a Las Vegas-style look. Wins come from clusters of five or more matching symbols. Winning clusters disappear and new symbols drop in, which can produce further clusters. Play'n GO's page doesn't print the grid dimensions, so check the demo for the size.\n\nThe title feature is the Frame. When a Wild lands, it creates a Frame at that position, and the Frame is sticky: it stays on the grid until all cascades are finished and a new spin starts. If another Wild drops into an existing Frame, that Wild receives a multiplier upgrade and applies the multiplier to any cluster it joins. The page doesn't print the multiplier values. A non-winning spin can also add 4 to 6 random Wilds to the grid.\n\nEvery symbol removed by a cluster adds one charge to the Charge Meter, and the meter unlocks three features in order at 20, 40 and 60 charges. Transform, at 20, turns all the high-paying symbols into one type. Wildcard, at 40, adds 3 to 6 Wilds. Shatter, at 60, removes every low-paying symbol and starts a cascade. The meter resets after each spin, so all the charges must come from one cascade chain. The page describes no free spins round, so the Charge Meter is the bonus.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Wild Frames; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like cluster games where a long cascade chain unlocks escalating features, and who don't need a separate free spins round. It's a poor fit for anyone who wants scatters, retriggers or printed multiplier values.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the closest same-studio game: a 7x7 cluster grid where winning symbols charge the Gargantoon, listed with a 4,570x ceiling. [Moon Princess](/slots/play-n-go/moon-princess) is Play'n GO's 5x5 grid with princess powers on dead spins and free spins for clearing the board.\n\nThe honest downside is that the meter resets every spin, so reaching Shatter at 60 charges needs one very long cascade chain.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=wildframes&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Clusters of five or more pay and cascade",
+    "Wilds leave sticky Frames that upgrade later Wilds with multipliers",
+    "4 to 6 random Wilds can be added on a non-winning spin",
+    "Charge Meter unlocks Transform, Wildcard and Shatter at 20, 40 and 60 charges",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the grid size or the Frame multiplier values",
+    "Charge Meter resets after every spin",
+    "No free spins round described"
+  ],
+  "image": "/thumbs/play-n-go/wild-frames.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "rise-of-olympus",
+    "aztec-clusters"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/wild-frames"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

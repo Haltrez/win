@@ -1,0 +1,60 @@
+{
+  "slug": "rise-of-merlin",
+  "name": "Rise of Merlin",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-06-17",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "expanding-symbols"
+  ],
+  "themes": [
+    "fantasy",
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Magical Orb",
+      "description": "Serves as both the Scatter and the Wild; three or more award eight Free Spins plus the winnings for the number of Orbs landed."
+    },
+    {
+      "name": "Expanding symbol",
+      "description": "One symbol is chosen at random in the free spins; a high-paying symbol expands when two more land, a low-paying symbol when at least three more land."
+    },
+    {
+      "name": "Retrigger",
+      "description": "Every time the Free Spins feature is retriggered you receive another eight Free Spins."
+    }
+  ],
+  "review": "Rise of Merlin is a Play'n GO slot about the young wizard of Arthurian legend before his famous years, and the free demo on this page runs the full game, so you can see the expanding symbol in action before you play for money.\n\nThe Magical Orb is the heart of the game, acting as both Scatter and Wild. Play'n GO's page doesn't state the grid size or the number of paylines, so the demo's paytable is where to confirm how line wins form.\n\nThree or more Magical Orbs award eight Free Spins plus a payout for the number of Orbs landed. Each retrigger adds another eight spins, and the page says the feature can be entered at any time, which reads as there being no cap on retriggers. Before the round, one symbol is chosen at random to be the expanding symbol. A high-paying symbol expands when two more of it land on the reels, while a low-paying symbol needs at least three more. When enough land, you are paid for the regular spin first, the symbol expands, and the expanded symbol is then paid again. The page mentions no multipliers and no gamble.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Rise of Merlin; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who already like the book-style expanding-symbol bonus and want a fantasy skin on it with a slightly different threshold rule for high and low symbols. Players who want multipliers, a bonus buy or anything beyond one free spins feature will find the page describes nothing more.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the template this game follows, a 5x3 ten-payline slot with ten free spins and one expanding symbol, and [Legacy of Dead](/slots/play-n-go/legacy-of-dead) extends it to up to three expanding symbols; Rise of Merlin starts with eight spins instead of ten and spells out that high symbols need fewer hits to expand. For a very different Merlin, [Power of Merlin Megaways](/slots/pragmatic-play/power-of-merlin-megaways) uses tumbles and a free spins gamble.\n\nThe honest downside is that the official page explains almost nothing about the base game: no grid, no line count and no base-game feature, so until the bonus arrives the only thing the page promises is a Wild that doubles as a Scatter.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=riseofmerlin&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Magical Orb acts as both Wild and Scatter",
+    "Eight free spins per trigger, with eight more on each retrigger",
+    "High-paying expanding symbols need only two more to expand, low symbols three",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the grid or the number of paylines",
+    "No multipliers or gamble described",
+    "Nothing but the free spins is described, so the base game is a wait"
+  ],
+  "image": "/thumbs/play-n-go/rise-of-merlin.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "power-of-merlin-megaways"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/rise-of-merlin"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "rainforest-magic",
+  "name": "Rainforest Magic",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-10-10",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Mystery Symbol",
+      "description": "Appears at random on any spin and, once the reels stop, reveals an in-game symbol, with all Mystery Symbols on that spin matching."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Jaguar Wilds award twice as many free spins as the number of Wilds landed, up to 30 free spins."
+    },
+    {
+      "name": "Mystery Reels",
+      "description": "A pick of four flowers reveals a number from 1 to 4, which is how many stacked Mystery Reels switch position and reveal matching symbols after each free spin."
+    }
+  ],
+  "review": "Rainforest Magic is a Play'n GO slot set among the frogs, toucans and monkeys of a tropical forest, and the free demo on this page runs the full game, so you can watch the Mystery Symbols reveal themselves before you play for money.\n\nPlay'n GO describes a 5-reel game with 25 paylines, with wins formed by matching three symbols along a line. The page doesn't state the number of rows, so check the demo for the exact layout. The symbols are forest animals, with frogs, toucans, monkeys, snakes and parrots alongside the four card suits, and a Jaguar acts as the Wild, substituting for any symbol.\n\nThe base-game feature is the Mystery Symbol, which can appear at random on any spin. Once the reels stop, every Mystery Symbol turns into one regular symbol, and all the Mystery Symbols on that spin reveal the same symbol, so several of them add copies of one symbol.\n\nThe Jaguar Wilds also trigger the Free Spins. Three or more Wilds start the round, and you get twice as many spins as Wilds landed: three Wilds give six spins, four give eight, and so on, up to 30 free spins. Before the spins begin you pick one of four tropical flowers, each hiding a number from 1 to 4, and that number is how many Mystery Reels you get. A Mystery Reel is a full stack of Mystery Symbols that changes position after each spin and then reveals itself, with every position showing the same symbol. The page mentions no multipliers and no retrigger.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Rainforest Magic; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like mystery-symbol games where a whole stack can turn into one high-paying symbol, and anyone who prefers a pick before the bonus. Players who want multipliers or a collect mechanic will find neither.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the same studio's benchmark 5x3 game, where one chosen symbol expands during free spins, while [Jaguar Temple](/slots/thunderkick/jaguar-temple) is another jungle-cat slot on 20 paylines with expanding symbols and a bonus built on expanding wilds.\n\nThe honest downside is that a one-flower pick can leave you with a single Mystery Reel for the whole round, and the page offers no retrigger to extend it.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=rainforestmagic&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Mystery Symbols on a spin all reveal the same symbol",
+    "Free spins scale with the trigger: twice as many spins as Wilds, up to 30",
+    "Flower pick decides how many Mystery Reels run through the bonus",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the number of rows",
+    "No multipliers or retrigger described for the free spins",
+    "A low flower pick means just one Mystery Reel for the whole round"
+  ],
+  "image": "/thumbs/play-n-go/rainforest-magic.webp",
+  "related": [
+    "book-of-dead",
+    "jaguar-temple",
+    "circle-of-life"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/rainforest-magic"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "25 paylines"
+}

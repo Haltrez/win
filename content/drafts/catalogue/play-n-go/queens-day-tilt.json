@@ -1,0 +1,68 @@
+{
+  "slug": "queens-day-tilt",
+  "name": "Queen's Day Tilt",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-02-14",
+  "releaseDatePrecision": "day",
+  "reels": "3x3",
+  "mechanics": [
+    "cascades",
+    "free-spins",
+    "multipliers",
+    "respins",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "history"
+  ],
+  "features": [
+    {
+      "name": "The Ruler",
+      "description": "The Queen Wild can appear on the grid on any non-winning spin to grant winning combinations."
+    },
+    {
+      "name": "Queen's Day",
+      "description": "Clearing the grid completely awards five free spins with an initial x2 Win Multiplier that rises by one when you win on both Knight symbols, with five more spins if the grid clears or Tilt activates."
+    },
+    {
+      "name": "Tilt",
+      "description": "When the grid is cleared of all but one symbol, Tilt can randomly activate and destroy the final symbol, triggering Queen's Day."
+    },
+    {
+      "name": "Game of Accession",
+      "description": "Wins on both the Red and Blue Knight award a re-spin showing only Knights; pick the winning Knight for a x2 multiplier, with a draw awarding another re-spin."
+    }
+  ],
+  "review": "Queen's Day Tilt is a Play'n GO slot that squeezes a royal tournament onto a 3x3 grid, and the free demo on this page runs the full game, so you can see how the grid clears before you play for money.\n\nThe Queen gathers her court to celebrate her reign while her knights joust for her favour. Play'n GO's page describes a 3x3 grid that pays when two or three matching symbols line up horizontally or vertically.\n\nThe Queen is the Wild. The Ruler feature lets her step onto the grid on any non-winning spin to create winning combinations. Clearing the grid completely triggers Queen's Day, which starts with five free spins and a Win Multiplier of x2. Collecting a win on both Knight symbols during the free spins raises the multiplier by one, and if the grid clears again or the Tilt feature fires during the round you get another five free spins. Tilt itself kicks in when the grid is cleared of all but one symbol: it can randomly activate and destroy that final symbol, which clears the grid and triggers Queen's Day.\n\nGame of Accession is a re-spin feature triggered by collecting wins on both the Red and Blue Knight on a standard spin. You get one free re-spin showing only the Knight symbols and choose which Knight will create the most winning combinations. Pick correctly and your win carries a x2 multiplier; a draw awards another re-spin; pick wrong and you simply collect the winnings.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Queen's Day Tilt; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like small grids, fast rounds and a free spins trigger they can see coming as the grid empties. It is a weaker fit for players who want big symbol sets or long bonus rounds.\n\n[Moon Princess](/slots/play-n-go/moon-princess) is the same-studio comparison, a 5x5 game that also awards free spins for clearing the whole grid and also builds a multiplier through the round. [Frenzy Clusters](/slots/bgaming/frenzy-clusters) is another game that starts on a 3x3 grid, though it grows the field during its bonus.\n\nThe honest downside is that the grid has only nine positions, so clearing it is the whole game and there is little to do between those moments.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=queensdaytilt&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Queen's Day free spins start at x2 and the multiplier rises with Knight wins",
+    "Tilt can destroy the last symbol to clear the grid and trigger the bonus",
+    "Game of Accession re-spin lets you back a Knight for a x2 multiplier",
+    "Grid clears or Tilt during the bonus add five more free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Only nine grid positions, so little happens between grid clears",
+    "Official page doesn't give symbol values",
+    "Free spins only trigger from a fully cleared grid"
+  ],
+  "image": "/thumbs/play-n-go/queens-day-tilt.webp",
+  "related": [
+    "moon-princess",
+    "frenzy-clusters",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/queens-day-tilt"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

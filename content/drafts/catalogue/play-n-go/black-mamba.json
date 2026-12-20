@@ -1,0 +1,68 @@
+{
+  "slug": "black-mamba",
+  "name": "Black Mamba",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-11-14",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cascades",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Line Wins and Wilds",
+      "description": "Three or more symbols in a vertical or horizontal line pay, and the middle symbol turns into a Martina Wild or the band logo Wild."
+    },
+    {
+      "name": "Cascade Multiplier",
+      "description": "The multiplier increases by one for each combination in a single cascade and resets on the next spin."
+    },
+    {
+      "name": "Concert",
+      "description": "Filling the charge meter with band symbols awards another spin, after which Alexandra, Cecilia, Fred and Martina perform their Solos in order."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Clearing the whole grid awards eight free spins with the triggering multiplier as the base, 4 to 6 charges add two or four spins, and clearing the grid again pays 50x the bet."
+    }
+  ],
+  "review": "Black Mamba is a Play'n GO slot that puts the hard rock band of the same name on a cascading grid, and the free demo on this page runs the full game, so you can see the Concert before you play for money.\n\nWins need at least three matching symbols in a vertical or horizontal line. The middle symbol of a three-band-symbol win becomes a Martina Wild, and the middle of any other win becomes the band logo Wild. After a win the grid cascades, and a multiplier rises by one per combination in the sequence before resetting on the next spin. Play'n GO's page doesn't print the grid size.\n\nEach band member has a Solo. Fred, Cecilia and Alexandra perform theirs at random on non-winning spins and during Free Spins and the Concert, while Martina's plays during the Concert and Free Spins. The page never says what each Solo does, so watch the demo. Band symbols in wins fill a charge meter, and a full meter triggers the Concert: another spin, after which Alexandra, Cecilia, Fred and Martina perform their Solos in turn once no wins remain.\n\nClearing the whole grid triggers Free Spins with eight spins. The band member on screen at the trigger performs on every non-winning free spin, and Martina's Solo follows every free spin. The triggering spin's multiplier carries in as the base for each spin instead of resetting to one. Refilling the meter with 4 to 5 charges adds two spins and 6 charges adds four, the Concert can trigger in the round and multipliers are unlimited. Clearing the grid again pays 50x your bet, unaffected by the multiplier.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Black Mamba; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits fans of Play'n GO's grid games with character powers and a rising multiplier, and of the band. It isn't for anyone wanting paylines, scatters or a published ceiling.\n\n[Moon Princess](/slots/play-n-go/moon-princess) is the template: a 5x5 grid with three-in-a-line wins, princess powers on dead spins and free spins for clearing the board, listed with a 5,000x ceiling. [Beast Band](/slots/bgaming/beast-band) is a BGaming animal rock band slot with a hold-and-win respin.\n\nThe honest downside is that the page never explains what the Solos do, and clearing the whole grid is a demanding route to free spins.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=blackmamba&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Cascading grid with a multiplier that rises by one per combination",
+    "Four band members each perform a Solo, including on non-winning spins",
+    "Filling the charge meter triggers the Concert feature",
+    "Clearing the grid awards eight free spins with the multiplier carried in",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the grid size or explain what each Solo does",
+    "Free spins require clearing the whole grid",
+    "The multiplier resets on every base-game spin"
+  ],
+  "image": "/thumbs/play-n-go/black-mamba.webp",
+  "related": [
+    "moon-princess",
+    "reactoonz",
+    "beast-band",
+    "punk-rocker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/black-mamba"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

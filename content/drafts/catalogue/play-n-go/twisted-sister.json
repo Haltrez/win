@@ -1,0 +1,63 @@
+{
+  "slug": "twisted-sister",
+  "name": "Twisted Sister",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-06-04",
+  "releaseDatePrecision": "day",
+  "reels": "6x6",
+  "mechanics": [
+    "cascades",
+    "multipliers",
+    "reel-modifiers",
+    "paylines"
+  ],
+  "themes": [
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Charge features",
+      "description": "Every five winning band member symbols fire one of Scream, Go Wild, Unite or Dad Gets Angry at the end of the spin."
+    },
+    {
+      "name": "Wild Scatter",
+      "description": "Angry Dad substitutes for any symbol and is collected in the Scatter Collector towards the bonus."
+    },
+    {
+      "name": "We're Not Gonna Take It",
+      "description": "Four collected Wild Scatters trigger a free round where a 2x2 Mega Symbol smashes towards each Wild Scatter until none are left, with extra Wild Scatters raising the win multiplier."
+    }
+  ],
+  "review": "Twisted Sister is a Play'n GO slot licensed from the 1980s glam metal band of the same name, and the free demo on this page runs the full game, so you can watch Dad get angry before you play for money.\n\nThe game is built around I Wanna Rock and We're Not Gonna Take It on a 6x6 cascading grid. The five band members are the main symbols, with an LP, a pick, a badge and a record sleeve as merch. The page says wins form along paylines, unusual wording for a cascading grid, and prints no line count, so check the demo's paytable.\n\nThere are two Wilds. The standard Wild substitutes for anything except the Wild Scatter, which is Angry Dad from the band's videos; it substitutes too and is collected towards the bonus. Winning band member symbols charge a meter, and every five fire one charge feature at the end of the spin, with a random band member as the trigger. Scream destroys the merch symbols around that member so new symbols cascade in. Go Wild makes the member a Wild. Unite turns every band member into the same symbol. Dad Gets Angry adds two Wild Scatters on a non-winning spin.\n\nCollecting four Wild Scatters starts We're Not Gonna Take It, a free round, and Wild Scatters beyond four raise its win multiplier. A 2x2 Mega Symbol smashes across the reels towards a Wild Scatter; when it reaches it and forms a win the Scatter disappears, and this continues until none are left and the cascades stop producing wins. Band features stay active during the round.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Twisted Sister; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits fans of the band and players who like meter-and-modifier grid games. Anyone who wants conventional free spins will find the single free round odd.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the same studio's 7x7 cascading grid where wins charge a meter and a giant symbol sets off features. [Feel the Beat](/slots/hacksaw-gaming/feel-the-beat) is another music slot with payline wins on a square grid and a symbol that rewrites lines.\n\nThe honest downside is that the bonus is a single round rather than free spins, and the page gives no multiplier values for extra Wild Scatters, so you can't tell what collecting more is worth.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=twistedsister&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "6x6 cascading grid with four charge features fired by band member wins",
+    "Angry Dad Wild Scatter substitutes and collects towards the bonus",
+    "2x2 Mega Symbol smashes across the grid in We're Not Gonna Take It",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "The bonus is a single free round, not a set of free spins",
+    "No multiplier values printed for extra Wild Scatters",
+    "Page says paylines but doesn't print a line count"
+  ],
+  "image": "/thumbs/play-n-go/twisted-sister.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "feel-the-beat",
+    "fiesta-clusters"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/twisted-sister"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

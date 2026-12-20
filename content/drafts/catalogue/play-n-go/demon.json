@@ -1,0 +1,61 @@
+{
+  "slug": "demon",
+  "name": "Demon",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-09-26",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "music",
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Wild Mask",
+      "description": "Appears only on reel 3; landing in the centre turns any Dave Hill symbols on the reels into Wilds."
+    },
+    {
+      "name": "One Helluva Night",
+      "description": "Wild Amulets on reels 1 and 5 with a Wild Mask on reel 3 award 6 free spins, or 11 if the Mask is dead centre, with a random 2x, 3x, 5x or 8x multiplier each spin."
+    },
+    {
+      "name": "Depths of Hell Nested Free Spins",
+      "description": "Amulets on reels 1 and 5 during the bonus award 4 to 8 extra spins at the active multiplier, or 6 to 10 with a Mask on reel 3, and a centred Mask doubles the multiplier once."
+    }
+  ],
+  "review": "Demon is a Play'n GO slot built around the English heavy metal band of the same name, and the free demo on this page runs the full game, so you can see the two Wilds and the nested free spins before you play for money.\n\nThe reels carry lead singer Dave Hill, four album emblems and 10 to Ace card symbols. Wins come from matching three or more symbols across the 5 reels; the page doesn't print a payline count or the number of rows, so check the demo's paytable.\n\nTwo Wilds drive everything. The Wild Mask appears only on reel 3, and if it lands in the centre position, every Dave Hill symbol on the reels turns Wild. The Wild Amulet appears on reels 1 and 5. Amulets on both of those reels plus a Mask on reel 3 trigger One Helluva Night with 6 free spins, or 11 free spins if the Mask sits dead centre in the pentagram. At the start of each free spin a multiplier of 2x, 3x, 5x or 8x is chosen at random and applied to that spin's wins.\n\nAmulets on reels 1 and 5 during One Helluva Night trigger Depths of Hell, a bonus inside the bonus. It awards between 4 and 8 free spins, with the multiplier active at the trigger applied to all of them. If a Wild Mask also lands on reel 3 at that moment, the award rises to between 6 and 10 spins, and a Mask in the middle doubles the active multiplier. Depths of Hell can be retriggered, but the doubled multiplier applies only once.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Demon; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits metal fans and players who like layered free spins where a fixed multiplier can be locked in for a nested round. Players who want a bonus reached with ordinary Scatters may find the three-symbol trigger demanding.\n\n[Punk Rocker](/slots/nolimit-city/punk-rocker) is a louder music slot with xWays reels and a Riot Respin, while [Gods of Rock! - Reborn](/slots/thunderkick/gods-of-rock-reborn) puts its rock show on six reels with reel multipliers and a feature buy.\n\nThe honest downside is that the main bonus needs three specific symbols on three specific reels, and the page says little about the base game.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=demon&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wild Mask in the centre of reel 3 turns every Dave Hill symbol Wild",
+    "One Helluva Night applies a random 2x, 3x, 5x or 8x multiplier to each free spin",
+    "Depths of Hell is a nested free spins round that locks in the active multiplier",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print a payline count or the number of rows",
+    "Bonus needs Amulets on reels 1 and 5 plus a Mask on reel 3",
+    "The doubled multiplier in Depths of Hell can apply only once"
+  ],
+  "image": "/thumbs/play-n-go/demon.webp",
+  "related": [
+    "punk-rocker",
+    "gods-of-rock-reborn",
+    "devils-crossroad"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/demon"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

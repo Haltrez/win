@@ -1,0 +1,63 @@
+{
+  "slug": "rally-4-riches",
+  "name": "Rally 4 Riches",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-06-11",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "free-spins",
+    "jackpot",
+    "reel-modifiers",
+    "gamble"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Bonus Reel",
+      "description": "A reel to the right of the grid carries x2, x3, x4, x5 or x10 multipliers, a Nudge Wild and the Bonus Game symbol."
+    },
+    {
+      "name": "The Race",
+      "description": "A 24-space board of multipliers and Nitro boosts where a random roll moves you forward and your finishing position awards board winnings, Free Spins, Win Spins or the Jackpot Bonus Game."
+    },
+    {
+      "name": "Jackpot Bonus Game",
+      "description": "A five-tier pyramid where a light stops on a multiplier or an up arrow, with a collect-or-gamble choice on the penultimate tier for the x1000 top tier."
+    }
+  ],
+  "review": "Rally 4 Riches is a Play'n GO slot that bolts a rally race onto a classic 3-reel machine, and the free demo on this page runs the full game, so you can watch the race board before you play for money.\n\nPlay'n GO describes it as a classic 3-reel slot with a bonus reel to the right of the main grid that spins alongside it. Wins form on lines, and the stacked Wild substitutes for every other symbol. The page doesn't print the rows or paylines, so check the paytable in the demo.\n\nThe bonus reel carries three special symbols. Multipliers of x2, x3, x4, x5 or x10 multiply any wins on that spin. When a Nudge Wild nudges a Wild fully onto a reel, the bonus reel may re-spin and award a multiplier. The Bonus Game symbol starts The Race.\n\nThe Race moves to a 24-space board of bet multipliers and Nitro boosts that move you forward. A random gearstick roll in a real-time race sequence decides how far you move and your place on the leaderboard. Your finishing position adds a prize to the board winnings: 4th keeps the board total; 3rd adds Free Spins with Nudging Wilds on every spin; 2nd adds Win Spins with Nudging Wilds, a multiplier and at least one winning line on every spin; 1st opens the Jackpot Bonus Game, a five-tier pyramid of multipliers and up arrows. A light stops on a square: a multiplier pays against your total bet and ends the game, an arrow moves you up a tier, and on the penultimate tier you can collect or gamble for the x1000 top tier, a pyramid prize rather than a stated game maximum.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Rally 4 Riches; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like simple reels with a long, visual bonus attached; anyone who wants a dense base game will find the interest sits elsewhere.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the same studio's plain 3x3 game, with a re-spin and a multiplier wheel rather than a race. [Casino Win Spin](/slots/nolimit-city/casino-win-spin) is another retro game built on win spins and expanding wilds.\n\nThe honest downside is that the race is a random roll you can't influence, and the page never says how the Bonus Game symbol is weighted.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=rally4riches&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Bonus reel multipliers of x2 to x10 on base-game wins",
+    "24-space race board with four finishing positions and different prizes",
+    "Jackpot Bonus Game pyramid with a x1000 top tier",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print rows or paylines for the main grid",
+    "The race position is a random roll you can't influence",
+    "Jackpot pyramid can end on the first tier with a small multiplier"
+  ],
+  "image": "/thumbs/play-n-go/rally-4-riches.webp",
+  "related": [
+    "fire-joker",
+    "casino-win-spin",
+    "arrow"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/rally-4-riches"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "battle-royal",
+  "name": "Battle Royal",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-12-10",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Scatters on reels 1 and 5 trigger the round; choose a Royal Wife, then a guillotine falls on each reel and each wife taken out becomes a Wild for the rest of the feature."
+    },
+    {
+      "name": "Last Wife Standing",
+      "description": "When one wife remains you select a reel to place her, and if the guillotine falls on her the Long Live the King feature activates; picking the survivor at the start earns an extra prize."
+    },
+    {
+      "name": "Long Live the King",
+      "description": "Guide Henry through the castle to the Grand Hall, open treasure chests and find the key to escape for a Win Multiplier, unless a beheaded wife catches him first."
+    }
+  ],
+  "review": "Battle Royal is a Play'n GO slot that turns King Henry VIII and his six wives into a slapstick castle chase, and the free demo on this page runs the full game, so you can pick a queen before you play for money.\n\nPlay'n GO's page doesn't print the grid, the number of paylines or how wins form, so the demo's paytable has the layout. The official theme label, \"Arthurian Legends\", is also a mismatch for a Tudor game.\n\nThe King is the Wild. The Battle Royal coat of arms is the Scatter, and landing it on reels 1 and 5 triggers the features. In Free Spins you choose which of the six Royal Wives you think will be the last one standing. During the round a guillotine falls on each reel, taking the wives out one by one, and each wife taken out turns into a Wild for the rest of the feature. When only one remains, you select a reel to place her; if the guillotine falls on her, the Long Live the King feature starts, and if the wife you picked is the last one standing you receive an extra prize from the King. The page doesn't say how many free spins the round contains.\n\nLong Live the King is a pick game. You guide Henry through the castle to the Grand Hall and open treasure chests, but if one of his beheaded wives catches him he is trapped and the round ends. Find the key and he escapes with a Win Multiplier, whose values the page doesn't state.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Battle Royal; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a bonus with decisions and a story told through the round. It is a weaker fit for players who want multipliers or modifiers in the base game, since the page describes none.\n\n[Princess Royal](/slots/bgaming/princess-royal) is a simpler royal-court slot with a doubling wild and 15 tripled free spins, and [Reign of Rome](/slots/hacksaw-gaming/reign-of-rome) is a history slot where the maths of the LootLines matters more than any pick.\n\nThe honest downside is how much the page leaves out: no spin count, no multiplier values and no grid, so the demo is the only way to learn the numbers.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=battleroyal&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Pick one of six Royal Wives before the Free Spins for an extra prize if she survives",
+    "Wives removed by the guillotine become Wilds for the rest of the round",
+    "Long Live the King pick bonus ends with a Win Multiplier if you find the key",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't say how many free spins the round contains",
+    "Win Multiplier values aren't stated",
+    "Official page doesn't print the grid or payline count"
+  ],
+  "image": "/thumbs/play-n-go/battle-royal.webp",
+  "related": [
+    "princess-royal",
+    "reign-of-rome",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/battle-royal"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

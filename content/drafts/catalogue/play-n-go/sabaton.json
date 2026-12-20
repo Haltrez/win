@@ -1,0 +1,66 @@
+{
+  "slug": "sabaton",
+  "name": "Sabaton",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-05-09",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Battalion Spins",
+      "description": "9 Scatters award 7 free spins with reels 2-4 linked, high-paying symbols and Wilds as Mega Symbols, and a stacked symbol chosen each spin; 9 Scatters again retrigger 7 more."
+    },
+    {
+      "name": "Mystery Symbol",
+      "description": "Landing between 3 and 8 Scatters converts them into a random symbol for more payline combinations."
+    },
+    {
+      "name": "Chained Reels",
+      "description": "2 or 3 adjacent reels become linked and spin with the same reel strip, with a chance to trigger on each spin."
+    },
+    {
+      "name": "Last Stand",
+      "description": "1 or 2 reels are chosen and fully stacked with Wild symbols, possible on every spin, alongside Chained Reels and during Battalion Spins."
+    }
+  ],
+  "review": "Sabaton is a Play'n GO slot built on the music of the Swedish power metal band Sabaton, and the free demo on this page runs the full game, so you can see the Battalion Spins before you play for money.\n\nPlay'n GO's page says wins come from matching 3, 4 or 5 symbols across the 10 paylines. Lead singer Joakim Brodén is the Wild, substituting for every symbol except the Scatter, and the band's logo is the Scatter. The page doesn't print the number of reels or rows, so the grid is left unstated here.\n\nThree base-game features run alongside the lines. Metal Stacks picks one symbol (excluding the Scatter) at random on each spin to appear stacked on a reel strip. Chained Reels links 2 or 3 adjacent reels so they spin with the same reel strip. Last Stand fully stacks 1 or 2 chosen reels with Wild symbols; it can also trigger alongside Chained Reels and during Battalion Spins.\n\nThe bonus has an unusual trigger: 9 Scatters start Battalion Spins with 7 free spins, and one symbol is selected as the stacked symbol for the feature. Reels 2-4 are always linked during the round, and high-paying symbols and Wilds appear as Mega Symbols across them. The Scatter can also appear as a Mega Symbol, and landing 9 Scatters again retriggers another 7 free spins. If you land between 3 and 8 Scatters without reaching 9, the Mystery Symbol feature converts the Scatters into a random symbol instead, which can create more line wins.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Sabaton; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits metal fans and players who like reel-linking modifiers that reshape the base game spin by spin. It is a poorer fit for players who want multipliers or a quick bonus trigger, since the page describes no multipliers and the bonus needs 9 Scatters.\n\n[Punk Rocker](/slots/nolimit-city/punk-rocker) is another loud music slot, with xWays reels and jumping wilds in place of chained reels, and [Crank It Up](/slots/pragmatic-play/crank-it-up) is a nightclub game whose free spins build wild multipliers, something Sabaton lacks.\n\nThe honest downside is that 9 Scatters is a steep entry to the bonus, and the Mystery Symbol consolation is a symbol swap rather than a feature in its own right.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=sabaton&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Official Sabaton music and the band's singer as the Wild",
+    "Chained Reels link 2 or 3 adjacent reels to spin together",
+    "Last Stand fully stacks 1 or 2 reels with Wilds",
+    "Battalion Spins put Mega Symbols across linked reels 2-4",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Bonus needs 9 Scatters to trigger",
+    "No multipliers described anywhere in the game",
+    "Official page doesn't print the grid size"
+  ],
+  "image": "/thumbs/play-n-go/sabaton.webp",
+  "related": [
+    "punk-rocker",
+    "crank-it-up",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/sabaton"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "10 paylines"
+}

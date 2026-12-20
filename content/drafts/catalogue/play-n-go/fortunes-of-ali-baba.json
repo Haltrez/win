@@ -1,0 +1,66 @@
+{
+  "slug": "fortunes-of-ali-baba",
+  "name": "Fortunes of Ali Baba",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-02-27",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "respins",
+    "walking-wilds",
+    "multipliers"
+  ],
+  "themes": [
+    "fantasy",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Den of Thieves Bonus",
+      "description": "2 Scatters on the first and last reels start a pick game of up to 5 levels where pots reveal instant prizes of up to 10x or 100x total bet, a Free Spins trigger or the thieves, which end the feature."
+    },
+    {
+      "name": "Free Spins",
+      "description": "8 Free Spins are awarded with an Ali Baba Wild applied to every spin, and 2 Scatters add 2 more spins and increase the multiplier for subsequent spins."
+    },
+    {
+      "name": "Thieves Wild",
+      "description": "In Free Spins a Thieves Wild triggers a re-spin and moves towards the Ali Baba Wild, leaving Wilds in its path."
+    }
+  ],
+  "review": "Fortunes of Ali Baba is a Play'n GO slot that sends you into the thieves' den from the Arabian Nights tale, and the free demo on this page runs the full game, so you can try the Den of Thieves before you play for money.\n\nIt is a 5-reel video slot with 20 paylines paying left to right. Arabian treasures are the high-paying symbols, four royals the low ones, Ali Baba is the Wild and Morgiana is the Scatter. The page doesn't print the rows, so check the demo's paytable.\n\nTwo Scatters on the first and last reels trigger the Den of Thieves Bonus, a pick game with up to 5 levels. Pots reveal an instant prize, which moves you up a level, a Free Spins trigger, or the thieves, which end the feature. Level 1 pays up to 10x total bet; Levels 2 and 3 pay up to 10x per level or lead to Free Spins or the thieves; Level 4 pays up to 100x total bet or leads to Free Spins or the thieves; Level 5 offers only Free Spins or the thieves. Prizes collected before Free Spins are added to the end total.\n\nFree Spins start with 8 spins and an Ali Baba Wild on every spin. The Thieves Wild appears only here; when it lands it triggers a re-spin in which it moves towards the Ali Baba Wild, leaving Wilds in its path. Two Scatters in Free Spins add 2 spins and increase the multiplier for the following spins, though the page doesn't print the values.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Fortunes of Ali Baba; the game's own info screen shows the RTP of the version you are playing. The 100x at Level 4 is one instant prize, not a ceiling.\n\nIt suits players who like a pick ladder before free spins and travelling wilds. Anyone who dislikes a bonus that can end with nothing should look elsewhere.\n\n[Golden Genie And The Walking Wilds](/slots/nolimit-city/golden-genie) is the closest comparison: wilds that walk across a 5x3 grid with growing multipliers the Thieves Wild doesn't carry. [Aladdin and the Sorcerer](/slots/pragmatic-play/aladdin-and-the-sorcerer) is another 20-line game with sticky multiplier wilds in its free spins.\n\nThe honest downside is the thieves: at every level a pick can end the bonus outright, so a trigger can be over after one pot.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=fortunesofalibaba&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Den of Thieves pick bonus with up to 5 levels and prizes up to 100x total bet",
+    "8 Free Spins with an Ali Baba Wild on every spin",
+    "Thieves Wild re-spins leave a trail of Wilds as it moves",
+    "Collected instant prizes are kept if Free Spins trigger",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "The thieves can end the bonus at any level",
+    "Free spins multiplier values are not printed",
+    "Official page doesn't print the number of rows"
+  ],
+  "image": "/thumbs/play-n-go/fortunes-of-ali-baba.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "golden-genie",
+    "aladdin-and-the-sorcerer"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/fortunes-of-ali-baba"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "20 paylines"
+}

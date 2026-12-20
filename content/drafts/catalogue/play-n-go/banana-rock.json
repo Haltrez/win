@@ -1,0 +1,64 @@
+{
+  "slug": "banana-rock",
+  "name": "Banana Rock",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-11-26",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "walking-wilds",
+    "respins",
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "music",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Rock 'n' Rollin' Re-Spin",
+      "description": "Two or more Rock 'n' Rollin' Wilds are held for a re-spin, during which the rightmost Wild moves towards the leftmost, leaving a trail of Wilds over the symbols in its path."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Two Scatters on reels one and five award 10 free spins, each further Scatter adds one spin, and stacked band members power up meters from x2 to a maximum of x5 per member."
+    },
+    {
+      "name": "Encore Spin",
+      "description": "After the free spins, a spin with only band member symbols applies the added-together multipliers, for a possible total of a x25 multiplier."
+    }
+  ],
+  "review": "Banana Rock is a Play'n GO slot about a band of monkeys reuniting for one last show, and the free demo on this page runs the full game, so you can watch the Wild trail across the reels before you play for money.\n\nPlay'n GO's page doesn't print the grid or the number of paylines, so the demo's paytable has the layout.\n\nThe Lead Singer is the Rock 'n' Rollin' Wild and can land on any reel. When two or more land, the Rock 'n' Rollin' Re-Spin triggers: all of those Wilds are held and a re-spin is awarded. As the reels spin, the rightmost Wild moves across towards the leftmost one, moving vertically and then horizontally between any Wilds on the way and leaving a trail of Wilds over the symbols in its path, with an all-Wild line possible.\n\nThe Scatter lands on reels one and five, and two Scatters trigger the Free Spins with 10 free spins. Each further Scatter adds one spin, and the Re-Spin feature can trigger inside the round without using up free spins. The band members appear as stacked symbols covering a whole reel, and landing one collects that member and powers up their meter. The first collection sets a x2 multiplier on wins involving that band member, each further collection adds +1, and the maximum is x5 per member.\n\nWhen the free spins end, an Encore Spin follows, using only band member symbols; the Re-Spin cannot trigger during it. The multipliers earned in the free spins are added together and applied to any Encore wins, for a possible total of a x25 multiplier.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Banana Rock; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like walking wilds and a free spins round where collecting symbols builds something for a finale. It is a weaker fit for anyone who wants a bonus buy or a long list of modifiers.\n\n[Beast Band](/slots/bgaming/beast-band) is the site's other animal rock band, with eight high-symbol free spins and a Disk hold-and-win bonus, and [King of the Party](/slots/thunderkick/king-of-the-party) puts a lion DJ over scatter pays with overlay multipliers.\n\nThe honest downside is that the x25 figure is the best case, reached only if every band member's meter is powered all the way to x5 before the Encore.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=bananarock&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Rock 'n' Rollin' Re-Spin draws a trail of Wilds between held Wilds",
+    "Two Scatters on reels one and five award 10 free spins, plus one per extra Scatter",
+    "Band member meters build x2 to x5 multipliers during the free spins",
+    "Encore Spin applies the combined multipliers, up to x25",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the grid or payline count",
+    "The x25 Encore multiplier needs every band member at x5",
+    "No bonus buy described"
+  ],
+  "image": "/thumbs/play-n-go/banana-rock.webp",
+  "related": [
+    "beast-band",
+    "king-of-the-party",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/banana-rock"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

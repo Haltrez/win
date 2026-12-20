@@ -1,0 +1,61 @@
+{
+  "slug": "star-joker",
+  "name": "Star Joker",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2018-12-18",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "gamble"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Three Star Joker Scatters award 10 Free Spins, and three more during the feature add another 10 and turn the Star Joker Wild."
+    },
+    {
+      "name": "Gamble",
+      "description": "Multiply your total prize from any base-game spin by guessing the colour or suit of a hidden card, up to five times in a row."
+    },
+    {
+      "name": "Interactive Tutorial",
+      "description": "A beginner's guide with no real money involved that explains paylines, the Wild symbol and how to change your bets."
+    }
+  ],
+  "review": "Star Joker is a Play'n GO slot in the studio's Joker series, with a tutorial built in for new players, and the free demo on this page runs the full game, so you can try the free spins and the gamble before you play for money.\n\nThe Star Joker guides you towards stardom. Play'n GO's page doesn't print the grid or the number of paylines, so neither is stored here, though it does confirm that paylines are how wins form, since the tutorial covers how they work. Check the demo's paytable for the layout.\n\nThe Star is the Wild and substitutes for every symbol to form winning combinations. The Star Joker himself is the Scatter, and he appears only on reels 1, 3 and 5 in both the base game and Free Spins. Landing three Star Jokers awards 10 Free Spins. Land three more during the feature and the Star Joker goes Wild, and every time three appear you receive another 10 Free Spins, even inside the round. The page describes no multipliers.\n\nA Gamble feature lets you bet your total prize from any base-game spin by guessing the colour or suit of a hidden card, up to five times in a row. The page also describes an interactive tutorial, with no real money involved, that explains paylines, the Wild, how to change your bet and more.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Star Joker; the game's own info screen shows the RTP of the version you are playing. Oddly, the official theme label is \"Food\", which doesn't match the game.\n\nIt suits newcomers who want a guided introduction and players who like a simple joker slot with a free spins round and a card gamble. It is a weaker fit for players who want modifiers, multipliers or anything happening between bonuses.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the same-studio comparison: a 3x3 classic with a re-spin and multiplier wheel but no free spins, where Star Joker offers the opposite mix. [Joker's Jewels](/slots/pragmatic-play/jokers-jewels) is another joker game, with scatter-paying bonus symbols and no free spins at all.\n\nThe honest downside is that outside the free spins there is nothing but line wins and the optional gamble, which puts every win you take to it on the line.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=starjoker&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three Star Jokers award 10 Free Spins, and three more inside the round add another 10",
+    "The Star Joker turns Wild after a retrigger in Free Spins",
+    "Gamble feature on colour or suit up to five times in a row",
+    "Interactive tutorial for beginners with no real money involved",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the grid or payline count",
+    "No multipliers or base-game modifiers described",
+    "Scatter appears only on reels 1, 3 and 5"
+  ],
+  "image": "/thumbs/play-n-go/star-joker.webp",
+  "related": [
+    "fire-joker",
+    "jokers-jewels",
+    "joker-queen"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/star-joker"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

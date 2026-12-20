@@ -1,0 +1,67 @@
+{
+  "slug": "leprechaun-goes-wild",
+  "name": "Leprechaun Goes Wild",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-02-13",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "irish"
+  ],
+  "features": [
+    {
+      "name": "Reel Wilds",
+      "description": "Each leprechaun acts as a Wild for its specific reel and substitutes for any symbol along the twenty paylines."
+    },
+    {
+      "name": "Luck of the Irish",
+      "description": "Two Scatters in one spin either add five extra Wilds, one on each reel, or add a third Scatter that triggers Free Spins."
+    },
+    {
+      "name": "Sticky Wild Free Spins",
+      "description": "Three Scatters trigger Free Spins in which the leprechauns become sticky Wilds that stay in place until the round ends."
+    },
+    {
+      "name": "Retrigger",
+      "description": "Free Spins can be retriggered once by landing at least one Wild on each reel, with the sticky Wilds kept for the retrigger."
+    }
+  ],
+  "review": "Leprechaun Goes Wild is a Play'n GO slot about a team of leprechauns leading a Rainbow Revolution, and the free demo on this page runs the full game, so you can see the Luck of the Irish feature and the sticky Wilds before you play for money.\n\nWins pay along twenty paylines. The high symbols are the classic leprechaun props: a pot of gold, a top hat, a wooden pipe, a glass of mead and a lucky horseshoe, with 10 to Ace card values below. Each leprechaun is a Wild for its own reel and substitutes for any symbol, so each of the five reels has its own Wild. The four-leafed clover is the Scatter. Play'n GO's page doesn't print the number of rows.\n\nLuck of the Irish fires when two Scatters land in one spin. It either adds five extra Wilds, one on each reel, or adds a third Scatter, which triggers Free Spins.\n\nFree Spins start with three Scatters in one spin, or with a third Scatter supplied by Luck of the Irish. During the round the leprechauns become sticky Wilds: any that land stay in place until the free spins end. You can retrigger once, by landing at least one Wild on every reel during the round, and the sticky Wilds stay through the retrigger. The page doesn't print the number of free spins awarded, so check the demo.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Leprechaun Goes Wild; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a traditional Irish line slot where the bonus builds through Wilds locking in place rather than multipliers. It isn't for anyone wanting collect mechanics, bonus buys or a stated ceiling.\n\n[Gaelic Gold](/slots/nolimit-city/gaelic-gold) is a compact Irish game from Nolimit City on a 3x3 grid built around a nudging multiplier wild, listed with a 9,837x ceiling. [Clover Gold](/slots/pragmatic-play/clover-gold) takes the Irish theme toward money symbols and collect features instead. Leprechaun Goes Wild is the plainer, Wild-driven option of the three.\n\nThe honest downside is that the retrigger needs a Wild on every one of the five reels and is available only once, and there is no multiplier to lift the round.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=leprechaungoeswild&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Each reel has its own leprechaun Wild",
+    "Two Scatters trigger Luck of the Irish, adding five Wilds or a third Scatter",
+    "Leprechauns become sticky Wilds during Free Spins",
+    "One retrigger keeps the sticky Wilds in place",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the number of free spins or the grid rows",
+    "Only one retrigger is possible",
+    "No multipliers described"
+  ],
+  "image": "/thumbs/play-n-go/leprechaun-goes-wild.webp",
+  "related": [
+    "book-of-dead",
+    "gaelic-gold",
+    "clover-gold",
+    "le-prechaun"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/leprechaun-goes-wild"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "20 paylines"
+}

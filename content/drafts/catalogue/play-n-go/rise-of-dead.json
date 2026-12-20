@@ -1,0 +1,61 @@
+{
+  "slug": "rise-of-dead",
+  "name": "Rise of Dead",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-08-27",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "expanding-symbols",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "egypt",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Mega Stacks",
+      "description": "In each base-game round one symbol is randomly selected to fill 12 consecutive spaces on a reel."
+    },
+    {
+      "name": "Ancient Free Spins",
+      "description": "Three or more Scroll Scatters unlock ten free spins, with one, two or three Scrolls during the round adding two, four or 10 more spins and no limit on retriggers."
+    },
+    {
+      "name": "Gift of Gods",
+      "description": "A base-game feature in which reels 1, 3 and 5 are matched with the same symbol and held while reels 2 and 4 continue to spin."
+    }
+  ],
+  "review": "Rise of Dead is a Play'n GO slot about the cursed Book of Thoth and the pharaohs who guard it, and the free demo on this page runs the full game, so you can see the Mega Stacks and the tomb free spins before you play for money.\n\nThe reels carry Ancient Egyptian motifs and the pharaohs themselves, with a jewelled Scarab Beetle as the Wild and the Scroll as the Scatter. Play'n GO's page doesn't state the grid or how wins are paid, although it describes expanding pharaohs filling the three spaces of a reel, which points to three rows; check the demo's paytable for the layout.\n\nTwo features run in the base game. Mega Stacks picks one symbol at random each round and fills 12 consecutive positions on a reel with it. Gift of Gods holds reels 1, 3 and 5 showing the same symbol while reels 2 and 4 spin as normal, which the page says ups the ways to win.\n\nThree or more Scroll Scatters unlock ten Ancient Free Spins, and the background changes to a tomb. One, two or three Scrolls during the round add two, four or 10 more spins respectively, and the page says the free spins are unlimited, so there is no cap on retriggers. During the round the Scarab Wild lands in stacks of six or seven, pharaohs expand to fill their reel, and low-paying symbols appear in stacks of eight. The page mentions no multipliers.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Rise of Dead; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like Egyptian slots where stacks and expanding symbols do the heavy lifting, and who want retriggers without a limit. Anyone looking for multipliers or a bonus buy will find none described.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the studio's defining Egyptian game, where one chosen symbol expands during ten free spins, and [Legacy of Dead](/slots/play-n-go/legacy-of-dead) refines that formula with up to three expanding symbols; Rise of Dead swaps the chosen-symbol idea for stacked Wilds and expanding pharaohs on every free spin.\n\nThe honest downside is how little the official page explains about the base game: the grid, the pay model and the Mega Stacks wording, with 12 positions on a single reel, are left for the demo to clarify.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=riseofdead&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Ancient Free Spins retrigger without limit: one, two or three Scrolls add two, four or 10 spins",
+    "Scarab Wilds land in stacks of six or seven during the free spins",
+    "Gift of Gods matches and holds reels 1, 3 and 5 while reels 2 and 4 spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the grid or how wins are paid",
+    "No multipliers described in the base game or the free spins",
+    "The Mega Stacks wording about 12 positions on one reel is unclear"
+  ],
+  "image": "/thumbs/play-n-go/rise-of-dead.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "dawn-of-kings"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/rise-of-dead"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

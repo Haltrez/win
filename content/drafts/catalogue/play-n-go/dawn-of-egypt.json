@@ -1,0 +1,67 @@
+{
+  "slug": "dawn-of-egypt",
+  "name": "Dawn of Egypt",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-02-20",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "egypt",
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Wheel of God Free Spins",
+      "description": "Three or more Pyramid Scatters trigger Free Spins, and the Wheel of God spins to award up to 15 free spins."
+    },
+    {
+      "name": "Symbol Upgrades",
+      "description": "On every free spin Ra transforms one randomly chosen picture symbol into a more powerful symbol."
+    },
+    {
+      "name": "Pyramid Spins",
+      "description": "Two or more Wild Pyramids during Free Spins reveal numbers that add up to the total Pyramid Spins, where upgraded symbols stay upgraded until the spins end."
+    },
+    {
+      "name": "Unlimited Retriggers",
+      "description": "Two or more Scatters during Pyramid Spins retrigger the feature, with the possibility of unlimited retriggers."
+    }
+  ],
+  "review": "Dawn of Egypt is a Play'n GO slot that goes back to the beginning of Egyptian civilisation with the sun god Ra, and the free demo on this page runs the full game, so you can see the Wheel of God and Pyramid Spins before you play for money.\n\nThe symbols are the lotus, the ankh, a snake, a scorpion, the goddess Sekhmet and Ra himself. The Wild is the Scarab Beetle, which substitutes for any symbol except the Scatter to complete winning lines. Play'n GO's page doesn't print the grid size or a payline count, so check the demo's paytable for the line count.\n\nThe game has two Scatters. The first is the Pyramid: three or more Pyramids trigger Free Spins, and the Wheel of God then spins to set the number of spins, up to 15. On every free spin Ra upgrades one randomly chosen picture symbol to a more valuable symbol. During Free Spins the Pyramid becomes the Wild Pyramid, the second Scatter, which also acts as a Wild on the reels.\n\nTwo or more Wild Pyramids during Free Spins start Pyramid Spins. Each Wild Pyramid opens to reveal a number, and the numbers are added together to give the total of Pyramid Spins. Symbol upgrades now stay in place until the Pyramid Spins end. Two or more Scatters during Pyramid Spins retrigger the feature, and the page says retriggers are unlimited.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Dawn of Egypt; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like Egyptian line slots with a bonus that can grow in stages, and who don't mind a wheel deciding their spin count. Anyone who wants a fixed, predictable free spins round, or multipliers, will find neither here.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the obvious same-studio comparison: a 5x3 ten-line game whose free spins rely on one expanding symbol, listed with a 5,000x ceiling. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) refines that with up to three expanding symbols. Dawn of Egypt swaps expansion for symbol upgrades and a second bonus tier.\n\nThe honest downside is that the Wheel of God can hand out a small number of spins, and without Wild Pyramids landing the round ends quickly with nothing carried forward.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=dawnofegypt&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wheel of God awards up to 15 free spins",
+    "A picture symbol is upgraded on every free spin",
+    "Two or more Wild Pyramids open Pyramid Spins with upgrades that stay in place",
+    "Pyramid Spins can be retriggered without limit",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the grid size or payline count",
+    "The spin count depends on a wheel, so a round can be short",
+    "No multipliers described anywhere in the game"
+  ],
+  "image": "/thumbs/play-n-go/dawn-of-egypt.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "rise-of-olympus",
+    "gods-of-giza"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/dawn-of-egypt"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "xmas-magic",
+  "name": "Xmas Magic",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-11-21",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Golden Gift Box Wild",
+      "description": "The Wild appears on reels 2 to 5 and substitutes for any symbol except the Scatter."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Santa Scatters on the first three reels trigger ten free spins, with two extra Wilds added to reels 2 to 5 on every spin."
+    },
+    {
+      "name": "Retrigger",
+      "description": "Three Scatters on the first three reels during Free Spins retrigger once for ten more spins."
+    }
+  ],
+  "review": "Xmas Magic is a Play'n GO slot that dresses a fifty-payline game in Christmas decorations, and the free demo on this page runs the full game, so you can see the Wild stacks build during free spins before you play for money.\n\nWins pay along fifty paylines. Mistletoe, candy canes and Xmas stockings pay from two matching symbols, while every other symbol needs three. The Wild is a Golden Gift Box, which appears on reels 2 to 5 and substitutes for any symbol except the Scatter. The Scatter is Santa Claus. Play'n GO's page doesn't print the number of rows, so check the demo for the layout. The intro also talks about grabbing \"the jackpot\", but no jackpot feature is described anywhere on the page, so don't expect one.\n\nThree Scatters on the first three reels trigger Free Spins and award ten free spins. On every free spin, two extra Wild symbols are added to reels 2 to 5, so the Wild stacks on those reels grow longer as the round goes on. Landing three Scatters on the first three reels again during the round retriggers once for ten more spins. The page describes no multipliers, so the bonus relies on the accumulating Wilds filling more of the reels and completing more of the fifty lines.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Xmas Magic; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who want a seasonal line slot with one easy-to-follow bonus, and who like watching Wilds pile up spin by spin. It's a poor fit for anyone who wants multipliers, collect mechanics, bonus buys or a published ceiling, and the page describes nothing in the base game beyond the Wild and the Scatter.\n\n[Santa's Slay](/slots/pragmatic-play/santas-slay) is a Pragmatic Play Christmas game built around sticky wilds in its free spins on a 5x4 grid with 25 paylines. [Penguins Christmas Party Time](/slots/pragmatic-play/penguins-christmas-party-time) offers a choice of three free spins features instead of one. Xmas Magic is the simpler of the three, with a single bonus and no choices to make.\n\nThe honest downside is that the bonus can only be retriggered once and carries no multiplier, so even a reel full of Wilds pays plain line wins.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=xmasmagic&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Fifty paylines, with three symbols paying from two of a kind",
+    "Three Scatters on reels 1 to 3 award ten free spins",
+    "Two extra Wilds are added to reels 2 to 5 on every free spin",
+    "One retrigger adds ten more spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the number of rows",
+    "Only one retrigger and no multipliers",
+    "The intro mentions a jackpot that the page never describes"
+  ],
+  "image": "/thumbs/play-n-go/xmas-magic.webp",
+  "related": [
+    "book-of-dead",
+    "santas-slay",
+    "penguins-christmas-party-time"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/xmas-magic"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "50 paylines"
+}

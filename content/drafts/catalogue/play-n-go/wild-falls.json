@@ -1,0 +1,69 @@
+{
+  "slug": "wild-falls",
+  "name": "Wild Falls",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-01-24",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "walking-wilds",
+    "respins",
+    "sticky-wilds",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "western",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Rapid Re-Spins",
+      "description": "One or two Chests hold the Wild in place while all other positions re-spin, with extra Wilds sticking for further re-spins and a third re-spin triggering River of Gold."
+    },
+    {
+      "name": "Gold Rush",
+      "description": "Awarded on a regular spin, it turns all Chests into Golden Chests with hidden 2x, 3x and 5x multipliers that can yield a maximum of 125x, and three Gold Chests activate Super River of Gold."
+    },
+    {
+      "name": "River of Gold",
+      "description": "Three Scatters on reels 2, 3 or 4 start free spins in which Chests walk down one position per spin, continuing as long as a Wild Chest remains."
+    },
+    {
+      "name": "Super River of Gold",
+      "description": "The same walking free spins with every Chest golden and carrying a hidden multiplier, with a payout potential the page puts at 10,000x."
+    }
+  ],
+  "review": "Wild Falls is a Play'n GO slot set on the Yukon River during the 1896 Klondike Gold Rush, and the free demo on this page runs the full game, so you can watch the Wild Chests drop onto the reels before you play for money.\n\nWild Chests drift along the river above the reels and drop onto them, and they also act as Scatters that unlock four features. The page doesn't print the grid or the payline count, so check the demo's paytable.\n\nRapid Re-Spins trigger with one or two Chests on the reels. Winning paylines are paid, the Wild is held and all other positions re-spin; then the Wild falls off and the re-spins end. If another Wild lands, both stick for another re-spin, and a third Wild and third re-spin trigger River of Gold.\n\nGold Rush can be awarded on a regular spin and turns all Chests into Golden Chests for that spin and its re-spins. Golden Chests hide multipliers of 2x, 3x and 5x, which the page says can yield a maximum of 125x, and three Gold Chests during Gold Rush activate Super River of Gold.\n\nRiver of Gold triggers when three Scatters land on reels 2, 3 or 4. Instead of falling off, the Chests walk down one position per spin until they drop off the bottom, and the free spins continue as long as at least one Wild Chest is on the reels. Super River of Gold works the same way with every Chest golden and carrying a hidden multiplier, and the page puts that feature's payout potential at 10,000x. As a figure for one feature rather than the game, it isn't stored as the max win.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Wild Falls; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like walking wilds and re-spin chains that lead into free spins. It is a weaker fit for players who want a fixed number of free spins.\n\n[El Paso Gunfight xNudge®](/slots/nolimit-city/el-paso) is another western built on wilds that move across the reels, and [Gold Rush – Johnny Cash](/slots/bgaming/gold-rush-johnny-cash) chases the same gold with a coin hold-and-win round instead.\n\nThe honest downside is that the free spins have no set length: once the last Chest walks off the bottom, the feature is over.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=wildfalls&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wild Chests float along the river and drop onto the reels",
+    "Rapid Re-Spins hold Wilds, and a third Wild leads into River of Gold",
+    "Gold Rush hides 2x, 3x and 5x multipliers in Golden Chests, up to 125x",
+    "Super River of Gold's payout potential is put at 10,000x by the official page",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or a game-wide max win",
+    "Free spins have no fixed length and end when the last Chest walks off",
+    "Official page doesn't print the grid or payline count",
+    "No bonus buy or conventional scatter trigger count beyond three Chests on reels 2-4"
+  ],
+  "image": "/thumbs/play-n-go/wild-falls.webp",
+  "related": [
+    "el-paso",
+    "gold-rush-johnny-cash",
+    "wild-west-gold",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/wild-falls"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

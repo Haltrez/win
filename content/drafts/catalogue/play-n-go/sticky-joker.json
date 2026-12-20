@@ -1,0 +1,58 @@
+{
+  "slug": "sticky-joker",
+  "name": "Sticky Joker",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-03-18",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "respins",
+    "sticky-wilds",
+    "multipliers"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Sticky Re-spin",
+      "description": "One or more Sticky Jokers landing stick in place and trigger a re-spin, with further Jokers extending the chain until the reels are full of Jokers or none land."
+    },
+    {
+      "name": "Wheel of Multipliers",
+      "description": "Four or more Sticky Jokers on the reels at the end of the re-spins lead to a wheel that can multiply all wins from the feature round by x2, x3, x4, x5 or x10."
+    }
+  ],
+  "review": "Sticky Joker is a Play'n GO slot from the studio's long-running Joker series, built on a 3-reel grid where the Joker stays put, and the free demo on this page runs the full game, so you can see a Sticky Re-spin chain before you play for money.\n\nPlay'n GO calls it the latest addition to its Joker series: a 3-reel slot with wins forming across paylines. The page doesn't print the rows or lines or describe the regular symbols, so check the paytable in the demo.\n\nThe Sticky Joker is the Wild. He can land on any reel at any time and substitutes for any symbol to complete a payline. Whenever one or more Sticky Jokers land, a Sticky Re-spin is triggered: he sticks in place and the other positions spin again. If more Wilds land during the re-spin, they stick too and another re-spin follows. The chain continues until the Joker's face fills every spot on the reels or a re-spin brings no new Joker.\n\nIf four or more Sticky Jokers are on the reels when the re-spins end, the Wheel of Multipliers follows. The page says its spins can multiply all wins from that feature round by x2, x3, x4, x5 or x10. There are no free spins, no scatter and no bonus buy described on the official page, so the re-spin chain and the wheel are the whole game.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Sticky Joker; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like quick classic reels where one symbol decides everything and features arrive without a scatter. Anyone who wants free spins or a multi-stage bonus will find it very lean.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the earlier game in the same series: a 3x3 grid where a re-spin fires when two reels match and a full screen of one symbol spins a multiplier wheel that also tops out at 10x. [Starburst](/slots/netent/starburst) is the better-known take on wilds that lock in place and trigger respins, over five reels rather than three.\n\nThe honest downside is that the wheel needs four Jokers on a three-reel grid, so a chain that stops at three pays only its line wins, and the page gives no figures on how the wheel's values are weighted.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=stickyjoker&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Sticky Re-spins chain for as long as new Jokers keep landing",
+    "Wheel of Multipliers can multiply the round's wins by x2 to x10",
+    "Simple 3-reel game with no scatter needed for either feature",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "No free spins or bonus round beyond the wheel",
+    "Official page doesn't print rows, paylines or the regular symbols",
+    "The wheel needs four Jokers on a three-reel grid"
+  ],
+  "image": "/thumbs/play-n-go/sticky-joker.webp",
+  "related": [
+    "fire-joker",
+    "arrow",
+    "starburst",
+    "casino-win-spin"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/sticky-joker"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

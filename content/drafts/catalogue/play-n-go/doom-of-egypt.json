@@ -1,0 +1,62 @@
+{
+  "slug": "doom-of-egypt",
+  "name": "Doom of Egypt",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-11-07",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-symbols"
+  ],
+  "themes": [
+    "egypt",
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Scarab Wild Scatter",
+      "description": "The Scarab Beetle substitutes for any symbol and also acts as the Scatter, with three Scarabs activating Free Spins."
+    },
+    {
+      "name": "Special Expanding Symbol",
+      "description": "Free Spins award 10 spins and randomly select one of the nine regular symbols to expand and pay payline wins even when not adjacent."
+    },
+    {
+      "name": "Retrigger",
+      "description": "Three more Scarabs during Free Spins retrigger the feature, and spins can be retriggered until the win cap is reached."
+    }
+  ],
+  "review": "Doom of Egypt is a Play'n GO slot about undead pharaohs united by Anubis, and the free demo on this page runs the full game, so you can see the Special Expanding symbol at work before you play for money.\n\nThe symbols include three ancient Pharaohs and Anubis, the god of the underworld. The Scarab Beetle is both the Wild and the Scatter: it substitutes for any symbol to complete payline wins, and three Scarabs trigger Free Spins. Play'n GO's page doesn't print the grid size or a payline count, so check the demo's paytable for the layout and the number of lines.\n\nFree Spins award 10 spins. Before they start, one of the nine regular symbols (the Wild Scarab excluded) is chosen at random as the Special Expanding symbol. When enough of that symbol lands to match a standard main-game win, the symbols expand and pay on the paylines even when they aren't next to each other. Expansion happens only after any wins on standard symbols, including the chosen symbol, have been paid. Three more Scarabs at any time during the round retrigger the feature with more spins, and the page says retriggers continue until the win cap is reached. It doesn't print what that cap is, so no maximum win is listed here.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Doom of Egypt; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like the book-style formula of one randomly chosen expanding symbol and want a darker Egyptian take on it. It's a poor fit for anyone who wants multipliers, several expanding symbols or base-game features beyond the Wild.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the same studio's original of this formula, a 5x3 ten-line game with ten free spins and one expanding symbol, listed with a 5,000x ceiling. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) adds a twist, with four or five scatters giving two or three expanding symbols. Doom of Egypt follows the Book of Dead structure most closely, with the Scarab doing the book's job as both Wild and Scatter.\n\nThe honest downside is the lottery of the symbol pick: a low-paying Special Expanding symbol produces a modest round, and nothing in the feature lifts it.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=doomofegypt&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Scarab acts as both Wild and Scatter",
+    "Three Scarabs award 10 free spins with a randomly chosen expanding symbol",
+    "Expanding symbols pay on paylines even when not adjacent",
+    "Retriggers continue until the win cap is reached",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the grid size, payline count or the win cap it mentions",
+    "Only one expanding symbol per round and no multipliers",
+    "A low-paying expanding symbol makes for a modest round"
+  ],
+  "image": "/thumbs/play-n-go/doom-of-egypt.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "fury-of-anubis"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/doom-of-egypt"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

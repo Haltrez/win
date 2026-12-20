@@ -1,0 +1,63 @@
+{
+  "slug": "crystal-sun",
+  "name": "Crystal Sun",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-04-24",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "expanding-wilds",
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "sci-fi",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Both-Ways Paylines",
+      "description": "10 fixed paylines pay for 3, 4 or 5 matching symbols from left to right or from right to left."
+    },
+    {
+      "name": "Expanding Wild Re-Spin",
+      "description": "The Wild lands on reels 2, 3 and 4, always expands and triggers a re-spin, with re-spins continuing until no more Wilds land."
+    },
+    {
+      "name": "Added Multipliers",
+      "description": "Wilds can carry x1, x2 or x3 multipliers, and any multipliers on winning paylines are added together."
+    }
+  ],
+  "review": "Crystal Sun is a Play'n GO slot with a bright, glowing look and one Wild that does all the work, and the free demo on this page runs the full game, so you can see how the expanding Wild re-spins chain before you play for money.\n\nPlay'n GO describes a colourful 5-reel slot with 10 fixed paylines that pay both ways, so matching 3, 4 or 5 symbols from left to right or from right to left wins. The page doesn't state the number of rows, so the grid is left unstated here. The official theme label is Sci Fi, and the page calls it a simple little game.\n\nThe Expanding Wild is the only feature described. It lands on reels 2, 3 and 4 as a standard symbol, always expands to cover its reel and automatically triggers a re-spin, awarding one free spin. Re-spins continue until no more Wilds land. Each Wild carries an x1, x2 or x3 multiplier that may appear when it lands, and any multipliers on winning paylines are added together, so a line crossing two multiplier Wilds pays more. There are no scatters, free spins round or bonus game on the page.\n\nOne oddity: the page lists x1, x2 and x3 multipliers but then gives \"x2 + x3 + x5\" as its example of adding them. Since x5 isn't among the stated values, that example is left off here as unclear wording.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Crystal Sun; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like simple, fast games where every event is visible on the reels, and fans of the expanding-wild re-spin format. It is a weak fit for anyone who wants a bonus round or a collection feature, since there is none.\n\n[Starburst](/slots/netent/starburst) is the closest comparison on the site: a 5x3 game with 10 both-ways paylines and expanding wilds on the middle reels that trigger re-spins, with no multipliers; Crystal Sun's additive x1-x3 multipliers are its own twist. [Fire Joker](/slots/play-n-go/fire-joker) is the studio's other short-form game, a 3x3 classic with a re-spin rather than expanding wilds.\n\nThe honest downside is that the whole game hangs on Wilds landing on three reels; a run without them is just 10 paylines of ordinary wins.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=crystalsun&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "10 fixed paylines pay both left to right and right to left",
+    "Expanding Wild on reels 2-4 always covers its reel and triggers a re-spin",
+    "Wild multipliers of x1, x2 and x3 are added together on a winning line",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "No scatters, free spins round or bonus game",
+    "Official page doesn't state the number of rows",
+    "The multiplier example on the official page mentions an x5 value that isn't among the listed multipliers"
+  ],
+  "image": "/thumbs/play-n-go/crystal-sun.webp",
+  "related": [
+    "starburst",
+    "fire-joker",
+    "reactoonz"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/crystal-sun"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "10 paylines (both ways)"
+}

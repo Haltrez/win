@@ -1,0 +1,60 @@
+{
+  "slug": "inferno-joker",
+  "name": "Inferno Joker",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-09-12",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "respins"
+  ],
+  "themes": [
+    "fruit",
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Inferno Joker Wild",
+      "description": "The Inferno Joker substitutes to complete winning paylines of Cherries, Plums, Watermelons and Lucky Sevens."
+    },
+    {
+      "name": "Inferno Joker Re-Spins",
+      "description": "A Joker Scatter on reel 3 holds that reel and any reel with an Inferno Joker while the others respin, and each new Joker Scatter earns another respin."
+    },
+    {
+      "name": "Five-reel payout",
+      "description": "If all five reels hold an Inferno Joker Scatter, the page says you receive a payout of 2,500x your original bet."
+    }
+  ],
+  "review": "Inferno Joker is a Play'n GO slot in the studio's long-running Joker series, and the free demo on this page runs the full game, so you can see the Re-Spins build before you play for money.\n\nThe theme is classic fruit with a fiery twist: Cherries, Plums, Watermelons and Lucky Sevens make up the paying symbols, and the Inferno Joker himself appears as both a Wild and a Scatter. Play'n GO's page doesn't state the grid size or the number of paylines, only that wins form along paylines, so the demo's paytable is the place to check the layout.\n\nThe one feature is Inferno Joker Re-Spins. The Joker Scatter lands only on reel 3, and as soon as it appears the feature starts. The third reel, together with any other reel holding an Inferno Joker symbol, is held, and the rest of the reels respin. Once the Re-Spins begin, every Inferno Joker on the reels becomes a Scatter, and each time at least one new Inferno Joker Scatter lands, the reels are held again and another respin follows. The round continues until a respin brings no new Joker, or until all five reels hold an Inferno Joker Scatter. Filling all five reels pays 2,500x your original bet, according to the page.\n\nThat 2,500x is the prize for one specific outcome, not a stated maximum win for the game. Play'n GO's page doesn't publish RTP, volatility or max win for Inferno Joker; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a quick, single-feature fruit game where the whole point is watching reels lock one by one. Anyone who wants free spins, multipliers or a bonus buy will find none of them described here.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the obvious same-studio comparison: a 3x3 fruit game with its own Respin of Fire and a multiplier wheel, where our listing records an 800x maximum, while [Joker Queen](/slots/bgaming/joker-queen) is a 40-payline fruit slot in which three queens expand and stick for three respins.\n\nThe honest downside is how thin the game is beyond the Re-Spins: no free spins, no multipliers, and a feature that cannot start unless the Joker appears on the middle reel, with the page saying nothing about what the base game pays while you wait.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=infernojoker&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Joker Scatter on reel 3 starts the Re-Spins instantly",
+    "Every Inferno Joker becomes a Scatter once the Re-Spins begin, holding its reel",
+    "All five reels filled with Joker Scatters pays 2,500x your bet",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the grid or the number of paylines",
+    "No free spins, multipliers or bonus buy described",
+    "The feature depends entirely on the Joker landing on reel 3"
+  ],
+  "image": "/thumbs/play-n-go/inferno-joker.webp",
+  "related": [
+    "fire-joker",
+    "joker-queen",
+    "starburst"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/inferno-joker"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

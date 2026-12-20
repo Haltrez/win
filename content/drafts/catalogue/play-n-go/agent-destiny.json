@@ -1,0 +1,61 @@
+{
+  "slug": "agent-destiny",
+  "name": "Agent Destiny",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-05-07",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "crime"
+  ],
+  "features": [
+    {
+      "name": "Linked Reels",
+      "description": "On any spin reels 4 and 5, or 3, 4 and 5, can display identical symbols, awarding a single Free Spin where the block moves to the leftmost reel."
+    },
+    {
+      "name": "Mega Symbols",
+      "description": "All character symbols and the Safe Wild may appear as Mega Symbols, or merge into them when stacks of the same symbol sit on adjacent reels."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Wild Scatters on reels 1, 3 and 5 trigger 9 Free Spins with identical symbols on every spin, and each Wild Scatter during the round adds one more."
+    }
+  ],
+  "review": "Agent Destiny is a Play'n GO slot with a spy-thriller theme built on linked reels, and the free demo on this page runs the full game, so you can see identical symbols lock across the right-hand reels before you play for money.\n\nPlay'n GO's page is terse: it opens with rule text rather than a story, and the setting has to be inferred from the character symbols and the Safe Wild. Wins form on paylines, with different sized symbols of the same type combining on a line. The page doesn't print the grid or line count, so check the paytable in the demo.\n\nLinked Reels can activate on any spin. When they do, adjacent reels display identical symbols, either reels 4 and 5 or reels 3, 4 and 5. A single Free Spin is then awarded, on which the symbols from the rightmost reels move to the leftmost reel and identical symbols appear again on the rightmost reels, so a matched block travels across the grid for one extra spin.\n\nMega Symbols are the second feature: during the feature, all character symbols and the Safe Wild can appear as Mega Symbols, and they can also form by merging when stacks of the same symbol sit on adjacent reels.\n\nThree Wild Scatters on reels 1, 3 and 5 trigger 9 Free Spins. Identical symbols appear on every Free Spin, and the identical symbols on the rightmost reels move to the leftmost reels on the next spin, so the linked block rolls through the whole round. Each Wild Scatter that lands during Free Spins adds one more spin.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Agent Destiny; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like synchronised-reel games where blocks of matching symbols decide the win and who are happy with a short bonus. Anyone who wants multipliers or collect features will find it bare.\n\n[Danny Dollar](/slots/hacksaw-gaming/danny-dollar) is another crime-flavoured payline game where symbols grow into wild reels to connect wins, with a progressive multiplier that Agent Destiny lacks. [Book of Dead](/slots/play-n-go/book-of-dead) is the same studio's 5x3 adventure where one expanding symbol is the whole bonus.\n\nThe honest downside is that nine free spins with one extra per Wild Scatter is a short round, and the page describes no multiplier inside it.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=agentdestiny&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Linked Reels show identical symbols on reels 4-5 or 3-5 and award a Free Spin",
+    "Mega Symbols form from character symbols and the Safe Wild",
+    "9 Free Spins with identical symbols on every spin and +1 per Wild Scatter",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the grid size or payline count",
+    "No multipliers described anywhere in the game",
+    "Nine free spins is a short round"
+  ],
+  "image": "/thumbs/play-n-go/agent-destiny.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "danny-dollar",
+    "mystery-heist"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/agent-destiny"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

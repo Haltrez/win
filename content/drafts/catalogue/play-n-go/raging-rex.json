@@ -1,0 +1,69 @@
+{
+  "slug": "raging-rex",
+  "name": "Raging Rex",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-01-10",
+  "releaseDatePrecision": "day",
+  "reels": "6x4",
+  "mechanics": [
+    "ways",
+    "walking-wilds",
+    "respins",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Rampage",
+      "description": "The T-Rex becomes a Stacked Wild on reels 2 to 6 and stomps right to left towards the first reel, with each reel it leaves behind awarding one free re-spin."
+    },
+    {
+      "name": "Raging Spins",
+      "description": "3 or more Meteor Scatters start the bonus with a choice of two Prehistoric Giga features, Wild Hunt or Primal Rage."
+    },
+    {
+      "name": "Wild Hunt",
+      "description": "Adds multipliers to standard Rex Wilds on the reels, combining up to 243x."
+    },
+    {
+      "name": "Primal Rage",
+      "description": "Places a Raging Rex on reels 2 to 6 randomly during each spin, beginning a Rampage."
+    }
+  ],
+  "review": "Raging Rex is a Play'n GO slot that lets a T-Rex loose on a 6x4 grid with 4,096 payways, and the free demo on this page runs the full game, so you can watch the Rampage before you play for money.\n\nPlay'n GO's page sets the scene in the Cretaceous and describes a 6x4 online slot with 4,096 payways, so matching symbols on adjacent reels from the left pay in any row. Two features sit on top: Rampage and Raging Spins.\n\nRampage starts when the Rex gets into a rage and becomes a Stacked Wild on reels 2 to 6. From there it stomps across the reels from right to left towards the first reel, and each reel it leaves behind awards one free re-spin, so a Rampage from reel 6 is a sequence of re-spins with the Wild moving one reel closer each time. The page frames it as following the dinosaur through the undergrowth, spotting treasures along the path.\n\nRaging Spins begin when 3 or more Meteor Scatters land. You choose between two Prehistoric Giga features. Wild Hunt adds multipliers to the standard Rex Wilds on the reels, combining up to 243x. Primal Rage places a Raging Rex on reels 2 to 6 at random during each spin, starting a Rampage every time. The page doesn't say how many free spins either option awards or whether they can be retriggered, so that is a question for the demo's info screen.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Raging Rex; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like walking stacked wilds and a choice between a multiplier bonus and a modifier-heavy one. It is a weaker fit for anyone who wants paylines with set values or a bonus they can read fully before playing, given the missing spin count.\n\n[Rex the Hunt!](/slots/thunderkick/rex-the-hunt) is the site's other dinosaur slot, a six-reel game with 178 connecting ways and a plain free spins bonus, with none of the walking wild action. [Buffalo Rush](/slots/advantplay/buffalo-rush) is a 1,024-ways animal game whose free games lean on multiplier wilds, closer to the Wild Hunt option here.\n\nThe honest downside is that the official page never says how many Raging Spins you get, so the size of the bonus is unknown until the game tells you.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=ragingrex&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "6x4 grid with 4,096 payways",
+    "Rampage walks a Stacked Wild from right to left with a re-spin for each reel",
+    "Choice of Wild Hunt multipliers, combining up to 243x, or Primal Rage Rampages in the bonus",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't say how many Raging Spins are awarded",
+    "No retrigger mentioned",
+    "Rampage depends on the Rex landing as a Stacked Wild on reels 2 to 6"
+  ],
+  "image": "/thumbs/play-n-go/raging-rex.webp",
+  "related": [
+    "rex-the-hunt",
+    "buffalo-rush",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/raging-rex"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "4,096 ways"
+}

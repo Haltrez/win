@@ -1,0 +1,65 @@
+{
+  "slug": "thats-rich",
+  "name": "That's Rich",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-04-07",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-wilds",
+    "progressive-multiplier",
+    "multipliers"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Expanding Wild",
+      "description": "The Wild substitutes for all symbols except the Scatter, may expand to fill its reel on any spin and always expands during Win Spins."
+    },
+    {
+      "name": "Win Spins",
+      "description": "3 or more Scatters award 5 Win Spins, each with at least one winning combination, retriggered by 2 per Scatter up to a maximum of 20."
+    },
+    {
+      "name": "Wild Win Multiplier",
+      "description": "Each Wild landing in Win Spins raises the Wild Win Multiplier by +1 up to x20, applied to Wild wins from the next spin, with an instant x20 possible on the last spin."
+    }
+  ],
+  "review": "That's Rich is a Play'n GO slot about fame and fortune with an expanding Wild and a multiplier that climbs through its Win Spins, and the free demo on this page runs the full game, so you can see how high the multiplier gets before you play for money.\n\nThe game plays on 5 reels with 10 fixed paylines. Play'n GO's page doesn't print the rows or describe the symbols beyond the Wild and Scatter, so check the paytable in the demo. The Wild can land on any reel, substitutes for every symbol except the Scatter, and may expand to fill its reel on any spin in the base game.\n\nThree or more Scatters, which can appear on any reel, trigger Win Spins with an initial 5 spins. Every Win Spin produces at least one winning combination, and the Wild always expands during the round. A Scatter landing during the feature adds 2 Win Spins, up to a maximum of 20; if 19 have already been reached, a Scatter adds 1 instead.\n\nThe multiplier is what gives the round its shape. During Win Spins, Wilds carry a Wild Win Multiplier that applies to any win involving a Wild. Each Wild that lands raises the multiplier by 1, up to a maximum of x20, and the increased value applies from the next Win Spin. The page also says an instant x20 Wild Win Multiplier may activate on the last Win Spin.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for That's Rich; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a bonus with a visible meter and a floor under every spin. Anyone who wants base-game features beyond an occasional expanding Wild will find the main game plain.\n\n[Casino Win Spin](/slots/nolimit-city/casino-win-spin) is the nearest idea on the site: a retro payline game with expanding wilds and respins that continue until a win lands. [Densho](/slots/hacksaw-gaming/densho) is another 10-payline game where wild reels carry multipliers, with much larger values than x20 but no win on every spin.\n\nThe honest downside is that the multiplier applies only to wins that include a Wild, so a Win Spin whose winning combination contains no Wild pays at face value no matter how high the meter has climbed.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=thatsrich&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Every Win Spin pays at least one winning combination",
+    "Wild Win Multiplier climbs by 1 per Wild up to x20",
+    "Retriggers of 2 spins per Scatter up to 20 Win Spins",
+    "Instant x20 multiplier can fire on the last Win Spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Multiplier applies only to wins that include a Wild",
+    "Official page doesn't print the number of rows or describe the symbols",
+    "Base game has nothing beyond an occasionally expanding Wild"
+  ],
+  "image": "/thumbs/play-n-go/thats-rich.webp",
+  "related": [
+    "book-of-dead",
+    "casino-win-spin",
+    "densho",
+    "starburst"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/thats-rich"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "10 paylines"
+}

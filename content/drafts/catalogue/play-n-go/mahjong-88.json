@@ -1,0 +1,62 @@
+{
+  "slug": "mahjong-88",
+  "name": "Mahjong 88",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-05-02",
+  "releaseDatePrecision": "day",
+  "reels": "8x8",
+  "mechanics": [
+    "cluster-pays",
+    "sticky-wilds",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Cluster Pays",
+      "description": "Matching 4 or more symbols connected vertically and horizontally on the 8x8 grid wins, with no paylines."
+    },
+    {
+      "name": "Seasonal Wilds",
+      "description": "Spring Wilds are randomly added, Summer Wilds destroy adjacent symbols, Autumn Wilds fall down the grid destroying some symbols, and Winter Wilds are sticky."
+    },
+    {
+      "name": "Mahjong Meter",
+      "description": "A charging meter filled by the number of symbols in a winning cluster that triggers the Fortune Frog and Super Charge features."
+    }
+  ],
+  "review": "Mahjong 88 is a Play'n GO slot that turns the classic tile game into an 8x8 grid of clusters, and the free demo on this page runs the full game, so you can watch the seasons change before you play for money.\n\nPlay'n GO calls it the studio's very first 8x8 grid slot. There are no paylines: a win needs 4 or more matching symbols connected vertically and horizontally. The page also notes a twist on the usual grid mechanics, since symbols don't cascade onto the grid but are revealed all at once from underneath it.\n\nThe four Wilds are the centrepiece. Each substitutes for any symbol and is tied to a season, and the seasons change as you play, deciding which Wild appears. The Spring Wild is randomly added to the grid. The Summer Wild is added while destroying adjacent symbols. The Autumn Wild falls down the grid, destroying some symbols as it goes. The Winter Wild is sticky and isn't removed when it is part of a winning cluster.\n\nAn onscreen Mahjong Meter charges with the number of symbols in your winning cluster in any one round, and a charged meter triggers two features, Fortune Frog and Super Charge. Here the official text stops: the page names both features but never describes what they do, so you will need the demo's info screen for that. No free spins round is mentioned.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Mahjong 88; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy large cluster grids and modifier Wilds with distinct behaviours, and anyone who likes a meter to charge. It is a weaker fit for players who want a conventional free spins bonus or multipliers, since the page describes neither.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the natural same-studio comparison: a 7x7 cluster game where wins charge the Gargantoon meter rather than a Mahjong Meter. [Jammin' Jars](/slots/push-gaming/jammin-jars) is another 8x8 cluster slot, built around moving jar wilds with rising multipliers.\n\nThe honest downside is how much the official page leaves unexplained: the two meter features are named without a word on how they play, so the meter's payoff is a mystery until you try the game.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=mahjong88&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Play'n GO's first 8x8 cluster grid, with wins from 4 or more connected symbols",
+    "Four seasonal Wilds with distinct behaviours, including a sticky Winter Wild",
+    "Mahjong Meter charges with the size of winning clusters",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Fortune Frog and Super Charge are named but never described",
+    "No free spins round or multipliers mentioned",
+    "Symbols are revealed all at once rather than cascading, so chains look different from other grid slots"
+  ],
+  "image": "/thumbs/play-n-go/mahjong-88.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "jammin-jars"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/mahjong-88"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

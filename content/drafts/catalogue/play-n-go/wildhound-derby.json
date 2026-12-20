@@ -1,0 +1,64 @@
+{
+  "slug": "wildhound-derby",
+  "name": "Wildhound Derby",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-01-09",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "dogs",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Five Wilds",
+      "description": "The Winner's Cup substitutes for any symbol except the other Wilds, and the four hounds land on the fifth reel as Wilds that also complete lines."
+    },
+    {
+      "name": "Dog Race",
+      "description": "All four hounds on the fifth reel trigger free spins in which you pick a dog, and Golden Hares on the Race Indicator move the dogs toward the finish."
+    },
+    {
+      "name": "Winner's Wheel",
+      "description": "If your dog comes first, a bonus wheel multiplies your winnings by x2, x3, x4, x5, x10 or x15."
+    }
+  ],
+  "review": "Wildhound Derby is a Play'n GO slot built around greyhound racing on five reels with thirty paylines, and the free demo on this page runs the full game, so you can back a hound in the Dog Race before you play for money.\n\nStandard wins come from three or more identical symbols along one of the thirty paylines. The game has five Wilds. The first is the Winner's Cup, which stands in for any symbol except the other Wilds in the main game and during Dog Race. The other four are the hounds themselves, which land on the fifth reel in the main game and also help complete lines. Play'n GO's page doesn't print the number of rows.\n\nLanding all four hounds on the fifth reel triggers Dog Race, the free spins feature. You choose a dog to back, the pack starts on reel 5, and a four-row Race Indicator sits left of the first reel. On each free spin the indicator rows spin, and a Golden Hare on a row moves the matching dog forward. The spins continue until a dog passes the first reel and the race ends. If your dog doesn't win, you keep whatever the free spins paid. If it comes first, you move on to the Winner's Wheel, which spins to multiply your winnings by x2, x3, x4, x5, x10 or x15.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Wildhound Derby; the game's own info screen shows the RTP of the version you are playing. The page also doesn't say how many spins a race can take, since it runs until the race is decided.\n\nIt suits players who enjoy a bonus with a storyline and a pick that matters, and who like a simple base game. It's a poor fit for anyone who wants a fixed spin count, base-game modifiers or a stated ceiling.\n\n[Derby Rush](/slots/bgaming/derby-rush) is a BGaming horse-racing game on 20 paylines with cash-value horse symbols and a multiplier ladder in its free spins, listed with a 5,000x ceiling. [Odds On Winner](/slots/pragmatic-play/odds-on-winner) from Pragmatic Play also sends horses down a track during free spins. Only Wildhound Derby makes your pick decide whether a multiplier is applied at all.\n\nThe honest downside is that the multiplier depends entirely on your dog crossing the line first; if it doesn't, the Dog Race pays only its ordinary line wins.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=wildhoundderby&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Thirty paylines across five reels",
+    "Four hound Wilds on reel 5 trigger the Dog Race free spins",
+    "You pick the dog to back and watch it race via Golden Hares",
+    "Winner's Wheel multiplies the round by x2 to x15 if your dog wins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the number of rows or how long a race lasts",
+    "No multiplier at all if your dog doesn't win the race",
+    "No base-game features beyond the Wilds"
+  ],
+  "image": "/thumbs/play-n-go/wildhound-derby.webp",
+  "related": [
+    "fire-joker",
+    "derby-rush",
+    "odds-on-winner",
+    "the-dog-house"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/wildhound-derby"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "30 paylines"
+}

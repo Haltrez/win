@@ -1,0 +1,59 @@
+{
+  "slug": "inferno-star",
+  "name": "Inferno Star",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-05-16",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "respins",
+    "gamble"
+  ],
+  "themes": [
+    "fruit",
+    "space"
+  ],
+  "features": [
+    {
+      "name": "Raging Suns Re-Spin",
+      "description": "A Raging Sun Scatter on reel 3 transforms all Sun symbols into Raging Suns, holds their reels and respins the others until all are held or no new Sun appears."
+    },
+    {
+      "name": "Gamble",
+      "description": "After a win, guess a face-down card's colour to double the win or its suit to quadruple it, up to 4x."
+    }
+  ],
+  "review": "Inferno Star is a Play'n GO slot that mixes classic fruit with blazing suns, and the free demo on this page runs the full game, so you can see the Raging Suns Re-Spins before you play for money.\n\nPlay'n GO describes a simple 5x3 video slot with five paylines. Wins come from matching between 2 and 5 suns, or classic fruit symbols, along a line, so the suns pay from two of a kind. The symbol set is small and the page describes it as easy to get into.\n\nThe one feature is the Raging Suns Re-Spin. A Raging Sun Scatter on the third reel triggers it, and from that point every Sun symbol on the reels is transformed into a Raging Sun. Any reel holding a Raging Sun is held and the remaining reels respin. If at least one Sun lands on a respun reel, it is transformed too and that reel is held as well, and the respins continue until every reel is held or a respin brings no new Sun.\n\nAfter any win there is a Gamble. You guess a face-down card: calling the colour correctly doubles the win, and calling the suit quadruples it, for an increase of up to 4x. The page doesn't say how many times in a row you can gamble.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Inferno Star; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who want a quick five-line fruit game with one respin feature and an old-fashioned card gamble. Anyone looking for free spins, multipliers on the reels or a bonus buy will find none described.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the natural same-studio comparison, a 3x3 fruit slot with five paylines whose Respin of Fire fires when two reels show stacks, and our listing records an 800x maximum for it; [Starburst](/slots/netent/starburst) is the other famous respin-only game, with expanding wilds on a 5x3 grid.\n\nThe honest downside is that the Re-Spins can only begin with a Scatter on the middle reel, and with no free spins behind it the feature is the entire game.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=infernostar&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Simple 5x3 layout with five paylines and suns that pay from two of a kind",
+    "Raging Suns Re-Spins hold every reel with a Sun and respin the rest",
+    "Gamble feature can double or quadruple a win",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "No free spins, reel multipliers or bonus buy",
+    "Re-Spins depend on a Scatter landing on reel 3",
+    "Page doesn't say how many gamble rounds are allowed"
+  ],
+  "image": "/thumbs/play-n-go/inferno-star.webp",
+  "related": [
+    "fire-joker",
+    "starburst",
+    "joker-queen"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/inferno-star"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "5 paylines"
+}

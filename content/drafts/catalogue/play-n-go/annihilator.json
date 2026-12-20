@@ -1,0 +1,66 @@
+{
+  "slug": "annihilator",
+  "name": "Annihilator",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-04-23",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-wilds",
+    "respins",
+    "walking-wilds"
+  ],
+  "themes": [
+    "music",
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Expanding Wild re-spins",
+      "description": "A randomly triggered base-game feature expands Wilds to cover their reels and awards re-spins until a win or feature trigger occurs."
+    },
+    {
+      "name": "Fun Palace",
+      "description": "Three Bonus symbols start a pick game where doll symbols reveal cash prizes until an end prize is chosen, or a Scatter triggers Set the World on Fire."
+    },
+    {
+      "name": "Set the World on Fire",
+      "description": "Three Scatters award 8 Free Spins with an Expanded Wild that moves sideways each spin leaving a trail, and each Scatter adds 2 spins up to a maximum of 50."
+    }
+  ],
+  "review": "Annihilator is a Play'n GO slot licensed from the Canadian thrash metal band of the same name, and the free demo on this page runs the full game, so you can walk through the Fun Palace before you play for money.\n\nThe game is set in front of the Fun Palace, a haunted house, with a soundtrack of the band's hits. It plays on 5 reels with 10 fixed paylines. The page doesn't print the rows or describe the symbols, so check the paytable in the demo.\n\nThe base game has one randomly triggered feature, which the page describes without naming. Wild symbols expand to cover their reels, and if that produces no win or feature trigger, a re-spin follows with the expanded Wilds held while the other reels spin again, continuing until a win or feature trigger arrives. It is not active during Free Spins.\n\nThree Bonus symbols open the Fun Palace pick game: you choose doll symbols to reveal cash prizes, and the value uncovered either grants more picks or ends the feature. A Scatter found here sets off Set the World on Fire straight away.\n\nSet the World on Fire is the free spins round, triggered by three Scatters or from the Fun Palace, with 8 spins to start. An Expanded Wild is always on the reels and moves sideways before each spin, leaving a fiery trail of highlighted positions; a Wild landing on a highlighted position turns the whole trail into Wilds. Each Scatter during the round adds 2 spins, up to a maximum of 50. Bonus symbols don't appear in Free Spins.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Annihilator; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits metal fans and players who like wild-reel games with a re-spin safety net in the base game. Anyone who wants multipliers will find none described on the page.\n\n[Lucky Dama Muerta](/slots/bgaming/lucky-dama-muerta) is another music-and-horror game with 10 paylines, though its wilds multiply wins instead of expanding. [Casino Win Spin](/slots/nolimit-city/casino-win-spin) is a closer mechanical match: expanding wilds and respins that continue until a win lands.\n\nThe honest downside is the lack of any multiplier, so even a trail full of Wilds pays only what the paytable says, and the page gives no prize values for the Fun Palace picks.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=annihilator&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Random expanding Wilds with re-spins that continue until a win or feature trigger",
+    "Fun Palace pick game can lead straight into the free spins",
+    "8 free spins with a moving Expanded Wild and a trail that can turn Wild",
+    "Up to 50 free spins through +2 retriggers",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "No multipliers described anywhere in the game",
+    "Official page doesn't print the number of rows or describe the symbols",
+    "No prize values given for the Fun Palace picks"
+  ],
+  "image": "/thumbs/play-n-go/annihilator.webp",
+  "related": [
+    "book-of-dead",
+    "lucky-dama-muerta",
+    "casino-win-spin",
+    "feel-the-beat"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/annihilator"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "10 paylines"
+}

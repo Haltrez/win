@@ -1,0 +1,63 @@
+{
+  "slug": "wild-rails",
+  "name": "Wild Rails",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-07-11",
+  "releaseDatePrecision": "day",
+  "reels": "5x4",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "adventure",
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Wild Trains",
+      "description": "Trains charge across the screen and drop Golden Train Carriage Wilds along a row, with the chance of a full row of five Wilds or several trains at once."
+    },
+    {
+      "name": "Ticket to Free Spins",
+      "description": "Three, four or five Golden Train Tickets award five, seven or ten free spins, with at least one Wild Train on every spin and Scatters acting as Wilds."
+    },
+    {
+      "name": "Unlimited extra spins",
+      "description": "Every three Scatters in the round add another Wild Train per spin and an extra free spin, with no limit on the free spins collected."
+    }
+  ],
+  "review": "Wild Rails is a Play'n GO slot that lays its reels on their side, and the free demo on this page runs the full game, so you can watch the Wild Trains cross the grid before you play for money.\n\nPlay'n GO calls it the studio's first slot with horizontal reels. The grid is 5x4 with 30 fixed paylines, and wins come from at least three matching symbols along a line. The Golden Train Carriage is the Wild, and it arrives on the reels by train: Wild Trains charge across the screen leaving several Golden Carriages behind them, so a single train can fill a row with up to five Wilds, and more than one train can run on a spin.\n\nGolden Train Tickets are the Scatters, and collecting them triggers Ticket to Free Spins: three Tickets give five free spins, four give seven and five give ten. During the round every spin brings at least one Wild Train, and Scatters act as Wilds. For every three Scatters landed in the round, another Wild Train is added to each spin and an extra free spin is awarded. If the reels become fully covered with Wild Trains, the game adds three free spins for every three Golden Train Carriages, and the page says there is no limit to the number of free spins you can collect.\n\nThe page lists no multipliers, no bonus buy and no gamble, so the Wild Trains and the growing spin count are the whole game.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Wild Rails; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy a novel presentation and free spins that keep adding spins rather than multipliers. Anyone who wants a multiplier or a feature buy will find neither on the page.\n\n[Money Train 2](/slots/relax-gaming/money-train-2) is the other famous train slot on a 5x4 grid, but its bonus is a hold-and-win round of cash symbols rather than free spins; [Starburst](/slots/netent/starburst) is the classic comparison for a game that lives on expanding wilds and nothing else.\n\nThe honest downside is that the base game offers only the trains: if no Wild Train arrives, a spin is a plain 30-line result, and the page describes nothing else to carry it.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=wildrails&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Horizontal reels on a 5x4 grid with 30 fixed paylines",
+    "Wild Trains leave multiple Golden Carriage Wilds along a row",
+    "Free spins add a Wild Train to every spin and extra spins for each three Scatters, with no limit",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "No multipliers, bonus buy or gamble described",
+    "Base game relies entirely on Wild Trains arriving",
+    "Only five free spins from a three-Ticket trigger"
+  ],
+  "image": "/thumbs/play-n-go/wild-rails.webp",
+  "related": [
+    "money-train-2",
+    "starburst",
+    "beware-of-bear"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/wild-rails"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "30 paylines"
+}

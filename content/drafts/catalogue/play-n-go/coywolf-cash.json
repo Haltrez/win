@@ -1,0 +1,70 @@
+{
+  "slug": "coywolf-cash",
+  "name": "Coywolf Cash",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-01-30",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-wilds",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Wild Reel",
+      "description": "A Mask Scatter on reel 3 triggers a horizontal reel above the grid filled with Alpha Coywolves and blanks; landed Alphas expand to fill their reels."
+    },
+    {
+      "name": "Prey Spins",
+      "description": "Three, four or five Totem Scatters award 8, 11 or 15 free spins, with the Wild Mask added to the Wild Reel."
+    },
+    {
+      "name": "Tier 2 Wild Reel",
+      "description": "A Mask landing on the Wild Reel during Prey Spins triggers a spin filled with x2, x4 or x7 Multiplier Coywolf Wilds and +2 or +4 spin Totems."
+    },
+    {
+      "name": "Stacked Wilds",
+      "description": "Coywolf Wilds can appear stacked on reels 2 and 4 in the base game and during Prey Spins."
+    }
+  ],
+  "review": "Coywolf Cash is a Play'n GO slot that hunts through the woodlands on a 5x3 grid with fifty paylines, and the free demo on this page runs the full game, so you can watch the horizontal Wild Reel before you play for money.\n\nThe high symbols are the Black Bear, Wolverine, Lynx, Hawk and Fox, with 10 to Ace card values below. The standard Coywolf is the Wild, substituting for every symbol except the Scatters, and can land stacked on reels 2 and 4 in both the base game and free spins.\n\nThe second Wild is the Alpha Coywolf. A Mask Scatter on reel 3 triggers the Wild Reel: a horizontal reel above the grid spins, filled with Alpha Coywolves and blanks, and any Alpha that stops there expands down its reel before lines are paid.\n\nPrey Spins, the free spins feature, start when three or more Totem Scatters land. Three, four or five Totems award 8, 11 or 15 spins. If three Totems land together with the Mask Scatter, the Wild Reel plays out before Prey Spins begin. During Prey Spins the Mask joins the Wild Reel: if it lands there, any Alpha Coywolves expand and a tier 2 spin follows. The tier 2 reel holds Multiplier Coywolf Wilds worth x2, x4 or x7 and Totem Scatters worth +2 or +4 spins. A multiplier Coywolf expands to fill its reel, and a Totem awards its spins and fills its reel with Coywolf Wilds.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Coywolf Cash; the game's own info screen shows the RTP of the version you are playing. The page also mixes up \"Alpha Coywolf\" and \"Alpha Coyote\", and one sentence about totems sharing a reel with an Alpha is unclear.\n\nIt suits players who like wildlife line slots with layered Wild features and a free spins round that can add spins and multipliers. It isn't for anyone wanting cluster pays, collect mechanics or a published ceiling.\n\n[Buffalo Hunter](/slots/nolimit-city/buffalo-hunter) is a 5x4 Nolimit City prairie game with mystery symbols and two bonus versions, listed with a 12,647x ceiling. [Savage Buffalo Spirit](/slots/bgaming/savage-buffalo-spirit) is a simpler BGaming animal slot with a doubling wild and tripled free spins.\n\nThe honest downside is that the big multipliers sit two tiers deep: you need Prey Spins, then the Mask on the Wild Reel, before an x7 Coywolf can appear.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=coywolfcash&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Fifty paylines on a 5x3 grid",
+    "Mask Scatter on reel 3 triggers a horizontal Wild Reel of expanding Alpha Coywolves",
+    "Prey Spins award 8, 11 or 15 free spins for 3, 4 or 5 Totems",
+    "Tier 2 Wild Reel adds x2, x4 or x7 multiplier Wilds and +2 or +4 spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Multiplier Wilds only appear in the second tier of the Wild Reel during free spins",
+    "Official wording mixes up Alpha Coywolf and Alpha Coyote and one totem sentence is unclear",
+    "No bonus buy or collect feature described"
+  ],
+  "image": "/thumbs/play-n-go/coywolf-cash.webp",
+  "related": [
+    "book-of-dead",
+    "buffalo-hunter",
+    "savage-buffalo-spirit",
+    "buffalo-king-megaways"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/coywolf-cash"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "50 paylines"
+}

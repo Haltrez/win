@@ -1,0 +1,70 @@
+{
+  "slug": "honey-rush",
+  "name": "Honey Rush",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-10-31",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "multipliers",
+    "sticky-wilds",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals",
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Worker Colony",
+      "description": "On a non-winning spin, the symbols around the middle symbol can be transformed to match it, creating a cluster that is cleared."
+    },
+    {
+      "name": "Rush Meter and Honeypot Wilds",
+      "description": "Cluster symbols fill the meter across four levels, awarding sticky Honeypot Wilds with random x1, x2 or x3 multipliers that multiply together."
+    },
+    {
+      "name": "Drone Colony",
+      "description": "Each new Rush level adds a Drone Colony that transforms five symbols around the centre into a cluster when no more wins can be made."
+    },
+    {
+      "name": "Queen Colony",
+      "description": "Level four unlocks the Queen Colony, which transforms symbols into a cluster of at least 20 with a chance to transform the whole grid."
+    }
+  ],
+  "review": "Honey Rush is a Play'n GO slot on a hexagonal cascading grid of 37 symbols, and the free demo on this page runs the full game, so you can watch the Rush Meter climb before you play for money.\n\nPlay'n GO calls it its first hexagonal grid slot. Clusters of five or more identical symbols pay, in any shape as long as each symbol touches another. Winning clusters disappear and new symbols drop in, which can form further clusters. On a non-winning spin the Worker Colony can fire at random, transforming the symbols around the middle one to match it and clearing the resulting cluster.\n\nThe Rush Meter drives the bonus. Every symbol in a cluster adds to the meter, so a six-symbol cluster adds six, and the meter has four levels, each reached by filling it within a single spin. Entering Rush awards a sticky Honeypot Wild that moves around the grid until the feature ends; a second arrives at level two and a third at level three. Each Honeypot carries a random x1, x2 or x3 multiplier, and they combine: the page's example of two x3 Wilds in one cluster pays x9. Each new level also adds a Drone Colony, which transforms five symbols around the centre into a cluster once no more wins can be made; unused Drones queue up. Level four unlocks the Queen Colony, which builds a cluster of at least 20 symbols and can transform the whole grid. Rush ends when no wins remain and every Colony has been used. The page doesn't print the meter's capacity per level.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Honey Rush; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like cluster games where a meter builds through one spin's cascades and want a change from square grids. It's a poor fit for anyone wanting free spins, scatters or a published ceiling.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the same studio's 7x7 cluster game, where wins charge the Gargantoon instead of a Rush Meter, listed with a 4,570x ceiling. [Shark Park](/slots/thunderkick/shark-park) from Thunderkick also uses a hexagonal cluster grid, with merging multiplier wilds and free spins.\n\nThe honest downside is that the whole bonus has to be built in one spin's chain of cascades, and there is no separate free spins round to fall back on.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=honeyrush&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Hexagonal cluster grid with 37 symbols",
+    "Worker Colony can turn a non-winning spin into a cluster",
+    "Rush awards up to three sticky Honeypot Wilds with x1, x2 or x3 multipliers that combine",
+    "Queen Colony at level four creates a cluster of at least 20 symbols",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the Rush Meter capacity for each level",
+    "The whole feature has to be built within one spin's cascades",
+    "No free spins round"
+  ],
+  "image": "/thumbs/play-n-go/honey-rush.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "shark-park",
+    "bee-keeper"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/honey-rush"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

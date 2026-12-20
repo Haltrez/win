@@ -1,0 +1,61 @@
+{
+  "slug": "cash-vandal",
+  "name": "Cash Vandal",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-03-12",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "respins",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Re-Spins",
+      "description": "A Golden Spray Can on reel four with no other Spray Cans awards a single re-spin of reels one, two and three."
+    },
+    {
+      "name": "City Feature",
+      "description": "A Golden Spray Can on reel four plus another Spray Can awards a free spin with reel four stacked with Wilds and the current city's modifier: a Paris mega reel, Berlin sprayed Wilds or a London mystery symbol."
+    },
+    {
+      "name": "Free Spins",
+      "description": "A Golden Spray Can on reel four with two or three standard Spray Cans awards five or ten Free Spins with reel four stacked with Wilds and your chosen City Feature on every spin."
+    }
+  ],
+  "review": "Cash Vandal is a Play'n GO slot about street art on the sides of subway trains in London, Paris and Berlin, and the free demo on this page runs the full game, so you can try all three city features before you play for money.\n\nPlay'n GO's page describes a base game on four reels where you match two, three or four symbols to create winning paylines. It doesn't print the payline count or the number of rows, so check the demo's paytable.\n\nA Golden Spray Can landing on reel four with no other Spray Can anywhere awards a single re-spin of reels one, two and three; more Scatters on that re-spin can start the City Feature or Free Spins. The City Feature triggers when a Golden Spray Can lands on reel four together with another Spray Can on any other reel: it awards one free spin with reel four stacked with Wilds plus the current city's twist. In Paris, reels one and two merge into a mega reel showing 2x2 mega symbols. In Berlin, two or three Wilds are sprayed onto the first three reels. In London, a mystery symbol is added to any position on the first three reels.\n\nFree Spins need the Golden Spray Can on reel four plus two or three standard Spray Can Scatters on the first three reels, for five or ten Free Spins respectively. Reel four stays stacked with Wilds throughout, and you pick your preferred city so its City Feature runs on every spin. The page describes no retrigger or multipliers.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Cash Vandal; the game's own info screen shows the RTP of the version you are playing. Oddly, the official theme label reads \"Entertainment, Food\", which has nothing to do with the game.\n\nIt suits players who like compact reel sets with a permanent Wild reel in the bonus and a choice of modifiers. It is a weaker fit for players who want multipliers or long free spins rounds.\n\n[Izzi Art](/slots/bgaming/izzi-art) is another art-themed slot, a 6x5 pay-anywhere game with free spins multipliers that Cash Vandal lacks, and [Punk Rocker](/slots/nolimit-city/punk-rocker) shares the graffiti-covered London look on a six-reel ways layout.\n\nThe honest downside is that the whole feature set depends on one specific reel: with no Golden Spray Can on reel four, nothing triggers.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=cashvandal&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three City Features: Paris mega reel, Berlin sprayed Wilds, London mystery symbol",
+    "Reel four is stacked with Wilds in the City Feature and throughout Free Spins",
+    "You choose the city, and its feature, for the Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the payline count or grid",
+    "No retrigger or multipliers described",
+    "Every feature depends on a Golden Spray Can on reel four"
+  ],
+  "image": "/thumbs/play-n-go/cash-vandal.webp",
+  "related": [
+    "izzi-art",
+    "punk-rocker",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/cash-vandal"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

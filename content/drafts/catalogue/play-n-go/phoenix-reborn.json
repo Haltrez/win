@@ -1,0 +1,65 @@
+{
+  "slug": "phoenix-reborn",
+  "name": "Phoenix Reborn",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-04-16",
+  "releaseDatePrecision": "day",
+  "reels": "5x6",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-wilds"
+  ],
+  "themes": [
+    "history",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Expanding Wild Phoenix",
+      "description": "The Phoenix substitutes for all symbols except the Scatter and expands to fill its reel when it lands."
+    },
+    {
+      "name": "Free Spins",
+      "description": "3, 4 or 5 Aztec Mask Scatters award 7, 12 or 20 free spins, with an expanded Wild Phoenix randomly covering a reel on every spin and up to 4 more on the other reels."
+    },
+    {
+      "name": "Aztec Warriors",
+      "description": "Matching either Warrior symbol with 2 or more symbols grants a win."
+    }
+  ],
+  "review": "Phoenix Reborn is a Play'n GO slot that sends a fiery phoenix into an Aztec temple, and the free demo on this page runs the full game, so you can see the expanding Wild cover a reel before you play for money.\n\nPlay'n GO's page describes a 5-reel slot with six symbols per reel, which gives a tall 5x6 grid, and wins come from matching 3, 4 or 5 symbols along 40 paylines. The two Aztec Warrior symbols are the exception: matching either Warrior with 2 or more symbols also pays.\n\nThe Phoenix is the Wild. It substitutes for every symbol except the Scatter, and once it lands on a reel it expands to fill that reel, which on a six-row grid gives a lot of positions for the paylines to cross. The page describes no other base-game modifier.\n\nThe Aztec Mask is the Scatter. Landing 3, 4 or 5 Masks awards 7, 12 or 20 free spins. During Free Spins the expanded Wild Phoenix randomly covers a reel on every spin, and up to 4 more Wild Phoenixes can appear on the remaining four reels, so a spin can in principle fill every reel with Wilds. Two or more Aztec Masks during the round award additional free spins, though the page doesn't say how many.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Phoenix Reborn; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like full-reel Wilds and a free spins round with a stacked Wild on every spin, and anyone who prefers a tall grid with many lines. It is a weaker fit for players who want multipliers, collection meters or a bonus with choices, since the page describes none of those.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the natural same-studio comparison, a 5x3 ten-line game whose free spins depend on one expanding symbol instead of a Wild that covers a reel every spin. [John Hunter and the Mayan Gods](/slots/pragmatic-play/john-hunter-and-the-mayan-gods) is another Mesoamerican 5x3 slot, with a levelled free spins round rather than reel-filling Wilds.\n\nThe honest downside is that outside the Free Spins the only feature is the expanding Wild, so the base game rests on 40 lines and a single modifier.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=phoenixreborn&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Tall 5-reel, six-row grid with 40 paylines",
+    "Wild Phoenix expands to fill its reel whenever it lands",
+    "3, 4 or 5 Scatters award 7, 12 or 20 free spins",
+    "An expanded Wild covers a reel on every free spin, with up to 4 more possible",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "No multipliers or collection features described",
+    "Retrigger count isn't stated on the official page",
+    "Base game has only the expanding Wild as a feature"
+  ],
+  "image": "/thumbs/play-n-go/phoenix-reborn.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "john-hunter-and-the-mayan-gods",
+    "phoenix-paradise"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/phoenix-reborn"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "40 paylines"
+}

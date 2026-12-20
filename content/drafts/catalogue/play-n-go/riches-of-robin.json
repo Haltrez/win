@@ -1,0 +1,66 @@
+{
+  "slug": "riches-of-robin",
+  "name": "Riches of Robin",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-03-19",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "money-collect",
+    "hold-and-win",
+    "respins",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "adventure",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Money Bag Quick Hit",
+      "description": "Up to 3 Money Bags on a spin with no other feature let Robin shoot at the bags, adding the value of every bag he hits to your win."
+    },
+    {
+      "name": "Heist Re-Spins",
+      "description": "4 or more Money Bags lock in place for 3 re-spins, with each new bag resetting the count to 3, until the re-spins run out or every reel is filled."
+    },
+    {
+      "name": "Free Spins",
+      "description": "The archery target Scatter awards up to 20 free spins with a multiplier up to x5, each re-trigger adding two spins and +1 multiplier up to x10, then four spins per re-trigger."
+    }
+  ],
+  "review": "Riches of Robin is a Play'n GO slot that turns Robin Hood's money bags into a hold-and-respin game, and the free demo on this page runs the full game, so you can watch a heist before you play for money.\n\nThe grid has five reels, but Play'n GO says each symbol sits on its own reel strip and spins independently. Robin Hood is the Wild and stands in for everything except the Scatter. The page doesn't print the rows or how wins form, so check the demo's paytable.\n\nMoney Bags carry the game. Green, blue and purple gem bags are worth x20, x100 and x1000 your bet, and a fourth is worth up to x18. Up to 3 Money Bags on a spin with no other feature start the Money Bag Quick Hit, where Robin shoots and every bag he hits pays its value. Four or more trigger Heist Re-Spins: the bags lock, you get 3 re-spins, any new bag locks and resets the counter to 3, and the heist ends when the re-spins run out or every reel is filled, paying the locked values.\n\nFree Spins trigger when the archery target Scatter lands in the middle of rows 2 and 4, wording the page doesn't explain. The round awards up to 20 free spins with a multiplier up to x5 on every win. Each re-trigger adds two spins and raises the multiplier by 1, up to x10, after which re-triggers add four spins. Both Money Bag features stay active, and the multiplier applies to Quick Hit values and the Heist total.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Riches of Robin; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like collect-and-hold mechanics with a multiplier on top in free spins; anyone who prefers line wins will find the action sits in the bags.\n\n[John Hunter and the Tomb of the Scarab Queen](/slots/pragmatic-play/john-hunter-and-the-tomb-of-the-scarab-queen) is another game whose money symbols need a collector and whose free spins end on a respin of held values. [Le Viking](/slots/hacksaw-gaming/le-viking) is a hold-and-win game whose respin counter resets as new symbols land.\n\nThe honest downside is that the page never says how the spin count and starting multiplier are decided, so \"up to 20\" and \"up to x5\" are ceilings, not what a trigger brings.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=richesofrobin&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Money Bags worth x20, x100 or x1000 your bet, plus a bag worth up to x18",
+    "Heist Re-Spins lock bags and reset to 3 re-spins with each new bag",
+    "Free Spins multiplier up to x5, rising to x10 through re-triggers",
+    "Both Money Bag features stay active and are multiplied in Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print rows or how line wins form",
+    "Free spin count and starting multiplier are only given as ceilings",
+    "Scatter position wording on the official page is unclear",
+    "The x1000 bag is a single symbol's value, not a published ceiling"
+  ],
+  "image": "/thumbs/play-n-go/riches-of-robin.webp",
+  "related": [
+    "book-of-dead",
+    "john-hunter-and-the-tomb-of-the-scarab-queen",
+    "le-viking",
+    "golden-genie"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/riches-of-robin"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

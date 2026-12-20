@@ -1,0 +1,65 @@
+{
+  "slug": "perfect-gems",
+  "name": "Perfect Gems",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-05-30",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "cascades",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins",
+    "grid-expansion"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Dynamic Payways",
+      "description": "Reels 2 to 5 expand to four symbols, and a symbol on the horizontal reel matching the vertical reel below it splits into two, for up to 7 symbols on a reel."
+    },
+    {
+      "name": "Win Multiplier",
+      "description": "Each cascade on a spin increases the multiplier by one before it resets on the next spin."
+    },
+    {
+      "name": "Perfect Spins",
+      "description": "3, 4, 5 or 6 Perfect Gem Scatters grant 9, 15, 21 or 27 free spins, during which the Win Multiplier doesn't reset and each Spin Scatter adds two spins."
+    }
+  ],
+  "review": "Perfect Gems is a Play'n GO slot that stacks a horizontal reel on top of a cascading gem grid, and the free demo on this page runs the full game, so you can watch the Dynamic Payways split before you play for money.\n\nPlay'n GO describes a 6-reel cascading video slot where wins come from 3, 4, 5 or 6 matching gems across the pay ways. The extra horizontal reel runs across the top of the middle reels, and the Wild Gem appears only there, substituting for any gem except the Perfect Gem Scatter. The Dynamic Payways mechanic starts by expanding reels 2 to 5 to four symbols each; if a symbol on the horizontal reel matches the symbol on the vertical reel below it, that symbol splits into two, so a reel can show up to 7 symbols and the number of ways grows with it. The page doesn't print a ways total or the height of reels 1 and 6.\n\nEvery cascade on a spin raises a Win Multiplier by one, and it resets at the start of the next spin. Landing 3, 4, 5 or 6 Perfect Gem Scatters triggers Perfect Spins with 9, 15, 21 or 27 free spins. During the round the Spin Scatter can land in place of the Perfect Gem, and each one adds two free spins with no limit on the total. The Win Multiplier carried into Perfect Spins doesn't reset until the round ends, so it keeps rising through every free spin and every cascade.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Perfect Gems; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like cascading ways games with a multiplier that keeps climbing through a bonus, and who want free spins that can keep extending. Anyone who prefers fixed paylines or a feature buy won't find them here.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the studio's better-known cascading game, on a 7x7 cluster grid with a charging Gargantoon rather than ways, while [Bonanza Megaways](/slots/big-time-gaming/bonanza-megaways) is the reference point for a horizontal top reel over cascading reels with a multiplier that grows through free spins.\n\nThe honest downside is that the base-game multiplier resets on every new spin, so outside Perfect Spins each cascade chain has to build from one all over again.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=perfectgems&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Dynamic Payways split matching symbols for up to 7 per reel",
+    "Win Multiplier rises by one with every cascade",
+    "Perfect Spins award 9 to 27 free spins and carry the multiplier without resetting",
+    "Spin Scatters add two free spins each with no limit",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Base-game multiplier resets at the start of every spin",
+    "Official page doesn't print a ways total or the full grid",
+    "No bonus buy described"
+  ],
+  "image": "/thumbs/play-n-go/perfect-gems.webp",
+  "related": [
+    "reactoonz",
+    "bonanza-megaways",
+    "crystal-clusters"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/perfect-gems"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Dynamic Payways"
+}

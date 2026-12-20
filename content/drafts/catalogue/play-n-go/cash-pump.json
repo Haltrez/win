@@ -1,0 +1,68 @@
+{
+  "slug": "cash-pump",
+  "name": "Cash Pump",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-10-17",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Four Play Areas",
+      "description": "The 12 reels form four play areas, each with 5 fixed paylines for 20 paylines in total, all played on every spin."
+    },
+    {
+      "name": "Stacked Wilds",
+      "description": "A centre reel fully occupied by Wilds duplicates them onto the other play areas, multiplying wins by x1, x2, x3 or x4."
+    },
+    {
+      "name": "Free Spins",
+      "description": "One Scatter on every play area triggers 7 Free Spins, and every four Scatters collected award 5 more spins and raise the Stacked Wilds multipliers."
+    },
+    {
+      "name": "Climbing Multipliers",
+      "description": "The four multipliers increase by 1, 2, 3 and 4 respectively each time, with no limit until the feature ends."
+    }
+  ],
+  "review": "Cash Pump is a Play'n GO slot that runs four reel sets at once for twelve reels in total, and the free demo on this page runs the full game, so you can see the Stacked Wilds copy across the play areas before you play for money.\n\nThe screen is split into four play areas: top-left, bottom-left, top-right and bottom-right. Each has three reels and five fixed paylines, twenty in total, and all four areas play on every spin. Play'n GO's page doesn't print the rows per area or describe the symbols beyond its Classic and Food labels, so check the demo's paytable.\n\nWilds appear only on the centre reel of each play area and substitute for everything except the Scatter. When a centre reel is fully covered by Wilds, Stacked Wilds fires: the Wilds are duplicated in the same positions on the other three areas, and wins are multiplied by x1, x2, x3 or x4.\n\nScatters also appear only on the centre reels. One Scatter on every play area, four in total, triggers 7 Free Spins. Every Scatter landing in the round is collected, and each four collected award 5 more spins and raise the Stacked Wilds multipliers. The first multiplier rises by 1 each time (x1 to x2 and so on), the second by 2 (x2 to x4), the third by 3 (x3 to x6) and the fourth by 4 (x4 to x8), and the page says the multipliers are unlimited until the feature ends.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Cash Pump; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like classic reels with an unusual layout and free spins where the multipliers keep climbing. It's a poor fit for anyone who wants a single big grid, cluster pays or a stated ceiling.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the same studio's compact classic on a single 3x3 grid with a respin and a multiplier wheel, listed with an 800x ceiling. [Wolf Gold 4 Pack](/slots/pragmatic-play/wolf-gold-4-pack) from Pragmatic Play also plays across four grids, though only in its bonus and as a hold-and-win respin.\n\nThe honest downside is that the free spins trigger needs a Scatter on all four areas at once, each on a single centre reel, so the bonus has a narrow entry and only Stacked Wilds break up the base game.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=cashpump&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Four play areas with twelve reels and twenty fixed paylines played together",
+    "Stacked Wilds on one centre reel are copied to all other areas with x1 to x4 multipliers",
+    "Four Scatters trigger 7 free spins, with 5 more for every four Scatters collected",
+    "Stacked Wilds multipliers climb without limit during free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the rows per area or describe the symbols",
+    "Free spins need a Scatter on all four play areas at once",
+    "Wilds and Scatters appear only on the centre reels"
+  ],
+  "image": "/thumbs/play-n-go/cash-pump.webp",
+  "related": [
+    "fire-joker",
+    "wolf-gold-4-pack",
+    "777-rush",
+    "hot-to-burn-multiplier"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/cash-pump"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "20 paylines"
+}

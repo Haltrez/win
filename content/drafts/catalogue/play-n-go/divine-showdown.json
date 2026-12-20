@@ -1,0 +1,63 @@
+{
+  "slug": "divine-showdown",
+  "name": "Divine Showdown",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-12-12",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Reel",
+      "description": "On random spins the Multiplier Reel activates and awards a multiplier of up to x10 to the spin."
+    },
+    {
+      "name": "God Powers",
+      "description": "Wukong adds Wild Reels, Anubis turns 1 or 2 symbol types Wild, Athena synchronises 3 reels and Thor upgrades all God symbols to Thor."
+    },
+    {
+      "name": "Free Spins Battles",
+      "description": "Three Scatters trigger Free Spins with 3 lives, where the Battle Reel plays a spin or starts a Battle decided by who has the most Power Symbols."
+    }
+  ],
+  "review": "Divine Showdown is a Play'n GO slot that puts four gods from different mythologies in one arena on five reels with 20 paylines, and the free demo on this page runs the full game, so you can see the Battle Reel before you play for money.\n\nWins pay left to right across the 20 lines. The high-paying God symbols are Thor, Athena, Anubis and Wukong, joined by a Wild, a Scatter and five royals. Play'n GO's page doesn't print the number of rows.\n\nOn random base-game spins the Multiplier Reel activates and awards up to x10 to the spin. A God can also appear and power up the spin: Wukong adds Wild Reels, Anubis turns one or two symbol types Wild, Athena synchronises three reels and Thor upgrades every God symbol to Thor. The Multiplier Reel can also run during these features.\n\nThree Scatters trigger Free Spins. A God is chosen to fight for you, with that God's power active on every standard free spin and the Multiplier Reel still able to fire. You start with 3 lives. Before each spin the Battle Reel decides the action: a SPIN result plays an ordinary free spin, while a God symbol starts a Battle against that God. In a Battle, Power Symbols cascade in place of the reels, and the God with the most Power Symbols on the final move wins. Win and you play a free spin with your power; lose and you drop a life and the spin plays with the opposing God's power. Free Spins end when all lives are gone, with no fixed spin count.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Divine Showdown; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like random modifiers and a bonus run on lives rather than a spin counter. It's a weaker fit for anyone who wants a predictable round or a published ceiling.\n\n[Rise of Olympus](/slots/play-n-go/rise-of-olympus) is Play'n GO's own god game, a 5x5 cascading grid where you pick a god for the free spins, listed with a 5,000x ceiling. [Clash of Gods Power Duel](/slots/bgaming/clash-of-gods-power-duel) from BGaming also pits gods against each other, with Anubis facing Hades for multipliers.\n\nThe honest downside is that losing a Battle hands your spin to the opposing God, so a run of lost fights can end Free Spins quickly.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=divineshowdown&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Multiplier Reel can award up to x10 on any spin",
+    "Four God powers: Wild Reels, symbol Wilds, synchronised reels and symbol upgrades",
+    "Free Spins run on a 3-lives system with Battles against rival Gods",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the number of rows",
+    "Free Spins have no fixed spin count and end when the 3 lives are lost",
+    "A lost Battle gives the spin to the opposing God"
+  ],
+  "image": "/thumbs/play-n-go/divine-showdown.webp",
+  "related": [
+    "rise-of-olympus",
+    "moon-princess",
+    "clash-of-gods-power-duel",
+    "forge-of-olympus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/divine-showdown"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "20 paylines"
+}

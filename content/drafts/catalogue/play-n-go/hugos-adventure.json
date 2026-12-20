@@ -1,0 +1,64 @@
+{
+  "slug": "hugos-adventure",
+  "name": "Hugo's Adventure",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-09-05",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "sticky-wilds",
+    "walking-wilds",
+    "multipliers"
+  ],
+  "themes": [
+    "adventure",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Air Race",
+      "description": "Three Hugo's Plane Scatters award 20 free spins and one life, with sky mines to dodge, an extra life balloon to catch and random multipliers applied to existing Wilds."
+    },
+    {
+      "name": "Flying Wilds",
+      "description": "During free spins the Wilds become sticky when they land and move across the reels with every spin."
+    },
+    {
+      "name": "Underwater Adventure",
+      "description": "Reached by finishing Air Race with a life or by landing Submarine Bonus Scatters; Hugo picks treasures and a chain, then spins the submarine multiplier once per life."
+    }
+  ],
+  "review": "Hugo's Adventure is a Play'n GO slot starring the Danish TV troll Hugo in his latest chase after Don Croco, and the free demo on this page runs the full game, so you can try the Air Race before you play for money.\n\nPlay'n GO describes a 5-reel video slot with ten paylines and wins from three or more matching symbols; the page doesn't state the number of rows. Hugo is the Wild, joined on the reels by Monkey, Eagle and Hugolina, and Hugo's Plane is the Scatter. A separate Submarine Bonus Scatter can also appear in the base game.\n\nThree Planes trigger Air Race, a free spins round with a twist: Hugo starts with one life and 20 free spins and must dodge Don Croco's sky mines or lose it. An extra life balloon can float onto the reels. Multipliers land at random during the round, targeting Wilds already in place, and the Wilds here are Flying Wilds that stick when they land and move across the reels every spin. The page doesn't print the multiplier values.\n\nIf Hugo gets through the free spins with a life left, the Underwater Adventure bonus begins; landing Submarine Bonus Scatters in the base game can also trigger it. Hugo swims towards Skull Castle picking sunken treasures, and a wrong pick ends the round; reaching the far side brings a second pick, the chain that drops the anchor on Don Croco rather than Hugo. Get that right and Hugo spins the submarine multiplier once per life he holds, building a multiplier for his winnings; the page gives no values.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Hugo's Adventure; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits fans of the character and players who enjoy a bonus with game-show structure and sticky, moving Wilds. Anyone who prefers a plain free spins round without lives and pick screens may find it fussy.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the studio's other adventurer game on ten paylines, with a simpler expanding-symbol bonus, while [Gonzo's Quest](/slots/netent/gonzos-quest) is a 20-payline explorer slot that builds its multipliers through cascades instead of Wilds.\n\nThe honest downside is that both bonuses can end abruptly: a sky mine on the last life cuts Air Race short, and a wrong treasure pick ends Underwater Adventure before any multiplier is spun.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=hugosadventure&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Air Race gives 20 free spins with Flying Wilds that stick and move each spin",
+    "Random multipliers target existing Wilds during the free spins",
+    "Underwater Adventure can be reached from the free spins or from Submarine Bonus Scatters",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the multiplier values or the number of rows",
+    "A wrong pick ends Underwater Adventure outright",
+    "Losing Hugo's last life ends the free spins early"
+  ],
+  "image": "/thumbs/play-n-go/hugos-adventure.webp",
+  "related": [
+    "book-of-dead",
+    "gonzos-quest",
+    "steamrunners"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/hugos-adventure"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "10 paylines"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "firefly-frenzy",
+  "name": "Firefly Frenzy",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-07-24",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "fantasy",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Firefly Multiplier Wilds",
+      "description": "Green, orange x2 and pink x3 Firefly Wilds substitute for all symbols except the Scatter, and multiple Multipliers in one winning line are multiplied together."
+    },
+    {
+      "name": "Frenzy Spins",
+      "description": "A Firefly Wild landing on the Moon Scatter awards eight free spins, with the triggering Firefly's colour setting the Wild multipliers for the round."
+    },
+    {
+      "name": "Upgrade retrigger",
+      "description": "Another Firefly on the Moon retriggers the feature and, if its value is higher than the original trigger, upgrades the Wilds for the rest of the round."
+    }
+  ],
+  "review": "Firefly Frenzy is a Play'n GO slot set in a moonlit enchanted forest, and the free demo on this page runs the full game, so you can see how the coloured Fireflies and their multipliers behave before you play for money.\n\nPlay'n GO describes a game with 30 paylines where wins come from matching 3, 4 or 5 symbols along a line. The page doesn't give the reel or row count, so check the demo for the layout. The Firefly Wilds float onto the reels and substitute for any symbol except the Scatter, and they come in three colours: the standard green Firefly, an orange Firefly with a x2 Multiplier and a pink Firefly with a x3 Multiplier. If more than one Multiplier sits in a winning line, the values are multiplied together.\n\nThe Scatter is the glowing Moon, and the trigger is unusual: a Firefly Wild landing on the Moon starts Frenzy Spins, with eight free spins. The colour of the triggering Firefly sets the quality of the round. A pink x3 trigger means every Wild during the spins carries x3; an orange x2 trigger gives Wilds of x2 or x3; a green trigger gives Wilds of x1, x2 or x3. Another Firefly on the Moon retriggers the round, and if that Wild is of a higher colour than the one that started it, the Wilds for the rest of the feature are upgraded straight away.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Firefly Frenzy; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like multiplier wilds that combine within one line and a bonus whose value is decided at the trigger rather than by a pick. Players who want free spins in larger numbers or a bonus buy will find eight spins and no buy option.\n\n[Lady Wolf Moon](/slots/bgaming/lady-wolf-moon) is another moonlit slot with doubling wilds and free spins, but on ten paylines with a flat multiplier, while [Circle of Life](/slots/hacksaw-gaming/circle-of-life) also builds around multiplier wilds, adding their values in respins instead of multiplying them.\n\nThe honest downside is that a green-Firefly trigger can leave you with a round where many Wilds carry only x1, and the page gives no retrigger spin count, so a plain eight spins may be all you get.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=fireflyfrenzy&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Orange and pink Fireflies carry x2 and x3 Multipliers that multiply together in one line",
+    "The colour of the triggering Firefly sets the Wild multipliers for the whole round",
+    "A higher-value Firefly retrigger upgrades the Wilds immediately",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the reel or row count",
+    "Only eight free spins per trigger and no bonus buy",
+    "A green trigger can mean a round of x1 Wilds"
+  ],
+  "image": "/thumbs/play-n-go/firefly-frenzy.webp",
+  "related": [
+    "lady-wolf-moon",
+    "circle-of-life",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/firefly-frenzy"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "30 paylines"
+}

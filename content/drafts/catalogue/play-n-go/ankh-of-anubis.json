@@ -1,0 +1,63 @@
+{
+  "slug": "ankh-of-anubis",
+  "name": "Ankh of Anubis",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-05-12",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "egypt",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Anubis Wilds",
+      "description": "Triggered randomly on any base-game spin, adding Wild symbols while the reels are still spinning."
+    },
+    {
+      "name": "Free Spins",
+      "description": "3, 4 or 5 Scatters award 10, 15 or 20 free spins, with 3, 4 or 5 Scatters in the round adding 3, 4 or 5 more spins and no limit on retriggers."
+    },
+    {
+      "name": "Ankh Collection",
+      "description": "Collecting five Ankh symbols during Free Spins triggers the Anubis Wilds feature, adding Wilds at the end of the spin; the meter resets when the feature ends."
+    }
+  ],
+  "review": "Ankh of Anubis is a Play'n GO slot set in ancient Egypt that trades the studio's usual paylines for 576 payways, and the free demo on this page runs the full game, so you can watch the Anubis Wilds drop in before you play for money.\n\nPlay'n GO's page describes it as a 5-reel video slot played with 576 payways, paying left to right, so matching symbols on adjacent reels from the left pay in any row. The page doesn't print the number of rows per reel, so the grid is left unstated here.\n\nThe base game has one random feature. The Anubis Wilds feature can trigger on any spin, adding one or more Wild symbols while the reels are still spinning. The official page is candid that the added Wilds don't ensure a winning combination.\n\nThree or more Scatters trigger Free Spins: 3 Scatters award 10 free spins, 4 award 15 and 5 award 20. Inside the round, Ankh symbols are collected, and gathering five of them triggers the Anubis Wilds feature, adding Wilds to the reels at the end of the spin before the results are paid. The collection carries over multiple game rounds during Free Spins and the meter resets when the feature ends. Scatters landing during the round extend it: 3, 4 or 5 Scatters add 3, 4 or 5 free spins, and the number of retriggers is unlimited. The page says the feature ends if the maximum win is reached, but it never prints what that maximum is.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Ankh of Anubis; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like Egyptian slots with ways pays and a collection meter in the bonus, and anyone who wants unlimited retriggers. It is a weaker fit for players who want multipliers or expanding symbols, as the page describes neither.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the obvious same-studio comparison: a 5x3 game with ten paylines whose free spins rely on one expanding symbol rather than collected Wilds. [Hand of Anubis](/slots/hacksaw-gaming/hand-of-anubis) uses the same god on a 6x6 cluster grid with multiplier spots.\n\nThe honest downside is that the only base-game feature is a random Wild drop, so sessions between bonuses rest on the ways pays alone.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=ankhofanubis&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "576 payways paying left to right instead of fixed lines",
+    "3, 4 or 5 Scatters award 10, 15 or 20 free spins",
+    "Collecting five Ankhs in Free Spins adds Wilds to the reels",
+    "Retriggers of 3, 4 or 5 extra spins are unlimited",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the number of rows",
+    "The only base-game feature is a random Wild drop",
+    "No multipliers or expanding symbols described"
+  ],
+  "image": "/thumbs/play-n-go/ankh-of-anubis.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "hand-of-anubis"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/ankh-of-anubis"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "576 ways"
+}

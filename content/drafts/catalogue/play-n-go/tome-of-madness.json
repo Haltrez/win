@@ -1,0 +1,69 @@
+{
+  "slug": "tome-of-madness",
+  "name": "Tome of Madness",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-06-27",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "horror",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Special Wild and Multiplier Wild",
+      "description": "The Necronomicon Special Wild replaces all high and low symbols, and Rich Wilde replaces high symbols and multiplies the win by two."
+    },
+    {
+      "name": "Portal effects",
+      "description": "Seven charged symbols add two Special Wilds, 14 can trigger Abyss to clear a row or column, and 27 can trigger Void to remove one symbol type from the grid."
+    },
+    {
+      "name": "Other World",
+      "description": "Charging 42 winning symbols opens a free round with up to three portal effects, plus one more per three extra symbols up to seven."
+    },
+    {
+      "name": "Mega Wild",
+      "description": "Opening all 11 or 12 eye marks in the Other World releases the Mega Wild Cthulhu, which moves down the grid with each cascade."
+    }
+  ],
+  "review": "Tome of Madness is a Play'n GO slot that sends Rich Wilde into Lovecraft's Cthulhu mythos, and the free demo on this page runs the full game, so you can watch the portal charge before you play for money.\n\nPlay'n GO files it under the Book of Dead series, but it plays nothing like a book game. The grid is 5x5 and wins are clusters of four or more matching symbols. Winning symbols are removed and new ones cascade in, and every winning symbol adds charge to a portal.\n\nThe Special Wild is the Tome itself, the Necronomicon, which replaces all high and low symbols; Rich Wilde is a Multiplier Wild that replaces high symbols and doubles the win he joins.\n\nThe portal fires at set charge levels. At seven symbols, two Special Wilds replace two random symbols. At 14, the same happens and, if those Wilds form part of a win, the Abyss effect removes every symbol in the Special Wild's row or column and feeds them into the portal. At 27, the Void effect picks one high or low symbol and removes all of them from the grid, again charging the portal.\n\nReach 42 winning symbols in a round and the portal opens to the Other World, a free round in which up to three portal effects take place, with one more effect for every three symbols collected beyond 42, up to seven. During this round 11 or 12 eye marks are shown on the grid; a winning cluster over an eye opens it, and opening all of them releases the Mega Wild Cthulhu, which moves down the grid with each cascade before disappearing.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Tome of Madness; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like Play'n GO's charge-meter grid games and don't mind a horror setting. Anyone wanting paylines, free spins or a bonus buy should look elsewhere.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the closest relative, a 7x7 cluster game whose Gargantoon arrives once its meters fill, and [Moon Princess](/slots/play-n-go/moon-princess) is the studio's 5x5 cascading grid with princess powers and a rising multiplier.\n\nThe honest downside is that the Other World needs 42 winning symbols in a single round, and the page gives no base-game multiplier beyond Rich Wilde's doubling.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=tomeofmadness&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "5x5 cluster grid where every winning symbol charges the portal",
+    "Abyss and Void portal effects clear rows, columns or whole symbol types",
+    "Other World free round with up to seven portal effects and a Mega Wild Cthulhu",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Other World needs 42 winning symbols in one round",
+    "No free spins or bonus buy; the free round is the only bonus",
+    "The only multiplier described is Rich Wilde's 2x"
+  ],
+  "image": "/thumbs/play-n-go/tome-of-madness.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "rise-of-olympus",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/tome-of-madness"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

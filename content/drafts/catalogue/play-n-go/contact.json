@@ -1,0 +1,70 @@
+{
+  "slug": "contact",
+  "name": "Contact",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": 1517.5,
+  "releaseDate": "2019-03-28",
+  "releaseDatePrecision": "day",
+  "reels": "5x7",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "history",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Locking Clusters",
+      "description": "Winning clusters are not removed; non-winning symbols clear, winning symbols cascade down and lock, and new symbols drop in to extend or create clusters."
+    },
+    {
+      "name": "Row Multipliers",
+      "description": "Filling the 2nd, 4th or 6th row with winning symbols in the main game awards a total win multiplier of x2, x3 or x4, with only the highest paid."
+    },
+    {
+      "name": "Bonus and Super Bonus Rounds",
+      "description": "Winning symbols reaching the top row award 3 free spins; filling the whole grid awards 6, with row multipliers and Block Destroyer, Symbol Upgrade and Extra Free Spins features."
+    },
+    {
+      "name": "Top Win",
+      "description": "It is possible to win up to 1517.5x Total Bet, and 25x Total Bet is paid for every remaining free spin if the grid fills early."
+    }
+  ],
+  "review": "Contact is a Play'n GO slot that plays like a cascading puzzle on a 5x7 grid, and the free demo on this page runs the full game, so you can watch clusters lock and climb before you play for money.\n\nPlay'n GO's page describes a grid slot with 5 reels and 7 rows where symbols drop in and wins need 5 or more matching symbols connected horizontally and/or vertically. The twist: winning clusters are not removed. Instead, non-winning symbols are cleared, the winning symbols drop down and lock in place, and new symbols fall in to join them or form new clusters, continuing until no new wins appear.\n\nIn the main game, filling the entire 2nd, 4th or 6th row with winning symbols awards a total win multiplier of x2, x3 or x4. Winning symbols reaching the top row trigger the Bonus Round with 3 free spins; filling the whole grid triggers the Super Bonus Round with 6 free spins. Clusters stay locked for the whole round, so the win can keep growing. In the Bonus Round, filling rows 2, 3, 5 or 6 awards x2, x3, x4 or x5, and rows 1, 4 and 7 award a Special Feature: Block Destroyer removes a multiplier block so others cascade down, Symbol Upgrade lifts a winning cluster to the next symbol, and Extra Free Spins adds 1 spin. In the Super Bonus Round every filled row awards a multiplier and a stronger Special Feature, with up to a 30x total win multiplier possible. Filling the grid before the spins run out pays 25x total bet per remaining spin.\n\nThe page states that it is possible to win up to 1517.5x total bet, and that figure is stored as the max win. Play'n GO's page doesn't publish RTP or volatility for Contact; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like building a position over a round rather than hoping for one big spin. It is a weaker fit for anyone chasing a large top prize.\n\n[Reactoonz](/slots/play-n-go/reactoonz) and [Moon Princess](/slots/play-n-go/moon-princess) are the same-studio grid comparisons: both remove winning symbols and refill, where Contact keeps them, and Moon Princess clears the grid to reach its free spins.\n\nThe honest downside is the ceiling: 1517.5x total bet is low for a grid slot with a multi-stage bonus.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=contact&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Winning clusters lock in place and grow across the cascade",
+    "Row multipliers up to x4 in the main game and up to 30x in the Super Bonus Round",
+    "Bonus Round and Super Bonus Round start with 3 or 6 free spins",
+    "25x total bet for every remaining free spin if the grid fills",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP or volatility",
+    "Maximum win of 1517.5x total bet is low for a grid slot",
+    "Bonus rounds can only be triggered from the main game",
+    "Short 3-spin Bonus Round unless Extra Free Spins land"
+  ],
+  "image": "/thumbs/play-n-go/contact.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "rise-of-olympus",
+    "aztec-smash"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/contact"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

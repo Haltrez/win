@@ -1,0 +1,67 @@
+{
+  "slug": "game-of-gladiators",
+  "name": "Game of Gladiators",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-06-06",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "reel-modifiers",
+    "sticky-wilds",
+    "respins"
+  ],
+  "themes": [
+    "history",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Fame",
+      "description": "A Gladiator is chosen before the spin; afterwards all famous symbols are added up and paid from the battle paytable, with normal line wins also awarded."
+    },
+    {
+      "name": "Spear Attack",
+      "description": "3-6 spears are thrown at the spinning reels and every spear hit becomes a Wild that sticks to the reels."
+    },
+    {
+      "name": "Sword Attack",
+      "description": "The first reel is duplicated on reels 2 and 3, with the possibility of reels 4 and 5 too, and a Mega HP symbol on reel 1 can be duplicated."
+    },
+    {
+      "name": "Net Attack and Enraged",
+      "description": "Net Attack holds all gladiator symbols of one kind for a single respin; Enraged adds two full reels of Tiger Wilds."
+    }
+  ],
+  "review": "Game of Gladiators is a Play'n GO slot set in a Roman arena, and the free demo on this page runs the full game, so you can see the Primus Attack features fire before you play for money.\n\nPlay'n GO describes a 5-reel video slot with 20 paylines, where wins come from matching 3, 4 or 5 symbols along a line. The page doesn't state the row count. The Wild Tiger substitutes for everything except Scatters, and full-reel character symbols are part of the look.\n\nThe base game carries five Primus Attack features, triggered at random, some before the reels stop and some after. Fame picks one Gladiator to become famous before the result; after the spin, every famous symbol is counted and paid from a separate battle paytable on top of the normal line wins. Spear Attack throws 3-6 spears at the spinning reels, and every hit becomes a sticky Wild. Sword Attack copies the first reel onto reels 2 and 3, with a chance of copying onto reels 4 and 5 as well, and a Mega high-paying symbol on the first reel can be duplicated too. Net Attack holds all gladiator symbols of one kind and gives a single respin. Enraged adds two full reels of Tiger Wilds.\n\nThe page also names Enter the Arena, a battle feature where the aim is to be the last Gladiator standing, but it doesn't say how it is triggered, what happens inside it or what it pays, so the demo is the only way to learn it.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Game of Gladiators; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a busy base game with random modifiers rather than a long wait for free spins. Players who want to know the bonus rules before they start will be frustrated by how little the page says about Enter the Arena.\n\n[Reign of Rome](/slots/hacksaw-gaming/reign-of-rome) is another Roman payline game, built on Tribute symbols that turn lines into cash values, and [Chicken Arena](/slots/thunderkick/chicken-arena) takes the gladiator idea to a 7x7 cluster grid with cascades and multiplier wilds.\n\nThe honest downside is that the official page describes the main bonus only by name: Enter the Arena has no trigger, no rules and no prize structure on the page.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=gameofgladiators&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Five random Primus Attack features liven up the base game",
+    "Spear Attack turns 3-6 hits into sticky Wilds",
+    "Sword Attack duplicates the first reel across up to four more reels",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Enter the Arena bonus is named but not explained on the official page",
+    "Official page doesn't state the number of rows",
+    "No free spins or multipliers described"
+  ],
+  "image": "/thumbs/play-n-go/game-of-gladiators.webp",
+  "related": [
+    "reign-of-rome",
+    "chicken-arena",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/game-of-gladiators"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "20 paylines"
+}

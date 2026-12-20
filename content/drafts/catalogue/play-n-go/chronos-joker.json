@@ -1,0 +1,68 @@
+{
+  "slug": "chronos-joker",
+  "name": "Chronos Joker",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2019-11-28",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "respins",
+    "multipliers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "classic",
+    "space"
+  ],
+  "features": [
+    {
+      "name": "Multipliers and Super Multipliers",
+      "description": "On any spin the Joker can activate a x2, x4, x5 or x10 multiplier, or transform them into Super Multipliers of x4, x6, x8 or x20."
+    },
+    {
+      "name": "Second Chance Re-Spin",
+      "description": "Two stacks of the same symbol with no multiplier active are held while the remaining reel re-spins once."
+    },
+    {
+      "name": "Spins of the Future",
+      "description": "Two held stacks with the x2 multiplier (x4 in Super mode) re-spin until there is a win, with the multiplier rising on each re-spin."
+    },
+    {
+      "name": "Spins of the Past",
+      "description": "Two held stacks with the x10 multiplier (x20 in Super mode) re-spin until there is a win, with the multiplier falling on each re-spin."
+    }
+  ],
+  "review": "Chronos Joker is a Play'n GO slot that gives a time-bending joker control of a three-reel grid, and the free demo on this page runs the full game, so you can see how the re-spins behave before you play for money.\n\nPlay'n GO lists the theme as Food, but the page talks about galaxies and time travel, with the Joker as a demigod who manipulates the reels. Wins need three matching symbols along one of the ten paylines, and the Joker is the Wild, substituting for every other symbol. Play'n GO's page doesn't print the number of rows.\n\nOn any spin the Joker can activate a multiplier of x2, x4, x5 or x10. He can also turn these into Super Multipliers worth x4, x6, x8 or x20 instead. The re-spin features then depend on which multiplier is active when two stacks of the same symbol land. With no multiplier active, the Second Chance Re-Spin holds the stacks and re-spins the remaining reel once; a multiplier appearing on that re-spin triggers the matching feature. Spins of the Future start with the x2 multiplier (x4 in Super mode): the stacks hold and re-spins continue until a win, with the multiplier going up on each re-spin. Spins of the Past start with x10 (x20 in Super mode) and work the same way, except the multiplier goes down each re-spin. Spins of the Present cover the middle multipliers and simply re-spin until a win lands.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Chronos Joker; the game's own info screen shows the RTP of the version you are playing. The page's multiplier lists don't line up either: Spins of the Present is said to trigger on x3, x4 or x5, but x3 isn't in the stated set, so the wording is unclear there.\n\nIt suits players who like compact three-reel games with a twist on the classic hold-and-respin, and who enjoy watching a multiplier climb. It isn't for anyone wanting free spins, scatters or a big grid.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the natural same-studio comparison: a 3x3 game whose Respin of Fire also holds two stacked reels, listed with an 800x ceiling. [777 Rush](/slots/pragmatic-play/777-rush) from Pragmatic Play is a plainer three-reel classic built on wild 7s.\n\nThe honest downside is that Spins of the Past shrink the multiplier with every re-spin, so the feature that starts biggest can finish far smaller.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=chronosjoker&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Random multipliers of x2, x4, x5 or x10, or Super Multipliers up to x20",
+    "Two matching stacks hold for a re-spin of the remaining reel",
+    "Spins of the Future raise the multiplier on every re-spin until a win",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print the number of rows and its multiplier lists contradict each other",
+    "Spins of the Past lower the multiplier on each re-spin",
+    "No free spins or scatters"
+  ],
+  "image": "/thumbs/play-n-go/chronos-joker.webp",
+  "related": [
+    "fire-joker",
+    "777-rush",
+    "777-wheel-blitz",
+    "gaelic-gold"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/chronos-joker"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "10 paylines"
+}
