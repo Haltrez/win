@@ -1,0 +1,67 @@
+{
+  "slug": "legion-gold-reckoning",
+  "name": "Legion Gold Reckoning",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-04-23",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "money-collect",
+    "free-spins",
+    "jackpot"
+  ],
+  "themes": [
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Gold Re-Spins",
+      "description": "Six Gold Coins trigger Gold Re-Spins, where Gold Coins stay locked, each new one resets the count and all locked values are paid at the end."
+    },
+    {
+      "name": "Gold Coin Bag",
+      "description": "Landing a Gold Coin Bag awards the total value of all Gold Coins currently on the reels."
+    },
+    {
+      "name": "Coin Chest and Picker Game",
+      "description": "Gold Coins landing outside Gold Re-Spins fill the Coin Chest, and if it fully opens you pick until you match three for a Mini, Minor, Major or Grand Instant Prize."
+    },
+    {
+      "name": "Mega Spins",
+      "description": "Three Scatter Symbols trigger five Mega Spins with a Mega Symbol on every spin, re-triggerable up to a cap of 45 spins."
+    }
+  ],
+  "review": "Legion Gold Reckoning is a Play'n GO video slot set in an arena where a battle-hardened commander counts his gold, and the free demo on this page runs the full game, so you can try Gold Re-Spins and Mega Spins before you play for money.\n\nThe Eagle, Lion, Bull and Horse are the animal symbols, and the Wild substitutes for everything except Scatters, the Gold Coin Bag and Gold Coins. The page doesn't state the grid size or the number of paylines.\n\nSix Gold Coins trigger Gold Re-Spins. Only Gold Coins and the Gold Coin Bag can land, Gold Coins stay locked until the feature ends, and each one resets the Re-Spin count. A Gold Coin Bag awards the total value of all Gold Coins currently on the reels; it isn't locked, but it still resets the count. When the feature ends, the values on all locked Gold Coins are paid.\n\nGold Coins that land outside the feature are collected into the Coin Chest. If the chest fully opens, a Picker Game begins and you pick until you match three Gold Coins, which awards an Instant Prize tier: Mini, Minor, Major or Grand.\n\nThree Scatter Symbols trigger five Mega Spins. The Mega Symbol lands on a random position on every spin, and landing the Mega Scatter re-triggers the feature, up to a cap of 45 spins. If the Mega Gold Coin lands, it breaks down into nine Gold Coins with random values, Gold Re-Spins plays out and you then return to Mega Spins.\n\nGO Ultra is an optional toggle that adds a higher frequency of Animal Symbols plus boosts to the start of Mega Spins and Gold Re-Spins. The page gives no cost for it, no starting Re-Spin count and no prize values. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who want coin respins and a giant-symbol bonus that can feed each other. It doesn't suit anyone after multipliers, which the page never mentions.\n\n[Wolf Gold](/slots/pragmatic-play/wolf-gold) is the classic of this type, with a six-symbol money respin and giant symbols in free spins. [Domnitor’s Treasure](/slots/bgaming/domnitors-treasure) is closer still, pairing free spins built around a giant symbol with a six-coin Hold and Win.\n\nThe honest downside is the short opening: Mega Spins start with only five spins.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=legiongoldreckoning&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Six Gold Coins trigger Gold Re-Spins that reset with every new Gold Coin",
+    "Gold Coin Bag awards the total value of all Gold Coins on the reels",
+    "Mega Spins can be re-triggered up to a cap of 45 spins",
+    "Mega Gold Coin breaks into nine Gold Coins and starts Gold Re-Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Mega Spins begin with only five spins",
+    "Starting number of Re-Spins and Instant Prize values are not stated",
+    "Official page doesn't say what the GO Ultra toggle costs",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/legion-gold-reckoning.webp",
+  "related": [
+    "wolf-gold",
+    "domnitors-treasure",
+    "chilli-heat"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/legion-gold-reckoning"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

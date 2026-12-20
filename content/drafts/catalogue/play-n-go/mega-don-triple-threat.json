@@ -1,0 +1,66 @@
+{
+  "slug": "mega-don-triple-threat",
+  "name": "Mega Don Triple Threat",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-03-05",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Hangry Meters",
+      "description": "Orange, Green and Blue Scatters feed three meters that track collection without changing the chance of a Shark Feast."
+    },
+    {
+      "name": "Leopard Feast",
+      "description": "Eight Free Spins in which two to five small fish symbols on reels two to five become Leopard Wilds on each spin."
+    },
+    {
+      "name": "Hammerhead Feast",
+      "description": "Eight Free Spins in which Electric Eel Wilds become Hammerhead Wild x2, with multipliers added together in the same win."
+    },
+    {
+      "name": "Mega Don Feast",
+      "description": "Eight Free Spins with small fish upgraded into Mega Don symbols and re-triggers of three spins up to 30 in total."
+    }
+  ],
+  "review": "Mega Don Triple Threat is a Play'n GO slot about three sharks patrolling a deep reef, and the free demo on this page runs the full game, so you can see all three Shark Feasts before you play for money.\n\nLeopard, Hammerhead and Mega Don hunt among anglerfish and small fish. Wins land across five reels with up to 1024 ways. Three coloured Scatter Symbols can land on any reel, and each feeds a matching Hangry Meter above the reels: Orange for Leopard, Green for Hammerhead and Blue for Mega Don. An Electric Eel Wild appears on reels two to five and substitutes for everything except those Scatters.\n\nEach shark has its own Feast, triggered randomly but only when at least one Scatter of its colour is on the reels. Leopard Feast awards eight Free Spins, and on each spin Leopard turns two to five small fish symbols on reels two to five into Leopard Wilds. Hammerhead Feast also awards eight Free Spins and upgrades Electric Eel Wilds into Hammerhead Wild x2; the multiplier applies only to wins that include a Wild, and multipliers in the same winning combination are added together. Neither of these two can re-trigger.\n\nMega Don Feast starts with eight Free Spins and one active small fish symbol, which Mega Don upgrades into Mega Don symbols. Collecting three Blue Scatters adds three extra spins and activates another small fish symbol, up to six active symbols and a maximum of 30 total Free Spins. More than one Feast can trigger at the same time, combining their effects.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like free spins that come in different flavours and can stack. It is a weaker fit for anyone who wants a bonus they can see coming. [Razor Shark](/slots/push-gaming/razor-shark) is the obvious shark rival, a 5x4 game built on mystery stacks with a listed 50,000x ceiling. [Buffalo Rush](/slots/advantplay/buffalo-rush) pairs 1,024 ways with multiplier wilds on dry land.\n\nThe honest downside is that the Hangry Meters are for show: the page states they track Scatter collection but don't change the chances of a feature triggering.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=megadontriplethreat&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three separate Shark Feasts that can trigger one, two or all three together",
+    "Hammerhead Wild x2 multipliers add together in the same win",
+    "Mega Don Feast can re-trigger up to a maximum of 30 total Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Hangry Meters do not change the chances of a feature triggering",
+    "Leopard Feast and Hammerhead Feast cannot re-trigger",
+    "Feasts trigger randomly, so there is no fixed scatter count to aim for",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/mega-don-triple-threat.webp",
+  "related": [
+    "razor-shark",
+    "buffalo-rush",
+    "shark-park"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/mega-don-triple-threat"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Up to 1,024 ways"
+}

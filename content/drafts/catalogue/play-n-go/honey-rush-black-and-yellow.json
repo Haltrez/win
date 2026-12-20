@@ -1,0 +1,67 @@
+{
+  "slug": "honey-rush-black-and-yellow",
+  "name": "Honey Rush Black and Yellow",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-04-02",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "walking-wilds",
+    "multipliers"
+  ],
+  "themes": [
+    "animals",
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Cluster Pays",
+      "description": "Five or more adjacent symbols on the hexagonal grid create a win, then clear so new symbols drop in."
+    },
+    {
+      "name": "Rush Meter and Colony Features",
+      "description": "Winning symbols charge the meter to unlock Drone, Worker and Queen Colony, which clone the centre symbol into a new cluster."
+    },
+    {
+      "name": "Walking Wilds",
+      "description": "Wilds stick to the grid, move to a new position after each winning cascade and grow stronger before leaving."
+    },
+    {
+      "name": "Cash Symbols and the Bee",
+      "description": "Cash Symbols reveal multipliers, and those that do not connect are collected by the Bee, which may randomly release an instant bonus."
+    }
+  ],
+  "review": "Honey Rush Black and Yellow is a Play'n GO slot that gives the Honey Rush series a music-fuelled, city-styled makeover, and the free demo on this page runs the full game, so you can watch the hive fill up before you play for money.\n\nThe bees work to a soundtrack here, with speakers stacked high around a seven-reel hexagonal grid. There are no paylines. Play'n GO describes a cluster pays setup in which five or more adjacent symbols create a win. Winning symbols are cleared away, new ones drop in, and the chain keeps going for as long as new clusters form.\n\nEvery winning symbol charges the Rush Meter, and reaching certain levels unlocks Colony features. When one activates, the centre symbol of the grid is cloned outward to form a brand-new cluster. Drone Colony makes a compact cluster at the first level, Worker Colony uses a larger minimum cluster, and Queen Colony produces the biggest burst. If no more wins are available while the meter is charged, the next Colony feature in the queue steps in.\n\nWalking Wilds can land on the grid and stick. After each winning cascade they shift to a new available position and grow stronger before eventually leaving, and they substitute for all symbols. Cash Symbols reveal multipliers once the grid has settled. Inside a winning cluster they count towards the result; if they don't connect, the Bee collects them at the end of the round and may randomly release an instant bonus.\n\nThe page doesn't give the meter levels, the Colony cluster sizes or the Cash Symbol values, and it mentions no free spins round. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like grid games where one spin can chain into several wins. It is a weaker fit for anyone who wants paylines and a separate bonus round. [Reactoonz](/slots/play-n-go/reactoonz) is the closest sibling from the studio, a 7x7 cluster grid where wins charge the Gargantoon instead of a hive meter. [Shark Park](/slots/thunderkick/shark-park) also uses a hexagonal cluster grid, with multiplier wilds that move and merge.\n\nThe honest downside is the Bee: Cash Symbols that miss a cluster are not paid directly, and the instant bonus they feed is released at random, so collected symbols can go unrewarded.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=honeyrushblackandyellow&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Colony features clone the centre symbol outward into a new cluster",
+    "A charged Rush Meter steps in when no more wins are available",
+    "Walking Wilds shift position and grow stronger after each winning cascade",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Cash Symbols that miss a cluster only feed a randomly released instant bonus",
+    "Official page gives no meter levels, cluster sizes or Cash Symbol values",
+    "No free spins round is described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/honey-rush-black-and-yellow.webp",
+  "related": [
+    "reactoonz",
+    "shark-park",
+    "jammin-jars"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/honey-rush-black-and-yellow"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "track-n-gold",
+  "name": "Track n' Gold",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-05-28",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "hold-and-win",
+    "respins",
+    "money-collect",
+    "jackpot"
+  ],
+  "themes": [
+    "western",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Falling Wilds",
+      "description": "Before or after any spin, Falling Wilds can add between four and 15 Wild symbols, and a Wild landing on a Wild upgrades into a Wild Multiplier of up to x3."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Bonus symbols on reels 2, 3 and 4 trigger eight Free Spins, during which a Colossal Reel can land on reels 1, 2 or 3."
+    },
+    {
+      "name": "Hold'n Win",
+      "description": "You start with three re-spins that reset each time a symbol lands in an unlocked area, and Unlock symbols open the three locked rows one at a time."
+    },
+    {
+      "name": "Train Features",
+      "description": "Vault symbols reveal a Green, Red, Purple or Blue Train that awards, collects or adds to prizes, and the Golden Train pays once everything is unlocked."
+    }
+  ],
+  "review": "Track n' Gold is a Play'n GO video slot set aboard a steam train crossing a desert of dusty mesas, and the free demo on this page runs the full game, so you can see the Falling Wilds and the Hold'n Win trains before you play for money.\n\nA moustached conductor fronts the game. The page doesn't state the grid size or the number of paylines.\n\nFalling Wilds can trigger before or after any spin and add between four and 15 Wild symbols. A Wild that lands on a position that is already Wild upgrades into a Wild Multiplier, building up to x3 per symbol, and Wild Multipliers in the same win are added together before multiplying it.\n\nThree Bonus symbols on reels 2, 3 and 4 trigger eight Free Spins. During the round a Colossal Reel can land on reels 1, 2 or 3 and can display every symbol except Wild. A giant Bonus symbol, found only on the Colossal Reel, awards 3, 6 or 9 additional Free Spins when it covers three, six or nine positions.\n\nHold'n Win starts once you collect enough Coin symbols; the page gives no number. You begin with three re-spins, and each symbol landing in an unlocked area resets the count. Three rows start locked, and each Unlock symbol opens one. Vault symbols reveal one of four Train Features: Green awards several accumulating prizes including Mini and Minor pots, Red collects all prizes on the grid, Purple adds to one or more existing prizes on every re-spin, and Blue adds a value to all prizes in view. Unlock all three rows and the golden vault and the Golden Train pays when the feature ends, and its prizes can include Mini, Minor, Major and Grand pots.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who want two full bonuses in one game, and doesn't suit those who prefer one clear feature.\n\n[Money Train 2](/slots/relax-gaming/money-train-2) is the best-known train respin game, with Collector, Payer and Sniper symbols and a listed maximum win of 50,000x. [Gold Rush – Johnny Cash](/slots/bgaming/gold-rush-johnny-cash) is a western slot with a plainer coin respin.\n\nThe honest downside is the Golden Train: it needs all three rows and the golden vault unlocked, and the page doesn't put a value on any pot.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=trackngold&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Falling Wilds add between four and 15 Wild symbols",
+    "Wild Multipliers build up to x3 per symbol and add together in the same win",
+    "Eight Free Spins with a Colossal Reel and up to 9 additional spins per giant Bonus symbol",
+    "Four Train Features plus a Golden Train in Hold'n Win",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Golden Train needs all three rows and the golden vault unlocked",
+    "Official page doesn't say how many Coin symbols trigger Hold'n Win",
+    "Pot values, grid size and paylines are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/track-n-gold.webp",
+  "related": [
+    "money-train-2",
+    "money-train-3",
+    "gold-rush-johnny-cash"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/track-n-gold"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

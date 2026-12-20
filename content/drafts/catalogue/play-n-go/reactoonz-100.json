@@ -1,0 +1,69 @@
+{
+  "slug": "reactoonz-100",
+  "name": "Reactoonz 100",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-10-23",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "reel-modifiers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "sci-fi",
+    "space"
+  ],
+  "features": [
+    {
+      "name": "Cascading Cluster Wins",
+      "description": "Clusters of five or more matching symbols win, then disappear so new symbols can drop into place."
+    },
+    {
+      "name": "Quantum Features",
+      "description": "Winning symbols charge the Quantum Meters, and each filled meter queues Implosion, Alteration, Demolition or Incision."
+    },
+    {
+      "name": "Gargantoon",
+      "description": "Triggering all five meters releases a Wild that evolves through nine 1x1, two 2x2 and one 3x3 stages."
+    },
+    {
+      "name": "Energized Toon Multiplier",
+      "description": "Wins that include the chosen two-eyed symbol get a growing multiplier that can climb up to 100x and resets when the round ends."
+    }
+  ],
+  "review": "Reactoonz 100 is a Play'n GO grid slot that brings the one-eyed and two-eyed toonz back under their leader Gargantoon, and the free demo on this page runs the full game, so you can watch the Quantum Meters fill before you play for money.\n\nWins come from clusters of five or more matching symbols. Winning toonz disappear and new ones drop into place, which can set off chain reactions. The official page doesn't state the grid size, and it describes no free spins round.\n\nEach winning symbol charges the Quantum Meters. A filled meter adds one of four features to the queue. Implosion turns 3–6 symbols into Wilds and blasts nearby symbols, Alteration morphs one-eyed symbols into a different type, Demolition clears all one-eyed symbols and any of the same type, and Incision slices a Wild through the centre with two matching diagonal lines. Trigger all five meters and Gargantoon arrives as a Wild that passes through three stages (nine 1x1 Wilds, two 2x2 Wilds and one 3x3 Wild), with new symbols falling in between.\n\nThe page lists three further features. Every spin highlights a one-eyed symbol as fluctuating, and if it is part of a win it spawns two Wilds in its place. On each cascade one two-eyed symbol is chosen as the Energized Toon, and wins that include it get a growing multiplier: +1 for clusters of one-eyed toonz, +3 for two-eyed clusters, up to 100x. And when a spin starts without a win, the Gargantoon Drop can put up to 8 Wilds on the grid.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a busy grid where the action builds in front of them. It is a weaker fit for anyone who wants a separate bonus round.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the original: a 7x7 grid with the same five-symbol clusters and Gargantoon, and a listed 4,570x maximum win. [Sugar Rush](/slots/pragmatic-play/sugar-rush) from Pragmatic Play is a cluster game that ties its multipliers to grid positions and does have free spins.\n\nThe honest downside is the narrow reach of the headline number: the multiplier applies only to wins involving the Energized Toon and resets once the round ends. The page also speaks of four features and then of five meters without explaining the difference.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=reactoonz100&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Energized Toon multiplier can climb up to 100x within a round",
+    "Four Quantum Features queue up as the meters fill",
+    "Gargantoon passes through nine 1x1, two 2x2 and one 3x3 Wild stages",
+    "Gargantoon Drop can add up to 8 Wilds to a spin that starts without a win",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Multiplier applies only to wins involving the Energized Toon and resets after the round",
+    "No free spins round is described",
+    "Grid size is not stated on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/reactoonz-100.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "sugar-rush",
+    "jammin-jars"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/reactoonz-100"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

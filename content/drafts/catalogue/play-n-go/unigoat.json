@@ -1,0 +1,70 @@
+{
+  "slug": "unigoat",
+  "name": "Unigoat",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-08-27",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "money-collect",
+    "grid-expansion",
+    "multipliers",
+    "jackpot"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "GOATENING Free Spins",
+      "description": "Collecting Goat symbols grows the grid from 5x3 to 5x5 and opens 5 Free Spins with a 2x2 Cash Collector in the bottom-left corner."
+    },
+    {
+      "name": "Cash Collector Expansion",
+      "description": "Reaching four Power Rings expands the collector and awards +3 Free Spins on the first expansion and +2 on each one after."
+    },
+    {
+      "name": "Goat Powers",
+      "description": "Griffin brings Expanding Rows up to 5x8, Gilberta unlocks Bounty Rewards and Gaston applies random multipliers of up to x10."
+    },
+    {
+      "name": "Bounty Rewards",
+      "description": "Prizes worth Mini x10, Minor x50, Major x200 and Grand x1000 of the total bet, collected inside the Cash Collector."
+    }
+  ],
+  "review": "Unigoat is a Play'n GO slot set on a cartoon farm where three goats fuse into a superhero to see off lurking wolves, and the free demo on this page runs the full game, so you can watch the Cash Collector grow before you play for money.\n\nThe base game uses a 5x3 grid and pays on winning lines, though the page gives no line count. Wilds substitute for all symbols except the Goat symbols and carry their own payouts. Griffin, Gilberta and Gaston appear in the base game and are tracked above the reels, and collecting them works towards the bonus, called the GOATENING; the page doesn't say how many are needed.\n\nWhen it triggers, the grid grows from 5x3 to 5x5 and the round opens with 5 Free Spins and a 2x2 Cash Collector in the bottom-left corner. Power Rings and Golden Cabbage symbols award cash prizes. Power Rings are always collected, while Golden Cabbage counts only when it lands inside the collector area. Reaching four Power Rings expands the collector and adds Free Spins: +3 on the first expansion and +2 on each one after. Free Spins can climb to 12, or 18 if Expanding Rows is active.\n\nWhich goats triggered the feature decides which powers shape it, and more than one can be active at once. Griffin brings Expanding Rows, growing the grid up to 5x8 and adding extra Free Spins. Gilberta unlocks Bounty Rewards, prizes of Mini x10, Minor x50, Major x200 and Grand x1000 of the total bet that are collected inside the Cash Collector. Gaston applies random multipliers of up to x10 to prizes during collection.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win; the game's own info screen shows the RTP of the version you are playing. The Grand x1000 is a single prize, not a stated ceiling.\n\nIt suits players who like a bonus that changes with whatever triggered it, less so anyone who wants a busy base game.\n\n[Better Barn House Bonanza](/slots/pragmatic-play/better-barn-house-bonanza) is another farm game on a 5x3 grid, whose bonus marks positions that reveal cash prizes at the end, and [Barnyard Megahays Megaways](/slots/pragmatic-play/barnyard-megahays-megaways) puts its farm animals on a Megaways grid with tumbles.\n\nThe honest downside is that Golden Cabbage landing outside the collector doesn't count, and the collector starts at just 2x2 on a 5x5 grid.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=unigoat&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Bonus grid grows from 5x3 to 5x5, and up to 5x8 with Expanding Rows",
+    "Cash Collector expansions add +3 and then +2 Free Spins",
+    "Bounty Rewards run from Mini x10 to Grand x1000 of the total bet",
+    "More than one Goat Power can be active at once",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Golden Cabbage counts only inside the collector area",
+    "Number of Goat symbols needed for the GOATENING is not stated",
+    "Number of paylines is not stated"
+  ],
+  "image": "/thumbs/play-n-go/unigoat.webp",
+  "related": [
+    "better-barn-house-bonanza",
+    "barnyard-megahays-megaways",
+    "pig-farm",
+    "lucky-farm-bonanza"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/unigoat"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

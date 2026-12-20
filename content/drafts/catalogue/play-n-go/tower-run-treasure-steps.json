@@ -1,0 +1,72 @@
+{
+  "slug": "tower-run-treasure-steps",
+  "name": "Tower Run Treasure Steps",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-10-15",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "mechanics": [
+    "cascades",
+    "scatter-pays",
+    "pay-anywhere",
+    "multipliers",
+    "hold-and-win",
+    "respins"
+  ],
+  "themes": [
+    "fantasy",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Cascading Scatter Pays",
+      "description": "Six or more matching Monster symbols, or seven or more matching Royal symbols, anywhere on the 5x5 grid win and then cascade."
+    },
+    {
+      "name": "Win-O-Meter of Destiny",
+      "description": "Every win adds a charge: Wild Rift at three, Dimensional Multiplier at six and the Treasure Room at nine."
+    },
+    {
+      "name": "The Treasure Room",
+      "description": "A Hold & Spin feature with three lives where Coins carry x1-x5 the base bet and Mimic Chests hide x10-x5000 behind countdowns."
+    },
+    {
+      "name": "Bob's Ascent",
+      "description": "Each spin moves Bob 1-6 steps, and every 18 steps a Monster encounter awards an instant prize of x0.2 to x10 the base bet."
+    }
+  ],
+  "review": "Tower Run Treasure Steps is a Play'n GO grid slot that follows Bob, a would-be knight, up a monster-filled Treasure Tower, and the free demo on this page runs the full game, so you can see the Win-O-Meter fill before you play for money.\n\nSix or more matching Monster symbols, or seven or more matching Royal symbols, anywhere on the 5x5 grid make a win. Those symbols vanish and new ones fall into the gaps for as long as wins form. Wilds substitute for regular paying symbols.\n\nEvery win adds one charge to the Win-O-Meter, which starts over on the next spin. At three charges, Wild Rift places 1-4 Wilds in empty positions. At six, the Dimensional Multiplier lands another 1-4 Wilds and applies a global x2, x3, x4 or x5 multiplier to every win in the next cascading sequence. At nine, the Treasure Room opens once the final cascade settles.\n\nThe Treasure Room is a Hold & Spin feature on an empty 5x5 grid with three lives. Coins are sticky and worth x1-x5 the base bet. Mimic Chests are sticky too but land closed, hiding prizes of x10-x5000 behind countdowns of 4, 6, 8, 10 or 12 that drop by one at the start of each respin; a Key opens one random closed Mimic early. Landing a Coin, a Mimic or a Key, or opening a Mimic, restores all three lives. Every spin also moves Bob 1-6 steps, and every 18 steps a Monster encounter awards an instant prize of x0.2 to x10 the base bet.\n\nGO ULTRA adds a permanent x2 multiplier to base game grid wins and a fourth life in the Treasure Room; its cost isn't stated. Play'n GO's page doesn't publish RTP, volatility or a maximum win; the game's own info screen shows the RTP of the version you are playing. The x5000 is the largest Mimic prize, not a stated ceiling.\n\nIt suits players who like a ladder of rewards inside each spin, less so anyone who prefers lines and a scatter-triggered bonus.\n\n[Moon Princess](/slots/play-n-go/moon-princess) and [Rise of Olympus](/slots/play-n-go/rise-of-olympus) are the studio's older 5x5 cascade grids; both pay on connected symbols instead of anywhere on the grid, and neither has a Hold & Spin round.\n\nThe honest downside is that the meter starts over every spin, so all nine charges must come from one spin's cascades.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=towerruntreasuresteps&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Win-O-Meter unlocks three escalating powers within a single spin",
+    "Mimic Chests hide prizes of x10-x5000 in the Treasure Room",
+    "Bob's Ascent awards an instant prize every 18 steps",
+    "Bob's position is saved separately at every bet level",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Win-O-Meter starts over on every spin",
+    "Treasure Room needs nine charges from one spin",
+    "Mimic prizes stay hidden until their countdown reaches zero or a Key lands"
+  ],
+  "image": "/thumbs/play-n-go/tower-run-treasure-steps.webp",
+  "related": [
+    "moon-princess",
+    "rise-of-olympus",
+    "reactoonz",
+    "dungeon-quest"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/tower-run-treasure-steps"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Scatter pays"
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "shark-feast",
+  "name": "Shark Feast",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-06-18",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "multipliers",
+    "free-spins"
+  ],
+  "themes": [
+    "animals",
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Chomp Multipliers",
+      "description": "As wins land, Chomp Multipliers are added to the positions involved and can grow through set tiers before resetting on the next spin."
+    },
+    {
+      "name": "Bubble and Expansion Bubble",
+      "description": "Bubble Symbols transform into paying symbols and reveal Chomp Multipliers, and Expansion Bubble applies the same symbol and multiplier across all matching symbols."
+    },
+    {
+      "name": "Crunch!",
+      "description": "Crunch! clears symbols in a 3x3 area around its position and adds or upgrades Chomp Multipliers there."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three, four or five Scatter Symbols trigger Free Spins starting with seven, eight or 10 spins, with Chomp Multipliers sticky between spins."
+    }
+  ],
+  "review": "Shark Feast is a Play'n GO grid slot in which a shark called Joe crashes an underwater festival buffet, and the free demo on this page runs the full game, so you can watch the Chomp Multipliers grow before you play for money.\n\nThe setting is the Neon Jellyfish Festival, a bright reef party that turns into a feeding frenzy once Joe arrives.\n\nWins need matching symbol clusters of eight or more anywhere on the grid, and each win sets off a cascade: winning symbols disappear, new ones drop in and the grid keeps cascading until no more wins or Helper Symbols appear. The grid size isn't stated.\n\nThe page mentions 12 locked Chomp Multipliers sitting in the middle of it all. As wins land, Chomp Multipliers are added to the positions involved and can grow through set tiers during the spin before resetting on the next one. Bubble Symbols transform into paying symbols and reveal Chomp Multipliers on their positions. Expansion Bubble applies that same symbol and multiplier across all matching symbols on the grid. Crunch! clears symbols in a 3x3 area around its position and adds or upgrades Chomp Multipliers there.\n\nThree, four or five Scatter Symbols trigger Free Spins, where Chomp Multipliers turn sticky and stay on the grid between spins. Jelly Fish Festival begins with seven Free Spins, Deep Sea Fiesta with eight and Aqua Beat Carnival with 10, each with more upgrades active as more Scatters land. Lucky Voucher Symbols replace Scatters and add extra Free Spins. Upgrades include a wider Mega Crunch! blast and a Mega Lucky Voucher that adds two extra Free Spins instead of one.\n\nThe multiplier tier values are missing from the page. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy watching multipliers build on the grid. It doesn't suit those who want that build to carry across base-game spins.\n\n[Sugar Rush](/slots/pragmatic-play/sugar-rush) from Pragmatic Play is the obvious comparison: a 7x7 cluster grid where winning positions grow multipliers that reset after each base spin and stay for free spins. [Razor Shark](/slots/push-gaming/razor-shark) from Push Gaming is the shark slot for payline players, with 20 lines on a 5x4 grid.\n\nThe honest downside is that reset: every base-game Chomp Multiplier is wiped before the next spin.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=sharkfeast&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Chomp Multipliers are added to winning positions and grow through set tiers",
+    "Chomp Multipliers turn sticky between spins in Free Spins",
+    "Three Free Spins types starting with seven, eight or 10 spins",
+    "Crunch! clears a 3x3 area and adds or upgrades multipliers",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Chomp Multipliers reset on every base-game spin",
+    "Multiplier tier values and grid size are not stated on the official page",
+    "Wins need clusters of eight or more symbols",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/shark-feast.webp",
+  "related": [
+    "reactoonz",
+    "sugar-rush",
+    "razor-shark"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/shark-feast"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

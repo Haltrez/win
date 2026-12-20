@@ -1,0 +1,67 @@
+{
+  "slug": "moon-princess-stargazing",
+  "name": "Moon Princess Stargazing",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-07-03",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cascades",
+    "free-spins",
+    "progressive-multiplier",
+    "sticky-wilds",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "fantasy",
+    "space"
+  ],
+  "features": [
+    {
+      "name": "Girl Powers",
+      "description": "On any spin Star adds 1-3 random Wilds, Nova turns 1-5 symbols on a diagonal Wild, or Astra places 1 or 2 Sticky Wilds."
+    },
+    {
+      "name": "Trinity",
+      "description": "Collecting enough HP symbols charges the Trinity meter for a one-spin burst of all three Girl Powers; clearing the grid with it triggers Free Spins."
+    },
+    {
+      "name": "Free Spins",
+      "description": "You choose Star, Nova or Astra, whose Girl Power activates on every spin while the Win Multiplier keeps rising."
+    },
+    {
+      "name": "Win Multiplier & Constellations",
+      "description": "Wins across highlighted cells add +1 to the multiplier, up to 100x, and lighting every highlighted cell in one round reveals a Constellation Prize."
+    }
+  ],
+  "review": "Moon Princess Stargazing is a Play'n GO grid slot that sends the Moon Princesses Star, Nova and Astra out past the outer planets, and the free demo on this page runs the full game, so you can watch the Girl Powers fire before you play for money.\n\nThe official page describes cascades and connections but doesn't state the grid size or how many matching symbols make a connection, so check the demo's paytable. It does describe highlighted cells. Each win that connects across one of these marked positions raises the Win Multiplier by +1, up to 100x. Light up every highlighted cell in a single game round and a Constellation Prize is revealed, described only as an instant win.\n\nOn any spin a Girl Power may activate. Star adds 1 to 3 random Wilds, Nova turns 1 to 5 symbols on a diagonal Wild, and Astra places 1 or 2 Sticky Wilds that stay through multiple connections. Collecting enough HP symbols charges the Trinity meter, and a full meter fires all three powers in a one-spin burst. If that burst clears the grid, the Free Spins round is triggered. Before it starts you choose Star, Nova or Astra, and her power then activates on every spin while the Win Multiplier keeps rising with each successful connection.\n\nThe page doesn't say how many free spins you get, how many HP symbols fill the meter or what a Constellation Prize can be worth. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The 100x caps the multiplier, not the game.\n\nIt suits players who like busy grid games where random modifiers keep changing the board. It is a weaker fit for anyone who wants a scatter-triggered bonus with a stated number of spins.\n\n[Moon Princess](/slots/play-n-go/moon-princess), the original, plays on a 5x5 grid with Love, Star and Storm, and its free spins also come from clearing the grid; the site lists it with a 5,000x maximum win. [Rise of Olympus](/slots/play-n-go/rise-of-olympus) follows the same formula with Zeus, Hades and Poseidon.\n\nThe honest downside is the route to the bonus: the only way into Free Spins that the page describes is a Trinity burst that clears the entire grid, so a full meter can come and go without opening the round.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=moonprincessstargazing&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Win Multiplier rises by +1 for wins across highlighted cells, up to 100x",
+    "Three Girl Powers add Wilds or Sticky Wilds on any spin",
+    "You choose which princess powers every free spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free Spins need a Trinity burst that clears the whole grid",
+    "Official page doesn't state the grid size or the number of free spins",
+    "Constellation Prize values are not given",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/moon-princess-stargazing.webp",
+  "related": [
+    "moon-princess",
+    "rise-of-olympus",
+    "reactoonz"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/moon-princess-stargazing"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "viper-city-heist",
+  "name": "Viper City Heist",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-06-19",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "free-spins",
+    "multipliers",
+    "jackpot"
+  ],
+  "themes": [
+    "crime"
+  ],
+  "features": [
+    {
+      "name": "Quick Hit",
+      "description": "On a non-winning spin with one to three Bonus Prize Symbols in view, Quick Hit can award their values instantly."
+    },
+    {
+      "name": "Heist Re-Spin",
+      "description": "Four or more Bonus Prize Symbols give three spins where only prize symbols land, stick and reset the counter."
+    },
+    {
+      "name": "Vault Raid",
+      "description": "Two Vault Scatters on the centre row of columns 2 and 4 spin the Vault Wheel for 6-20 Free Spins and a Win Multiplier of x2-x5."
+    },
+    {
+      "name": "Bonus Prize Symbols",
+      "description": "Money Bags are worth 0.5x to 15x your total bet and Briefcases hold MINOR (20x), MAJOR (100x) and GRAND (1000x)."
+    }
+  ],
+  "review": "Viper City Heist is a Play'n GO slot about a five-strong crew robbing a rival gang's underground vault, and the free demo on this page runs the full game, so you can see how the Briefcases and Money Bags pay before you play for money.\n\nThe Boss and his crew lost everything to a rival gang, and the heist is their payback. The official page doesn't state the grid size or how line wins pay. The game revolves around Bonus Prize Symbols. Money Bags carry values from 0.5x up to 15x your total bet, and Briefcases hold the MINOR (20x), MAJOR (100x) and GRAND (1000x) prizes.\n\nQuick Hit works on a non-winning spin: with one to three Bonus Prize Symbols in view, it can award their values without another spin. Four or more start Heist Re-Spin with three spins. Only prize symbols land, each one sticks and resets the counter, and when the reels are full or the spins run out you collect everything on screen.\n\nVault Raid is the free spins round. Two Vault Scatters on the centre row of columns 2 and 4 trigger it, and the Vault Wheel sets 6 to 20 starting spins and a Win Multiplier of x2 to x5. Quick Hit and Heist Re-Spin can both activate during the round, and the multiplier applies to all wins, Bonus Prize Symbols included. A retrigger adds +2 spins and +1 to the multiplier, up to x10 and 150 spins; after the cap, further retriggers add +4 spins.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The GRAND is one Briefcase value, not a stated ceiling for the game.\n\nIt suits players who like prize symbols, a hold-and-respin round and a multiplier that carries into it. It is less suited to anyone who prefers plain line wins, which the page barely mentions.\n\n[Mystery Heist](/slots/bgaming/mystery-heist) from BGaming works a similar theme on 243 ways, with locked mystery prizes that reveal during free spins. [Cash Crew](/slots/hacksaw-gaming/cash-crew) from Hacksaw Gaming is another heist game, played on a 5x5 grid where wild multipliers boost collected Cash symbols.\n\nThe honest downside is the narrow trigger: Vault Raid needs both Scatters on the centre row of columns 2 and 4, and the page describes no other way into the round.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=vipercityheist&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Heist Re-Spin starts from four Bonus Prize Symbols and resets on every new one",
+    "Vault Raid multiplier applies to Bonus Prize Symbols as well as other wins",
+    "Retriggers raise the multiplier by +1, up to x10",
+    "Briefcases carry MINOR (20x), MAJOR (100x) and GRAND (1000x) prizes",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Vault Raid needs both Scatters on the centre row of columns 2 and 4",
+    "Quick Hit applies only to non-winning spins and is not certain to activate",
+    "Official page doesn't state the grid size or win type",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/viper-city-heist.webp",
+  "related": [
+    "mystery-heist",
+    "cash-crew",
+    "the-godfather-3-pillars-of-power"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/viper-city-heist"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

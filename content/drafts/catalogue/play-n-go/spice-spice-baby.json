@@ -1,0 +1,62 @@
+{
+  "slug": "spice-spice-baby",
+  "name": "Spice Spice Baby!",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-04-28",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "multipliers",
+    "jackpot"
+  ],
+  "themes": [
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Chili Bowl WILDS",
+      "description": "The WILD can land on any reel, substitutes for all symbols except SCATTER and is collected into the Chili Bowl whenever it appears."
+    },
+    {
+      "name": "Wild Fire Bonus",
+      "description": "Collected WILDS can trigger re-spins with prize symbols only, where each new prize symbol resets the re-spins and sticks in place."
+    },
+    {
+      "name": "Burn, Baby, Earn!",
+      "description": "Three, four or five SCATTERS unlock Multiplier Wheels whose revealed multipliers are added together and applied to the Cash Prizes collected in the feature."
+    }
+  ],
+  "review": "Spice Spice Baby! is a Play'n GO video slot set in a blazing-hot kitchen full of dancing chilli peppers, and the free demo on this page runs the full game, so you can see both of its re-spin bonuses before you play for money.\n\nThe bricks glow, the air shimmers and a spice scale climbs from HOT to BURN, INFERNO and DIABLO, though the page doesn't say whether the scale changes anything on the reels.\n\nThe WILD symbol can land on any reel and substitutes for all symbols except SCATTER. Whenever a WILD appears it is collected into the Chili Bowl. When the collected WILDS trigger the Wild Fire Bonus, the reels switch to prize symbols only and the feature begins with re-spins. Each new prize symbol that lands resets the re-spins, and the symbols stick in place until the feature ends. One Bonus Prize can be awarded, and filling all positions awards the Grand Prize. The Wild Fire Bonus does not trigger if a WILD and a SCATTER land on the same spin.\n\nThree, four or five SCATTERS start the Burn, Baby, Earn! bonus feature instead. More SCATTERS unlock more Multiplier Wheels, and the revealed multipliers are added together before applying to the Cash Prizes collected in the feature. Then it is the same re-spin format, with prize symbols only, sticky positions and a reset whenever a new prize lands. Up to two Bonus Prizes can be awarded here, and a full grid again awards the Grand Prize.\n\nThe page gives no grid size, no re-spin count, no wheel values, no prize amounts and no number of WILDS needed for the Wild Fire Bonus. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like hold-and-respin bonuses and want two routes into them. It doesn't suit anyone looking for free spins, which the page never mentions.\n\n[Chilli Heat](/slots/pragmatic-play/chilli-heat) from Pragmatic Play is the closest match in theme and mechanics: a 5x3 game where six or more money symbols start three respins and a full grid pays its top jackpot. [Wolf Gold](/slots/pragmatic-play/wolf-gold) runs the same kind of respin with Mini, Major and Mega jackpots and a listed maximum win of 2,500x.\n\nThe honest downside is that both bonuses end in the same re-spin round.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=spicespicebaby&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Every WILD is collected into the Chili Bowl towards the Wild Fire Bonus",
+    "More SCATTERS unlock more Multiplier Wheels in Burn, Baby, Earn!",
+    "Wheel multipliers are added together before applying to the Cash Prizes",
+    "Filling all positions awards the Grand Prize in either bonus",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Wild Fire Bonus does not trigger if a WILD and SCATTER land on the same spin",
+    "No free spins round is described",
+    "Re-spin count, wheel values and prize amounts are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/spice-spice-baby.webp",
+  "related": [
+    "chilli-heat",
+    "wolf-gold",
+    "hot-chilli-bells"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/spice-spice-baby"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "temple-of-three",
+  "name": "Temple of Three",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-07-28",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "money-collect",
+    "multipliers"
+  ],
+  "themes": [
+    "egypt",
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Divine Re-spins",
+      "description": "The Treasure Keeper can land on the middle reel to trigger Divine Re-spins, moving down one row with each re-spin and collecting Cash Coin symbols on screen."
+    },
+    {
+      "name": "Three Pot Features",
+      "description": "Uncollected Cash Coin symbols can be collected by a Pot linked to Ra, Bastet or Anubis, and activating at least one Pot triggers Hold'n Spin."
+    },
+    {
+      "name": "Hold'n Spin",
+      "description": "Hold'n Spin begins with three re-spins, and landing a symbol resets the re-spins."
+    },
+    {
+      "name": "Second Blessing",
+      "description": "If no symbol lands on the final re-spin of Hold'n Spin, Second Blessing can add a Cash Coin symbol to the grid and reset the re-spins."
+    }
+  ],
+  "review": "Temple of Three is a Play'n GO video slot set in an Egyptian sanctuary guarded by Ra, Bastet and Anubis, and the free demo on this page runs the full game, so you can see how the three Pot features feed the Hold'n Spin round before you play for money.\n\nPlay'n GO calls it a 3-reel video slot. The page doesn't give the number of rows or paylines, or say how ordinary symbol wins pay; everything it describes revolves around collecting Cash Coin symbols.\n\nDivine Re-spins come first. A Treasure Keeper symbol can land on the middle reel to trigger them, and during the feature it moves down one row with each re-spin and collects the Cash Coin symbols on screen. Additional Treasure Keepers can reset the re-spins.\n\nCash Coins that go uncollected can be collected by one of three Pot features instead, and activating at least one Pot triggers Hold'n Spin. Bastet's Multiplier Pot can add multiplier frames to empty positions on reels one and three, and Cash Coins landing on those frames have their value multiplied. Ra's Mystery Pot adds a sticky Mystery symbol that reveals an Instant Prize Symbol at the end of Hold'n Spin. Anubis' Enhancer Pot can raise the value tier of Cash Coins on reels one and three.\n\nHold'n Spin begins with three re-spins, and landing a symbol resets them; Cash Coins, Treasure Keepers, Instant Prize Symbols and Mystery symbols can all appear. If nothing lands on the final re-spin, Second Blessing can add a Cash Coin and reset the count. GO Ultra, when active, increases the value tiers of Cash Coins and Instant Prize Symbols, though the page doesn't say what switching it on costs.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who want a compact coin-collecting game with several routes into the same bonus. It doesn't suit anyone looking for free spins, which the page never mentions.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the studio's plain three-reeler, a 3x3 grid with five paylines, a respin and a multiplier wheel. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) covers Egypt the traditional way, on a 5x3 grid with ten paylines and expanding symbols in free spins.\n\nThe honest downside is how much the page leaves unstated: no coin values, no multiplier sizes and no prize amounts.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=templeofthree&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Treasure Keeper moves down a row each re-spin and collects Cash Coins",
+    "Three Pot features add multiplier frames, a Mystery symbol or higher coin tiers",
+    "Second Blessing can add a Cash Coin and reset the re-spins on the final re-spin",
+    "Hold'n Spin re-spins reset whenever a symbol lands",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins round is described",
+    "Coin values, multiplier sizes and Instant Prize amounts are not stated",
+    "Official page doesn't give the rows, the paylines or the cost of GO Ultra",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/temple-of-three.webp",
+  "related": [
+    "legacy-of-dead",
+    "book-of-dead",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/temple-of-three"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

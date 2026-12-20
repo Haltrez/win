@@ -1,0 +1,70 @@
+{
+  "slug": "treats-of-terror-ii",
+  "name": "Treats of Terror II",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-05-21",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "scatter-pays",
+    "cascades",
+    "money-collect",
+    "free-spins",
+    "multipliers",
+    "jackpot"
+  ],
+  "themes": [
+    "food",
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Scatter Pays and Cascades",
+      "description": "Six or more matching symbols anywhere on the reels award a scattered win, then winning symbols are removed and new symbols cascade from above."
+    },
+    {
+      "name": "Bonus Treats Collection",
+      "description": "When a Bonus Treat lands with a Collector symbol, its value is added to each Collector and awarded as a win."
+    },
+    {
+      "name": "Free Spins Stages",
+      "description": "Free Spins start at Stage 1 with eight spins and a x2 Global Multiplier, and collecting five Scatters re-triggers and upgrades the stage, up to 28 Free Spins."
+    },
+    {
+      "name": "Terry Treats",
+      "description": "Collects untriggered Bonus Treats and, when it triggers, awards five random Bonus Treat symbols."
+    }
+  ],
+  "review": "Treats of Terror II is a Play'n GO grid slot set in an Eighties arcade where the snacks have turned on the players, and the free demo on this page runs the full game, so you can follow the Prize Booth stages before you play for money.\n\nThe villain is a giant Gobstopper out to crunch the arcade's most valuable prizes.\n\nSix or more matching symbols anywhere on the reels award a scattered win, the winning symbols are removed together and new ones cascade from above until no more wins form. The grid size isn't stated.\n\nBonus Treats and Collector symbols can appear in the Main Game and in Free Spins. Regular Bonus Treats run from x1 to x9, and the Special values are Mini x10, Minor x25, Major x100, Mega x250 and Grand x1000. When a Bonus Treat lands with a Collector, its value is added to each Collector and awarded. Untriggered Bonus Treats are collected by Terry Treats, a five-level feature that can trigger outside Free Spins and awards five random Bonus Treat symbols.\n\nThree or more Scatter symbols trigger Free Spins at Stage 1, with eight spins and a x2 Global Multiplier. Collecting five Scatters during the round re-triggers it: Stage 2 adds 5 spins for a total of 13 at x3, Stage 3 adds 7 for a total of 20 at x5, and Stage 4 brings the total to 28, after which no more Scatters can land. The page says up to a x10 Global Multiplier can be won but doesn't attach that figure to a stage. GO Ultra doubles the Mini to Grand Prize symbols, raises the starting Global Multiplier and upgrades Bonus Treats by one level.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The Grand x1000 is one symbol's value, not a ceiling for the game.\n\nIt suits players who like pay-anywhere cascades with a bonus that levels up. It doesn't suit anyone who wants a simple screen.\n\n[Sweet Bonanza](/slots/pragmatic-play/sweet-bonanza) is the template for this style, a 6x5 grid paying eight or more symbols anywhere with multiplier bombs in free spins. [Sugar Rush](/slots/pragmatic-play/sugar-rush) keeps the sweets but pays in clusters on a 7x7 grid.\n\nThe honest downside is that a Bonus Treat is only awarded when a Collector lands with it.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=treatsofterrorii&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Six or more matching symbols anywhere pay, with cascades after every win",
+    "Bonus Treat values run from x1 up to a Grand x1000",
+    "Free Spins climb through four stages to a total of 28 spins",
+    "Global Multiplier starts at x2 and can reach x10",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Bonus Treats are only awarded when a Collector symbol lands with them",
+    "Official page doesn't say which stage carries the x10 Global Multiplier",
+    "Grid size and the cost of GO Ultra are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/treats-of-terror-ii.webp",
+  "related": [
+    "reactoonz",
+    "sweet-bonanza",
+    "sugar-rush"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/treats-of-terror-ii"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Scatter pays"
+}

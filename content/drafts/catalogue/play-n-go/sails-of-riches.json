@@ -1,0 +1,64 @@
+{
+  "slug": "sails-of-riches",
+  "name": "Sails of Riches",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-02-19",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "jackpot",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "pirates",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Pirate Ship Jackpots",
+      "description": "A random feature awards one of four Jackpots, with the approaching ship and collected coins being purely visual."
+    },
+    {
+      "name": "Cannon Defense Lock",
+      "description": "Six Gold Coins start three Re-Spins with x1 to x10 multiplier Coins that are added together at the end."
+    },
+    {
+      "name": "Free Spins Wheel",
+      "description": "A wheel sets the number of Free Spins on its outer ring and a multiplier from x1 up to x5 on its inner ring."
+    }
+  ],
+  "review": "Sails of Riches is a Play'n GO slot that follows Klaus Störtebeker and his pirates across cold Nordic waters as they chase the royal fleet, and the free demo on this page runs the full game, so you can try the coin lock and the wheel before you play for money.\n\nMaps, drums, chests and card royals fill a six-reel grid, and combinations pay for adjacent matches from the leftmost reel. The page doesn't give the number of rows.\n\nGold Coins tie the features together. As they land they are flipped towards a ship on the horizon, shown in five visual stages. At random the Pirate Ship Jackpots feature can trigger and award one of four Jackpots shown beside the reels. Play'n GO states that the coins collected and the ship's position are purely visual and do not influence when a Jackpot is awarded.\n\nLanding six Gold Coins triggers Cannon Defense Lock, and four Coins bring a re-spin as a second chance to find the final two. In the feature all regular symbols vanish, six Coins are locked and you get three Re-Spins. Only Coins with x1, x2, x3, x5 or x10 multipliers can appear, and any new Coin resets the counter to three. When no new Coins land, the multipliers are revealed and added together, and a full screen of Coins pays a 500x total. That figure belongs to this feature and is not a stated maximum for the game.\n\nFree Spins open with a wheel: the outer ring shows spin amounts and the inner ring multipliers from x1 up to x5. The more Scatters trigger it, the fewer low-value spin segments remain.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. It also omits the Jackpot values and the number of Scatters needed.\n\nIt suits players who like coin re-spins with a visible target. It is a weaker fit for anyone who dislikes random jackpots. [Pirate Gold](/slots/pragmatic-play/pirate-gold) is a comparable pirate game where eight money bags start a respin round on a 5×4 grid. [Bones & Bounty](/slots/thunderkick/bones-bounty) also uses six reels, with a haunted crew and a Cash Bonus Game.\n\nThe honest downside is the ship: it looks like progress, but the page confirms it has no effect on the jackpot trigger.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=sailsofriches&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Cannon Defense Lock starts with six locked Coins and three Re-Spins",
+    "A full screen of Coins in the lock feature pays a 500x total",
+    "Four Coins award a re-spin for a second chance at the feature",
+    "More triggering Scatters remove low-value segments from the Free Spins Wheel",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Ship progress is purely visual and does not influence the Jackpots",
+    "Official page gives no Jackpot values or free spin amounts",
+    "Number of rows and Scatters needed are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/sails-of-riches.webp",
+  "related": [
+    "pirate-gold",
+    "bones-bounty",
+    "captain-kraken-megaways"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/sails-of-riches"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

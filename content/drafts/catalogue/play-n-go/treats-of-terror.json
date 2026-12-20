@@ -1,0 +1,66 @@
+{
+  "slug": "treats-of-terror",
+  "name": "Treats of Terror",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-05-15",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "mechanics": [
+    "scatter-pays",
+    "cascades",
+    "money-collect",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "horror",
+    "candy"
+  ],
+  "features": [
+    {
+      "name": "Scatter Pays & Cascades",
+      "description": "Six or more matching symbols anywhere on the 5x5 grid win, then are removed so new symbols drop in."
+    },
+    {
+      "name": "Cash, Prize & Collector Symbols",
+      "description": "Collectors collect every Cash value (x1 to x10) and Prize value (Mini x25 to Grand x1000) in view and award them instantly."
+    },
+    {
+      "name": "Three-stage Free Spins",
+      "description": "3, 4 or 5 Scatters give 8, 13 or 18 spins at x2, and each five Scatters collected unlocks x3 and then x5 with five more spins."
+    }
+  ],
+  "review": "Treats of Terror is a Play'n GO slot set in an eerie, empty cinema where ghostly sweets tumble across a 5x5 grid, and the free demo on this page runs the full game, so you can see how the Collector works before you play for money.\n\nWins are scatter pays: six or more matching symbols anywhere on the grid make a win. Winning symbols are removed and new ones drop from above, and the cascade continues as long as new wins are formed.\n\nThe value symbols are the main attraction. Cash Symbols carry x1, x2, x5 or x10 the total bet, and Prize Symbols come as Mini (x25), Minor (x100), Major (x250) or Grand (x1000). When one or more Collector Symbols land alongside them, each Collector collects the total of the values shown and awards it instantly, so several Collectors mean several payouts. These symbols can appear in both the base game and Free Spins, and may cascade in during the same sequence.\n\nThree, four or five Scatters trigger 8, 13 or 18 Free Spins, which unfold in three stages. Stage 1 multiplies all wins by x2. Collecting five Scatters unlocks Stage 2, with all wins at x3 and five additional spins, and five more unlock Stage 3, with x5 and five more spins. Scatters do not appear in Stage 3. The feature ends when no spins remain or the maximum win is reached.\n\nThat last line confirms the game has a win cap, but the page never gives the figure. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like collect mechanics on a cascading grid and a bonus with clear steps to climb. It is a weaker fit for anyone who prefers paylines or has no taste for horror dressing, however sugary.\n\n[Wicked Grin](/slots/hacksaw-gaming/wicked-grin) from Hacksaw Gaming is another horror game built on scatter-style wins and coin values. [Klowns](/slots/hacksaw-gaming/klowns) is a 6-reel, 5-row horror-carnival game with all-scatter wins and drop cascades, where multipliers are applied to a Total Win Bar.\n\nThe honest downside is the dependence on the Collector: the page describes Cash and Prize values being awarded only when a Collector lands alongside them, so a Grand on screen with no Collector is not described as paying anything.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=treatsofterror&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Every Collector collects all Cash and Prize values on screen",
+    "Prize Symbols run from Mini (x25) to Grand (x1000)",
+    "Free Spins multiplier steps from x2 to x3 to x5 across three stages",
+    "Stages 2 and 3 each add five spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Cash and Prize values are awarded only when a Collector lands with them",
+    "Scatters do not appear in Stage 3 of Free Spins",
+    "Page mentions a maximum win but never gives the figure",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/treats-of-terror.webp",
+  "related": [
+    "wicked-grin",
+    "klowns",
+    "greedy-pumpking"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/treats-of-terror"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Scatter pays"
+}

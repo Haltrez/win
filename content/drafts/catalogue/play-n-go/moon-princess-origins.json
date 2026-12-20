@@ -1,0 +1,67 @@
+{
+  "slug": "moon-princess-origins",
+  "name": "Moon Princess Origins",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-04-17",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "mechanics": [
+    "cascades",
+    "free-spins",
+    "reel-modifiers",
+    "respins"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Cascading grid & Wild creation",
+      "description": "Horizontal or vertical combinations of three or more symbols cascade on a 5x5 grid, and Heart, Star or Circle wins leave a Wild in the centre."
+    },
+    {
+      "name": "Girl Powers & Empowerment",
+      "description": "Love transforms symbols, Star adds Wilds and Storm removes two symbol sets; matching five or more non-Princess symbols empowers the Princess tied to them."
+    },
+    {
+      "name": "Trinity",
+      "description": "When all three Princess symbols win in the same round the meter charges, and a full meter fires all three Girl Powers in a single re-spin."
+    },
+    {
+      "name": "Free Spins & Celestial Orbs",
+      "description": "Clearing the grid unlocks 10 Free Spins, extendable up to 20, and clearing it again awards an orb worth 5x to 10000x the total bet."
+    }
+  ],
+  "review": "Moon Princess Origins is a Play'n GO grid slot that brings Love, Star and Storm back to their 5x5 grid with upgraded powers, and the free demo on this page runs the full game, so you can see the Empowerment mechanic at work before you play for money.\n\nAny horizontal or vertical combination of three or more symbols triggers a cascade: the symbols vanish and new ones tumble in. When Heart, Star or Circle combinations disappear they leave a Wild in the centre.\n\nA winning Princess combination triggers that Princess's Girl Power. Love transforms a set of symbols into another, Star calls Wilds onto the grid and Storm removes two symbol sets entirely. The new part is Empowerment. Match five or more of the same non-Princess symbol and the Princess tied to it is empowered, so Love converts multiple symbol sets, Star adds more Wilds and Storm clears more. That state persists until the corresponding Girl Power or a special feature is triggered.\n\nWhen all three Princess symbols contribute to wins in the same round, the Trinity meter charges. A full meter fires all three powers one after another in a single re-spin. Clearing the grid, Wilds excluded, unlocks 10 Free Spins, in which every winning Princess combination triggers its power and refilling the meter can extend the round up to 20 spins. Clear the grid again and an instant prize orb pays from 5x to 10000x the total bet, depending on which Princess cleared the board.\n\nThe 10000x is the top orb value, not a stated ceiling for the game. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoyed the original and want more to track from spin to spin. It is a weaker fit for anyone who wants a bonus triggered by scatters.\n\n[Moon Princess](/slots/play-n-go/moon-princess) is the original on the same 5x5 grid, where the princess powers appear at random on a spin without a win, and the site lists it with a 5,000x maximum win. [Rise of Olympus](/slots/play-n-go/rise-of-olympus) swaps the princesses for Zeus, Hades and Poseidon.\n\nThe honest downside is that the bonus depends on emptying the grid: Free Spins need a full clear, and the prize orb needs a second clear inside the round.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=moonprincessorigins&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Girl Powers trigger from winning Princess combinations",
+    "Empowerment upgrades a Princess after five or more matching symbols",
+    "Clearing the grid unlocks 10 Free Spins, extendable up to 20",
+    "Prize orbs range from 5x to 10000x the total bet",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free Spins need the whole grid cleared",
+    "The prize orb needs a second grid clear during Free Spins",
+    "Empowered states end once the matching Girl Power or a special feature triggers",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/moon-princess-origins.webp",
+  "related": [
+    "moon-princess",
+    "rise-of-olympus",
+    "reactoonz"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/moon-princess-origins"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

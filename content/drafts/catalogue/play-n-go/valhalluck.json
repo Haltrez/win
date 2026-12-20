@@ -1,0 +1,66 @@
+{
+  "slug": "valhalluck",
+  "name": "ValhalLuck",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-04-09",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "money-collect",
+    "free-spins"
+  ],
+  "themes": [
+    "classic",
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Gold Coin Re-Spins",
+      "description": "Six Gold Coins trigger Re-Spins in which new coins lock and reset the counter, and all coin values are collected at the end."
+    },
+    {
+      "name": "Collect Symbol",
+      "description": "Gathers the total value of all Gold Coins on the reels and resets the remaining spins during Re-Spins without locking."
+    },
+    {
+      "name": "Mega Free Spins",
+      "description": "Three Scatters trigger free spins with a Mega Symbol in a random position on every spin."
+    },
+    {
+      "name": "Mega Gold Coin",
+      "description": "Lands during Mega Free Spins, breaks into multiple Gold Coins and starts Re-Spins before the free spins resume."
+    }
+  ],
+  "review": "ValhalLuck is a Play'n GO slot that puts a cheerful Norse host in charge of a classic fruit-machine symbol set, and the free demo on this page runs the full game, so you can watch the Gold Coins pile up before you play for money.\n\nThe setting is a glowing hall that Play'n GO describes as part casino floor, part mythic lodge. BARs, sevens, fruit symbols and dice fill the reels alongside Gold Coins. The official page doesn't state the grid size, the number of paylines or how ordinary wins are formed.\n\nGold Coins drive the main feature. Landing six of them triggers a series of Re-Spins in which every new Gold Coin locks in place and resets the spin counter. When the Re-Spins end, all the coin values on the reels are collected together, and if coins fill every available position the Golden Prize is paid on top. A Collect symbol gathers the total value of all Gold Coins in view. During Re-Spins it doesn't lock, but it still resets the remaining spins.\n\nThree Scatter symbols trigger Mega Free Spins, where a Mega Symbol appears in a random position on every spin. The round can be retriggered, up to a set maximum number of spins. A Mega Gold Coin can also land here: it breaks into multiple Gold Coins, plays out a round of Re-Spins and then returns you to the free spins.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. It also leaves out how many Re-Spins you start with, how many free spins are awarded and what the Golden Prize is worth.\n\nIt suits players who like old-school symbols with a coin-collecting bonus on top. It is a weaker fit for anyone who wants cascades or a busy modern grid. [Fire Joker](/slots/play-n-go/fire-joker) is the studio's purer take on the fruit machine, a 3x3 game with a single re-spin and a multiplier wheel instead of coins. [Joker Mask](/slots/bgaming/joker-mask) is closer in mechanics, pairing fruit symbols with coins and a Collect symbol that feeds a Hold and Win round.\n\nThe honest downside is how much the page keeps back: the free spins have a maximum total, but the number isn't printed, so you only learn the limits of the bonus by opening the paytable.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=valhalluck&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Six Gold Coins start Re-Spins where every new coin locks and resets the counter",
+    "Filling every position with Gold Coins adds the Golden Prize on top",
+    "Mega Gold Coin can start Re-Spins inside Mega Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page gives no Re-Spin count, free spin count or Golden Prize value",
+    "Grid size and paylines are not described",
+    "Collect symbols do not lock during Re-Spins",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/valhalluck.webp",
+  "related": [
+    "fire-joker",
+    "joker-mask",
+    "le-viking"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/valhalluck"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "loot-and-labyrinths",
+  "name": "Loot & Labyrinths",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-04-03",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "fantasy",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Random Encounter",
+      "description": "The special symbol on the first reel in the Base Game starts one of three dice scenarios, where a critical roll of 20 boosts the multiplier from 2x up to 5x."
+    },
+    {
+      "name": "Three scenarios",
+      "description": "Monster Attack, Treasure Lair and Tavern Night are chosen by the symbols on the same row as the special symbol."
+    },
+    {
+      "name": "Dungeon Free Spins",
+      "description": "Three Scatters start the round after you draw three buffs: +3 or +5 spins, HP symbols turned Wild, or LP symbols removed."
+    },
+    {
+      "name": "Multiplier ladder",
+      "description": "Attack Icons from HP symbols climb a ladder of 2x, 5x, 20x and up to 100x applied to the total Free Spins win."
+    }
+  ],
+  "review": "Loot & Labyrinths is a Play'n GO slot about four friends pulled into their own tabletop role-playing game as a paladin, barbarian, rogue and wizard, and the free demo on this page runs the full game, so you can try the dice-driven mini-games before you play for money.\n\nThe party faces monsters, traps and a treasure-guarding dragon. The official page doesn't state the grid size or how wins pay, so check the demo's paytable.\n\nIn the Base Game, landing the special symbol on the first reel triggers a Random Encounter. The symbols on the same row decide which of three scenarios you face, and the mix of Low Paying (LP) and High Paying (HP) symbols on that row influences the difficulty. Dice bonuses can shift the odds in your favour, and a critical roll of 20 boosts the multiplier from 2x up to 5x. Monster Attack pits the heroes against foes, Treasure Lair makes the roll tougher as the prize gets richer, and Tavern Night is a roll for a chance to increase your multiplier.\n\nThree Scatter symbols activate Dungeon Free Spins. Before the reels start you draw three buffs from a deck of cards: additional spins (+3 or +5), HP symbols transformed into Wilds, or LP symbols removed. During the round, HP symbols can also generate Attack Icons, and collecting them climbs a multiplier ladder of 2x, 5x, 20x and up to 100x, applied to your total Free Spins win.\n\nThe page doesn't say how many free spins the round starts with or what happens on a failed roll. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy tabletop fantasy and like a bonus with visible steps to climb. It is a weaker fit for anyone who wants a quick, plain game, because the encounters add rules on top of the reels.\n\n[Dungeon Quest](/slots/nolimit-city/dungeon-quest) also sends four heroes after treasure, but keeps to Ore and Gem symbol swaps and a short four-spin bonus. [Moon Princess](/slots/play-n-go/moon-princess) is Play'n GO's own character-led fantasy game, played on a 5x5 cascading grid.\n\nThe honest downside is the ladder: the page gives no idea how many Attack Icons each step takes, so there is no telling how reachable the top multiplier is.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=lootandlabyrinths&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Random Encounter mini-games add dice rolls to the Base Game",
+    "A critical roll of 20 boosts the multiplier from 2x up to 5x",
+    "Three buffs are drawn before Dungeon Free Spins begin",
+    "Multiplier ladder climbs 2x, 5x, 20x and up to 100x on the total Free Spins win",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Random Encounter needs the special symbol on the first reel",
+    "Starting number of free spins is not stated",
+    "Official page doesn't state the grid size or win type",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/loot-and-labyrinths.webp",
+  "related": [
+    "dungeon-quest",
+    "moon-princess",
+    "dwarf-and-dragon"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/loot-and-labyrinths"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

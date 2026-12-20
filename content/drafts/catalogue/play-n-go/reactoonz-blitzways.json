@@ -1,0 +1,71 @@
+{
+  "slug": "reactoonz-blitzways",
+  "name": "Reactoonz Blitzways",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-07-23",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "ways",
+    "free-spins",
+    "sticky-wilds",
+    "multipliers",
+    "jackpot"
+  ],
+  "themes": [
+    "sci-fi",
+    "space"
+  ],
+  "features": [
+    {
+      "name": "Blitzways Clusters",
+      "description": "A random number of symbols land on each reel for up to 16,807 Blitzways, and winning clusters must connect across at least three reels."
+    },
+    {
+      "name": "Wild Creation",
+      "description": "Each winning cluster that does not use a Wild creates a new Wild."
+    },
+    {
+      "name": "Cosmic Prize",
+      "description": "A Bonus Symbol can trigger 15 clickable orbs, and the feature continues until three matching rewards have been revealed."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Scatter Symbols trigger eight Free Spins that start with two random Wilds, and all Wilds remain sticky for the feature."
+    }
+  ],
+  "review": "Reactoonz Blitzways is a Play'n GO video slot that drops the Reactoonz aliens into deep cosmic waters, and the free demo on this page runs the full game, so you can watch the cascades and Wild creation before you play for money.\n\nThe familiar cartoon creatures now drift through a darker, more charged-up setting.\n\nThe grid changes on every spin. A random number of symbols land on each reel, creating up to 16,807 Blitzways. Wins are still clusters: matching symbols must touch horizontally or vertically and connect across at least three reels. Winning symbols disappear, new ones drop in and the reels keep reacting until no new cluster can form. Each winning cluster that does not use a Wild creates a new Wild, which keeps feeding the cascade.\n\nBonus Symbols can land in the base game in four versions: normal, Mini, Major and Grand. When one lands there is a chance to trigger Cosmic Prize, where 15 clickable orbs appear and you reveal rewards until three match. Mini, Major and Grand rewards can only appear when the matching Bonus Symbol helped trigger the feature.\n\nThree Scatter Symbols in a round trigger eight Free Spins. Two Wilds are created in random positions at the start, and all Wilds remain sticky for the whole feature. Clusters that use a Wild create a Multiplier Wild, with the multiplier depending on the Wilds and multipliers involved. One Scatter during the feature adds two extra Free Spins, up to a set maximum the page doesn't name.\n\nThe page also leaves out the number of reels, the prize values and how the Multiplier Wilds are calculated. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits Reactoonz fans who want a faster, reel-based take with a proper Free Spins round. It doesn't suit players who prefer a fixed grid that reads the same on every spin.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is that fixed version: a 7x7 grid, clusters of five or more, the Gargantoon charge meter and a listed maximum win of 4,570x. [Bonanza Megaways](/slots/big-time-gaming/bonanza-megaways) from Big Time Gaming is the classic changing-reel game, but it pays in ways across six reels instead of clusters.\n\nThe honest downside sits in Cosmic Prize: a trigger from normal Bonus Symbols alone cannot reveal the Mini, Major or Grand rewards.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=reactoonzblitzways&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Changing grid with up to 16,807 Blitzways",
+    "Every winning cluster that doesn't use a Wild creates a new Wild",
+    "All Wilds stay sticky for the whole Free Spins feature",
+    "Each Scatter during Free Spins adds two extra spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Mini, Major and Grand rewards need the matching Bonus Symbol in the trigger",
+    "Maximum number of Free Spins is not stated on the official page",
+    "Reward values and Multiplier Wild maths are not explained",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/reactoonz-blitzways.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "bonanza-megaways"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/reactoonz-blitzways"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

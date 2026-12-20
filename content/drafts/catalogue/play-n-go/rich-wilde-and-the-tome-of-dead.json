@@ -1,0 +1,70 @@
+{
+  "slug": "rich-wilde-and-the-tome-of-dead",
+  "name": "Rich Wilde and the Tome of Dead",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-04-24",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "egypt",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Cluster pays & cascades",
+      "description": "At least four matching symbols form a winning cluster on the 5x5 grid, then disappear so new symbols cascade in."
+    },
+    {
+      "name": "Multiplier Wilds",
+      "description": "A Multiplier Wild in a win multiplies the payout by up to 5x in the Base Game and up to 10x in the Bonus Game; only the highest in a cluster applies."
+    },
+    {
+      "name": "The All-Seeing Eye",
+      "description": "A closed frame may appear on the grid, and a winning cluster covering it summons 2-4 Wilds."
+    },
+    {
+      "name": "Ritual of Banishment",
+      "description": "Every win adds charge: 8 Charges add 2-4 Wilds, 16 add more Wilds and destroy symbols, and 30 also upgrade all low-paying symbols."
+    }
+  ],
+  "review": "Rich Wilde and the Tome of Dead is a Play'n GO grid slot in which the explorer breaks a sacred seal and unleashes Ammit, the Devourer of the Dead, and the free demo on this page runs the full game, so you can watch the Ritual of Banishment charge before you play for money.\n\nPlay'n GO pitches it as the Book of Dead experience moved to a 5x5 cascading grid. There are no paylines: at least four matching symbols form a winning cluster, the winning symbols disappear and new ones cascade in.\n\nThree Wilds are in play, and the page singles out the Multiplier Wild. Whenever it contributes to a win it multiplies the payout by up to 5x in the Base Game and up to 10x in the Bonus Game, and if several appear in one cluster only the highest value is applied. The All-Seeing Eye may appear at any moment as a closed frame on the grid; if a winning cluster covers it, 2 to 4 Wilds are summoned.\n\nEvery win also charges the Ritual of Banishment. At 8 Charges, 2 to 4 Wilds appear. At 16 Charges, more Wilds appear and their energy destroys symbols in a pattern. At 30 Charges, the final level adds Wilds and transforms all low-paying symbols into their high-paying counterparts.\n\nWhat the page leaves out is the Bonus Game itself. It is mentioned only as the place where the Multiplier Wild reaches 10x, with no trigger, length or rules given, and the other two Wilds are not described. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a charge meter that builds with every win and prefer grid play to the classic book format. It is a poor fit for anyone expecting Book of Dead's expanding-symbol free spins, which the page doesn't mention here.\n\n[Book of Dead](/slots/play-n-go/book-of-dead), the game it reworks, is a 5x3 slot with ten paylines and a free spins round built on one expanding symbol; the site lists it with a 5,000x maximum win. [Rise of Olympus](/slots/play-n-go/rise-of-olympus) is a 5x5 cascading grid where three gods bring different modifiers.\n\nThe honest downside is that Multiplier Wilds don't stack: with several in one cluster, only the highest value counts.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=tomeofdead&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Clusters need only four matching symbols on the 5x5 grid",
+    "Multiplier Wild pays up to 5x in the Base Game and up to 10x in the Bonus Game",
+    "Ritual of Banishment has three levels at 8, 16 and 30 Charges",
+    "Final level turns all low-paying symbols into high-paying ones",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Only the highest Multiplier Wild in a cluster is applied",
+    "Bonus Game is mentioned but not explained on the official page",
+    "The symbol upgrade needs 30 Charges",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/rich-wilde-and-the-tome-of-dead.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "rise-of-olympus",
+    "reactoonz"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/rich-wilde-and-the-tome-of-dead"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

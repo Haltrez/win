@@ -1,0 +1,67 @@
+{
+  "slug": "static-nightmare-abyssways",
+  "name": "Static Nightmare ABYSSWAYS",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-10-30",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "grid-expansion",
+    "expanding-wilds",
+    "sticky-wilds",
+    "walking-wilds"
+  ],
+  "themes": [
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Expanding Reels",
+      "description": "When a Scatter lands, its reel expands with extra symbol positions, up to a maximum of 6 rows."
+    },
+    {
+      "name": "ABYSSWAYS Free Spins",
+      "description": "Three Scatters launch 8 Free Spins in which marked bottom symbols fall away and a new full row appears on top after each spin."
+    },
+    {
+      "name": "Growing Wilds",
+      "description": "In the base game, Wilds can expand by one position whenever a Scatter appears and can also grow on their own at the end of a spin."
+    },
+    {
+      "name": "Sticky, Shifting Wilds",
+      "description": "During Free Spins, Wilds are sticky, expand downward, then compress and try to slide horizontally between spins."
+    }
+  ],
+  "review": "Static Nightmare ABYSSWAYS is a Play'n GO slot set in a quiet suburb where the TV static is hiding something, and the free demo on this page runs the full game, so you can watch the reels change height before you play for money.\n\nThe setting is retro horror: buzzing screens, phantom cables across the lawns and neighbours who keep vanishing. Play'n GO's page doesn't give the number of reels, the starting rows or how wins are counted, so the ABYSSWAYS name is explained only through what the reels do.\n\nIn the base game the Scatter sets things off. When one lands, its reel expands, adding extra symbol positions and pushing the grid up to a maximum of 6 rows. Whenever a Scatter appears, any Wilds on the reels can also expand by one position, and each Wild has a chance to grow on its own at the end of a spin. Wilds substitute for all symbols except Scatters.\n\nThree Scatters launch 8 Free Spins with ABYSSWAYS. At the end of each spin, marked symbols at the bottom fall away and a new full row appears on top, so the reel height changes between spins. Wilds become sticky for the round. They expand downward when prompted, then compress and try to slide horizontally into new positions between spins, moving through gaps where they can. Extra Scatters can add more Free Spins up to a cap, but the page doesn't say what that cap is.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy a grid that keeps reshaping itself and wilds that last a whole bonus. It is a weaker fit for anyone who wants fixed lines.\n\n[White Rabbit Megaways](/slots/big-time-gaming/white-rabbit) from Big Time Gaming is the well-known take on reels that extend during free spins, with a listed 17,420x maximum win. For another horror game built on wilds, [Death Becomes You](/slots/hacksaw-gaming/death-becomes-you) turns its VS symbols into full-reel wilds that carry duel multipliers.\n\nThe honest downside is the vagueness around the bonus: the sticky Wilds only \"try\" to slide into new positions, and with no stated cap on extra spins and no count of ways, the page tells you how the round moves but not how far it can go.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=staticnightmare&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Reels expand up to a maximum of 6 rows when Scatters land",
+    "Three Scatters launch 8 Free Spins with a new full row arriving after each spin",
+    "Wilds are sticky during Free Spins and can slide into new positions",
+    "Base-game Wilds can grow when a Scatter appears",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Number of reels and how wins are counted are not stated",
+    "The cap on extra Free Spins is mentioned but not given",
+    "Sticky Wilds only try to move, so their path is not predictable",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/static-nightmare-abyssways.webp",
+  "related": [
+    "white-rabbit",
+    "death-becomes-you",
+    "evil-eyes"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/static-nightmare-abyssways"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

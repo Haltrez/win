@@ -1,0 +1,67 @@
+{
+  "slug": "playn-go-mole-digger",
+  "name": "Play'n GO Mole Digger",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-01-08",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "money-collect",
+    "jackpot"
+  ],
+  "themes": [
+    "animals",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Feature Pots",
+      "description": "Green, red and blue Gems fill the BOOST, MYSTERY and COLLECT pots, which can add their enhancements to Hold'n Win."
+    },
+    {
+      "name": "Mine Cart Cash Collect",
+      "description": "At random, one to five Mine Carts stop under reels and collect any cash Gem values on the reel above."
+    },
+    {
+      "name": "Hold'n Win",
+      "description": "The bonus starts with three re-spins, any new Gem resets the counter, and a full grid awards the Grand cash pot."
+    },
+    {
+      "name": "Gem Enhancements",
+      "description": "Mystery reveals a higher-tier random value, Boost increases all cash values in view and Collect gathers them."
+    }
+  ],
+  "review": "Play'n GO Mole Digger is a Play'n GO slot that follows a bespectacled, hard-hatted mole into a seam of gemstones, and the free demo on this page runs the full game, so you can see how the three feature pots work before you play for money.\n\nRopes, hammers and pickaxes line the shaft, and coloured Gems do the important work. The official page doesn't state the grid size or how ordinary wins pay.\n\nAbove the reels sit three pots: BOOST, MYSTERY and COLLECT. Green, red and blue Gems fill them in the base game and can power up Hold'n Win with their enhancements. Yellow Gems carry cash values. At random in the base game, one to five Mine Carts may roll along the track and stop under reels, and if the reel above a cart shows cash Gem values, those values are collected.\n\nThere are three ways into Hold'n Win: landing six or more Gem symbols, filling the feature pots through collected Gems, or landing a Special Gem that brings entry with one, two or three enhancements. You start with three re-spins, and any new Gem resets the counter. Enhancements resolve in a set order. Mystery reveals a higher-tier random value, Boost increases all cash values in view, and Collect gathers all cash values in view. Mini, Minor, Major and Grand cash pots can be awarded in the round, and completing the grid awards the Grand. The Mine Carts don't run during Hold'n Win.\n\nThe page gives no pot values and doesn't say how many Gems a pot needs. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like coin-style re-spin bonuses with several routes in. It is a weaker fit for anyone looking for free spins, which the page doesn't mention at all. [Moleionaire](/slots/pragmatic-play/moleionaire) gives its mole a very different job on a 7x7 cluster grid with free spins. [Gold Rush – Johnny Cash](/slots/bgaming/gold-rush-johnny-cash) is nearer in mechanics, with six or more coins starting a respin bonus.\n\nThe honest downside is that everything leads to one bonus: pots, carts and Special Gems all feed the same Hold'n Win round, so players who tire of re-spins have nothing else to aim for.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=moledigger&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three ways into Hold'n Win: six or more Gems, filled feature pots or a Special Gem",
+    "Boost, Mystery and Collect enhancements can power up the bonus",
+    "Mine Carts collect cash Gem values at random in the base game",
+    "Completing the grid awards the Grand cash pot",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins round is described",
+    "Official page gives no cash pot values or pot requirements",
+    "Grid size and base-game wins are not described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/playn-go-mole-digger.webp",
+  "related": [
+    "moleionaire",
+    "gold-rush-johnny-cash",
+    "piggy-bank-hold-and-win"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/playn-go-mole-digger"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "tomb-of-gold-reimagined",
+  "name": "Tomb of Gold Reimagined",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-03-26",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "multipliers",
+    "jackpot"
+  ],
+  "themes": [
+    "egypt",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Wilds",
+      "description": "Base-game Wilds can carry x2 or x3, and multipliers that help form the same win add together."
+    },
+    {
+      "name": "Lock'n Gold",
+      "description": "When a Gem Pot triggers, the reels clear to Coins that lock in place while re-spins reset on every new Coin."
+    },
+    {
+      "name": "Double Horus and Serpent's Surge",
+      "description": "The blue feature reveals and doubles selected Coins, while the red feature boosts one Coin and keeps adding value on later spins."
+    },
+    {
+      "name": "Bonus of Anubis",
+      "description": "The purple feature adds four bonus panels from Mini to Grand, each awarded when its three spaces are filled."
+    }
+  ],
+  "review": "Tomb of Gold Reimagined is a Play'n GO slot that reopens a humming, gold-lit Egyptian tomb with three gem pots above the reels, and the free demo on this page runs the full game, so you can see what each pot does before you play for money.\n\nThe base game is the plain part. Wilds can land as regular Wilds or as Multiplier Wilds worth x2 or x3, and if more than one Multiplier Wild helps form a win, the multipliers add together, so x2 plus x3 becomes x5. The official page doesn't state the grid size or the number of paylines.\n\nAbove the reels sit three pots, each tied to a different coloured Gem Scatter. Matching Scatters are collected into their pot, and any one, two or all three pots can trigger the feature. That feature is Lock'n Gold: the reels clear to Coins only, every Coin that lands locks in place, and the re-spins reset whenever one or more Coins land. Coin values stay hidden until a pot feature flips them or the round ends.\n\nWhich pots triggered decides what happens inside. The blue pot brings Double Horus, which flips selected Coins to reveal their values and doubles them, and a Coin can be doubled more than once. The red pot brings Serpent's Surge, which reveals and boosts one Coin, then keeps adding value to it on later spins. The purple pot brings Bonus of Anubis: four bonus panels from Mini up to Grand appear, each with three spaces, and filling a panel awards that instant bonus.\n\nThe page doesn't say how many Scatters a pot needs, how many re-spins you start with or what the four bonuses are worth, and it describes no free spins. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like coin re-spin rounds with modifiers layered on top. It is a weaker fit for anyone who prefers free spins. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) is the studio's traditional Egyptian option, a 5x3 book game built on expanding symbols. [Tut’s Treasure Tower](/slots/pragmatic-play/tuts-treasure-tower) is closer in mechanics, with locking coins and a counter that resets to three respins.\n\nThe honest downside is the hidden values: Coins stay face down until they are revealed, so for much of the round you cannot tell how it is going.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=tombofgoldreimagined&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Multiplier Wilds of x2 and x3 add together when they share a win",
+    "One, two or all three pots can trigger Lock'n Gold, each with its own modifier",
+    "Double Horus can double the same Coin more than once",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Coin values stay hidden until a pot feature or the end of the round reveals them",
+    "Official page gives no re-spin count, pot requirements or bonus values",
+    "No free spins round is described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/tomb-of-gold-reimagined.webp",
+  "related": [
+    "legacy-of-dead",
+    "book-of-dead",
+    "tuts-treasure-tower",
+    "pyramid-king"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/tomb-of-gold-reimagined"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

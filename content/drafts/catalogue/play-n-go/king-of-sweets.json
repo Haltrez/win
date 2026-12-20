@@ -1,0 +1,68 @@
+{
+  "slug": "king-of-sweets",
+  "name": "King of Sweets",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-06-12",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cascades",
+    "free-spins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "candy",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Sweet Tiles",
+      "description": "A win on top of a Sweet Tile might award a burst of Sweet King Wilds, and golden tiles raise multipliers during Flavour Frenzy."
+    },
+    {
+      "name": "Three Wilds",
+      "description": "The Sweet King Wild substitutes for any symbol, the Flavour Unicorn Wild is 2x2, and the Multiplier Wild reaches up to 10x in the bonus round."
+    },
+    {
+      "name": "Sweet-o-meter",
+      "description": "Every win and effect charges the meter, with thresholds triggering Wild bursts, cascading reactions and the Delicious and Candy Craze mini-events."
+    },
+    {
+      "name": "Flavour Frenzy Free Spin",
+      "description": "A full meter awards a single Free Spin in which the meter resets and can be overcharged for up to seven extra features."
+    }
+  ],
+  "review": "King of Sweets is a Play'n GO grid slot in which a marshmallow-booted king sets out to bring the flavour back to Sweetland, and the free demo on this page runs the full game, so you can watch the Sweet-o-meter fill before you play for money.\n\nThe official page doesn't state the grid size or how wins are formed, so the demo's paytable is the place to check. It does describe Sweet Tiles, shimmering positions on the grid: land a win on top of one and you might be rewarded with a burst of Sweet King Wilds.\n\nThere are three Wilds. The Sweet King Wild stands in for any symbol, the Flavour Unicorn Wild is a 2x2 symbol that strides across the board, and the Multiplier Wild carries boosts of up to 10x in the bonus round. Everything feeds the Sweet-o-meter: every win and every effect adds charge. Reaching set thresholds triggers bursts of Sweet King Wilds, cascading reactions and mini-events named Delicious and Candy Craze, which the page lists without explaining.\n\nA full meter awards the Flavour Frenzy Free Spin, and it is a single spin. During it the Sweet-o-meter resets and can be overcharged, which lets up to seven extra features trigger in one sequence. The Sweet Tiles change too: land on enough of the special golden ones and multipliers go up. The page doesn't give the thresholds, the multiplier values on the golden tiles or what each extra feature does.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a meter that builds through ordinary spins and a bonus packed into one busy sequence. It is a poor fit for anyone who wants a scatter-triggered round with a set number of free spins.\n\n[Reactoonz](/slots/play-n-go/reactoonz), also from Play'n GO, is built the same way: winning clusters on a 7x7 grid charge the Gargantoon, and there is no conventional free spins round. [Sugar Rush](/slots/pragmatic-play/sugar-rush) from Pragmatic Play is the candy alternative with a standard bonus, where three to seven scatters award ten to thirty free spins.\n\nThe honest downside is that the whole bonus is one free spin, so everything rests on how far the meter overcharges in that single sequence.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=kingofsweets&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Sweet-o-meter charges with every win and every effect",
+    "Three Wild types, including a 2x2 Flavour Unicorn Wild",
+    "Multiplier Wild reaches up to 10x in the bonus round",
+    "Flavour Frenzy can trigger up to seven extra features",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "The bonus is a single Free Spin",
+    "Delicious and Candy Craze mini-events are named but not explained",
+    "Official page doesn't state the grid size or how wins form",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/king-of-sweets.webp",
+  "related": [
+    "reactoonz",
+    "sugar-rush",
+    "sweet-kingdom",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/king-of-sweets"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

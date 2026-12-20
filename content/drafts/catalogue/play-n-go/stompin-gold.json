@@ -1,0 +1,68 @@
+{
+  "slug": "stompin-gold",
+  "name": "Stompin’ Gold",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-08-06",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "expanding-wilds",
+    "multipliers",
+    "grid-expansion"
+  ],
+  "themes": [
+    "adventure",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Hide'n Seek Wild Upgrades",
+      "description": "Biggie and Boogie can appear during the Base Game, and depending on who is visible Wilds may expand, gain multipliers or combine both effects."
+    },
+    {
+      "name": "Mystery Symbols",
+      "description": "Groups of Mystery Symbols can land and reveal matching symbols, and individual reveals may uncover a Wild or a Bounty Coin."
+    },
+    {
+      "name": "Hold'n Grow",
+      "description": "A respin feature where Bounty Coins remain in place and additional rows can unlock as more coins appear."
+    },
+    {
+      "name": "Hold'n Spin",
+      "description": "A special Bonus Bounty Coin can activate a Hold'n Spin on a 3x3 grid whose outcome sets the final value of the triggering symbol."
+    }
+  ],
+  "review": "Stompin’ Gold is a Play'n GO video slot about tracking Bigfoot through a misty forest, and the free demo on this page runs the full game, so you can see how the Hold'n Grow respins unfold before you play for money.\n\nTwo Bigfoot characters, Biggie and Boogie, treat the woodland as a game of hide-and-seek, while explorer Jack Tracker follows the footprints.\n\nThe official page skips the basics. It doesn't give the grid size, the number of paylines or how ordinary wins are counted. What it does describe is a base game with three moving parts. Biggie and Boogie can appear during the Base Game and change how Wilds behave: depending on who is visible, Wilds may expand, gain multipliers or do both. Groups of Mystery Symbols can land and reveal matching symbols, and individual reveals may uncover a Wild or a Bounty Coin. Bounty Coins carry multiplier values, and when smaller groups show up the GO Collect meter gathers them and shows visible progression.\n\nHold'n Grow is a respin feature in which Bounty Coins remain in place as the feature continues. As more coins appear, additional rows can unlock, expanding the reel area and making room for further coin values and feature symbols. A special Bonus Bounty Coin can start a Hold'n Spin sequence inside it, played on a 3x3 grid, and its outcome sets the final value of the triggering symbol before play returns to Hold'n Grow.\n\nThe page gives no coin count for the trigger, no number of respins and no multiplier sizes, and it mentions no free spins round. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like coin respin bonuses with a grid that grows. It is a weaker fit for anyone who wants free spins, since the page describes none.\n\n[3 Lucky Monkeys Hold & Win](/slots/bgaming/3-lucky-monkeys-hold-and-win) from BGaming is a close cousin, a 5x3 game with 20 paylines whose stored powers can expand the grid during its respin bonus. [3 Magic Eggs](/slots/pragmatic-play/3-magic-eggs) from Pragmatic Play adds a row for each active modifier in its respins.\n\nThe honest downside is the vague trigger: the page says only that Hold'n Grow is \"possible through the feature flow\", so you can't tell from it what the GO Collect meter needs.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=stompingold&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Biggie and Boogie can make Wilds expand, gain multipliers or both",
+    "Mystery Symbols reveal matching symbols and can uncover a Wild or a Bounty Coin",
+    "Hold'n Grow unlocks additional rows as more Bounty Coins appear",
+    "A Hold'n Spin on a 3x3 grid can play out inside Hold'n Grow",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say how many Bounty Coins trigger Hold'n Grow",
+    "No free spins round is described",
+    "Grid size, paylines and multiplier values are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/stompin-gold.webp",
+  "related": [
+    "3-lucky-monkeys-hold-and-win",
+    "3-magic-eggs",
+    "wolf-gold"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/stompin-gold"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

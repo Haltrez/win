@@ -1,0 +1,69 @@
+{
+  "slug": "nugget-n-nonsense",
+  "name": "Nugget n’ Nonsense",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-04-16",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "hold-and-win",
+    "respins",
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier",
+    "jackpot"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Coins and the Bonus Wheel",
+      "description": "Coins can randomly set off the bonus wheel, which may award Instant Bonuses, Bonus Spins or Super Bonus Spins."
+    },
+    {
+      "name": "Hold & Spin",
+      "description": "Landing six Coins triggers three re-spins where only Coins appear, and each new Coin resets the counter to three."
+    },
+    {
+      "name": "Bonus Spins",
+      "description": "Starts with 10 spins, with Multipliers on reels two and four that can increase by +1 after each win they are part of, up to 8x."
+    },
+    {
+      "name": "Super Bonus Spins",
+      "description": "Starts with eight spins and higher Multipliers that can increase up to 20x, with Extra Spins capped at 20."
+    }
+  ],
+  "review": "Nugget n’ Nonsense is a Play'n GO video slot set in a gold mine full of sparks and runaway carts, and the free demo on this page runs the full game, so you can see what the bonus wheel hands out before you play for money.\n\nThe page mentions win lines but doesn't state how many there are or the size of the grid. Wilds can appear on all reels and substitute for every symbol except Coins, and a win line made up entirely of Wilds pays as the highest symbol.\n\nCoins can land on all reels and can randomly set off the bonus wheel, which may award Instant Bonuses, Bonus Spins or Super Bonus Spins, and more Coins mean a higher chance of a feature. Landing six Coins triggers Hold & Spin directly. You start with three re-spins, only Coins appear, each new Coin resets the counter to three, and the total value of all collected Coins is awarded at the end. A full grid pays the sum of all values on screen.\n\nBonus Spins start with 10 spins. During the round Coins can trigger the wheel to award Multipliers or Extra Spins. Multipliers attach to reels two and four, stay for the round and can increase by +1 after each win they are part of, up to 8x, and Extra Spins are capped at 25. Super Bonus Spins start with eight spins but offer higher Multipliers that can climb to 20x, with Extra Spins capped at 20. Instant Bonuses award fixed prize tiers named Mini, Minor, Major and Grand, without values on the page.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like surprise triggers and multipliers that grow during a bonus. It doesn't suit anyone who wants a set scatter count to chase, because apart from six Coins every feature starts at random.\n\n[Bonanza Megaways](/slots/big-time-gaming/bonanza-megaways) is the famous gold-mine slot, with six reels, cascading wins and a free spins multiplier that rises after every reaction. [Dynamite Diggin Doug](/slots/pragmatic-play/dynamite-diggin-doug) keeps to a 5x3 grid with 10 paylines and three free spins versions.\n\nThe honest downside is the trade-off between the two bonus rounds: the bigger 20x multiplier comes with fewer starting spins and a lower Extra Spins cap.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=nuggetnnonsense&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Six Coins trigger Hold & Spin directly, with re-spins resetting to three",
+    "Bonus Spins multipliers on reels two and four grow by +1 per win, up to 8x",
+    "Super Bonus Spins multipliers can reach 20x",
+    "Bonus wheel can also award Mini, Minor, Major and Grand Instant Bonuses",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Bonus Spins and Super Bonus Spins trigger at random, not from a set symbol count",
+    "Super Bonus Spins start with eight spins and cap Extra Spins at 20",
+    "Number of win lines, grid size and prize tier values are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/nugget-n-nonsense.webp",
+  "related": [
+    "bonanza-megaways",
+    "dynamite-diggin-doug",
+    "wolf-gold"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/nugget-n-nonsense"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

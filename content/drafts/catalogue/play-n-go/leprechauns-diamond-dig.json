@@ -1,0 +1,67 @@
+{
+  "slug": "leprechauns-diamond-dig",
+  "name": "Leprechaun's Diamond Dig",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-08-26",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "money-collect",
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "irish",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Lucky Minecarts",
+      "description": "When the leprechaun appears, a minecart becomes lucky and collects the values of any Diamond symbols directly beneath it."
+    },
+    {
+      "name": "Mega Blast",
+      "description": "When both Lucky Minecarts stop above the same reel, Diamond symbols are collected from across all five reels."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Leprechaun Scatters unlock 10 Free Spins with both minecarts always active, and up to 30 Free Spins can be earned."
+    },
+    {
+      "name": "Mega Blast Multiplier",
+      "description": "Lucky Clovers collected in Free Spins raise the next Mega Blast win by x2, x5, x10 or x25 and add extra spins."
+    }
+  ],
+  "review": "Leprechaun's Diamond Dig is a Play'n GO slot that sends a leprechaun down a diamond mine with two minecarts, and the free demo on this page runs the full game, so you can see a Mega Blast land before you play for money.\n\nThe leprechaun has swapped his pot of gold for pickaxes, and the mine sits beneath the clover-covered hills of the Emerald Isle. The page mentions five reels but not the number of rows or how ordinary wins pay, so check the demo's paytable for those.\n\nTwo minecarts move above the reels with every spin. When the leprechaun appears, a cart becomes lucky: it collects any Diamond symbols directly beneath it and adds their values to your winnings. When both Lucky Minecarts stop above the same reel they trigger the Mega Blast, which collects Diamond symbols from across all five reels.\n\nThree or more Leprechaun Scatters unlock 10 Free Spins, during which both minecarts are always active. Lucky Clovers can land in the round, and each one collected feeds the Mega Blast Multiplier Meter. Three Clovers bring a x2 multiplier and 8 extra Free Spins, six bring x5 and 6 extra, nine bring x10 and 4 extra, and twelve bring x25 and 2 extra. The multiplier applies to your next Mega Blast win. Up to 30 Free Spins can be earned, and x25 is the top of the meter.\n\nThe page doesn't say what values the Diamonds can carry. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like collect games where a visible meter builds through the bonus. It is a weaker fit for anyone who wants multipliers that apply to every win, because these are reserved for the Mega Blast.\n\n[Leprechaun's Fortune](/slots/advantplay/leprechauns-fortune) from AdvantPlay is a simpler Irish collect game: 5x3 reels, 10 paylines and a coin collection with no free games. [Clover Gold](/slots/pragmatic-play/clover-gold) from Pragmatic Play is closer in structure, with collect symbols on reel five and a collection multiplier that rises during its free spins.\n\nThe honest downside is the double condition on the best prize: Clovers can build the multiplier all the way up, but it pays only on a Mega Blast, and that needs both carts to stop above the same reel.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=leprechaunsdiamonddig&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Lucky Minecarts collect Diamond values from the reel beneath them",
+    "Mega Blast collects Diamonds from across all five reels",
+    "Both minecarts are always active during the 10 Free Spins",
+    "Clover meter adds extra spins and a Mega Blast multiplier of up to x25",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Clover multiplier applies only to a Mega Blast win",
+    "Mega Blast needs both carts to stop above the same reel",
+    "Diamond values, rows and base-game wins are not described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/leprechauns-diamond-dig.webp",
+  "related": [
+    "leprechauns-fortune",
+    "clover-gold",
+    "le-prechaun"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/leprechauns-diamond-dig"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

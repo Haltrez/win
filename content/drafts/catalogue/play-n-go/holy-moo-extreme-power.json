@@ -1,0 +1,69 @@
+{
+  "slug": "holy-moo-extreme-power",
+  "name": "Holy Moo! Extreme Power",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-08-13",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "money-collect",
+    "free-spins",
+    "jackpot"
+  ],
+  "themes": [
+    "mythology",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Divine Moo-ment Cash Collect",
+      "description": "Winning clusters leave persistent frames, and when a Collector symbol lands those frames transform into coin values that are summed and awarded."
+    },
+    {
+      "name": "Collector Path Progression",
+      "description": "Every Collector symbol feeds a progression bar that unlocks new collector variants, and only unlocked types can land on the grid."
+    },
+    {
+      "name": "Instant Prize System",
+      "description": "Collector symbols can trigger random instant prizes across Mini, Major, Mega and Grand tiers."
+    },
+    {
+      "name": "Free Spins with Dual Modes",
+      "description": "Scatter symbols trigger six Free Spins and a Super Scatter unlocks Olympian Spins; the feature does not retrigger."
+    }
+  ],
+  "review": "Holy Moo! Extreme Power is a Play'n GO grid slot that turns Zeus and the rest of Olympus into cows, and the free demo on this page runs the full game, so you can watch the cash collect system build before you play for money.\n\nPrometheus has turned the gods into cattle, and the former king of the heavens, now billed as Moo-ighty Zeus, stands at the edge of Moolympus gathering strength and hoarding wealth.\n\nWins come from clusters of five or more connected symbols. Winning symbols clear, new ones drop in and the cascade continues until no new clusters appear, with Wilds substituting for most symbols. The page never states the size of the grid.\n\nThe centre of the game is the Divine Moo-ment Cash Collect System. Winning clusters leave persistent frames on the grid, and when a Collector symbol lands those frames turn into coin values that are summed and awarded. If more than one Collector appears in the same sequence, each can collect the same values again. Every Collector also feeds a progression bar that unlocks new collector variants with different behaviours, and only unlocked types can land. Collectors can trigger random instant prizes too, across Mini, Major, Mega and Grand tiers, with more tiers opening as progression advances.\n\nScatter symbols trigger six Free Spins, and a Super Scatter unlocks Olympian Spins, an enhanced mode the page describes only as having its own dynamics. Cascades stay active throughout, and the feature does not retrigger. The page doesn't say how many Scatters are needed, what the coin values or prize tiers are worth, or how long collector progress lasts.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like collect mechanics layered over cascades. It is a weaker fit for anyone who wants every feature available from the first spin.\n\n[Rise of Olympus](/slots/play-n-go/rise-of-olympus) is the studio's straight-faced Zeus game, a 5x5 cascading grid with three god powers and a listed maximum win of 5,000x. [Ze Zeus](/slots/hacksaw-gaming/ze-zeus) from Hacksaw Gaming is closer in mechanics: it also marks the squares behind winning clusters and waits for a second symbol to activate them.\n\nThe honest downside is the short bonus: six Free Spins with no retrigger, and frames that only turn into coin values when a Collector lands.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=holymooep&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Winning clusters leave persistent frames that Collectors turn into coin values",
+    "Multiple Collectors in one sequence can collect the same values again",
+    "Collector Path unlocks new collector variants as you progress",
+    "Instant prizes across Mini, Major, Mega and Grand tiers",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Only six Free Spins, and the feature does not retrigger",
+    "Frames pay nothing until a Collector symbol lands",
+    "Grid size, coin values and prize tier values are not stated on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/holy-moo-extreme-power.webp",
+  "related": [
+    "rise-of-olympus",
+    "reactoonz",
+    "ze-zeus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/holy-moo-extreme-power"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

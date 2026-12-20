@@ -1,0 +1,62 @@
+{
+  "slug": "super-flip-deluxe",
+  "name": "Super Flip Deluxe",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-07-29",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "respins",
+    "free-spins",
+    "jackpot"
+  ],
+  "themes": [
+    "classic",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Second Chance Re-Spin",
+      "description": "When Reels 1 and 2 land with matching symbols but no win forms, Reels 3 to 5 spin again."
+    },
+    {
+      "name": "Instant Prizes",
+      "description": "Coin overlays can attach to any symbol in the base game and give a shot at the MINI, MINOR, MAJOR or GRAND prize."
+    },
+    {
+      "name": "Flipped Free Spins",
+      "description": "Three or more Super Flip Scatters trigger 15 Free Spins with the reel order reversed, retriggerable up to a maximum of 90."
+    }
+  ],
+  "review": "Super Flip Deluxe is a Play'n GO slot that refreshes the original Super Flip with a cleaner look and new Instant Prizes, and the free demo on this page runs the full game, so you can see the reels swap sides before you play for money.\n\nPlay'n GO presents it as a simple game: no gimmick, just the flip. The page refers to Reels 1 to 5 but doesn't give the number of rows or paylines, so check the demo's paytable for the layout.\n\nThe base game has two features. The Second Chance Re-Spin triggers when Reels 1 and 2 land with matching symbols, Wilds included, but no win forms: Reels 3 to 5 then spin again. Instant Prizes come from Coin overlays, which can attach to any symbol in the base game and give you a shot at one of four prizes, MINI, MINOR, MAJOR or GRAND. The two don't mix, because no Instant Prizes are awarded during the Re-Spin.\n\nThree or more Super Flip Scatters trigger 15 Free Spins, and this is where the name comes from. In the round the reels flip: Reel 5 becomes Reel 1, Reel 4 becomes Reel 2, and so on. Play'n GO says the shift is designed to boost your chances but doesn't explain how. Three more Scatters during the feature add 15 more spins, up to a maximum of 90.\n\nThe page doesn't state what the four Instant Prizes are worth or how a Coin overlay decides between them. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like uncomplicated games with one clear bonus. It is a weaker fit for anyone who wants multipliers in the free spins, since the page mentions none.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the nearest relative from the same studio: its Respin of Fire gives the third reel another spin when two stacked reels fail to pay, the same second-chance idea on a 3x3 grid, though it has no free spins and a listed 800x maximum win. [Book of Dead](/slots/play-n-go/book-of-dead) is the studio's five-reel classic, built on one expanding-symbol bonus.\n\nThe honest downside is how the extras are fenced off: Coin overlays are described for the base game only, and the Re-Spin cannot award an Instant Prize.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=superflipdeluxe&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Second Chance Re-Spin when Reels 1 and 2 match without a win",
+    "Coin overlays give a shot at MINI, MINOR, MAJOR or GRAND Instant Prizes",
+    "15 Free Spins with the reel order flipped",
+    "Retriggers add 15 spins at a time, up to a maximum of 90",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No Instant Prizes during the Re-Spin",
+    "Values of the four Instant Prizes are not stated",
+    "Rows and paylines are not given on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/super-flip-deluxe.webp",
+  "related": [
+    "fire-joker",
+    "book-of-dead",
+    "elvis-frog-in-vegas"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/super-flip-deluxe"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

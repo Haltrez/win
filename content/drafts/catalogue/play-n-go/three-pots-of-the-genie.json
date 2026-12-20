@@ -1,0 +1,70 @@
+{
+  "slug": "three-pots-of-the-genie",
+  "name": "Three Pots of the Genie",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-09-29",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "hold-and-win",
+    "respins",
+    "multipliers",
+    "jackpot"
+  ],
+  "themes": [
+    "fantasy",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Lock'n Gold",
+      "description": "One or more Gem Scatters start 4 re-spins that reset when a new Coin or Scatter lands, with sticky Coins worth 1x to 10x the bet."
+    },
+    {
+      "name": "Blue Pot Bonus",
+      "description": "Blue Double Scatters double the value of 1 to 3 randomly selected Coins, and Coins can be doubled multiple times."
+    },
+    {
+      "name": "Red Pot Bonus",
+      "description": "Red Ignite Scatters increase the value of a chosen Coin by 1 or 2 when they land and again on each subsequent spin."
+    },
+    {
+      "name": "Purple Pot Bonus",
+      "description": "Purple Bonus Scatters fill four instant bonus panels: Mini (20x total bet), Minor (50x), Major (100x) and Grand (1000x)."
+    }
+  ],
+  "review": "Three Pots of the Genie is a Play'n GO slot built around a genie and three mystical pots that power a coin re-spin feature, and the free demo on this page runs the full game, so you can see what each pot does before you play for money.\n\nThe page describes a 6-reel video slot with 4096 payways, paying for adjacent symbol combinations from left to right. It doesn't give the number of rows. Wilds appear on reels 2 to 5 as regular Wilds or as x2 and x3 Multiplier Wilds, in the base game only, and their multipliers are added together, not multiplied.\n\nThe main feature is Lock'n Gold, which activates when one or more of the three Gem Scatters land: Blue Double, Red Ignite or Purple Bonus. You receive 4 re-spins, which reset every time a new Coin or Scatter lands. Coins stick in place, carry values from 1x to 10x the bet and are added together. The feature ends when the re-spins run out or after a maximum of 108 spins.\n\nBlue Double Scatters double the value of 1 to 3 randomly selected Coins, and a Coin can be doubled more than once. Red Ignite Scatters raise the value of a chosen Coin by 1 or 2 when they land and again on each following spin until the feature ends. Purple Bonus Scatters fill four instant bonus panels: Mini (20x total bet), Minor (50x), Major (100x) and Grand (1000x). Completing a panel awards that bonus. There are no free spins and no gamble mode.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win; the game's own info screen shows the RTP of the version you are playing. The 1000x is the Grand panel prize, not a stated ceiling. The official wording is unclear on whether Coin values are hidden until the end, so that detail is left out.\n\nIt suits players who like coin re-spin features, less so anyone who wants more than one kind of bonus.\n\n[3 Magic Eggs](/slots/pragmatic-play/3-magic-eggs) is close in structure, with three coloured collections that can randomly trigger a hold and win round, while [Genie’s Gem Bonanza](/slots/pragmatic-play/genies-gem-bonanza) takes the genie theme to a pay-anywhere game with free spins.\n\nThe honest downside is that everything rests on one feature: a Lock'n Gold round that draws few Coins is the whole bonus.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=threepotsofthegenie&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three pot bonuses that change Coin values during Lock'n Gold",
+    "Purple Pot panels award Mini 20x, Minor 50x, Major 100x and Grand 1000x",
+    "Re-spins reset every time a new Coin or Scatter lands",
+    "Multiplier Wilds of x2 and x3 add together in the base game",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "No free spins and no gamble mode",
+    "Multiplier Wilds appear in the base game only",
+    "Official wording is unclear on whether Coin values are hidden or visible"
+  ],
+  "image": "/thumbs/play-n-go/three-pots-of-the-genie.webp",
+  "related": [
+    "3-magic-eggs",
+    "genies-gem-bonanza",
+    "golden-genie",
+    "genie-mystery"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/three-pots-of-the-genie"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "4096 ways"
+}

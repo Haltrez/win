@@ -1,0 +1,69 @@
+{
+  "slug": "rise-of-olympus-1000",
+  "name": "Rise of Olympus 1000",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-02-05",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "pay-anywhere",
+    "scatter-pays",
+    "cascades",
+    "multipliers",
+    "free-spins",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Scatter Pays and Cascades",
+      "description": "Eight or more matching symbols anywhere pay, then the grid cascades until no new wins form."
+    },
+    {
+      "name": "Divine Multipliers",
+      "description": "Multipliers have 15 stages from x2 up to x1000, add together and apply to the total round win."
+    },
+    {
+      "name": "God Upgrades",
+      "description": "Multipliers arrive as Hades and can upgrade to Poseidon and then Zeus, with each upgrade raising the value by at least one stage."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Scatters trigger 12 Free Spins in which multipliers used in wins are cumulative, and re-triggers add three spins."
+    }
+  ],
+  "review": "Rise of Olympus 1000 is a Play'n GO slot that reunites Zeus, Poseidon and Hades on a Scatter Pays grid with multipliers reaching x1000, and the free demo on this page runs the full game, so you can watch the multiplier ladder climb before you play for money.\n\nSymbols pay anywhere. Land eight or more matching symbols for a win, then the grid cascades and keeps counting until everything settles. The official page doesn't state the grid size.\n\nThe Divine Multipliers are the centre of the game. There are 15 stages, from x2 up to x1000, and when several multipliers are on the grid their values add together and apply to the total round win. Multipliers arrive as Hades and have a chance to upgrade to Poseidon and then to Zeus. An upgrade raises the value by at least one stage, and Zeus can jump to higher stages multiple times until the cap is reached. Only one multiplier type can exist in a round. If a round with a multiplier also has wins, that multiplier always moves up one stage, and a Super Upgrade can randomly boost an upgraded multiplier again, potentially to the final stage.\n\nThree or more Scatters trigger 12 Free Spins, and re-triggers add three more spins. Multipliers used in wins are cumulative during the round, building in an on-screen container. GO Ultra is an optional mode that makes every Hades multiplier upgrade to Poseidon; the page doesn't say what it costs.\n\nThe x1000 is the top multiplier stage, not a maximum win. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like pay-anywhere cascades with large multipliers. It is a weaker fit for fans of the first game's format. [Rise of Olympus](/slots/play-n-go/rise-of-olympus) is that original, a 5x5 grid where each god has a different modifier and the stored max win is 5,000x. [Gates of Olympus 1000](/slots/pragmatic-play/gates-of-olympus-1000) is the direct rival, also paying on eight or more symbols anywhere with orbs worth up to 1,000x.\n\nThe honest downside sits in the free spins: multipliers that don't form a win aren't carried over, so a multiplier that lands in a round without a win adds nothing to the container.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=riseofolympus1000&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "15 multiplier stages from x2 up to x1000 that add together",
+    "A multiplier moves up one stage whenever its round also has wins",
+    "Multipliers used in wins carry forward through the 12 Free Spins",
+    "Super Upgrade can lift a multiplier to the final stage",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free Spins multipliers that don't form a win aren't carried over",
+    "Page does not state what the optional GO Ultra mode costs",
+    "Grid size is not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/rise-of-olympus-1000.webp",
+  "related": [
+    "rise-of-olympus",
+    "gates-of-olympus-1000",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/rise-of-olympus-1000"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Scatter pays"
+}

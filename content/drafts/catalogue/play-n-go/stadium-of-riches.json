@@ -1,0 +1,60 @@
+{
+  "slug": "stadium-of-riches",
+  "name": "Stadium of Riches",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-11-20",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-symbols"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Trophy Scatter Wild",
+      "description": "The Trophy is a Scatter that doubles as a Wild and helps complete line wins."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Trophies award eight Free Spins with one randomly selected Expanding Symbol that fills its reels and pays when scattered."
+    },
+    {
+      "name": "Re-triggers",
+      "description": "Three or more Trophies during the round add eight extra spins and one more randomly chosen Expanding Symbol."
+    }
+  ],
+  "review": "Stadium of Riches is a Play'n GO slot that takes the expanding-symbol bonus to a floodlit football stadium, and the free demo on this page runs the full game, so you can see how the Expanding Symbols behave before you play for money.\n\nGolden boots, a referee's whistle and a keeper's gloves set the scene inside a roaring, all-seater arena. The Trophy is the symbol to watch: it is a Scatter that doubles as a Wild and helps complete line wins throughout play. The official page doesn't state the grid size or the number of lines.\n\nHit three or more Trophies to launch Free Spins, which start with eight spins. One regular symbol is randomly selected as a special Expanding Symbol. When enough of them land, the symbol expands to fill its reels and pays even when scattered across them, so it does not need to sit on neighbouring reels.\n\nRe-triggers do more than add spins. Finding three or more Trophies again adds eight extra spins and unlocks an additional randomly chosen Expanding Symbol, so a round that keeps re-triggering ends up with several symbols that can fill reels.\n\nThat is the whole feature list. The page describes no base-game modifiers, no gamble and no bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who know the book formula and want it with a football theme. It is a weaker fit for anyone who wants base-game features between bonuses. [Book of Dead](/slots/play-n-go/book-of-dead) is the studio's template for this format, a 5x3 game where three or more scatters award ten free spins with one expanding symbol. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) adds extra expanding symbols according to the size of the trigger, where Stadium of Riches adds them through re-triggers.\n\nThe honest downside is how much rides on the draw: the Expanding Symbol is picked at random, and the page gives no way to influence which regular symbol is chosen, so two bonuses with the same number of spins can be worth very different amounts.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=stadiumofriches&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Trophy acts as both Scatter and Wild",
+    "Each re-trigger adds eight spins and another Expanding Symbol",
+    "Expanding Symbols pay even when scattered across the reels",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "The Expanding Symbol is chosen at random",
+    "No base-game features beyond the Trophy Scatter Wild are described",
+    "Grid size and number of lines are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/stadium-of-riches.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "football-fever"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/stadium-of-riches"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

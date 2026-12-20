@@ -1,0 +1,71 @@
+{
+  "slug": "viking-runecraft-1000",
+  "name": "Viking Runecraft 1000",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-08-25",
+  "releaseDatePrecision": "day",
+  "reels": "6x5",
+  "mechanics": [
+    "scatter-pays",
+    "pay-anywhere",
+    "cascades",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Scatter Pay Grid",
+      "description": "8 or more matching symbols anywhere across the 6x5 grid pay, with no paylines or fixed shapes."
+    },
+    {
+      "name": "Multi-Stage Multipliers",
+      "description": "The multiplier system runs across 15 stages from x2 to x1000, and qualifying values sum together before being applied to the win."
+    },
+    {
+      "name": "God-Based Progression",
+      "description": "Multipliers climb from Heimdall to Freya to Thor through cascading play, and Thor multipliers can upgrade more than once."
+    },
+    {
+      "name": "Free Spins",
+      "description": "3 or more scatters trigger 12 Free Spins in which a multiplier container accumulates qualifying multiplier values."
+    }
+  ],
+  "review": "Viking Runecraft 1000 is a Play'n GO grid slot in which the Norse gods Heimdall, Freya and Thor drive a ladder of multipliers, and the free demo on this page runs the full game, so you can watch the multipliers upgrade before you play for money.\n\nThe runes drop onto a 6x5 grid. There are no paylines and no fixed shapes: 8 or more matching symbols anywhere on the grid pay. Winning symbols clear and fresh ones drop into the gaps, and cascades keep running until no new wins form, so a single result can unfold in several stages.\n\nThe multiplier system runs across 15 stages, from x2 all the way up to x1000. The stages follow one path through the three gods: Heimdall opens it, Freya carries it on and Thor takes it to its highest reach. Upgrades arrive through cascading play, and Thor multipliers can upgrade more than once to reach the top stages. Where multiplier values qualify, they are summed into one combined figure before that total is applied to the win.\n\nLanding 3 or more scatters triggers 12 Free Spins, with further scatters adding more. During the feature a multiplier container holds and accumulates qualifying multiplier values across the round. Retriggers extend play up to a spin cap, but the page doesn't print what that cap is.\n\nThe page doesn't explain how a multiplier first appears on the grid, what makes one qualify, or what the stages between x2 and x1000 are worth. Play'n GO's page doesn't publish RTP, volatility or a maximum win; the game's own info screen shows the RTP of the version you are playing. The x1000 is the top multiplier stage, not a maximum win.\n\nIt suits players who know pay-anywhere cascade games and want a multiplier ladder with a very large top step. It is a weaker fit for anyone who wants each rule spelled out first.\n\n[Gates of Olympus 1000](/slots/pragmatic-play/gates-of-olympus-1000) is the closest match on the site, with the same 6x5 grid and eight-symbol rule plus a running multiplier total in free spins. [Rise of Olympus](/slots/play-n-go/rise-of-olympus) is Play'n GO's own three-god cascade game, on a smaller 5x5 grid.\n\nThe honest downside is the vagueness around the headline number: the page names x1000 as the top stage but says nothing about how many upgrades it takes to get there.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=vikingrunecraft1000&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Multiplier ladder of 15 stages, from x2 up to x1000",
+    "Qualifying multipliers are summed before being applied to the win",
+    "12 Free Spins with a container that accumulates multiplier values",
+    "Scatter pays on a 6x5 grid with cascading wins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Page doesn't explain how multipliers appear or what makes them qualify",
+    "Free Spins cap is mentioned but not printed",
+    "No base-game features are described beyond cascades and multipliers"
+  ],
+  "image": "/thumbs/play-n-go/viking-runecraft-1000.webp",
+  "related": [
+    "gates-of-olympus-1000",
+    "rise-of-olympus",
+    "viking-forge",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/viking-runecraft-1000"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Scatter pays"
+}

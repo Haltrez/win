@@ -1,0 +1,70 @@
+{
+  "slug": "redtail-robber-cash-vault-heist",
+  "name": "Redtail Robber Cash Vault Heist",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-10-08",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "money-collect",
+    "free-spins",
+    "multipliers",
+    "hold-and-win",
+    "respins"
+  ],
+  "themes": [
+    "crime",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Fox Collect",
+      "description": "A Fox on reel 5 collects and pays all landed Coin values and may carry an x2, x3, x5 or x10 multiplier."
+    },
+    {
+      "name": "Bonus Game",
+      "description": "Starts on an empty 5x4 grid with 3 lives that reset whenever a new Coin or Mystery symbol lands, then pays the combined value."
+    },
+    {
+      "name": "Free Spins",
+      "description": "3 Scatters on reels 2, 3 and 4 trigger 10 Free Spins with a Fox that stays on the reels and moves between spins."
+    },
+    {
+      "name": "Lucky Coin",
+      "description": "With GO Ultra enabled, a moving Lucky Coin absorbs or doubles the values of adjacent symbols during the Bonus Game."
+    }
+  ],
+  "review": "Redtail Robber Cash Vault Heist is a Play'n GO slot starring Robbert Redtail, a fox with high-tech heist gear in a neon city, and the free demo on this page runs the full game, so you can see Fox Collect at work before you play for money.\n\nIn the base game the Fox appears on reel 5 and substitutes for regular symbols. Landing it also activates Fox Collect, which pays all landed Coin values. Coins can land on any reel with values from x0.2 to x5. The Fox may carry an x2, x3, x5 or x10 multiplier, which applies to its wins and to collected Coin and Cashpot values. A Mystery Symbol can land anywhere and reveals a Cashpot prize of x10, x20, x50 or x100. The page mentions payline wins without a line count and states a grid only for the Bonus Game.\n\nEach Coin has a chance to trigger the Bonus Game, and 6 Coins in one spin always do. It begins on an empty 5x4 grid containing only Coin and Mystery symbols, with 3 lives. Each spin uses one life, a new Coin or Mystery symbol resets the lives to 3, and the combined value of all landed symbols is paid when no lives remain. With GO Ultra enabled, a Lucky Coin moves after each spin and either absorbs the values of adjacent symbols or doubles them; symbol values cannot exceed x5000 the base bet.\n\nScatters appear only on reels 2, 3 and 4, and 3 of them trigger 10 Free Spins. A Fox is placed at a random position and stays throughout, moving between spins with its multiplier re-randomised each time. Another 3 Scatters award 10 more Free Spins, up to a maximum of 100.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win; the game's own info screen shows the RTP of the version you are playing. The x5000 is a limit on single symbol values, not a stated maximum win.\n\nIt suits players who like collect games, less so anyone who wants every symbol to pay by itself.\n\n[Cash Patrol](/slots/pragmatic-play/cash-patrol) is a police-themed collect game on a 5x3 grid, and [Cyberheist City](/slots/pragmatic-play/cyberheist-city) shares the neon heist setting but is built on tumbles and wild multipliers.\n\nThe honest downside is that base-game Coin values are paid only when a Fox lands on reel 5.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=redtailrobber&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Fox multiplier applies to line wins and to collected Coin and Cashpot values",
+    "A Fox stays on the reels for the whole Free Spins feature",
+    "Free Spins can retrigger up to a maximum of 100",
+    "Mystery Symbols reveal Cashpot prizes of x10, x20, x50 or x100",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Base-game Coin values pay only when a Fox lands on reel 5",
+    "Number of paylines and the base-game grid are not stated",
+    "Lucky Coin is only added when GO Ultra is enabled"
+  ],
+  "image": "/thumbs/play-n-go/redtail-robber-cash-vault-heist.webp",
+  "related": [
+    "cash-patrol",
+    "cyberheist-city",
+    "le-bandit",
+    "big-bass-bonanza"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/redtail-robber-cash-vault-heist"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

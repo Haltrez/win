@@ -1,0 +1,70 @@
+{
+  "slug": "tome-of-the-lost",
+  "name": "Tome of the Lost",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-11-22",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "reel-modifiers",
+    "free-spins"
+  ],
+  "themes": [
+    "pirates",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Cascading Grid",
+      "description": "Clusters of 4 or more symbols connected horizontally or vertically win on a 5x5 grid, then are removed so new symbols cascade in."
+    },
+    {
+      "name": "Kraken Marks and Special Wilds",
+      "description": "A win on a Kraken Mark adds 2 Special Wilds, with 2 more after winning on 7, 14 and 27 symbols."
+    },
+    {
+      "name": "Cave Effects",
+      "description": "Darkness removes a row or column from a winning Special Wild's position, and Emptiness removes all of one random regular symbol."
+    },
+    {
+      "name": "Treasure Cave Free Round",
+      "description": "Winning on 42 symbols awards 1 spin with 3 random Cave Effects, rising to a maximum of 7."
+    }
+  ],
+  "review": "Tome of the Lost is a Play'n GO slot that strands the pirate BlackBeardsson in an underwater ship graveyard guarded by the Kraken, and the free demo on this page runs the full game, so you can see how the Cave Effects reshape the grid before you play for money.\n\nThe game is played on a 5x5 cascading grid. Wins are clusters of 4 or more connected symbols, joined horizontally or vertically. Winning symbols are removed and new ones cascade down until no new wins are possible.\n\nKraken Marks can appear randomly on the grid. When a win includes a marked position, the Kraken is awakened and 2 Special Wilds are added once no further wins occur. More Special Wilds arrive after winning on 7, 14 and 27 symbols, with 2 added at each milestone. A win that involves a Special Wild triggers a Cave Effect. Darkness removes a row or column from the Special Wild's position, and if that removes another Special Wild, the effect continues from there. Emptiness picks one regular symbol at random and removes every matching symbol from the grid.\n\nWinning on 42 symbols triggers the Treasure Cave Free Round. It awards 1 spin with 3 random Cave Effects active, and every 3 extra winning symbols over 42 add another, up to a maximum of 7 effects. During the round 11 or 12 Kraken Marks appear, and awakening all of them adds a Mega Wild Kraken that moves down the grid with each cascade before disappearing.\n\nThe intro mentions a Compass that each move charges, but the feature list doesn't explain it beyond that. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like grid games with milestones to chase inside each spin. It is a weaker fit for anyone who wants a long free spins round. [Moon Princess](/slots/play-n-go/moon-princess) is the studio's other 5x5 drop game, where horizontal and vertical connections charge a meter. [The Dog House – Muttley Crew](/slots/pragmatic-play/the-dog-house-muttley-crew) puts pirates on a 5×5 cluster grid with sticky multiplier wilds in free spins.\n\nThe honest downside is the size of the bonus: after 42 winning symbols, the reward the page describes is a single free spin, however many effects come with it.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=tomeofthelost&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Special Wilds are added at 7, 14 and 27 winning symbols",
+    "Darkness and Emptiness Cave Effects clear rows, columns or a whole symbol type",
+    "Treasure Cave Free Round can run up to 7 Cave Effects at once",
+    "Awakening every Kraken Mark in the free round adds a Mega Wild Kraken",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Treasure Cave Free Round is a single spin",
+    "The free round needs wins on 42 symbols to trigger",
+    "The Compass is mentioned but not explained in the feature list",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/tome-of-the-lost.webp",
+  "related": [
+    "moon-princess",
+    "rise-of-olympus",
+    "the-dog-house-muttley-crew",
+    "reactoonz"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/tome-of-the-lost"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

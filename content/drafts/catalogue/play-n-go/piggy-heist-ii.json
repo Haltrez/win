@@ -1,0 +1,71 @@
+{
+  "slug": "piggy-heist-ii",
+  "name": "Piggy Heist II",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-12-17",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "money-collect",
+    "hold-and-win",
+    "respins",
+    "expanding-wilds",
+    "walking-wilds",
+    "multipliers",
+    "gamble"
+  ],
+  "themes": [
+    "crime",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Coin Collect",
+      "description": "Coin Pouch Scatters on reels 1 and 6 collect every Coin Scatter in view, each revealing x0.5 to x25 of the total base bet."
+    },
+    {
+      "name": "Vault Trail",
+      "description": "Each Vault Door Scatter moves the trail one position, and completing all five awards a Re-Spin with one of three Special Wilds."
+    },
+    {
+      "name": "Hold'n Win",
+      "description": "Face-down Coins stick through 3 Re-Spins that reset when new Coins land, then flip to reveal x1 to x30 of the total base bet."
+    },
+    {
+      "name": "Vault Gamble",
+      "description": "A single spin with a 50% chance to double the Hold'n Win winnings or wipe them, playable up to 4 times in a row."
+    }
+  ],
+  "review": "Piggy Heist II is a Play'n GO slot about a crew of pigs planning a bank job, and the free demo on this page runs the full game, so you can follow the Vault Trail before you play for money.\n\nThe official page doesn't state the grid or how regular wins pay. Coin Scatters reveal x0.5 to x25 of the total base bet, and a Coin Pouch Scatter on reel 1 or 6 collects every Coin in view; two Pouches award the Coins twice. Coins that land without a Pouch go to the blue Safe, and Hold'n Win can trigger at random when a Coin is collected. The size of the Safe does not reflect the size of the prize.\n\nEach Vault Door Scatter moves the Vault Trail on one position, and completing all five awards a Special Wild Re-Spin. The wild is shown in advance: an Expanding Chobby Wild with 3 Re-Spins, an Expanding Walking Wild that steps left for up to 10 Re-Spins, or a Mega 2x2 Wild. Multiplier Wilds of x2 or x3 count as that many Wilds and pass their multiplier to every other Wild on the reels.\n\nIn Hold'n Win only face-down Coins land, and they stick. You start with 3 Re-Spins, the counter resets when new Coins land, and the Coins then flip to show x1 to x30 of the total base bet. Afterwards you can collect or enter the Vault Gamble, a single spin with a 50% chance of doubling the winnings; lose and they are wiped. It can be played 4 times in a row, up to a limit of 250x the total bet. GO ULTRA makes Pouches collect every Coin twice and doubles Hold'n Win winnings; its cost isn't stated.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like visible progress and several kinds of wild. It is a weaker fit if you switch bets a lot, since each bet keeps its own trail.\n\n[You Can Piggy Bank On It](/slots/pragmatic-play/you-can-piggy-bank-on-it) plays the same pigs-and-police joke through a vault of money symbols opened in free spins, while [Piggy Bank Hold&Win](/slots/bgaming/piggy-bank-hold-and-win) is a smaller 3x3 coin respin game.\n\nThe honest downside is the gamble: one spin of Police Badges wipes the whole Hold'n Win win.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=piggyheist2&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Vault Trail shows which Special Wild is waiting at the end",
+    "Two Coin Pouch Scatters award the Coins twice",
+    "Multiplier Wilds pass x2 or x3 to every other Wild on the reels",
+    "Trail progress is saved for each bet",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Vault Gamble can wipe the whole Hold'n Win win on one spin",
+    "Grid and regular win type are not described",
+    "Vault Gamble is not available during Auto Play"
+  ],
+  "image": "/thumbs/play-n-go/piggy-heist-ii.webp",
+  "related": [
+    "you-can-piggy-bank-on-it",
+    "piggy-bank-hold-and-win",
+    "cash-patrol",
+    "mystery-heist"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/piggy-heist-ii"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "piggy-heist",
+  "name": "Piggy Heist",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-12-16",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "gamble",
+    "multipliers",
+    "expanding-wilds",
+    "sticky-wilds",
+    "walking-wilds"
+  ],
+  "themes": [
+    "animals",
+    "crime"
+  ],
+  "features": [
+    {
+      "name": "Safe Box",
+      "description": "Every coin on the reels piles into the Safe Box, and when it bursts open the Hold'n Spin feature starts."
+    },
+    {
+      "name": "Hold'n Spin",
+      "description": "The round starts with three spins, each Coin resets the counter, and Coins reveal their prizes when the round ends."
+    },
+    {
+      "name": "Gamble Game",
+      "description": "More Multiplier Coins than Cop Coins multiplies the win, while more cops loses it, for up to four gambles in a row."
+    },
+    {
+      "name": "Stethoscope Wild Meter",
+      "description": "Stethoscope Scatters unlock Multiplier, Expanding, Sticky, Walking and Mega Wilds on a meter that never resets."
+    }
+  ],
+  "review": "Piggy Heist is a Play'n GO slot about a crew of pig robbers cracking a glowing vault, and the free demo on this page runs the full game, so you can try the heist and its gamble before you play for money.\n\nMuscle Pig and Techie Pig lead the gang while alarms blare. The official page doesn't state the grid size or how ordinary wins pay, and it concentrates on three features.\n\nThe first is the Safe Box. Every coin on the reels piles into it, even when the Collector symbol doesn't show up, and when the safe bursts open the Hold'n Spin feature begins. You start with three spins, each Coin that lands resets the counter, and each Coin spins to reveal a prize when the round ends.\n\nThe second is the Gamble Game, offered when that round ends: you can collect or gamble. Landing more Multiplier Coins than Cop Coins multiplies your haul, but if the cops outnumber the loot, the winnings are gone. Play'n GO says you can gamble up to four times in a row.\n\nThe third is the Stethoscope Wild Meter. Each Stethoscope Scatter builds the meter and unlocks a new type of Wild: Multiplier Wilds of up to x100, Expanding Wilds, Sticky Wilds with up to three Respins, Walking Wilds that move across the reels and Mega Wilds that cover 2x2 spaces. The page says the meter never resets, and at full power every Wild type is available and all can hit in a single spin.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. It also doesn't say what makes the safe burst or what a tied gamble does.\n\nIt suits players who like unlocking features over time and making their own decision at the end of a bonus. It is a weaker fit for anyone who dislikes all-or-nothing gambles. [Piggy Bank Hold&Win](/slots/bgaming/piggy-bank-hold-and-win) is a gentler pig-themed coin game on a 3x3 grid with a listed 2,500x ceiling. [Mystery Heist](/slots/bgaming/mystery-heist) covers the robbery theme with 243 ways and locked mystery prizes.\n\nThe honest downside is the gamble itself: lose it and the whole Hold'n Spin win disappears, and that risk repeats on each of the four possible gambles.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=piggyheist&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wild Meter never resets and unlocks five Wild types over time",
+    "Multiplier Wilds can reach up to x100",
+    "Coins feed the Safe Box even without a Collector symbol",
+    "Optional gamble can multiply the Hold'n Spin win up to four times in a row",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Losing the Gamble Game forfeits the whole Hold'n Spin win",
+    "Page does not say what makes the Safe Box burst open",
+    "Grid size and base-game wins are not described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/piggy-heist.webp",
+  "related": [
+    "piggy-bank-hold-and-win",
+    "mystery-heist",
+    "wild-heist-at-peacock-manor"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/piggy-heist"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

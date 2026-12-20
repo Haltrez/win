@@ -1,0 +1,69 @@
+{
+  "slug": "wrappin-more-gold",
+  "name": "Wrappin' More Gold",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-10-22",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "money-collect",
+    "respins",
+    "multipliers",
+    "jackpot"
+  ],
+  "themes": [
+    "egypt",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Collect & Win",
+      "description": "A Collect & Win Scatter Gem, or a mummy on reel 1 with at least one such Gem, starts a re-spin feature with 5 spins and a 2×2 mummy."
+    },
+    {
+      "name": "Three Pots",
+      "description": "Pot 1 uses an 8×5 reel set, Pot 2 a 5×5 set with 2× and 3× multipliers, and Pot 3 a 5×5 set with Double Coins and Double Gems."
+    },
+    {
+      "name": "Instant Bonus",
+      "description": "A landing Wild can trigger a pick of fifteen mystery symbols, awarding the first of Mini, Minor, Major or Grand to show three matches."
+    },
+    {
+      "name": "Bonus Spins",
+      "description": "Three or more Bonus Spins Symbols award 6 Bonus Spins, and retriggers add 3 more up to a cap of 33."
+    }
+  ],
+  "review": "Wrappin' More Gold is a Play'n GO slot in which Pharaoh Khufu hunts the celestial gems his greed scattered across Egypt, and the free demo on this page runs the full game, so you can compare its three Collect & Win pots before you play for money.\n\nRed, green and purple Scatter Gems collect into three matching pots above the reels, while two chests collect Bonus Spins Symbols and Wilds. The page doesn't state the base-game grid or how regular wins pay. Collect & Win is triggered when one of its Scatter Gems lands, or when a mummy symbol lands on reel 1 with at least one such Gem.\n\nEach pot starts with 5 spins and a 2×2 mummy. Pot 1 uses an 8×5 reel set where only Coins and Scatter Gems can land, and six growth levels take the mummy up to the full 8×5, adding spins. Pot 2 uses a 5×5 reel set, can award Extra Spins Gem symbols and can apply 2× and 3× multipliers to the mummy's collection area. Pot 3 uses a 5×5 reel set where Double Coins and Double Gems may appear. In Pots 2 and 3 the mummy tops out at 5×5, and all three pots can award the Mini and Minor Instant Bonus.\n\nA landing Wild can trigger the Instant Bonus at random: fifteen mystery symbols are picked one at a time until Mini, Minor, Major or Grand shows three matches. Three or more Bonus Spins Symbols award 6 Bonus Spins, and a retrigger adds 3 more, up to a cap of 33. GO Ultra starts Collect & Win with 3 extra Gems on the meter; its cost isn't stated.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who want variety from one bonus, less so anyone who wants to know what a trigger will bring.\n\n[Double Mummy’s Jewels 1000](/slots/pragmatic-play/double-mummys-jewels-1000) is a comparable Egyptian collect game with three wild colours that each start a feature. Play'n GO's own [Book of Dead](/slots/play-n-go/book-of-dead) is the plain alternative, with ten paylines and one expanding-symbol bonus.\n\nThe honest downside is complexity: three pots, two chests, an Instant Bonus and Bonus Spins are a lot to track, and the page doesn't say which Gem colour feeds which pot.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=wrappinmoregold&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three Collect & Win pots that each play differently",
+    "Pot 1 runs on an 8×5 reel set with six mummy growth levels",
+    "Pot 2 can apply 2× and 3× multipliers to the collection area",
+    "Bonus Spins can retrigger up to a cap of 33 spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Page doesn't say which Gem colour feeds which pot",
+    "Instant Bonus prize values are not printed",
+    "Base-game grid and win type are not described"
+  ],
+  "image": "/thumbs/play-n-go/wrappin-more-gold.webp",
+  "related": [
+    "double-mummys-jewels-1000",
+    "book-of-dead",
+    "mummys-jewels",
+    "legacy-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/wrappin-more-gold"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

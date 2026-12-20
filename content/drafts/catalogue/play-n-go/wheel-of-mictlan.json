@@ -1,0 +1,67 @@
+{
+  "slug": "wheel-of-mictlan",
+  "name": "Wheel of Mictlan",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-03-19",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "expanding-wilds",
+    "multipliers",
+    "jackpot"
+  ],
+  "themes": [
+    "history",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Flip Wilds",
+      "description": "Two or more Flip Wilds trigger WILD FLIP, where each has a chance to become a full reel Wild."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Scatters trigger 10 Free Spins that can be re-triggered, with WILD FLIP needing only one Flip Wild."
+    },
+    {
+      "name": "Bonus Wheel",
+      "description": "Bonus symbols can start a wheel that awards Multipliers, Instant Prizes, Free Spins or a Cashpot feature."
+    },
+    {
+      "name": "Cashpot Match 3",
+      "description": "Reveal clickable skulls until three of the same Cashpot tier match, and that tier is awarded."
+    }
+  ],
+  "review": "Wheel of Mictlan is a Play'n GO slot set among jungle ruins where Mictlantecuhtli, the god of death, watches an ancient stone wheel turn, and the free demo on this page runs the full game, so you can see what the wheel hands out before you play for money.\n\nThe official page keeps the reels simple and saves its detail for the features. It doesn't state the grid size or how wins are paid, so the demo's paytable is the place to check those.\n\nFlip Wilds are the base-game hook. Land two or more and the WILD FLIP feature triggers, giving each Flip Wild a chance to transform into a full reel Wild. Three Scatter symbols trigger 10 Free Spins, and the round can be re-triggered the same way. During Free Spins only one Flip Wild is needed to set off WILD FLIP.\n\nThe Bonus symbol does two jobs. It is also a Wild, so it helps complete wins, and Bonus symbols can set the Bonus Wheel in motion; landing three always does. The wheel awards one of four prize types: Multipliers, Instant Prizes, Free Spins or a Cashpot feature. If it points to Cashpot, you face a wall of clickable skulls and reveal them until you match three of the same Cashpot tier, which is the one you win. Mictlantecuhtli grows during the wheel moment and shrinks back afterwards, and the page is clear that this is theatre and does not change how the features work.\n\nThe page doesn't list the multiplier values, the instant prizes or the Cashpot tiers. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a base game with reel-filling wilds and a prize wheel with several outcomes. It is a weaker fit for anyone who wants to know the top prizes before playing. [Aztec Magic Deluxe](/slots/bgaming/aztec-magic-deluxe) is a simpler Aztec game with a tripling wild, 10 free spins and 15 paylines. [Emerald King – Wheel of Wealth](/slots/pragmatic-play/emerald-king-wheel-of-wealth) builds its free spins around a bonus wheel that pays extra spins, multipliers or a jackpot.\n\nThe honest downside is that WILD FLIP is a chance, not a result: triggering it gives each Flip Wild the possibility of becoming a full reel Wild, and the page doesn't say how likely that is.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=wheelofmictlan&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Flip Wilds can transform into full reel Wilds",
+    "Only one Flip Wild is needed to trigger WILD FLIP during Free Spins",
+    "Bonus Wheel awards Multipliers, Instant Prizes, Free Spins or a Cashpot pick game",
+    "Bonus symbol also acts as a Wild",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "WILD FLIP only gives each Flip Wild a chance to transform",
+    "Official page lists no multiplier, prize or Cashpot values",
+    "Grid size and win method are not described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/wheel-of-mictlan.webp",
+  "related": [
+    "aztec-magic-deluxe",
+    "emerald-king-wheel-of-wealth",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/wheel-of-mictlan"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

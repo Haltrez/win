@@ -1,0 +1,62 @@
+{
+  "slug": "legion-gold-victory",
+  "name": "Legion Gold Victory!",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-02-27",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "free-spins",
+    "money-collect"
+  ],
+  "themes": [
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Gold Re-Spins",
+      "description": "Landing Coins triggers a hold-and-spin round, and filling the grid unlocks a 1000x prize."
+    },
+    {
+      "name": "Mega Free Spins",
+      "description": "3x3 Mega Symbols shift across the reels during the Free Spins round."
+    },
+    {
+      "name": "Instant Prize Coins",
+      "description": "Instant Prize Coins offer immediate rewards, and Gold Bags sweep up their values and add them to your total."
+    }
+  ],
+  "review": "Legion Gold Victory! is a Play'n GO slot that marches under the golden eagle of Rome, and the free demo on this page runs the full game, so you can see how the Coins and Gold Bags work before you play for money.\n\nThe theme is the Roman Empire: banners, polished armour, Roman architecture and a legion marching for gold and glory. The official page doesn't state the grid size or how line wins pay, so the demo's paytable is the place to check. It describes three features, each in outline only.\n\nGold Re-Spins is the hold-and-spin round. Landing Coins triggers it, and filling the grid unlocks a 1000x prize. The page adds that your grid resets with each spin, and that wording is unclear; it does not state how many Coins start the round or how many re-spins you get. Instant Prize Coins offer immediate rewards, and Gold Bags sweep up their values and add them to your total.\n\nMega Free Spins is the other bonus. During the Free Spins round, colossal 3x3 Mega Symbols shift across the reels. The page doesn't say how Free Spins are triggered, how many spins are awarded or what the Mega Symbols pay, and it makes no mention of multipliers.\n\nThe 1000x belongs to a full grid in Gold Re-Spins and is not presented as the game's ceiling. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like coin-collecting games with a hold-and-spin round and oversized symbols in the bonus. It is a weaker fit for anyone who wants precise rules up front, because the official description is short on numbers.\n\n[Reign of Rome](/slots/hacksaw-gaming/reign-of-rome) from Hacksaw Gaming shares the setting but works differently, with Tribute symbols whose values combine along winning lines on a 5x5 grid. [Pyramid King](/slots/pragmatic-play/pyramid-king) from Pragmatic Play is closer in structure: a 5x3 game with 25 paylines, a respin round where money symbols lock and a separate free spins bonus.\n\nThe honest downside is that the one prize the page puts a number on needs the entire grid filled during Gold Re-Spins, and nothing is said about what a partly filled grid is worth.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=legiongoldvictory&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Gold Re-Spins is a hold-and-spin round triggered by Coins",
+    "Filling the grid in Gold Re-Spins unlocks a 1000x prize",
+    "Gold Bags collect the values of Instant Prize Coins",
+    "3x3 Mega Symbols shift across the reels in Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say how many Coins trigger Gold Re-Spins",
+    "Free Spins trigger and spin count are not stated",
+    "Grid size and win type are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/legion-gold-victory.webp",
+  "related": [
+    "reign-of-rome",
+    "pyramid-king",
+    "legion-x"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/legion-gold-victory"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

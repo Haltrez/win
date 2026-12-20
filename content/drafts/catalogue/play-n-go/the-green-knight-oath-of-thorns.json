@@ -1,0 +1,61 @@
+{
+  "slug": "the-green-knight-oath-of-thorns",
+  "name": "The Green Knight Oath of Thorns",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-07-24",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "fantasy",
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Wild Multipliers",
+      "description": "Multiplier Wilds can appear with x2, x5, x10, x25 or x100 and boost any win they help form by that value."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Scatters award five spins whose Multiplier Wilds rise from x2 to x5, x10, x25 and x100."
+    },
+    {
+      "name": "Thorn Spins",
+      "description": "Two Scatters during Free Spins trigger five Thorn Spins that lock in the current multiplier value and cannot be retriggered."
+    }
+  ],
+  "review": "The Green Knight Oath of Thorns is a Play'n GO slot drawn from Arthurian legend, in which the Green Knight sides with Camelot against a Thorn Creature, and the free demo on this page runs the full game, so you can follow its five escalating free spins before you play for money.\n\nThe story has a strange magic twisting the forest and the once-feared Green Knight acting as a reluctant ally. The official page doesn't state the grid size or how wins are counted, so check the demo's paytable for the layout.\n\nThe whole game runs on Multiplier Wilds. On any spin they may appear with x2, x5, x10, x25 or x100, and when one helps form a winning combination the prize is boosted by the value shown. The page doesn't explain what happens when several land in the same win.\n\nThree or more Scatter symbols unlock Free Spins, and the round is unusually short and tightly scripted. You get five spins, each with its own power: x2 Multiplier Wilds on the first, x5 on the second, x10 on the third, x25 on the fourth and x100 on the fifth. Only Multiplier Wilds of that spin's value can appear, and the page says they will appear on every one of those spins.\n\nThorn Spins add a detour. If two Scatters land during Free Spins, the action pauses and five Thorn Spins begin. They lock in the current multiplier value and bring Multiplier Wilds on each spin; no further Scatters fall, and Thorn Spins can't be retriggered. Afterwards the Free Spins resume from where they stopped, if any are left.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a short bonus with a clear climax. It is a weaker fit for anyone who prefers long rounds with retriggers.\n\n[Sword of Arthur](/slots/thunderkick/sword-of-arthur) from Thunderkick takes the same legend to five reels and 10 paylines, with expanding symbols and a rising multiplier in its free spins and a listed 10,000x maximum win. [Excalibur Unleashed](/slots/pragmatic-play/excalibur-unleashed) builds its bonus on sticky wild reels whose multipliers grow.\n\nThe honest downside is the timing risk in the bonus: only the fifth spin carries x100, and Thorn Spins triggered early lock in whatever low value is active at that moment.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=oathofthorns&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Multiplier Wilds of x2, x5, x10, x25 or x100 can appear on any spin",
+    "Free Spins step up through x2, x5, x10, x25 and x100 across five spins",
+    "A Multiplier Wild of the current value appears on every free spin",
+    "Thorn Spins add five more spins at the locked multiplier value",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "The Free Spins round is only five spins long",
+    "Thorn Spins triggered early lock in a low multiplier and can't be retriggered",
+    "Grid size and win system are not described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/the-green-knight-oath-of-thorns.webp",
+  "related": [
+    "sword-of-arthur",
+    "excalibur-unleashed",
+    "avalon-the-lost-kingdom"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/the-green-knight-oath-of-thorns"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "manta-mayhem",
+  "name": "Manta Mayhem",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-05-14",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "sticky-wilds",
+    "multipliers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Pearl Collection",
+      "description": "Pearl symbols can land on any reel, a maximum of one per reel, and are collected by the Manta Ray above the reels."
+    },
+    {
+      "name": "Clam the Prize",
+      "description": "Pick a clam to reveal six Free Spins with three Boosters, eight with four or 10 with five."
+    },
+    {
+      "name": "Free Spin Boosters",
+      "description": "Before the Free Spins you pick pearls from eight options to uncover Boosters such as Sticky Wilds, Random Wilds or a Multiplier of x2, x5 or x10."
+    }
+  ],
+  "review": "Manta Mayhem is a Play'n GO video slot about a crew of odd little sea creatures trying to rob a grumpy Manta Ray's treasure cove, and the free demo on this page runs the full game, so you can try the clam pick and the Free Spin Boosters before you play for money.\n\nThe plan has three steps: distract the Manta Ray, grab the clams and look scary. The page admits the crew is wonderfully unqualified, and that humour carries the theme.\n\nThe page doesn't state the grid, the number of paylines or how wins are counted. In the Base Game, Pearl symbols can land on any reel, with a maximum of one per reel, and are collected by the Manta Ray sitting above the reels. Collecting three Pearls can enhance his appearance, but the page is candid that this is purely visual. The Clam the Prize Feature can trigger at random during Pearl Collection.\n\nWhen it does, you pick a clam to reveal one of three packages: six Free Spins with three Free Spin Boosters, eight with four, or 10 with five. With GO Ultra active, both numbers go up by one; the page doesn't say what GO Ultra costs. Before the spins begin you pick pearls from eight options, one pick per Booster.\n\nBoosters can be extra Free Spins (two or four), stacked HPs, Sticky Wilds on reel 2, reel 3 or reel 4, one HP turned Wild, two or three Random Wilds, or a Multiplier of x2, x5 or x10. The page doesn't explain HP, presumably its shorthand for the high-paying symbols. Once revealed, Boosters apply for the entire round, and Free Spins cannot be triggered again during Free Spins.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like building their own bonus from picks. It doesn't suit anyone who wants a trigger they can see coming.\n\n[Razor Shark](/slots/push-gaming/razor-shark) from Push Gaming is the heavyweight underwater slot, a 5x4 game with 20 paylines, mystery stacks and a listed maximum win of 50,000x. [Deep Sea Frenzy](/slots/pragmatic-play/deep-sea-frenzy) from Pragmatic Play swaps picks for shark money symbols and a collector.\n\nThe honest downside is the random trigger: the Pearl collection is purely visual, so there is no progress to follow between bonuses.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=mantamayhem&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Clam pick awards six, eight or 10 Free Spins with three, four or five Boosters",
+    "Boosters include Sticky Wilds on reels 2, 3 and 4",
+    "Multiplier Booster of x2, x5 or x10 applies for the whole round",
+    "Boosters stay active throughout the Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Clam the Prize triggers at random, and Pearl collection is purely visual",
+    "Free Spins cannot be triggered again during Free Spins",
+    "Grid size and paylines are not stated on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/manta-mayhem.webp",
+  "related": [
+    "razor-shark",
+    "deep-sea-frenzy",
+    "big-fin-bay"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/manta-mayhem"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

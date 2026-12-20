@@ -1,0 +1,61 @@
+{
+  "slug": "spinnin-records-into-the-beat",
+  "name": "Spinnin' Records Into the Beat",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-03-27",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "grid-expansion",
+    "multipliers",
+    "jackpot"
+  ],
+  "themes": [
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Step Up",
+      "description": "A special Record symbol triggers the Step Up reel, which multiplies Record values by up to 35x on each spin."
+    },
+    {
+      "name": "Lock'n Spin",
+      "description": "Collecting Record symbols unlocks a feature where grids expand up to 5x5 and symbols hold their positions."
+    },
+    {
+      "name": "Cash Pot Records",
+      "description": "Exclusive to Lock'n Spin, with multipliers from Mini (20x) to Grand (1500x); completing the grid elevates all Record values."
+    }
+  ],
+  "review": "Spinnin' Records Into the Beat is a Play'n GO slot made in partnership with Spinnin' Records and set on a dance floor of DJs and dazzling lights, and the free demo on this page runs the full game, so you can see how the Record symbols build before you play for money.\n\nThe official page doesn't state the base grid, the win type or what the ordinary symbols pay, so the demo's paytable has to fill those gaps. Everything it does describe hangs on Record symbols, which carry values.\n\nStep Up is triggered by landing a special Record symbol. The Step Up reel then multiplies your Record values, and the page says each spin of that reel can raise prizes by up to 35x. Collecting Record symbols unlocks Lock'n Spin, the main feature. Here grids expand and symbols hold their positions, with grid sizes reaching up to 5x5; in the page's words, the bigger the grid, the bigger the prizes.\n\nCash Pot Records are exclusive to Lock'n Spin. They offer multipliers ranging from Mini (20x) to Grand (1500x), and completing the grid elevates all Record values. That is as far as the description goes. It doesn't say how many Records are needed to start the feature, how many spins it gives, how the grid grows or what the pots between Mini and Grand are worth, and it mentions no free spins round.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The Grand is a single pot, not a stated ceiling for the game.\n\nIt suits fans of the label and players who like hold-style features where one screen builds up. It is a weaker fit for anyone who wants the rules on paper first, because this page leaves most of them to the game itself.\n\n[Feel the Beat](/slots/hacksaw-gaming/feel-the-beat) from Hacksaw Gaming is another dance-floor game, a 5x5 slot where Speaker symbols flip connecting lines into one symbol. [Disco 777 Hold and Win](/slots/advantplay/disco-777-hold-and-win) from AdvantPlay pairs a music theme with a hold-and-win round in which Disco Balls lock in place.\n\nThe honest downside is the thin official description: the trigger count and spin rules for Lock'n Spin are simply not given, so you learn the main feature by playing it.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=spinninrecordsintothebeat&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Step Up reel can multiply Record values by up to 35x on each spin",
+    "Lock'n Spin grid can expand up to 5x5",
+    "Cash Pot Records range from Mini (20x) to Grand (1500x)",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page gives no trigger count or spin rules for Lock'n Spin",
+    "Base grid and win type are not stated",
+    "No free spins round is mentioned",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/spinnin-records-into-the-beat.webp",
+  "related": [
+    "feel-the-beat",
+    "disco-777-hold-and-win",
+    "dj-fever"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/spinnin-records-into-the-beat"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

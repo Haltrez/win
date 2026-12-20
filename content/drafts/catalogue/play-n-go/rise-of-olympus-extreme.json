@@ -1,0 +1,67 @@
+{
+  "slug": "rise-of-olympus-extreme",
+  "name": "Rise of Olympus Extreme",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-09-04",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "mechanics": [
+    "cascades",
+    "progressive-multiplier",
+    "reel-modifiers",
+    "free-spins"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Tumbling Grid and Wild Creation",
+      "description": "Horizontal or vertical wins vanish from the 5x5 grid, every drop increases the win multiplier, and a three-symbol win leaves a Wild in its centre."
+    },
+    {
+      "name": "Hand of God",
+      "description": "On non-winning rounds Hades can transform a symbol set, Poseidon can add 1 or 2 Wilds, or Zeus can remove two symbol sets."
+    },
+    {
+      "name": "Wrath of Olympus",
+      "description": "A full three-part meter awards one free round with all three god powers, and clearing the grid in it triggers Free Spins."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Choose Hades (4 spins), Poseidon (5) or Zeus (8); recharging the meter adds spins, up to 100 in total."
+    }
+  ],
+  "review": "Rise of Olympus Extreme is a Play'n GO grid slot in which Zeus, Hades and Poseidon take turns reshaping a 5x5 board, and the free demo on this page runs the full game, so you can try all three gods before you play for money.\n\nSymbols cascade down the 5x5 grid and form horizontal or vertical wins. Winning symbols vanish, new ones drop, and every drop increases the win multiplier. When exactly three matching symbols vanish, a Wild appears in the centre of the cleared group.\n\nOn non-winning rounds the Hand of God can activate at random. Hades transforms one set of symbols into another, Poseidon adds 1 or 2 Wilds and Zeus removes two entire symbol sets. They rotate in a fixed order: Hades, Poseidon, then Zeus.\n\nGod symbols in winning combinations charge a three-part meter: three symbols fill one section, four fill two and five fill it completely. A full meter releases the Wrath of Olympus, one free round in which each god uses his ability in turn. If that round clears the grid entirely, Free Spins are triggered.\n\nYou then choose a guide: Hades with 4 Free Spins, Poseidon with 5 or Zeus with 8. The multiplier from Wrath of Olympus carries over, and on every non-winning spin your god's Hand of God activates. Charging the meter again adds spins (Hades +4, Poseidon +3, Zeus +2), up to 100 Free Spins. Clearing the grid outside Wrath of Olympus pays 20x the bet multiplied by the current multiplier.\n\nThe page doesn't say how high the multiplier can go. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy grid games with a clear ladder of goals. It is a weaker fit for anyone who wants free spins from a simple scatter count.\n\n[Rise of Olympus](/slots/play-n-go/rise-of-olympus) is the original 5x5 game with the same three gods and free spins opened by clearing the grid, with a listed 5,000x maximum win. [Moon Princess](/slots/play-n-go/moon-princess) runs the same idea with three princesses, where clearing all 25 symbols awards the free spins.\n\nThe honest downside is the long road to the bonus: you have to fill all three sections of the meter, and then the three powers must clear the whole grid in a single round, or no Free Spins follow.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=riseofolympusextreme&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Every drop in a cascade increases the win multiplier",
+    "Multiplier from Wrath of Olympus carries over into Free Spins",
+    "Choice of Hades, Poseidon or Zeus with 4, 5 or 8 Free Spins, extendable up to 100",
+    "Grid Clear Bonus pays 20x the bet multiplied by the current multiplier",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free Spins need a full grid clear during the single Wrath of Olympus round",
+    "Hand of God activates only at random on non-winning rounds in the base game",
+    "The page doesn't say how high the multiplier can climb",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/rise-of-olympus-extreme.webp",
+  "related": [
+    "rise-of-olympus",
+    "moon-princess",
+    "reactoonz"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/rise-of-olympus-extreme"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

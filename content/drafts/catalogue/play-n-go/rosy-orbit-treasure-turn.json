@@ -1,0 +1,68 @@
+{
+  "slug": "rosy-orbit-treasure-turn",
+  "name": "Rosy Orbit Treasure Turn",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-09-11",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cascades",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "space",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Treasure Turn",
+      "description": "Every win rotates the entire reel grid 90 degrees counterclockwise, with symbols tumbling into place and new ones dropping in."
+    },
+    {
+      "name": "Large Symbols & Multipliers",
+      "description": "2x2 symbols add +1 to their multiplier for each symbol they crush, and two colliding large symbols merge their multipliers."
+    },
+    {
+      "name": "Starfall",
+      "description": "During a Treasure Turn, meteors can destroy symbols and stars can transform symbols into Wilds."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three butterfly Scatters unlock Free Spins where large symbols start at x3 and each further Scatter adds two spins."
+    }
+  ],
+  "review": "Rosy Orbit Treasure Turn is a Play'n GO slot about a princess, her fox and her rose on a tiny planet that turns every time it pays, and the free demo on this page runs the full game, so you can watch the grid rotate before you play for money.\n\nThe central idea is the Treasure Turn. Every time you land a win, the entire reel grid rotates 90 degrees counterclockwise. Symbols shift and tumble into place, new ones drop in, and if another win forms the grid turns again. The official page doesn't state the grid size or what counts as a win.\n\nAmong the regular symbols are large 2x2 versions. When one drops during a Treasure Turn it may crush the symbols beneath it, and each crushed symbol adds +1 to its multiplier, which applies when the large symbol is part of a winning combination. If two large symbols collide, their multipliers merge. The Starfall feature can strike while a turn is underway: meteors destroy symbols to make room for new ones, and stars transform whatever they touch into Wilds. A crushed Wild reappears elsewhere on the reel.\n\nButterfly Scatters open the bonus. Gather three during a spin, on the reels or in the Scatter Meter, and Free Spins begin. In this mode large symbols arrive with a built-in multiplier starting at x3, and for every fourth Treasure Turn that base multiplier rises again. Every butterfly collected during Free Spins adds two extra spins, up to a limit. The page gives neither the starting number of spins nor that limit.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like cascade games with a twist on how the symbols fall. It is a weaker fit for anyone who prefers fixed paylines, since the board turns after every win.\n\n[Twisted Lab](/slots/hacksaw-gaming/twisted-lab) from Hacksaw Gaming is the nearest idea on the site: its RotoGrid symbol rotates a 5x5 grid 90 degrees clockwise per charge, while here every win causes the turn. [Moon Princess](/slots/play-n-go/moon-princess) is an older Play'n GO grid where each new drop raises the win multiplier, with a listed 5,000x maximum win.\n\nThe honest downside is that the multipliers depend on chance collisions: a large symbol gains value only when it happens to crush something during a turn.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=rosyorbit&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Every win rotates the whole grid 90 degrees and can chain into further turns",
+    "Large 2x2 symbols gain +1 multiplier for each symbol they crush",
+    "Free Spins start large symbols at x3, rising on every fourth Treasure Turn",
+    "Each butterfly Scatter in Free Spins adds two extra spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Starting number of Free Spins and the extra-spin limit are not stated",
+    "Grid size and win system are not described on the official page",
+    "Large-symbol multipliers grow only when they crush symbols during a turn",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/rosy-orbit-treasure-turn.webp",
+  "related": [
+    "moon-princess",
+    "twisted-lab",
+    "reactoonz"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/rosy-orbit-treasure-turn"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

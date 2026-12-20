@@ -1,0 +1,71 @@
+{
+  "slug": "triple-tumblin-totems",
+  "name": "Triple Tumblin’ Totems",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-11-05",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "cascades",
+    "free-spins",
+    "multipliers",
+    "grid-expansion",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "mythology",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Tumblin’ Reels",
+      "description": "Symbols in a win disappear and new ones drop in, and consecutive cascades decide which Free Spins tier can be triggered."
+    },
+    {
+      "name": "Totem Blessings",
+      "description": "Green, Blue and Red Fire Spirit Scatters can activate EXPAND, TRANSFORM and MULTIPLIER, each awarding two or three Wilds."
+    },
+    {
+      "name": "Fire, Blaze and Inferno Spins",
+      "description": "Four, five or eight consecutive cascades trigger seven Free Spins with one, two or all three enhanced Blessings."
+    },
+    {
+      "name": "Sticky Wilds",
+      "description": "One Sticky Wild is added on every non-winning Free Spin and is removed when it contributes to a win."
+    }
+  ],
+  "review": "Triple Tumblin’ Totems is a Play'n GO slot set on a volcanic island guarded by three Fire Tiki totems, and the free demo on this page runs the full game, so you can see how cascades unlock its three tiers of Free Spins before you play for money.\n\nWins pay on ways, and every win sets the reels tumbling: winning symbols disappear, new ones drop in and this repeats while wins form. The page doesn't print the starting grid. Green, Blue and Red Fire Spirit Scatters can activate the EXPAND, TRANSFORM and MULTIPLIER Totem Blessings, each of which awards two or three Wilds. The Totems visibly collect their Fire Spirits, but the page says this neither stores value nor raises the chance of a Blessing.\n\nEXPAND grows affected reels by one position, taking the Base Game to four rows and 1,024 payways. TRANSFORM puts Bronze frames on winning positions, which can turn into Instant Prizes worth 0.5x, 1x, 2x, 3x or 5x the total bet. MULTIPLIER activates reel multipliers that combine to reach up to x5; they apply to ways wins but not to Instant Prizes.\n\nFree Spins come from consecutive cascades, not from a scatter count. Four in a row trigger Fire Spins with one enhanced Blessing, five trigger Blaze Spins with two, and eight trigger Inferno Spins with all three. Only the highest tier reached is awarded, and each begins at seven Free Spins. The enhanced versions go further: five rows and up to 3,125 payways, frames that upgrade from Bronze through Silver to Gold with prizes from 1x to 10x the total bet, and a combined multiplier of up to x10. One Sticky Wild is added on every non-winning Free Spin and stays until it takes part in a win.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy cascade games with layered modifiers, less so anyone who wants a plain scatter trigger.\n\n[Aztec: Temple Awakening](/slots/advantplay/aztec-temple-awakening) is another ways game with cascades, on a 6x5 grid with serpent multipliers, and [Heart of Tiki](/slots/bgaming/heart-of-tiki) shares the volcano-island setting but is a 50-line game built on Wilds that grow.\n\nThe honest downside is the trigger: the top tier needs eight consecutive winning cascades in a single Base Game round.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=tripletumblintotems&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three Totem Blessings that can activate in the same round",
+    "EXPAND takes the reels to five rows and up to 3,125 payways in Free Spins",
+    "Sticky Wilds are added on every non-winning Free Spin",
+    "Reel multipliers combine up to x10 in enhanced Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Inferno Spins need eight consecutive successful cascades",
+    "Multipliers do not apply to TRANSFORM Instant Prizes",
+    "Totem collection is visual and does not raise the chance of a Blessing"
+  ],
+  "image": "/thumbs/play-n-go/triple-tumblin-totems.webp",
+  "related": [
+    "aztec-temple-awakening",
+    "heart-of-tiki",
+    "volcano-goddess",
+    "gonzos-quest"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/triple-tumblin-totems"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Up to 3,125 ways"
+}

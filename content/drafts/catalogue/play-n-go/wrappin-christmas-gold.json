@@ -1,0 +1,67 @@
+{
+  "slug": "wrappin-christmas-gold",
+  "name": "Wrappin' Christmas Gold",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-11-12",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "money-collect",
+    "jackpot"
+  ],
+  "themes": [
+    "egypt",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Collect & Win",
+      "description": "Opens on a 5×5 reel set with 5 spins and a 2×2 Mummy that collects Coins in its area and moves to collect Scatter Gems."
+    },
+    {
+      "name": "Upgrade Trail",
+      "description": "5, then 4, then 3 Collect & Win Scatter Gems grow the Mummy to 3×3, 4×4 and 5×5, awarding 3, 2 and 1 more spins."
+    },
+    {
+      "name": "Bonus Spins",
+      "description": "Three or more Bonus Spins Scatter Gems trigger 6 Bonus Spins, with retriggers of 3 extra spins capped at 21."
+    },
+    {
+      "name": "Instant Bonus",
+      "description": "Any Wild can trigger a pick feature with 15 Mystery Symbols, where revealing three of Mini, Minor, Major or Grand wins that bonus."
+    }
+  ],
+  "review": "Wrappin' Christmas Gold is a Play'n GO slot that sends the mummy of Pharaoh Khufu to the North Pole to get his gems back, and the free demo on this page runs the full game, so you can watch the Mummy grow in Collect & Win before you play for money.\n\nRed, green and purple Scatter Gems are collected by three feature pots above the reels: Bonus Spins, Collect & Win and Instant Bonus. The official page doesn't state the base-game grid or how regular wins pay. Any Wild that lands can trigger the Instant Bonus, a pick feature with 15 Mystery Symbols. Whichever of four fixed bonuses, Mini, Minor, Major or Grand, you reveal three of first is the one you win; their values are not printed.\n\nCollect & Win starts when a Mummy Symbol lands on reel 1 with at least one Collect & Win Scatter Gem, or from those Gems alone. It opens on a 5×5 reel set with 5 spins and a 2×2 Mummy. Only Coins and Scatter Gems land: Coins inside the Mummy's area are collected, and the Mummy moves to collect any Gem. Gems also feed an upgrade trail. 5 Gems grow the Mummy to 3×3 and award 3 more spins, 4 more make it 4×4 with 2 more spins, and 3 more make it 5×5 with 1 more spin.\n\nThree or more Bonus Spins Scatter Gems trigger 6 Bonus Spins, and any single one can trigger them at random. Three or more during the round add 3 spins, with extra spins capped at 21. Collect & Win and the Instant Bonus are easier to trigger while Bonus Spins run, and the Mummy can award one of the three features at any moment.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like several routes into a bonus, less so anyone who wants one simple feature.\n\n[Mummy’s Jewels](/slots/pragmatic-play/mummys-jewels) is the nearest Egyptian match, collecting coloured wilds above the reels that can each randomly activate a feature, while [Le Santa](/slots/hacksaw-gaming/le-santa) is a Christmas collect game built on Santa Sacks.\n\nThe honest downside is that only Coins inside the Mummy's area are collected, and a 2×2 Mummy covers a small part of the 5×5 reel set.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=wrappinxmasgold&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Mummy grows from 2×2 to 5×5 through three upgrade levels",
+    "Mummy moves to collect every Scatter Gem that lands in Collect & Win",
+    "Collect & Win and the Instant Bonus are easier to trigger during Bonus Spins",
+    "Random Feature Award can hand out any of the three features",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Coins outside the Mummy's area are not collected",
+    "Mini, Minor, Major and Grand values are not printed",
+    "Base-game grid and win type are not described"
+  ],
+  "image": "/thumbs/play-n-go/wrappin-christmas-gold.webp",
+  "related": [
+    "mummys-jewels",
+    "le-santa",
+    "double-mummys-jewels-1000",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/wrappin-christmas-gold"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

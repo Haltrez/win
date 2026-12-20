@@ -1,0 +1,63 @@
+{
+  "slug": "myth-of-dead",
+  "name": "Myth of Dead",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-02-20",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "respins",
+    "multipliers",
+    "money-collect"
+  ],
+  "themes": [
+    "egypt",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Free Spins and Divine Boosters",
+      "description": "Three or more Scatters start Free Spins with one of four random boosters: Pyramid Power, Scarab Scramble, Ankh Ascend or Khopesh Triumph."
+    },
+    {
+      "name": "Wild Re-Spin",
+      "description": "Wild Re-Spins can trigger randomly in the base game, giving a chance to collect Instant Prizes attached to God Symbols."
+    },
+    {
+      "name": "The Coronation Path",
+      "description": "Every Wild collected advances the path, with checkpoints adding Free Spins and multiplying Instant Prizes up to 5x across 12 coronations."
+    }
+  ],
+  "review": "Myth of Dead is a Play'n GO slot set in the tombs of ancient Egypt under the gaze of Anubis, and the free demo on this page runs the full game, so you can see how the Coronation Path builds before you play for money.\n\nThe official page doesn't state the grid size or how line wins pay, so check the paytable in the demo. What it describes are God Symbols with Instant Prizes attached, a random Wild Re-Spin in the base game and a free spins round that starts with a booster.\n\nWild Re-Spins can trigger at random during the base game and give a chance to collect the Instant Prizes attached to God Symbols. Landing three or more Scatter symbols starts Free Spins, and one of four boosters is granted at random at the start. Pyramid Power increases the chance of God Symbols, Scarab Scramble makes Wilds more frequent, Ankh Ascend boosts the multiplier for Instant Prizes on God Symbols by 1x, and Khopesh Triumph adds three Free Spins.\n\nThe Coronation Path is the long game inside the round. Every Wild symbol collected advances you along it, and reaching checkpoints brings extra Free Spins and multiplies Instant Prizes, up to a 5x multiplier. There are 12 coronations to unlock.\n\nThe page leaves out the number of Free Spins, the size of the Instant Prizes, how many Wilds each checkpoint needs and exactly how prizes are collected. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like Egyptian games with prize symbols and a bonus that grows as it runs. It is a weaker fit for anyone who wants to pick their own booster, since the game assigns it at random.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the studio's classic in the same setting, a 5x3 slot with ten paylines whose free spins rest on a single expanding symbol; the site lists it with a 5,000x maximum win. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) keeps that format and adds extra expanding symbols for larger triggers.\n\nThe honest downside is that the four boosters do different jobs and you don't choose between them: a round can start with three extra spins or with a higher prize multiplier, and the draw is random.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=mythofdead&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "One of four Free Spin Boosters is granted at the start of every round",
+    "Coronation Path adds extra Free Spins and multiplies Instant Prizes up to 5x",
+    "Wild Re-Spins can trigger at random in the base game",
+    "12 coronations to unlock along the path",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Booster is assigned at random, not chosen",
+    "Number of Free Spins and Instant Prize values are not stated",
+    "Official page doesn't state the grid size or win type",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/myth-of-dead.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "pyramid-king"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/myth-of-dead"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

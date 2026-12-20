@@ -1,0 +1,64 @@
+{
+  "slug": "tomb-of-gold-ii",
+  "name": "Tomb of Gold II",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-06-26",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "free-spins",
+    "multipliers",
+    "jackpot",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "egypt"
+  ],
+  "features": [
+    {
+      "name": "Stack of Gold",
+      "description": "Coin Symbols are collected above the reels, and at any moment the stack can tip and trigger a random jackpot of up to 1,000x (base game only)."
+    },
+    {
+      "name": "Lock'n Gold",
+      "description": "Six or more Coin Symbols start Re-Spins where coins stick and reset the counter, each hiding x1 to x10, with a fixed 500x for a full grid."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Sphinx Scatters spin the Wheel of Fate for 10 to 30 spins and a starting Multiplier of up to x5, with extra Scatters adding +1 spin up to 65."
+    }
+  ],
+  "review": "Tomb of Gold II is a Play'n GO slot that reopens a gold-sealed Egyptian tomb watched over by a silent Sphinx, and the free demo on this page runs the full game, so you can see how the coin features behave before you play for money.\n\nThe official page doesn't state the grid size or how line wins pay, so check the demo's paytable. In the base game, Coin Symbols are collected into the Stack of Gold above the reels. At any moment the stack can tip, triggering a random jackpot of up to 1,000x. The page calls this entirely random and notes that it is active only in the base game.\n\nSix or more Coin Symbols start Lock'n Gold. The reels clear to leave only coins, and each new coin sticks and resets the spin counter. Every coin hides a multiplier from x1 to x10, revealed only at the end, and filling the grid pays a fixed 500x whatever the coins show. With only four or five coins, the reels without coins spin again for a second chance.\n\nThree or more Sphinx Scatters open Free Spins through a Wheel of Fate: one ring sets the number of spins, from 10 to 30, and the other a starting Multiplier of up to x5; more Scatters remove the lower spin counts. Wilds carry x1 to x3 multipliers and feed a Multiplier Counter that grows throughout the round, and each extra Scatter adds +1 spin, up to 65.\n\nThe page doesn't give the number of Re-Spins in Lock'n Gold. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like coin collecting and a hold-and-respin round alongside a full free spins bonus. It is a weaker fit for anyone who wants a simple game with a single feature.\n\n[Pyramid King](/slots/pragmatic-play/pyramid-king) from Pragmatic Play is a simpler Egyptian take on the idea, with a respin round in which money symbols lock in place. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) is Play'n GO's own book-style alternative, a 5x3 game with ten paylines and expanding symbols.\n\nThe honest downside is that the growing pile tells you nothing: the page calls the tip entirely random, so a tall Stack of Gold promises no more than a small one.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=tombofgold2&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Stack of Gold can tip at any moment for a random jackpot of up to 1,000x",
+    "Four or five coins give a second-chance spin towards Lock'n Gold",
+    "Wheel of Fate sets 10 to 30 free spins and a starting multiplier of up to x5",
+    "Multiplier Counter grows throughout the free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Stack of Gold tips entirely at random, whatever the size of the pile",
+    "Stack of Gold is active only in the base game",
+    "A full Lock'n Gold grid pays a fixed 500x regardless of coin values",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/tomb-of-gold-ii.webp",
+  "related": [
+    "legacy-of-dead",
+    "book-of-dead",
+    "pyramid-king"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/tomb-of-gold-ii"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

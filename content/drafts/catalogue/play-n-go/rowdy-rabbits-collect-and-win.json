@@ -1,0 +1,66 @@
+{
+  "slug": "rowdy-rabbits-collect-and-win",
+  "name": "Rowdy Rabbits Collect & Win",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-12-15",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "money-collect",
+    "grid-expansion",
+    "multipliers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Rowdy Rumble",
+      "description": "The bonus opens on a 5x5 grid with Free Spins and a 2x2 Collector that begins in the bottom-left corner."
+    },
+    {
+      "name": "Rumble Symbols and Carrot Coins",
+      "description": "Rumble Symbols always carry a prize and draw the Collector to them, while Carrot Coins are collected only inside the Collector."
+    },
+    {
+      "name": "Special Powers",
+      "description": "Row expansion, Instant Prizes and random multipliers can run alone or combine, depending on the Scatters involved."
+    },
+    {
+      "name": "Rabbit Pots",
+      "description": "Each rabbit's pot visibly charges when its matching Scatter lands, but the display does not affect Rowdy Rumble."
+    }
+  ],
+  "review": "Rowdy Rabbits Collect & Win is a Play'n GO slot about three unruly rabbits with a hunger for vegetables and chaos, and the free demo on this page runs the full game, so you can watch the Collector at work before you play for money.\n\nRunt, Rolly and Roy each have a pot that visibly charges when its matching Scatter lands. The page says this display does not affect the bonus and resets for any rabbit involved when the feature begins. Wilds stand in for every symbol except the three Scatter types and can form combinations of their own. The official page doesn't state the base-game grid, how regular wins pay or how many Scatters are needed to start the feature.\n\nThe bonus is Rowdy Rumble, which opens on a 5x5 grid with Free Spins and a 2x2 Collector in the bottom-left corner. Rumble Symbols always carry a prize, and if one lands outside the Collector, the Collector moves to collect it. Carrot Coins are collected only when they land inside it. Collecting enough Rumble Symbols can add more Free Spins or expand the Collector by a row or column.\n\nWhich Scatters were involved decides which powers run: row expansion, Instant Prizes or random multipliers, alone or combined. With Expanding Rows active, the grid can stretch vertically as far as 5x8. The Full Combo brings all three together, letting multipliers affect Instant Prizes across the taller grid. The page gives no number of Free Spins, no prize values and no multiplier sizes.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like collect-style bonus rounds where the collecting area grows as the feature goes on. It is a weaker fit for anyone who wants the figures up front, because the page prints almost none.\n\n[Triple Hop Pots](/slots/pragmatic-play/triple-hop-pots) uses a similar trio, with three frogs collecting coloured scatters that can randomly trigger a bonus with up to three modifiers, though on a 3x3 grid. [Le Bunny](/slots/hacksaw-gaming/le-bunny) is another rabbit game, built on cascades and Golden Squares that can reveal coins.\n\nThe honest downside is that Carrot Coins count only inside the Collector, which starts at just 2x2 on a 5x5 grid.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=rowdyrabbits&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Collector moves to pick up Rumble Symbols wherever they land",
+    "Collecting Rumble Symbols can add Free Spins or expand the Collector",
+    "Up to three powers can combine in one Rowdy Rumble",
+    "Expanding Rows can stretch the bonus grid to 5x8",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Carrot Coins only count inside the Collector",
+    "Trigger requirement and number of Free Spins are not stated",
+    "Rabbit Pots are a visual display and do not affect the bonus"
+  ],
+  "image": "/thumbs/play-n-go/rowdy-rabbits-collect-and-win.webp",
+  "related": [
+    "triple-hop-pots",
+    "le-bunny",
+    "better-barn-house-bonanza"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/rowdy-rabbits-collect-and-win"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

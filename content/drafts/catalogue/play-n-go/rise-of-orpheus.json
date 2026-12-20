@@ -1,0 +1,68 @@
+{
+  "slug": "rise-of-orpheus",
+  "name": "Rise of Orpheus",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-07-10",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier",
+    "respins",
+    "walking-wilds",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "The Reunion Feature",
+      "description": "When both Orpheus and Eurydice appear, Orpheus walks across the grid to reach her and leaves Wilds in his wake."
+    },
+    {
+      "name": "Eurydice's Blessing",
+      "description": "Eurydice grants a global multiplier of x2 in the base game that grows with every appearance in Free Spins."
+    },
+    {
+      "name": "Wrath of Cerberus",
+      "description": "Landing two Scatter symbols locks those two reels and awards a Respin."
+    },
+    {
+      "name": "Free Spins",
+      "description": "The round starts with six Free Spins and moves through four levels, with Orpheus as a sticky Wild that shifts position every spin."
+    }
+  ],
+  "review": "Rise of Orpheus is a Play'n GO slot that follows Orpheus into the Underworld to find Eurydice, and the free demo on this page runs the full game, so you can see the Reunion feature play out before you play for money.\n\nOrpheus tries to win his love back with song, while Hades and Cerberus stand in the way. The official page doesn't state the grid size or how wins are counted, so check the demo's paytable for the layout.\n\nTwo character symbols carry the base game. Eurydice grants a global multiplier whenever she lands, x2 in the base game. When Orpheus and Eurydice appear together the Reunion feature triggers: Orpheus walks across the grid to reach her and leaves Wilds behind him. Landing two Scatters activates the Wrath of Cerberus, which locks those two reels and awards a Respin for another try at the Free Spins.\n\nFree Spins start with six spins and move through four levels. Each tier adds more spins and more symbol movement, and eventually sticky symbols. Orpheus becomes a sticky Wild that shifts position every spin, and on the final level both he and Eurydice stay on the reels. Eurydice's multiplier grows with every appearance during the round. The page calls the Reunion Wilds a certainty here, and the pair form a combined symbol that carries the multiplier. Those Wilds fill a Wild Meter, and reaching its threshold earns additional spins, up to a maximum of 20.\n\nThe page doesn't say how many Scatters start the round, what the meter's thresholds are or how fast the multiplier climbs. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like character-driven features and a bonus that changes as it goes. It is a weaker fit for anyone who wants every number stated up front.\n\n[Rise of Olympus](/slots/play-n-go/rise-of-olympus) is another Play'n GO Greek myth game, a 5x5 cascading grid with a listed 5,000x maximum win. [Beat the Beast: Cerberus' Inferno](/slots/thunderkick/beat-the-beast-cerberus-inferno) from Thunderkick meets the same hellhound on five reels and nine paylines, with free spins that switch to 243 ways.\n\nThe honest downside is that most features depend on two specific symbols landing on the same spin, and the base-game multiplier stops at x2.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=riseoforpheus&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Reunion feature leaves a trail of Wilds as Orpheus walks to Eurydice",
+    "Eurydice's multiplier grows with every appearance in Free Spins",
+    "Two Scatters lock their reels for a Respin",
+    "Four Free Spins levels add spins, movement and sticky symbols",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Reunion needs both Orpheus and Eurydice on the reels at once",
+    "Scatter count, level thresholds and multiplier steps are not stated",
+    "Base-game multiplier is x2 only",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/rise-of-orpheus.webp",
+  "related": [
+    "rise-of-olympus",
+    "beat-the-beast-cerberus-inferno",
+    "zeus-vs-hades"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/rise-of-orpheus"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

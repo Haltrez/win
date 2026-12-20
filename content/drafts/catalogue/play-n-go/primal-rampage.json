@@ -1,0 +1,65 @@
+{
+  "slug": "primal-rampage",
+  "name": "Primal Rampage",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-06-04",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Wild Multipliers",
+      "description": "Wilds can land on reel two and substitute for regular symbols, and some arrive with a Multiplier that boosts wins they take part in."
+    },
+    {
+      "name": "Primal Wheel",
+      "description": "Three Rage Symbols trigger the Primal Wheel, which can award a Bonus tier, Kong Quest Free Spins or King Spin Free Spins."
+    },
+    {
+      "name": "Kong Quest Free Spins",
+      "description": "Begins with eight Free Spins in which the ape stretches the reels, changing their size from spin to spin."
+    },
+    {
+      "name": "King Spin Free Spins",
+      "description": "Begins with eight Free Spins in which all Vault Bonuses are unlocked instantly."
+    }
+  ],
+  "review": "Primal Rampage is a Play'n GO video slot in which a towering ape smashes his way through a city, and the free demo on this page runs the full game, so you can see the Primal Wheel and both Free Spins modes before you play for money.\n\nThe setting is cracked streets, blaring vault alarms, military gear and glowing tech.\n\nPlay'n GO describes a compact 3-reel setup where winning combinations pay from left to right across three adjacent symbols. The page doesn't give the number of rows or paylines. Wilds can land on reel two and substitute for regular symbols, and some arrive with a Multiplier that applies to wins they take part in. The Vault Bonus also lands on reel two: when it appears, the ape can smash the reels to unlock the Vaults and reveal one of several Vault Bonus outcomes.\n\nRage Symbols can appear on any reel in the Base Game. Three of them trigger the Primal Wheel, while one or two can still be collected by the ape for a chance to set the wheel in motion. The wheel awards one of the game's Bonus tiers or one of two Free Spins features, and neither feature can be triggered any other way.\n\nKong Quest Free Spins begin with eight Free Spins, and the ape stretches the reels so their size changes from spin to spin. Vault Bonuses can appear here and may contain extra Free Spins. King Spin Free Spins also begin with eight, but all Vault Bonuses are unlocked instantly, and when they land the ape can smash the reels multiple times to upgrade them.\n\nThe page gives no multiplier sizes, Vault outcomes or Bonus tier values. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a small reel set with a lot happening around it. It doesn't suit anyone who wants a direct scatter route into free spins.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the studio's stripped-back alternative, a 3x3 grid with five paylines, no free spins and a listed maximum win of 800x. [Mighty Kong](/slots/pragmatic-play/mighty-kong) from Pragmatic Play gives its giant ape five reels, 50 paylines and an expanding wild on the middle reel.\n\nThe honest downside is how much depends on reel two: both Wilds and Vault Bonuses land only there.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=primalrampage&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three Rage Symbols trigger the Primal Wheel, and one or two can still set it off",
+    "Two Free Spins modes, each beginning with eight Free Spins",
+    "Reels change size from spin to spin in Kong Quest Free Spins",
+    "Some Wilds on reel two carry a Multiplier",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Wilds and Vault Bonuses land on reel two only",
+    "Both Free Spins modes can only trigger from the Primal Wheel",
+    "Multiplier sizes, Vault outcomes and Bonus tier values are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/primal-rampage.webp",
+  "related": [
+    "fire-joker",
+    "mighty-kong",
+    "mighty-wild-gorilla"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/primal-rampage"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

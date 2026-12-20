@@ -1,0 +1,63 @@
+{
+  "slug": "the-green-knight-camelot-gold",
+  "name": "The Green Knight Camelot Gold",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-11-26",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "respins"
+  ],
+  "themes": [
+    "fantasy",
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Bonus Trail",
+      "description": "Every 2 Scatters collected in the base game move the trail up one of ten levels, from 1x Wilds to 100x Wilds with extra Bonus Spins along the way."
+    },
+    {
+      "name": "Bonus Spins",
+      "description": "3 Scatters award 5 Bonus Spins plus any extra spins from the trail, up to 15, and every Wild carries the multiplier reached on the trail."
+    },
+    {
+      "name": "Green Knight's Bounty",
+      "description": "Each Wild collected in the base game has a small chance of triggering 3 Re-Spins, and every Re-Spin lands 2 Wilds."
+    }
+  ],
+  "review": "The Green Knight Camelot Gold is a Play'n GO slot set in a forgotten swamp beyond Camelot, where a moss-covered knight still holds a bowl of gold, and the free demo on this page runs the full game, so you can watch the Bonus Trail climb before you play for money.\n\nThe page mentions payline wins but doesn't state the grid or the number of lines. What it does explain is the Bonus Trail. Landing 1 or 2 Scatters in the base game adds them to the trail, and every 2 Scatters collected move it up a level. The ten levels run 1x Wilds, 2x Wilds, +2 Bonus Spins, 5x Wilds, 10x Wilds, +3 Bonus Spins, 25x Wilds, 50x Wilds, +5 Bonus Spins and 100x Wilds. Progress is saved for each bet.\n\n3 Scatters in the base game award 5 Bonus Spins, plus any extra spins unlocked on the trail, up to 15 in total. Every Wild that lands during Bonus Spins becomes a Multiplier Wild carrying the multiplier reached on the trail, and it applies to any payline win the Wild is part of. When the Bonus Spins end, the trail resets to the start.\n\nIn the base game, every Wild that lands is gathered into the Green Knight's Bounty, and each collection has a small chance of triggering 3 Re-Spins, each of which lands 2 Wilds on the reels. The Bounty changes its look as it fills, but the page calls that decoration, not a countdown.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win; the game's own info screen shows the RTP of the version you are playing. The 100x on the page is the top Wild multiplier on the trail, not a ceiling for the game.\n\nIt suits players who enjoy building towards a bonus over many spins at one bet size. It is a weaker fit for anyone who changes bets a lot.\n\n[Excalibur Unleashed](/slots/pragmatic-play/excalibur-unleashed) takes Arthurian legend in another direction, with wild reels whose multipliers grow with each win in free spins, while [Sword of Arthur](/slots/thunderkick/sword-of-arthur) pairs expanding symbols with a rising multiplier on ten paylines.\n\nThe honest downside is timing: the trail resets after every bonus, and 3 Scatters can land while it is still near the start, which means a short round with a low Wild multiplier.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=camelotgold&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Bonus Trail raises the Wild multiplier in steps up to 100x Wilds",
+    "Trail levels can add +2, +3 and +5 Bonus Spins, up to 15 in total",
+    "Trail progress is saved for each bet",
+    "Green Knight's Bounty Re-Spins each land 2 Wilds",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Bonus Trail resets to the start after every Bonus Spins round",
+    "Grid and number of paylines are not stated",
+    "Bounty Re-Spins have only a small chance of triggering"
+  ],
+  "image": "/thumbs/play-n-go/the-green-knight-camelot-gold.webp",
+  "related": [
+    "excalibur-unleashed",
+    "sword-of-arthur",
+    "knights-vs-barbarians"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/the-green-knight-camelot-gold"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "playn-go-buffalo-of-wealth",
+  "name": "Play'n GO Buffalo of Wealth",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-07-31",
+  "releaseDatePrecision": "day",
+  "reels": "5x4",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "grid-expansion"
+  ],
+  "themes": [
+    "animals",
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Wilds",
+      "description": "In the base game, special Wild symbols can land at random with x2 or x3 multipliers alongside standard Wilds."
+    },
+    {
+      "name": "Free Spins & Expanding Reels",
+      "description": "Three Scatters trigger Free Spins, and additional Scatters unlock new rows that build the grid from 5x4 up to 5x8."
+    },
+    {
+      "name": "Stacked Symbols",
+      "description": "Symbols can land stacked, filling reels with matching icons."
+    }
+  ],
+  "review": "Play'n GO Buffalo of Wealth is the studio's own take on the buffalo slot, with eagles, wolves and a charging buffalo on the open plains, and the free demo on this page runs the full game, so you can watch the reels grow in the bonus before you play for money.\n\nPlay'n GO says the game is inspired by the legacy of iconic buffalo slots and pairs a classic format with a tribal-inspired look. That classic format is a 5x4 grid. The page doesn't say whether wins are counted on lines or ways.\n\nIn the base game, special Wild symbols can land at random with x2 or x3 multipliers, and standard Wilds appear as well. The wording on how the multipliers apply is loose (they \"split through your wins\"), so check the paytable to see whether several in one win add or multiply. Symbols, from wolves to warriors, can land stacked and fill reels with matching icons.\n\nThree Scatter symbols trigger the Free Spins round. During it, hidden reels spin behind the grid, locked at first. Collecting additional Scatters during the feature unlocks new rows one by one, and the extra reels come into play until the 5x4 format has grown all the way to 5x8. Play'n GO calls retriggers frequent but attaches no number to that, and the page doesn't give the number of Free Spins or how many Scatters unlock each row.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like the familiar buffalo formula and want a bonus that visibly grows. It is a weaker fit for anyone looking for something new in the base game, which the page covers only briefly.\n\n[Buffalo King](/slots/pragmatic-play/buffalo-king) from Pragmatic Play is a well-known rival on a 6x4 grid, where every wild carries a multiplier during free spins. [Buffalo Rush](/slots/advantplay/buffalo-rush) from AdvantPlay uses the same 5x4 shape with 1,024 ways, an expanding buffalo and a listed 4,915x maximum win.\n\nThe honest downside is that the growth is conditional: the round starts on the ordinary 5x4 grid, the taller layout has to be earned with extra Scatters inside the feature, and the page gives no figures for how long the round lasts.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=buffaloofwealth&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Base-game Wilds can land with x2 or x3 multipliers",
+    "Free Spins can grow the grid from 5x4 up to 5x8",
+    "Symbols can land stacked and fill whole reels",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Number of Free Spins and Scatters needed per extra row are not stated",
+    "Extra rows must be earned with Scatters during the feature",
+    "The page doesn't say whether wins are counted on lines or ways",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/playn-go-buffalo-of-wealth.webp",
+  "related": [
+    "buffalo-king",
+    "buffalo-rush",
+    "buffalo-hunter"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/playn-go-buffalo-of-wealth"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

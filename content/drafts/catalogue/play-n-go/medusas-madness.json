@@ -1,0 +1,67 @@
+{
+  "slug": "medusas-madness",
+  "name": "Medusa's Madness",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-03-06",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "mechanics": [
+    "cascades",
+    "reel-modifiers",
+    "free-spins"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "The Portal",
+      "description": "Winning symbols charge the Portal, unlocking Petrify, which wipes out rows or columns, and Gaze, which removes all symbols of a chosen type."
+    },
+    {
+      "name": "Other World Free Round",
+      "description": "Triggered after cascading through 42 winning symbols, with three random Portal Effects and more if the Portal is overcharged."
+    },
+    {
+      "name": "Special Wilds",
+      "description": "When the grid seems to run dry, Medusa grants two Special Wilds."
+    },
+    {
+      "name": "Eye Marks & Mega Wild",
+      "description": "Opening every Eye Mark in the Free Round summons the Mega Wild, Medusa herself."
+    }
+  ],
+  "review": "Medusa's Madness is a Play'n GO grid slot set in the Gorgon's lair, where Medusa watches over a 5x5 cascading grid, and the free demo on this page runs the full game, so you can see the Portal charge before you play for money.\n\nWinged sandals, helmets and serpents fill the grid. The official page says winning symbols cascade off it, but not how a win is formed or how many matching symbols are needed, so check the demo's paytable.\n\nThe Portal drives the game. Winning symbols charge it as they leave the grid, and charging unlocks Portal Effects. Petrify wipes out entire rows or columns, and Gaze removes all matching symbols of a chosen type from the grid. When the grid seems to run dry, Medusa grants two Special Wilds, which it says can help trigger Portal Effects.\n\nThe bonus is the Other World Free Round, triggered after cascading through 42 winning symbols. In it, three Portal Effects activate at random to reshape the grid, and if the Portal has been overcharged, even more effects can join. The round also has Eye Marks: open every one and the Mega Wild, Medusa herself, is summoned for a final cascade.\n\nThe page doesn't say whether the 42 symbols must come from a single spin, how Eye Marks are opened, how large the Mega Wild is or whether any multipliers are involved. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like charge-meter grid games where the bonus is earned through cascades instead of scatters. It is a poor fit for anyone who wants a run of free spins with a set length, because the page describes a Free Round and gives no spin count.\n\n[Rise of Olympus](/slots/play-n-go/rise-of-olympus) is Play'n GO's other Greek-myth game on a 5x5 cascading grid, with three god powers and free spins opened by clearing the grid. [Eye of Medusa](/slots/hacksaw-gaming/eye-of-medusa) from Hacksaw Gaming puts the same Gorgon on a 5x5 grid, where she petrifies high-paying symbols that later reveal multipliers; its volatility is listed as medium.\n\nThe honest downside is the entry requirement: 42 winning symbols is more than a full 5x5 grid holds, so the Free Round takes a sustained run of cascades, and the page offers no shortcut.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=medusasmadness&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Winning symbols charge the Portal for Petrify and Gaze effects",
+    "Two Special Wilds are granted when the grid runs dry",
+    "Three Portal Effects activate in the Other World Free Round",
+    "Opening every Eye Mark summons the Medusa Mega Wild",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "The Free Round needs 42 winning symbols",
+    "Official page doesn't say how wins are formed on the grid",
+    "No multipliers or prize values are given",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/medusas-madness.webp",
+  "related": [
+    "rise-of-olympus",
+    "eye-of-medusa",
+    "reactoonz",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/medusas-madness"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

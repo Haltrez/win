@@ -1,0 +1,67 @@
+{
+  "slug": "phoenix-frenzy-triple-win",
+  "name": "Phoenix Frenzy Triple Win",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-11-19",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "mythology",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Purple Rebirth",
+      "description": "8 Free Spins in which 1 to 5 royal symbols on reels 2–5 are turned into Purple Wilds on each spin."
+    },
+    {
+      "name": "Blue Rebirth",
+      "description": "8 Free Spins in which Wilds become Double Wilds with x2 multipliers that add together in the same winning combination."
+    },
+    {
+      "name": "Golden Rebirth",
+      "description": "8 Free Spins with 1 active royal symbol turning into Golden Phoenix symbols; 3 Golden Mystery Orbs add 3 Free Spins and another royal."
+    },
+    {
+      "name": "Combined Rebirths",
+      "description": "Two or three Rebirth features can activate at the same time and combine their effects during Free Spins."
+    }
+  ],
+  "review": "Phoenix Frenzy Triple Win is a Play'n GO slot set among molten lava and jagged mountains, where three phoenixes each bring a different free spins power, and the free demo on this page runs the full game, so you can see the Rebirth features combine before you play for money.\n\nThree Blazing Egg Meters sit above the reels, one for each colour of Mystery Orb: purple, blue and golden. A Rebirth feature can activate at random when at least one Orb of its colour appears on the reels. The page states that the number of Orbs in a meter does not affect the chance of a trigger. The grid and the way regular wins pay are not described.\n\nEach Rebirth awards 8 Free Spins. In Purple Rebirth the phoenix consumes 1 to 5 royal symbols that land on reels 2–5 on each spin and turns them into Purple Wilds. In Blue Rebirth, Wild symbols are upgraded into Double Wilds with x2 multipliers; these apply to winning combinations that include Wilds, and several in the same combination are added together. Golden Rebirth starts with 1 active royal symbol, and instances of it are transformed into Golden Phoenix symbols. Collecting 3 Golden Mystery Orbs during that feature adds 3 Free Spins and activates another royal, up to 6 royal symbols and a maximum of 30 Free Spins.\n\nTwo or three Rebirths can also activate together and combine their effects in one round, as long as the matching Orbs are on the reels. Purple and Blue cannot retrigger on their own; a combined round can retrigger only when Golden Rebirth is part of it.\n\nPlay'n GO's page doesn't publish RTP, volatility or a maximum win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like random triggers and the chance of stacked modifiers. It is a weaker fit if you prefer a scatter count you can watch build.\n\n[Lucky Phoenix](/slots/pragmatic-play/lucky-phoenix) works on a similar idea, collecting wilds that can randomly trigger its free spins, but with a single rising multiplier in place of three powers. [Triple Hop Pots](/slots/pragmatic-play/triple-hop-pots) shares the three-colour structure.\n\nThe honest downside is that the meters can mislead the eye: an egg that has gathered many Orbs is no closer to triggering than one that has gathered few.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=phoenixfrenzytriplewin&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three Rebirth features that can run alone or combine",
+    "Golden Rebirth can retrigger up to a maximum of 30 Free Spins",
+    "Double Wild x2 multipliers add together in the same combination",
+    "Purple Rebirth turns 1 to 5 royal symbols into Wilds on each Free Spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Rebirth features activate at random, with no scatter count to watch",
+    "Orbs collected in a meter do not improve the chance of a trigger",
+    "Purple and Blue Rebirths cannot retrigger on their own"
+  ],
+  "image": "/thumbs/play-n-go/phoenix-frenzy-triple-win.webp",
+  "related": [
+    "lucky-phoenix",
+    "triple-hop-pots",
+    "phoenix-paradise",
+    "phoenix-forge"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/phoenix-frenzy-triple-win"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

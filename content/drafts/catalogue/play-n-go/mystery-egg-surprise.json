@@ -1,0 +1,59 @@
+{
+  "slug": "mystery-egg-surprise",
+  "name": "Mystery Egg Surprise",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-03-20",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Three Egg Basket Scatter Symbols grant 10 Free Spins, with retriggers allowing up to 50 additional spins."
+    },
+    {
+      "name": "Mystery Egg Multipliers",
+      "description": "Two Mystery Egg symbols during Free Spins reveal a random Prize Multiplier of up to 100 times the total bet."
+    },
+    {
+      "name": "Three Mystery Eggs",
+      "description": "Revealing three Mystery Egg symbols awards an instant prize, and the page says these symbols can retrigger Free Spins."
+    }
+  ],
+  "review": "Mystery Egg Surprise is an Easter-themed Play'n GO slot about hunting rare Mystery Eggs among colourful baskets, and the free demo on this page runs the full game, so you can see what the eggs reveal before you play for money.\n\nThe setting is Easter baskets overflowing with eggs. The official page doesn't state the grid size, the win type or any base-game feature; everything it describes happens in the bonus. Landing three Egg Basket Scatter Symbols grants 10 Free Spins. The round can be retriggered, and the page puts the limit at up to 50 additional spins.\n\nMystery Egg symbols are the point of the round. Land two of them during Free Spins and a random Prize Multiplier is revealed, a boost of up to 100 times the total bet. When three Mystery Egg symbols are revealed, the page says players are awarded an instant prize, and adds that these symbols can retrigger Free Spins.\n\nThe official wording here is unclear. It doesn't say how large the instant prize for three eggs can be, how many spins a retrigger adds, or whether retriggers come from the eggs, the baskets or both. It also calls the two-egg reward a multiplier while measuring it against the total bet, which reads more like a prize. Treat the rules screen in the demo as the reference for all of this.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The 100 times figure belongs to one feature and is not a maximum win.\n\nIt suits players who want a light seasonal game with one bonus round and little to learn. It is a poor fit for anyone looking for base-game features, since the page describes none.\n\n[Royal Easter](/slots/bgaming/royal-easter) from BGaming is the nearest seasonal match: a 5x3 game with 243 ways, where three, four or five scatters award 7, 10 or 15 free spins, and its volatility is listed as low. [Fire Joker](/slots/play-n-go/fire-joker) is a Play'n GO option that is just as quick to learn, a 3x3 classic with five paylines and no free spins at all.\n\nThe honest downside is that the page is vague exactly where it matters, leaving the egg prizes and the retrigger rules to be discovered in play.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=mysteryeggsurprise&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three Egg Basket Scatters grant 10 Free Spins",
+    "Free Spins can be retriggered for up to 50 additional spins",
+    "Two Mystery Eggs reveal a random Prize Multiplier of up to 100 times the total bet",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official wording on the three-egg instant prize and retriggers is unclear",
+    "No base-game features are described",
+    "Grid size and win type are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/mystery-egg-surprise.webp",
+  "related": [
+    "royal-easter",
+    "fire-joker",
+    "eggs-of-fortune"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/mystery-egg-surprise"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

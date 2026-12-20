@@ -1,0 +1,65 @@
+{
+  "slug": "lady-of-fortune-destiny-spins",
+  "name": "Lady of Fortune Destiny Spins",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-08-07",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "gamble"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Pick a Prize",
+      "description": "When the Crystal Ball is fully charged after a dry spin, it may prompt you to choose between hidden prizes."
+    },
+    {
+      "name": "Persistent Crystal Ball",
+      "description": "Each dry spin charges the Crystal Ball, which holds that energy and may then trigger the Pick Prize feature."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Landing Scatter symbols unlocks Free Spins, and the feature can be re-triggered."
+    },
+    {
+      "name": "Pays 3 Ways",
+      "description": "Wins can occur Left to Right, Right to Left and through the Middle."
+    }
+  ],
+  "review": "Lady of Fortune Destiny Spins is a Play'n GO slot that returns to the fortune teller and her Crystal Ball, and the free demo on this page runs the full game, which matters here because the official page describes the features in outline only.\n\nThe Lady sits in a velvet-draped sanctum and watches her Crystal Ball. The official page doesn't state the grid size or the number of lines. What it does say is that the game pays 3 ways: wins can run Left to Right, Right to Left and through the Middle.\n\nThe Crystal Ball is the signature feature. Each dry spin, which reads as a spin without a win, feeds energy into it, and the charge is persistent, so it carries on building from spin to spin. When the ball is fully charged after a dry spin it may release that energy as the Pick Prize, where you choose between hidden prizes. The page gives neither the number of spins needed to charge the ball nor the size of the prizes.\n\nFree Spins are unlocked by landing Scatter symbols, and the feature can be re-triggered. The page doesn't say how many Scatters are needed or how many spins are awarded. Wilds substitute, and Wild Multipliers are mentioned without values. There is also a Gamble feature, described only as a chance to test your fortune again with a second guess.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a traditional game with a consolation feature for losing spins and an optional gamble. It is a weaker fit for anyone who likes to know the numbers before loading a game.\n\n[Madame Destiny](/slots/pragmatic-play/madame-destiny) from Pragmatic Play is the obvious comparison: a 5x3 fortune-teller game where three or more crystal ball scatters award 15 free spins, and its official page spells out its wild and free spins multipliers. [Book of Dead](/slots/play-n-go/book-of-dead) is a Play'n GO stablemate that also has a gamble option, on a 5x3 layout with ten paylines and a listed 5,000x maximum win.\n\nThe honest downside is the lack of hard information: there is no scatter count, spin count, multiplier value or prize value on the official page, and a full Crystal Ball only \"may\" trigger the Pick Prize.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=lofdestinyspins&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wins pay Left to Right, Right to Left and through the Middle",
+    "Dry spins charge a persistent Crystal Ball that can trigger the Pick Prize",
+    "Free Spins can be re-triggered",
+    "Gamble feature for players who want a second guess",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No scatter count, spin count or multiplier values on the official page",
+    "A fully charged Crystal Ball only may trigger the Pick Prize",
+    "Grid size and number of lines are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/lady-of-fortune-destiny-spins.webp",
+  "related": [
+    "book-of-dead",
+    "madame-destiny",
+    "orb-of-destiny"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/lady-of-fortune-destiny-spins"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "lawn-n-disorder",
+  "name": "Lawn n' Disorder",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-11-06",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier",
+    "jackpot"
+  ],
+  "themes": [
+    "fantasy",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Wheel of Rewards",
+      "description": "Every Coin that lands can trigger the wheel above the reels, which awards a Mini, Minor, Major or Grand prize, Bonus Spins or Super Bonus Spins."
+    },
+    {
+      "name": "Bonus and Super Bonus Spins",
+      "description": "Bonus Spins begin with 10 spins and multipliers up to x8, while Super Bonus Spins begin with 8 and multipliers up to x20."
+    },
+    {
+      "name": "Hold & Spin",
+      "description": "Six Coins lock in place and the re-spins reset with every new Coin added."
+    },
+    {
+      "name": "Growing Multipliers",
+      "description": "In both spin rounds, multipliers on reels 2 and 4 rise with each win they are part of until the cap is reached."
+    }
+  ],
+  "review": "Lawn n' Disorder is a Play'n GO slot about Frank, a grumpy garden gnome defending his lawn, and the free demo on this page runs the full game, so you can see what the Wheel of Rewards hands out before you play for money.\n\nFrank shares the garden with Freddy the frog and Brian the snail, and the reels are filled with rose bushes, watering cans and gnome Coins. The official page doesn't state the grid size or how ordinary wins pay, so check the demo's paytable for the layout.\n\nCoins drive everything. Every Coin that lands has the potential to trigger the wheel above the reels, which can award an instant prize (Mini, Minor, Major or Grand), Bonus Spins or Super Bonus Spins. Bonus Spins begin with 10 spins, with chances for re-spins and multipliers up to x8. Super Bonus Spins begin with 8, and their multipliers can climb as high as x20. In both rounds multipliers can settle on reels 2 and 4. Each win that involves one raises its value until the cap is reached, and when more than one lands together their values combine.\n\nCollecting six Coins starts Hold & Spin instead. The Coins lock in place, the re-spins reset every time a new Coin is added, and the values on the grid add up to the final prize. The page doesn't say how many re-spins you start with or what the four instant prizes are worth.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like coin-collecting games with several routes into a bonus. It is a weaker fit for anyone who wants one clear free spins trigger, because here the wheel decides which feature you get.\n\n[Elvis Frog in Vegas](/slots/bgaming/elvis-frog-in-vegas) from BGaming is a close relative: a 5x3 game with 25 paylines where six or more coins start a Coin Respin with Mini, Major and Mega jackpots, though its free spins come from scatters, not a wheel. [Fire Joker](/slots/play-n-go/fire-joker) is the same studio at its simplest: a 3x3 grid, a respin and a multiplier wheel.\n\nThe honest downside is how much the page leaves open: a Coin only \"has the potential\" to trigger the wheel, and Play'n GO gives no odds for its segments.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=lawnndisorder&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wheel of Rewards can award instant prizes, Bonus Spins or Super Bonus Spins",
+    "Super Bonus Spins multipliers can climb as high as x20",
+    "Hold & Spin re-spins reset with every new Coin",
+    "Multipliers on reels 2 and 4 grow with each win and combine when they land together",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "A Coin only has the potential to trigger the wheel, with no odds given",
+    "Values of the Mini, Minor, Major and Grand prizes are not stated",
+    "Grid size and base-game wins are not described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/lawn-n-disorder.webp",
+  "related": [
+    "fire-joker",
+    "elvis-frog-in-vegas",
+    "gold-party-2-after-hours"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/lawn-n-disorder"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

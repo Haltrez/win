@@ -1,0 +1,69 @@
+{
+  "slug": "lawn-n-complete-disorder",
+  "name": "Lawn n' Complete Disorder",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2026-09-17",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier",
+    "jackpot",
+    "grid-expansion"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Hold & Spin",
+      "description": "Six Coins open three Re-Spins in which only Coins land and lock, with every new Coin resetting the counter."
+    },
+    {
+      "name": "Bonus Spins",
+      "description": "Randomly triggered when Coins land, starting with ten spins and a wheel that adds extra Re-Spins or multipliers that grow with wins."
+    },
+    {
+      "name": "Super Bonus Spins",
+      "description": "Randomly triggered with eight spins to begin and persistent multipliers that start at higher values."
+    },
+    {
+      "name": "Instant Bonus Awards",
+      "description": "Coins can award an Instant Bonus across four tiers: Mini, Minor, Major and Grand."
+    }
+  ],
+  "review": "Lawn n' Complete Disorder is a Play'n GO slot about a neighbourhood feud between grouchy Frank and the gnome gang next door, and the free demo on this page runs the full game, so you can see which feature the Coins set off before you play for money.\n\nOne or more Coins landing in the base game can set a feature in motion: an Instant Bonus, Hold & Spin, or one of the wheel-driven Bonus Spins modes. The Instant Bonus comes in four tiers: Mini, Minor, Major and Grand. The mushroom Wild can appear on any reel and substitutes for every symbol apart from Coins.\n\nLanding six Coins opens Hold & Spin with three Re-Spins. Coins are the only symbols that can land during the feature; they lock into position as they appear, and every new Coin resets the Re-Spin counter. When no Re-Spins remain, the values of all locked Coins are collected.\n\nBonus Spins are triggered at random when Coins land in the base game and begin with ten spins. Further Coins can activate a wheel that adds either extra Re-Spins or a multiplier to the reels. Multipliers remain in place for the rest of the feature and increase whenever they contribute to a win. Super Bonus Spins, also random, begin with eight spins and multipliers that start at higher values. With GO Ultra active, standard Bonus Spins are removed and Super Duper Bonus Spins take their place: five spins to begin, Coins restricted to fewer reels, and multipliers that grow in larger steps.\n\nThe page doesn't state the grid or how wins pay, noting only that the reels can expand during play, and it prints no Coin values, Instant Bonus amounts, multiplier sizes or GO Ultra cost. Play'n GO's page doesn't publish RTP, volatility or a maximum win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like one symbol opening several different bonuses, less so anyone who wants to check the numbers first.\n\n[Pig Farm](/slots/pragmatic-play/pig-farm) is a plainer take on the same respin idea, where six money symbols trigger three respins, and [Mystery Garden](/slots/bgaming/mystery-garden) is a gentler garden game with 10 paylines and framed sticky wins.\n\nThe honest downside is that all three Bonus Spins modes trigger at random; only Hold & Spin has a stated trigger.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=lawnncompletedisorder&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Coins can lead to an Instant Bonus, Hold & Spin or a Bonus Spins mode",
+    "Multipliers stay in place and increase whenever they contribute to a win",
+    "Hold & Spin has a clear trigger of six Coins",
+    "Super Bonus Spins start with higher multiplier values",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Bonus Spins modes trigger at random",
+    "No Coin values, Instant Bonus amounts or multiplier sizes are printed",
+    "Grid and win type are not described"
+  ],
+  "image": "/thumbs/play-n-go/lawn-n-complete-disorder.webp",
+  "related": [
+    "pig-farm",
+    "mystery-garden",
+    "wolf-gold"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/lawn-n-complete-disorder"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}
