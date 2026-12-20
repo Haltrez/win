@@ -1,0 +1,63 @@
+{
+  "slug": "puebla-parade",
+  "name": "Puebla Parade",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-04-21",
+  "releaseDatePrecision": "day",
+  "reels": "5x4",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "walking-wilds",
+    "grid-expansion"
+  ],
+  "themes": [
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Dancer Wilds",
+      "description": "Dancers serve as Wilds, merging on a reel to create a Multiplier and stepping around the reels."
+    },
+    {
+      "name": "Expanding Reels",
+      "description": "The reels expand from five by four to five by seven to make the dance floor bigger and create more ways to win."
+    },
+    {
+      "name": "Free Spins",
+      "description": "A bespoke mariachi piece with original lyrics plays during the Free Spins."
+    }
+  ],
+  "review": "Puebla Parade is a Play'n GO slot that celebrates Cinco de Mayo with dancers, mariachi and a dance floor that grows, and the free demo on this page runs the full game, so you can watch the Dancer Wilds merge and the reels expand before you play for money.\n\nThe dancers serve as Wilds on the reels. The page says the expanding reels take the game from five by four to five by seven, so the base layout is 5x4 and the expanded one 5x7, making the dance floor bigger and creating more ways to win. It doesn't say how many paylines or ways each size offers, so check the demo's paytable.\n\nDancer Wilds merge on a reel to create a Multiplier, and the merged Wild then steps around the reels as it takes to the dance floor, so it is a walking wild as well as a multiplier. The page doesn't give the Multiplier values or how far the Wild travels.\n\nThere is a Free Spins round, and the page spends most of its words on its soundtrack: a piece recorded by a Mexican mariachi singer specifically for the game, with bespoke Spanish lyrics, a vihuela guitar and original gritos. What it doesn't say is how the Free Spins are triggered, how many spins you get, what triggers the reel expansion, whether the Wilds behave differently in the bonus, or whether there is a bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like walking and merging wilds and want a festive, music-led presentation. It is a weaker fit for anyone who wants the bonus rules spelled out, because the page describes the song in more detail than the spins.\n\n[Esqueleto Explosivo](/slots/thunderkick/esqueleto-explosivo) is the other mariachi slot on the site, a five-reel, 17-line game with dropping symbols and a listed 700x ceiling. [Fiesta Clusters](/slots/bgaming/fiesta-clusters) also mixes Cinco de Mayo colour into a 7x7 cluster grid with a listed 5,000x maximum.\n\nThe honest downside is that the official page explains the music better than the mechanics: the Multiplier values, the trigger for the expansion and the Free Spins rules are all left for the demo.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=pueblaparade&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Dancer Wilds merge into a Multiplier and step around the reels",
+    "Expanding reels grow the grid from 5x4 to 5x7",
+    "Free Spins play a mariachi piece recorded specifically for the game",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say how Free Spins or the reel expansion are triggered",
+    "Multiplier values aren't stated",
+    "Paylines or ways for each grid size aren't given",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/puebla-parade.webp",
+  "related": [
+    "esqueleto-explosivo",
+    "fiesta-clusters",
+    "fiesta-fortune",
+    "jammin-jars"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/puebla-parade"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

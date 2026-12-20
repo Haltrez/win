@@ -1,0 +1,63 @@
+{
+  "slug": "sparky-and-shortz-hidden-joules",
+  "name": "Sparky&Shortz Hidden Joules",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-06-29",
+  "releaseDatePrecision": "day",
+  "reels": "7x7",
+  "mechanics": [
+    "cascades",
+    "multipliers",
+    "progressive-multiplier",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "sci-fi",
+    "space"
+  ],
+  "features": [
+    {
+      "name": "Boost Meter & Win Multiplier",
+      "description": "The meter charges as winning combinations disappear, and the Win Multiplier increases the more it is charged."
+    },
+    {
+      "name": "Feature Wilds",
+      "description": "Four distinct Feature Wilds each bring a bonus when in a winning combination, including Mega symbols and random Wilds across the grid."
+    },
+    {
+      "name": "Wild Sparky",
+      "description": "Collecting four Feature Wilds turns Sparky into a 2x2 Wild symbol on the grid."
+    }
+  ],
+  "review": "Sparky&Shortz Hidden Joules is a Play'n GO slot that sends two droids back out to rescue creatures from a doomed planet, and the free demo on this page runs the full game, so you can watch the Boost Meter charge before you play for money.\n\nIt is the sequel to Sparky & Shortz, and the official page describes a 7x7 grid on which you form combinations of symbols. Winning combinations vanish and the grid cascades, with new symbols dropping in, so one spin can chain several wins. The page doesn't say how many symbols a combination needs or whether they must touch, so the demo's info screen is the place to confirm the cluster rule.\n\nThe Boost Meter is the main mechanic. It charges as winning combinations disappear from the grid, and it drives a Win Multiplier that increases the more the meter is charged, so the longer a cascade runs, the more each later win is worth. The page gives no multiplier values.\n\nThere are four distinct Feature Wilds. When one is part of a winning combination it sets off its own bonus, and the page names two of the effects: Mega symbols, and random Wilds scattered across the grid. Each Feature Wild also adds a charge, and collecting four turns Sparky into Wild Sparky, a 2x2 Wild symbol that lands on the grid.\n\nThe page describes no free spins round, scatter or bonus game: everything happens inside the cascading base game. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like Play'n GO's cluster grids where the action is in the chain reaction rather than a separate bonus. It is a weaker fit for anyone who wants a free spins round to aim for, because there isn't one described.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the natural comparison, the studio's 7x7 alien cluster game where wins charge the Gargantoon for a chain of features, listed on the site with a 4,570x maximum win. [Recycle Riches](/slots/bgaming/recycle-riches) is another sci-fi cluster slot with cascades and growing multipliers, listed at 10,000x.\n\nThe honest downside is how much the page leaves out: four Feature Wilds are promised but only two effects are described, the multiplier values are not given, and the cluster size isn't stated, so the demo has to fill in most of the rules.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=hiddenjoules&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "7x7 cascading grid where wins vanish and new symbols drop in",
+    "Boost Meter raises a Win Multiplier as combinations are cleared",
+    "Four Feature Wilds, with four charges turning Sparky into a 2x2 Wild",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins or bonus round is described",
+    "Official page gives no multiplier values and only names two of the four Feature Wild effects",
+    "Cluster size isn't stated on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/sparky-and-shortz-hidden-joules.webp",
+  "related": [
+    "reactoonz",
+    "recycle-riches",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/sparky-and-shortz-hidden-joules"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

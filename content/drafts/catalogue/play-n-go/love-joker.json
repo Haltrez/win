@@ -1,0 +1,59 @@
+{
+  "slug": "love-joker",
+  "name": "Love Joker",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-01-20",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Love Re-Spins",
+      "description": "The Love Joker Scatter triggers the Love Re-Spins, in which Hearts and Golden Hearts are collected at the top of the reels."
+    },
+    {
+      "name": "Hearts",
+      "description": "Collecting five Hearts raises the multiplier."
+    },
+    {
+      "name": "Golden Hearts",
+      "description": "A Golden Heart doubles the multiplier."
+    }
+  ],
+  "review": "Love Joker is a Play'n GO slot that gives the studio's long-running Joker series a Valentine's Day makeover, and the free demo on this page runs the full game, so you can see how the Love Re-Spins collect hearts before you play for money.\n\nPlay'n GO calls it the twelfth game in its Joker series, released just in time for Valentine's Day. The official page doesn't state the grid size, the number of paylines or any paytable values, so the demo's info screen is the place to check how wins are formed.\n\nThe one feature the page describes is the Love Re-Spins, triggered by the Love Joker Scatter. During the re-spins you collect two kinds of symbol at the top of the reels: Hearts and Golden Hearts. Collecting five Hearts raises the multiplier, while a Golden Heart doubles it. That is the whole of the explanation. The page doesn't say how many re-spins you get, what ends the round, what the multiplier applies to, or how many Scatters are needed to trigger it.\n\nThe page also ends its feature sentence with a garbled phrase about \"the opportunity to of x10000\", so it's unclear whether that figure is a cap on the multiplier, a top prize or something else. For that reason no maximum win is listed here; the game's own paytable will show the real figure. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like simple, fast games with a single respin feature and a multiplier to build, and fans of the Joker series who want a seasonal variant. It's a weaker fit for anyone who wants free spins or a detailed feature set, because the page describes neither.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the series entry already on the site, a 3x3, five-line game whose Respin of Fire and multiplier wheel are fully described, with a listed 800x maximum win. [Joker X Love](/slots/bgaming/joker-x-love) is another Valentine-themed joker on a 3x3 grid, built around a multiplier machine rather than collected hearts.\n\nThe honest downside is how thin the official description is: beyond the hearts and the doubling, you'll be learning the rules from the demo rather than from Play'n GO.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=lovejoker&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Love Re-Spins triggered by the Love Joker Scatter",
+    "Collecting five Hearts raises the multiplier and a Golden Heart doubles it",
+    "Twelfth entry in Play'n GO's Joker series with a seasonal theme",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page's top figure (\"x10000\") sits in a garbled sentence, so no maximum win is listed",
+    "Page doesn't say how many re-spins are awarded or what ends the round",
+    "No free spins or other features described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/love-joker.webp",
+  "related": [
+    "fire-joker",
+    "joker-x-love",
+    "jokers-jewels"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/love-joker"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

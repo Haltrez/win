@@ -1,0 +1,61 @@
+{
+  "slug": "slashimi",
+  "name": "Slashimi",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-04-06",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "asian",
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Splitting Symbols",
+      "description": "On every spin random symbols other than Wilds and Scatters are sliced in two, creating up to 1000 payways from stacked symbols."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Golden Wasabi Scatters award five Free Spins."
+    },
+    {
+      "name": "Symbol Choice",
+      "description": "Before the Free Spins you choose a regular food symbol to become a splitting symbol for the whole round."
+    }
+  ],
+  "review": "Slashimi is a Play'n GO slot that puts you in Chef Jiro Miike's kitchen, slicing symbols the way he slices fish, and the free demo on this page runs the full game, so you can pick a splitting symbol for the bonus before you play for money.\n\nThe official page doesn't state the grid size; it says three matching food symbols secure a standard win and refers to both winning paylines and payways, so check the demo's info screen for how wins are counted. The Golden Soy is the Wild.\n\nThe splitting mechanic is the whole base game. On every spin, random symbols other than Wilds and Scatters are chosen and sliced in two. Because every regular symbol is stacked, each split adds positions to a reel, and the page says splitting can create up to 1000 payways. More symbols per reel means more routes for a matching combination to connect.\n\nThree Golden Wasabi Scatters trigger the Free Spins with five spins. Before the round you choose one of the regular food symbols, and that symbol becomes a splitting symbol for the whole feature, so the choice shapes the round: a high-paying symbol that keeps splitting is the hope.\n\nThe page doesn't say how many symbols are split per spin, whether the free spins can be retriggered or whether any multiplier is involved. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a simple hook, a game where a splitting symbol is the only thing to understand, and anyone who enjoys choosing a bonus symbol. It is a weaker fit for players who want long bonus rounds or multipliers, because the round is five spins and no multiplier is mentioned.\n\n[Kitchen Drama: Sushi Mania](/slots/nolimit-city/kitchen-drama-sushi-mania) is another Japanese kitchen slot, a 5x3 game with collapsing reels, listed on the site with a 697x maximum win. [Running Sushi](/slots/pragmatic-play/running-sushi) runs a conveyor belt of multiplier plates beneath a 5x4 grid, listed at 3,000x.\n\nThe honest downside is the five-spin bonus: with only five Free Spins there is little room for the chosen symbol to land and split enough times to reach the larger payway counts.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=slashimi&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Random symbols are split in two on every spin",
+    "Splitting stacked symbols can create up to 1000 payways",
+    "You choose the symbol that splits for the whole Free Spins round",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free Spins award only five spins",
+    "Official page doesn't state the grid or how many symbols split per spin",
+    "No multipliers or retrigger are mentioned",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/slashimi.webp",
+  "related": [
+    "kitchen-drama-sushi-mania",
+    "running-sushi",
+    "ronin-stackways"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/slashimi"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "ronins-honour",
+  "name": "Ronin's Honour",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-04-13",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "ways",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Mystery Splitting Symbols",
+      "description": "Symbols that can land stacked or split in two, opening up Dynamic Payways."
+    },
+    {
+      "name": "Battling Free Spins",
+      "description": "Three Scatters start a showdown with Hannya as the Stacked Wild, with three lives on each side."
+    },
+    {
+      "name": "Lives",
+      "description": "If Wilds are split, Hannya loses a life and you get a winning spin; if no Wilds split, you lose a life."
+    }
+  ],
+  "review": "Ronin's Honour is a Play'n GO slot about a wandering samurai who slices her way to a showdown with the demon Hannya, and the free demo on this page runs the full game, so you can see the symbols split before you play for money.\n\nThe official page is brief and doesn't state the grid size or the number of ways; it describes Dynamic Payways that grow as symbols split, so check the demo's info screen for the layout and the way count.\n\nMystery Splitting Symbols are the base-game feature. They can land stacked or split in two, and each split adds positions to a reel, which is what the page means by Dynamic Payways: more symbols on a reel means more ways to connect. The page doesn't say what the Mystery symbols reveal or how many splits a reel can take.\n\nThree Scatters start the Battling Free Spins against Hannya, who appears as the Stacked Wild. Each side has three lives. On a spin where the Wilds are split, Hannya loses a life and you receive a winning spin; on a spin where no Wilds split, you lose a life instead. The round is a duel, so the number of spins depends on how the splits fall rather than a fixed count.\n\nThe page doesn't say how many free spins the trigger awards, what happens when either side runs out of lives or whether the round can be retriggered. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a bonus with a story structure, where each spin moves a fight forward, and anyone who enjoys splitting-symbol mechanics. It is a weaker fit for players who want a conventional free spins round with a known length and multipliers, because the page describes neither.\n\n[Ronin Stackways](/slots/hacksaw-gaming/ronin-stackways) is the closest existing game, a 5x4 samurai slot with up to 100,000 ways from symbols that stack to fill a reel, listed on the site with a 5,000x maximum win. [Sword Of Shoguns](/slots/thunderkick/sword-of-shoguns) is a six-reel, 5,040-way game with expanding symbols.\n\nThe honest downside is how little the page commits to: the duel's end condition, the spin count and any multiplier are all left out, so you cannot judge the bonus from the official description alone.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=roninshonour&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Mystery Splitting Symbols land stacked or split in two for Dynamic Payways",
+    "Battling Free Spins play as a duel with three lives on each side",
+    "Hannya acts as the Stacked Wild during the bonus",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't state the grid, ways or free spins count",
+    "What ends the duel when lives run out is not explained",
+    "No multipliers are described anywhere",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/ronins-honour.webp",
+  "related": [
+    "ronin-stackways",
+    "sword-of-shoguns",
+    "legacy-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/ronins-honour"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

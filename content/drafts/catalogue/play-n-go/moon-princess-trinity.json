@@ -1,0 +1,61 @@
+{
+  "slug": "moon-princess-trinity",
+  "name": "Moon Princess Trinity",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-03-16",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cascades",
+    "multipliers",
+    "progressive-multiplier",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Win Multiplier",
+      "description": "Starts at x1 and increases by +1 each time the grid is cleared, across 5 tiers."
+    },
+    {
+      "name": "Girl Power",
+      "description": "On a spin with a win, Love transforms symbols into one chosen symbol, Star adds 1 or 2 Wilds or Storm replaces two low-paying symbol types with high-paying symbols or Wilds."
+    },
+    {
+      "name": "Trinity",
+      "description": "Filling the meter with high-paying wins awards one free round where all three abilities run in turn, retriggering on a grid clear with the multiplier kept."
+    }
+  ],
+  "review": "Moon Princess Trinity is a Play'n GO slot that brings Love, Star and Storm back for the fourth chapter of their series, and the free demo on this page runs the full game, so you can see the Girl Power abilities before you play for money.\n\nThe official page doesn't state the grid size, so check the demo's info screen; wins come from matching three or more symbols horizontally or vertically, after which the winning symbols vanish and new ones fill the gaps. The win Multiplier starts at x1 and increases by +1 each time you clear the grid, across 5 tiers.\n\nGirl Power is the random feature. The page says it triggers on spins where a winning combination is made, the opposite of the dead-spin trigger in the original game. Love transforms symbols into one chosen symbol to build a larger cluster, Star drops 1 or 2 Wilds into random positions, and Storm removes two types of low-paying symbols and replaces them with high-paying symbols or Wilds.\n\nTrinity is the bonus. A meter fills with high-paying wins, and when it is full you receive one free round in which all three Princess abilities are performed one after another. If you clear the grid during that round, another round is triggered and the multiplier does not reset, so the feature keeps tallying wins for as long as grids keep clearing.\n\nThe page doesn't say how many high-paying wins fill the meter or whether a separate free spins round exists. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits fans of the series and anyone who likes Play'n GO's grid games where clearing the screen is the goal. It is a weaker fit for players who want a scatter-triggered bonus with a set number of spins, because the page describes a single free round instead.\n\n[Moon Princess](/slots/play-n-go/moon-princess) is the original, a 5x5 grid where the princesses act on non-winning spins and clearing all 25 symbols awards free spins, listed on the site with a 5,000x maximum win. [Rise of Olympus](/slots/play-n-go/rise-of-olympus) uses the same 5x5 grid-clearing structure with three gods.\n\nThe honest downside is that the multiplier only climbs when the entire grid is cleared, so ordinary wins stay at x1 and the 5 tiers need repeated full clears.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=moonprincesstrinity&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Win Multiplier rises by +1 with each grid clear, up to 5 tiers",
+    "Girl Power: Love transforms symbols, Star adds 1 or 2 Wilds, Storm removes two low symbol types",
+    "Trinity round performs all three abilities in sequence without resetting the multiplier",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "The multiplier only rises when the whole grid is cleared",
+    "Official page doesn't state the grid size or the Trinity meter target",
+    "No scatter-triggered free spins round is described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/moon-princess-trinity.webp",
+  "related": [
+    "moon-princess",
+    "rise-of-olympus",
+    "reactoonz"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/moon-princess-trinity"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

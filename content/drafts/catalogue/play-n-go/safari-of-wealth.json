@@ -1,0 +1,61 @@
+{
+  "slug": "safari-of-wealth",
+  "name": "Safari of Wealth",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-03-03",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "grid-expansion"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Instant Prize",
+      "description": "On a random spin selected reels are highlighted in gold; a Wild landing on a highlighted reel starts a click-and-pick game where you choose from 12 symbols to match hidden characters and determine the prize."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Scatters in the base game trigger free spins, with the Scatters paying out before the round starts."
+    },
+    {
+      "name": "Expanding Reels",
+      "description": "For the free spins you choose the grid size, from three rows up to six rows, which opens up to 7,776 ways to win."
+    }
+  ],
+  "review": "Safari of Wealth is a Play'n GO slot that follows the wildebeest across the African plains, and the free demo on this page runs the full game, so you can try the pick game and the choice of grid before you play for money.\n\nWins are paid by ways rather than fixed paylines, and the number of ways depends on how tall the reels are: the official page says the expanding reels create up to 7,776 ways to win. It doesn't state the base-game grid size.\n\nThe Instant Prize feature runs in the base game. On a random spin, selected reels are highlighted with a golden background; if a Wild lands on one of those highlighted reels, the Instant Prize triggers. You then get a click-and-pick game in which you choose from 12 symbols, trying to match the hidden characters, and the matches decide the prize. The page doesn't give the prize values.\n\nThree Scatters in the base game trigger the free spins, and the Scatters pay out before the round starts. You then choose the size of the grid you play on, from a three-row layout up to a six-row one; at six rows across the five reels the page counts 7,776 ways. The page doesn't say how many free spins each grid size comes with, nor whether the round can be retriggered. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a decision at the start of a bonus and a base game with something to look out for between spins. It's a weaker fit for players who want multipliers, since the page mentions none.\n\n[Wild Wildebeest Wins](/slots/pragmatic-play/wild-wildebeest-wins) is the natural comparison: the same animal on a fixed 6x4 grid with 4,096 ways, where collected wildebeest are released together in the free spins, and the site lists a 10,000x maximum win. [Great Rhino Megaways](/slots/pragmatic-play/great-rhino-megaways) also lets you pick your free spins option, pairing spin counts with starting multipliers.\n\nThe honest downside is that the official page leaves the key numbers of the free spins choice blank, so you'll be weighing rows against spins without knowing what each option costs until you see it in the demo.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=safariofwealth&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Choose the grid height for the free spins, up to 7,776 ways",
+    "Instant Prize pick game from 12 symbols when a Wild lands on a highlighted reel",
+    "Scatters pay out before the free spins start",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Page doesn't say how many free spins each grid size awards",
+    "No multipliers mentioned on the official page",
+    "Base-game grid size isn't stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/safari-of-wealth.webp",
+  "related": [
+    "wild-wildebeest-wins",
+    "great-rhino-megaways",
+    "buffalo-rush"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/safari-of-wealth"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Up to 7,776 ways"
+}

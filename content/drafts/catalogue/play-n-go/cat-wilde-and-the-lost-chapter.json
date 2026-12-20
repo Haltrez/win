@@ -1,0 +1,60 @@
+{
+  "slug": "cat-wilde-and-the-lost-chapter",
+  "name": "Cat Wilde and the Lost Chapter",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-02-10",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "expanding-symbols"
+  ],
+  "themes": [
+    "egypt",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Pyramid Spins",
+      "description": "A free spins feature in which a random symbol is allocated on each spin, differing from spin to spin."
+    },
+    {
+      "name": "Expanding symbols",
+      "description": "Landing two or more Scatter symbols on a free spin unlocks the allocated symbol as an expanding symbol."
+    },
+    {
+      "name": "Full screen goal",
+      "description": "The round's stated aim is a full screen of Cat Wilde."
+    }
+  ],
+  "review": "Cat Wilde and the Lost Chapter is a Play'n GO slot that sends Rich Wilde's daughter after the missing pages of the Book of Dead, and the free demo on this page runs the full game, so you can see how the Pyramid Spins work before you play for money.\n\nThe official page keeps the setup brief: the Book of Dead has been in the Wilde family for as long as Cat can remember, and when she notices an entire chapter is missing, she goes looking for it. The page doesn't state the grid size or how wins are paid, and it describes no base-game feature, so check the demo's paytable.\n\nWhat it does explain is the free spins round, called Pyramid Spins. On each free spin you are allocated a random symbol, and it changes from spin to spin rather than being fixed for the whole round. Landing two or more Scatter symbols on a spin unlocks that spin's symbol as an expanding symbol. Because the special symbol changes every spin, the page says, different spins carry different potential, and the stated goal is a full screen of Cat Wilde herself.\n\nThe page doesn't say how the Pyramid Spins are triggered, how many spins they award, whether they can be retriggered, or how an expanded symbol pays. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who know the book formula and want a twist on it, since the expanding symbol here is re-drawn on every spin and has to be unlocked by Scatters rather than handed to you at the start. It's a weaker fit for anyone who prefers to know their expanding symbol before the round begins, because that certainty is what this game removes.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) picks one expanding symbol before ten free spins and keeps it throughout, with a listed 5,000x maximum win. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) adds a second or third expanding symbol for four- or five-Scatter triggers.\n\nThe honest downside is that the expansion isn't automatic: a spin with a strong symbol allocated only pays as an expanding symbol if two or more Scatters land with it, so a good draw and a good landing have to coincide.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=lostchapter&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "A different random expanding symbol is allocated on every free spin",
+    "Two or more Scatters on a spin unlock that spin's expanding symbol",
+    "Full screen of Cat Wilde is the stated goal of the round",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Page doesn't say how the Pyramid Spins are triggered or how many spins they award",
+    "Expansion only happens when two or more Scatters land on the same spin",
+    "No base-game feature or grid size described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/cat-wilde-and-the-lost-chapter.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "book-of-kemet"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/cat-wilde-and-the-lost-chapter"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

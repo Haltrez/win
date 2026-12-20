@@ -1,0 +1,60 @@
+{
+  "slug": "idol-of-fortune",
+  "name": "Idol of Fortune",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-05-12",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "asian",
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Wild Prize",
+      "description": "When the gold reel is active and a Wild lands within it, a mini-game opens where you match three symbols from a selection of 12 to win the Wild Prize."
+    },
+    {
+      "name": "Free Spins Choice",
+      "description": "You choose the number of Free Spins and the number of Mystery Reels to shape the round."
+    },
+    {
+      "name": "Mystery Pick",
+      "description": "Selecting the Mystery Pick gives a chance of up to 88 Mystery Symbols with 20 Free Spins."
+    }
+  ],
+  "review": "Idol of Fortune is a Play'n GO slot inspired by Ganesha and South Asian art, and the free demo on this page runs the full game, so you can try the Wild Prize mini-game and the Free Spins choices before you play for money.\n\nGanesha, the remover of obstacles, presides over the reels. The page doesn't state the grid, paylines or ways, so check the demo's paytable.\n\nThe base-game feature is the Wild Prize. It triggers when the gold reel is active and a Wild lands within it, which opens a mini-game where you must match three symbols from a selection of 12 to win the Wild Prize. The page doesn't say how the gold reel becomes active or what the Wild Prize is worth.\n\nIn the Free Spins feature you choose the number of Free Spins and the number of Mystery Reels. The page gives one example of the extreme: selecting the Mystery Pick gives a chance to gain up to 88 Mystery Symbols with 20 Free Spins. Beyond that it doesn't list the other spin-and-reel combinations, what the Mystery Symbols turn into, how the Free Spins are triggered or whether there is a bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like to set up their own bonus and want a base-game mini-game that is separate from the free spins. It is a weaker fit for anyone who wants fixed, fully specified rules, because the official page leaves most of the numbers to the game's info screen.\n\n[Moon Princess](/slots/play-n-go/moon-princess) is the Play'n GO sibling with an Asian-inspired look on the site, a 5x5 grid with a multiplier that climbs through cascades and a listed 5,000x ceiling. [Fortuna Trueways](/slots/bgaming/fortuna-trueways) also uses Mystery symbols that reveal a random paying symbol, on shifting Trueways reels, with a listed 10,000x maximum.\n\nThe honest downside is the gold reel condition: the Wild Prize needs a Wild to land in a reel that is already active, and the page never explains what activates it, so the base game's one feature is the least documented part of the page.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=idoloffortune&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wild Prize mini-game: match three symbols from 12 when a Wild lands in the active gold reel",
+    "You choose the number of Free Spins and Mystery Reels",
+    "Mystery Pick offers up to 88 Mystery Symbols across 20 Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Page doesn't say what activates the gold reel or what the Wild Prize is worth",
+    "Free Spins trigger and the other spin options aren't stated",
+    "Grid and paylines aren't stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/idol-of-fortune.webp",
+  "related": [
+    "moon-princess",
+    "fortuna-trueways",
+    "legacy-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/idol-of-fortune"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

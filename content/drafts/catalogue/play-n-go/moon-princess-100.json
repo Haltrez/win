@@ -1,0 +1,65 @@
+{
+  "slug": "moon-princess-100",
+  "name": "Moon Princess 100",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-04-07",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cascades",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Girl Powers",
+      "description": "On a spin with no win, Love transforms a random symbol, Star adds one or two Wilds with intelligent placement, or Storm removes two types of low-paying symbol."
+    },
+    {
+      "name": "Clear the Grid Prize",
+      "description": "Clearing the grid of all symbols pays 50x the total bet."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Clearing the grid during the Trinity feature triggers free spins; you choose a princess to set the spin count and the Girl Power that plays on every non-winning spin."
+    },
+    {
+      "name": "100 cap",
+      "description": "The win multiplier and the number of free spins are capped at 100, up from 20 in the original."
+    }
+  ],
+  "review": "Moon Princess 100 is a Play'n GO slot that brings Love, Star and Storm back for a sequel with the numbers turned up, and the free demo on this page runs the full game, so you can see how the princesses behave before you play for money.\n\nThe page doesn't restate the layout or how wins are formed, so check the paytable in the demo; the original [Moon Princess](/slots/play-n-go/moon-princess) on this site is a 5x5 game where connected matching symbols win and are then removed, with a listed 5,000x maximum win. The sequel's headline change is that both the win multiplier and the maximum number of free spins have been raised from 20 in the original to 100.\n\nEach princess has a Girl Power that triggers at random on a spin with no winning combination, and the character active on screen decides which one plays. Love picks a random symbol and transforms it into another symbol type. Star adds one or two Wilds, placed to help form a win. Storm removes two types of low-paying symbol from the grid. Clearing the grid of every symbol pays the Clear the Grid Prize, worth 50x the total bet.\n\nFree spins are triggered by clearing the grid during the Trinity feature. You then pick one of the three princesses, and that choice sets the number of free spins and which Girl Power plays on every non-winning spin in the round. The win multiplier and the free spin count are both capped at 100.\n\nThe page doesn't explain how the Trinity feature itself is charged or triggered, how many spins each princess awards, or how the multiplier climbs, and one sentence about the princess choice is garbled. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who already know the original and want a higher ceiling on the multiplier. It's a poor fit for players who want paylines and a bonus with a fixed shape. [Rise of Olympus](/slots/play-n-go/rise-of-olympus) is the studio's Greek-god version of the same idea, a 5x5 grid with three gods in place of the princesses.\n\nThe honest downside is that everything that lets the round reach 100 depends on clearing the grid, and the page gives no sense of what it takes to get there.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=moonprincess100&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Win multiplier and maximum free spins raised from 20 to 100",
+    "Three Girl Powers fire on non-winning spins: transform, add wilds or remove low symbols",
+    "Clearing the grid pays 50x the total bet",
+    "You choose a princess to set the free spins count and the active Girl Power",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't state the grid or how wins pay",
+    "Page doesn't explain how the Trinity feature is triggered",
+    "Reaching the 100 cap depends on clearing the grid",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/moon-princess-100.webp",
+  "related": [
+    "moon-princess",
+    "rise-of-olympus",
+    "reactoonz"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/moon-princess-100"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "rise-of-gods-reckoning",
+  "name": "Rise of Gods: Reckoning",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-05-05",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Stacked Multiplier",
+      "description": "Stacked symbols increase the Multiplier, and the progression is shown on screen as it builds."
+    },
+    {
+      "name": "Persistent Free Spins Multiplier",
+      "description": "The Win Multiplier doesn't reset during the Free Spins."
+    },
+    {
+      "name": "Synchronized Reels",
+      "description": "Synchronized Reels increase the opportunity to win further."
+    }
+  ],
+  "review": "Rise of Gods: Reckoning is a Play'n GO slot that imagines a young Zeus, Poseidon and Hades living among mortals before Cronus breaks free, and the free demo on this page runs the full game, so you can see the stacked symbols push the Multiplier before you play for money.\n\nIt is the next entry in Play'n GO's Greek Mythology series, with the three brothers drawn in a more youthful form than in the studio's earlier Olympus games. The page doesn't state the grid, paylines or ways, so check the demo's paytable.\n\nTwo mechanics are named. Stacked symbols increase the Multiplier, and the page says you can see the progression as it happens. Synchronized Reels are said to increase the opportunity to win further, though the page doesn't say what synchronizes them or when. In the Free Spins the Win Multiplier doesn't reset, so whatever the stacks have built carries through the round rather than starting again each spin. That sentence on the official page is garbled, ending in \"during the Free Spins potential\", so we read it only as far as it goes: the Multiplier persists in the bonus.\n\nWhat the page doesn't say: how the Free Spins are triggered, how many you get, how much each stack adds to the Multiplier, whether the Multiplier resets in the base game, or whether there is a bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits fans of Greek-god slots who like a multiplier that visibly climbs and want it to hold through the bonus. It is a weaker fit for anyone who wants cascades or god-power modifiers, because this one is described as a stacked-symbol reel game.\n\n[Rise of Olympus](/slots/play-n-go/rise-of-olympus) is the Play'n GO sibling with the same three gods on a 5x5 cascading grid, where the multiplier grows with each cascade in the bonus and the listed ceiling is 5,000x. [Gates of Olympus](/slots/pragmatic-play/gates-of-olympus) is the pay-anywhere tumbler with Zeus's multiplier orbs, also listed at 5,000x.\n\nThe honest downside is how thin the official description is: two named mechanics and one unclear sentence about the Free Spins, with no numbers at all, so the demo has to supply the trigger, the spin count and the Multiplier steps.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=riseofgodsreckoning&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Stacked symbols increase the Multiplier with visible progression",
+    "The Win Multiplier doesn't reset during the Free Spins",
+    "Synchronized Reels add a second way to build wins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page gives no trigger, spin count or Multiplier values",
+    "The Free Spins sentence on the official page is garbled",
+    "Grid and paylines aren't stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/rise-of-gods-reckoning.webp",
+  "related": [
+    "rise-of-olympus",
+    "gates-of-olympus",
+    "olympus-trueways"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/rise-of-gods-reckoning"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

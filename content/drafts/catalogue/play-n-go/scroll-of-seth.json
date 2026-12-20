@@ -1,0 +1,65 @@
+{
+  "slug": "scroll-of-seth",
+  "name": "Scroll of Seth",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-07-20",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "reel-modifiers",
+    "expanding-wilds",
+    "multipliers"
+  ],
+  "themes": [
+    "egypt",
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Horizontal Reel",
+      "description": "The scroll on the third reel activates a horizontal reel above the grid that spins with Wild symbols, each able to fill the base-game reel below it."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Golden Ankh Scatters award a varying number of Free Spins."
+    },
+    {
+      "name": "Second Tier",
+      "description": "A second scroll during Free Spins lets the scroll join the horizontal reel, adding Wild multipliers that can extend onto the reels."
+    }
+  ],
+  "review": "Scroll of Seth is a Play'n GO slot that sends you under the Egyptian sands after a relic of the god of storms and disorder, and the free demo on this page runs the full game, so you can see the horizontal reel wake up before you play for money.\n\nThe official page is clear about the layout: a 5x3 grid with 50 paylines, and wins come from matching combinations across those lines. The scroll is said to turn anything it touches into gold, which is the game's excuse for a reel full of Wilds.\n\nWhen the scroll lands on the third reel, a dormant horizontal reel above the grid becomes active and spins with Wild symbols. Each Wild on it can fill the base-game reel beneath it, which is how the page says the larger wins arrive.\n\nGolden Ankh Scatters trigger the Free Spins when three or more land, and the page says the number of spins varies without giving the figures. If a second scroll lands during the round, the bonus moves to a second tier: the scroll joins the horizontal reel, and when it lands there after a spin, Wild multipliers are added that can extend onto the reels below.\n\nThe page doesn't say how many free spins each Scatter count awards, what the Wild multiplier values are or whether the round can retrigger. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like Egyptian line slots but want something happening in the base game between bonuses. It is a weaker fit for anyone who wants a fixed, easy-to-read free spins round, because the upgrade depends on a second scroll inside the bonus.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the obvious comparison, the studio's 5x3 Egyptian game with ten paylines and an expanding symbol in its free spins, which the site lists with a 5,000x maximum win. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) repeats that formula with up to three expanding symbols.\n\nThe honest downside is that the headline feature depends on one symbol on one reel: without the scroll on reel three the horizontal reel stays dormant, and the multiplier tier needs a second scroll on top of that.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=scrollofseth&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Clear layout: 5x3 grid with 50 paylines",
+    "Scroll on reel three activates a horizontal reel of Wilds that can fill base-game reels",
+    "A second scroll during Free Spins unlocks a tier with Wild multipliers",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't state the free spins count or the multiplier values",
+    "Horizontal reel only activates when the scroll lands on reel three",
+    "No retrigger is mentioned",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/scroll-of-seth.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "sand-and-ashes"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/scroll-of-seth"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "50 paylines"
+}

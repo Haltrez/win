@@ -1,0 +1,61 @@
+{
+  "slug": "rotiki",
+  "name": "Rotiki",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-07-14",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Rotating Blocks",
+      "description": "Symbols move from left to right with each block rotating, and five or more matching symbols form a winning cluster."
+    },
+    {
+      "name": "Re-Spins",
+      "description": "The first cluster triggers three Re-Spins, which fill the grid row by row with matching symbols to build a bigger cluster."
+    },
+    {
+      "name": "Treasure Room",
+      "description": "Filling the grid with clusters opens a pick-and-click game where hidden symbols boost your Multiplier value."
+    }
+  ],
+  "review": "Rotiki is a Play'n GO slot about a tribal leader's hidden burial chamber deep in the rainforest, and the free demo on this page runs the full game, so you can watch the rotating blocks and the grid-filling Re-Spins before you play for money.\n\nPlay'n GO labels it a Grid Slot, but it doesn't cascade. Symbols move from left to right with each block rotating as it travels. The aim is to match five or more symbols to create a winning cluster. The page doesn't state the grid size, so check the demo's paytable.\n\nThe first cluster triggers three Re-Spins. The following Re-Spins fill the grid row by row with matching symbols to create a bigger cluster, and the ultimate goal is to clear the grid of all symbols. Filling the grid with clusters takes you through to the Bonus Feature, the Treasure Room: an interactive pick-and-click game where you boost your Multiplier value by unveiling hidden symbols. The page says there is the opportunity to win up to x1000 your bet; it doesn't state whether that figure is the Treasure Room prize or the game's overall ceiling, so we don't list it as a maximum win.\n\nWhat the page doesn't say: how many picks the Treasure Room gives, what the Multiplier starts at or applies to, whether Re-Spins can be re-triggered, or whether there is a bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like grid games with a visible goal, since clearing the board is the whole point. It is a weaker fit for anyone who wants a conventional free spins round, because the bonus here is a pick game rather than spins.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the Play'n GO grid game to compare it with: a 7x7 cluster grid that does cascade, with the Gargantoon charging from every win and a listed 4,570x ceiling. [Heart of Tiki](/slots/bgaming/heart-of-tiki) shares the island setting with roaming volcano Wilds and a listed 5,000x maximum.\n\nThe honest downside is that the bonus hangs on clearing the entire grid: Re-Spin sequences that fill some rows but not all end without reaching the Treasure Room, and the page gives no other way in.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=rotiki&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Blocks rotate left to right instead of cascading",
+    "First cluster of five or more triggers three Re-Spins that fill the grid row by row",
+    "Clearing the grid opens the Treasure Room pick game for a Multiplier boost",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't state the grid size or the Multiplier values",
+    "The only route to the bonus is clearing the whole grid",
+    "The x1000 figure isn't clearly tied to the game or the bonus",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/rotiki.webp",
+  "related": [
+    "reactoonz",
+    "heart-of-tiki",
+    "aztec-clusters"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/rotiki"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

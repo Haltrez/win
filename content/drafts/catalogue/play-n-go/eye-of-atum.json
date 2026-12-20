@@ -1,0 +1,68 @@
+{
+  "slug": "eye-of-atum",
+  "name": "Eye of Atum",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-03-24",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-wilds"
+  ],
+  "themes": [
+    "egypt",
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Expanding Wild",
+      "description": "Atum is the Wild and expands to cover the entire reel when he lands on reel two, three or four."
+    },
+    {
+      "name": "Scatter pays",
+      "description": "Before the free spins start, three Scatters double the total bet, four pay twenty times it and five pay five hundred times it."
+    },
+    {
+      "name": "Symbol upgrades",
+      "description": "During the free spins every expanded Wild grants a symbol upgrade until the Eye of Atum is reached, and each upgrade increases the chance of landing an upgraded symbol."
+    },
+    {
+      "name": "Extra spins",
+      "description": "In the free spins one Wild grants one extra spin, two Wilds three and three Wilds five."
+    }
+  ],
+  "review": "Eye of Atum is a Play'n GO slot that puts the Egyptian creator god on the reels as an expanding wild, and the free demo on this page runs the full game, so you can see how the symbol upgrades build before you play for money.\n\nThe layout is five reels by three rows with ten paylines. Atum is the Wild, and when he lands on reel two, three or four he expands to cover the whole reel, with a gold glow marking the end of the feature.\n\nThree Scatters trigger the free spins, which Play'n GO describes as progressive. Before the round starts, the Scatters themselves pay a multiplier of your total bet: three Scatters double the bet, four pay twenty times it and five pay five hundred times it. During the free spins the expanding wilds stay active, and every expanded Wild that lands grants a symbol upgrade, moving the symbols up the paytable step by step until the goal, the Eye of Atum, is reached. The page adds that with each upgrade the chance of landing an upgraded symbol increases.\n\nWilds also add spins to the round: one Wild grants one free spin, two Wilds add three spins and three Wilds add five. What the page doesn't say is how many free spins the trigger awards to begin with, whether the round can be retriggered by Scatters, or what a full screen of the top symbol pays. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like Egyptian ten-line games but want more going on in the bonus than a single expanding symbol, since the upgrades change the paytable as the round goes on. It's a weaker fit for anyone who wants a base-game feature beyond the expanding wild, because the page describes nothing else outside the bonus.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) uses the same 5x3, ten-line frame with one randomly chosen expanding symbol in its free spins and a listed 5,000x maximum win. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) adds more expanding symbols for bigger triggers.\n\nThe honest downside is that the upgrades depend on expanded wilds, which can only land on the three middle reels, so a bonus with few wilds leaves the paytable where it started.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=eyeofatum&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Atum expands to cover reels two, three or four as a Wild",
+    "Scatters pay before the bonus: three double the bet, five pay five hundred times it",
+    "Each expanded Wild in the free spins upgrades the symbols towards the Eye of Atum",
+    "Wilds add one, three or five extra free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Page doesn't say how many free spins the trigger awards",
+    "Symbol upgrades depend on wilds that can only expand on the middle three reels",
+    "No base-game feature described beyond the expanding wild",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/eye-of-atum.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "book-of-kemet"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/eye-of-atum"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "10 paylines"
+}

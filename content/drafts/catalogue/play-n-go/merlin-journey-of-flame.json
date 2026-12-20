@@ -1,0 +1,61 @@
+{
+  "slug": "merlin-journey-of-flame",
+  "name": "Merlin: Journey of Flame",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-07-13",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "expanding-symbols",
+    "gamble",
+    "grid-expansion"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Three or more Hatched Dragon Egg Scatters trigger up to eight Free Spins with an extra sixth reel."
+    },
+    {
+      "name": "Expanding Symbols",
+      "description": "A randomly chosen Special Expanding Symbol expands on a win; high-paying symbols need two or more reels, Rune symbols three or more."
+    },
+    {
+      "name": "The Gamble Spell",
+      "description": "Wins below 2500 coins can be doubled by guessing a colour, up to five times in a row and to a maximum of 2500 coins."
+    }
+  ],
+  "review": "Merlin: Journey of Flame is a Play'n GO slot that sends the young wizard on a dragon-egg hunt through an enchanted swamp, and the free demo on this page runs the full game, so you can see which symbol expands before you play for money.\n\nThe official page doesn't state the grid size or how many lines or ways it pays; wins come from matching three or more symbols, with Merlin as a high-paying symbol, the Dragon Egg as the Wild and the cracked egg as the Scatter. The low symbols are Coloured Runes. Check the demo's paytable for the layout.\n\nThree or more Hatched Dragon Egg Scatters trigger up to eight Free Spins, and the round adds an extra sixth reel. Before the spins start, a Special Expanding Symbol is chosen at random, and it expands when a winning combination with it lands. The threshold depends on the symbol: Merlin, his Staff, the Potion and the Spell Book need two or more reels, while the low-paying Rune symbols need three or more.\n\nThe Gamble Spell is the other feature. When a win is below 2500 coins, you can try to double it by guessing a colour in a mini game. The spell can be used five times in a row at most, and winnings from it are capped at 2500 coins.\n\nThe page doesn't say how many free spins each Scatter count gives, whether the round retriggers or how the expanding symbol pays. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like the book-style expanding-symbol bonus with a fantasy skin and a sixth reel. It is a weaker fit for anyone who wants a long bonus, since the page caps the Free Spins at eight.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the studio's own template for this bonus: a 5x3, ten-line game whose free spins expand one randomly chosen symbol, with an optional gamble, and the site lists it with a 5,000x maximum win. [Excalibur Unleashed](/slots/pragmatic-play/excalibur-unleashed) covers the same Arthurian ground with sticky multiplier wild reels, and the site also lists it at 5,000x.\n\nThe honest downside is the spin count: up to eight Free Spins is short for an expanding-symbol bonus, and a low-paying Rune as the chosen symbol leaves little time for a big screen to form.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=journeyofflame&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Free Spins add a sixth reel to the grid",
+    "High-paying symbols expand from two reels, low-paying Runes from three",
+    "Gamble Spell can double wins below 2500 coins, up to five times in a row",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free Spins are capped at eight",
+    "Official page doesn't state the grid, paylines or free spins per Scatter count",
+    "Gamble winnings are capped at 2500 coins",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/merlin-journey-of-flame.webp",
+  "related": [
+    "book-of-dead",
+    "excalibur-unleashed",
+    "legacy-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/merlin-journey-of-flame"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

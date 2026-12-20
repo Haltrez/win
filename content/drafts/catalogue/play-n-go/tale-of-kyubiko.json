@@ -1,0 +1,61 @@
+{
+  "slug": "tale-of-kyubiko",
+  "name": "Tale of Kyubiko",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-01-06",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "respins",
+    "walking-wilds",
+    "multipliers"
+  ],
+  "themes": [
+    "asian",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Inari's Fortune",
+      "description": "When the Stacked Wild lands partially on a reel, the nudge feature may trigger and nudge it to land fully on the reel."
+    },
+    {
+      "name": "Inari's Dance",
+      "description": "When a fully landed Stacked Wild forms a win, the multiplier increases and the wild travels to the next reel with an automatic respin, repeating until a respin forms no new win."
+    },
+    {
+      "name": "Multiplier reset",
+      "description": "The multiplier resets when the next paid round starts."
+    }
+  ],
+  "review": "Tale of Kyubiko is a Play'n GO slot built around Inari, a shapeshifting fox goddess who lures night travellers to her lair, and the free demo on this page runs the full game, so you can see the travelling wild in motion before you play for money.\n\nThe official page doesn't state the grid size or how wins are paid, and it describes no free spins round. Everything it explains runs through one symbol, the Stacked Wild, and the two features it sets off.\n\nInari's Fortune is the nudge feature. When the Stacked Wild lands only partially on a reel, the feature may trigger and nudge it so that it covers the reel fully. Inari's Dance, which the page also calls the Travelling Wild, follows when a fully landed Stacked Wild forms part of a winning combination. The multiplier increases, the Stacked Wild moves to the next reel and an automatic respin is played. If the respin produces another win the cycle repeats, with the multiplier rising and the wild travelling on again, and it only stops when a respin produces no new win. The next paid round then starts and the multiplier resets.\n\nThe page gives no figures for the multiplier, no starting value and no cap, and it doesn't say which direction the wild travels or what happens when it reaches the last reel. Its sentence about the next round starting when the player hits respin reads oddly and presumably means pressing spin. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like respin chains driven by a single wild and are happy without a free spins round. It's a weaker fit for players who want scatters and a separate bonus to aim for, because the page describes none.\n\n[Aiko and the Wind Spirit](/slots/hacksaw-gaming/aiko-and-the-wind-spirit) is the nearest comparison on the site, a 5x4 game whose expanding wild spirits nudge one reel left in respins and carry reel multipliers, with a listed 10,000x maximum win. [Coins of Fortune](/slots/nolimit-city/coins-of-fortune) also runs entirely on respins from a stacked nudging wild.\n\nThe honest downside is that the multiplier resets with every new paid round, so a chain that ends after one respin leaves nothing behind for the next spin.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=taleofkyubiko&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Inari's Fortune nudges a partially landed Stacked Wild to cover its reel",
+    "Inari's Dance moves the Stacked Wild to the next reel with a rising multiplier and a respin",
+    "Chain continues for as long as each respin forms a new win",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Multiplier resets when the chain ends and a new paid round starts",
+    "No free spins round or scatters described",
+    "Page gives no multiplier values, grid size or paytable figures",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/tale-of-kyubiko.webp",
+  "related": [
+    "aiko-and-the-wind-spirit",
+    "coins-of-fortune",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/tale-of-kyubiko"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

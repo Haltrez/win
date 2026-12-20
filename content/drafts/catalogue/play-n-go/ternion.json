@@ -1,0 +1,66 @@
+{
+  "slug": "ternion",
+  "name": "Ternion",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-06-08",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "adventure",
+    "sci-fi"
+  ],
+  "features": [
+    {
+      "name": "Superpowers",
+      "description": "Random superpowers on any spin can add 3 to 10 individual Wilds, put Stacked Wilds on the reels or remove all low-paying symbols."
+    },
+    {
+      "name": "Progressive Free Spins",
+      "description": "Three Ternion Signal Scatters open the Free Spins, where you can amass up to 35 spins."
+    },
+    {
+      "name": "Win Multiplier",
+      "description": "In the Free Spins a Win Multiplier applies to the total win and increases by one every time."
+    },
+    {
+      "name": "Energy Cell Meter",
+      "description": "Energy symbols fill the meter, and a full meter adds superpowers to the reels."
+    }
+  ],
+  "review": "Ternion is a Play'n GO slot about three superheroes saving Victory City from a Doomsday Device, and the free demo on this page runs the full game, so you can see the superpowers fire before you play for money.\n\nThe heroes are Marvelosa, The Incredible Wonder and Windstorm. The official page doesn't state the grid size or how many lines or ways it pays; three or more matching symbols secure a win, so check the demo's paytable for the layout.\n\nThe base game runs on random superpowers, which the page says can trigger on any spin. Between them the three heroes can add 3 to 10 individual Wilds, place Stacked Wilds on the reels, or remove all low-paying symbols, leaving only the higher symbols to form wins. An Energy Cell Meter fills with Energy symbols, and when it is full superpowers are added to the reels, a second route to the same modifiers.\n\nThree Ternion Signal Scatters open the Free Spins round. The page calls them Progressive Free Spins and says you can amass up to 35. A Win Multiplier applies to the total win during the round and increases by one each time, although the page doesn't say what triggers each step. During the feature a Wild symbol is stacked on top of an existing Wild.\n\nThe page doesn't say how many free spins the trigger awards, how the count climbs to 35 or how many Energy symbols fill the meter. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a busy base game with random modifiers and a free spins round whose multiplier builds as it goes. It is a weaker fit for anyone who wants the rules spelled out, because the official text is short on specifics.\n\n[Heroic Spins](/slots/pragmatic-play/heroic-spins) is another hero-themed slot, a 5x3 game with 20 paylines where expanding wilds pick up multipliers. [Rise of Olympus](/slots/play-n-go/rise-of-olympus) is the studio's own trio game, a 5x5 grid where three gods each have a random modifier, listed on the site with a 5,000x maximum win.\n\nThe honest downside is the vagueness: the page says the multiplier increases by one every time without saying every what, and calls the free spins progressive without saying how they grow, so the demo has to answer the questions the page raises.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=ternion&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Random superpowers add 3 to 10 Wilds, Stacked Wilds or clear low-paying symbols",
+    "Progressive Free Spins can build to 35 spins",
+    "Win Multiplier increases by one during the free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't state the grid, paylines or the initial free spins count",
+    "It isn't clear what makes the Win Multiplier rise",
+    "The Energy Cell Meter's fill target is not published",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/ternion.webp",
+  "related": [
+    "heroic-spins",
+    "rise-of-olympus",
+    "reactoonz"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/ternion"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

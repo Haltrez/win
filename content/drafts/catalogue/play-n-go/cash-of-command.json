@@ -1,0 +1,62 @@
+{
+  "slug": "cash-of-command",
+  "name": "Cash of Command",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-07-21",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Commander Collection",
+      "description": "Commanders beside the reels appear once a specific number of symbols have been collected through winning clusters, ending in a battle with Baron Fusco."
+    },
+    {
+      "name": "Commander Powers",
+      "description": "Each character helps in a different way, such as adding Wilds to the grid or transforming symbols."
+    },
+    {
+      "name": "Battleship Blast",
+      "description": "Battleships at the bottom of the grid blast winning symbols off the grid in place of a plain cascade."
+    }
+  ],
+  "review": "Cash of Command is a Play'n GO slot that turns a naval battle into a cluster game, with a line of commanders waiting beside the reels, and the free demo on this page runs the full game, so you can watch the admirals join the fight before you play for money.\n\nPlay'n GO labels it a Grid Slot. The official page doesn't give the grid size or the minimum cluster, so check the demo's paytable. Wins come from winning clusters of matching symbols, and rather than simply cascading, the battleships at the bottom of the grid are animated and blast the winning symbols off the grid, after which the remaining symbols cascade into the gaps.\n\nThe story is the feature. Commanders sit to the side of the reels and appear once a specific number of symbols have been collected through winning clusters. Each character provides a new way to help, whether that is adding Wilds to the grid or transforming symbols, and the sequence ends in a battle with Baron Fusco. The page describes no separate free spins round, so the collection meter and the commanders' abilities are what the base game builds towards.\n\nWhat the page doesn't say: how many symbols each commander needs, how many commanders there are, what happens in the Baron Fusco battle, whether progress carries between spins, or whether there is a bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like Play'n GO's charge-and-release grid games and want a story to follow across spins. It is a weaker fit for anyone who wants a conventional scatter-triggered free spins round, because the page doesn't describe one.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the obvious sibling: a 7x7 cluster grid where every win charges the Gargantoon, with a listed 4,570x ceiling. [Captain Kraken Megaways](/slots/pragmatic-play/captain-kraken-megaways) covers the same seafaring ground with money symbols and respins instead of clusters.\n\nThe honest downside is that so much of the action is tied to the collection meter: the page says the commanders only appear once enough symbols have been gathered, so spins before that point are ordinary cluster spins with the ships doing the clearing.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=cashofcommand&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Commanders unlock in sequence as winning clusters collect symbols",
+    "Each commander adds Wilds or transforms symbols on the grid",
+    "Battleships blast winning symbols away instead of a plain cascade",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't give the grid size or minimum cluster",
+    "No free spins round is described",
+    "Collection targets for each commander aren't stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/cash-of-command.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "captain-kraken-megaways",
+    "krakens-hunger"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/cash-of-command"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

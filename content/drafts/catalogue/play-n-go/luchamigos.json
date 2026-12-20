@@ -1,0 +1,61 @@
+{
+  "slug": "luchamigos",
+  "name": "Luchamigos",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-05-11",
+  "releaseDatePrecision": "day",
+  "reels": "5x4",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Hot Amigo Wild",
+      "description": "Each amigo's Wild lands with a Chili Scatter to deliver a stacked reel of Wilds, a 2x2 Mega Wild or four random Wilds."
+    },
+    {
+      "name": "Power Chili Spins",
+      "description": "An amigo Wild alongside a Chili Scatter earns Power Chili Spins in which that amigo's power is unleashed."
+    },
+    {
+      "name": "Ultimate Hot Spin",
+      "description": "Filling the Ultimate Meter unlocks features including one extra Free Spin with a Wild win using the strongest version of that Wild."
+    }
+  ],
+  "review": "Luchamigos is a Play'n GO slot about three would-be wrestlers powered by a magical chili, and the free demo on this page runs the full game, so you can see each amigo's Wild power before you play for money.\n\nThe official page states a 5x4 layout with no fixed paylines: wins are way wins, paid for matching symbols on adjacent reels from left to right. It doesn't give the number of ways, so check the demo's info screen. Gran Chico, Roco Elastico and Muchos Salvajes are the three Luchamigos, each with his own Wild symbol.\n\nThe Hot Amigo Wild is the core idea. Each amigo's Wild does something different when it lands alongside a Chili Scatter: the green Roco Elastico fills a reel with stacked Wilds, the red Gran Chico becomes a 2x2 Mega Wild, and the blue Muchos Salvajes throws four random Wilds across the reels.\n\nLanding an amigo Wild together with a Chili Scatter also earns Power Chili Spins. The amigo that lands absorbs the chili and releases his power through the spins, so which Wild shows up decides how the round plays. An Ultimate Meter fills as you play and unlocks further features, including the Ultimate Hot Spin: one extra Free Spin that the page says comes with a Wild win using the strongest version of that amigo's Wild.\n\nThe page doesn't say how many Power Chili Spins are awarded, how the Ultimate Meter fills or what else it unlocks. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a colourful ways game where the Wild itself is the feature and each character plays differently. It is a weaker fit for anyone who wants a traditional scatter-triggered free spins round with a set spin count, because the page describes none.\n\n[Luchadora](/slots/thunderkick/luchadora) is the other Mexican wrestling slot on the site, a five-reel, 30-payline game with wrestler wilds, listed with a 1,995x maximum win. [Ronin Stackways](/slots/hacksaw-gaming/ronin-stackways) is another 5x4 ways game whose reel-filling stacks only land when they create a win.\n\nThe honest downside is the double requirement: the Wild powers and the Power Chili Spins both need an amigo Wild and a Chili Scatter on the same spin, so an amigo on his own does nothing special.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=luchamigos&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "5x4 reels paying as ways from left to right",
+    "Three amigo Wilds: a stacked reel, a 2x2 Mega Wild and four random Wilds",
+    "Ultimate Hot Spin adds an extra Free Spin with the strongest Wild",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Wild powers need an amigo Wild and a Chili Scatter on the same spin",
+    "Official page doesn't state the number of ways or Power Chili Spins",
+    "How the Ultimate Meter fills is not published",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/luchamigos.webp",
+  "related": [
+    "luchadora",
+    "ronin-stackways",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/luchamigos"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

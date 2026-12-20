@@ -1,0 +1,67 @@
+{
+  "slug": "fat-frankies",
+  "name": "Fat Frankies",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-03-10",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "respins",
+    "hold-and-win",
+    "multipliers",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Burger Bonanza",
+      "description": "Burgers stick to the reels and award a respin, continuing until no more burgers land, then the prize money pays out."
+    },
+    {
+      "name": "Flip the Tip",
+      "description": "You flip three coins into a tip jar; each coin that lands in the jar raises the multiplier, and the round ends at the maximum multiplier or when all three coins are lost."
+    },
+    {
+      "name": "Greasy Wilds",
+      "description": "Frankie spills grease over the reels, creating one to five Wild reels on the grid."
+    },
+    {
+      "name": "Five Star Free Spins",
+      "description": "Each Five Star symbol that lands increases the win multiplier, from 2x up to 6x, and adds two extra spins."
+    }
+  ],
+  "review": "Fat Frankies is a Play'n GO slot about a food truck owner trying to earn the best reputation in town, and the free demo on this page runs the full game, so you can try all four bonus features before you play for money.\n\nThe official page doesn't state the grid size or how base-game wins are formed, so check the paytable in the demo. What it does describe is the goal: build Frankie's reputation through four features triggered in the bonus rounds. The page doesn't say what triggers the bonus rounds or how the game decides which of the four you get.\n\nBurger Bonanza is a sticky respin round. Burgers that land stick to the reels and award a respin, and this continues until no more burgers land, at which point the prize money attached to them is paid out. Flip the Tip gives you three coins to flip into a tip jar: each coin that lands in the jar raises the multiplier, a miss costs you that coin, and getting the next coin in returns the lost one. The round ends when you reach the maximum multiplier or lose all three coins. Greasy Wilds has Frankie spill grease across the reels, turning one to five reels fully wild. Five Star Free Spins is the free spins round, where each Five Star symbol that lands increases the win multiplier and adds two extra spins, with the multiplier ranging from 2x to 6x.\n\nThe page doesn't say how many free spins the round starts with, what the burger prizes are worth or where the Flip the Tip multiplier is applied, and one of its sentences about the coin flip is garbled. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like variety in a bonus and a light, cartoon theme. It's a weaker fit for players who want one big feature with a clear ceiling.\n\n[Backyard Grill](/slots/bgaming/backyard-grill) is the closest food-themed slot on the site, a pay-anywhere cookout game with random multipliers and a listed 5,000x maximum win.\n\nThe honest downside is that the Five Star multiplier tops out at 6x, which is modest for a free spins round, so the appeal rests on the extra spins and the other three features.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=fatfrankies&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Four different bonus features: sticky burgers, a coin-flip multiplier, wild reels and free spins",
+    "Burger Bonanza respins continue until no more burgers land",
+    "Greasy Wilds turns one to five reels fully wild",
+    "Five Star symbols add two extra spins each and raise the multiplier up to 6x",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say how the bonus rounds are triggered",
+    "Free spins multiplier tops out at 6x",
+    "Grid size and paylines aren't stated on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/fat-frankies.webp",
+  "related": [
+    "backyard-grill",
+    "fire-joker",
+    "cookie-hunter"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/fat-frankies"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

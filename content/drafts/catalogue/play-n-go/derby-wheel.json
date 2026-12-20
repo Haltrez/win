@@ -1,0 +1,59 @@
+{
+  "slug": "derby-wheel",
+  "name": "Derby Wheel",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-06-09",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "multipliers",
+    "gamble"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Bonus Wheel",
+      "description": "Three Wheel symbols take you to a Bonus Wheel showing various Multipliers plus the Horse Racing Bonus Feature."
+    },
+    {
+      "name": "No Bet",
+      "description": "You can skip the race and take a x40 Multiplier."
+    },
+    {
+      "name": "Win, Exacta, Trifecta",
+      "description": "Pick the winner for up to x800 your bet, first and second in order for x1800, or first, second and third in order for x2800."
+    }
+  ],
+  "review": "Derby Wheel is a Play'n GO slot styled as a televised gameshow that ends in a 3D horse race, and the free demo on this page runs the full game, so you can try the race options before you play for money.\n\nThe page doesn't state the grid, paylines or any base-game modifier, so check the demo's paytable for how ordinary wins pay. The aim is to land three Wheel symbols, which take you through to the Bonus Wheel. The wheel shows various Multipliers plus the Horse Racing Bonus Feature.\n\nIf the wheel lands on the Horse Racing icon, a 3D race with mechanical-style horses is about to start and you pick one of four options. 'No Bet' skips the race for a x40 Multiplier. 'Win' lets you pick the horse you think will win, each horse having fixed odds, to win up to x800 your bet. 'Exacta' asks for first and second in order to win x1800 your bet. 'Trifecta' asks for first, second and third in order to win x2800 your bet. The page doesn't say what you receive if your horses don't finish as picked, so the x40 is the only outcome it describes as fixed.\n\nWhat the page doesn't say: the Multiplier values on the Bonus Wheel, how many horses run, the odds for each, or whether there is a bonus buy. There is no free spins round in the description. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The x2800 is the Trifecta prize, not a stated ceiling for the game.\n\nIt suits players who like a bonus with a real decision in it and are happy to trade a fixed x40 for a shot at more. It is a weaker fit for anyone who wants free spins, because the bonus is a wheel and a race.\n\n[Derby Rush](/slots/bgaming/derby-rush) is the other racing slot on the site, a 20-payline collect game with a listed 5,000x maximum. [Odds On Winner](/slots/pragmatic-play/odds-on-winner) runs its horses along a track during free spins instead of letting you pick a result.\n\nThe honest downside is that the race is only reached by way of the Bonus Wheel, which has to land on the Horse Racing icon rather than one of its Multipliers.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=derbywheel&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three Wheel symbols open a Bonus Wheel of Multipliers and the Horse Racing Bonus",
+    "Four race options: No Bet for x40, Win for up to x800, Exacta for x1800, Trifecta for x2800",
+    "3D horse race with mechanical-style horses and fixed odds per horse",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins round described",
+    "Page doesn't say what a losing race pick pays or how the wheel is split",
+    "Grid and paylines aren't stated on the page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/derby-wheel.webp",
+  "related": [
+    "derby-rush",
+    "odds-on-winner",
+    "big-bass-day-at-the-races"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/derby-wheel"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "lordi-reel-monsters",
+  "name": "Lordi Reel Monsters",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-04-28",
+  "releaseDatePrecision": "day",
+  "reels": "7x7",
+  "mechanics": [
+    "cascades",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "music",
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Band Member Features",
+      "description": "Each member of the band harnesses a unique feature, with animated characters appearing on the 7x7 grid."
+    },
+    {
+      "name": "Song Pick Free Spins",
+      "description": "The Free Spins feature lets you pick one of two new Lordi songs to play out on the grid."
+    },
+    {
+      "name": "Charge Metre",
+      "description": "The page says players can win up to x4000 their bet through the Charge Metre and Free Spins feature."
+    }
+  ],
+  "review": "Lordi Reel Monsters is a Play'n GO slot built around the monster-rock band Lordi, and the free demo on this page runs the full game, so you can hear the band's new songs and watch them wreck the grid before you play for money.\n\nIt is a classic 7x7 grid slot. Matching symbols on the grid are destroyed by the band and new ones take their place, so one spin can pay more than once. The page doesn't state the minimum match size, so check the demo's paytable.\n\nEach member of the band harnesses a unique feature, with animated characters appearing as the features fire. The Free Spins feature opens with a pick: you choose one of two new Lordi songs to play out on the grid. A Charge Metre runs alongside, and the page says players have the opportunity to win up to x4000 their bet through the Charge Metre and Free Spins feature. That figure is tied to those two features, so we don't store it as an overall maximum win.\n\nWhat the page doesn't say: what each band member's feature does, how the Charge Metre fills or what it awards, how the Free Spins are triggered, how many spins you get, whether the song choice changes the rules or only the soundtrack, or whether there is a bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits Lordi fans and players who like Play'n GO's charge-meter grid games with a soundtrack to match. It is a weaker fit for anyone who wants to know the rules before they load the game, because the page names a feature per band member and explains none of them.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the Play'n GO template: a 7x7 cluster grid where every win charges the Gargantoon, with a listed 4,570x ceiling. [Gods of Rock! - Reborn](/slots/thunderkick/gods-of-rock-reborn) is the other stadium-rock slot on the site, a six-reel ways game with reel multipliers and a listed 20,000x maximum.\n\nThe honest downside is that the band-member features, the heart of the game, are a mystery on the official page: it promises a unique feature for each member and describes the look of them rather than the rules.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=lordi&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Licensed Lordi theme with two new songs to choose from in the Free Spins",
+    "7x7 grid where the band destroys matching symbols",
+    "Each band member has a unique feature, with a Charge Metre feeding the action",
+    "Page states a win of up to x4000 your bet via the Charge Metre and Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't explain any band member's feature or the Charge Metre",
+    "Free Spins trigger and spin count aren't stated",
+    "The x4000 figure is tied to two features, not stated as a game cap",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/lordi-reel-monsters.webp",
+  "related": [
+    "reactoonz",
+    "gods-of-rock-reborn",
+    "punk-rocker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/lordi-reel-monsters"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

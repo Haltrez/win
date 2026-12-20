@@ -1,0 +1,68 @@
+{
+  "slug": "forge-of-gems",
+  "name": "Forge of Gems",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-04-14",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "ways",
+    "multipliers",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Forge Reel",
+      "description": "An extra reel above the 5x3 grid where unique symbols create splitting symbols, award Universal Multipliers and create Stacked Wilds."
+    },
+    {
+      "name": "Dynamic Payways",
+      "description": "Splitting symbols increase the number of ways to win, up to 36,288 ways on one spin."
+    },
+    {
+      "name": "Gem Box",
+      "description": "Three or more Scatters open the Gem Box, which awards an Instant Prize, a varying number of free spins, or both."
+    },
+    {
+      "name": "Universal Multiplier",
+      "description": "A multiplier of up to 37x that does not reset during the free spins mode."
+    }
+  ],
+  "review": "Forge of Gems is a Play'n GO slot that heats precious stones in a furnace until they split into more symbols, and the free demo on this page runs the full game, so you can watch the Forge Reel at work before you play for money.\n\nPlay'n GO calls it another of its Dynamic Payways games. The main grid is five reels by three rows, with an extra reel sitting above it: the Forge Reel. Unique symbols land on that top reel and modify the grid below in three ways, by creating opportunities for symbols to split, by awarding Universal Multipliers and by creating Stacked Wilds. Splitting is what drives the pay model: the more symbols split on a spin, the more ways to win are open, up to 36,288 ways according to the official page. The page also mentions a 37x multiplier and notes that the multiplier doesn't reset during the free spins.\n\nThree or more Scatters award the Gem Box. Inside it you are given an Instant Prize, a number of free spins that varies, or both. The page doesn't say how many free spins are on offer, what the instant prize range is, or how the Forge Reel behaves differently during the bonus.\n\nOne line on the official page is garbled: it says players can win \"up to x20,00 their bet\", which could be a typo for more than one figure, so no maximum win is listed here and the game's own paytable is the place to check the cap. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy ways-based games where the ways count changes from spin to spin. It is a weaker fit if you want a bonus you can plan around, since the page doesn't pin down what the Gem Box contains.\n\n[Gem Elevator](/slots/pragmatic-play/gem-elevator) is the closest jewel-themed slot on the site, a 6x5 cluster game whose reels nudge after each spin, with a listed 10,000x maximum win.\n\nThe honest downside is that the extra reel adds a layer of randomness you can't influence: whether a spin gets splits, a multiplier or stacked wilds is decided above the grid, not by anything you do.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=forgeofgems&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Forge Reel above the 5x3 grid adds splitting symbols, Universal Multipliers and Stacked Wilds",
+    "Splitting symbols open up to 36,288 ways to win",
+    "Multiplier of up to 37x that doesn't reset during the free spins",
+    "Gem Box awards an Instant Prize, free spins or both",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page's top-win figure is garbled (\"x20,00\"), so no maximum win is listed",
+    "Page doesn't say how many free spins the Gem Box awards",
+    "Forge Reel outcomes are random and can't be influenced",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/forge-of-gems.webp",
+  "related": [
+    "gem-elevator",
+    "wixx",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/forge-of-gems"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Dynamic Payways (up to 36,288 ways)"
+}

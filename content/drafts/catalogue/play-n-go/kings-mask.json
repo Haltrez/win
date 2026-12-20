@@ -1,0 +1,55 @@
+{
+  "slug": "kings-mask",
+  "name": "King's Mask",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": 10000,
+  "releaseDate": "2022-05-26",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "egypt"
+  ],
+  "features": [
+    {
+      "name": "Free Spins Choice",
+      "description": "Players pick from three Free Spins features: 15, 10 or 5 Free Spins, each with a different Multiplier."
+    },
+    {
+      "name": "Top Win",
+      "description": "The page says players can win up to x10,000 their total bet."
+    }
+  ],
+  "review": "King's Mask is a Play'n GO slot built around the golden mask of Tutankhamun, and the free demo on this page runs the full game, so you can try each of its three Free Spins options before you play for money.\n\nIt extends Play'n GO's Ancient Egyptian series, and the page pitches it at new and experienced players alike. It doesn't state the grid or how wins pay, so check the demo's paytable, and it describes no base-game feature at all.\n\nThe one feature it does explain is the choice at the start of the bonus. You pick from three Free Spins features to shape your game: 15, 10 or 5 Free Spins, each with a different Multiplier. The page doesn't give the three Multiplier values, but the structure is the familiar trade-off of more spins at a lower multiplier against fewer spins at a higher one. It also says players can win up to x10,000 their total bet. That is the only win figure on the page, and we list it as the game's top win.\n\nWhat the page doesn't say: how the Free Spins are triggered, what the three Multipliers are, whether the round can be retriggered, whether there is an expanding symbol as in the studio's other Egyptian games, or whether there is a bonus buy. Play'n GO's page doesn't publish RTP or volatility; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like Egyptian slots and want a simple bonus choice rather than a random modifier. It is a weaker fit for anyone who wants a busy base game, since the page describes nothing between bonuses.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the studio's Egyptian standard: ten paylines, ten free spins with one expanding symbol and a listed 5,000x ceiling. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) keeps the same layout and gives up to three expanding symbols for bigger triggers. Neither offers a spins-versus-multiplier choice, which is the one thing King's Mask adds.\n\nThe honest downside is how little is on the official page: three spin counts and a win figure, with the Multiplier values, the trigger and the base game all left for the demo to reveal.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=kingsmask&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Choose 15, 10 or 5 Free Spins, each with a different Multiplier",
+    "Top win of 10,000x the total bet, stated on the official page",
+    "Part of Play'n GO's Ancient Egyptian series",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't give the three Multiplier values or the Free Spins trigger",
+    "No base-game feature described",
+    "Grid and paylines aren't stated",
+    "Play'n GO's page doesn't publish RTP or volatility"
+  ],
+  "image": "/thumbs/play-n-go/kings-mask.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "rise-of-olympus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/kings-mask"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

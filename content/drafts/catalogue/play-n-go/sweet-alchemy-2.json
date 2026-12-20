@@ -1,0 +1,69 @@
+{
+  "slug": "sweet-alchemy-2",
+  "name": "Sweet Alchemy 2",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-06-15",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "free-spins",
+    "multipliers",
+    "grid-expansion"
+  ],
+  "themes": [
+    "candy",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Chocolate Blockers",
+      "description": "Blocker symbols are eliminated during cascades, and clearing them all triggers the Free Spins."
+    },
+    {
+      "name": "Permanent Wilds",
+      "description": "The Gobstopper Permanent Wild keeps generating new wins until no more are possible, and the Striped Treat explodes horizontally or vertically in a winning cluster."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Four Free Spins with Mega Symbols; clearing all blockers again adds four spins and unlocks bigger Mega Symbols."
+    },
+    {
+      "name": "Bonus Game",
+      "description": "Collected symbols during Free Spins open a three-level wheel where Multiplier segments raise the Win Multiplier and blanks remove a life."
+    }
+  ],
+  "review": "Sweet Alchemy 2 is a Play'n GO slot that brings Candy the Witch back to a grid of Star, Cube and Pastille treats, and the free demo on this page runs the full game, so you can see how long the Chocolate Blockers take to clear before you play for money.\n\nWins come from clusters of matching candy, and the official page doesn't state the grid size or the cluster size, so check the demo's info screen. Winning clusters are removed and new symbols cascade in. The page names a Grid Expansion feature without saying how it works beyond the fact that winning clusters drive it.\n\nChocolate Blockers sit on the grid and are removed during cascades, freeing positions for new symbols. Two Wilds help: the Gobstopper is a Permanent Wild that keeps generating wins until no more are possible, and the Striped Treat explodes horizontally or vertically in a winning cluster.\n\nClearing every Chocolate Blocker triggers the Free Spins with four spins and Mega Symbols, although the page notes the Mega Symbols are not a certainty. If all blockers are cleared again during the round, four extra spins are added and bigger Mega Symbols are unlocked.\n\nCollecting random high and low-paying symbols during the Free Spins opens the Bonus Game, a three-level candy wheel where you build a path to the centre. Multiplier segments raise the overall Multiplier, blank segments cost a life, and the total Win Multiplier is paid according to your progress. The page then says the Win Multiplier is x25 your original bet, and it is not clear whether that is a cap or an example.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like layered grid games with a visible goal: clear blockers, reach the spins, collect for the wheel. It is a weaker fit for anyone who wants quick bonuses, because three stages separate a spin from the wheel.\n\n[Candy Corner](/slots/pragmatic-play/candy-corner) is a 7x7 candy cluster game with modifiers in its corners, listed on the site with a 10,000x maximum win. [Reactoonz](/slots/play-n-go/reactoonz) is the studio's own 7x7 cascade game with a charging meter.\n\nThe honest downside is the short bonus: four Free Spins is a small window to collect enough symbols for the Bonus Game, so a round can end before the wheel appears.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=sweetalchemy2&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Gobstopper Permanent Wild keeps generating wins until none are possible",
+    "Clearing all Chocolate Blockers triggers Free Spins with Mega Symbols",
+    "Bonus Game wheel builds a Win Multiplier over three levels",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Only four Free Spins, plus four more if the blockers are cleared again",
+    "Official page doesn't state the grid size or explain the Grid Expansion feature",
+    "The x25 Win Multiplier wording on the official page is unclear",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/sweet-alchemy-2.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "candy-corner",
+    "sugar-merge-up"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/sweet-alchemy-2"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

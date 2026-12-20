@@ -1,0 +1,60 @@
+{
+  "slug": "rocco-gallo",
+  "name": "Rocco Gallo",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-06-16",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "money-collect"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Golden Egg Scatters",
+      "description": "Three Golden Egg Scatters trigger the Free Spins, and in the round each Golden Egg reveals an instant prize for the Cash Pot or a Multiplier."
+    },
+    {
+      "name": "Rocco vs Vinnie Frames",
+      "description": "Two frames are highlighted on the reels: Rocco awards the Cash Pot prize, Vinnie Volpe removes it."
+    },
+    {
+      "name": "Battle Reset",
+      "description": "If both characters appear, a battle plays out, the Cash Pot prize is awarded and the Free Spins reset back to 3."
+    }
+  ],
+  "review": "Rocco Gallo is a Play'n GO slot set in an Italian village where a cockerel guards his chicks from the fox Vinnie Volpe, and the free demo on this page runs the full game, so you can watch the two of them fight over the Cash Pot before you play for money.\n\nHens and chicks fill the reels alongside Rocco and Vinnie, and the Golden Egg Scatters are the symbols to watch. The page doesn't state the grid or how base-game wins pay, so check the demo's paytable.\n\nThree Golden Egg Scatters take you through to the Free Spins. During the round, Golden Eggs reveal either an instant prize, which is added to the Cash Pot immediately, or a Multiplier. Two frames are highlighted on the reels: if Rocco appears in them the Cash Pot prize is awarded, but if Vinnie Volpe appears the Cash Pot prize is removed. If both characters appear a battle plays out on the reels, the Cash Pot prize is awarded and the Free Spins are reset back to 3. The page also describes the fox's shadow creeping across the reels in the base game as a reminder that he is always lurking.\n\nWhat the page doesn't say: how many Free Spins three Scatters award, what the Multiplier applies to, the instant prize values, whether a lost Cash Pot can be rebuilt in the same round or whether there is a bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy a collect-and-cash bonus with a villain who can take it away, and who like a farmyard theme with some story. It is a weaker fit for anyone who dislikes a feature where an accumulated prize can be removed, because that is exactly what Vinnie does.\n\n[Chicken Rush](/slots/bgaming/chicken-rush) is the closest farmyard comparison: 243 ways, wild multipliers and a box-reveal bonus, with a listed 5,000x maximum. [Johnny vs Chicken](/slots/bgaming/johnny-vs-chicken) pits the same chicken against a gunslinger in animated duels.\n\nThe honest downside is the fox: a Cash Pot built up over several spins can be wiped out by Vinnie landing in a frame without Rocco, and the page gives no figures for how the two outcomes are weighted.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=roccogallo&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Golden Eggs in Free Spins add instant prizes to a Cash Pot or reveal Multipliers",
+    "Rocco landing in a highlighted frame pays out the Cash Pot",
+    "Both characters landing pays the Cash Pot and resets the Free Spins to 3",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Vinnie Volpe landing in a frame removes the Cash Pot prize",
+    "Official page doesn't say how many Free Spins three Scatters award",
+    "Grid, paylines and prize values aren't stated on the page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/rocco-gallo.webp",
+  "related": [
+    "chicken-rush",
+    "johnny-vs-chicken",
+    "clucking-hell"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/rocco-gallo"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "gigantoonz",
+  "name": "Gigantoonz",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-01-27",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "sci-fi"
+  ],
+  "features": [
+    {
+      "name": "Mega symbols",
+      "description": "A Mega symbol counts as a single symbol with a higher cluster value, and splits into single symbols if it won't fit on the grid."
+    },
+    {
+      "name": "Quantum Wilds",
+      "description": "On non-winning rounds five to ten Quantum Wilds may be added randomly to the grid."
+    },
+    {
+      "name": "Quantumeter",
+      "description": "Four charge levels: Disintegrations at 25 charges, Metamorphosis at 50, Radiation at 75 and Gargantoonz at 100, each firing when a spin has no more cascades."
+    },
+    {
+      "name": "Gargantoonz",
+      "description": "At 100 charges all Mega symbols become Mega Gargantoonz, at least three appear, and each splits into 1x1 Gargantoonz that are removed as usual."
+    }
+  ],
+  "review": "Gigantoonz is a Play'n GO slot that grows the Reactoonz aliens into Mega symbols on a cascading grid, and the free demo on this page runs the full game, so you can watch the Quantumeter charge before you play for money.\n\nThe page refers to cluster value and cascades, so wins come from clusters of matching aliens rather than paylines, with winning symbols removed and new ones dropping in. The page doesn't state the grid size. The big idea is the Mega symbol, which counts as a single symbol in a win but carries a higher cluster value, and if a Mega symbol won't fit where it needs to land, it splits in value into single symbols that fill the empty spaces.\n\nTwo kinds of wild appear. On a non-winning round, five to ten Quantum Wilds may be added to the grid at random. Gargantoonz Wilds only appear when the Quantumeter wakes him. The meter has four levels, and when a spin has no more cascades, the next charge feature in line fires. At 25 charges, Disintegrations removes every instance of four randomly chosen symbols. At 50, Metamorphosis transforms randomly selected symbols into a different symbol, Mega symbols included. At 75, Radiation adds up to four Mega symbols and two to five Quantum Wilds. At 100, Gargantoonz wakes: all Mega symbols become Mega Gargantoonz, at least three appear whatever is on the grid, and each then splits into 1x1 Gargantoonz that are removed as usual.\n\nThe page doesn't say how charges are earned, whether the meter carries over between spins, what the minimum cluster is or how big a Mega symbol is. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoyed the earlier Reactoonz games and want oversized symbols on top of the meter mechanic. It's a weaker fit for players who want a conventional free spins round, since the page describes none.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the obvious comparison, a 7x7 cluster game where winning clusters charge the Gargantoon and the site lists a 4,570x maximum win.\n\nThe honest downside is that the top feature needs 100 charges, and the page gives no idea of how quickly they accumulate, so only the demo will show how long it takes to reach Gargantoonz.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=gigantoonz&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Mega symbols count as one symbol with a higher cluster value",
+    "Four Quantumeter stages at 25, 50, 75 and 100 charges",
+    "Five to ten Quantum Wilds can drop in on non-winning rounds",
+    "Gargantoonz stage places at least three Mega Gargantoonz on the grid",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Page doesn't say how charges are earned or whether the meter carries over",
+    "No free spins round described",
+    "Grid size isn't stated on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/gigantoonz.webp",
+  "related": [
+    "reactoonz",
+    "pop-zen",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/gigantoonz"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

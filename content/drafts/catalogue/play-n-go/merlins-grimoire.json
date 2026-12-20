@@ -1,0 +1,57 @@
+{
+  "slug": "merlins-grimoire",
+  "name": "Merlin's Grimoire",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-07-07",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "expanding-symbols",
+    "ways"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Expanding Symbol",
+      "description": "In the base game the Expanding Symbol covers just three reels."
+    },
+    {
+      "name": "Free Spins Expansion",
+      "description": "During the Free Spins the Expanding Symbol can expand over all five reels, upping the potential to 7776 ways to win."
+    }
+  ],
+  "review": "Merlin's Grimoire is a Play'n GO slot about a young wizard searching for the spell book that holds his destiny, and the free demo on this page runs the full game, so you can see the Expanding Symbol spread across the reels before you play for money.\n\nIt belongs to Play'n GO's Arthurian Legend series, and the page compares its main feature to the studio's Book of Dead games. The game focuses on the Expanding Symbol feature. In the base game the Expanding Symbol covers just three reels, and during the Free Spins it can expand over all five reels, upping the potential to 7776 ways to win. That number is the ways count when the symbol reaches every reel; the page doesn't say how many ways the base game offers, how many rows the reels have or how the Free Spins are triggered, so check the demo's paytable.\n\nBeyond that, the official text is mostly about presentation: the background, the symbols and the animations. It describes no gamble, no bonus buy, no multipliers and no retrigger rule, and it doesn't say how many Free Spins are awarded or how the Expanding Symbol is chosen. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits fans of expanding-symbol bonuses who want the formula on a ways-to-win layout rather than ten paylines, and players who like the Arthurian setting. It is a weaker fit for anyone who wants a base game with its own features, because the page describes nothing between bonuses apart from the three-reel version of the symbol.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the template this game points to: 5x3 reels, ten paylines, one randomly chosen symbol that expands during ten free spins, with a listed 5,000x ceiling. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) adds up to three expanding symbols depending on the trigger. Both are payline games, which is the main thing Merlin's Grimoire changes.\n\nThe honest downside is how little the official page explains: a feature that depends on which symbol expands and how far is described in two sentences, so the demo has to fill in the trigger, the spin count and the symbol choice.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=merlinsgrimoire&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Expanding Symbol works in the base game, covering three reels",
+    "In Free Spins the Expanding Symbol can cover all five reels for 7776 ways to win",
+    "Part of Play'n GO's Arthurian Legend series with a Book of Dead-style feature",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say how Free Spins are triggered or how many you get",
+    "No grid, base-game ways count or paytable details on the page",
+    "No multipliers, gamble or bonus buy described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/merlins-grimoire.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "power-of-merlin-megaways"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/merlins-grimoire"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Up to 7,776 ways"
+}

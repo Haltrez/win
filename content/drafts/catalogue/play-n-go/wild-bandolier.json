@@ -1,0 +1,60 @@
+{
+  "slug": "wild-bandolier",
+  "name": "Wild Bandolier",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-03-23",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "respins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Wild Bullets",
+      "description": "After any spin, Wild bullets can be fired onto the reels using a target range, accumulating Wilds until a Sheriff symbol appears."
+    },
+    {
+      "name": "Smoke & Mirror",
+      "description": "Two Scatters give a Re-Spin with the chance to land the third Scatter and unlock the Free Spins."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Scatters award 10 Free Spins, and a Wanted Poster pick reveals several Wilds for the round."
+    }
+  ],
+  "review": "Wild Bandolier is a Play'n GO slot that hands you a revolver and a gang of bandits to bring in, and the free demo on this page runs the full game, so you can watch the Wild bullets land before you play for money.\n\nThe official page doesn't state the grid size or the number of paylines; it says three matching symbols open the safe for a win, so check the demo's paytable for the layout. The theme is a straightforward Wild West shootout, with a Sheriff symbol and Wanted Posters playing their part in the features.\n\nThe base-game feature fires after a spin: Wild bullets are shot onto the reels using a target range, placing Wilds where they land. The page says you keep accumulating Wilds as long as no Sheriff symbol appears, so the Sheriff is what ends the sequence. It doesn't say how many bullets are fired or where they can land.\n\nTwo Scatters trigger the Smoke & Mirror feature, a Re-Spin that gives you a chance at the third Scatter needed for the bonus. Three Scatters open the Free Spins with 10 spins. At the start you pick a Wanted Poster, which reveals a number of Wilds that are placed for the round, so the poster choice decides how the free spins begin.\n\nThe page doesn't say whether the Free Spins can be retriggered, how many Wilds a poster can reveal or whether the bullet feature continues inside the bonus. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like Western line slots with a wild-placement gimmick and a pick at the start of the bonus. It is a weaker fit for anyone chasing multipliers, because none are mentioned.\n\n[Dead or Alive 2](/slots/netent/dead-or-alive-2) is the Western most players will measure it against, a 5x3 game with nine paylines whose free spins modes build sticky wilds, listed on the site with a 111,111x maximum win. [Bounty Hunters](/slots/nolimit-city/bounty-hunters) is a 5x3 Western with nudging multiplier wilds and a Mexican Standoff respin.\n\nThe honest downside is the fixed bonus length: 10 Free Spins with no retrigger mentioned means the Wanted Poster pick carries the whole round, and the page gives no idea of how many Wilds the posters hold.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=wildbandolier&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wild bullets add Wilds to the reels until a Sheriff symbol appears",
+    "Two Scatters trigger a Smoke & Mirror Re-Spin for the third",
+    "10 Free Spins with a Wanted Poster pick that reveals Wilds",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't state the grid, paylines or how many bullets are fired",
+    "No retrigger or multiplier is mentioned",
+    "The number of Wilds a Wanted Poster reveals is not published",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/wild-bandolier.webp",
+  "related": [
+    "dead-or-alive-2",
+    "bounty-hunters",
+    "dusty-duel"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/wild-bandolier"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

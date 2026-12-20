@@ -1,0 +1,68 @@
+{
+  "slug": "viking-runecraft-apocalypse",
+  "name": "Viking Runecraft: Apocalypse",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-06-01",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "free-spins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Spirit Wild",
+      "description": "A standard Wild that appears only from a win cluster; collecting four unlocks a Gift of the Gods."
+    },
+    {
+      "name": "Loki's Mischief",
+      "description": "On a cascade or round with no win, a cluster of 5 to 8 Mystery symbols reveals a random non-Wild symbol type."
+    },
+    {
+      "name": "Power of the Aesir",
+      "description": "At 35 symbol wins on the Runic Charge Meter, one of four god features transforms, upgrades or destroys symbols."
+    },
+    {
+      "name": "Ragnarök Free Spin",
+      "description": "At 65 symbol wins the meter becomes a multiplier meter, all Power of the Aesir features apply on non-win cascades, and up to 20 held Spirit Wilds are added at the end."
+    }
+  ],
+  "review": "Viking Runecraft: Apocalypse is a Play'n GO slot that sets the Norse gods against Loki's army on a cascading cluster grid, and the free demo on this page runs the full game, so you can watch the charge meter fill before you play for money.\n\nThe official page doesn't state the grid size; it describes win clusters, cascades and a charge meter beside the grid, so check the demo's info screen. Every symbol in a winning combination adds one charge to the meter, the clock the game runs on.\n\nThe Spirit Wild acts as a normal Wild and appears only from a win cluster, never through a cascade. Loki's Mischief triggers on a cascade or round with no win: 5 to 8 Mystery symbols reveal a random non-Wild symbol type, and wins are evaluated only if an adjacent symbol matches.\n\nFour Spirit Wilds unlock a random Gift of the Gods: Heimdall adds 2 to 4 diagonal pairs of Wilds, Freya 2 to 4 horizontal or vertical pairs, Thor 6 to 10 Wilds, and Odin 3 adjacent Wilds.\n\nAt 35 symbol wins the meter fires the Power of the Aesir: Heimdall transforms or destroys symbols around 3 chosen symbols, Freya upgrades a symbol, Thor destroys and transforms 6 to 10 random symbols, and Odin turns all high-paying symbols into one symbol. At 65 symbol wins the Ragnarök Free Spin begins: the meter becomes a multiplier meter, every Power of the Aesir applies on each non-winning cascade, and Spirit Wilds are held back and added at the end, up to 20.\n\nThe page doesn't give the multiplier values or the cluster size. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like meter-driven grid games with many small modifiers. It is a weaker fit for anyone who prefers a scatter-triggered free spins round, because the bonus is earned through 65 symbol wins.\n\n[Rise of Olympus](/slots/play-n-go/rise-of-olympus) is the closest sibling, a 5x5 grid where three gods each bring a modifier, listed on the site with a 5,000x maximum win. [Fury of Odin Megaways](/slots/pragmatic-play/fury-of-odin-megaways) takes the same gods to a tumbling Megaways grid.\n\nThe honest downside is the climb: 65 symbol wins stand between you and Ragnarök, which the page calls a single Free Spin, so the biggest moment may last one spin.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=vikingapocalypse&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Four Spirit Wilds trigger a Gift of the Gods with 2 to 10 added Wilds",
+    "Loki's Mischief turns a dead cascade into 5 to 8 Mystery symbols",
+    "Power of the Aesir at 35 symbol wins and Ragnarök Free Spin at 65",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "The bonus needs 65 symbol wins on the meter and is described as a single Free Spin",
+    "Official page doesn't state the grid size, cluster size or multiplier values",
+    "Spirit Wilds in the Ragnarök round are held back rather than used immediately",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/viking-runecraft-apocalypse.webp",
+  "related": [
+    "rise-of-olympus",
+    "moon-princess",
+    "fury-of-odin-megaways",
+    "le-viking"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/viking-runecraft-apocalypse"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

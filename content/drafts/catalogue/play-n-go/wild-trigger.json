@@ -1,0 +1,55 @@
+{
+  "slug": "wild-trigger",
+  "name": "Wild Trigger",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-06-02",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "paylines"
+  ],
+  "themes": [
+    "western"
+  ],
+  "features": [
+    {
+      "name": "Stacked Wilds",
+      "description": "Dottie Fields and Clint McGraw serve as animated Stacked Wilds on either side of the reels."
+    },
+    {
+      "name": "Duel Free Spins",
+      "description": "Both Stacked Wilds create a both-ways game, so wins pay from the right as well as the left, with bullet animations marking the winning paylines."
+    }
+  ],
+  "review": "Wild Trigger is a Play'n GO slot about two outlaws, Clint McGraw and Dottie Fields, who pulled off a bank heist together and now mean to settle it at sundown, and the free demo on this page runs the full game, so you can watch the Duel Free Spins pay in both directions before you play for money.\n\nThe setting is a dusty town with a saloon, wooden reels and a banjo on the soundtrack. The page doesn't state the grid or payline count, so check the demo's paytable; it does say the base game pays left to right along paylines.\n\nThe two bandits are the feature. Dottie and Clint serve as animated Stacked Wilds, one on either side of the reels, so the pair face each other across the grid. In the Duel Free Spins feature both Stacked Wilds create a game that pays both ways: instead of the left-to-right action of the base game, wins are paid from either side, and as Clint and Dottie fire at each other the paths of their bullets trace the paylines that have won.\n\nWhat the page doesn't say: how the Duel Free Spins are triggered, how many spins you get, whether they retrigger, whether the Stacked Wilds are present on every spin or whether there is a bonus buy. No multipliers are described. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a classic payline Western with stacked wilds and want a bonus whose twist is easy to follow. It is a weaker fit for anyone who wants multipliers or a collect feature, because the page describes neither.\n\n[Dead or Alive 2](/slots/netent/dead-or-alive-2) is the Western payline benchmark on the site, with sticky-wild free spins and a listed 111,111x ceiling. [Duel at Dawn](/slots/hacksaw-gaming/duel-at-dawn) also stages a two-character showdown on the reels, with its Outlaw and Sheriff duelling for multipliers on a 5x5 grid.\n\nThe honest downside is that both-ways pays are the only thing the bonus adds: without multipliers or extra wilds described, the Duel Free Spins are the base game with wins counted from the right as well as the left.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=wildtrigger&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Clint and Dottie act as animated Stacked Wilds on either side of the reels",
+    "Duel Free Spins pay both ways instead of left to right only",
+    "Bullet animations trace the winning paylines",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say how the Duel Free Spins are triggered or how many you get",
+    "No multipliers described anywhere in the game",
+    "Grid and payline count aren't stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/wild-trigger.webp",
+  "related": [
+    "dead-or-alive-2",
+    "duel-at-dawn",
+    "dusty-duel"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/wild-trigger"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

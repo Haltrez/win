@@ -1,0 +1,66 @@
+{
+  "slug": "highway-legends",
+  "name": "Highway Legends",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-05-18",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "sticky-wilds",
+    "money-collect",
+    "respins"
+  ],
+  "themes": [
+    "crime",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Money Bag Symbols",
+      "description": "Money Bags land on reels 1 to 4 with cash values, and a bag on reel five wins the accumulated value."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Golden Pistol Scatters trigger Free Spins; with two Scatters the fifth reel re-spins for the third."
+    },
+    {
+      "name": "Sticky Wild",
+      "description": "Lady Pearl's Wilds stay on the reels for the duration of the feature, with further Wilds accumulating."
+    },
+    {
+      "name": "Stacked Wild",
+      "description": "Swift Rick stacks up to four Wilds on any of the five reels."
+    }
+  ],
+  "review": "Highway Legends is a Play'n GO slot that rides with two highway robbers, Swift Rick and Lady Pearl, and the free demo on this page runs the full game, so you can see the Money Bags collect before you play for money.\n\nThe official page says the game has five reels but doesn't give the number of rows or paylines; a regular win needs three Golden symbols, so check the demo's paytable for the layout. The Wild comes in three forms: a Rider on Horseback as a Stacked Wild, a Bandit as a Sticky Wild and a Gold Plaque as a standard Wild. The Scatter is a pair of Golden Pistols.\n\nMoney Bag symbols land on reels 1 to 4 and carry cash values. When a Money Bag lands on the fifth reel, the page says you win the accumulated value, so the fifth reel is the collector. Lady Pearl's Sticky Wild feature lands Wilds that stay on the reels for the duration of the feature, with more added as they appear. Swift Rick's Stacked Wild feature stacks up to four Wilds on any of the five reels.\n\nThree Golden Pistol Scatters trigger the Free Spins. If only two land, the fifth reel re-spins to try to deliver the third.\n\nThe page doesn't say how many free spins are awarded, what the Money Bag values are or whether the Sticky Wilds belong to the free spins or a separate feature. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like wild-variety line slots with a collect element on top. It is a weaker fit for anyone who wants a clearly documented bonus, because the spin count and the feature boundaries are missing.\n\n[Wild Heist at Peacock Manor](/slots/thunderkick/wild-heist-at-peacock-manor) is another robbery-themed five-reel line game, with 17 paylines and mystery features in the base game, listed on the site with an 8,483x maximum win. [Dead or Alive 2](/slots/netent/dead-or-alive-2) is the outlaw slot whose free spins build sticky wilds across the reels.\n\nThe honest downside is the Money Bag rule: bags on reels 1 to 4 only build a value, and the page says it is paid when a bag lands on reel five, so a spin full of bags can leave with nothing if the collector doesn't show.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=highwaylegends&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three Wild types: Stacked Rider, Sticky Bandit and standard Gold Plaque",
+    "Money Bags on reels 1 to 4 pay their accumulated value when a bag lands on reel five",
+    "Two Scatters trigger a fifth-reel Re-Spin for the third",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Money Bag values are only paid if a bag lands on the fifth reel",
+    "Official page doesn't state rows, paylines or the free spins count",
+    "The page doesn't say which feature the Sticky Wilds belong to",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/highway-legends.webp",
+  "related": [
+    "wild-heist-at-peacock-manor",
+    "mystery-heist",
+    "dead-or-alive-2"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/highway-legends"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

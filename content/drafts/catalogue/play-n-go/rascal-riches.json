@@ -1,0 +1,65 @@
+{
+  "slug": "rascal-riches",
+  "name": "Rascal Riches",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-06-22",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals",
+    "crime"
+  ],
+  "features": [
+    {
+      "name": "Stacked Rascal Wild",
+      "description": "A Stacked Wild that can appear on any spin, arriving from the right and landing on any reel to reveal the three raccoons' abilities."
+    },
+    {
+      "name": "Multiplier",
+      "description": "The Leader Raccoon increases all wins on a spin by x2, x3 or x5."
+    },
+    {
+      "name": "Mystery Symbols",
+      "description": "The Lieutenant Raccoon drops Mystery Symbols that reveal matching high or low-paying symbols."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Golden Trashcans trigger Free Spins with all features active and a Final Spin Multiplier of x20, x30, x50 or x100 before the last spin."
+    }
+  ],
+  "review": "Rascal Riches is a Play'n GO slot about three raccoons in a trench coat planning a heist for a Golden Trashcan, and the free demo on this page runs the full game, so you can see the Stacked Rascal Wild at work before you play for money.\n\nThe official page doesn't state the grid size or the number of paylines; it says a standard win needs three matching gadget symbols across the reels, so check the demo's paytable for the layout. The symbols are the gang's kit: padlock, grappling hook, pliers, flashlight and screwdriver.\n\nThe Stacked Rascal Wild is the base-game engine. It can appear on any spin, comes in from the right and can land on any reel, revealing the three raccoons inside the coat, each with an ability. The Leader applies a Multiplier of x2, x3 or x5 to all wins on the spin, and the page says this can also be applied to the other raccoons. The Lieutenant drops Mystery Symbols onto the reels, which reveal matching high or low-paying symbols. Several raccoons can act on one spin, and Wild Rascals can also split symbols into two.\n\nThree Golden Trashcans trigger the Free Spins, where all of the base-game abilities stay active. Before the final spin, the Golden Trash Can reveals a Final Spin Multiplier of x20, x30, x50 or x100, combined with existing multipliers.\n\nThe page doesn't say how many free spins the trigger awards, and it names a Junkyard Jackpot without explaining it. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like character-driven wilds with layered modifiers and a closing multiplier to look forward to. It is a weaker fit for anyone who wants to know the spin count before trying a bonus, because the page doesn't give it.\n\n[Le Bandit](/slots/hacksaw-gaming/le-bandit) also stars a raccoon thief, on a 6x5 cluster grid with golden squares, and the site lists it with a 10,000x maximum win. [Wild Heist at Peacock Manor](/slots/thunderkick/wild-heist-at-peacock-manor) is a five-reel, 17-payline burglary game with mystery features in the base game.\n\nThe honest downside is that the biggest multiplier arrives only once: the x20 to x100 Final Spin Multiplier applies before the final free spin, so the rest of the round relies on the smaller x2 to x5 raccoon multipliers.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=rascalriches&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Stacked Rascal Wild can land on any reel on any spin",
+    "Leader raccoon multiplies all wins on a spin by x2, x3 or x5",
+    "Final Spin Multiplier of x20, x30, x50 or x100 before the last free spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't state the grid, paylines or free spins count",
+    "The Junkyard Jackpot is named but never explained",
+    "The big Final Spin Multiplier applies to one spin only",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/rascal-riches.webp",
+  "related": [
+    "le-bandit",
+    "wild-heist-at-peacock-manor",
+    "mystery-heist"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/rascal-riches"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

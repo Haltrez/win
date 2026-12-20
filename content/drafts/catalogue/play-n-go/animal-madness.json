@@ -1,0 +1,60 @@
+{
+  "slug": "animal-madness",
+  "name": "Animal Madness",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2022-05-19",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cascades",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Sunflower Charge Metre",
+      "description": "Wins highlight and grow the Sunflower's petals, and each completed quarter awards a new Wild on the grid: Chicken, then Goat, then Sheep, then Cow."
+    },
+    {
+      "name": "Rabbit Destruction",
+      "description": "On random non-winning spins the Rabbit removes a row, a column or the low-paying symbols from the grid."
+    },
+    {
+      "name": "Cascading Grid",
+      "description": "Matching symbols are cleared and new ones cascade into the grid."
+    }
+  ],
+  "review": "Animal Madness is a Play'n GO slot set on a chaotic farm at harvest time, and the free demo on this page runs the full game, so you can watch the Sunflower fill and the Rabbit go to work before you play for money.\n\nPlay'n GO labels it a Grid Slot and sums it up as spin, match, clear. Matching symbols win and the winners are removed so new symbols cascade in. The page doesn't state the grid size or how many symbols make a match, so check the demo's paytable.\n\nThe Sunflower is the charge meter. With wins its petals become highlighted and grow, and each quarter of the Sunflower you complete awards a new Wild on the grid: first a Chicken, then a Goat, then a Sheep and finally the Cow. The Rabbit is the base game's destruction feature: on random non-winning spins it removes either a row, a column or the low-paying symbols from the grid, depending, as the page puts it, on how the rabbit is feeling.\n\nWhat the page doesn't say: how the four animal Wilds differ, whether the Sunflower resets after the Cow, whether there is a free spins round at all, or whether there is a bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits newcomers to grid slots, which is how Play'n GO pitches it, and anyone who likes a meter they can see filling. It is a weaker fit for players who want a scatter-triggered bonus, because the page doesn't describe one.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the Play'n GO grid game it most resembles: a 7x7 cluster grid where wins charge the Gargantoon for a chain of features, with a listed 4,570x ceiling. [Lucky Farm Bonanza](/slots/bgaming/lucky-farm-bonanza) keeps the farmyard but pays by symbol count anywhere on the screen, with a listed 15,000x maximum.\n\nThe honest downside is that the Rabbit only acts on non-winning spins and the Sunflower only grows on winning ones, so the page describes two features that work on different spins, and it gives no figure for what any of the Wilds adds.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=animalmadness&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Sunflower charge meter awards four animal Wilds in turn: Chicken, Goat, Sheep, Cow",
+    "Rabbit removes a row, a column or the low-paying symbols on random non-winning spins",
+    "Pitched by Play'n GO at newcomers to grid slots",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins round described on the official page",
+    "Grid size and match rules aren't stated",
+    "Page doesn't say how the four Wilds differ or whether the Sunflower resets",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/animal-madness.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "lucky-farm-bonanza",
+    "clucking-hell"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/animal-madness"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}
