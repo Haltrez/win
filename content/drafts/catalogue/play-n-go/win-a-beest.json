@@ -1,0 +1,63 @@
+{
+  "slug": "win-a-beest",
+  "name": "Win-A-Beest",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-07-23",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "multipliers",
+    "grid-expansion"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Beest Mode",
+      "description": "Randomly triggered, the grid expands to a 5x4 layout for a single spin and only the Win-A-Beest, Wilds and Scatters appear, leaving blank spaces elsewhere."
+    },
+    {
+      "name": "Beest Mode Spins",
+      "description": "Three or more Scatters during Beest Mode award 4, 6 or 8 spins with Beest Mode active on each spin."
+    },
+    {
+      "name": "Stampeding Spins",
+      "description": "Landing 3, 4 or 5 Scatters in the base game grants 8, 12 or 20 free spins, during which Beest Mode can still trigger."
+    }
+  ],
+  "review": "Win-A-Beest is a Play'n GO slot about a wildebeest stampede across the African plains, and the free demo on this page runs the full game, so you can see Beest Mode expand the grid before you play for money.\n\nThe symbols are an elephant, a lion, a rhino and a leopard, with J, Q, K and A card values below them. It is a payways slot on a 2-4-4-4-2 layout, meaning the outer reels show two symbols and the middle three show four, and the grid expands to 5x4 during special features. The page doesn't say how many payways either layout gives, so check the demo's info screen.\n\nTwo Wilds appear. The standard Wild substitutes to complete payways, and the multiplier Wild substitutes and multiplies any win it forms by x2. The Scatter triggers the free spins.\n\nBeest Mode is the random base-game feature. When it triggers, the grid expands to 5x4 for a single spin and only the Win-A-Beest symbol, Wilds and Scatters appear, with blank spaces where other symbols would be, and any payways that land are paid. If three or more Scatters land during Beest Mode you get Beest Mode Spins: 3, 4 or 5 Scatters give 4, 6 or 8 spins with Beest Mode active on each one.\n\nThree or more Scatters in the base game trigger Stampeding Spins, the free spins feature. Landing 3, 4 or 5 Scatters grants 8, 12 or 20 free spins, and Beest Mode, and from it Beest Mode Spins, can still trigger during the round.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Win-A-Beest; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like safari themes and a grid that changes shape, with a bonus-within-a-bonus structure. Players who prefer a fixed layout and a clear ways count may find the 2-4-4-4-2 shape awkward.\n\n[Buffalo Rush](/slots/advantplay/buffalo-rush) is a 5x4 animal slot with 1,024 ways, an expanding buffalo and multiplier wilds, and [Great Game Serengeti](/slots/hacksaw-gaming/great-game-serengeti) takes the same savanna setting into a collect-and-hunt format.\n\nThe honest downside is that the two-row outer reels limit the base game, and the expanded 5x4 grid only appears when Beest Mode triggers at random.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=winabeest&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Beest Mode expands the grid to 5x4 and shows only the Win-A-Beest symbol, Wilds and Scatters",
+    "Stampeding Spins award 8, 12 or 20 free spins for 3, 4 or 5 Scatters",
+    "Beest Mode Spins can trigger inside the free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the number of payways",
+    "Outer reels show only two symbols in the base game",
+    "Beest Mode is random, so the 5x4 grid can't be aimed for"
+  ],
+  "image": "/thumbs/play-n-go/win-a-beest.webp",
+  "related": [
+    "buffalo-rush",
+    "great-game-serengeti",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/win-a-beest"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Payways (2-4-4-4-2 layout)"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "blinged",
+  "name": "Blinged",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-08-06",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "respins",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Win Spin",
+      "description": "Two Scatters grant one Win Spin; if it doesn't pay, Re-Spins with a Multiplier continue until a win, and the Multiplier increases by one for each Re-Spin."
+    },
+    {
+      "name": "Five Win Spins",
+      "description": "Three Scatters award five Win Spins, each re-spinning until it wins, with the multiplier continuing from where it left off."
+    },
+    {
+      "name": "Extra Win Spins",
+      "description": "In both features, a Scatter landing awards an extra Win Spin, up to a total of 20 Win Spins."
+    }
+  ],
+  "review": "Blinged is a Play'n GO slot about a fictional rap trio also called Blinged, and the free demo on this page runs the full game, so you can see how a Win Spin re-spins until it pays before you play for money.\n\nJorja, Gina and Lola are the group, with a sneaker closet, iced-out jewellery and a city to take over song by song. Lola, in a pink cap, is the Wild and substitutes for everything except the Scatter. Gina is a high-paying symbol, and Jorja appears alongside the other members as a combo high symbol. The group's Diamond insignia is the Scatter, which appears on reels 1, 3 and 5. Wins form across ten paylines; the page doesn't state the grid size.\n\nThere is one feature, the Win Spin, and the page uses \"Free Spins\" and \"Win Spins\" for the same round. Two Scatters award one Win Spin. If it doesn't pay, it triggers a Re-Spin with a multiplier, and Re-Spins continue until a win lands, with the multiplier increasing by one for each Re-Spin. Three Scatters award five Win Spins, and each of them re-spins the same way until it wins. When a Win Spin leads to a Re-Spin here, the multiplier continues from where it left off instead of starting again.\n\nIn both versions, a Scatter landing during the round adds one extra Win Spin, up to a total of 20 Win Spins. The page doesn't say where the multiplier starts, whether it is capped, or what a Win Spin pays on average.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Blinged; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a compact game with one idea done clearly and a hip-hop soundtrack. Players who want several bonus layers or a high payline count will find it slim.\n\n[Snoop Dogg Dollars](/slots/bgaming/snoop-dogg-dollars) is the other hip-hop slot on this site, a 6x8 cluster game with stacking cell multipliers, while [East Coast VS West Coast](/slots/nolimit-city/east-vs-west) is a 5x3 ways game with respins and two styles of free spins.\n\nThe honest downside is that ten paylines and a single Win Spin feature give the game very little variety, so sessions can feel samey outside the bonus.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=blinged&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Re-Spins continue until a Win Spin pays, with the multiplier rising by one each time",
+    "Three Scatters award five Win Spins with a multiplier that carries over",
+    "Extra Scatters add Win Spins up to a total of 20",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Only ten paylines and one bonus feature",
+    "Official page doesn't state the grid size or a multiplier cap",
+    "Official page uses Free Spins and Win Spins for the same feature"
+  ],
+  "image": "/thumbs/play-n-go/blinged.webp",
+  "related": [
+    "snoop-dogg-dollars",
+    "east-vs-west",
+    "crank-it-up"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/blinged"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "10 paylines"
+}

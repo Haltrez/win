@@ -1,0 +1,62 @@
+{
+  "slug": "ice-joker",
+  "name": "Ice Joker",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-12-03",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "respins",
+    "expanding-wilds",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "classic",
+    "food"
+  ],
+  "features": [
+    {
+      "name": "Frozen Re-Spins",
+      "description": "Each Ice Joker landing freezes her reel and awards three Re-Spins during which she expands to fill it, then melts away."
+    },
+    {
+      "name": "Winter's Wheel",
+      "description": "Snowflakes on reels 1, 3 and 5 start a wheel that collects 2-7 Ice Jokers; a collected Joker is added to the reels to trigger Frozen Re-Spins."
+    },
+    {
+      "name": "Thermometer Charge Meter",
+      "description": "A meter beside the grid tracks the Re-Spins remaining, up to 50."
+    }
+  ],
+  "review": "Ice Joker is a Play'n GO slot that adds Icelia, an ice-skating joker, to the studio's family of joker games, and the free demo on this page runs the full game, so you can see her Frozen Re-Spins before you play for money.\n\nPlay'n GO's page doesn't state the grid size, the number of paylines or how base-game wins pay, so the demo's paytable is the place to check those. It names two special symbols: snowflakes are the Scatter and the Ice Joker herself is the Special Wild. A Thermometer Charge Meter beside the grid tracks how many Re-Spins you have left.\n\nWhenever the Ice Joker lands, she freezes her reel and spreads across the whole of it while the other reels keep spinning, and you receive three Frozen Re-Spins. She expands with every Re-Spin until she fills the reel, then melts away. Each new Ice Joker restarts the sequence, and the page says she can award up to 50 Re-Spins in total.\n\nThe Winter's Wheel feature unlocks when Snowflakes land on reels 1, 3 and 5. Icelia spins the wheel and you collect between two and seven Ice Jokers from it. When the wheel stops awarding more, one of your collected Ice Jokers is added to the reels, which activates the Frozen Re-Spins feature. The page doesn't say how the remaining collected Jokers are used, and one line promises more Free Spins although no free spins feature is described anywhere, so treat that as loose wording.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like the quick rhythm of respin-based joker games and want a wheel on top of the usual expanding wild. It is a weaker fit if you want a proper free spins round, because everything here is built on re-spins.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the Play'n GO joker game to compare, a 3x3 fruit machine whose Respin of Fire triggers when two reels match, with a stored 800x ceiling. [Joker Mask](/slots/bgaming/joker-mask) mixes classic fruit with a coin respin bonus on a 3x5 layout and a listed 15,000x maximum win.\n\nThe honest downside is how little the official page pins down: no grid, no paylines, no explanation of what happens to the extra Ice Jokers you collect from the wheel.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=icejoker&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Ice Joker freezes and fills her reel across three Frozen Re-Spins",
+    "Up to 50 Re-Spins can be awarded",
+    "Winter's Wheel from Snowflakes on reels 1, 3 and 5 collects 2-7 Ice Jokers",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "No free spins round; the page's one mention of Free Spins is unexplained",
+    "Official page doesn't state the grid or paylines",
+    "Page doesn't say how collected wheel Jokers beyond the first are used"
+  ],
+  "image": "/thumbs/play-n-go/ice-joker.webp",
+  "related": [
+    "fire-joker",
+    "joker-mask",
+    "zeus-goes-wild",
+    "wixx"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/ice-joker"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

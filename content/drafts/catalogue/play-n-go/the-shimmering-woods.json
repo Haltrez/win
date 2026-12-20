@@ -1,0 +1,66 @@
+{
+  "slug": "the-shimmering-woods",
+  "name": "The Shimmering Woods",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": 25000,
+  "releaseDate": "2021-03-25",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "cascades",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins"
+  ],
+  "themes": [
+    "fantasy",
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Dynamic Payways",
+      "description": "A symbol is randomly selected each spin; when it appears, each matching symbol splits in two, raising the 243 base ways to a potential 7,776."
+    },
+    {
+      "name": "Win Multiplier",
+      "description": "The multiplier at the top of the reels increases by one each time the symbols cascade."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Scatters trigger Free Spins, and when all three are present they have a chance to split into two."
+    }
+  ],
+  "review": "The Shimmering Woods is a Play'n GO slot set in an enchanted forest where crystals split and multiply, and the free demo on this page runs the full game, so you can see the Dynamic Payways in action before you play for money.\n\nPlay'n GO calls it the next instalment of its gem series and a Dynamic Payways game. The base game pays on 243 ways, though the page never states the grid outright. When symbols split, that count can rise to 7,776 ways, and the page states the chance to win 25,000x your bet, the one hard figure it gives. Wins are removed and symbols cascade, and a Win Multiplier shown at the top of the reels increases by one with each cascade.\n\nOn every spin a symbol is randomly selected, and when it appears, each matching symbol splits into two, opening more ways. Wilds substitute for all symbols except the Scatter. Three or more Scatters trigger the Free Spins. When all three Scatters are present, there is a chance they may split too, which could be all three or none, and the page says that the more Scatters visible, the higher the reward.\n\nThat is where the official description stops. It doesn't say how many free spins are awarded, whether the multiplier carries over or resets, whether retriggers exist or how high the Win Multiplier can climb. Play'n GO's page doesn't publish RTP or volatility; the game's own info screen shows the RTP of the version you are playing, and the 25,000x figure is the page's own claim.\n\nIt suits players who enjoy Play'n GO's splitting-symbol cascade games and want a calmer skin on the format. It is a weaker fit for anyone who likes to know a bonus round's exact shape before entering it.\n\n[Crystal Quest: Arcane Tower](/slots/thunderkick/crystal-quest-arcane-tower) is the closest match already on the site, a six-reel 4,096-ways cascade game with multipliers that grow without a cap and a listed 15,000x maximum win. Play'n GO's own [Reactoonz](/slots/play-n-go/reactoonz) trades ways for 7x7 cluster pays but shares the drop-and-refill tempo, with a listed 4,570x cap.\n\nThe honest downside is that the extra ways depend entirely on which symbol is randomly selected each spin, so a spin's ceiling is decided before the reels stop and you can't influence it.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=theshimmeringwoods&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Dynamic Payways grow from 243 to 7,776 ways when the selected symbol splits",
+    "Win Multiplier at the top of the reels rises by one with each cascade",
+    "Official page states the chance to win 25,000x your bet",
+    "Scatters can split too when all three are present",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Page doesn't say how many free spins are awarded or whether the multiplier carries over",
+    "Grid is only implied by the 243 ways, never stated",
+    "Which symbol splits is chosen at random each spin",
+    "Play'n GO's page doesn't publish RTP or volatility"
+  ],
+  "image": "/thumbs/play-n-go/the-shimmering-woods.webp",
+  "related": [
+    "crystal-quest-arcane-tower",
+    "reactoonz",
+    "crystal-clusters",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/the-shimmering-woods"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Dynamic Payways (243 to 7,776 ways)"
+}

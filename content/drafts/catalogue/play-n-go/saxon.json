@@ -1,0 +1,62 @@
+{
+  "slug": "saxon",
+  "name": "Saxon",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-08-13",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "music"
+  ],
+  "features": [
+    {
+      "name": "Stacked multipliers",
+      "description": "For each fully stacked reel of symbols that lands on a spin the multiplier increases by +1, and a stacked Wild increases it by +2, before resetting for the next spin."
+    },
+    {
+      "name": "Twin Scatters",
+      "description": "Biff Byford and a classic motorbike Scatter land only on reels 2 and 4, and both on the same spin unlock Free Spins."
+    },
+    {
+      "name": "Free Spins",
+      "description": "A random number of spins between 5 and 15 in which multipliers from stacked symbols don't reset and carry over until the feature ends."
+    }
+  ],
+  "review": "Saxon is a Play'n GO slot built around the British heavy metal band of the same name, and the free demo on this page runs the full game, so you can hear the soundtrack and watch the stacked multipliers before you play for money.\n\nThe symbols come from the band's history: a leather jacket with the \"S\" logo, the Eagle from several album covers and a Crusader helmet, with hearts, diamonds, clubs, spades and a star for the standard wins. The page says wins form along paylines but doesn't state how many, and it doesn't give the grid size either.\n\nThe base game is about stacks. The Wild always lands fully stacked and substitutes for everything except the Scatter. Every other symbol can also land fully stacked, and each fully stacked reel on a spin adds +1 to that spin's multiplier, while a stacked Wild adds +2. Any wins on the spin are multiplied by the total, and the multiplier then resets for the next spin.\n\nThere are two Scatters, singer Biff Byford and a classic motorbike, and they land only on reels 2 and 4. When both land on the same spin they combine to unlock Free Spins. You get a random number of spins between 5 and 15. During the round the stacked-symbol multipliers no longer reset: each win is multiplied, and the multiplier carries over and keeps growing until the feature ends. The page doesn't mention a retrigger or a multiplier cap.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Saxon; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits metal fans and players who like a single, easily understood progressive multiplier. Players who want several bonus features or a known payline count will find the page sparse.\n\n[Crank It Up](/slots/pragmatic-play/crank-it-up) is another music slot whose bonus is built on multipliers accumulating across free spins, there through marked wild spots. [Punk Rocker](/slots/nolimit-city/punk-rocker) is a rowdier ways-based music game with expanding wilds and respins.\n\nThe honest downside is that the bonus needs two different Scatters on two specific reels in the same spin, and the spin count is random from 5 to 15, so a short round is possible.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=saxon&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Each fully stacked reel adds +1 to the spin multiplier and a stacked Wild adds +2",
+    "In Free Spins the multiplier carries over and keeps growing",
+    "Wilds always land fully stacked",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Free Spins need both Scatters on reels 2 and 4 in the same spin",
+    "Random spin count between 5 and 15",
+    "Official page doesn't state the grid size or payline count"
+  ],
+  "image": "/thumbs/play-n-go/saxon.webp",
+  "related": [
+    "crank-it-up",
+    "punk-rocker",
+    "east-vs-west",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/saxon"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

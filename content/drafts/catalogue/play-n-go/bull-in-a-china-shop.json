@@ -1,0 +1,64 @@
+{
+  "slug": "bull-in-a-china-shop",
+  "name": "Bull in a China Shop",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-01-21",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals",
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Bull Wild effects",
+      "description": "The Wild awards one of three random effects: Happy creates 2-6 Wilds, Proud creates 1-5 Stacked Wilds, Angry creates 2-6 x2 Multiplier Wilds."
+    },
+    {
+      "name": "Free Spins choice",
+      "description": "Scatters on reels 1, 3 and 5 award 10 free spins in Happy, Proud or Angry mode, re-triggerable once for 10 more."
+    },
+    {
+      "name": "Angry Free Spins",
+      "description": "Each Wild landing creates 2-14 Multiplier Wilds with a randomly chosen x2, x3, x5 or x10 multiplier applied to all of them."
+    }
+  ],
+  "review": "Bull in a China Shop is a Play'n GO slot that lets a bull loose among the porcelain, and the free demo on this page runs the full game, so you can pick a bull mood before you play for money.\n\nPlay'n GO's page describes it as a five-reel video slot with 20 fixed paylines, but it doesn't state the number of rows, so the demo is the place to confirm the layout. The bull is the Wild and substitutes for every symbol except the Scatter, and the golden bull is the Scatter.\n\nThe Wild carries the base-game action. Whenever it appears, it awards one of three random effects. The Happy bull creates two to six extra Wilds, the Proud bull creates one to five Stacked Wilds, and the Angry bull creates two to six Wilds with a x2 Multiplier. Multiplier Wild wins are not accumulative on the same payline.\n\nFree Spins trigger when the golden bull Scatter lands on reels 1, 3 and 5. You then choose one of three modes, each with 10 spins to start. In Happy Free Spins, the Wild starts by creating two Wilds and the count rises by one each time it lands, up to a maximum of 14. In Proud Free Spins, each Wild landing creates one to five Stacked Wilds. In Angry Free Spins, each Wild landing creates two to 14 Multiplier Wilds, with a single multiplier of x2, x3, x5 or x10 chosen at random and applied to all of them. Free Spins can be re-triggered once only, for 10 more spins, after which Scatters are removed from the reels.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a choice at the start of the bonus and a base game where the Wild does something on every appearance. It is a weaker fit if you want the layout spelled out before you start.\n\n[Fighting Bull](/slots/advantplay/fighting-bull) is another bull game built on wild transformations, a 5x5 layout with 40 paylines and a listed 8,000x maximum win. [Lucky Bull](/slots/pragmatic-play/lucky-bull) is a compact Hold & Spin coin game with a 5,000x ceiling.\n\nThe honest downside is the single re-trigger: once it has fired, the Scatters leave the reels and the bonus can only run its remaining spins out.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=bullinachinashop&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Every Wild landing awards one of three random effects: extra Wilds, Stacked Wilds or x2 Multiplier Wilds",
+    "Choice of Happy, Proud or Angry Free Spins, each with 10 spins to start",
+    "Angry Free Spins apply a x2, x3, x5 or x10 multiplier to up to 14 Wilds",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Free Spins re-trigger only once, then Scatters are removed",
+    "Multiplier Wilds don't accumulate on the same payline",
+    "Official page doesn't state the number of rows"
+  ],
+  "image": "/thumbs/play-n-go/bull-in-a-china-shop.webp",
+  "related": [
+    "fighting-bull",
+    "lucky-bull",
+    "moon-princess",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/bull-in-a-china-shop"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "20 paylines"
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "lord-merlin-and-the-lady-of-the-lake",
+  "name": "Lord Merlin and The Lady of The Lake",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-01-28",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "expanding-symbols",
+    "gamble"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Three or more Excalibur Swords award eight Free Spins with a random Royal or high-paying Expanding Symbol chosen each spin."
+    },
+    {
+      "name": "Nested Free Spins",
+      "description": "Two more Swords in the bonus lock the chosen Expanding Symbol; two further Swords re-trigger with no limit."
+    },
+    {
+      "name": "Wild Scatter",
+      "description": "During Free Spins the Excalibur Sword morphs into a Wild Scatter that substitutes for all symbols."
+    },
+    {
+      "name": "Gamble",
+      "description": "Guess a hidden card's colour to double or its suit to quadruple a win, up to five times in a row."
+    }
+  ],
+  "review": "Lord Merlin and The Lady of The Lake is a Play'n GO slot about a young, boisterous Merlin and his stormy romance with Vivian, and the free demo on this page runs the full game, so you can see the expanding symbols at work before you play for money.\n\nPlay'n GO's page doesn't state the grid size, the number of paylines or how base-game wins are formed, so the demo's paytable is the place to check those. The only base-game symbol it names is Merlin's Excalibur Sword, which serves as the Scatter.\n\nThree or more Excalibur Swords open the Free Spins feature with eight spins to start. On every free spin, a random Royal or high-paying symbol is chosen as a special Expanding Symbol, and the Sword itself morphs into a Wild Scatter that substitutes for all symbols. Land two more Swords during the round and you step into the Nested Free Spins feature, where the chosen Expanding Symbol is locked rather than changing each spin. Two more Swords after that re-trigger the spins, and the page says there is no limit on re-triggers. It doesn't say how many spins a re-trigger adds.\n\nA Gamble feature sits on top. After any winning spin you can guess the colour or suit of a hidden card: the right colour doubles the prize and the right suit quadruples it, and you can play up to five times in a row for a top gamble result the page puts at 2,500 in coins. That is a gamble cap, not a maximum win.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like book-style expanding-symbol bonuses with an extra layer. It is a weaker fit if you dislike gamble rounds or want the base game to do more than feed the bonus.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the Play'n GO template this draws from, a 5x3 ten-line game with one expanding symbol per bonus and the same style of card gamble. [Sword of Arthur](/slots/thunderkick/sword-of-arthur) pairs Arthurian expanding symbols with a rising multiplier and a listed 10,000x maximum win.\n\nThe honest downside is that everything of interest waits behind three Swords: the page describes no base-game feature at all, so until the bonus arrives the reels simply spin.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=ladyofthelake&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Expanding Symbol changes every free spin, then locks in the Nested Free Spins",
+    "Excalibur Sword becomes a Wild Scatter during the bonus",
+    "Re-triggers with no limit, two Swords at a time",
+    "Card gamble can double or quadruple a win up to five times running",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the grid, paylines or any base-game feature",
+    "Page doesn't say how many spins a re-trigger adds",
+    "Gamble rounds can lose a whole win"
+  ],
+  "image": "/thumbs/play-n-go/lord-merlin-and-the-lady-of-the-lake.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "sword-of-arthur",
+    "power-of-merlin-megaways"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/lord-merlin-and-the-lady-of-the-lake"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

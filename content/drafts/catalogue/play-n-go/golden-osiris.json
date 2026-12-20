@@ -1,0 +1,67 @@
+{
+  "slug": "golden-osiris",
+  "name": "Golden Osiris",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-12-17",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cascades",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins"
+  ],
+  "themes": [
+    "egypt"
+  ],
+  "features": [
+    {
+      "name": "Hidden Wild Multipliers",
+      "description": "Wilds under highlighted symbols are uncovered by wins and may carry a x2, x3, x4, x5, x7 or x10 Multiplier; up to six are added per cascade."
+    },
+    {
+      "name": "Pyramid",
+      "description": "Charged by 25 winning symbols, it reveals a chosen symbol whose instances convert adjacent symbols; re-triggers apply x3 up to x30."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Scatters award five Free Spins with the Pyramid fully charged every spin; three more Scatters add five more."
+    },
+    {
+      "name": "Second Chance Scatter Explosion",
+      "description": "With two Scatters on the grid, surrounding symbols are destroyed once per round to make room for a third."
+    }
+  ],
+  "review": "Golden Osiris is a Play'n GO slot about a tomb of sun-forged gold, and the free demo on this page runs the full game, so you can watch the Pyramid charge before you play for money.\n\nPlay'n GO lists it as a grid slot but its page doesn't state the grid size or spell out how wins are formed, so the demo's paytable is the place to check. What it does describe is a cascading grid with Wilds hidden underneath highlighted symbols. Winning combinations uncover them, and each Wild may carry a x2, x3, x4, x5, x7 or x10 Multiplier. Where one win includes several Multipliers only the highest applies, and up to six Wilds are added beneath the grid on each new cascade.\n\nThe Pyramid charges with 25 winning symbols, Wilds included. Once charged, it opens to reveal a chosen symbol; every instance of that symbol then converts an adjacent symbol, or cluster of up to four, into the chosen symbol. The Pyramid is rechargeable: the first re-trigger applies an Expansion Win Multiplier of x3, rising with further re-triggers to x30.\n\nThree Scatters trigger five Free Spins, with the Pyramid fully charged on every spin, choosing from the Bird, Cat, Ankh, Jackal and Scarab symbols. Three more Scatters add five more spins. The page says you can win up to x12000 the bet in the Free Spins round; as that is tied to the bonus rather than stated as the game's cap, no maximum win is stored here. A Second Chance Scatter Explosion fires once per base-game round when two Scatters are on the grid, destroying the symbols around them.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like cascade games with a visible charge meter and a bonus that runs at full power from the first spin. It is a weaker fit if you want a classic Egyptian line slot.\n\n[Legacy of Dead](/slots/play-n-go/legacy-of-dead) is Play'n GO's Egyptian book game, 5x3 with ten paylines and a stored 5,000x ceiling. [Golden Egypt](/slots/advantplay/golden-egypt) is a cascading 243-ways tomb game whose grid expands as blocks crumble, with a listed 6,000x maximum win.\n\nThe honest downside is how short the bonus is: five free spins, five more per re-trigger, so much rests on a handful of Pyramid openings.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=goldenosiris&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Hidden Wilds carry x2, x3, x4, x5, x7 or x10 Multipliers",
+    "Pyramid charges at 25 winning symbols and converts adjacent symbols into the chosen one",
+    "Pyramid re-triggers apply an Expansion Win Multiplier from x3 up to x30",
+    "Free Spins start with the Pyramid fully charged on every spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Only five Free Spins per trigger and per re-trigger",
+    "Only the highest Wild Multiplier applies when a win has several",
+    "Official page doesn't state the grid size or the pay model"
+  ],
+  "image": "/thumbs/play-n-go/golden-osiris.webp",
+  "related": [
+    "legacy-of-dead",
+    "book-of-dead",
+    "golden-egypt",
+    "reactoonz"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/golden-osiris"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

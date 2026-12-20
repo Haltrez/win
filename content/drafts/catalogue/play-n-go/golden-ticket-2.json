@@ -1,0 +1,63 @@
+{
+  "slug": "golden-ticket-2",
+  "name": "Golden Ticket 2",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-09-03",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "mechanics": [
+    "cascades",
+    "multipliers",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Wilds meter",
+      "description": "A Wild Meter fills when character symbols win, with three, four or five symbols filling one, two or three sections; when full, Wilds are placed randomly on the grid."
+    },
+    {
+      "name": "Circus Free Spins",
+      "description": "Clearing the Bonus Row to reveal BONUS triggers a choice of 5 free spins with a x3 Multiplier Wild, 7 with x2, or 9 with x1."
+    },
+    {
+      "name": "Win Spin",
+      "description": "Filling the meter during free spins awards a Win Spin with the chosen Wild as a 2x2 symbol on a freshly filled grid, and filling it again triggers another Win Spin."
+    }
+  ],
+  "review": "Golden Ticket 2 is a Play'n GO slot set in a 1920s circus on a 5x5 cascading grid, and the free demo on this page runs the full game, so you can try all three Circus Free Spins options before you play for money.\n\nThe Ringmaster, a Knife-Thrower and a Clown are the biggest symbols, and their props fill out the rest. Wins come from three or more identical symbols in a line, horizontally or vertically. Winning symbols disappear and the rest drop down, so a single spin can keep paying.\n\nThree Wilds substitute for any symbol: a Standard Wild shaped like the big top, and x2 and x3 Multiplier Wilds. A Wild Meter beside the grid fills when character symbols win: three, four or five matching symbols fill one, two or three sections, and the meter resets after each round. When it fills, Wilds are placed randomly on the grid, and the character active beside the grid at that moment decides which Wild you get.\n\nThe main bonus is Circus Free Spins. In every round one row is the Bonus Row; clear it completely to reveal the word BONUS and the free spins trigger. You then pick 5 free spins with a x3 Multiplier Wild, 7 with a x2 Multiplier Wild, or 9 with a x1 Multiplier Wild. Filling the meter during free spins awards a Win Spin: the grid is refilled with new symbols including your chosen Wild as a 2x2 symbol, and the page says the Win Spin pays a win. Filling the meter during a Win Spin triggers another. Clearing the whole grid pays an instant prize of unstated size.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Golden Ticket 2; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like grid games with a visible meter and a choice of bonus style. Players who want a scatter-based trigger will find the Bonus Row demanding.\n\n[Moon Princess](/slots/play-n-go/moon-princess) is the closest sibling, another Play'n GO 5x5 cascading grid where clearing the grid leads to free spins with a choice of options. [Rise of Olympus](/slots/play-n-go/rise-of-olympus) uses the same 5x5 cascade format with god powers instead of a Wild Meter.\n\nThe honest downside is that the bonus trigger requires clearing one specific row, and the Wild Meter resets every round, so progress never carries over.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=goldenticket2&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "5x5 cascading grid with x2 and x3 Multiplier Wilds",
+    "Choice of 5, 7 or 9 free spins with x3, x2 or x1 Multiplier Wilds",
+    "Win Spins can chain if the meter fills again",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Free spins need the Bonus Row cleared completely",
+    "Wild Meter resets after every round",
+    "Instant prize for clearing the grid isn't sized on the official page"
+  ],
+  "image": "/thumbs/play-n-go/golden-ticket-2.webp",
+  "related": [
+    "moon-princess",
+    "rise-of-olympus",
+    "mirax-circus-queen"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/golden-ticket-2"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "3+ in a row or column"
+}

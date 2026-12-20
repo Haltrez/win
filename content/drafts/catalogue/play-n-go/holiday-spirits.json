@@ -1,0 +1,63 @@
+{
+  "slug": "holiday-spirits",
+  "name": "Holiday Spirits",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-11-05",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "respins"
+  ],
+  "themes": [
+    "fantasy",
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Ebenezer's Clock",
+      "description": "On any random spin the clock can deliver a x2, x3, x4, x5 or x10 multiplier applied to that spin's wins."
+    },
+    {
+      "name": "Ebenezer's Gift",
+      "description": "Doubles any multiplier you are awarded, including multipliers during Win Spins."
+    },
+    {
+      "name": "Win Spins",
+      "description": "Two stacked reels plus a multiplier on a non-winning spin set the third reel re-spinning until a win; Past lowers the multiplier to a minimum of x2, Present holds it, Future raises it to a maximum of 10."
+    }
+  ],
+  "review": "Holiday Spirits is a Play'n GO slot that retells Scrooge's Christmas Eve on five paylines, and the free demo on this page runs the full game, so you can see the three ghosts' Win Spins before you play for money.\n\nPlay'n GO's page says wins come from matching three symbols on five paylines, but it doesn't state the number of reels or rows, so the demo is the place to confirm the layout. The ghosts of Christmas Past, Present and Future appear as symbols alongside Jacob Marley, with a candy cane, stocking, mistletoe and snow globe filling out the reels. Scrooge is the Wild and substitutes for any symbol.\n\nEbenezer's Clock can strike on any random spin and deliver a x2, x3, x4, x5 or x10 multiplier applied to that spin's wins. Ebenezer's Gift takes any multiplier you have been awarded and doubles it, and the page says this includes multipliers inside the Win Spins feature.\n\nThey trigger when two reels are stacked with the same symbol and a multiplier has been awarded on a spin that didn't win. The third reel then keeps re-spinning until a win lands, and the presiding ghost decides how the multiplier behaves. In Win Spins of Christmas Past the multiplier falls with each re-spin, to a minimum of x2. In Christmas Present it stays where it was awarded until the winning re-spin. In Christmas Future it rises with each re-spin, to a maximum of 10. The page describes no free spins round.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like compact, fast fruit-machine style games where a respin finishes the job rather than a bonus round. It is a weaker fit if you want free spins or a long feature.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the obvious Play'n GO sibling: its Respin of Fire also re-spins the third reel when two reels are stacked, on a 3x3 grid with a stored 800x ceiling. [Xmas Drop](/slots/hacksaw-gaming/xmas-drop) is a busier Christmas game with 19 paylines, expanding Santa wilds and gift multipliers, with a listed 12,500x maximum win.\n\nThe honest downside is the Christmas Past version of Win Spins: the longer the third reel takes to land a win, the smaller the multiplier gets, so a drawn-out sequence can end at x2.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=holidayspirits&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Ebenezer's Clock can award a x2, x3, x4, x5 or x10 multiplier on any spin",
+    "Ebenezer's Gift doubles any multiplier, including during Win Spins",
+    "Win Spins keep re-spinning the third reel until a win lands",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "No free spins round",
+    "Christmas Past Win Spins shrink the multiplier with every re-spin",
+    "Official page doesn't state the number of reels or rows"
+  ],
+  "image": "/thumbs/play-n-go/holiday-spirits.webp",
+  "related": [
+    "fire-joker",
+    "xmas-drop",
+    "zeus-goes-wild",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/holiday-spirits"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "5 paylines"
+}

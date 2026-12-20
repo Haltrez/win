@@ -1,0 +1,64 @@
+{
+  "slug": "diamond-vortex",
+  "name": "Diamond Vortex",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-08-20",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "sticky-wilds",
+    "progressive-multiplier",
+    "free-spins"
+  ],
+  "themes": [
+    "gems",
+    "space"
+  ],
+  "features": [
+    {
+      "name": "Consume",
+      "description": "Each time a Wild reaches the centre Ring it is sucked into the Core Wild, adding a +1 multiplier that boosts wins until the spin is over."
+    },
+    {
+      "name": "Transform",
+      "description": "A Spot landing inside its Zone transforms every symbol in that Ring into the same symbol; all three Spots in their Zones transform all three Rings."
+    },
+    {
+      "name": "Free Spins",
+      "description": "A Bonus symbol inside a Zone awards five free spins, three at once give 15, and the Core Wild multiplier keeps growing throughout the round."
+    }
+  ],
+  "review": "Diamond Vortex is a Play'n GO slot played on a hexagonal grid of three rotating Rings around a central Vortex, and the free demo on this page runs the full game, so you can watch Wild Crystals get pulled toward the core before you play for money.\n\nThe grid fills with space crystals, and six or more identical crystals in a cluster win, with each symbol fully touching at least one other. A winning cluster disappears, the Rings spin the remaining symbols into new positions, and new crystals drop in, so one spin can cascade several times. The page doesn't give the number of grid positions.\n\nThe Core Wild sits in the centre for the whole game. Wild Crystals are sticky Wilds: when one is on the grid together with a winning cluster, it sticks and, as the Rings rotate, moves one Ring closer to the centre. Consume happens when a Wild reaches the centre Ring: it is sucked into the Core Wild and adds +1 to its multiplier, which boosts wins until the spin is over.\n\nEach Ring has a static Zone and a Spot that moves as the Ring rotates but returns to its original place on the next spin. A Spot landing inside its Zone triggers Transform: every symbol in that Ring becomes the same symbol, and all three Spots in their Zones at once transform all three Rings.\n\nFree Spins trigger when a Bonus symbol lands inside a Zone, with five free spins per Bonus symbol, so three at once give 15. During the round the Core Wild multiplier doesn't reset between spins, Spots don't return to their original positions, and another Bonus symbol in a Zone retriggers.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Diamond Vortex; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like unusual grid mechanics and a multiplier that builds through a bonus. Players who want a conventional reel layout may find the rotating Rings disorienting.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the same studio's best-known cluster game, on a 7x7 square grid with a charging meter. [Crystal Clusters](/slots/bgaming/crystal-clusters) is another gem cluster slot where multipliers persist through free spins.\n\nThe honest downside is that in the base game the Core Wild multiplier resets once the spin ends, so Consume only pays off when a Wild reaches the centre mid-cascade.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=diamondvortex&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Hexagonal grid of three rotating Rings with cluster wins of six or more",
+    "Sticky Wild Crystals move toward the centre and add +1 to the Core Wild multiplier",
+    "Each Bonus symbol in a Zone adds five free spins, up to 15 for three at once",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Core Wild multiplier resets at the end of each base-game spin",
+    "Official page doesn't give the number of grid positions",
+    "Rotating Rings take time to read"
+  ],
+  "image": "/thumbs/play-n-go/diamond-vortex.webp",
+  "related": [
+    "reactoonz",
+    "crystal-clusters",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/diamond-vortex"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

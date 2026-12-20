@@ -1,0 +1,62 @@
+{
+  "slug": "octopus-treasure",
+  "name": "Octopus Treasure",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-09-10",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "respins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "adventure",
+    "fishing"
+  ],
+  "features": [
+    {
+      "name": "Treasure Chest",
+      "description": "A Key on reel three unlocks the Treasure Chest, which activates Wild Coins, Treasure Grab, Wild Reels or Gold Pile."
+    },
+    {
+      "name": "Key Re-Spins",
+      "description": "Three Scatters on reels one, three and five give three Free Spins where only Key symbols can land and every Key unlocks one more Free Spin."
+    },
+    {
+      "name": "Treasure Spins",
+      "description": "After the Key Re-Spins, each spin plays a Bonus Feature and Keys award one Free Spin, with no stated limit on the number of Treasure Spins."
+    }
+  ],
+  "review": "Octopus Treasure is a Play'n GO slot set on the seabed where tentacles guard locked treasure chests, and the free demo on this page runs the full game, so you can see what a Key unlocks before you play for money.\n\nPlay'n GO's page doesn't state the grid size, a payline count or the symbols, so the demo's paytable is the place to check how wins form.\n\nWhen a Key lands on reel three it unlocks the Treasure Chest, which activates one of four features. Wild Coins lets you pick coins to upgrade symbols into Wilds. Treasure Grab has the octopus collect symbols and reveal an Instant Prize. Wild Reels lets you select pots to transform entire reels Wild. Gold Pile has the octopus transform symbols to help create more winning lines. The page gives one line for each.\n\nThe bonus has two stages. Key Re-Spins start when three Scatters land on reels one, three and five, and the page says this gives three Free Spins. Only Key symbols can land during this mode, and every Key that lands unlocks one more Free Spin. Treasure Spins follow: each spin plays one of the Bonus Features, and Keys again award one Free Spin each. The page says the number of Treasure Spins is unlimited and that the feature \"gives the potential to win up to x5000 your bet\". That figure is attached to the Treasure Spins paragraph rather than printed as a game-wide maximum, so it is not stored here as the max win.\n\nThe official wording is muddled: it calls the same round both re-spins and Free Spins, and says Scatters start the mode but Keys activate the re-spins. Play'n GO's page doesn't publish RTP, volatility or max win for Octopus Treasure; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like pick-and-reveal features chained one after another. Players who want clear rules up front will find the page thin.\n\n[Octo Attack](/slots/hacksaw-gaming/octo-attack) is another octopus game, but a 6x5 cascading slot where ink stains copy symbols. [Kraken's Hunger](/slots/bgaming/krakens-hunger) is a sea-monster treasure game with free spins on a grid you size yourself.\n\nThe honest downside is that the Treasure Chest features are described in a single sentence each, so the demo is the only way to learn how they actually play.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=octopustreasure&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Four Treasure Chest features unlocked by a Key on reel three",
+    "Treasure Spins play a Bonus Feature on every spin",
+    "Keys add Free Spins during both Key Re-Spins and Treasure Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the grid size or payline count",
+    "The four chest features are described in one sentence each",
+    "Official wording mixes up re-spins and Free Spins"
+  ],
+  "image": "/thumbs/play-n-go/octopus-treasure.webp",
+  "related": [
+    "octo-attack",
+    "krakens-hunger",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/octopus-treasure"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

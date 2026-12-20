@@ -1,0 +1,65 @@
+{
+  "slug": "24k-dragon",
+  "name": "24k Dragon",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-11-19",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "multipliers",
+    "grid-expansion",
+    "respins"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Expanding reels",
+      "description": "Golden Dragon Heads extend row heights: a 1-4 row respin in the main game, and at 3, 7, 11 and 15 heads in Free Spins, for up to 8192 ways."
+    },
+    {
+      "name": "Multiplier Wilds",
+      "description": "Treasure Wilds land only on the three centre reels with an x2 or x4 multiplier, and always carry a multiplier during Free Spins."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three, four or five Diamond Scatters award 8, 15 or 20 Free Spins, re-triggerable unlimited times."
+    }
+  ],
+  "review": "24k Dragon is a Play'n GO slot about a hoard-guarding dragon whose reels grow taller as you collect golden heads, and the free demo on this page runs the full game, so you can watch the ways count climb before you play for money.\n\nPlay'n GO's page describes a 5-reel video slot with 1024 ways to win in the base game, rising to 8192 ways when the reels expand in Free Spins. It doesn't state the starting row count, so the demo is the place to confirm the layout. Treasures are the high-paying symbols and classic card suits the low-paying ones. The Treasure Wild substitutes for everything except the Diamond Scatter and only lands on the three centre reels, where it may carry an x2 or x4 multiplier.\n\nThe Golden Dragon Head is the collection symbol. In the main game, collecting a special Golden Dragon Head awards a respin with extended row heights, adding between one and four extra rows for that spin. During Free Spins the collection is cumulative: 3 heads raise the centre reels by one row, and 7, 11 and 15 heads each add another row.\n\nThree, four or five Diamond Scatters award 8, 15 or 20 Free Spins respectively, and the page says the round can be re-triggered an unlimited number of times. During Free Spins the Wilds always land with multipliers. The page doesn't say whether added rows or head counts carry across re-triggers.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like ways games with a visible collection goal and a bonus that gets bigger as it goes. It is a weaker fit if you prefer paylines or want a modifier-heavy base game, since the main game offers only multiplier Wilds and the extended respin.\n\n[Buffalo Rush](/slots/advantplay/buffalo-rush) is another 1,024-ways game built on multiplier wilds, on a 5x4 layout with a listed 4,915x maximum win. [Golden Egypt](/slots/advantplay/golden-egypt) also expands its grid as you win, from 243 ways on a 5x6 area, with a 6,000x ceiling.\n\nThe honest downside is that the big ways count is locked behind both a bonus trigger and a collection inside it: 15 heads are needed for the full expansion, and the page gives no sense of how far a round gets.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=twentyfourkdragon&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "1024 ways in the base game, expanding to up to 8192 ways in Free Spins",
+    "Treasure Wilds on the centre reels carry x2 or x4 multipliers, always in Free Spins",
+    "8, 15 or 20 Free Spins from three, four or five Scatters, re-triggerable without limit",
+    "Golden Dragon Heads add rows: a respin in the main game, cumulative at 3, 7, 11 and 15 heads in the bonus",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Full 8192 ways needs 15 Golden Dragon Heads inside the bonus",
+    "Official page doesn't state the starting row count",
+    "Page doesn't say whether added rows and head counts persist across re-triggers"
+  ],
+  "image": "/thumbs/play-n-go/24k-dragon.webp",
+  "related": [
+    "buffalo-rush",
+    "golden-egypt",
+    "dragons-gold-100",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/24k-dragon"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "1024 ways (up to 8192 in Free Spins)"
+}

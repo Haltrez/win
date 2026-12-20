@@ -1,0 +1,70 @@
+{
+  "slug": "thunder-screech",
+  "name": "Thunder Screech",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-02-11",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "sticky-wilds",
+    "respins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "The Call",
+      "description": "A randomly activated feature that adds 5 to 9 Wild symbols, with wins calculated after the effect."
+    },
+    {
+      "name": "The Strike",
+      "description": "A randomly activated feature that upgrades all Wild symbols to Thunder Wilds."
+    },
+    {
+      "name": "Thunder Wild Respins",
+      "description": "A Thunder Wild triggers respins and stays sticky until its multiplier reaches 3x; multipliers on a payline add together for a maximum of 9x."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Scatters on reels 1, 3 and 5 award 5 Free Spins with all Wilds upgraded to Thunder Wilds, continuing via respins until none remain."
+    }
+  ],
+  "review": "Thunder Screech is a Play'n GO slot in which an owl's call fills the reels with Wilds, and the free demo on this page runs the full game, so you can see the Thunder Wild respins before you play for money.\n\nThe setting is wilderness at night, with the title bird's screech summoning storms. Play'n GO describes it as a 5-reel video slot with 10 fixed paylines but gives no row count, so check the demo's paytable. Wilds substitute for everything except the Scatter and appear only on reels 2, 3 and 4.\n\nTwo random features shape the base game. The Call adds five to nine Wilds to the reels, with wins calculated after they land. The Strike upgrades every Wild on screen to a Thunder Wild. Thunder Wilds also sit on reels 2, 3 and 4 only, and each triggers respins when it lands, staying sticky while its multiplier rises from 1x by one per respin until it reaches 3x. Where several share a payline, their multipliers are added together for a maximum of 9x, and the respins end once no Thunder Wild remains.\n\nScatters on reels 1, 3 and 5 trigger five Free Spins. All Wilds are Thunder Wilds for the round and the page says at least one lands on every spin. When the five spins are used up, the game continues through respins until no Thunder Wild is left. No extra free spins can be won, and Scatters don't appear during the Call, Strike or Free Spins.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. It also doesn't say how the Call or the Strike are triggered beyond \"randomly\".\n\nIt suits players who like short, sharp respin features with multipliers that add up across a line. It is a poor fit for anyone who wants long free spins rounds or retriggers.\n\n[Owls](/slots/nolimit-city/owls) is the other owl on the site, a 5x3 payline game with Dream Spins and a listed 1,374x maximum win. [Beware Of Bear](/slots/thunderkick/beware-of-bear) pairs animal reels with expanding wilds and respins on 20 paylines, listed at 10,000x.\n\nThe honest downside is that the top multiplier needs three Thunder Wilds on one payline, each at 3x, on the middle three reels only, so the 9x figure is the limit of a narrow set-up.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=thunderscreech&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Thunder Wilds are sticky through respins with a multiplier that climbs from 1x to 3x",
+    "Multipliers on one payline add together for up to 9x",
+    "The Call adds five to nine Wilds at random; the Strike upgrades them all to Thunder Wilds",
+    "Free Spins continue via respins until no Thunder Wild remains",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Only five Free Spins and no retriggers",
+    "Wilds appear on reels 2, 3 and 4 only",
+    "Row count is not stated on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/thunder-screech.webp",
+  "related": [
+    "owls",
+    "beware-of-bear",
+    "birds-on-a-wire",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/thunder-screech"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "10 paylines"
+}

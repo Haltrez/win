@@ -1,0 +1,70 @@
+{
+  "slug": "gold-volcano",
+  "name": "Gold Volcano",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-07-16",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "free-spins",
+    "multipliers",
+    "grid-expansion",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "gems",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Dormant",
+      "description": "Triggered randomly on a non-winning spin, it performs up to three effects: Rumble shuffles the grid and adds a Scatter, Lava adds a symbol layer, and Excavate places 3 to 5 Wilds."
+    },
+    {
+      "name": "Pressure",
+      "description": "When winning symbols are removed, a Wild may be created in an empty space, possibly with a x2 multiplier that multiplies with other multiplier Wilds in the same win."
+    },
+    {
+      "name": "Crystallisation",
+      "description": "Scatters are collected each spin, and at three, six and nine collected the respective symbols turn into Gold, the most valuable symbol."
+    },
+    {
+      "name": "Eruption",
+      "description": "Six consecutive cascades award five Free Spins on a larger 8x8 grid, with an extra Free Spin for each subsequent six cascades."
+    }
+  ],
+  "review": "Gold Volcano is a Play'n GO slot in which gemstones rise up the grid on waves of lava, and the free demo on this page runs the full game, so you can watch cascades build toward an Eruption before you play for money.\n\nThe theme is an expedition into a volcano for the gems forged inside it. Symbols rise up the grid on each spin, and four or more connected horizontally or vertically form a winning cluster. Winning symbols are removed and new ones cascade upward to fill the gaps. The page doesn't give the base grid size; it only says Eruption moves to a larger 8x8 grid.\n\nDormant triggers at random on a non-winning spin and performs one of three effects, up to three per spin. Rumble shuffles the grid and creates a single Scatter. Lava adds a layer of any symbol except Scatters down the sides of the volcano. Excavate places between 3 and 5 Wilds at random. Pressure can trigger when winning symbols are removed: a Wild appears in an empty space before the new symbols rise, substitutes for everything except Scatters, and may carry a x2 multiplier; multiplier Wilds in the same win multiply with one another.\n\nCrystallisation collects Scatters. At three, six and nine collected, the respective symbols crystallise into Gold, the most valuable symbol. The collection resets at the end of each round unless Eruption occurs, which carries progress over.\n\nEruption is the bonus. After six consecutive cascades, it activates once the cascades stop, awarding five Free Spins on the 8x8 grid, where two central columns rise and push outward to fill the new positions. Each further six cascades adds one Free Spin.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Gold Volcano; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like cluster games with several random modifiers and a bonus earned through chain reactions rather than scatters. Players who want a simple scatter trigger will find the six-cascade requirement demanding.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the same studio's 7x7 cluster game where wins charge a meter instead of counting cascades. [Jammin' Jars](/slots/push-gaming/jammin-jars) also uses an 8x8 cluster grid, with moving jar wilds that raise their multiplier on each win.\n\nThe honest downside is that Eruption needs six cascades in a row, and Crystallisation progress is wiped by any round that doesn't reach it.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=goldvolcano&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Clusters of four or more with upward cascades",
+    "Dormant can shuffle the grid, add symbol layers or place 3 to 5 Wilds",
+    "Eruption moves to an 8x8 grid with five Free Spins and more for each six cascades",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Eruption needs six consecutive cascades",
+    "Crystallisation progress resets unless Eruption triggers",
+    "Official page doesn't state the base grid size"
+  ],
+  "image": "/thumbs/play-n-go/gold-volcano.webp",
+  "related": [
+    "reactoonz",
+    "jammin-jars",
+    "gemza",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/gold-volcano"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

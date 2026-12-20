@@ -1,0 +1,68 @@
+{
+  "slug": "frozen-gems",
+  "name": "Frozen Gems",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-12-10",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cascades",
+    "progressive-multiplier",
+    "ways",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "gems",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Frozen Bonus Symbols",
+      "description": "Two x2 Splitting Scatters plus Bonus Wilds and x3 Splitting Scatters sit frozen above the reels and thaw when three winning symbols or Scatters land below."
+    },
+    {
+      "name": "Splitting Scatters",
+      "description": "Split every symbol on the reel into 2 or 3, increasing the number of ways to win; Wilds included, Scatters excluded."
+    },
+    {
+      "name": "Cascade Multiplier",
+      "description": "A constantly available Multiplier rises +1 on each additional cascade, resets each spin, and carries into Free Spins where it is unlimited."
+    },
+    {
+      "name": "Frozen Spins",
+      "description": "Three Scatters award 9 free spins with a 5x bet payout; each further Scatter adds a spin and another 5x."
+    }
+  ],
+  "review": "Frozen Gems is a Play'n GO slot set in an ice cave full of jewels lost in time, and the free demo on this page runs the full game, so you can see the frozen Bonus Symbols thaw before you play for money.\n\nPlay'n GO's page doesn't state the grid size or the base number of ways to win, so check the demo's paytable. It does describe the engine: winning symbols cascade away, and a Multiplier rises by +1 on each additional cascade, multiplying all wins before resetting on the next spin.\n\nThe signature feature is the row of frozen Bonus Symbols above the reels. Each spin there are two x2 Splitting Scatters plus either two Bonus Wilds and one x3 Splitting Scatter, or one Bonus Wild and two x3 Splitting Scatters, shuffled at random. A Bonus Symbol stays frozen until three winning symbols or Scatters land on the reel below it. A freed Bonus Wild turns every symbol on that reel into a Wild. A freed Splitting Scatter splits every symbol on its reel into two or three, which increases the number of ways to win; Wilds on the reel are split too, Scatters are not.\n\nThree Scatters trigger Frozen Spins with 9 free spins, and every Scatter that lands during the round adds one more. The triggering Scatters pay 5x the bet and each further Scatter another 5x, not multiplied. The Multiplier carries over from the base game into the bonus and keeps building through it, and the page says both the number of free spins and the Multiplier are unlimited.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like cascade games where the ways count changes mid-spin and a multiplier that is never capped. It is a weaker fit if you prefer fixed paylines or a bonus with a clear end point.\n\n[Crystal Clusters](/slots/bgaming/crystal-clusters) is a 7x7 gem cluster game whose cell multipliers also keep building through its free spins, with a listed 5,000x maximum win. [Wixx](/slots/nolimit-city/wixx) is a simpler 5x3 crystal slot whose booster respins replace a bonus round.\n\nThe honest downside is the reset: outside the bonus the Multiplier returns to its starting point on every spin, so a long chain on one spin gives the next nothing.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=frozengems&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Cascade Multiplier rises +1 on every extra cascade and is unlimited in Free Spins",
+    "Frozen Bonus Wilds turn a whole reel Wild; Splitting Scatters split every symbol into two or three",
+    "Frozen Spins start with 9 free spins and every Scatter adds one more with a 5x bet payout",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Multiplier resets on every base-game spin",
+    "Official page doesn't state the grid or the base ways count",
+    "Bonus Symbols need three winning symbols or Scatters on their reel to thaw"
+  ],
+  "image": "/thumbs/play-n-go/frozen-gems.webp",
+  "related": [
+    "crystal-clusters",
+    "wixx",
+    "gem-elevator",
+    "reactoonz"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/frozen-gems"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

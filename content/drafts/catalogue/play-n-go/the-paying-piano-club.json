@@ -1,0 +1,63 @@
+{
+  "slug": "the-paying-piano-club",
+  "name": "The Paying Piano Club",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-02-18",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "music",
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Stacked Wild",
+      "description": "The Wild can appear as a stack and substitutes for any symbol except Scatters."
+    },
+    {
+      "name": "Win Multiplier",
+      "description": "Landing a stacked Wild on a winning spin selects one random multiplier, 2x, 3x, 5x or 10x in the base game, applied to that spin's win."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three band member Scatters award five Free Spins; each Gold Coin Scatter adds +1 to all available multipliers and one extra spin, without limit."
+    }
+  ],
+  "review": "The Paying Piano Club is a Play'n GO slot set in a late 19th century gin joint where a player piano rolls out ragtime, and the free demo on this page runs the full game, so you can hear the soundtrack and test the stacked Wilds before you play for money.\n\nThe inspiration is the self-playing pianos of the late 1800s and early 1900s, and the band members on the reels double as Scatters. The page doesn't state the grid size or win method, so check the demo's paytable.\n\nThe Wild can appear as a stack and substitutes for any symbol except Scatters. A Win Multiplier is available throughout the game, triggered by a stacked Wild on a winning spin: one multiplier is selected at random and applied to that spin's win, and several stacked Wilds still activate only one. In the base game the values are 2x, 3x, 5x and 10x.\n\nEach reel has its own band member Scatter in the base game, and three of them trigger the Free Spins with five initial spins. The multipliers start at the same 2x, 3x, 5x and 10x, but the Scatter becomes a Gold Coin, and every Gold Coin adds one to all four values and retriggers one extra spin. There is no limit to the extra spins or increments, raised values carry over to the remaining spins, and the multiplier resets when the round ends. The page doesn't say whether a Gold Coin can land on any reel.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a simple, period-styled game with one multiplier mechanic and a bonus that can run long if the coins keep coming. It is a poor fit for anyone who wants picks, cascades or a second bonus.\n\n[Disco 777](/slots/advantplay/disco-777) is another music-and-classic blend on the site, a 5x3, 10-payline game with a win multiplier and a listed 28,500x maximum win. [DJ FEVER](/slots/advantplay/dj-fever) adds free spins and a multiplier wheel on 20 paylines, listed at 5,000x.\n\nThe honest downside is that the multiplier only fires when a stacked Wild is part of a win, so a stack can land and do nothing, and a five-spin round with no Gold Coins is over almost as soon as it begins.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=thepayingpianoclub&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Stacked Wild on a winning spin triggers a random multiplier of 2x, 3x, 5x or 10x",
+    "Every Gold Coin Scatter in Free Spins adds +1 to all four multipliers and one extra spin",
+    "No limit on extra Free Spins or multiplier increments",
+    "Ragtime soundtrack and a period gin-joint setting",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free Spins start with only five spins",
+    "Only one multiplier activates even when several stacked Wilds land",
+    "Grid size and win method are not stated on the official page",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/the-paying-piano-club.webp",
+  "related": [
+    "disco-777",
+    "dj-fever",
+    "fire-joker",
+    "disco-party"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/the-paying-piano-club"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

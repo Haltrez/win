@@ -1,0 +1,64 @@
+{
+  "slug": "feline-fury",
+  "name": "Feline Fury",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-09-24",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-wilds",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Feline Wilds",
+      "description": "Randomly triggered during the base game, this feature turns one or more cat symbols into Wild symbols for the current spin."
+    },
+    {
+      "name": "Fury Reels",
+      "description": "When Feline Wilds trigger, between one and five reels can become Fury Reels where Feline Wilds expand to cover the reel, with x2 for two Feline Wilds and x3 for three."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Holy Grail of Cat Food Scatters award five free spins; every 12 shields collected makes the related cat a Feline Wild for the round and adds three more spins."
+    }
+  ],
+  "review": "Feline Fury is a Play'n GO slot about cats in medieval cosplay re-enacting battles while their owners are away, and the free demo on this page runs the full game, so you can see the Fury Reels before you play for money.\n\nThe symbols run from card suits on wooden shields to the four Wild cats, plus a Wild crown and the Holy Grail of Cat Food Scatter. Wins form across 20 paylines. Play'n GO's page doesn't state the number of reels or rows, so check the demo for the layout.\n\nThe base game has two linked random features. Feline Wilds turns one or more cat symbols into Wild symbols for the current spin. When that happens, there is a chance that between one and five reels become Fury Reels, and any Feline Wild landing inside a Fury Reel expands to cover the whole reel. If a Fury Reel already holds more than one Feline Wild, it also gets a multiplier: x2 for two Feline Wilds and x3 for three.\n\nThree Holy Grail of Cat Food Scatters trigger Free Spins with five free spins. During the round you collect shields. For every 12 shields collected, the related cat symbol becomes a Feline Wild for the rest of the round and you get three more free spins. Fury Reels can still activate once a Feline Wild is triggered, and each extra Scatter that lands adds one extra spin. The page doesn't say how many shields land per spin or put a cap on the extra spins.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Feline Fury; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like light, cartoonish themes and wild-based features that build inside a bonus. Players who want a long free spins round from the start, or a published ceiling, should look elsewhere.\n\n[Cat & Mouse](/slots/advantplay/cat-and-mouse) is another cat-themed payline game, on a 5x5 grid with 27 paylines and wilds that move between rounds rather than expanding. [Circle of Life](/slots/hacksaw-gaming/circle-of-life) is an animal slot where wilds stick and grow up their reel across respins, a different route to the same idea of wilds taking over a column.\n\nThe honest downside is that five free spins is a short starting point, and the only way to stretch it is collecting 12 shields or landing more Scatters.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=felinefury&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Feline Wilds can expand across up to five Fury Reels",
+    "Fury Reels with two or three Feline Wilds carry x2 or x3 multipliers",
+    "Every 12 shields in free spins make a cat permanently Wild and add three spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Free spins start at only five spins",
+    "Official page doesn't state the grid size",
+    "No cap or rate given for shield collection"
+  ],
+  "image": "/thumbs/play-n-go/feline-fury.webp",
+  "related": [
+    "book-of-dead",
+    "cat-and-mouse",
+    "circle-of-life"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/feline-fury"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "20 paylines"
+}

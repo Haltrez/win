@@ -1,0 +1,57 @@
+{
+  "slug": "new-year-riches",
+  "name": "New Year Riches",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-11-26",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "progressive-multiplier",
+    "multipliers"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "New Year Free Spins",
+      "description": "Three Scatters award 10 Free Spins starting with an x2 Win Multiplier that adds x2 every spin, up to x20."
+    },
+    {
+      "name": "Champagne Wild and Clock Scatter",
+      "description": "The Champagne bottle is the Wild and the Midnight Clock is the Scatter; Famous Landmarks are the high-paying symbols."
+    }
+  ],
+  "review": "New Year Riches is a Play'n GO slot that counts down to midnight with a free spins multiplier that grows every spin, and the free demo on this page runs the full game, so you can see the x2 steps add up before you play for money.\n\nThe theme is New Year's Eve as a global party. Famous landmarks are the high-paying symbols, the Midnight Clock is the Scatter and a bottle of Champagne is the Wild. Play'n GO's page doesn't state the grid size, the number of paylines or how wins are formed; its only line on base-game pays says that three Balloon symbols \"secure a standard victory\", which reads as a low-value three-of-a-kind rather than a feature. The demo's paytable is the place to check the layout and the symbol values.\n\nThere is one feature. Three Scatters trigger New Year Free Spins with 10 spins. The round starts with an x2 Win Multiplier and adds another x2 on every subsequent spin, so it climbs x2, x4, x6 and so on to a cap of x20. Because the multiplier rises with the spin count rather than with wins, a win on the tenth spin is worth ten times what the same win would be on the first. The page adds that extra Scatters cannot land during Re-Spins in the bonus, but it never explains what those Re-Spins are or whether the round can be re-triggered at all, so assume no re-trigger unless the game's rules say otherwise.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who want a simple seasonal slot with one easy-to-follow bonus and a multiplier that can't go backwards. It is a weaker fit if you want base-game modifiers, a bonus choice or anything beyond the free spins, because the page offers none.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the Play'n GO comparison for a ten-spin bonus, built on expanding symbols instead of a climbing multiplier, with a stored 5,000x ceiling. [Disco Party](/slots/bgaming/disco-party) is another celebration slot, a 5x3 ways game that lets you switch volatility, with a listed 1,500x maximum win.\n\nThe honest downside is how thin the game is on the page: a Wild, a Scatter and one free spins round, with the Re-Spins mention left hanging and nothing else between bonuses.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=newyearriches&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "New Year Free Spins start at x2 and add x2 every spin up to x20",
+    "10 free spins from three Midnight Clock Scatters",
+    "Famous landmarks as high-paying symbols tie the global theme to the reels",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the grid, paylines or any base-game feature",
+    "Page mentions Re-Spins in the bonus without explaining them",
+    "No re-trigger described"
+  ],
+  "image": "/thumbs/play-n-go/new-year-riches.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "disco-party",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/new-year-riches"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

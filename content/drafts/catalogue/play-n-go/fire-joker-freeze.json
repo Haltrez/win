@@ -1,0 +1,62 @@
+{
+  "slug": "fire-joker-freeze",
+  "name": "Fire Joker Freeze",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-04-22",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "respins",
+    "multipliers"
+  ],
+  "themes": [
+    "classic",
+    "fruit"
+  ],
+  "features": [
+    {
+      "name": "Re-Spins of Ice",
+      "description": "An Ice Joker on a non-winning spin sticks in place, becomes a stack covering the reel and the other reels respin."
+    },
+    {
+      "name": "Re-Spins of Fire",
+      "description": "Two stacks of the same symbol stick in place while the other reels respin."
+    },
+    {
+      "name": "Wheel of Fire and Ice",
+      "description": "Filling every position with the same symbol, Jokers included, spins a multiplier wheel with four effects and values from 2x up to 20x."
+    }
+  ],
+  "review": "Fire Joker Freeze is a Play'n GO slot that pits the studio's fiery Joker against an icy twin, and the free demo on this page runs the full game, so you can see the respins and the wheel before you play for money.\n\nIt is a classic fruit machine with a hot-versus-cold pitch: match three fruit symbols for a standard win, with the Fire and Ice Jokers both acting as Wilds that complete paylines and pay as high symbols. The page doesn't state the reel layout or payline count, so check the demo's paytable.\n\nTwo respin features drive the base game. The Re-Spins of Ice trigger when an Ice Joker lands on a non-winning spin: it sticks, becomes a stack covering its reel, and the other reels respin. The Re-Spins of Fire trigger when two stacks of the same symbol land: they stick and the remaining reels respin for a shot at a full screen.\n\nFill every position with the same symbol, Joker Wilds included, and you trigger the Wheel of Fire and Ice, a wheel of multipliers with four different effects. The first level offers an Ice symbol with multipliers of 2x, 3x and 4x; the second adds a further Ice symbol with 3x, 4x and 5x; the fourth produces 6x, 10x and 20x. The sentence on the third level is garbled on the official page, and the Ice symbol's effect is never explained, so how the levels connect is unclear.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who liked the original Fire Joker and want the same respin rhythm with an extra trigger. It is a poor fit for anyone who wants free spins.\n\nPlay'n GO's [Fire Joker](/slots/play-n-go/fire-joker) is the obvious comparison: a 3x3, five-line game whose Respin of Fire works the same way and whose wheel tops out at 10x, with a listed 800x maximum win. [Joker vs Joker](/slots/bgaming/joker-vs-joker) also duels two Jokers on a 3x3 grid, but adds free spins with multipliers up to 100x and a listed 7,500x cap.\n\nThe honest downside is that the big multipliers sit behind a full screen of one symbol, and the page gives no idea how the wheel levels are reached, so the 20x top value is a long way from a typical spin.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=firejokerfreeze&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Two respin features: Re-Spins of Ice from a sticky Ice Joker stack and Re-Spins of Fire from two matching stacks",
+    "Fire and Ice Jokers are both Wilds and high-paying symbols",
+    "Wheel of Fire and Ice offers multipliers up to 20x on a full screen",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official description of the wheel's third level is garbled",
+    "Reel layout and payline count are not stated on the official page",
+    "No free spins round; the top multipliers need a full screen of one symbol",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/fire-joker-freeze.webp",
+  "related": [
+    "fire-joker",
+    "joker-vs-joker",
+    "zoom",
+    "joker-mask"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/fire-joker-freeze"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

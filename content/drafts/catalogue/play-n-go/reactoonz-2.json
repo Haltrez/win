@@ -1,0 +1,62 @@
+{
+  "slug": "reactoonz-2",
+  "name": "Reactoonz 2",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-10-01",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "sci-fi",
+    "space"
+  ],
+  "features": [
+    {
+      "name": "Cluster cascades",
+      "description": "Collect winning clusters to transport aliens into another dimension and create new spaces for aliens to drop into."
+    },
+    {
+      "name": "Fluctuation and Electric Wilds",
+      "description": "A one-eyed alien is chosen at random to fluctuate each round; winning with it creates Electric Wilds, fills the Fluctometer and charges uncharged Wilds."
+    },
+    {
+      "name": "Quantameter",
+      "description": "Electric Wilds charge the Quantameter; partial fills add Energoon Wilds and a full charge unleashes Gargantoon Wilds."
+    }
+  ],
+  "review": "Reactoonz 2 is a Play'n GO slot that brings Gargantoon and his alien crowd back for a sequel, and the free demo on this page runs the full game, so you can watch the Quantameter charge before you play for money.\n\nThe theme is the same cartoon outer space as the original, with Gargantoon leading the aliens into what Play'n GO calls a brand-new adventure. It is a grid slot with cluster wins. When a winning cluster forms, those aliens are transported into another dimension and new ones drop into the empty spaces, so one spin can pay several times.\n\nThe chain of features starts with fluctuation. On each round one of the one-eyed aliens is chosen at random to fluctuate. Winning with that fluctuating symbol creates Electric Wilds, fills the Fluctometer and charges any uncharged Wilds on the grid. Electric Wilds in turn charge the Quantameter. A partial fill of the Quantameter adds Energoon Wilds to the grid, and a full charge releases Gargantoon Wilds, which the page calls the biggest of them all.\n\nThat is everything the official page says, and the gaps matter. It doesn't state the grid size, how many symbols make a cluster, how many Electric Wilds each Quantameter stage needs, how large the Energoon or Gargantoon Wilds are, or whether multipliers apply. No free spins round is described. The demo's info screen fills in those details.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Reactoonz 2; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoyed the first game and want the same meter-driven build-up with a fresh set of wilds. Players who prefer a conventional free spins bonus, or who want to read the full rules before trying a game, will find less to go on here.\n\nThe closest comparison is the original [Reactoonz](/slots/play-n-go/reactoonz), a 7x7 cluster game where winning clusters charge Gargantoon until he lands wild in the middle of the grid, with a stored max win of 4,570x. [Moon Princess](/slots/play-n-go/moon-princess) is another Play'n GO grid game with cascades and meters, but on a 5x5 grid with a rising multiplier.\n\nThe honest downside is how little the official page explains: the Fluctometer and Quantameter are named but not quantified, so you learn the game by playing it rather than by reading about it.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=reactoonztwo&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Cluster wins and cascades on a grid of cartoon aliens",
+    "Fluctuating symbol wins create Electric Wilds and charge the Quantameter",
+    "Partial Quantameter fills add Energoon Wilds and a full charge releases Gargantoon Wilds",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't state the grid size or cluster size",
+    "Quantameter charge levels are not quantified on the official page",
+    "No free spins round described"
+  ],
+  "image": "/thumbs/play-n-go/reactoonz-2.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "rise-of-olympus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/reactoonz-2"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

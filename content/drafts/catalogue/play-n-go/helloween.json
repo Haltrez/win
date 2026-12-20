@@ -1,0 +1,70 @@
+{
+  "slug": "helloween",
+  "name": "Helloween",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-10-15",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "sticky-wilds",
+    "expanding-wilds",
+    "walking-wilds",
+    "multipliers"
+  ],
+  "themes": [
+    "music",
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Keeper of the Seven Keys",
+      "description": "Three Scatters on reels 1, 3 and 5 spin a feature wheel that awards one of seven features, each with five Free Spins except Helloween Free Spins, which awards seven."
+    },
+    {
+      "name": "Wild features",
+      "description": "I'm Alive, Future World, Eagle Fly Free, Dr Stein, March of Time and I Want Out each change how Wilds behave, from sticky and expanding to marching left or growing into 2x2 symbols."
+    },
+    {
+      "name": "Helloween Free Spins",
+      "description": "Seven Free Spins during which Scatters are collected, and three of them trigger the feature wheel again."
+    },
+    {
+      "name": "Helloween Multiplier",
+      "description": "Once a feature ends, there is a chance of a random multiplier up to x10 applied to the winnings from that bonus."
+    }
+  ],
+  "review": "Helloween is a Play'n GO slot licensed from the German power metal band of the same name, and the free demo on this page runs the full game, so you can spin the Keeper of the Seven Keys wheel before you play for money.\n\nThe game celebrates the band's 1987 album Keeper of the Seven Keys, and the seven bonus features are named after its songs. Wins form across 10 paylines. Play'n GO's page doesn't state the grid size or describe the symbols, so check those in the demo.\n\nThe bonus starts when three Scatters land on reels 1, 3 and 5. A feature wheel then awards one of seven features, each with five Free Spins except Helloween Free Spins, which gives seven. In I'm Alive, Wilds become sticky and expand up or down by one space every spin, vanishing on the spin after a reel fills. In Future World, every Wild expands to fill its reel. Eagle Fly Free flies one Wild onto the reels each spin, and it stays for the round but changes position. Dr Stein picks one royal symbol at random and turns every instance of it Wild on each spin. March of Time holds every Wild and moves it one space left after each spin. I Want Out expands every Wild into a 2x2 symbol.\n\nHelloween Free Spins is the one feature that can retrigger the wheel: Scatters are collected during the round, and three of them spin the wheel again, with another seven spins added if it lands on Helloween Free Spins. The wheel cannot be retriggered during the other six features. When any feature ends, the Helloween Multiplier may trigger and apply a random multiplier of up to x10 to the winnings from that bonus.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Helloween; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits metal fans and anyone who likes variety in a bonus. Players who want long free spins rounds may find five spins brief.\n\n[Crank It Up](/slots/pragmatic-play/crank-it-up) is another 5x3 music slot where the free spins carry the weight, with multiplier spots rather than seven wild features. [Punk Rocker](/slots/nolimit-city/punk-rocker) is a louder, ways-based alternative.\n\nThe honest downside is that the wheel, not you, decides which feature you get, and six of the seven last only five spins.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=helloween&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Seven different free spins features named after the band's songs",
+    "Helloween Free Spins can retrigger the wheel and add seven more spins",
+    "Helloween Multiplier can apply up to x10 to a finished bonus",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Six of the seven features last only five free spins",
+    "The wheel decides which feature you get",
+    "Official page doesn't state the grid size"
+  ],
+  "image": "/thumbs/play-n-go/helloween.webp",
+  "related": [
+    "crank-it-up",
+    "punk-rocker",
+    "highway-to-hell",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/helloween"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "10 paylines"
+}

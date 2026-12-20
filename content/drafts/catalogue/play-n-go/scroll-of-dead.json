@@ -1,0 +1,61 @@
+{
+  "slug": "scroll-of-dead",
+  "name": "Scroll of Dead",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-05-20",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "expanding-symbols"
+  ],
+  "themes": [
+    "egypt",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Scarab Scatter Wild",
+      "description": "The Scarab is a Wild that substitutes for other symbols, and three or more of them trigger the Free Spins."
+    },
+    {
+      "name": "Sixth Reel",
+      "description": "A locked sixth reel that the Scarabs unite to unlock when the Free Spins begin, though the page's wording on its use is contradictory."
+    },
+    {
+      "name": "Special Expanding Symbol",
+      "description": "A symbol chosen at random when Free Spins start covers its reel when it lands, with the potential to cover all the reels."
+    }
+  ],
+  "review": "Scroll of Dead is a Play'n GO slot that sends you back to Ancient Egypt in search of the Scroll of Shai, and the free demo on this page runs the full game, so you can see the locked sixth reel for yourself before you play for money.\n\nPlay'n GO pitches it at fans of its Dead series, and the setting is familiar: Egyptian-inspired symbols, a God of Fate waiting for whoever finds the scroll, and free spins driven by an expanding symbol. The twist is a sixth reel that starts locked and needs a scarab key to open. The official page doesn't state the row count or how the game pays, so check the demo's paytable.\n\nThe Scarab is both Scatter and Wild. Landing three or more Scarabs triggers the free spins. The page says the Scarabs unite to unlock the sixth reel, but the same sentence says that reel \"will not be playable\", so the official wording on the sixth reel is contradictory.\n\nWhen the free spins start, one symbol is chosen at random to be the Special Expanding Symbol. Landing it covers its reel, with the potential to cover all the reels. The page mentions a top prize of up to 375,000 coins, but that is a coin figure with no bet size attached, so it isn't listed here as a maximum win. The page doesn't say how many free spins you get or whether they can be retriggered.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who already like the expanding-symbol format and want a variation with an extra reel. It is a weaker fit for anyone who finds that format repetitive.\n\nThe obvious comparisons are its own stablemates. [Book of Dead](/slots/play-n-go/book-of-dead) is the 5x3 original with a single expanding symbol, a gamble feature and a listed 5,000x maximum win. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) adds an extra expanding symbol for each Scatter beyond three, also on 5x3 and also listed at 5,000x.\n\nThe honest downside is how little the official page explains: the number of free spins, the retrigger rules and the real effect of the sixth reel are all left to the game itself.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=scrollofdead&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Scarab symbol is both the Scatter and the Wild",
+    "Locked sixth reel adds a twist to the familiar Dead-series format",
+    "Random Special Expanding Symbol can cover all the reels during free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official wording on the sixth reel contradicts itself (unlocked but 'not playable')",
+    "Page doesn't say how many free spins are awarded or whether they retrigger",
+    "375,000-coin top prize is a coin figure, not a maximum win in bet terms",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/scroll-of-dead.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "book-of-vikings",
+    "book-of-shadows"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/scroll-of-dead"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

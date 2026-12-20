@@ -1,0 +1,71 @@
+{
+  "slug": "miner-donkey-trouble",
+  "name": "Miner Donkey Trouble",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-01-14",
+  "releaseDatePrecision": "day",
+  "reels": "5x7",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Donkey Destruction",
+      "description": "Wins charge a meter; at 18, 40 and 50 winning symbols the donkey destroys rocks, gems and rocks, or everything except Golden Nuggets."
+    },
+    {
+      "name": "Golden Nugget multiplier",
+      "description": "A Golden Nugget reaching the bottom row is removed and adds +1 to a multiplier applied to further clusters, resetting each round."
+    },
+    {
+      "name": "Pickaxe Wilds and Mega Symbols",
+      "description": "A Miner's Pickaxe adds 4-10 Diamond Wilds; the Random Mega Symbol feature places up to two 2x2, 3x3 or 4x4 symbols."
+    },
+    {
+      "name": "Dynamite Free Spins",
+      "description": "Three Dynamite Scatters detonated in one round award 5 Free Spins, up to 20, with the multiplier kept between spins."
+    }
+  ],
+  "review": "Miner Donkey Trouble is a Play'n GO slot about a donkey wrecking a gem mine, and the free demo on this page runs the full game, so you can watch the Donkey Destruction queue fire before you play for money.\n\nPlay'n GO's page describes a 5x7 cascading grid. Five or more adjacently connected identical symbols form a winning cluster; only the highest win in a cluster is paid, winning symbols are removed and new ones fall into the gaps.\n\nEvery win feeds the Donkey Destruction meter. Reaching 18 winning symbols queues Donkey Destruction 1, which destroys all rock symbols on the grid; 40 queues level 2, which destroys gems and rocks; and 50 queues level 3, which clears everything except Golden Nuggets and adds up to five extra Nuggets. Queued features fire one at a time once no more wins are visible.\n\nWhen one reaches or appears on the bottom row it is removed and adds +1 to a multiplier that applies to any further winning clusters, resetting at the start of each new round. A Miner's Pickaxe arriving in a refill queues the Pickaxe Wild feature, which adds four to ten Diamond Wilds in place of gems and rocks once everything else has resolved. The Random Mega Symbol feature can place up to two identical 2x2, 3x3 or 4x4 symbols. Dynamite Scatters detonate at the end of a round, clearing gems and rocks within a two-grid radius and adding two Diamond Wilds.\n\nDetonating three Dynamite Scatters in one round awards 5 Free Spins; three more during the bonus add five, up to 20, and the multiplier does not reset between free spins. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy dense cluster games with several interlocking features. It is a weaker fit if you want a quick, readable round, since one spin can run through destruction, nuggets, pickaxes and dynamite.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the closest Play'n GO cluster game, a 7x7 grid where wins charge Gargantoon, with a stored 4,570x ceiling. [Sugar Crush](/slots/advantplay/sugar-crush) is a 7x7 candy cluster slot with stacking wrapper multipliers and a listed 20,000x maximum win.\n\nThe honest downside is that the multiplier resets with every new game round, so collected Golden Nuggets are worth nothing unless the same round keeps producing clusters.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=minerdonkeytrouble&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three Donkey Destruction levels at 18, 40 and 50 winning symbols clear rocks, gems or the whole grid",
+    "Golden Nuggets reaching the bottom row add +1 to the round multiplier",
+    "Pickaxe Wilds, Mega Symbols and Dynamite Scatters all feed the same cascade",
+    "Free Spins up to 20 where the multiplier does not reset",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Multiplier resets at the start of every game round",
+    "Free Spins start at only 5 and need three Dynamite Scatters in one round",
+    "Busy rounds with queued features can be hard to follow"
+  ],
+  "image": "/thumbs/play-n-go/miner-donkey-trouble.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "sugar-crush",
+    "crystal-clusters"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/miner-donkey-trouble"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

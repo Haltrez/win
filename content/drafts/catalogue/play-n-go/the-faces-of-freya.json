@@ -1,0 +1,66 @@
+{
+  "slug": "the-faces-of-freya",
+  "name": "The Faces of Freya",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-02-25",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Spins of Sorcery",
+      "description": "Three Scatters trigger the feature, upgrading Shield and Axe symbols to Wild Boars, with further Scatters extending the upgrade to Large Cats."
+    },
+    {
+      "name": "Spins of Love",
+      "description": "Randomly added Wilds start at 2 and build to 5, with 3, 5 and 7 Scatters raising the count."
+    },
+    {
+      "name": "Spins of War",
+      "description": "A Win Multiplier starts at 2x and builds to 20x, with 3, 5, 7 and 9 Scatters upgrading it to 3x, 5x, 10x and 20x."
+    },
+    {
+      "name": "Spins of Folkvang",
+      "description": "The final level combines all prior levels, adding Wilds back to the reels, minus the Scatter upgrades."
+    }
+  ],
+  "review": "The Faces of Freya is a Play'n GO slot built around the Norse goddess of love and war, and the free demo on this page runs the full game, so you can see the four levels of Folkvang before you play for money.\n\nEach tier of the bonus reflects a different face of the goddess, from sorcery to love to war. The page says three symbols make a standard win but doesn't state the grid size or win method, so check the demo's paytable. The symbols it names are Shields and Axes, Large Cats and Wild Boars.\n\nThree Scatters trigger the Spins of Sorcery, which transforms the value of the Shield and Axe, Large Cat and Wild Boar symbols. The page then says \"four or five Free Spins trigger Folkvang\", which reads as a slip for four or five Scatters, so the full feature's trigger is unclear. Folkvang has four tiers. Level One, Spins of Sorcery, upgrades Shields and Axes to Wild Boars; three Scatters strengthen the upgrade and two more extend it to the Large Cats. Level Two, Spins of Love, adds random Wilds, from two up to five, with three, five and seven Scatters raising the count to three, four and five. Level Three, Spins of War, runs a Win Multiplier from 2x up to 20x, with three, five, seven and nine Scatters lifting it to 3x, 5x, 10x and 20x. Level Four, Spins of Folkvang, combines the earlier levels without the Scatter upgrades.\n\nThe page gives no spin count for any level and doesn't say how you move between levels. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy a tiered bonus that changes character as it goes and like collecting Scatters inside a feature. It is a poor fit for anyone who wants rules that fit on one line.\n\nPlay'n GO's [Rise of Olympus](/slots/play-n-go/rise-of-olympus) is a mythology slot where you choose how the bonus behaves, on a 5x5 cascade grid with a listed 5,000x maximum win. [Freya 1000](/slots/pragmatic-play/freya-1000) covers the same goddess with a bonus wheel and super free spins with persistent multipliers.\n\nThe honest downside is the official wording: Folkvang's trigger and the route between its levels are both vague, so you learn the structure from the demo rather than the rules.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=thefacesoffreya&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Four-tier Folkvang bonus that upgrades symbols, adds Wilds and raises multipliers",
+    "Spins of War multiplier runs from 2x up to 20x, raised by Scatters landing in the feature",
+    "Spins of Love add two to five random Wilds",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official text says 'four or five Free Spins trigger Folkvang', leaving the trigger unclear",
+    "No spin counts are given for any level",
+    "Grid size and win method are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/the-faces-of-freya.webp",
+  "related": [
+    "rise-of-olympus",
+    "freya-1000",
+    "thor",
+    "gates-of-valhalla"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/the-faces-of-freya"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

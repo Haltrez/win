@@ -1,0 +1,67 @@
+{
+  "slug": "3-clown-monty",
+  "name": "3 Clown Monty",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-05-13",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "free-spins",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Wilds",
+      "description": "When the Multiplier Meter is active, Wilds can become Multiplier Wilds worth 2x, 3x, 4x, 5x, 10x or 25x, multiplying any win they complete."
+    },
+    {
+      "name": "Dealers Choice",
+      "description": "Two Scatters randomly award a Scatter or 2 to 6 Wilds, which can be Multiplier Wilds if the meter is active."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three, four or five Scatters award between 5 and 12 Free Spins via picks or random draws, with every Wild a Multiplier Wild."
+    },
+    {
+      "name": "Monty Spins",
+      "description": "Two or more Scatters in Free Spins award 4 to 9 Monty Spins where all Multiplier Wilds are sticky and the meter value is fixed."
+    }
+  ],
+  "review": "3 Clown Monty is a Play'n GO slot that puts a trio of circus clowns in charge of a multiplier meter, and the free demo on this page runs the full game, so you can watch Dealers Choice and the Monty Spins play out before you play for money.\n\nThe official page skips the story and goes straight to the rules, which it prints twice. It never states the grid size or payline count, only that wins form on paylines, so check the demo's paytable. Nor does it say how the Multiplier Meter becomes active in the base game.\n\nWhen the Multiplier Meter is active, Wilds can turn into Multiplier Wilds worth 2x, 3x, 4x, 5x, 10x or 25x, and a win using one is multiplied by the value shown, by each if more than one sits on the payline. Two Scatters trigger Dealers Choice, which randomly awards a Scatter or two to six Wilds, Multiplier Wilds if the meter is active.\n\nThree or more Scatters trigger Free Spins. Three Scatters open a Pick Feature for 5, 7 or 9 spins; four Scatters award 7, 9 or 10 at random; five award 9, 10 or 12. During Free Spins every Wild is a Multiplier Wild and the meter is always active. Scatters inside the feature lead to Monty Spins: two open a pick for 4, 5 or 6, and three, four or five award up to 7, 8 or 9. There all Multiplier Wilds are sticky, the meter value from the triggering spin is fixed, and there is a single chance of three more Monty Spins at the end before you return to Free Spins.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy layered bonuses where one round feeds the next. It is a poor fit for anyone who wants a quick, flat feature.\n\n[Mirax Circus Queen](/slots/bgaming/mirax-circus-queen) brings sticky-wild respins to a similar circus setting on 40 paylines, with a listed 1,172x maximum win. [Big Bucks Saloon](/slots/bgaming/big-bucks-saloon) also combines sticky wilds and multipliers in its free spins, with a listed 10,000x cap.\n\nThe honest downside is the randomness at every stage: you never know your spin count until the picks resolve, and the page gives no odds for any outcome.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=threeclownmonty&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Multiplier Wilds worth 2x to 25x, and several on one payline multiply together",
+    "Two Scatters trigger Dealers Choice for a Scatter or two to six Wilds",
+    "Monty Spins make all Multiplier Wilds sticky with the meter value locked in",
+    "Chance of three extra Monty Spins at the end of each session",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Page doesn't explain how the Multiplier Meter becomes active in the base game",
+    "Grid size and payline count are not stated on the official page",
+    "Spin counts are decided by random picks at every stage",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/3-clown-monty.webp",
+  "related": [
+    "fire-joker",
+    "mirax-circus-queen",
+    "big-bucks-saloon",
+    "joker-vs-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/3-clown-monty"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

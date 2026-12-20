@@ -1,0 +1,66 @@
+{
+  "slug": "riddle-reels-a-case-of-riches",
+  "name": "Riddle Reels: A Case of Riches",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-07-30",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "respins",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "crime",
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Wilds",
+      "description": "A standard Wild, a x2 Wild and a x3 Wild substitute for any symbol except the Scatter, and two multiplier Wilds on one line multiply together."
+    },
+    {
+      "name": "Re-Spin and Mystery",
+      "description": "Two Scatters hold their reels and re-spin the third; if no Scatter lands, the Scatters duplicate and transform into another symbol."
+    },
+    {
+      "name": "Case of Riches",
+      "description": "Three Scatters start a 14-square board where four die rolls land on Free Spin Challenges that award Clue Points, with a Mega Spin for solving the case."
+    },
+    {
+      "name": "Clue Points Wheel",
+      "description": "If the case isn't solved after four moves, a wheel gives one more chance, with the win segment sized by the Clue Points collected."
+    }
+  ],
+  "review": "Riddle Reels: A Case of Riches is a Play'n GO slot that puts Sherlock Holmes on a three-reel pub-style machine, and the free demo on this page runs the full game, so you can roll the die around the board before you play for money.\n\nPlay'n GO says the game updates the classic UK pub fruit machine format and borrows from board games. It has three reels; the page doesn't state rows or paylines. There are three Wilds: a standard Wild, a x2 multiplier Wild and a x3 multiplier Wild. All substitute for everything except the Scatter, and two multiplier Wilds in one winning combination multiply together, so a x2 and a x3 give x6.\n\nTwo Scatters trigger a Re-Spin: their reels are held and the final reel spins again. If no Scatter lands, the Mystery feature fires, the two Scatters duplicate on their reels, and all of them transform into another symbol and pay. If a Scatter does land, or if three land in the base game, you enter Case of Riches.\n\nCase of Riches is a 14-square board around the reels. You have four moves to fill the Clue Points meter. Each move rolls a die, and Sherlock lands on a Free Spin Challenge that plays out on the reels with reel modifiers; completing it awards Clue Points. Enough points after four moves awards a Mega Spin: the Mystery feature fires on two reels to reveal six identical symbols, the third reel fills with Wilds that may be multiplier Wilds, and the bonus retriggers with a new case. If you fall short, the Clue Points Wheel gives one more chance, with a win segment sized by the points collected; a win means another case, a miss ends the bonus.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Riddle Reels: A Case of Riches; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like three-reel games with more going on than a simple spin. Players who want five reels and many lines won't find them here.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the same studio's 3x3 classic with a respin and a multiplier wheel; [Starstruck](/slots/nolimit-city/starstruck) is another three-reel game built on multiplying wilds.\n\nThe honest downside is that the bonus can end with nothing: four moves without enough Clue Points and a miss on the wheel close the case.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=riddlereels&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "x2 and x3 multiplier Wilds multiply together for x6",
+    "Board-game bonus with 14 squares and a die roll each move",
+    "Solving a case awards a Mega Spin and another case",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "The bonus can end with nothing if the wheel misses",
+    "Official page doesn't state rows, paylines or points needed",
+    "Three reels limit the base game"
+  ],
+  "image": "/thumbs/play-n-go/riddle-reels-a-case-of-riches.webp",
+  "related": [
+    "fire-joker",
+    "starstruck"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/riddle-reels-a-case-of-riches"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

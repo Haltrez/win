@@ -1,0 +1,62 @@
+{
+  "slug": "the-green-knight",
+  "name": "The Green Knight",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-03-04",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "multipliers",
+    "free-spins",
+    "progressive-multiplier"
+  ],
+  "themes": [
+    "fantasy",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Shield Multiplier Wild",
+      "description": "The Shield Wild can appear as a Multiplier Wild on any spin with values of 2x, 5x, 10x, 25x and 100x, multiplying wins it substitutes in."
+    },
+    {
+      "name": "Free Spins",
+      "description": "The Shield always appears as a Multiplier Wild starting at 2x, and each subsequent free spin raises it to the next value."
+    },
+    {
+      "name": "Shield Spins",
+      "description": "Two or more Special Green Knight symbols on a free spin award five Shield Spins with the triggering spin's multiplier value retained throughout."
+    }
+  ],
+  "review": "The Green Knight is a Play'n GO slot that follows Sir Gawain from King Arthur's feast to a duel at the Green Chapel, and the free demo on this page runs the full game, so you can see how the Multiplier Wild climbs before you play for money.\n\nThe Green Knight interrupts a holiday feast with a challenge, Gawain takes it up, and the quest ends in a showdown at the chapel. The page doesn't state the grid size or how wins are formed, so check the demo's paytable.\n\nThe Shield is the Wild, landing on any reel and substituting for everything except the Green Knight Scatter and the Special Green Knight symbol. On any spin it can also appear as a Multiplier Wild worth 2x, 5x, 10x, 25x or 100x, multiplying any win it substitutes in by the value shown. The page doesn't say what happens when two join the same win.\n\nIn the Free Spins the Shield always appears as a Multiplier Wild, starting at 2x, and each subsequent spin moves it up to the next value, so the longer the round runs, the more the Wild is worth. The Special Green Knight symbol replaces the ordinary Scatter here, and two or more on a free spin award five Shield Spins: the Free Spins pause, the Multiplier Wild value from the triggering spin is locked in for the whole round, and afterwards you return to the Free Spins.\n\nThe page doesn't say how the Free Spins trigger, how many spins you get, or whether Shield Spins can retrigger. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a multiplier that steps up visibly spin by spin and a bonus inside the bonus. It is a weaker fit for anyone who wants a stated spin count and a clear trigger.\n\n[Sword of Arthur](/slots/thunderkick/sword-of-arthur) is the nearest Camelot game on the site, a five-reel, 10-payline slot whose multiplier rises through the bonus, with a listed 10,000x maximum win. [Excalibur Unleashed](/slots/pragmatic-play/excalibur-unleashed) uses sticky wild multiplier reels that gain 1x per win in free spins, listed at 5,000x.\n\nThe honest downside is that the Multiplier Wild's value depends on how many free spins you have played, so an early Shield Spins trigger locks in a low multiplier.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=thegreenknight&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Shield Multiplier Wild can land on any spin with values of 2x, 5x, 10x, 25x or 100x",
+    "In Free Spins the Shield is always a Multiplier Wild and steps up a value every spin",
+    "Two or more Special Green Knight symbols award five Shield Spins with the multiplier locked in",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Page doesn't say how Free Spins trigger or how many spins they award",
+    "Grid size and win method are not stated on the official page",
+    "Early Shield Spins lock in a low multiplier value",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/the-green-knight.webp",
+  "related": [
+    "sword-of-arthur",
+    "excalibur-unleashed",
+    "rise-of-olympus",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/the-green-knight"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

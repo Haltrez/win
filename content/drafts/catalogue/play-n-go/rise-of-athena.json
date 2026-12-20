@@ -1,0 +1,63 @@
+{
+  "slug": "rise-of-athena",
+  "name": "Rise of Athena",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-11-12",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "free-spins",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Wild Multipliers",
+      "description": "Wilds land only on reels 2, 3 and 4 with a x1, x2 or x3 multiplier; several on one payline stack up to x27."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more owl Scatters award 12 Free Spins; additional spins cannot be won and the Scatter is absent during the round."
+    },
+    {
+      "name": "Sticky countdown Wilds",
+      "description": "In Free Spins Wilds stay in place, their multiplier dropping by 1 each spin until it reaches 0 and the Wild is removed."
+    }
+  ],
+  "review": "Rise of Athena is a Play'n GO slot that puts the Greek goddess of wisdom between you and her treasure, and the free demo on this page runs the full game, so you can see how the Wild multipliers stack before you play for money.\n\nPlay'n GO's page describes a 5-reel video slot with 10 fixed paylines. It doesn't state the number of rows, so the demo is the place to confirm the layout. The two special symbols are the Wild Multiplier and the owl Scatter.\n\nThe Wild appears only on reels 2, 3 and 4. It substitutes for every symbol except the Scatter and carries a multiplier of x1, x2 or x3. When more than one Wild sits on the same payline the multipliers stack, which the page says gives a maximum multiplier of x27, the result of three x3 Wilds on one line.\n\nThree or more owl Scatters award 12 Free Spins. During the round the Wilds become sticky and stay in place until their multiplier runs out: each Wild's multiplier drops by one after every spin until it reaches 0, at which point the Wild is removed. Additional free spins cannot be won and the Scatter is not present during the bonus, so 12 spins is the full length of the round. The page describes no gamble and no bonus buy.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a straightforward ten-line slot with one clear idea and who can keep track of a few countdown Wilds at once. It is a weaker fit if you want a long or re-triggerable bonus, because the free spins are fixed at 12 with no way to extend them.\n\n[Rise of Olympus](/slots/play-n-go/rise-of-olympus) is the Play'n GO sibling to compare, a 5x5 cascade game where Zeus, Hades and Poseidon modify the grid, with a stored 5,000x ceiling. [Spear of Athena](/slots/hacksaw-gaming/spear-of-athena) gives the same goddess a 6x5 respin and coin-reveal game with a listed 15,000x maximum win.\n\nThe honest downside is that the Wilds decay: a x3 Wild landing on the last free spin is worth only that one spin, and the page gives no mechanism for refreshing a multiplier once it starts counting down.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=riseofathena&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wild Multipliers of x1, x2 or x3 stack on a payline up to x27",
+    "12 Free Spins with sticky Wilds that hold until their multiplier counts down to 0",
+    "Simple 10-payline format with one clear mechanic",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Free Spins are fixed at 12 with no re-trigger and no Scatter in the bonus",
+    "Sticky Wild multipliers shrink by one every spin",
+    "Official page doesn't state the number of rows"
+  ],
+  "image": "/thumbs/play-n-go/rise-of-athena.webp",
+  "related": [
+    "rise-of-olympus",
+    "spear-of-athena",
+    "mace-of-hercules",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/rise-of-athena"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "10 paylines"
+}

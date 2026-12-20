@@ -1,0 +1,69 @@
+{
+  "slug": "prism-of-gems",
+  "name": "Prism of Gems",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-05-27",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "cascades",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins"
+  ],
+  "themes": [
+    "gems"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Reel",
+      "description": "A horizontal reel above the five vertical reels; each position's multiplier rises by one, up to 7x, when the reel beneath cascades, combining for a maximum of 343x."
+    },
+    {
+      "name": "Dynamic Payways",
+      "description": "The number of symbols on reels 2, 3 and 4 changes each spin, up to seven, and a symbol matching the Multiplier Reel splits into two for up to 3,087 ways."
+    },
+    {
+      "name": "Cascades",
+      "description": "Winning combinations are removed and new symbols cascade in, repeating while new wins keep forming."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three, four or five Scatters award 10, 15 or 20 free spins; multipliers carry over and each Scatter in the feature adds two extra spins."
+    }
+  ],
+  "review": "Prism of Gems is a Play'n GO slot built around a horizontal multiplier reel that sits above five cascading reels, and the free demo on this page runs the full game, so you can see how the multipliers climb before you play for money.\n\nThe theme is coloured gems on a glassy grid, with no story to follow. Play'n GO describes it as a 5-reel Dynamic Payways game with up to 3,087 ways to win. Winning combinations are removed, new symbols cascade in, and the process repeats while new wins form; only the highest win per symbol is paid. The page doesn't give a row count, because the number of symbols on reels 2, 3 and 4 changes from spin to spin, up to seven per reel.\n\nIf a symbol matches the symbol on the Multiplier Reel above it, it splits into two; a Wild on the Multiplier Reel splits every symbol below it. Scatters never split, and the Wild appears only on the Multiplier Reel, substituting for everything except the Scatter.\n\nEach position on the Multiplier Reel carries its own multiplier, which rises by one, up to 7x, every time the vertical reel beneath it cascades. Only wins that include symbols from the Multiplier Reel are multiplied, and the page says multipliers can combine for a maximum of 343x on a single win. Three, four or five Scatters award 10, 15 or 20 free spins. The multipliers carry into the feature and keep building until it ends, and every Scatter that lands during free spins adds two more.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like cascade games with the maths visible on screen and ways counts that change mid-spin. It is a poor fit for anyone who wants paylines and fixed symbol sizes.\n\n[Crystal Quest: Arcane Tower](/slots/thunderkick/crystal-quest-arcane-tower) is the closest gem game on the site, a six-reel 4,096-ways cascade slot with uncapped multipliers and a listed 15,000x maximum win. [Reactoonz](/slots/play-n-go/reactoonz) swaps ways for 7x7 cluster pays but shares the drop-and-refill rhythm.\n\nThe honest downside is that multipliers only touch wins that include a Multiplier Reel symbol, so a big cascade lower down can pay at face value while the 343x figure sits idle.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=prismofgems&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Multiplier Reel positions climb to 7x each and can combine for up to 343x",
+    "Symbols split when they match the Multiplier Reel, opening up to 3,087 ways",
+    "Multipliers carry into the free spins and keep building until the feature ends",
+    "Every Scatter during free spins adds two more spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Only wins that include a Multiplier Reel symbol are multiplied",
+    "Page doesn't state the row count or when base-game multipliers reset",
+    "No paylines or fixed symbol sizes, which some players find hard to read",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/prism-of-gems.webp",
+  "related": [
+    "reactoonz",
+    "crystal-quest-arcane-tower",
+    "gem-elevator",
+    "crystal-clusters"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/prism-of-gems"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Dynamic Payways (up to 3,087 ways)"
+}

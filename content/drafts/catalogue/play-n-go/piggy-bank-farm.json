@@ -1,0 +1,65 @@
+{
+  "slug": "piggy-bank-farm",
+  "name": "Piggy Bank Farm",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-12-29",
+  "releaseDatePrecision": "day",
+  "reels": "5x4",
+  "mechanics": [
+    "paylines",
+    "hold-and-win",
+    "respins",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Piggy Bank Spins",
+      "description": "A Hammer on reel 5 starts respins with 3 lives where only Piggy Banks or blanks land; banks stick and merge into mega symbols up to 5x4."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Scatters on reels 1, 3 and 5 award 8 Free Spins, re-triggerable for 3 more; Hammers can land anywhere during the round."
+    },
+    {
+      "name": "Hammer Multiplier",
+      "description": "Multiple Hammers in Free Spins apply a Multiplier of up to x10 to the Piggy Bank Spins' total, lifting the full-screen prize to up to 5000x total bet."
+    }
+  ],
+  "review": "Piggy Bank Farm is a Play'n GO slot built on sticky piggy banks that merge into bigger pigs, and the free demo on this page runs the full game, so you can see how the three lives play out before you play for money.\n\nPlay'n GO's page describes five reels, four rows and 50 paylines paying left to right. It doesn't name the regular symbols or a wild, so the demo's paytable is the place to check base-game pays.\n\nLanding the Hammer on reel 5 triggers Piggy Bank Spins, which start with 3 lives. During the feature only Piggy Bank symbols or blanks can land. Piggy Banks stick in place and can merge into mega symbols from clusters of 2x2, 3x3, 4x4 and 5x4, and a life is lost whenever a spin brings no new Piggy Bank. Spins continue until all lives are gone, and only then are the prizes revealed. From the base game, a full-screen 5x4 Mega Piggy Bank awards up to 500x total bet.\n\nScatters on reels 1, 3 and 5 trigger 8 Free Spins, re-triggerable for 3 more spins by the same Scatter pattern. In Free Spins the Hammer can land anywhere, not just on reel 5, and several Hammers at once apply a Multiplier of up to x10 to the Piggy Bank Spins' total winnings. With that multiplier the full-screen Mega Piggy Bank awards up to 5000x total bet, depending on the Multiplier at the feature trigger.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The 5000x figure is the ceiling for one feature outcome, not a stated maximum for the game.\n\nIt suits players who like hold-and-win style respins and don't mind waiting for the reveal. It is a weaker fit if you want steady small payouts, since the page describes no base-game modifier at all.\n\n[3 Lucky Monkeys Hold & Win](/slots/bgaming/3-lucky-monkeys-hold-and-win) is a 5x3 coin respin game with power-up pots and a listed 5,000x maximum win. [Lucky Bull](/slots/pragmatic-play/lucky-bull) also uses three respins on a special money grid, with a 5,000x ceiling.\n\nThe honest downside is the lives system: a feature can end after three blank spins with only a couple of small pigs on screen, and you don't learn what they were worth until it's over.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=piggybankfarm&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Sticky Piggy Banks merge into 2x2, 3x3, 4x4 and full-screen 5x4 mega symbols",
+    "Full-screen Mega Piggy Bank pays up to 500x total bet, or up to 5000x with the Free Spins multiplier",
+    "In Free Spins the Hammer can land on any reel and multiple Hammers add a Multiplier of up to x10",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Piggy Bank Spins end after three spins without a new pig, with prizes revealed only at the end",
+    "Free Spins re-trigger adds just 3 spins",
+    "Official page describes no base-game modifier or wild"
+  ],
+  "image": "/thumbs/play-n-go/piggy-bank-farm.webp",
+  "related": [
+    "3-lucky-monkeys-hold-and-win",
+    "lucky-bull",
+    "piggy-bank-gold",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/piggy-bank-farm"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "50 paylines"
+}

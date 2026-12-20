@@ -1,0 +1,63 @@
+{
+  "slug": "madame-ink",
+  "name": "Madame Ink",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-10-22",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-wilds",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Wild Ink",
+      "description": "A randomly triggered feature where any Wilds landing on the reels could spill their ink and spread to fill the reel."
+    },
+    {
+      "name": "Madame's Mystery",
+      "description": "A randomly triggered feature where the Madame Ink mystery symbol lands on the middle reel and turns into a stack of matching high-paying symbols, with other high symbols transformed to match."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Scatters trigger a choice of 12 free spins with Wild Ink, 6 with the Mystery Reel, or 3 with both features active on every spin."
+    }
+  ],
+  "review": "Madame Ink is a Play'n GO slot built around tattoo art on a 5x3 grid, and the free demo on this page runs the full game, so you can try all three free spins modes before you play for money.\n\nThe high-paying symbols are tattoo designs of a dragon, a tiger, a demon and a crane, and the low symbols are card suits in different colours. Three special symbols round out the set: an ink bottle Wild, a tattooed \"S\" Scatter and a Mystery Reel, a stacked symbol of Madame Ink herself. Play'n GO's page confirms the 5x3 layout but doesn't print a payline count, so check the demo's paytable for how line wins form.\n\nTwo features fire at random in the base game. Wild Ink can make any Wild on the reels spill its ink and spread to fill its whole reel. Madame's Mystery drops the Madame Ink mystery symbol onto the middle reel while the reels are still spinning; once they stop, it becomes a stack of one matching high-paying symbol, and Madame Ink transforms any other high-paying symbols on the reels to match that stack.\n\nThree Scatters trigger Free Spins, and you choose how to play them: 12 free spins with only Wild Ink active on every spin, 6 free spins with only the Mystery Reel active on every spin, or 3 free spins with both active on every spin. The page describes no retrigger and no multipliers, so the whole round rests on how far the spreading Wilds and matching stacks reach.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Madame Ink; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a choice at the start of a bonus and a straightforward 5x3 game with two random modifiers. Anyone who wants collect mechanics or retriggers will find it light.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the natural same-studio comparison: another 5x3 Play'n GO game whose free spins turn on one symbol filling reels, with a fixed ten spins rather than a choice. [Densho](/slots/hacksaw-gaming/densho) is another Far Eastern game built on wilds expanding to fill reels, with multipliers that Madame Ink lacks.\n\nThe honest downside is that the 3-spin option with both features is a very short round, and the page gives no retrigger to extend it.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=madameink&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Choice of 12, 6 or 3 free spins with different features active",
+    "Wild Ink can spread a Wild across its whole reel",
+    "Madame's Mystery turns the middle reel into a matching high-pay stack and converts other high symbols",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't print a payline count",
+    "No retrigger or multipliers described for the free spins",
+    "The 3-spin option is a very short round"
+  ],
+  "image": "/thumbs/play-n-go/madame-ink.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "densho",
+    "coins-of-fortune"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/madame-ink"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

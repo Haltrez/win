@@ -1,0 +1,66 @@
+{
+  "slug": "disco-diamonds",
+  "name": "Disco Diamonds",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-10-29",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "respins",
+    "multipliers",
+    "progressive-multiplier",
+    "free-spins"
+  ],
+  "themes": [
+    "music",
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Disco Re-Spin",
+      "description": "Disco Wilds convert to Special Wilds and hold for a re-spin with a x2 Multiplier; another Special Wild re-triggers it and the Multiplier rises +1 each time."
+    },
+    {
+      "name": "Bonus Wheel",
+      "description": "Three Bonus Scatters on reels one, three and five spin a wheel that awards an Instant Prize or a Free Spins feature."
+    },
+    {
+      "name": "Free Spins",
+      "description": "5, 7, 10 or 20 Free Spins with Disco Re-Spins active and the Multiplier carried between chains; no re-trigger."
+    }
+  ],
+  "review": "Disco Diamonds is a Play'n GO slot that dresses a traditional fruit machine in glitter and adds a Bonus Wheel, and the free demo on this page runs the full game, so you can see the Disco Re-Spin multiplier build before you play for money.\n\nPlay'n GO's page describes it as a classic fruit-machine style slot with 243 ways to win. It doesn't state the number of reels or rows, so the demo is the place to confirm the layout. The special symbols are the Disco Wild and the Bonus Scatter.\n\nThe base-game feature is the Disco Re-Spin. When one or more Disco Wilds land on any reel, every Wild converts to a Special Wild and a single re-spin is awarded. The Special Wilds hold while every other position spins again, and a x2 Multiplier applies to the re-spin's wins. If another Special Wild lands during the re-spin, another re-spin follows, and the Multiplier rises by +1 with every Disco Re-Spin. The page gives no upper limit for the chain.\n\nThree Bonus Scatters on reels one, three and five start the Bonus Wheel. The wheel awards either an Instant Prize, the total bet multiplied by the value shown, or a Free Spins feature. Free Spins can begin with 5, 7, 10 or 20 spins. Disco Re-Spins stay active in the bonus, and a Multiplier built in one chain carries over to the next within the same Free Spins feature. Free Spins cannot be re-triggered, and the page lists no Instant Prize values.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like classic symbols with a modern ways engine and want a respin feature that can snowball. It is a weaker fit if you want to know your bonus length in advance, since the wheel decides.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the Play'n GO fruit machine to compare, a 3x3 game whose Respin of Fire and multiplier wheel fill the same role, with a stored 800x ceiling. [Disco Party](/slots/bgaming/disco-party) is another 243-ways disco slot, a 5x3 game that lets you switch volatility, with a listed 1,500x maximum win.\n\nThe honest downside is the wheel itself: landing three Scatters doesn't mean a free spins round, because the wheel can hand you an Instant Prize instead.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=discodiamonds&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "243 ways to win on a classic fruit-machine theme",
+    "Disco Re-Spin holds Special Wilds with a x2 Multiplier that rises +1 per chained re-spin",
+    "Bonus Wheel awards an Instant Prize or 5, 7, 10 or 20 Free Spins",
+    "Re-Spin Multiplier carries between Disco Re-Spin chains inside Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Bonus Wheel can give an Instant Prize instead of Free Spins",
+    "Free Spins cannot be re-triggered",
+    "Official page doesn't state the reel layout or the Instant Prize values"
+  ],
+  "image": "/thumbs/play-n-go/disco-diamonds.webp",
+  "related": [
+    "fire-joker",
+    "disco-party",
+    "disco-777",
+    "dj-fever"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/disco-diamonds"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "243 ways"
+}

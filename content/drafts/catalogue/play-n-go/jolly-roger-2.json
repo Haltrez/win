@@ -1,0 +1,67 @@
+{
+  "slug": "jolly-roger-2",
+  "name": "Jolly Roger 2",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2020-08-27",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "pirates",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Sea Compass",
+      "description": "A multiplier reel that can activate on any spin and award a random multiplier of up to 10x."
+    },
+    {
+      "name": "Bonus Quest",
+      "description": "Three Red Roger symbols let you pick treasure scrolls, and three matching scrolls choose your quest."
+    },
+    {
+      "name": "Freebooter Spins",
+      "description": "You start with three lives and battle armadas on a 3x3 grid; wins stack a reel with Wilds and armada wins apply symbol upgrades, Wilds or synchronised reels."
+    },
+    {
+      "name": "Treasure Map Hunt",
+      "description": "Ten free spins where collecting four map pieces applies a modifier to the rest of the round and awards extra spins."
+    }
+  ],
+  "review": "Jolly Roger 2 is a Play'n GO slot that brings the pirate legend Red Roger back on a 5x3 grid, and the free demo on this page runs the full game, so you can try each of his quests before you play for money.\n\nPlay'n GO calls it the sequel to its 2012 game Jolly Roger. Red Roger is the Scatter and lands on reels 1, 3 and 5. The page confirms the 5x3 layout but doesn't print a payline count.\n\nThe Sea Compass is a multiplier reel that can activate on any spin. The official sentence is garbled, but it describes a random multiplier of up to 10x on featured wins.\n\nThree Red Roger symbols trigger the Bonus Quest. You pick treasure scrolls, and three matching scrolls set your quest. The page says there are four quests but describes three. Bottle of Rum offers five bottles: a good bottle puts a stack of Wilds on a reel and lets you pick again, a poisonous one ends the feature. Freebooter Spins gives you three lives and a random opponent. A merchant ship is an automatic win; an armada from England, Portugal or the Netherlands means a best-of-three battle on a 3x3 grid, won by the side with more symbols. Winning restores a life and, like beating a merchant ship, stacks one reel with Wilds. Losing costs a life but still modifies the reels: the British upgrade high symbols, the Portuguese turn one or two symbols Wild, and the Dutch synchronise three reels.\n\nTreasure Map Hunt awards ten free spins. Collecting four map pieces applies a modifier to the remaining spins, either the Sea Compass wheel or a symbol upgrade, and adds spins: two for each of the first six maps, five for the seventh.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win for Jolly Roger 2; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy pick-your-path bonuses with some theatre. Players who prefer one straightforward free spins round may find the quest menu fiddly.\n\n[1429 Uncharted Seas](/slots/thunderkick/1429-uncharted-seas) is a calmer nautical slot with expanding wilds and free spins on 25 paylines. [Pirate Gold](/slots/pragmatic-play/pirate-gold) is a 5x4 pirate game built on money-bag respins.\n\nThe honest downside is that the official page promises four quests and explains only three, so the demo is the only place to find the fourth.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=jollyroger2&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three described quests with very different mechanics",
+    "Treasure Map Hunt starts with ten free spins and adds more for each completed map",
+    "Sea Compass multiplier of up to 10x can land on any spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page lists four quests but describes only three",
+    "Official page doesn't print a payline count",
+    "Freebooter Spins can end quickly if you lose three battles"
+  ],
+  "image": "/thumbs/play-n-go/jolly-roger-2.webp",
+  "related": [
+    "1429-uncharted-seas",
+    "pirate-gold",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/jolly-roger-2"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

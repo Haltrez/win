@@ -1,0 +1,68 @@
+{
+  "slug": "fire-toad",
+  "name": "Fire Toad",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-04-08",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Firefly Scatter Wild",
+      "description": "The Firefly Scatter also functions as the Wild and substitutes for all symbols."
+    },
+    {
+      "name": "Toad Upgrade",
+      "description": "When exactly two Scatters land, a Toad symbol is chosen at random and all smaller Toads upgrade to it before the payout is calculated."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three, four or five Scatters award 9, 12 or 15 free spins, starting with the smallest Toad already upgraded one size."
+    },
+    {
+      "name": "Unlimited Retriggers",
+      "description": "Three, four or five Scatters in the feature add 3, 4 or 5 extra spins and upgrade the smallest available Toad one size, until all Toads are the biggest."
+    }
+  ],
+  "review": "Fire Toad is a Play'n GO slot where the toads on the reels grow in size and value, and the free demo on this page runs the full game, so you can see the upgrade feature before you play for money.\n\nThe setting is a tropical pond: the page describes five Toad symbols of different sizes and four Hawaiian-themed card suits, with the biggest Toad the top payer and the smallest tadpole the cheapest. Play'n GO lists it as a 5-reel video slot with 1,024 payways but doesn't state the row count, so check the demo's paytable.\n\nThe Firefly is both the Scatter and the Wild, substituting for all symbols. Land exactly two Fireflies and one Toad symbol is chosen at random; every smaller Toad on the reels upgrades to the chosen one, and the payout is calculated after the upgrade. The page is careful to say this does not always produce a win.\n\nThree, four or five Scatters award 9, 12 or 15 free spins. The round begins with the smallest Toad already upgraded one size. Retriggers are unlimited: three, four or five Scatters during the feature add 3, 4 or 5 extra spins, and on each retrigger the smallest available Toad upgrades another size until every Toad is the biggest. There is no multiplier anywhere in the description; the bonus's power comes from the shrinking symbol set.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. It also gives no symbol values.\n\nIt suits players who like ways games with a simple, visible progression in the bonus. It is a weaker fit for anyone who wants multipliers, picks or a second bonus mode.\n\n[Tiny Toads](/slots/pragmatic-play/tiny-toads) is the closest amphibian on the site: a payline game where insects raise their matching toad's value and three scatters award nine free spins, with a listed 4,000x maximum win. [Dragon Horn](/slots/thunderkick/dragon-horn) is a plainer 243-ways comparison with free spins and a listed 8,282x cap.\n\nThe honest downside is that the upgrade fires only when exactly two Fireflies land, so the base-game feature and the free spins trigger compete for the same symbol, and the page gives no sense of how the two outcomes compare in value.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=firetoad&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "1,024 payways across five reels",
+    "Exactly two Scatters upgrade all smaller Toads to a randomly chosen size",
+    "9 to 15 free spins with unlimited retriggers that each upgrade the smallest Toad",
+    "Firefly is both Scatter and Wild",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No multipliers anywhere in the game description",
+    "Row count and symbol values are not stated on the official page",
+    "The two-Scatter upgrade does not always produce a win",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/fire-toad.webp",
+  "related": [
+    "tiny-toads",
+    "frog-grog",
+    "dragon-horn",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/fire-toad"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "1,024 ways"
+}

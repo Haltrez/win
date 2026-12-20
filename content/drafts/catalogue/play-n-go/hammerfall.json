@@ -1,0 +1,70 @@
+{
+  "slug": "hammerfall",
+  "name": "HammerFall",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2021-05-06",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "multipliers",
+    "sticky-wilds",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "music",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Super Tiles and Lightning Wilds",
+      "description": "Super Tiles are highlighted at random behind the grid each spin; a win on one awards a Lightning Wild that stays on the grid with a random Win Multiplier of up to 3x."
+    },
+    {
+      "name": "Hammer Meter and Song Features",
+      "description": "25 winning symbols fully charge the meter and trigger a Song Feature tied to one of three Worlds, each with its own effect."
+    },
+    {
+      "name": "Hammer High",
+      "description": "Overcharging the meter to 50 winning symbols triggers a free round where all three Song Features are unlocked in succession before the next World."
+    },
+    {
+      "name": "Destruction Features",
+      "description": "One of four features may trigger on a random non-winning spin, destroying or transforming symbols to create a match."
+    }
+  ],
+  "review": "HammerFall is a Play'n GO slot built around the heavy metal band of the same name and its hammer-wielding mascot Hector, and the free demo on this page runs the full game, so you can hear the soundtrack and test the grid before you play for money.\n\nThe setting is a forest road to a gargoyle-guarded castle, with the band's tracks underneath. Wins come from clusters of five or more matching symbols, which are removed so new ones cascade in until no more wins form. The page never states the grid dimensions, so check the demo's info screen.\n\nOn every spin, including during features, Super Tiles are highlighted at random behind the grid. Win on one and you receive a Lightning Wild, which stays on the grid and can carry a random Win Multiplier of up to 3x on top of the wins it helps form. Winning symbols also charge the Hammer Meter. At 25 symbols it triggers a Song Feature tied to one of three Worlds: Twilight Princess adds a Mega Wild, Second to None turns all high-paying symbols into one matching high-pay, and And Yet I Smile destroys every low-paying symbol. Once a Song moves you to the next World. Overcharging it to 50 triggers Hammer High, a free round where all three Song Features fire in succession before you move on.\n\nFour Destruction Features (Never Forgive, Never Forget; Bring It; One Against the World; Chain of Command) can trigger on non-winning spins, each destroying or transforming symbols to set up a match. No free spins round is described, and the page gives no values for the Mega Wild or the Worlds.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits metal fans and players who like meter-driven grid games. It is a weaker fit for anyone who wants a conventional free spins bonus.\n\nPlay'n GO's [Reactoonz](/slots/play-n-go/reactoonz) is the closest relative: a 7x7 cluster game where wins charge Gargantoon instead of a hammer, with a listed 4,570x maximum win. [Snoop Dogg Dollars](/slots/bgaming/snoop-dogg-dollars) is another music-licensed cluster cascade slot, with sticky 10x wilds and a listed 10,000x cap.\n\nThe honest downside is that the page lists many named features without saying what any of them pay, so you rely on the demo to learn what a World change is worth.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=hammerfall&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Cluster pays with cascades that continue until no more wins form",
+    "Super Tiles hand out Lightning Wilds with Win Multipliers of up to 3x",
+    "Hammer Meter triggers a Song Feature at 25 symbols and Hammer High at 50",
+    "Four Destruction Features can fire on non-winning spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins round is described on the official page",
+    "Grid dimensions are not stated",
+    "Page names many features without saying what any of them pay",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/hammerfall.webp",
+  "related": [
+    "reactoonz",
+    "snoop-dogg-dollars",
+    "moon-princess",
+    "crystal-clusters"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/hammerfall"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}
