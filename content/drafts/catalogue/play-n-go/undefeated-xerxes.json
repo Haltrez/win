@@ -1,0 +1,68 @@
+{
+  "slug": "undefeated-xerxes",
+  "name": "Undefeated Xerxes",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-02-22",
+  "releaseDatePrecision": "day",
+  "reels": "5x4",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "sticky-wilds",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Wild Frames",
+      "description": "Three to five frames can appear at random before the reels stop, making any symbol inside them a Wild, with upgraded frames carrying Wild Multipliers."
+    },
+    {
+      "name": "Two-Reel Scatters",
+      "description": "A base-game feature can place two Scatter symbols on the first two reels, raising the chance of triggering Free Spins."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Scatters award 10 Free Spins in which a Wild Frame locks onto every position where a Wild lands."
+    },
+    {
+      "name": "The Tenth Free Spin",
+      "description": "On the last spin every framed position turns Wild, upgraded frames get random multipliers, and a Hero Symbol brings a x25 multiplier."
+    }
+  ],
+  "review": "Undefeated Xerxes is a Play'n GO slot that puts you beside Leonidas and his 300 Spartans at the pass of Thermopylae, and the free demo on this page runs the full game, so you can see the Wild Frames before you play for money.\n\nThe page says you spin 5x4 reels to create winning combinations of symbols. It doesn't state the number of paylines, so check the demo's paytable.\n\nWild Frames are the base-game modifier. Before the reels stop, three to five frames can appear at random, and any symbol landing inside a frame acts as a Wild. Frames also have a chance of being upgraded, burning with green fire, and upgraded frames are filled with Wild Multipliers. A second base-game feature can place two Scatter symbols on the first two reels, which the page says gives a much higher chance of reaching Free Spins; we describe it rather than quote its official name.\n\nThree Scatters award 10 Free Spins. After each spin a Wild Frame appears on any position holding a Wild Symbol and locks there, keeping that space Wild for the rest of the round; a Wild landing in an existing frame upgrades it. The tenth spin is the set piece: before the reels stop, every framed position turns Wild, each upgraded frame receives a random multiplier, and a Hero Symbol landing during this spin brings a x25 multiplier.\n\nThe page doesn't give the multiplier values on upgraded frames, doesn't say whether the round can be retriggered, and says nothing about a bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a bonus that builds towards one big final spin, and anyone who enjoys sticky-wild rounds. It is less suited to players who want steady payouts across all ten spins.\n\n[Eye of Spartacus](/slots/pragmatic-play/eye-of-spartacus) is the closest ancient-warfare match, a 5x5 game with expanding multiplier wilds listed here at a 10,000x maximum win. [Legion X](/slots/nolimit-city/legion-x) fields a different ancient army on 5x3 reels with Nolimit City's heavier mechanics.\n\nThe honest downside is how back-loaded the bonus is: nine of the ten free spins are mostly about placing frames, so a round with few Wilds has little to transform on the tenth.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=undefeatedxerxes&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Three to five random Wild Frames on base-game spins",
+    "Frames lock in place during Free Spins and upgrade when a Wild lands in them",
+    "Tenth free spin turns every framed position Wild with random multipliers",
+    "Hero Symbol on the final spin brings a x25 multiplier",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Most of the bonus value is saved for the final spin",
+    "Upgraded frame multiplier values are not stated",
+    "No retrigger or bonus buy mentioned"
+  ],
+  "image": "/thumbs/play-n-go/undefeated-xerxes.webp",
+  "related": [
+    "eye-of-spartacus",
+    "legion-x",
+    "book-of-dead",
+    "rise-of-olympus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/undefeated-xerxes"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

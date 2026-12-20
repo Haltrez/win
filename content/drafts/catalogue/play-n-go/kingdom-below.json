@@ -1,0 +1,66 @@
+{
+  "slug": "kingdom-below",
+  "name": "Kingdom Below",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-09-26",
+  "releaseDatePrecision": "day",
+  "reels": "5x4",
+  "mechanics": [
+    "free-spins",
+    "money-collect",
+    "multipliers"
+  ],
+  "themes": [
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Grab Feature",
+      "description": "The Beast collects all Grab Symbols on the reel below, adding their value to your winnings, and can also grab Scatters."
+    },
+    {
+      "name": "Slide n Grab",
+      "description": "The Beast crosses each reel collecting all Grab Symbols, and the total is multiplied by the number of reels where Grab Symbols were collected."
+    },
+    {
+      "name": "Free Spins",
+      "description": "3 or more Scatters award 10 Free Spins, with modifier multipliers applied to Grab Symbols and an extra modifier pick every two steps along the trail."
+    },
+    {
+      "name": "Pick a Fire",
+      "description": "Before Free Spins you choose a fireball that carries Modifiers such as additional Free Spins, increased multipliers or the removal of lower-paying symbols."
+    }
+  ],
+  "review": "Kingdom Below is a Play'n GO slot set in the depths of Hell, where a devil called Ignis rules and a Beast snatches prize symbols off the reels, and the free demo on this page runs the full game, so you can see the Grab features before you play for money.\n\nThe game uses a 5x4 grid. The page doesn't say whether wins pay on lines or ways, so check the demo's paytable. What it does describe is the Grab Feature: the Beast swoops in and collects all Grab Symbols on the reel below him, adding their value directly to your winnings. He might also snatch a Grab Symbol \"from Below\" and pay the instant prize shown on it, and he can grab Scatters too.\n\nSlide n Grab is the bigger version. When it triggers, the Beast makes his way across each reel collecting all Grab Symbols, and the total is multiplied by the number of reels where Grab Symbols were collected. The page doesn't say what sets it off.\n\nLand 3 or more Scatter symbols for 10 Free Spins. Before they begin, Pick a Fire asks you to choose a fireball that carries special Modifiers into the round, such as additional Free Spins, increased multipliers or the removal of lower-paying symbols. During the round, modifier multipliers are automatically applied to Grab Symbols, and you progress along a fiery trail, with every two steps awarding an additional modifier pick.\n\nThe page doesn't say what moves you along the trail, how large the multipliers get or what Grab Symbols are worth. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like collect-style games in which a character gathers prize symbols, with a bonus that layers modifiers on top. It is a weaker fit for anyone who wants a plain line slot.\n\n[Hounds of Hell](/slots/hacksaw-gaming/hounds-of-hell) is the nearest thing on the site: another underworld game, where Hellhound multipliers are collected into reel totals. From Play'n GO, [Legacy of Dead](/slots/play-n-go/legacy-of-dead) is a much plainer alternative, with ten paylines and expanding symbols in its free spins.\n\nThe honest downside is how much rests on things the page keeps to itself: your fireball pick decides which Modifiers you carry, and none of the values behind the Grab Symbols are published.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=kingdombelow&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Beast collects all Grab Symbols on the reel below and can grab Scatters too",
+    "Slide n Grab multiplies the total by the number of reels collected from",
+    "Pick a Fire lets you choose a fireball of Modifiers before the 10 Free Spins",
+    "Every two steps on the Free Spins trail award another modifier pick",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't say what triggers Slide n Grab",
+    "Grab Symbol values and multiplier sizes are not stated",
+    "Page doesn't say whether wins pay on lines or ways",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/kingdom-below.webp",
+  "related": [
+    "legacy-of-dead",
+    "hounds-of-hell",
+    "red-rascal"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/kingdom-below"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

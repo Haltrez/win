@@ -1,0 +1,66 @@
+{
+  "slug": "ruff-heist",
+  "name": "Ruff Heist",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-10-19",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "money-collect",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "dogs",
+    "crime"
+  ],
+  "features": [
+    {
+      "name": "Dog Collect",
+      "description": "A Dog Collect symbol on reel five instantly collects every Diamond Cash symbol, each carrying a Multiplier value added to the spin's winnings."
+    },
+    {
+      "name": "Ruff Crew Abilities",
+      "description": "T-Bone upgrades all prizes, Badge has a prize-collecting power-up and Archie's upgrade can collect up to five times over."
+    },
+    {
+      "name": "Free Spins Trail",
+      "description": "Each Dog Collect symbol advances the trail and every fourth one awards 10 free spins."
+    },
+    {
+      "name": "Cash Vault",
+      "description": "A random cash value is added on every spin and the vault pays once the trail is complete and the free spins are used up."
+    }
+  ],
+  "review": "Ruff Heist is a Play'n GO slot about a crew of dogs robbing Fat Cat's diamond stash, and the free demo on this page runs the full game, so you can watch a Dog Collect symbol sweep the diamonds before you play for money.\n\nThe official page says that landing three or more Treat Rune, Diamond or Dog symbols secures a standard win. It doesn't state the grid size or whether wins pay on lines or ways, so check the demo's paytable.\n\nThe collect mechanic is the core. Diamond Cash symbols each carry a Multiplier value. When a Dog Collect symbol lands on reel five, every Diamond Cash symbol on the reels is collected at once and its value is added to the spin's winnings. Each dog adds a twist: T-Bone can upgrade all of the prizes on screen, Badge has a prize-collecting power-up, and Archie has an upgrade feature that the page says can collect up to five times over.\n\nFree Spins are earned rather than triggered by scatters. Every Dog Collect symbol that lands moves the Free Spins Trail along, and every fourth one awards 10 free spins. Alongside the trail runs the Cash Vault, which has a random cash value added to it on every spin. The vault is paid once the trail is complete and the free spins have run out; if the trail finishes before the spins do, the vault keeps growing until the last free spin is used.\n\nThe page doesn't give the range of Diamond Cash values, the number of steps on the trail, or exactly how each dog's power is triggered. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like collect-style games where progress toward the bonus is visible on a trail. It is a weaker fit for anyone who wants a classic scatter trigger and a fixed bonus structure.\n\n[The Dog House](/slots/pragmatic-play/the-dog-house) is the best-known dog slot, a 20-line game with multiplier wilds that turn sticky in its free spins. [Golden Retriever](/slots/pragmatic-play/golden-retriever) is the closer mechanical match, a money-collect game where wilds gather dog-bowl cash values during the bonus.\n\nThe honest downside is the dependence on reel five: a screen of Diamond Cash symbols is worth nothing unless a Dog Collect symbol lands on that one reel.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=ruffheist&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Dog Collect on reel five gathers every Diamond Cash value on screen at once",
+    "Three dog powers upgrade prizes, boost collects or collect up to five times over",
+    "Free Spins Trail awards 10 free spins for every fourth Dog Collect symbol",
+    "Cash Vault grows on every spin and pays out at the end of the trail",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Collects only happen when a Dog Collect symbol lands on reel five",
+    "Official page doesn't state the grid size, paylines or trail length",
+    "Diamond Cash value range is not given",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/ruff-heist.webp",
+  "related": [
+    "the-dog-house",
+    "golden-retriever",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/ruff-heist"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

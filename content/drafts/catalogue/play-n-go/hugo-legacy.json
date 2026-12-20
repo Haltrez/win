@@ -1,0 +1,63 @@
+{
+  "slug": "hugo-legacy",
+  "name": "Hugo Legacy",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-08-10",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "free-spins",
+    "reel-modifiers",
+    "gamble"
+  ],
+  "themes": [
+    "adventure",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Charge Feature",
+      "description": "When Hugo collects 15 Charges one of five features fires: five to eight Wilds, two to five symbol upgrades, Scylla's protected Wilds, Fernando's Wild morph or Jean Paul's duplicated symbols."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Five Free Spin tiers are unlocked by gathering 35 to 50 Scylla and Don Croco symbols, with more rewards as you collect further."
+    },
+    {
+      "name": "Gamble",
+      "description": "In Free Spins you can gamble your winnings for the chance of more or keep what you have."
+    }
+  ],
+  "review": "Hugo Legacy is a Play'n GO grid slot that marks 30 years of the Scandinavian TV troll with a cast reunion, and the free demo on this page runs the full game, so you can watch a Charge feature fire before you play for money.\n\nHugo, his wife Hugoline, friends Fernando the Toucan and Jean Paul the Chimpanzee and villains Scylla the Witch and Don Croco all return, with a live orchestral soundtrack. Wins come from clearing the grid of Dynamite, Legacy Cap, Gold, Key, Diamond or Character symbols. The official page doesn't state the grid size or the cluster size needed, so check the demo's paytable.\n\nThe Charge feature is the main base-game event. Hugo collects Charges, and when 15 have been gathered one of five features is chosen at random: five to eight Wilds are added to the grid; two to five low-paying symbols are upgraded to high-paying ones; Scylla protects one or two Wilds and destroys the other symbols; Fernando morphs one symbol type into Wilds; or Jean Paul captures symbols and duplicates them to build clusters.\n\nFree Spins have five tiers, unlocked by gathering 35 to 50 Scylla and Don Croco symbols, with more rewards unlocked as you collect further. Once in Free Spins you can gamble your winnings for the chance of more, or keep what you have. That is all the page says about either: no spin counts, no description of what the tiers change and no odds for the gamble.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits fans of the Hugo games and players who like character-led grid modifiers. It is a weaker fit for anyone who wants a clearly explained bonus, since the free spins are the least documented part of the page.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the obvious Play'n GO comparison, a 7x7 cluster grid with a charging meter that unleashes the Gargantoon; the site lists it with a 4,570x maximum win. [Rise of Olympus](/slots/play-n-go/rise-of-olympus) uses three god powers as grid modifiers on a 5x5 board.\n\nThe honest downside is the collection grind: 35 to 50 character symbols for the free spins and 15 Charges for a random feature means much of the game is spent filling meters.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=hugolegacy&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Five Charge features add Wilds, upgrade symbols, protect Wilds, morph a symbol type or duplicate symbols",
+    "Five Free Spins tiers unlocked by collecting Scylla and Don Croco symbols",
+    "Optional gamble on free spins winnings",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free Spins need 35 to 50 character symbols to unlock",
+    "Official page doesn't state the grid size, spin counts or what the tiers change",
+    "Charge feature is picked at random, not chosen",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/hugo-legacy.webp",
+  "related": [
+    "reactoonz",
+    "rise-of-olympus",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/hugo-legacy"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "viking-runecraft-100",
+  "name": "Viking Runecraft 100",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-12-14",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cascades",
+    "progressive-multiplier",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Win Multiplier",
+      "description": "Winning combinations are removed and the symbols drop; every new drop raises the Win Multiplier, and a three-symbol win leaves a Rune Wild in its middle position."
+    },
+    {
+      "name": "God Power",
+      "description": "On non-winning spins Thunder transforms a set of symbols, Magic adds one or two Wilds, or Vision eliminates two sets, with the active god rotating Thor, Freya, Heimdall."
+    },
+    {
+      "name": "Ragnarök",
+      "description": "Wins of God symbols or Wilds fill a three-section meter; a full meter lets you choose a god for Free Spins, where the Win Multiplier can reach x100 and refilling the meter adds spins."
+    }
+  ],
+  "review": "Viking Runecraft 100 is a Play'n GO slot that brings Thor, Freya and Heimdall back to defend Asgard on a cascading grid, and the free demo on this page runs the full game, so you can see the God Powers fire before you play for money.\n\nThe page says wins come from three or more matching symbols in a row, horizontally or vertically, with no paylines. It doesn't state the grid size, so take that from the demo. When a combination wins it is removed, the remaining symbols drop down and may form new wins. Each new drop increases the Win Multiplier, and a winning combination of exactly three symbols leaves a Rune Wild in its middle position.\n\nThe God Power can trigger at random on non-winning spins, and the god shown on screen acts. Thunder transforms one set of symbols into another symbol. Magic adds one or two Wild symbols. Vision eliminates two sets of symbols. A god is chosen at random at the start, the order runs Thor, Freya, Heimdall, and the active god changes each time the power is used.\n\nRagnarök is the bonus. Winning combinations of God symbols or Wilds fill a three-section meter, and when it is full you choose a god to trigger Free Spins, with that god's power activating on every non-winning spin. The Win Multiplier can rise to x100, filling the meter again grants additional spins, and clearing the whole grid outside Ragnarök pays x50 the total bet.\n\nThe page doesn't print the grid size, the starting number of free spins, how the multiplier steps up or anything about a bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who liked the original Viking Runecraft or the studio's princess grids. It is a poor fit for anyone who wants a quick scatter bonus, since the round is earned by filling a meter.\n\n[Moon Princess](/slots/play-n-go/moon-princess) uses the same three-in-a-row grid logic with princesses in place of gods, listed here with a 5,000x maximum win. [Thor Hammer Time](/slots/nolimit-city/thor) takes the Norse theme to 5x3 reels with a nudging Thor and respins.\n\nThe honest downside is the unstated grid: for a game whose whole appeal is the board, the official page never tells you how big it is.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=vikingrunecraft100&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Win Multiplier rises with every drop and can reach x100",
+    "Three God Powers act on non-winning spins",
+    "Choose your god for the Ragnarök Free Spins",
+    "Clearing the grid pays x50 the total bet",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Grid size is not stated on the official page",
+    "Free Spins need a three-section meter filled with God symbol or Wild wins",
+    "Starting spin count not stated"
+  ],
+  "image": "/thumbs/play-n-go/viking-runecraft-100.webp",
+  "related": [
+    "moon-princess",
+    "rise-of-olympus",
+    "thor",
+    "reactoonz"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/viking-runecraft-100"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "midnight-gold",
+  "name": "Midnight Gold",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-01-02",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "money-collect",
+    "free-spins",
+    "multipliers",
+    "respins",
+    "walking-wilds"
+  ],
+  "themes": [
+    "crime",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "The Deliver Feature",
+      "description": "A Deliver symbol on reel 5 awards all Cash symbols in view: Cash Bags of x2 to x15 the total bet and Treasure Chests on reel one of up to x250."
+    },
+    {
+      "name": "Mystery Instant Wins",
+      "description": "At random, Scatter symbols may reveal mystery instant wins with multipliers from x5 to x20."
+    },
+    {
+      "name": "Free Spins Choice",
+      "description": "Scatters on reels one, three and five offer ten Free Spins with Stacked Wilds or ten with Roaming Wilds, and each new Wild adds a spin."
+    },
+    {
+      "name": "Super Free Spins",
+      "description": "Scatters on reels one and three plus a gold Scatter on reel 5 start Super Free Spins with a Wild Multiplier on every spin."
+    }
+  ],
+  "review": "Midnight Gold is a Play'n GO slot that brings back the duo from Highway Legends for a night ride after a treasure trove, and the free demo on this page runs the full game, so you can try both Free Spins choices before you play for money.\n\nThe page doesn't state the grid or how regular wins pay. The base game centres on the Deliver Feature. A Deliver symbol lands only on reel 5 and awards all Cash symbols in view. Cash Bag symbols carry x2 to x15 the total bet, and Treasure Chest symbols on reel one are worth as much as x250. If a Treasure Chest lands without a Deliver symbol, reel five re-spins. Scatter symbols may also reveal Mystery Instant Wins of x5 to x20 at random.\n\nScatters on reels one, three and five trigger a Free Spins Choice. Stacked Wilds gives ten Free Spins in which any Wild becomes a Stacked Wild spanning three positions. Roaming Wilds also gives ten Free Spins, but Wilds hold over for the next spin and move to random positions. In either mode each new Wild that lands awards an additional spin, and a Wild Multiplier may randomly activate on any spin, multiplying Wilds by x2, x3 or higher while wins without Wilds stay unaffected. Scatters on reels one and three plus a special gold Scatter on reel 5 trigger Super Free Spins, where a Wild Multiplier is active on every spin.\n\nThe page doesn't say how high the Wild Multiplier goes. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The x250 is a single Treasure Chest value, not a ceiling for the game.\n\nIt suits players who like cash-collect games and want a say in how the bonus plays. It is a weaker fit for anyone who dislikes waiting on one reel.\n\n[Cash Patrol](/slots/pragmatic-play/cash-patrol) from Pragmatic Play is a 5x3 cops-and-robbers game where police collect symbols gather cash values, the same idea as the Deliver symbol. [Mystery Heist](/slots/bgaming/mystery-heist) from BGaming pays on 243 ways and locks Sticky Mystery Prizes on the reels during its free spins.\n\nThe honest downside is that the cash side depends on a single position: Cash Bags and Treasure Chests are awarded only when a Deliver symbol lands on reel 5.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=midnightgold&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Deliver symbol on reel 5 awards all Cash symbols in view",
+    "Treasure Chest on reel one without a Deliver symbol gets a re-spin of reel five",
+    "Choice between Stacked Wilds and Roaming Wilds, ten Free Spins each",
+    "Each new Wild in Free Spins awards an additional spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Cash symbols are awarded only when a Deliver symbol lands on reel 5",
+    "Top value of the Wild Multiplier is not stated",
+    "Official page doesn't state the grid size or win type",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/midnight-gold.webp",
+  "related": [
+    "cash-patrol",
+    "mystery-heist",
+    "crazy-bounty"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/midnight-gold"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

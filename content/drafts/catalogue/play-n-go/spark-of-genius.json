@@ -1,0 +1,62 @@
+{
+  "slug": "spark-of-genius",
+  "name": "Spark of Genius",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-05-16",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "multipliers",
+    "free-spins",
+    "progressive-multiplier",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "sci-fi",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Abilities Charge",
+      "description": "Gathering 15 or 25 winning symbols unlocks the schematics of Tess or Maynard, the abilities that lead to the bonus round."
+    },
+    {
+      "name": "Tess Jačova's Innovations",
+      "description": "Gyrota rotates three to seven symbols, Dynamo adds up to six special symbols that connect from all four sides, and Free Energy Spin builds an incremental Win Multiplier."
+    },
+    {
+      "name": "Maynard Woodrow's Innovations",
+      "description": "Relay obliterates random symbols, Overload adds up to six symbols that dismantle their neighbours, and Empire Energy Spin uses a 2x2 connector with up to 35 Free Spins."
+    }
+  ],
+  "review": "Spark of Genius is a Play'n GO slot about a duel between two inventors at the dawn of the electric age, and the free demo on this page runs the full game, so you can see the ability meters charge before you play for money.\n\nPlay'n GO files it as a Grid Slot on a circuit board. The official page never states the grid size or the rule for forming a win, so check the demo's paytable. What it does describe is a charging system: as winning symbols accumulate, 15 or 25 of them unlock the schematics of Tess Jačova or Maynard Woodrow, and the abilities lead to the bonus round.\n\nTess's Gyrota rotates three to seven symbols into new positions. Dynamo puts up to six special symbols on the grid that connect from all four sides. Free Energy Spin is her bonus: the abilities unfold one by one and build a Win Multiplier that grows with each successive win.\n\nMaynard's Relay obliterates randomly selected symbols to clear space. Overload adds up to six special symbols that dismantle the symbols around them. Empire Energy Spin is his bonus: a 2x2 connector lights a pathway, the Win Multiplier surges with each connection, and the page says it can reach up to 35 Free Spins.\n\nSome official wording is unclear: the lines \"players can net up to 15 Wins\" for Relay and \"wins can balloon to 25\" for Overload read like garbled references to the 15 and 25 winning-symbol thresholds, so we don't treat them as win figures. The page also doesn't say how many spins Free Energy Spin awards or whether a bonus buy exists. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like grid slots where two feature sets compete and the bonus is earned through play rather than scatters. It is a weaker fit for anyone who wants clear, published rules before spinning.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the obvious Play'n GO comparison, a cluster grid where wins charge a creature that fires off features, listed here with a 4,570x maximum win. [Tesla Jolt](/slots/nolimit-city/tesla-jolt) shares the inventor theme on plain 5x3 reels.\n\nThe honest downside is the opacity: the page leaves the grid, the win rule and most of the numbers unstated, so you learn the game by playing it.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=sparkofgenius&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Two full ability sets, Tess's and Maynard's, each with its own bonus spin",
+    "Empire Energy Spin can reach up to 35 Free Spins",
+    "Win Multiplier grows with each successive win in Free Energy Spin",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Grid size and win rule are not stated on the official page",
+    "Parts of the official feature text are garbled",
+    "No scatter trigger; the bonus depends on charging 15 or 25 winning symbols"
+  ],
+  "image": "/thumbs/play-n-go/spark-of-genius.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "tesla-jolt"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/spark-of-genius"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

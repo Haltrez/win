@@ -1,0 +1,72 @@
+{
+  "slug": "raging-rex-3",
+  "name": "Raging Rex 3",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-10-12",
+  "releaseDatePrecision": "day",
+  "reels": "6x4",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "respins",
+    "walking-wilds",
+    "sticky-wilds",
+    "multipliers",
+    "hold-and-win"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Re-Spins",
+      "description": "The Rex lands as a Stacked Wild and awards five Re-Spins from reel six down to one from reel two, walking left each spin."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three to six Scatters award seven, nine, 11 or 13 free spins and a choice of Feeding Frenzy, Hatchling Mania or Survival."
+    },
+    {
+      "name": "Hatchling Mania",
+      "description": "Sticky hatchling Wilds drop in and walk reel to reel, each with a chance of a x2 or x3 Multiplier."
+    },
+    {
+      "name": "Survival",
+      "description": "A Hold n Win style board of 12 reels around a 2x2 Rex collector, with 3 lives, cash symbols, a blocker and a Bone Meter that upgrades values."
+    }
+  ],
+  "review": "Raging Rex 3 is a Play'n GO slot that brings the Cretaceous queen and her hatchlings back, and the free demo on this page runs the full game, so you can try all three free spins modes before you play for money.\n\nThe game uses 6x4 reels with 4,096 ways to win, and matching symbols pay from left to right.\n\nRe-Spins trigger when the Rex stomps onto the reels, with the landing reel setting the count: five from reel six, down to one from reel two. She is a Stacked Wild, substituting for everything except Scatters, and moves one reel left each spin. A sticky Rex Hatchling Wild can also join her during a Re-Spin.\n\nThree to six Scatters trigger Free Spins with seven, nine, 11 or 13 spins, then you choose one of three modes. In Feeding Frenzy the Rex stays for the whole round, walking to a new reel each spin; one dinosaur symbol is chosen as prey, each reel she enters holding it fills the Frenzy Meter by a step, and the Rex symbol receives a multiplier based on how full the meter got. The meter resets every spin; hatchling Wilds here are not sticky. In Hatchling Mania there is no mother Rex: sticky hatchling Wilds walk reel to reel, each with a chance of a x2 or x3 Multiplier. Survival is a Hold n Win style board of 12 reels around a 2x2 Rex collector: you start with 3 lives, each spin costs one, every paying symbol resets your lives, the Bone Meter upgrades symbol values, and four of the five symbols carry cash values with the fifth a blocker.\n\nThe page doesn't give the Feeding Frenzy multiplier range or the Survival symbol values. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like choosing their bonus and a Hold n Win option inside a ways game. It is a weaker fit for anyone who prefers one simple free spins round.\n\n[Rex the Hunt!](/slots/thunderkick/rex-the-hunt) is a simpler six-reel dinosaur slot with 178 connecting ways, listed on the site with a 4,000x maximum win. [Release the Bison](/slots/pragmatic-play/release-the-bison) also has a walking wild.\n\nThe honest downside is Survival's clock: with three lives and one spent per spin, blockers end the mode fast.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=ragingrex3&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Rex Re-Spins award up to five re-spins with a Stacked Wild walking left each spin",
+    "Three free spins modes to choose from: Feeding Frenzy, Hatchling Mania and Survival",
+    "Hatchling Wilds can carry x2 or x3 Multipliers in Hatchling Mania",
+    "Survival mode turns the bonus into a Hold n Win style game with lives",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Survival starts with only 3 lives and each spin uses one",
+    "Feeding Frenzy multiplier values are not stated",
+    "Base trigger pays seven spins; 13 needs all six Scatters",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/raging-rex-3.webp",
+  "related": [
+    "rex-the-hunt",
+    "release-the-bison",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/raging-rex-3"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "4,096 ways"
+}

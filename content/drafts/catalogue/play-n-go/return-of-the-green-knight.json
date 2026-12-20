@@ -1,0 +1,62 @@
+{
+  "slug": "return-of-the-green-knight",
+  "name": "Return of The Green Knight",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-10-05",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "free-spins",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "fantasy",
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Wild Multipliers",
+      "description": "A random Wild Multiplier can activate on a spin and multiply any payline a Wild completes by x2 to x100."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Scatters on any reel award five free spins with a Multiplier that starts at x2 and reaches x100 on the fifth."
+    },
+    {
+      "name": "Shield Spins",
+      "description": "Two Scatters during free spins pause the round for five spins with the Wild Multiplier locked and new Wilds held in place."
+    }
+  ],
+  "review": "Return of The Green Knight is a Play'n GO slot that revives the Arthurian challenger of Sir Gawain for a new champion to face, and the free demo on this page runs the full game, so you can see the Wild Multipliers climb before you play for money.\n\nThe official page doesn't state the grid size or the number of paylines, though it does say that Wild Multipliers apply to the payline they complete, so check the demo's paytable for the layout.\n\nWild Multipliers are the base-game feature. On any spin a random Wild Multiplier can activate and apply to every Wild on the reels. When one or more of those Wilds substitute in a winning combination, the payline is multiplied by the value shown, from x2 to x100.\n\nThree Scatters on any reel trigger Free Spins, and the round is only five spins long. The Multiplier value rises with each spin, starting at x2 and reaching x100 on the fifth, so the last spin of the round carries the weight. If two Scatters land during the free spins, the Shield Spins round begins. The Free Spins are paused, the current Wild Multiplier value is locked for all five Shield Spins, and any new Wilds that land are held in place for the rest of that round. When the Shield Spins end, the held Wilds are removed and the remaining Free Spins resume.\n\nThe page doesn't say whether the Free Spins can be retriggered, how the multiplier applies when several Wilds share a line, or what the top symbols pay. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a short, sharp bonus with a clear multiplier ladder. It is a weaker fit for anyone who wants a long free spins round, since five spins is all the trigger gives.\n\n[Sword of Arthur](/slots/thunderkick/sword-of-arthur) also pairs Arthurian legend with a rising bonus multiplier, on ten paylines; the site lists it with a 10,000x maximum win. [Excalibur Unleashed](/slots/pragmatic-play/excalibur-unleashed) uses wild reels with growing multipliers; the site lists it with a 5,000x maximum win.\n\nThe honest downside is that the x100 multiplier only arrives on the fifth and final free spin, so a round whose last spin lands no Wild in a win has reached its peak value for nothing.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=returnofthegreenknight&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Random Wild Multipliers from x2 to x100 can hit in the base game",
+    "Free spins multiplier climbs from x2 to x100 across five spins",
+    "Shield Spins lock the current multiplier and hold new Wilds for five spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free Spins round is only five spins long",
+    "Official page doesn't state the grid size or payline count",
+    "Held Wilds are removed when Shield Spins end",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/return-of-the-green-knight.webp",
+  "related": [
+    "sword-of-arthur",
+    "excalibur-unleashed",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/return-of-the-green-knight"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

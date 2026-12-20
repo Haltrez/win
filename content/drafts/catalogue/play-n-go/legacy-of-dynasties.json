@@ -1,0 +1,61 @@
+{
+  "slug": "legacy-of-dynasties",
+  "name": "Legacy of Dynasties",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-11-09",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "free-spins",
+    "expanding-symbols"
+  ],
+  "themes": [
+    "asian",
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Expanding Symbols",
+      "description": "On any spin a random number of symbols is chosen, and at least three of one across three reels expand and pay without needing adjacent reels."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Scatters trigger a round whose spin count is set by a spinning wheel, with Expanding Symbols on every spin."
+    },
+    {
+      "name": "Nested Spins",
+      "description": "Two Scatters during free spins award a random number of Nested Spins with the current Expanding Symbols locked in while the main round pauses."
+    }
+  ],
+  "review": "Legacy of Dynasties is a Play'n GO slot set in an antique shop full of relics from China's Three Kingdoms period, and the free demo on this page runs the full game, so you can watch the Expanding Symbols before you play for money.\n\nThe grid is 5x3. The official page says combinations of symbols across the reels secure wins but doesn't state a payline or ways count, so check the demo's paytable.\n\nExpanding Symbols run in the base game as well as the bonus. On any spin a random number of symbols is chosen, and when at least three of a chosen symbol land across three reels, they expand. Expanded Symbols pay across the reels without needing to sit on adjacent reels, and if several symbols expand on the same spin they pay one after another, each expanding and then shrinking in turn.\n\nThree Scatters trigger the Free Spins round. The number of spins is picked by a spinning wheel rather than fixed, and the page says there are Expanding Symbols on every spin of the round. Landing two Scatters during the free spins starts Nested Spins: a random number of extra spins during which the current Expanding Symbols are locked in place while the main round is paused. When the Nested Spins end, you return to whatever free spins remain.\n\nThe page doesn't give the wheel's range, how many symbols can be chosen per spin, or whether the base game needs adjacent reels for a normal win. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like the book-style expanding bonus but want it to show up in the base game too, and anyone who enjoys a bonus inside a bonus. It is a weaker fit for players who want to know their spin count before the round starts.\n\n[Legacy of Dead](/slots/play-n-go/legacy-of-dead) is the closest relative, a 5x3 Egyptian game with ten paylines where up to three expanding symbols are chosen for its free spins; the site lists it with a 5,000x maximum win. [Book of Dead](/slots/play-n-go/book-of-dead) is the original single-symbol version.\n\nThe honest downside is the wheel: a Free Spins trigger here can hand you a small spin count, and the page gives no floor.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=legacyofdynasties&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Expanding Symbols can fire on any base-game spin, not just in the bonus",
+    "Expanded Symbols pay across the reels without needing adjacent reels",
+    "Nested Spins lock the current Expanding Symbols and pause the main round",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spins count is decided by a wheel with no stated range",
+    "Official page doesn't state paylines or ways",
+    "No multipliers described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/legacy-of-dynasties.webp",
+  "related": [
+    "legacy-of-dead",
+    "book-of-dead",
+    "rise-of-olympus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/legacy-of-dynasties"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

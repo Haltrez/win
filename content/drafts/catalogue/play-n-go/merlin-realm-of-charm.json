@@ -1,0 +1,62 @@
+{
+  "slug": "merlin-realm-of-charm",
+  "name": "Merlin Realm of Charm",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-06-13",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "free-spins",
+    "expanding-symbols",
+    "gamble"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Free Spins and Instant Prizes",
+      "description": "Three, four or five Scatters pay x5, x20 or x100 your bet and award five Free Spins."
+    },
+    {
+      "name": "Sticky Expanding Symbols",
+      "description": "A random Expanding Symbol is chosen with one reroll available, and the first to land expands over an entire reel and stays until the round ends."
+    },
+    {
+      "name": "Gamble Round",
+      "description": "After a winning spin you can predict the colour or suit of the next card, up to five times in a row or up to 2500 coins wagered."
+    }
+  ],
+  "review": "Merlin Realm of Charm is a Play'n GO slot in which the wizard Merlin has been lured into an enchantress's trap in the forest, and the free demo on this page runs the full game, so you can see the sticky expanding symbol before you play for money.\n\nIt plays on 5x3 reels. The page doesn't give the number of paylines, so check the demo's paytable, and it describes no base-game modifier apart from the optional gamble.\n\nLanding three, four or five Scatter Symbols on the reels pays an instant win multiplier of x5, x20 or x100 your bet, respectively, and you then also earn five Free Spins. At the beginning of the round a random symbol is chosen to become an Expanding Symbol, and you get one opportunity to reroll it if you're not happy with it. The first of these symbols to land on the reels during the round becomes sticky, expanding over an entire reel and staying in place until the round ends.\n\nThe Gamble Round is optional after a winning spin: you predict the correct colour or suit of the next card. It can be done five times in a row or up to 2500 coins wagered. Guess incorrectly and you lose the winning amount you gambled.\n\nThe page doesn't say whether the Free Spins can be retriggered, how the Expanding Symbol pays or what later copies of it do once the first one has stuck. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The x100 is the five-Scatter prize, not a ceiling for the game.\n\nIt suits players who know book-style games and like the idea of a second go at the symbol draw. It is a weaker fit for anyone who wants base-game features or a long bonus round.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the template: a 5x3 slot with ten paylines, ten free spins on one randomly chosen expanding symbol and a card gamble, but no reroll and nothing sticky. [Sword of Arthur](/slots/thunderkick/sword-of-arthur) covers the Arthurian side, pairing expanding symbols with a rising multiplier in its free spins.\n\nThe honest downside is the length of the round: five Free Spins is half of what Book of Dead awards, so an Expanding Symbol that lands late has few spins left to stay sticky for.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=merlinrealmofcharm&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "One reroll of the Expanding Symbol before Free Spins begin",
+    "First Expanding Symbol to land sticks over an entire reel until the round ends",
+    "Three, four or five Scatters pay x5, x20 or x100 your bet on the trigger",
+    "Optional gamble up to five times in a row",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Only five Free Spins per trigger",
+    "No base-game modifier is described",
+    "Number of paylines is not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/merlin-realm-of-charm.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "sword-of-arthur"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/merlin-realm-of-charm"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

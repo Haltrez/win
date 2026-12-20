@@ -1,0 +1,60 @@
+{
+  "slug": "treasures-of-kongar",
+  "name": "Treasures of Kongar",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-01-09",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Gemstone Collection",
+      "description": "Collecting gemstones in the base game powers up gameplay and triggers special features."
+    },
+    {
+      "name": "Kongar Coins",
+      "description": "Kongar Coins appear at random on the reels with multipliers of up to x3, and the multipliers combine."
+    },
+    {
+      "name": "Kongar Riches Free Spins",
+      "description": "Three or more Scatter symbols award 5, 8 or 10 Free Spins with higher multipliers and an upgraded Kongar."
+    }
+  ],
+  "review": "Treasures of Kongar is a Play'n GO slot about a jungle king who wants a gemstone called the Heart of the Jungle, and the free demo on this page runs the full game, which matters here because the official description leaves a lot for you to find out yourself.\n\nThe page doesn't state the grid, the number of lines or ways, or how wins are formed. It describes three things. The first is Gemstone Collection, which it calls key to the base game: you collect gemstones to power up gameplay and trigger special features. It doesn't say how many gemstones are needed or what the special features are.\n\nThe second is Kongar Coins. These appear at random on the reels and deliver multipliers of up to x3, and the page says the multipliers combine.\n\nThe third is Kongar Riches Free Spins, triggered by 3 or more Scatter symbols and played with 5, 8 or 10 spins. The page doesn't say what decides which of the three counts you get. During the round, multipliers climb higher than in the base game, though no figure is given, and Kongar upgrades to what the page calls his most fearsome form, offering bigger rewards. The page adds that the reels change visually and symbols are upgraded as features progress.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like collection mechanics and a central character who changes through the game. It is a weaker fit for anyone who wants to see the numbers first, since the only multiplier the page prints is the x3 on Kongar Coins.\n\n[Mighty Kong](/slots/pragmatic-play/mighty-kong) from Pragmatic Play is the nearest match in theme on the site: it sends you into a giant gorilla's lair on a 5x4 line grid, with a wild that expands on the middle reel and a free spins round where you choose your own setup. [Mighty Wild: Gorilla](/slots/wazdan/mighty-wild-gorilla) from Wazdan is built around Collector symbols that gather Cash and Jackpot values, a different kind of collecting from the gemstones here.\n\nThe honest downside is the vagueness of the main mechanic: the page calls the gemstones the key to the base game but never says what they unlock.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=treasuresofkongar&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Gemstone Collection powers up the base game and triggers special features",
+    "Kongar Coins add multipliers of up to x3 that combine",
+    "Free Spins come with 5, 8 or 10 spins and higher multipliers",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Page doesn't say what the collected gemstones unlock",
+    "No multiplier figure is given for the Free Spins",
+    "Official page doesn't state the grid size or win type",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/treasures-of-kongar.webp",
+  "related": [
+    "mighty-kong",
+    "mighty-wild-gorilla",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/treasures-of-kongar"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

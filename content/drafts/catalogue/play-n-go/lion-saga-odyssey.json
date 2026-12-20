@@ -1,0 +1,63 @@
+{
+  "slug": "lion-saga-odyssey",
+  "name": "Lion Saga Odyssey",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-12-05",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "expanding-symbols"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "Three or more Scatter symbols award 8 free spins, and 3 or more Scatters re-trigger the round."
+    },
+    {
+      "name": "Special Expanding Symbols",
+      "description": "One symbol is chosen for the Free Spins and expands to cover the entire reel whenever it lands."
+    },
+    {
+      "name": "Unlimited Re-Triggers",
+      "description": "The number of Free Spins is unlimited, with repeated re-triggers possible until the win cap is reached."
+    }
+  ],
+  "review": "Lion Saga Odyssey is a Play'n GO slot that follows a Lion Spirit and his animal companions across the African savannah towards a distant oasis, and the free demo on this page runs the full game, so you can see the expanding symbol at work before you play for money.\n\nPlay'n GO describes it as a 5x3 video slot with 10 paylines. Beyond that the page says nothing about the base game: no wild is described, no base-game feature, and no detail on how line wins are counted, so the demo's paytable is the place to check those.\n\nThe bonus is the whole description. Three or more Scatter symbols activate the Free Spins mode with 8 free spins to start. One symbol is chosen to become the Special Expanding Symbol for the round, and whenever it lands it expands to cover the entire reel. Landing 3 or more Scatters during the round re-triggers it, and the page says there is no limit on how many more spins you can earn: re-triggers can repeat \"until the win cap is reached\".\n\nThat phrase is the odd part. The page mentions a win cap but never says what it is, so no maximum win is listed here. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The page also doesn't say how the expanding symbol is chosen, how many of them must land to pay, or how many spins a re-trigger adds.\n\nIt suits players who like the book-style format, with a quiet base game and one bonus where a single chosen symbol decides everything. It is a weaker fit for anyone who wants base-game features or multipliers, because the page describes neither.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the studio's template for this format, also 5x3 with ten paylines, with ten free spins and one random expanding symbol, and the site lists it with a 5,000x maximum win. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) adds an extra expanding symbol for each scatter beyond three. [Book of Safari](/slots/advantplay/book-of-safari) from AdvantPlay puts the same idea on the savannah.\n\nThe honest downside is the starting count. A round of 8 free spins is short, and the unlimited re-triggers only help if 3 or more Scatters land again inside it.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=lionsagaodyssey&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Special Expanding Symbol covers the entire reel whenever it lands in Free Spins",
+    "Free Spins re-trigger with 3 or more Scatters, with no limit on re-triggers",
+    "Simple 5x3 layout with 10 paylines",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free Spins start with only 8 spins",
+    "Page mentions a win cap but doesn't say what it is",
+    "No base-game features are described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/lion-saga-odyssey.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "book-of-safari"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/lion-saga-odyssey"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "10 paylines"
+}

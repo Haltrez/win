@@ -1,0 +1,62 @@
+{
+  "slug": "mirror-joker",
+  "name": "Mirror Joker",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-09-05",
+  "releaseDatePrecision": "day",
+  "reels": "3x3",
+  "mechanics": [
+    "paylines",
+    "respins",
+    "grid-expansion"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Mirror Respin",
+      "description": "When two stacks of the same symbols land, the reels can expand into a 5x3 layout that mirrors the stacked symbols."
+    },
+    {
+      "name": "Mirror Joker Wild",
+      "description": "During the Mirror Respin, this upgraded wild substitutes for any symbol and pays both left and right."
+    },
+    {
+      "name": "Five fixed paylines",
+      "description": "The base game is played on 3x3 reels with five fixed paylines."
+    }
+  ],
+  "review": "Mirror Joker is a Play'n GO slot set in a hall of mirrors, a classic three-reel game with one clever twist, and the free demo on this page runs the full game, so you can watch the reels double before you play for money.\n\nThe base game uses 3x3 reels with five fixed paylines. That is about as simple as a slot gets, and the page describes no Scatter, no free spins and no bonus pick.\n\nThe feature is the Mirror Respin. On each spin there is a chance to unlock it, which the page says can happen should two stacks of the same symbols land on the reels. The reels then expand into a 5x3 layout, mirroring the stacked symbols as well, so the full stacks are doubled across a wider grid for the respin.\n\nDuring the Mirror Respin an upgraded symbol can appear: the Mirror Joker Wild. Should it land, it substitutes for any symbol and pays both left and right. The page mentions this wild only in connection with the respin, so don't expect it in ordinary spins.\n\nSeveral details are missing. The page doesn't say how many paylines the expanded 5x3 layout uses, whether two matching stacks always start the respin or only give a chance of it, or what any symbol pays. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who want a quick, readable game where the result is clear as soon as the reels stop, with one feature that changes the picture. It is a weaker fit for anyone after free spins, multipliers or a bonus round with several stages.\n\n[Fire Joker](/slots/play-n-go/fire-joker) is the obvious comparison and comes from the same studio: also 3x3 with five paylines, and its Respin of Fire likewise starts from two stacked reels, but it respins the third reel instead of widening the grid and adds a multiplier wheel for a full screen of one symbol. [Joker vs Joker](/slots/bgaming/joker-vs-joker) keeps the same 3x3, five-line shape and adds free spins with duelling Jokers.\n\nThe honest downside is that this is a one-feature game: everything of interest happens in the Mirror Respin, and spins without it are plain three-reel play.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=mirrorjoker&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Mirror Respin expands the 3x3 reels into a 5x3 layout",
+    "Stacked symbols are mirrored, doubling the full stacks",
+    "Mirror Joker Wild substitutes for any symbol and pays both left and right",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins or Scatter bonus is described",
+    "Mirror Joker Wild is only mentioned for the respin",
+    "Page doesn't say how many paylines the expanded layout uses",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/mirror-joker.webp",
+  "related": [
+    "fire-joker",
+    "joker-vs-joker",
+    "wild-wild-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/mirror-joker"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "5 paylines"
+}

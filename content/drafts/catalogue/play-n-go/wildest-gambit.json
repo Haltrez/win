@@ -1,0 +1,67 @@
+{
+  "slug": "wildest-gambit",
+  "name": "Wildest Gambit",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-11-21",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "respins",
+    "multipliers",
+    "expanding-wilds",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Chilean Adventure",
+      "description": "Rich's Multiplier Wilds can boost wins tenfold and Cat adds Expanding Wilds, with both features combining during Free Spins."
+    },
+    {
+      "name": "Peruvian Expedition",
+      "description": "Cat's Expanding Wilds cover entire reels while Gerard makes those Wilds Sticky and triggers Re-Spins."
+    },
+    {
+      "name": "Indian Quest",
+      "description": "Gerard's Sticky Wilds and Re-Spins combine with Rich's Multiplier Wilds of up to x8."
+    },
+    {
+      "name": "Egyptian Convergence",
+      "description": "Multiplier Wilds of x2, x4 or x8, Expanding Wilds and Sticky Wilds with Re-Spins unite during Free Spins."
+    }
+  ],
+  "review": "Wildest Gambit is a Play'n GO slot that sends the Wilde family, Rich, Cat and Uncle Gerard, on a treasure hunt across four destinations, and the free demo on this page runs the full game, so you can compare the four locations before you play for money.\n\nEach family member owns one kind of Wild. Rich brings Multiplier Wilds, Cat brings Expanding Wilds that cover entire reels, and Gerard makes Wilds Sticky and triggers Re-Spins. Each destination pairs them differently.\n\nIn Chile, Rich leads with Multiplier Wilds that the page says can boost wins tenfold, and Cat adds her Expanding Wilds; during Free Spins both features combine. In Peru, Cat takes charge with Expanding Wilds while Gerard makes those Wilds Sticky and triggers Re-Spins, and both are active together in Free Spins. In India, Gerard's Sticky Wilds and Re-Spins are joined by Rich's Multiplier Wilds of up to x8. Egypt, called the Egyptian Convergence, has all three: Multiplier Wilds of x2, x4 or x8, Expanding Wilds, and Sticky Wilds with Re-Spins, which unite during Free Spins.\n\nThe page leaves out most of the structure. It doesn't state the grid or how wins pay. It doesn't say how you move between destinations or whether you choose one, how Free Spins are triggered or how many you get. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who follow the Rich Wilde games and like line-up-the-wilds play with several variations to learn. It is a weaker fit for anyone who wants a single clear bonus, or who wants to know the rules before opening the paytable.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the Rich Wilde game most players know, a 5x3 game with ten paylines and a single expanding-symbol bonus, far simpler than this one. [Eastern Fury](/slots/pragmatic-play/eastern-fury) from Pragmatic Play combines the same three wild ideas in one feature: an expanding wild with a multiplier stays in place and awards respins until a win lands.\n\nThe honest downside is that the multiplier figures change by location and the page isn't consistent in how it prints them: tenfold in Chile, up to x8 in India, and x2, x4 or x8 in Egypt, with nothing at all for Peru. Check each destination's paytable.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=wildestgambit&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Four destinations, each pairing the Wilde family's Wilds differently",
+    "Egypt combines Multiplier, Expanding and Sticky Wilds with Re-Spins",
+    "Multiplier Wilds of x2, x4 or x8 in Egypt",
+    "Sticky Wilds trigger Re-Spins in Peru, India and Egypt",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Page doesn't say how destinations are selected or how Free Spins trigger",
+    "Multiplier figures differ between locations",
+    "Official page doesn't state the grid size or win type",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/wildest-gambit.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "eastern-fury"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/wildest-gambit"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

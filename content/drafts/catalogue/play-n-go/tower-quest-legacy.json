@@ -1,0 +1,63 @@
+{
+  "slug": "tower-quest-legacy",
+  "name": "Tower Quest Legacy",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-01-16",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "respins",
+    "multipliers",
+    "sticky-wilds"
+  ],
+  "themes": [
+    "fantasy",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "The Red Flask Meter",
+      "description": "Red Flask Scatters unlock three levels of five Free Spins: Wild wins multiplied by x3, the two highest-paying symbols as Wilds, or Sticky Wilds added after every spin."
+    },
+    {
+      "name": "The Blue Flask Meter",
+      "description": "Blue Flask Scatters trigger Re-Spins with Reel Three fully Wild and x2 wins, the five highest-paying symbols as Wilds, or Reels One, Three and Five fully Wild."
+    },
+    {
+      "name": "The Bonus Battle",
+      "description": "Three Wizard Scatters start a card-based duel where defeated Wizard cards grant random multipliers up to x140 your total bet and defeating the Wizard awards x100."
+    }
+  ],
+  "review": "Tower Quest Legacy is a Play'n GO slot in which Elven Warriors take on a Wizard in his dark tower, and the free demo on this page runs the full game, so you can fill both Flask Meters and try the Bonus Battle before you play for money.\n\nThe page doesn't state the grid or how wins pay. Everything it describes runs through two meters. The Red Flask Meter fills with Red Flask Scatters and unlocks three levels of Free Spins. Level One, Empowered Wilds, awards five Free Spins with all Wild wins multiplied by x3. Level Two, Wild Adventurers, gives five Free Spins in which the two highest-paying symbols turn into Wilds. Level Three, Everburning Wilds, gives five Free Spins with Sticky Wilds added after every spin.\n\nThe Blue Flask Meter charges with Blue Flask Scatters and awards single Re-Spins. At Level One, The Tower turns Reel Three fully Wild and doubles wins with x2. At Level Two, Battle of the Wilds turns the five highest-paying symbols into Wilds. At Level Three, Towers of Dark Power makes Reels One, Three and Five fully Wild.\n\nThree Wizard Scatters trigger the Bonus Battle. You choose the Female Archer or the Male Swordsman and fight a card-based duel, selecting three cards each round against the Wizard's deck. Defeated Wizard cards grant random multipliers of up to x140 your total bet, and fully defeating the Wizard awards x100. Special Attacks, Superpowers and the Wizard's Voidborne Hex are named but not explained.\n\nThe page also doesn't say how many flasks each level needs. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The x140 and x100 are Bonus Battle prizes, not a ceiling for the game.\n\nIt suits players who like collecting towards features. It is a weaker fit for anyone who wants one long free spins round. [Dungeon Quest](/slots/nolimit-city/dungeon-quest) from Nolimit City is a fantasy game with a simpler bonus, four Alchemy Spins in which Ores turn Wild one by one. [Rise of Olympus](/slots/play-n-go/rise-of-olympus) also lets you pick a character for the bonus, but on a 5x5 cascading grid.\n\nThe honest downside is how short the features are: every Red Flask level is five Free Spins and every Blue Flask level is a single Re-Spin.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=towerquestlegacy&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Two Flask Meters with three feature levels each",
+    "Level One Free Spins multiply all Wild wins by x3",
+    "Level Three Re-Spin makes Reels One, Three and Five fully Wild",
+    "Bonus Battle cards pay random multipliers of up to x140 your total bet",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Red Flask features are only five Free Spins each",
+    "Blue Flask features are single Re-Spins",
+    "Number of flasks needed per level is not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/tower-quest-legacy.webp",
+  "related": [
+    "rise-of-olympus",
+    "dungeon-quest",
+    "crystal-quest-arcane-tower"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/tower-quest-legacy"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

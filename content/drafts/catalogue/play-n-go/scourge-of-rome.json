@@ -1,0 +1,63 @@
+{
+  "slug": "scourge-of-rome",
+  "name": "Scourge of Rome",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-08-16",
+  "releaseDatePrecision": "day",
+  "reels": "6x4",
+  "mechanics": [
+    "free-spins",
+    "ways",
+    "expanding-wilds",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "history"
+  ],
+  "features": [
+    {
+      "name": "FLIP WILDS",
+      "description": "Two or more Wild Symbols in the base game give each Wild a 50/50 chance of upgrading into a full reel Wild."
+    },
+    {
+      "name": "Free Spins and ABYSSWAYS",
+      "description": "Three or more Scatters trigger Free Spins in which symbols at the bottom fall away and a new row of six is added to the top on the following spin."
+    },
+    {
+      "name": "Sticky Symbols",
+      "description": "All Elephant symbols are sticky in Free Spins and can be saved from falling off their reel when the warhorn symbol lands."
+    }
+  ],
+  "review": "Scourge of Rome is a Play'n GO slot that follows the Carthaginian general Hannibal and his army across the Alps in 218 BC, and the free demo on this page runs the full game, so you can see the ABYSSWAYS free spins before you play for money.\n\nPlay'n GO calls it a 6x4 video slot. The page doesn't say how base-game wins are counted, only that you create winning combinations of symbols across the reels. The base-game feature is FLIP WILDS: land two or more Wild Symbols and each one gets a 50/50 chance of being upgraded into a full reel Wild.\n\nThree or more Scatter Symbols trigger the Free Spins round, which uses a dynamic ways system the studio calls ABYSSWAYS. On each spin, a random number of symbols at the bottom of the screen are frozen by the Alpine winds and fall away from the reels. During the following spin, a new row of six symbols is added to the top of the screen. The layout, and the number of ways available, therefore changes from spin to spin.\n\nAll Elephant symbols are sticky during the Free Spins. Because the bottom of the screen keeps falling away, they drift closer to the edge and risk dropping off their reel. A warhorn can appear as a special symbol during the round, and whenever it lands Hannibal saves his elephants. The page doesn't explain exactly what that rescue does.\n\nIt also doesn't say how many Free Spins are awarded, how many ways the grid can reach or what the Elephant pays. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a shifting reel set and a history theme that tells a clear story. It is a weaker fit for anyone who wants a fixed layout they can read at a glance.\n\n[Eye of Spartacus](/slots/pragmatic-play/eye-of-spartacus) is another ancient-world game built on reel-filling wilds: its gladiator expands with a multiplier attached, where no multiplier is mentioned for Hannibal's wilds. [Pink Elephants](/slots/thunderkick/pink-elephants) is a lighter take on six reels and elephants, listed with 4,096 ways.\n\nThe honest downside is the falling floor: the same mechanic that reshapes the reels can carry your sticky Elephants off the bottom of the screen unless the warhorn lands.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=scourgeofrome&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "FLIP WILDS gives each Wild a 50/50 chance of becoming a full reel Wild",
+    "ABYSSWAYS changes the layout and number of ways on every free spin",
+    "All Elephant symbols are sticky during Free Spins",
+    "Warhorn symbol can save the Elephants from falling off the reels",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Sticky Elephants can fall off the bottom of their reel",
+    "Number of Free Spins and the range of ways are not stated",
+    "Page doesn't say how base-game wins are counted",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/scourge-of-rome.webp",
+  "related": [
+    "eye-of-spartacus",
+    "pink-elephants",
+    "reign-of-rome"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/scourge-of-rome"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

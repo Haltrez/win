@@ -1,0 +1,64 @@
+{
+  "slug": "potion-of-madness",
+  "name": "Potion of Madness",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-01-30",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "respins",
+    "sticky-wilds",
+    "expanding-wilds",
+    "grid-expansion",
+    "paylines"
+  ],
+  "themes": [
+    "horror"
+  ],
+  "features": [
+    {
+      "name": "Transformation Feature",
+      "description": "One Scatter turns Dr J symbols into Wilds across the reels."
+    },
+    {
+      "name": "Re-Spin Feature",
+      "description": "Two Scatters start Re-Spins with Sticky Wilds that continue until no new Wilds land."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Scatters start Free Spins on reels expanded to 5x6 with 40 paylines, where Dr J symbols become Wilds and Wilds can expand vertically."
+    }
+  ],
+  "review": "Potion of Madness is a Play'n GO slot built on the tale of a scientist with a monstrous second self, Dr J by day and Mr H by night, and the free demo on this page runs the full game, so you can see what each number of Scatters does before you play for money.\n\nThe game is laid out as a ladder in which every Scatter count does something. One Scatter triggers the Transformation Feature: Dr J symbols turn into Wilds across the reels. Two Scatters start the Re-Spin Feature, where Wilds become sticky and the Re-Spins continue until no new Wilds land. Three or more Scatters activate Free Spins.\n\nIn Free Spins the reels expand to 5x6 with 40 paylines. All Dr J symbols transform into Wilds, and Wilds can also expand vertically, which on a six-row layout covers a lot of positions at once. That is everything the page says about the round.\n\nThe gaps are easy to list. The page gives the expanded layout but not the base-game grid or its number of paylines, so the grid is left empty on this page. It doesn't say how many Free Spins are awarded, whether the round can be re-triggered, or whether four or five Scatters change anything. No multiplier is mentioned anywhere. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like wild-heavy line games where even a single Scatter has an effect, so the scatter symbol is worth watching on every spin. It is a weaker fit for anyone who wants multipliers or who likes to know the numbers before the first spin.\n\n[Twisted Lab](/slots/hacksaw-gaming/twisted-lab) from Hacksaw Gaming is another mad-scientist game, but it plays on 5 reels and 5 rows with 19 paylines and is built around a RotoGrid symbol that rotates the whole grid. [Dr Zappo](/slots/hacksaw-gaming/dr-zappo) is a 5x4 paylines game in which EyeBall symbols fire beams that turn symbols wild, and it has three free spins modes where this game has one.\n\nThe honest downside is how little the page quantifies. There is no multiplier, no spin count and no prize figure in the official text, so nothing there helps you judge the game's potential before you open the demo.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=potionofmadness&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Every Scatter count has an effect: one, two, or three and more",
+    "Re-Spins continue until no new Wilds land",
+    "Free Spins expand the reels to 5x6 with 40 paylines",
+    "Wilds can expand vertically in Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Number of Free Spins is not stated",
+    "No multipliers are mentioned in the official text",
+    "Base-game grid and payline count are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/potion-of-madness.webp",
+  "related": [
+    "twisted-lab",
+    "dr-zappo",
+    "death-becomes-you"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/potion-of-madness"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

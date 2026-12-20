@@ -1,0 +1,62 @@
+{
+  "slug": "jolly-roger-wild-kraken",
+  "name": "Jolly Roger Wild Kraken",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-12-19",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "walking-wilds"
+  ],
+  "themes": [
+    "pirates",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Instant Treasure",
+      "description": "Matching a treasure chest on reel 1 with a key on reel 5 unlocks an instant reward of up to 50x your total bet."
+    },
+    {
+      "name": "Cannon Free Spins",
+      "description": "Six or more cannonballs start free spins where the Kraken Wild shifts position on reels 2, 3 and 4 and a Cannonball Multiplier attaches multipliers to winning spins."
+    },
+    {
+      "name": "Super Cannon Free Spins",
+      "description": "Damaging the Kraken six times unlocks a round with flaming cannonballs carrying multipliers up to x100."
+    }
+  ],
+  "review": "Jolly Roger Wild Kraken is a Play'n GO slot in which Captain Red Roger sails to Kraken Deeps to fight a sea monster for its gold, and the free demo on this page runs the full game, so you can see how the cannonball rounds work before you play for money.\n\nThe page doesn't state the grid or how regular wins pay; it mentions reels 1 to 5 only. In the base game it describes one feature, Instant Treasure. Treasure chests can land on reel 1 and keys on reel 5, and matching the two unlocks an instant reward of up to 50x your total bet.\n\nSix or more cannonballs anywhere on the reels start Cannon Free Spins. The cannonballs are collected to be fired at the Kraken. The Kraken is a Wild symbol that appears on reels 2, 3 and 4 and shifts position with every spin. A Cannonball Multiplier fires at the Kraken and attaches multipliers to winning spins. Damage the Kraken six times and the round moves up to Super Cannon Free Spins, where flaming cannonballs carry multipliers of up to x100 and the Kraken keeps prowling reels 2, 3 and 4.\n\nThe page leaves out the number of free spins, the multiplier values in the first round and what exactly counts as damaging the Kraken. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The x100 is the most one flaming cannonball can carry and the 50x belongs to Instant Treasure; neither is a ceiling for the game.\n\nIt suits players who like a bonus with a second stage to aim for. It is a weaker fit for anyone who wants base-game variety, since the page describes only one base-game feature.\n\n[Release the Kraken](/slots/pragmatic-play/release-the-kraken) from Pragmatic Play has the same monster and a related idea, a free spins round with roaming wilds and a progressive multiplier, on a 4x5 grid with 20 paylines. [Pirate Gold](/slots/pragmatic-play/pirate-gold) is a pirate game with 40 lines where eight money bags start a respin round.\n\nThe honest downside is that the upgrade carries a condition. Without six hits on the Kraken the round stays in its ordinary form, and the page doesn't say how many spins you have in which to land them.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=jollyrogerwildkraken&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Instant Treasure pays up to 50x your total bet in the base game",
+    "Kraken Wild shifts position on reels 2, 3 and 4 with every spin",
+    "Damaging the Kraken six times unlocks Super Cannon Free Spins",
+    "Flaming cannonballs carry multipliers of up to x100",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Super round needs six hits on the Kraken first",
+    "Number of free spins is not stated",
+    "Official page doesn't state the grid size or win type",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/jolly-roger-wild-kraken.webp",
+  "related": [
+    "release-the-kraken",
+    "pirate-gold",
+    "krakens-hunger"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/jolly-roger-wild-kraken"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

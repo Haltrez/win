@@ -1,0 +1,68 @@
+{
+  "slug": "rise-of-olympus-origins",
+  "name": "Rise of Olympus Origins",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-07-25",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Wild Creation",
+      "description": "In the base game, a winning cluster of lower-paying symbols leaves a Wild symbol that can create more clusters after the cascade."
+    },
+    {
+      "name": "Power of the Gods",
+      "description": "Hades upgrades all instances of a symbol, Poseidon creates Wild symbols and Zeus zaps two sets of symbols off the grid."
+    },
+    {
+      "name": "Wrath of Olympus",
+      "description": "Wins with a mixture of the three gods charge a meter, and a full charge triggers each god power in order."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Clearing the entire grid, not counting Wilds, awards 10 Free Spins with all three god features active."
+    }
+  ],
+  "review": "Rise of Olympus Origins is a Play'n GO slot about the Olympians overthrowing the Titans, played on a cascading grid with Zeus, Poseidon and Hades, and the free demo on this page runs the full game, so you can watch the god powers before you play for money.\n\nYou spin a 5x5 grid to create winning clusters, and symbols cascade into place after wins. In the base game, whenever a winning cluster is made with the lower-paying symbols, the gods create a Wild symbol, which can form more clusters once everything settles.\n\nPower of the Gods: when three or more symbols of one god align, there is a chance of that god's power triggering; the chance grows with the number of symbols in the cluster, and a cluster of five triggers it every time. Hades transforms all instances of a symbol into the next highest paying symbol. Poseidon creates a number of Wild symbols. Zeus zaps two sets of symbols off the grid. Wins with special Relic symbols enhance the matching god's next power.\n\nEvery win made with a mixture of Zeus, Hades and Poseidon adds its symbols to a charge meter, which resets once the round's wins stop. Charge it enough first and Wrath of Olympus fires all three powers in order. Clear the entire grid, not counting Wilds, in the base game or the Wrath of Olympus Re-Spin and 10 Free Spins are awarded. All three god features are active, and clearing the grid again pays an Instant Prize, up to three times.\n\nThe page doesn't say how much charge the meter needs or what an Instant Prize is worth. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy busy grid games where modifiers chain together. It is a weaker fit for anyone who wants a Scatter-triggered bonus.\n\n[Rise of Olympus](/slots/play-n-go/rise-of-olympus), the original, uses the same 5x5 grid and three gods, and clearing the grid opens its free spins too; there you choose a god and the win multiplier grows with each cascade, which this page doesn't mention for Origins. [Moon Princess](/slots/play-n-go/moon-princess) runs the formula with three princesses.\n\nThe honest downside is the trigger: Free Spins need the whole grid cleared of everything but Wilds, and the page describes no other way in.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=riseofolympusorigins&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Low-paying winning clusters leave a Wild behind",
+    "A five-symbol god cluster triggers that god's power every time",
+    "Wrath of Olympus fires all three god powers in order",
+    "Clearing the grid again in Free Spins pays an Instant Prize, up to three times",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free Spins require clearing the entire grid apart from Wilds",
+    "Instant Prize values and the meter target are not stated",
+    "Charge meter resets once the round's wins stop",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/rise-of-olympus-origins.webp",
+  "related": [
+    "rise-of-olympus",
+    "moon-princess",
+    "reactoonz"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/rise-of-olympus-origins"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

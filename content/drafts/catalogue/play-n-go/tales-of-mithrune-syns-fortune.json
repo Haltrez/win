@@ -1,0 +1,66 @@
+{
+  "slug": "tales-of-mithrune-syns-fortune",
+  "name": "Tales of Mithrune Syn's Fortune",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-01-04",
+  "releaseDatePrecision": "day",
+  "reels": "5x4",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "fantasy",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Syn's Symbol",
+      "description": "On any spin a random symbol can reveal itself as the highest-paying Syn Symbol and transform every other symbol of that type."
+    },
+    {
+      "name": "Power Up",
+      "description": "Unlocks more characters that can upgrade to Syn, and collected potion bottles raise a multiplier applied to Syn Symbols on the middle reel in Free Spins."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Scatters trigger the round, more Scatters mean more spins, and the Syn Symbol is active on every spin."
+    }
+  ],
+  "review": "Tales of Mithrune Syn's Fortune is a Play'n GO slot that travels back to the early days of a shapeshifting hero from the studio's Mithrune series, and the free demo on this page runs the full game, so you can see the Syn Symbol take over the reels before you play for money.\n\nThe page is clearer than most on the basics: you spin 5x4 reels and form winning combinations across 20 paylines. Syn is a shapeshifter, and the game's three features all build on that idea.\n\nSyn's Symbol is the base-game feature. On any spin, a random symbol can reveal itself as Syn, the highest-paying symbol, and every other symbol of that type on the reels transforms into the Syn Symbol as well, which the page says can create some very big wins. Power Up extends the idea: it unlocks additional characters that can be upgraded to the Syn Symbol, and collecting potion bottles upgrades a multiplier that is applied to every Syn Symbol on the middle reel during Free Spins.\n\nThree or more Scatter Symbols trigger Free Spins, with more Scatters awarding more spins. During the round the Syn Symbol is active on every spin and upgrades all the symbols that Power Up has unlocked, which is where the potion multiplier comes into play on the middle reel.\n\nThe page doesn't give the spin counts for three, four or five Scatters, the multiplier values from the potions, how many bottles each step needs or whether a bonus buy exists. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like line slots with a symbol-upgrade mechanic and a collection meter that feeds the bonus. It is less suited to anyone who wants the figures up front, since the page describes the structure without the numbers.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the studio's benchmark line slot, where one symbol expands to fill reels in free spins, listed here with a 5,000x maximum win. [Buffalo Hunter](/slots/nolimit-city/buffalo-hunter) uses a mystery symbol that reveals one matching symbol across the board, a similar transform on a 5x4 layout.\n\nThe honest downside is that the multiplier applies only to Syn Symbols on the middle reel, so a transformation that misses reel three adds nothing extra however many symbols change.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=synsfortune&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Random symbol reveals as the top-paying Syn Symbol and converts its whole type",
+    "Power Up unlocks more characters that upgrade to Syn",
+    "Syn Symbol active on every free spin",
+    "Clear 5x4, 20-payline layout stated on the page",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Free spin counts and potion multiplier values are not stated",
+    "Multiplier applies only to Syn Symbols on the middle reel",
+    "No bonus buy mentioned"
+  ],
+  "image": "/thumbs/play-n-go/tales-of-mithrune-syns-fortune.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "buffalo-hunter",
+    "rise-of-olympus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/tales-of-mithrune-syns-fortune"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "20 paylines"
+}

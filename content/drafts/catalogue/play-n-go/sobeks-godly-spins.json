@@ -1,0 +1,64 @@
+{
+  "slug": "sobeks-godly-spins",
+  "name": "Sobek's Godly Spins",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-11-28",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "egypt",
+    "mythology"
+  ],
+  "features": [
+    {
+      "name": "Free Spins",
+      "description": "3-5 Scatter symbols trigger Free Spins, where a random multiplier from 2x up to 10x is awarded at the start of each spin and Scatters transform into Wilds."
+    },
+    {
+      "name": "Nested Free Spins (Eclipse Spins)",
+      "description": "Two or more Wild Scatters launch between 3 and 16 Nested Free Spins from within an ongoing Free Spins round."
+    },
+    {
+      "name": "Multiplier Wheel",
+      "description": "During the Free Spins round a Multiplier Wheel spins at the top of the reels."
+    }
+  ],
+  "review": "Sobek's Godly Spins is a Play'n GO slot in which the Egyptian gods Sobek, Ra and Anubis compete for the spotlight on their own divine casino floor, and the free demo on this page runs the full game, so you can see how free spins launch inside free spins before you play for money.\n\nPlay'n GO describes it as a 5x3 video slot with 30 paylines. The theme runs on day and night: Ra has the day, Anubis the night, and Sobek takes over during an eclipse. The page doesn't describe any base-game feature beyond that setting.\n\nLand 3-5 Scatter symbols to trigger the Free Spins round. At the start of each spin a multiplier is randomly awarded, ranging from 2x up to 10x, and a Multiplier Wheel spins at the top of the reels during the round. Scatter symbols also transform into Wilds here. Two or more of these Wild Scatters trigger Nested Free Spins, also called Eclipse Spins: free spins launched from within the ongoing round. Depending on how many Wild Scatters you hit, you get between 3 and 16 Nested Free Spins. The page says the multipliers grow higher when Sobek takes over and that multiple retriggers are possible, but it gives no figures for either.\n\nIt doesn't say how many Free Spins the first trigger awards. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The 10x is the top of the per-spin multiplier range in the main Free Spins, not a ceiling for the game.\n\nIt suits players who like a bonus that can extend itself and a multiplier on every free spin. It is a weaker fit for anyone who wants base-game features, since the page describes none.\n\n[Ra vs Osiris](/slots/pragmatic-play/ra-vs-osiris) from Pragmatic Play also sets Egyptian gods against each other, but it asks you to choose between two modes and is built on expanding wild multipliers. [Luxor of Cleopatra](/slots/pragmatic-play/luxor-of-cleopatra) is closer in shape, with 10 free spins, wild multipliers and a vault that pays only if all 20 key positions are marked.\n\nThe honest downside is that everything described sits inside the bonus; the base game, as far as the page tells it, is 30 paylines and a wait for 3 Scatters.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=sobekspin&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Random multiplier from 2x up to 10x at the start of each free spin",
+    "Nested Free Spins launch from within a running Free Spins round",
+    "Between 3 and 16 Nested Free Spins depending on Wild Scatters",
+    "Scatter symbols turn into Wilds during Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No base-game features are described",
+    "Number of Free Spins from the first trigger is not stated",
+    "No figures for Sobek's higher multipliers",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/sobeks-godly-spins.webp",
+  "related": [
+    "book-of-dead",
+    "ra-vs-osiris",
+    "luxor-of-cleopatra"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/sobeks-godly-spins"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "30 paylines"
+}

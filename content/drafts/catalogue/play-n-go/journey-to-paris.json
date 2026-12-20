@@ -1,0 +1,65 @@
+{
+  "slug": "journey-to-paris",
+  "name": "Journey to Paris",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-06-27",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "progressive-multiplier",
+    "free-spins",
+    "scatter-pays"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Win Multiplier",
+      "description": "Winning clusters of three or more adjacent symbols are removed, symbols cascade down and the win multiplier increases by x1 up to x12."
+    },
+    {
+      "name": "Bonus Game",
+      "description": "Removing symbols in the base game to display the hidden word \"Bonus\" awards ten free rounds."
+    },
+    {
+      "name": "Scatter Pays",
+      "description": "In the free rounds, 5 matching symbols create wins wherever they appear, with up to a x5 win multiplier and 5 additional free spins for 5+ bonus symbols."
+    }
+  ],
+  "review": "Journey to Paris is a Play'n GO slot, a grid game that tours the French capital with three street entertainers, the Mime, the Musician and the Magician, and the free demo on this page runs the full game, so you can see how the hidden bonus word works before you play for money.\n\nYou spin a 5x5 grid. Winning clusters are created with three or more adjacent symbols, both horizontally and vertically. A winning cluster is removed from the grid, the symbols above cascade down into its place, and more clusters can form. As winning symbols are removed and the surrounding symbols drop, the game's win multiplier increases by x1, up to x12.\n\nThe route into the bonus is unusual. The word \"Bonus\" is hidden beneath the symbols, and its position changes with each spin. You enter the bonus game by removing symbols in the base game so that the word is displayed. No Scatter trigger is described.\n\nOnce triggered, ten free rounds are awarded and the win rule changes: 5 matching symbols create a win wherever they appear, which the page calls Scatter Pays. During these rounds you can unlock up to a x5 win multiplier, and landing 5 or more bonus symbols in a single spin awards 5 additional free spins.\n\nThe page doesn't explain what the three entertainers do in play, how the x5 multiplier is unlocked or whether the base-game multiplier resets between spins. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The x12 and x5 are multiplier limits, not a ceiling for the game.\n\nIt suits players who like cascading grid games and want a bonus that plays by different rules from the base game. It is a weaker fit for anyone who prefers paylines or a simple Scatter count.\n\n[Moon Princess](/slots/play-n-go/moon-princess) is the closest Play'n GO relative on the site: a 5x5 grid where three or more connected symbols win, each drop raises a multiplier and the free spins come from clearing the grid. [Reactoonz](/slots/play-n-go/reactoonz) goes bigger, with a 7x7 grid and clusters of five or more.\n\nThe honest downside is the bonus multiplier: as the page words it, the free rounds unlock up to x5 against up to x12 in the base game, so the bonus leans on Scatter Pays for its value.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=journeytoparis&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Win multiplier rises by x1 with each cascade, up to x12",
+    "Bonus is triggered by uncovering the hidden word instead of landing Scatters",
+    "Ten free rounds switch to Scatter Pays for 5 matching symbols anywhere",
+    "5 or more bonus symbols in one spin award 5 additional free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free rounds unlock up to a x5 multiplier, lower than the base game's x12",
+    "The hidden word changes position with each spin",
+    "Page doesn't explain what the Mime, Musician and Magician do",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/journey-to-paris.webp",
+  "related": [
+    "moon-princess",
+    "reactoonz",
+    "rise-of-olympus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/journey-to-paris"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

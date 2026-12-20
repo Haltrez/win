@@ -1,0 +1,68 @@
+{
+  "slug": "love-is-in-the-fair",
+  "name": "Love is in the Fair",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-02-01",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Love Map",
+      "description": "Collected Romantic Pics move you along the map, and reaching attractions unlocks new multipliers from x2 to x100, with progress saved between visits."
+    },
+    {
+      "name": "Multiplier Wilds",
+      "description": "On any base-game spin an available multiplier of x2, x3, x5, x10 or x100 can be added to the Wilds that land."
+    },
+    {
+      "name": "Stacked Scatters",
+      "description": "Romantic Pics can become three symbols high on every reel, triggering Free Spins with 15 Romantic Pics."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Romantic Pics start the round with Multiplier Wilds at x2; every three more pics add three spins and step the multiplier up."
+    }
+  ],
+  "review": "Love is in the Fair is a Play'n GO slot about a date night at the fairground, and the free demo on this page runs the full game, so you can see how the Love Map fills before you play for money.\n\nThe page says you spin 5x3 reels to create winning combinations of symbols. It doesn't state the number of paylines, so check the demo's paytable. Romantic Pics, the photo symbols, act as Scatters.\n\nThe Love Map is the long game. Every Romantic Pic you collect moves you along a map of the fair, and reaching certain attractions earns a new multiplier for the game, from x2 up to x100. The page says progress is kept when you leave and come back, so the map carries over between sessions. The Multiplier Wilds feature can activate on any base-game spin, picking an available multiplier and adding it to any Wild that lands; the values are x2, x3, x5, x10 and x100. Stacked Scatters can also fire at random, making the Romantic Pics three symbols high on every reel, and the page says this triggers Free Spins with 15 Romantic Pics counted.\n\nThree Romantic Pics trigger Free Spins. Multiplier Wilds are active from the start at x2, and every three Romantic Pics collected during the round add three more spins and move the Multiplier Wild up to its next value until the feature ends.\n\nThe page doesn't say how many free spins the trigger awards, how many pics each attraction needs, or whether a bonus buy exists. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who return to one game and like a persistent meter that remembers them. It is a poor fit for anyone who plays a few spins and moves on.\n\n[Joker X Love](/slots/bgaming/joker-x-love) is the other romance-themed slot on the site, a 3x3 fruit machine with a multiplier reveal, listed here with a 1,059x maximum win. [Fire Joker](/slots/play-n-go/fire-joker) shows what a Play'n GO multiplier wheel looks like on a far simpler layout.\n\nThe honest downside is the persistence itself: a new player starts at the bottom of the Love Map, so the x100 sits at the end of a long collection rather than at the start.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=loveisinthefair&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Love Map progress persists when you leave and return",
+    "Multiplier Wilds of x2, x3, x5, x10 and x100",
+    "Every three Romantic Pics in Free Spins add three spins and raise the multiplier",
+    "Stacked Scatters can cover every reel three high",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Starting number of free spins is not stated",
+    "Top multipliers depend on long-term collection",
+    "Paylines and attraction thresholds are not stated"
+  ],
+  "image": "/thumbs/play-n-go/love-is-in-the-fair.webp",
+  "related": [
+    "joker-x-love",
+    "fire-joker",
+    "moon-princess",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/love-is-in-the-fair"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "lady-of-fortune-remastered",
+  "name": "Lady of Fortune Remastered",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-10-03",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "multipliers",
+    "gamble"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Multiplier Wilds",
+      "description": "Wild Symbols substitute for any other symbol except Scatters and multiply that win by up to 5x."
+    },
+    {
+      "name": "Pick-a-Prize Bonus",
+      "description": "Three Ouija Planchette Scatters open a pick of three tarot cards, and the chosen card reveals a prize of up to 150x your bet."
+    },
+    {
+      "name": "Gamble Round",
+      "description": "After a winning round, the correct card colour doubles the winnings and the correct suit quadruples them; a wrong pick loses them."
+    }
+  ],
+  "review": "Lady of Fortune Remastered is a Play'n GO slot that brings back the studio's fortune-teller game with a crystal ball, tarot cards and a Ouija planchette, and the free demo on this page runs the full game, so you can try the pick bonus and the gamble before you play for money.\n\nThe layout is stated plainly: 5x3 reels with winning combinations formed across 15 paylines. In the base game, Wild Symbols substitute for any other symbol except Scatters, and a win they complete is multiplied by up to 5x. The page doesn't say how the size of that multiplier is decided.\n\nThe bonus is a pick game. Land three Ouija Planchette Scatters and the Pick-a-Prize Bonus opens: three tarot cards are shown, you choose one, and it flips to reveal a prize of up to 150x your bet. That is the whole round, a single pick with an instant result.\n\nEvery winning round also offers the Gamble Round, in which you predict the next card in the deck. The correct colour doubles the winnings for that round and the correct suit quadruples them, while a wrong pick loses them.\n\nThe page describes no free spins, and nothing on it points to a second bonus. It doesn't say what the other two tarot cards hold or how many times in a row you can gamble. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The 150x is the top of the pick bonus, not a stated ceiling for the game.\n\nIt suits players who like older, straightforward line slots where every feature is easy to follow, and who enjoy deciding for themselves whether to gamble a win. It is a weaker fit for anyone who wants free spins, cascades or a long bonus round.\n\n[Book of Dead](/slots/play-n-go/book-of-dead), also from Play'n GO, offers a similar card gamble on a 5x3 grid but hangs everything on ten free spins with an expanding symbol. [Aztec Magic Deluxe](/slots/bgaming/aztec-magic-deluxe) is closer in shape: 15 paylines, a wild that triples line wins and a card gamble, with free spins on top.\n\nThe honest downside is the bonus itself: one card is picked and the round is over, so there is nothing to build through, and the gamble can take back the win you have just made.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=ladyoffortunerm&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Wilds multiply the wins they complete by up to 5x in the base game",
+    "Pick-a-Prize Bonus reveals a prize of up to 150x your bet",
+    "Clearly stated layout: 5x3 reels and 15 paylines",
+    "Optional gamble can double or quadruple a win",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins round is described",
+    "The bonus is a single card pick",
+    "A wrong gamble pick loses that round's winnings",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/lady-of-fortune-remastered.webp",
+  "related": [
+    "book-of-dead",
+    "fire-joker",
+    "aztec-magic-deluxe"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/lady-of-fortune-remastered"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "15 paylines"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "whispering-winds",
+  "name": "Whispering Winds",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-07-11",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "free-spins",
+    "hold-and-win",
+    "respins"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Free Spins and Mega Symbols",
+      "description": "Three or more Scatters award five spins with a roaming 3x3 Mega Symbol that can transform into a Gold Coin or a Scatter."
+    },
+    {
+      "name": "Extra Free Spins",
+      "description": "Hitting a Scatter during the Free Spins secures an extra five Free Spins."
+    },
+    {
+      "name": "Bonus Round",
+      "description": "Six gold coins trigger a Hold & Win feature with three spins, each coin resets the counter to three, and a full screen pays an additional x1000 your bet."
+    }
+  ],
+  "review": "Whispering Winds is a Play'n GO slot in which a samurai called Hikaru tries to take the sacred treasures of the Fujimato Dynasty from its guardian Takeshi, and the free demo on this page runs the full game, so you can see both bonus rounds before you play for money.\n\nPlay'n GO describes it as a 5x3 game. The page doesn't give the number of paylines; it says only that three or more standard symbols \"with Hikaru\" secure a standard win, without explaining Hikaru's part in it, so check the demo's paytable.\n\nThree or more Scatters start the Free Spins feature: five spins with a 3x3 Mega Symbol that roams the reels. The Mega Symbol can transform into a Gold Coin or a Scatter. Hit a Scatter and you secure an extra five Free Spins. Land a Gold Coin and, the page says, you start with nine cash symbols instead of the minimum three. That reads like a head start in the coin feature, but it sits oddly beside the six-coin trigger described next, so treat the wording as unclear.\n\nThe Bonus Round is a Hold & Win feature triggered by landing six gold coins. It grants three spins, and each coin resets the spin counter to three. Fill the entire screen with coins and an additional prize of x1000 your bet is paid.\n\nThe page doesn't say what individual coins are worth or whether the round has any jackpots. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The x1000 is a full-screen prize in one feature, not a published ceiling for the game.\n\nIt suits players who like coin respin games and want a second route to prizes through free spins. It is a weaker fit for anyone who wants long free spins rounds or multipliers, which the page doesn't mention.\n\n[Chests of Cai Shen](/slots/pragmatic-play/chests-of-cai-shen) is another Asian-themed 5x3 game built on coin respins, with three chests that each have their own Hold & Spin variant. [Samurai Code](/slots/pragmatic-play/samurai-code) shares the samurai setting but swaps respins for a collect bonus in its free spins.\n\nThe honest downside is the short Free Spins round: five spins is not long, and nearly everything in it depends on what the single Mega Symbol turns into.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=whisperingwinds&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Free Spins feature a roaming 3x3 Mega Symbol",
+    "Mega Symbol can turn into a Gold Coin or a Scatter for five extra Free Spins",
+    "Hold & Win Bonus Round resets to three spins with every coin",
+    "Filling the screen with coins pays an additional x1000 your bet",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free Spins round starts with only five spins",
+    "Official wording on the cash-symbol head start is unclear",
+    "Coin values and the number of paylines are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/whispering-winds.webp",
+  "related": [
+    "chests-of-cai-shen",
+    "samurai-code",
+    "3-lucky-monkeys-hold-and-win"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/whispering-winds"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "rich-wilde-and-the-tome-of-insanity",
+  "name": "Rich Wilde and the Tome of Insanity",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-05-30",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "multipliers",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "horror",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "All-Seeing Eye",
+      "description": "An Eye Frame can appear on the map at random, and a winning cluster matching its position adds two to four Wilds to the grid."
+    },
+    {
+      "name": "Portal of Chaos",
+      "description": "Winning symbols charge the portal through levels at 8, 16, 30 and 48, adding Wilds, eliminating symbols, upgrading low symbols and finally awarding a Free Spin."
+    },
+    {
+      "name": "Damned Ritual",
+      "description": "Twelve red eyes summon Yog-Sothoth as a 2x2 mega wild, and three to five green eyes give it a x2, x3 or x4 multiplier."
+    }
+  ],
+  "review": "Rich Wilde and the Tome of Insanity is a Play'n GO slot that drags its explorer into Lovecraft territory, with Yog-Sothoth lurking beside a 5x5 grid, and the free demo on this page runs the full game, so you can watch the portal charge before you play for money.\n\nThe page says you spin a 5x5 grid and form winning clusters, and it refers to cascading combos, so winning symbols are removed and new ones fall in. A map beside the grid fills with eyes, and the villain is described as Cthulhu's grandfather.\n\nThree features sit on top. The All-Seeing Eye can place an Eye Frame on the map on any spin, and if a winning cluster lines up with that frame, two to four Wilds are added to the grid. The Portal of Chaos charges by one per winning symbol and has four levels at 8, 16, 30 and 48 charges: the first adds two to four Wilds, the second can eliminate symbols, the third upgrades low-paying symbols, and the fourth awards a Free Spin with all previous effects.\n\nThe Damned Ritual is the big one. Red and green eyes light up on the map and are activated by wins on the marked positions. Twelve red eyes summon Yog-Sothoth as a 2x2 mega wild; three, four or five green eyes give that mega symbol a x2, x3 or x4 multiplier, and any remaining portal effects each grant four Wilds during the summoning. The page doesn't say how clusters are sized or paid, whether more than one Free Spin can be banked, or anything about a bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who enjoy grid games with meters to fill and a story that unfolds across spins. It is a poor fit for anyone who wants a conventional scatter-triggered free spins round.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the closest relative: a Play'n GO cluster grid where wins charge a creature that sets off several features, listed here with a 4,570x maximum win. [Hand of Anubis](/slots/hacksaw-gaming/hand-of-anubis) offers a darker cluster game with persistent multiplier spots.\n\nThe honest downside is how much is gated: Yog-Sothoth needs twelve red eyes and the portal needs 48 charges, so a short session can end before either pays off.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=tomeofinsanity&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Portal of Chaos shows its four levels at 8, 16, 30 and 48 charges in plain view",
+    "Yog-Sothoth lands as a 2x2 mega wild with up to a x4 multiplier from green eyes",
+    "All-Seeing Eye and the first portal level each add two to four Wilds",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "No scatter-triggered free spins; a single Free Spin comes only at the portal's fourth level",
+    "Page doesn't explain cluster sizes or payouts",
+    "Twelve red eyes is a long route to the main event"
+  ],
+  "image": "/thumbs/play-n-go/rich-wilde-and-the-tome-of-insanity.webp",
+  "related": [
+    "reactoonz",
+    "book-of-dead",
+    "hand-of-anubis",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/rich-wilde-and-the-tome-of-insanity"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

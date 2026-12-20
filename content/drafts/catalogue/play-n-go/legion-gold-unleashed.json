@@ -1,0 +1,65 @@
+{
+  "slug": "legion-gold-unleashed",
+  "name": "Legion Gold Unleashed",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-02-29",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "free-spins",
+    "money-collect",
+    "multipliers"
+  ],
+  "themes": [
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Gold Re-Spins",
+      "description": "Six Gold Coins start three Re-Spins with the coins held; each new coin adds a Re-Spin, and filling the reels grants a x1000 multiplier."
+    },
+    {
+      "name": "Mega Free Spins",
+      "description": "Three or more Scatters bring a 3x3 Mega Symbol that moves across the reels before settling, and a Mega Gold Coin starts Gold Re-Spins with nine coins."
+    },
+    {
+      "name": "Gold Bag",
+      "description": "Gold coins landing alongside the Gold Bag collect all Instant Win Prizes on the reels at once."
+    }
+  ],
+  "review": "Legion Gold Unleashed is a Play'n GO slot that marches a Roman legion and its tamed beasts across 5x3 reels, and the free demo on this page runs the full game, so you can see the 3x3 Mega Symbol roam before you play for money.\n\nThe page says you spin 5x3 reels to create winning combinations of symbols. It doesn't state the number of paylines, so check the demo's paytable. The three features all revolve around gold coins.\n\nGold Re-Spins is the hold-and-win round. Six Gold Coins in the base game trigger it with three initial Re-Spins and hold those coins in place. Only Gold Coin Multipliers can land during the feature, and each time one or more coins fills a space, an extra Re-Spin is awarded until the reels are full or the spins run out. Filling the reels grants what the page calls a huge x1000 multiplier; that is the feature's full-grid prize, not a stated maximum win for the game.\n\nMega Free Spins are triggered by three or more Scatters. A 3x3 Mega Symbol appears and spins with the other reels, moving across the reels before settling. If the Mega Symbol itself lands as a Gold Coin, Gold Re-Spins trigger inside the free spins with nine coins instead of the usual six. The Gold Bag works in both the base game and Mega Free Spins: when gold coins land alongside it, every Instant Win Prize on the reels is collected at once.\n\nThe page doesn't give the number of free spins, the coin values, the number of lines or anything about a bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like coin respin games and want a free spins round that can feed back into one. It is less suited to anyone who dislikes bonuses built mostly around collecting cash symbols.\n\n[Wolf Gold](/slots/pragmatic-play/wolf-gold) is the classic comparison, a 5x3 hold-and-win game where six moons start three respins, listed here with a 2,500x maximum win. [Legion X](/slots/nolimit-city/legion-x) covers the same Roman army theme on 5x3 reels with far more aggressive mechanics, listed with a 31,000x maximum win.\n\nThe honest downside is that the base game offers little beyond the coin hunt: the page describes no wilds, multipliers or modifiers outside the two bonus rounds.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=legiongoldunleashed&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Each new coin adds a Re-Spin until the reels are full",
+    "Filling the reels in Gold Re-Spins pays a x1000 multiplier",
+    "Mega Symbol landing as a Gold Coin starts the respins with nine coins",
+    "Gold Bag collects every Instant Win Prize at once",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Number of free spins and coin values are not stated",
+    "No base-game wilds or modifiers described",
+    "Six coins needed to start Gold Re-Spins"
+  ],
+  "image": "/thumbs/play-n-go/legion-gold-unleashed.webp",
+  "related": [
+    "wolf-gold",
+    "legion-x",
+    "reign-of-rome",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/legion-gold-unleashed"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

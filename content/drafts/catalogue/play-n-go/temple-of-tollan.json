@@ -1,0 +1,64 @@
+{
+  "slug": "temple-of-tollan",
+  "name": "Temple of Tollan",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-06-20",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "free-spins",
+    "reel-modifiers",
+    "multipliers"
+  ],
+  "themes": [
+    "adventure",
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Special Symbols",
+      "description": "Each Special Symbol has one to three lives that deplete as adjacent winning clusters land, releasing a Cross, Destroy, Multiplier, Transform or Wild effect."
+    },
+    {
+      "name": "Transform and Wild",
+      "description": "Transform turns all Low-Paying Symbols into their high-paying counterparts, and the Wild symbol brings up to six of what the page calls allies."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Dismantling five Special Symbols unlocks four Free Spins, and five more in a single spin award an additional four spins."
+    }
+  ],
+  "review": "Temple of Tollan is a Play'n GO slot, a grid game set in a gem-studded Aztec temple guarded by the god Tezcatlipoca, and the free demo on this page runs the full game, so you can see what the Special Symbols do before you play for money.\n\nThe official text is flowery and thin on rules. It never states the grid size or how many symbols make a winning cluster, although it does refer to winning clusters and to Obsidian Stones guarding the path, so check the demo's paytable.\n\nEverything revolves around Special Symbols. Each has one to three lives, which are gradually depleted as adjacent winning clusters land beside it. The page names five effects. The Cross removes non-wild symbols in a cross pattern across the grid. Destroy eliminates \"the most powerful symbol\". The Multiplier \"enhances the player win count\", which presumably means it multiplies wins, though no value is given. Transform turns all Low-Paying Symbols into their high-paying counterparts. The Wild symbol brings \"up to six unpredictable allies\", presumably extra wilds.\n\nFree Spins are unlocked by dismantling five Special Symbols, which awards four Free Spins. Special Symbols remain during the round, and if you take down five more in a single spin you are rewarded with an additional four spins. The feature's official name also attaches a promise of wins to these spins; this page doesn't repeat that claim, and the demo will show what the round really does.\n\nThe page doesn't say whether winning symbols are replaced by cascades or how the lives are shared out. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like grid games where the board holds objects to break. It is a weaker fit for anyone who wants clear rules upfront, because this page offers few.\n\n[Reactoonz](/slots/play-n-go/reactoonz), also from Play'n GO, is a cluster game on a 7x7 grid where winning clusters charge a meter instead of chipping away at symbols. [Aztec Clusters](/slots/bgaming/aztec-clusters) shares the temple theme and has its own Destroyer and Booster effects after wins.\n\nThe honest downside is the short bonus: four Free Spins is a small round, and extending it takes five more Special Symbols broken in a single spin.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=templeoftollan&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Special Symbols with one to three lives are worn down by adjacent winning clusters",
+    "Five different effects: Cross, Destroy, Multiplier, Transform and Wild",
+    "Special Symbols remain on the grid during Free Spins",
+    "Five more Special Symbols in a single spin add four Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free Spins round is only four spins long",
+    "Official text is vague and gives no grid size or multiplier value",
+    "Official feature name makes a win promise this page doesn't repeat",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/temple-of-tollan.webp",
+  "related": [
+    "reactoonz",
+    "aztec-clusters",
+    "rise-of-olympus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/temple-of-tollan"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

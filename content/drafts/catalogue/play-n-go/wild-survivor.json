@@ -1,0 +1,64 @@
+{
+  "slug": "wild-survivor",
+  "name": "Wild Survivor",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-05-09",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "money-collect",
+    "multipliers"
+  ],
+  "themes": [
+    "animals",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Wild Prize Gathering",
+      "description": "A Wild Survivor symbol can randomly turn into a collection symbol and award every Instant Win Prize on the reels at once."
+    },
+    {
+      "name": "Free Spins with Boosters",
+      "description": "Three Scatters award 10 spins and a choice of Calls & Lures, the Mug, Night Vision or the Knife, which adds three spins."
+    },
+    {
+      "name": "Wild Checkpoints",
+      "description": "Every fourth Wild in Free Spins reaches a milestone worth five extra spins and +1 animal multiplier, up to 15 extra spins and x3."
+    }
+  ],
+  "review": "Wild Survivor is a Play'n GO slot about roughing it in forests and mountains, with a binocular-toting hiker as its collect symbol, and the free demo on this page runs the full game, so you can try each equipment booster before you play for money.\n\nThe page says you spin 5x3 reels to create winning lines of symbols. It doesn't state how many lines there are, so check the demo's paytable.\n\nThe base-game feature is Wild Prize Gathering. Any Wild Survivor symbol that lands can randomly trigger and turn into a collection symbol, awarding every Instant Win Prize on the reels at once; the page says the bigger the beast, the better the prize. The symbol stays active throughout Free Spins as well.\n\nThree Scatters trigger Free Spins with 10 spins, and before the round starts you choose one piece of equipment. Calls & Lures increase the chance of animal symbols appearing. The Mug increases the chance of Wild symbols. Night Vision boosts the win multiplier of all animal symbols by one. The Knife adds three spins at the start of the round. Wild Checkpoints run on top of that: every fourth Wild that lands during Free Spins reaches a new milestone, each granting five extra spins and raising the animal multiplier by one, up to a maximum of 15 extra spins and a x3 multiplier at the final one.\n\nThe page doesn't give Instant Prize values, the line count or any retrigger beyond the checkpoints, and it says nothing about a bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like collect-style fishing slots but want a change of scenery, and anyone who enjoys picking a booster before a bonus. It is less suited to players who want big stated multipliers, since the animal multiplier tops out at x3.\n\n[Big Bass Bonanza](/slots/pragmatic-play/big-bass-bonanza) is the natural comparison: a 5x3 collect game where the fisherman gathers fish values in free spins, listed here with a 2,100x maximum win. [Wolf Gold](/slots/pragmatic-play/wolf-gold) covers similar wildlife on 5x3 reels with a moon respin feature instead.\n\nThe honest downside is that the collect symbol has to randomly trigger: a Wild Survivor landing next to a reel of prizes does nothing unless the feature fires.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=wildsurvivor&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Choice of four equipment boosters before Free Spins",
+    "Wild Checkpoints add five spins and +1 animal multiplier every fourth Wild, up to 15 extra spins and x3",
+    "Collect symbol stays active throughout Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Animal multiplier caps at x3",
+    "Collect only works when the Wild Survivor symbol randomly triggers",
+    "Number of paylines and Instant Prize values are not stated"
+  ],
+  "image": "/thumbs/play-n-go/wild-survivor.webp",
+  "related": [
+    "big-bass-bonanza",
+    "wolf-gold",
+    "buffalo-king",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/wild-survivor"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

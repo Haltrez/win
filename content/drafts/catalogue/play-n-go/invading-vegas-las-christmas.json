@@ -1,0 +1,62 @@
+{
+  "slug": "invading-vegas-las-christmas",
+  "name": "Invading Vegas: Las Christmas",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-11-16",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "free-spins",
+    "walking-wilds",
+    "respins"
+  ],
+  "themes": [
+    "sci-fi",
+    "space"
+  ],
+  "features": [
+    {
+      "name": "Lock On Respin",
+      "description": "Triggers when a full stack of matching symbols or Wilds fills the first two reels with no match on the third, awarding a re-spin to complete the win."
+    },
+    {
+      "name": "Walking Wilds",
+      "description": "In a Lock On Respin a Stacked Wild on reel three becomes a Walking Wild that covers the reel and moves one reel right per re-spin until it leaves."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Scatters award 12 free spins in which the Lock On Respin and Walking Wild also appear, with the Walking Wild moving left."
+    }
+  ],
+  "review": "Invading Vegas: Las Christmas is a Play'n GO slot that puts its little green invaders in elf hats for a festive sequel, and the free demo on this page runs the full game, so you can see a Walking Wild cross the reels before you play for money.\n\nThe aliens have crashed into Santa's sleigh and taken over his deliveries. The game uses 5x3 reels, and the official page says wins come from winning combinations of symbols without stating a payline or ways count, so check the demo's paytable.\n\nThe base-game feature is the Lock On Respin. It triggers whenever a full stack of matching symbols or Wilds covers the first two reels but the third reel has no matching symbol. The game then locks on and re-spins to try to complete the win. During that mode a Stacked Wild on the third reel turns into a Walking Wild: it covers the whole reel, moves one reel to the right while every other reel re-spins, and the feature ends once it leaves the reels.\n\nThree Scatters trigger the Free Spins round with 12 spins. Both the Lock On Respin and the Walking Wild can appear inside it, with one change: in the standard free spins the Walking Wild moves to the left instead of the right.\n\nThe page doesn't say whether the free spins can be retriggered, what the Walking Wild pays or whether any multiplier is involved. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like stacked-symbol slots where a near miss gets a second chance, and anyone after a light seasonal theme. It is a weaker fit for players who want multipliers or a bonus with several stages.\n\n[Golden Genie And The Walking Wilds](/slots/nolimit-city/golden-genie) is the natural comparison, a 5x3 line game whose genies also walk across the reels; the site lists it with a 9,583x maximum win. [Alien Invaders](/slots/pragmatic-play/alien-invaders) keeps the sci-fi theme with a very different bottom-row win system.\n\nThe honest downside is how specific the trigger is: the respin needs a full stack on both of the first two reels and a miss on the third, and the Walking Wild needs a Stacked Wild on top of that, so the headline feature depends on a chain of conditions.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=laschristmas&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Lock On Respin gives a stacked near miss on reels one and two a second chance",
+    "Walking Wild covers a whole reel and moves across the reels with a re-spin each step",
+    "12 free spins from three Scatters, with both features active inside",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Walking Wild needs a Stacked Wild on reel three during a Lock On Respin",
+    "No multipliers described anywhere in the game",
+    "Official page doesn't state paylines, ways or whether free spins retrigger",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/invading-vegas-las-christmas.webp",
+  "related": [
+    "golden-genie",
+    "alien-invaders",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/invading-vegas-las-christmas"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

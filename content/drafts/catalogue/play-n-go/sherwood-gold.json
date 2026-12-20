@@ -1,0 +1,63 @@
+{
+  "slug": "sherwood-gold",
+  "name": "Sherwood Gold",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-11-02",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "adventure",
+    "history"
+  ],
+  "features": [
+    {
+      "name": "Instant Win Pouches",
+      "description": "Three or more Cash Pouch Scatters anywhere on the reels pay an Instant Win that grows with the number of pouches."
+    },
+    {
+      "name": "Free Spins",
+      "description": "At least three Arrow Scatters trigger free spins with a multiplier on every win except the pouches, plus one extra spin per Arrow Scatter up to 5 more."
+    },
+    {
+      "name": "Arrow Bonus",
+      "description": "You fire one arrow per triggering Arrow Scatter at a grid of targets hiding Instant Win prizes, multipliers and more free spins."
+    }
+  ],
+  "review": "Sherwood Gold is a Play'n GO slot that sends Robin Hood and the Merry Men after the Sheriff of Nottingham's hoarded taxes, and the free demo on this page runs the full game, so you can try the Arrow Bonus before you play for money.\n\nThe game uses 5x3 reels with 20 paylines, so wins form along fixed lines, and two different Scatters do the special work. Cash Pouch Scatters award an Instant Win when three or more land anywhere on the reels, with the prize growing with the number of pouches. Arrow Scatters are the bonus key: at least three trigger the Free Spins round.\n\nDuring the free spins a multiplier applies to every win except the Instant Win Cash Pouches, which are instead larger than they are in the base game. Each Arrow Scatter that lands during the round adds one more spin, up to a maximum of 5 extra.\n\nThe Arrow Bonus sits on top of the free spins. You get one arrow for each Arrow Scatter in the trigger and fire them at a grid of targets, each hiding a reward: Instant Win prizes, multipliers or more free spins. So a four-Scatter trigger gives you four shots at that grid.\n\nThe page doesn't state the number of free spins awarded, the size of the multiplier or the value of any Instant Win, and its sentence about the Arrow Bonus is the only description of what the targets hide. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a traditional payline game with a pick bonus and small cash hits from scatter pouches. It is a weaker fit for anyone who wants cascades, ways or a heavily layered feature set.\n\n[Sword of Arthur](/slots/thunderkick/sword-of-arthur) is a fellow English-legend slot built on ten paylines with expanding symbols and a rising multiplier in its bonus; the site lists it with a 10,000x maximum win. [Fortune Hit'n Roll](/slots/pragmatic-play/fortune-hitn-roll) is a 40-payline adventure game with moving wilds and sticky free spins.\n\nThe honest downside is how much the page leaves out: with no spin count, no multiplier figure and no prize values, the only way to judge the bonus is to run it in the demo.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=sherwoodgold&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Cash Pouch Scatters pay an Instant Win from three or more anywhere on the reels",
+    "A multiplier applies to every free spins win except the pouches, which pay more instead",
+    "Arrow Bonus gives one target pick per triggering Arrow Scatter",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't state the number of free spins or the multiplier size",
+    "Retrigger is limited to 5 extra spins",
+    "Instant Win values are not given",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/sherwood-gold.webp",
+  "related": [
+    "sword-of-arthur",
+    "fortune-hitn-roll",
+    "book-of-dead"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/sherwood-gold"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "20 paylines"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "temple-of-prosperity",
+  "name": "Temple of Prosperity",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-09-14",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "mechanics": [
+    "cascades",
+    "money-collect",
+    "free-spins",
+    "multipliers"
+  ],
+  "themes": [
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Cascades",
+      "description": "Each win removes the winning symbols and drops new ones into the 5x5 grid, which can form further wins."
+    },
+    {
+      "name": "Prize and Collector Symbols",
+      "description": "Prize coins worth x1, x2, x5 or x10 and Mini, Minor, Major and Grand Coins up to x1000 are paid when the Caishen Collector lands at the same time."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Scatters trigger the round, and every five further Scatters add five free spins and raise the multiplier to x3 and then x5."
+    }
+  ],
+  "review": "Temple of Prosperity is a Play'n GO slot set in the temple of the wealth god Caishen, and the free demo on this page runs the full game, so you can watch the cascades and the Collector coins before you play for money.\n\nThe grid is 5x5. Every win starts a cascade: winning symbols vanish, new ones fall into the gaps and can form fresh wins, so one spin can pay several times. The official page says wins come from winning combinations but doesn't say whether they pay on lines, ways or clusters, so the demo's paytable is the place to check.\n\nPrize and Collector symbols give the game its money mechanic. Prize symbols are multiplier coins worth x1, x2, x5 or x10, alongside Mini, Minor, Major and Grand Coins that go up to x1000 your bet. They pay when the Caishen Collector symbol lands on the reels at the same time, gathering every Prize value on screen into one win. Without a Collector on the same screen, the coins are just symbols.\n\nThree or more Scatters in the base game open the Free Spins round. Every five further Scatters collected during the round award five additional free spins and raise the multiplier, first to x3 and eventually to x5. Prize and Collector symbols keep appearing during the free spins, which is where the collects can build on the multiplier.\n\nThe page doesn't give the starting number of free spins, the starting multiplier or how many Scatters it takes to reach x5. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The x1000 figure is the top coin value, not a maximum win for the game.\n\nIt suits players who like Asian-themed collect games and want cascades underneath them. It is a weaker fit for anyone who finds coin values that only pay with a Collector frustrating.\n\n[Caishen's Cash Pots](/slots/pragmatic-play/caishens-cash-pots) builds the same god of wealth into a reel-five collect game with three pots above the reels. [Moon Princess](/slots/play-n-go/moon-princess) is Play'n GO's own 5x5 cascading grid, with free spins earned by clearing the board; the site lists it with a 5,000x maximum win.\n\nThe honest downside is the two-part trigger for every collect: a Grand Coin on screen pays nothing unless a Collector lands with it.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=templeofprosperity&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Cascades after every win on a 5x5 grid",
+    "Prize coins from x1 to x10 plus Mini, Minor, Major and Grand Coins up to x1000",
+    "Every five Scatters in free spins add five spins and lift the multiplier to x3, then x5",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Prize coins only pay when a Collector lands on the same screen",
+    "Official page doesn't state the starting number of free spins or the pay structure",
+    "x1000 is the top coin value, not a stated max win",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/temple-of-prosperity.webp",
+  "related": [
+    "caishens-cash-pots",
+    "moon-princess",
+    "chests-of-cai-shen"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/temple-of-prosperity"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

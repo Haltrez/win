@@ -1,0 +1,64 @@
+{
+  "slug": "honey-rush-100",
+  "name": "Honey Rush 100",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-08-17",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "sticky-wilds",
+    "progressive-multiplier",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Cluster wins",
+      "description": "Five or more matching Diamond, Flower or Honey symbols on the hexagonal grid form a winning cluster, and a Random Wild feature can add two to four Wilds."
+    },
+    {
+      "name": "Sticky Wilds",
+      "description": "A Sticky Wild in a winning cluster moves down to the lowest free position until it wins in the bottom seven spaces and drops into the Honey Pot, adding one to the Multiplier."
+    },
+    {
+      "name": "Overcharge Meter",
+      "description": "Collects up to 15 symbols to upgrade the central symbol, with Drone Colony adding x2 per Wild reaching the bottom and leftover units adding x3 to the Multiplier."
+    }
+  ],
+  "review": "Honey Rush 100 is a Play'n GO grid slot that takes the bee colony of the original Honey Rush onto a hexagonal board, and the free demo on this page runs the full game, so you can watch Sticky Wilds drop into the Honey Pot before you play for money.\n\nWins come from clusters: five or more matching Diamond, Flower or Honey symbols grouped together on the hexagonal grid clear and pay. The official page doesn't state the grid's dimensions, so check the demo. A Random Wild feature can trigger at any time, adding two to four Wilds to random spots.\n\nWhen a Sticky Wild is part of a winning cluster it stays on the grid and moves down to the lowest free position, either directly below or diagonally left or right. Once it wins in one of the bottom seven spaces it drops into the Honey Pot and raises your Multiplier by one.\n\nFilling the on-screen indicator turns it into the Overcharge Meter. Up to 15 symbols can be collected there, and the central symbol is upgraded each time until it can't be upgraded further. The meter also feeds the Multiplier: with the Drone Colony, every Wild that reaches the bottom adds x2, while the Worker Colony awards a Multiplier bonus for each Wild that reaches the bottom. Any Overcharge units left over after the centre symbol is fully upgraded add x3 to the Multiplier.\n\nThe page doesn't explain how you end up in the Drone or Worker Colony, what fills the indicator, or whether there is a free spins round at all, and it gives no multiplier cap. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like cluster grids where wilds travel and meters build. It is a weaker fit for anyone who wants a scatter-triggered free spins round.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is Play'n GO's best-known cluster grid, a 7x7 board where a Quantum meter charges toward the Gargantoon; the site lists it with a 4,570x maximum win. [Sugar Rush](/slots/pragmatic-play/sugar-rush) is a candy cluster game whose multipliers build on marked positions.\n\nThe honest downside is that Sticky Wilds only pay off at the bottom: a Wild winning high on the grid adds nothing to the Multiplier until it reaches the bottom seven spaces.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=honeyrush100&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Sticky Wilds travel down the grid and raise the Multiplier by one when they reach the Honey Pot",
+    "Random Wild feature adds two to four Wilds at any time",
+    "Overcharge Meter upgrades the centre symbol and adds x2 or x3 to the Multiplier",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No free spins round is described on the official page",
+    "Sticky Wilds only feed the Multiplier from the bottom seven spaces",
+    "Grid dimensions and multiplier cap are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/honey-rush-100.webp",
+  "related": [
+    "reactoonz",
+    "sugar-rush",
+    "moon-princess"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/honey-rush-100"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

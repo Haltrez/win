@@ -1,0 +1,66 @@
+{
+  "slug": "scales-of-dead",
+  "name": "Scales of Dead",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-09-07",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "expanding-symbols",
+    "multipliers",
+    "gamble"
+  ],
+  "themes": [
+    "egypt",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Original Free Spins",
+      "description": "Three Tomb Scatters trigger up to eight free spins that can include Special Symbols and Multipliers."
+    },
+    {
+      "name": "Expanding Symbols",
+      "description": "After regular wins, a low-paying symbol on three or more reels or a high-paying symbol on two or more is replaced by a special symbol on those reels."
+    },
+    {
+      "name": "Sandstorm Free Spins",
+      "description": "Two or more Scatters during free spins award four spins with a randomised Multiplier, re-triggered by two more Scatters."
+    },
+    {
+      "name": "Gamble Round",
+      "description": "Wins below 2500 coins can be gambled on colour to double or suit to quadruple, up to 5 consecutive times or 2500 coins."
+    }
+  ],
+  "review": "Scales of Dead is a Play'n GO slot that follows a lone scout across Ancient Egypt in search of the Golden Snake Tomb, and the free demo on this page runs the full game, so you can see the expanding symbols and the gamble before you play for money.\n\nThe official page says wins need at least three matching symbols from the Coloured Royals, Serpent, Fox, Falcon or Amulet, but it doesn't state the grid size or a payline count, so check the demo's paytable. Three Tomb Scatters trigger what the page calls the Original Free Spins, worth up to eight free spins that can include Special Symbols and Multipliers.\n\nExpanding Symbols only trigger after regular wins are paid, and only when enough winning symbols are on the reels: a low-paying symbol needs to be on three or more reels, a high-paying symbol on two or more. When the condition is met, a special symbol replaces the symbols on the affected reels.\n\nSandstorm Free Spins start when two or more Scatters land during the free spins. They give four spins with a randomised Multiplier, and two more Scatters re-trigger them. The page says the re-trigger can potentially increase winnings tenfold, but it doesn't explain what that figure refers to.\n\nA Gamble Round is available on wins below 2500 coins. Guess the card colour to double the win or the suit to quadruple it, up to 5 times or 2500 coins.\n\nThe page doesn't say which symbols count as Special Symbols or what the Original Free Spins multipliers are. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like the Dead series formula with a sandstorm twist and the option to gamble small wins. It is a weaker fit for anyone who wants a long free spins round, given the eight-spin ceiling.\n\n[Book of Dead](/slots/play-n-go/book-of-dead) is the Play'n GO original with ten paylines, a single expanding symbol and a gamble feature of its own; the site lists it with a 5,000x maximum win. [Legacy of Dead](/slots/play-n-go/legacy-of-dead) adds up to three expanding symbols on the same 5x3 layout.\n\nThe honest downside is the official wording: the page's description of the Sandstorm re-trigger and its Original Free Spins is vague enough that the demo, not the page, explains the bonus.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=scalesofdead&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Expanding Symbols trigger after regular wins for both low and high symbols",
+    "Sandstorm Free Spins add four spins with a randomised Multiplier and can re-trigger",
+    "Gamble Round doubles on colour or quadruples on suit, up to 5 times",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spins are capped at eight",
+    "Official wording on the Sandstorm re-trigger is unclear",
+    "Grid size and payline count are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/scales-of-dead.webp",
+  "related": [
+    "book-of-dead",
+    "legacy-of-dead",
+    "rise-of-olympus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/scales-of-dead"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

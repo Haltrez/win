@@ -1,0 +1,64 @@
+{
+  "slug": "moon-princess-power-of-love",
+  "name": "Moon Princess Power of Love",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-01-25",
+  "releaseDatePrecision": "day",
+  "reels": "5x5",
+  "mechanics": [
+    "cluster-pays",
+    "cascades",
+    "free-spins",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Love Triangle",
+      "description": "Clearing symbols fills the Love Meter, and a full meter makes Love, Prince Hail or Prince Blaze use their power across the grid."
+    },
+    {
+      "name": "Prince powers",
+      "description": "Love transforms a random symbol type, Hail synchronises two columns, and Blaze adds two to four of the same symbol."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Clearing the whole grid pays x50 and triggers Free Spins; you choose Hail or Blaze, and further grid clears add three spins each up to 100."
+    }
+  ],
+  "review": "Moon Princess Power of Love is a Play'n GO slot that gives one of the three princesses her own game, with two princes competing for her hand on a 5x5 grid, and the free demo on this page runs the full game, so you can see which prince's power you prefer before you play for money.\n\nThe page says you spin a 5x5 grid and win with clusters of matching symbols, and it refers to cascades, so winning symbols clear and new ones drop in. Love, the angelic princess, is the only one of the trio present.\n\nClearing symbols fills the Love Meter, and when it is full one of three characters acts. Love picks a random symbol type and transforms every matching symbol into another type. Prince Hail freezes two columns so they become synchronised, and Prince Blaze adds two to four of the same symbol to the grid. Clearing the entire grid pays a x50 total prize and triggers Free Spins.\n\nIn Free Spins you pick Hail or Blaze, and the choice decides both the number of starting spins and which power runs through the round; that power activates on every non-winning spin. Clearing the grid again during the feature adds three spins each time, up to a maximum of 100.\n\nThe page doesn't state the starting spin counts for either prince, the multiplier progression or how many symbols fill the meter, and it says nothing about a bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits fans of the original who want a two-way choice in the bonus, and players who like modifiers that fire on dead spins. It is a weaker fit for anyone who wants a scatter trigger, since the only route to Free Spins described is clearing all 25 positions.\n\n[Moon Princess](/slots/play-n-go/moon-princess) is the obvious comparison: the original 5x5 grid with Love, Star and Storm, where clearing the grid also opens the bonus, listed here with a 5,000x maximum win. [Rise of Olympus](/slots/play-n-go/rise-of-olympus) applies the same formula to three Greek gods and their powers.\n\nThe honest downside is the trigger: every path to Free Spins on the page runs through a full grid clear, so the bonus can stay out of reach through many partial clears.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=poweroflove&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Clearing the grid pays x50 the total bet and starts Free Spins",
+    "Choose Prince Hail or Prince Blaze to shape the bonus",
+    "Love Meter powers fire when the meter fills",
+    "Grid clears in Free Spins add three spins, up to 100",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Free Spins need the whole 5x5 grid cleared",
+    "Starting spin counts for each prince are not stated",
+    "Only one of the three princesses appears"
+  ],
+  "image": "/thumbs/play-n-go/moon-princess-power-of-love.webp",
+  "related": [
+    "moon-princess",
+    "rise-of-olympus",
+    "reactoonz"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/moon-princess-power-of-love"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Cluster pays"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "legacy-of-gems-blitzways",
+  "name": "Legacy of Gems Blitzways",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2025-01-23",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cascades",
+    "free-spins",
+    "sticky-wilds",
+    "multipliers"
+  ],
+  "themes": [
+    "gems",
+    "asian"
+  ],
+  "features": [
+    {
+      "name": "Cascading Wins",
+      "description": "Every winning cluster disappears and new symbols drop in until no new winning combinations appear."
+    },
+    {
+      "name": "Multiplier Wilds",
+      "description": "Clusters without Wilds generate standard Wilds, while clusters that use Wilds turn them into Multiplier Wilds."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Scatters award 8 Free Spins with a random Sticky Wild, all Wilds sticky and an extra spin per Scatter, up to 46 Free Spins."
+    }
+  ],
+  "review": "Legacy of Gems Blitzways is a Play'n GO slot set among gems floating in the clouds, and the free demo on this page runs the full game, so you can watch winning clusters create Wilds before you play for money.\n\nThe official page describes wins as clusters. Every winning cluster disappears, new symbols drop into the gaps, and the cascades continue until no new winning combination appears. What the page never explains is the Blitzways of the title. It gives no grid size, no number of ways and no minimum cluster size, so the grid and win type are left empty on this page and the demo's paytable is the place to check them.\n\nWilds are made by the wins themselves. A winning cluster that doesn't use a Wild generates a standard Wild. A cluster that does use Wilds turns them into Multiplier Wilds, and the page says the multiplier grows with the number of Wilds and clusters involved. It prints no multiplier values and no cap.\n\nThree or more Scatters start the Free Spins round with 8 Free Spins. A Sticky Wild appears in a random position at the start, and all Wilds remain sticky for the whole feature, so Wilds created by clusters stay on the grid. Each Scatter that lands during the round adds one extra spin, and the page puts the most you can reach at 46 Free Spins.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like cascade games where the board gets better as a feature goes on. It is a weaker fit for anyone who prefers fixed paylines and a paytable they can read in advance.\n\n[Reactoonz](/slots/play-n-go/reactoonz) is the studio's best-known cascading game on the site, a 7x7 grid where clusters of five or more win and charge the Gargantoon. [Moon Princess](/slots/play-n-go/moon-princess) uses a 5x5 grid where every drop raises a win multiplier, and its free spins come from clearing the grid, not from Scatters as they do here.\n\nThe honest downside is the missing arithmetic. With no multiplier values printed, the page gives no way to tell what a Multiplier Wild is worth, and that is the part of the game the top wins would have to come from.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=legacyofgemsblitzways&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Winning clusters create Wilds, and Wilds used in a win become Multiplier Wilds",
+    "Cascades continue until no new winning combination appears",
+    "All Wilds stay sticky for the whole Free Spins round",
+    "Each Scatter in Free Spins adds a spin, up to 46 Free Spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No multiplier values are printed for the Multiplier Wilds",
+    "The Blitzways in the title are never explained",
+    "Official page doesn't state the grid size or minimum cluster",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/legacy-of-gems-blitzways.webp",
+  "related": [
+    "reactoonz",
+    "moon-princess",
+    "rise-of-olympus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/legacy-of-gems-blitzways"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "piggy-blitz",
+  "name": "Piggy Blitz",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-09-21",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "money-collect",
+    "free-spins",
+    "jackpot",
+    "multipliers"
+  ],
+  "themes": [
+    "classic",
+    "animals"
+  ],
+  "features": [
+    {
+      "name": "Cash Collection Symbols",
+      "description": "Wins need three or more Pig, Dice, Letter, Diamond Chip or Coin symbols, with a Bonus Cash Collection symbol that helps collect more coins and three fixed jackpots."
+    },
+    {
+      "name": "Blitz Spinz",
+      "description": "Three, four, five or six Scatters award five, ten, 25 or 50 free spins, with a major prize on the six-Scatter trigger."
+    },
+    {
+      "name": "Gold Coins",
+      "description": "Gold Coins with varying values can land at any point, with a maximum Multiplier of x25 your bet."
+    }
+  ],
+  "review": "Piggy Blitz is a Play'n GO slot about a band of pigs stuffing gold coins into your piggy bank, and the free demo on this page runs the full game, so you can see the coins and Cash Collection symbols before you play for money.\n\nThe official page is thin on the basics. It says wins come from matching three or more Pig, Dice, Letter, Diamond Chip and Coin symbols, but it doesn't state the grid size or whether wins pay on lines or ways, so check the demo's paytable.\n\nCoins are the theme and the mechanic. Gold Coins with varying values can land at any point during play, and the page caps a single coin at a x25 Multiplier of your bet. A Bonus Cash Collection symbol helps to collect more coins, and there are three fixed jackpots. The page doesn't say what the Cash Collection symbol does to the coins on screen, how the piggy bank fills or what makes it explode, which is a real gap.\n\nThree Scatters open the Blitz Spinz Free Spins round with five spins, four Scatters give ten, five give 25 and six give 50 spins plus a major prize. Inside the round, the page says only Cash Collection symbols and a special spin type can be collected. Everything else about the round, including when the Piggy Bank explodes, is left to the game itself.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The x25 coin cap is a single-symbol value, not a ceiling for the game. The page's language about the rewards you can expect is marketing, and the demo is the place to judge it.\n\nIt suits players who like coin-collecting games with a big spread in bonus length. It is a weaker fit for anyone who wants the rules laid out before they spin.\n\n[Magic Piggy OG](/slots/hacksaw-gaming/magic-piggy-og) is a 5x3 pig slot whose mystery piggies reveal cash stacks and multiplier coins; the site lists it with a 2,500x maximum win. [Piggy Bank Hold&Win](/slots/bgaming/piggy-bank-hold-and-win) is a compact 3x3 coin respin game, also listed at 2,500x.\n\nThe honest downside is the gap between three and six Scatters: five spins from the standard trigger is a short round, and the 50-spin version needs all six Scatters at once.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=piggyblitz&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Gold Coins worth up to x25 your bet can land at any point in play",
+    "Blitz Spinz scale from five free spins with three Scatters to 50 with six",
+    "Three fixed jackpots sit alongside the coin collection",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Standard three-Scatter trigger awards only five free spins",
+    "Official page doesn't explain how the piggy bank fills or explodes",
+    "Grid size and pay structure are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/piggy-blitz.webp",
+  "related": [
+    "magic-piggy-og",
+    "piggy-bank-hold-and-win",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/piggy-blitz"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

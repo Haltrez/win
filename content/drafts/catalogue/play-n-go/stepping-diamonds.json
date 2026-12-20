@@ -1,0 +1,60 @@
+{
+  "slug": "stepping-diamonds",
+  "name": "Stepping Diamonds",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-10-10",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "hold-and-win",
+    "jackpot"
+  ],
+  "themes": [
+    "gems",
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Step 'n Win",
+      "description": "Each spin can show 1 to 5 steps above the game, and a golden-framed diamond enhances all visible cash symbols by the number of steps shown."
+    },
+    {
+      "name": "Lock 'n Spin",
+      "description": "Landing 6 or more cash symbols in a single spin unlocks up to five rows with 15, 20 or 25 positions."
+    },
+    {
+      "name": "Instant Jackpots",
+      "description": "Instant Jackpots can appear in Lock 'n Spin, and filling the screen with prize symbols triggers Step 'n Win with the maximum five steps."
+    }
+  ],
+  "review": "Stepping Diamonds is a Play'n GO slot that mixes classic fruit symbols with gems and cash prizes in a glamorous casino setting, and the free demo on this page runs the full game, so you can watch the step counter at work before you play for money.\n\nThe official page is short. It describes reels filled with fruit symbols, gleaming gems and glitzy architecture, but it doesn't state the grid size, the number of paylines or how ordinary wins are formed, so the demo's paytable is the place to check those.\n\nThe first feature is Step 'n Win. Each spin can display a number of steps from 1 to 5 above the game. When a golden-framed diamond lands, it enhances the value of all visible cash symbols by the number of steps shown. So the same diamond does more under a five than under a one.\n\nThe second is Lock 'n Spin, which starts when 6 or more cash symbols land in a single spin. Depending on how many cash symbols you land, the feature unlocks up to five rows with 15, 20 or 25 positions. The page mentions Instant Jackpots in this round and says Step 'n Win can trigger during it. Fill the screen with prize symbols and Step 'n Win triggers with the maximum five steps.\n\nLeft out: how many spins Lock 'n Spin gives, what cash symbols and Instant Jackpots are worth, and any free spins round, since none is mentioned. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a simple fruit-and-gem game with one lock-and-collect bonus. It is a weaker fit for anyone who wants free spins or a detailed rule set.\n\n[Eternal Diamonds](/slots/pragmatic-play/eternal-diamonds) is the closest match on the site: another diamond-themed hold and win game, where chip pots trigger respins with up to three modifiers. [Fire Joker](/slots/play-n-go/fire-joker), also from Play'n GO, covers the classic fruit side on a 3x3 grid with a one-reel respin and a multiplier wheel.\n\nThe honest downside is that the step counter cuts both ways: a diamond that lands under a single step does the least it can, and the page gives no hint of how the step number is decided.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=steppingdiamonds&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Step counter from 1 to 5 boosts every visible cash symbol when a framed diamond lands",
+    "Lock 'n Spin can open up to five rows with 25 positions",
+    "A full screen of prize symbols triggers Step 'n Win at the maximum five steps",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't state the grid size, paylines or how many spins Lock 'n Spin gives",
+    "No free spins round is described",
+    "Cash symbol and Instant Jackpot values are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/stepping-diamonds.webp",
+  "related": [
+    "fire-joker",
+    "eternal-diamonds",
+    "bling-blitz-diamond-drop"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/stepping-diamonds"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "mega-don-feeding-frenzy",
+  "name": "Mega Don: Feeding Frenzy",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-12-07",
+  "releaseDatePrecision": "day",
+  "reels": "5x4",
+  "mechanics": [
+    "free-spins",
+    "expanding-symbols",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "animals",
+    "fishing"
+  ],
+  "features": [
+    {
+      "name": "Snack Time",
+      "description": "At any point in the base game one to three standard symbols turn into a higher-paying shark symbol and expand on the reels."
+    },
+    {
+      "name": "Shark Feast",
+      "description": "Three or more Scatters let you pick the Leopard Shark, Hammerhead or Mega Don for ten, eight or six free spins, with that shark stacked on the reels."
+    },
+    {
+      "name": "Retrigger",
+      "description": "More Scatters during the Shark Feast add free spins up to a maximum of 20."
+    }
+  ],
+  "review": "Mega Don: Feeding Frenzy is a Play'n GO slot that brings its prehistoric shark back for a second hunt, and the free demo on this page runs the full game, so you can watch Snack Time strike before you play for money.\n\nThe game plays on 5x4 reels, and the official page says wins come from winning combinations of symbols across them without stating a payline or ways count, so check the demo's paytable for that.\n\nSnack Time is the base-game feature. It can trigger at any point, choosing one to three of the standard symbols at random and turning them into one of the higher-paying shark symbols. The chosen symbols then expand on the reels, which is where the larger base-game wins are meant to come from.\n\nThree or more Scatters open the Shark Feast. You pick one of three sharks to take the first bite: the Leopard Shark awards ten free spins, the Hammerhead eight and the Mega Don six. Whichever shark you choose appears as a stacked symbol throughout the round, so the trade-off is fewer spins for a more valuable stacked shark. More Scatters during the round retrigger it, up to a maximum of 20 free spins.\n\nThe page doesn't say how far the Snack Time symbols expand, how the three sharks differ in pay value or what the Scatter itself is worth. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a pick-your-bonus decision with a clear trade-off and a base game that does something between bonuses. It is a weaker fit for anyone who wants the collect-and-cash fishing formula, because there are no money symbols here at all.\n\n[Big Bass Bonanza](/slots/pragmatic-play/big-bass-bonanza) is the fishing slot most players will measure it against, a 5x3 line game where a fisherman wild collects cash fish in the free spins; the site lists it with a 2,100x maximum win. [Dorks of the Deep](/slots/hacksaw-gaming/dorks-of-the-deep) shares the 5x4 underwater grid and expands treasure chests into wild reels.\n\nThe honest downside is the 20-spin cap: picking the Leopard Shark for ten spins leaves only ten more to gain from retriggers, so the retrigger is worth less than it sounds.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=megadonfeedingfrenzy&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Snack Time turns one to three symbols into expanding shark symbols in the base game",
+    "You choose the shark for the bonus: ten, eight or six free spins with that shark stacked",
+    "Shark Feast can be retriggered up to 20 free spins",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Free spins are capped at 20 in total, including retriggers",
+    "Official page doesn't state paylines or ways, or what each shark pays",
+    "No multipliers or money symbols described",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/mega-don-feeding-frenzy.webp",
+  "related": [
+    "big-bass-bonanza",
+    "dorks-of-the-deep",
+    "fire-joker"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/mega-don-feeding-frenzy"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

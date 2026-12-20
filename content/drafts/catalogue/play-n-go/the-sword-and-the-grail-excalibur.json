@@ -1,0 +1,63 @@
+{
+  "slug": "the-sword-and-the-grail-excalibur",
+  "name": "The Sword and the Grail Excalibur",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-04-25",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "multipliers",
+    "free-spins",
+    "sticky-wilds",
+    "walking-wilds"
+  ],
+  "themes": [
+    "fantasy",
+    "adventure"
+  ],
+  "features": [
+    {
+      "name": "Wild Multipliers",
+      "description": "The Sword can emerge from the stone on any base-game spin and apply a x2, x3, x10 or x100 multiplier to all Wilds present."
+    },
+    {
+      "name": "Instant Prizes",
+      "description": "Prize symbols pay immediately without collectors, with an active Sword Multiplier applied first."
+    },
+    {
+      "name": "Free Spins and Wandering Wilds",
+      "description": "A two-segment wheel grants up to 15 Free Spins and four starting scatters; five collected scatters raise the Sword Multiplier and add three spins, while sticky wilds move in unison each round."
+    }
+  ],
+  "review": "The Sword and the Grail Excalibur is a Play'n GO slot that returns to Camelot as a sequel to the studio's 2019 original, and the free demo on this page runs the full game, so you can watch the sticky wilds march before you play for money.\n\nPlay'n GO files it as a Video Slot in its Arthurian Legend series. The official page doesn't state the grid or how wins form, so the demo's paytable is the place to check.\n\nWild Multipliers come from the sword in the stone, which can emerge on any base-game spin and apply a multiplier of x2, x3, x10 or x100 to every Wild present on that spin. Instant Prizes are prize symbols that pay immediately without needing a collector, and if a Sword Multiplier is active it is applied before the prize is paid.\n\nThe Free Spins description is the least clear part of the page. It says a wheel with two segments is spun, granting up to 15 Free Spins and four starting scatters, and that collecting five scatters raises the Sword Multiplier through x2, x3, x10 or x100 and adds three more Free Spins. During the round any wild that lands becomes sticky, and on each spin all wilds move together in one direction, up, down, left or right, until they eventually fall off the reels. The page doesn't say what triggers the round in the first place, what the two wheel segments contain or whether a bonus buy exists, so we don't guess further. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like wandering sticky wilds and a multiplier that can jump straight to x100. It is less suited to anyone who wants a fully explained bonus, because the trigger isn't on the page.\n\n[Avalon: The Lost Kingdom](/slots/bgaming/avalon-the-lost-kingdom) is another Arthurian line slot whose action sits in the free spins, listed here with a 3,812x maximum win. [Golden Genie And The Walking Wilds](/slots/nolimit-city/golden-genie) is the closer mechanical match, with wilds that walk and raise their multipliers as they go.\n\nThe honest downside is the x100 top multiplier itself: the page lists it alongside x2 and x3 without any indication of how the values are weighted, so the headline figure may say little about an ordinary spin.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=excalibur&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Sword Multiplier of x2, x3, x10 or x100 applies to every Wild on the spin",
+    "Instant Prizes pay at once with no collector needed",
+    "Sticky wilds move together each free spin and stay until they leave the reels",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Official page doesn't say what triggers Free Spins",
+    "Grid size and paylines are not stated",
+    "Wheel description is vague about what its two segments hold"
+  ],
+  "image": "/thumbs/play-n-go/the-sword-and-the-grail-excalibur.webp",
+  "related": [
+    "avalon-the-lost-kingdom",
+    "golden-genie",
+    "book-of-dead",
+    "golden-avalon-hold-and-win"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/the-sword-and-the-grail-excalibur"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

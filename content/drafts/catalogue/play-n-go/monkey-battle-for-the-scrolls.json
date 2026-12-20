@@ -1,0 +1,66 @@
+{
+  "slug": "monkey-battle-for-the-scrolls",
+  "name": "Monkey: Battle for the Scrolls",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-10-26",
+  "releaseDatePrecision": "day",
+  "reels": "5x3",
+  "mechanics": [
+    "ways",
+    "free-spins",
+    "multipliers",
+    "jackpot",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "asian",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Character Features",
+      "description": "When a hero appears above a reel with a Demon symbol he attacks: stacked Wilds, symbols transformed into one type, split symbols or random Wilds."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three Closed Scroll Scatters trigger a round where you pick a hero, each giving a different number of free spins and multiplier level."
+    },
+    {
+      "name": "Jackpots",
+      "description": "A percentage of bets feeds Minor and Major progressives; two Jackpot symbols on the highlighted middle reels win the Minor, three the Major."
+    }
+  ],
+  "review": "Monkey: Battle for the Scrolls is a Play'n GO slot that sends Sun Wukong and his companions into battle against demons, and the free demo on this page runs the full game, so you can see the four hero features before you play for money.\n\nThe game uses 5x3 reels with up to 7,776 Way Wins, and matching symbols pay from left to right. The official page doesn't explain how a 5x3 grid reaches that many ways, though Pigsy's ability to split symbols suggests the answer.\n\nThe Character Features are the base-game engine. When a hero appears above a reel that holds a Demon symbol, he swings in: the Monkey King throws his staff to create stacked Wilds on that reel, Tripitaka transforms a selection of random symbols into one type, Pigsy splits random symbols to open up more ways, and Sandy turns random symbols into Wilds.\n\nThree Closed Scroll Scatters trigger the Free Spins round. You then choose a hero to assist you, each giving a different number of free spins paired with a different multiplier level. The page doesn't list the spin counts or multiplier values for any hero.\n\nThere are also two progressive jackpots. A percentage of all bets feeds Minor and Major pots above the reels. At random in the base game the three middle reels are highlighted and Jackpot symbols can land on them: two Jackpot symbols win the Minor, three win the Major.\n\nPlay'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The page also gives no seed values for the jackpots.\n\nIt suits players who enjoy character-driven modifiers and a progressive pot on the side. It is a weaker fit for anyone who wants to know exactly what each bonus choice is worth in advance.\n\n[Monkey Warrior](/slots/pragmatic-play/monkey-warrior) follows the same Wu Kong legend on 243 ways with a jackpot respin round and a high-symbol free spins round. [3 Lucky Monkeys Hold & Win](/slots/bgaming/3-lucky-monkeys-hold-and-win) is a 20-line coin-collecting game with five jackpots; the site lists it with a 5,000x maximum win.\n\nThe honest downside is the jackpot route: the Jackpot symbols only appear when the middle reels are randomly highlighted, so the progressive pots are a random extra rather than something you can work toward.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=monkeyscrolls&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Four hero features add stacked Wilds, symbol transforms, splits or random Wilds when a demon appears",
+    "Up to 7,776 Way Wins on a 5x3 grid",
+    "You choose the hero, spin count and multiplier level for the free spins",
+    "Minor and Major progressive jackpots fed by a percentage of bets",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Official page doesn't list the free spins counts or multiplier values per hero",
+    "Jackpot symbols only appear when the middle reels are randomly highlighted",
+    "No explanation of how the ways count reaches 7,776",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/monkey-battle-for-the-scrolls.webp",
+  "related": [
+    "monkey-warrior",
+    "3-lucky-monkeys-hold-and-win",
+    "rise-of-olympus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/monkey-battle-for-the-scrolls"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "Up to 7,776 ways"
+}

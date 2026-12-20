@@ -1,0 +1,68 @@
+{
+  "slug": "joker-flip",
+  "name": "Joker Flip",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-08-08",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "respins",
+    "walking-wilds",
+    "multipliers"
+  ],
+  "themes": [
+    "classic"
+  ],
+  "features": [
+    {
+      "name": "Lock On Re-spins",
+      "description": "When full stacks land on reels one and two without connecting to reel three for a win, the third reel spins again."
+    },
+    {
+      "name": "Casino Free Spins",
+      "description": "Three Scatters award 12 Free Spins with more higher-paying stacked symbols on reels one and two."
+    },
+    {
+      "name": "Walking Wilds",
+      "description": "A full stack of Wilds on the central reel becomes a Walking Wild with three Re-spins, moving left to right in the base game and right to left in Free Spins."
+    },
+    {
+      "name": "Mystery Symbols",
+      "description": "Presents burst open once the reels stop to reveal symbols and can spawn Wild Multipliers of up to x10."
+    }
+  ],
+  "review": "Joker Flip is a Play'n GO slot that takes a fiery Joker to Las Vegas, with the base game on the strip by day and the bonus in a casino at night, and the free demo on this page runs the full game, so you can try every feature before you play for money.\n\nWins form across 20 paylines. The page doesn't state the grid size, so check the demo. Mystery Symbols appear throughout: these presents land on the reels and burst open once the reels stop, revealing the symbols inside, and they have a chance of spawning Wild Multipliers of up to x10.\n\nLock On Re-spins trigger when a full stack of symbols appears on both reel one and reel two but neither connects to a third symbol on reel three for a win. The third reel then spins again.\n\nWalking Wilds work in the base game and in the bonus. Whenever a full stack of Wild symbols lands on the central reel, it transforms into a Walking Wild and offers three Re-spins. In the base game it moves from left to right on each spin until it leaves the reels; during Casino Free Spins it moves from right to left.\n\nLanding three Scatter symbols in the base game starts Casino Free Spins with 12 Free Spins. Throughout the round, more higher-paying stacked symbols appear on reels one and two.\n\nThe page doesn't say whether the round can be retriggered or how the three Re-spins fit with the wild's walk. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The x10 is a wild multiplier, not a ceiling for the game.\n\nIt suits players who like a classic-looking line slot with several small features instead of one big one. It is a weaker fit for anyone chasing collectable prizes or a climbing multiplier.\n\n[Fire Joker](/slots/play-n-go/fire-joker), from the same studio, uses the same idea of respinning a reel after two stacked reels miss, on a smaller 3x3 grid with five paylines. [Harlequin Carnival](/slots/nolimit-city/harlequin-carnival) is a darker 5x3 game whose wilds also walk across the reels while respins play.\n\nThe honest downside is that two of the features need full stacks in exact places: reels one and two for the re-spin, the central reel for the Walking Wild.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=jokerflip&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Mystery Symbols can spawn Wild Multipliers of up to x10",
+    "Walking Wilds come with three Re-spins in both the base game and the bonus",
+    "Casino Free Spins start with 12 Free Spins and more stacked high-paying symbols",
+    "Lock On Re-spins give stacked reels one and two another chance",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Re-spins and Walking Wilds depend on full stacks landing on specific reels",
+    "Official page doesn't state the grid size",
+    "No retrigger is described for Casino Free Spins",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/joker-flip.webp",
+  "related": [
+    "fire-joker",
+    "harlequin-carnival",
+    "golden-genie"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/joker-flip"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team",
+  "winType": "20 paylines"
+}

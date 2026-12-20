@@ -1,0 +1,66 @@
+{
+  "slug": "mafia-gold",
+  "name": "Mafia Gold",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-08-01",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "free-spins",
+    "multipliers",
+    "money-collect",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "crime"
+  ],
+  "features": [
+    {
+      "name": "The Feature Reel",
+      "description": "The Feature Reel holds multipliers that are activated when the Mafia Boss symbol with a Golden Frame lands on the same row."
+    },
+    {
+      "name": "Drive-By Feature",
+      "description": "Triggers at random during the base game and creates three to eight wilds in random positions."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Up to five Scatters award up to twenty Free Spins, where bullets wear down four rivals with ten hit points each and every defeat adds five Free Spins."
+    },
+    {
+      "name": "Cash Hit Feature",
+      "description": "After all four mafia members are defeated, each golden-framed Mafia Boss collects the safe values on its row of the Feature Reel."
+    }
+  ],
+  "review": "Mafia Gold is a Play'n GO slot set in a criminal underworld where rival gangs fight for control of a city, and the free demo on this page runs the full game, so you can see how the bullets and the Feature Reel work before you play for money.\n\nThe page doesn't state the grid size or how wins are paid, so check the demo's paytable. What it describes is a Feature Reel. During standard gameplay it holds multipliers, which are activated by landing the high-paying Mafia Boss symbol with a Golden Frame on the same row. The Drive-By Feature triggers at random during the base game and creates three to eight wilds in random positions.\n\nFree Spins are unlocked by landing up to five Scatter symbols, awarding up to twenty Free Spins; the page gives neither the minimum number of Scatters nor the spins for each count. In this round you collect bullets and prize values from the Feature Reel. Each bullet reduces the life of rival mafia members, and there are four foes with ten hit points each. Defeating one awards five additional Free Spins and transforms that member's symbols into the high-paying Mafia Boss, the symbol that can carry the golden frame.\n\nDefeat all four and you enter the Cash Hit Feature. The Feature Reel now contains only blanks or safe values, and each golden-framed Mafia Boss collects the safe values on the same row.\n\nThe page doesn't say how large the multipliers or safe values are, or exactly how a bullet is collected. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like a bonus with a visible target to work towards and an extra reel to watch. It is a weaker fit for anyone who prefers a slot they can understand without reading the rules.\n\n[Grand Patron](/slots/bgaming/grand-patron) is another crime game driven by extra reels, with one above and one below a 20-payline grid. [Cash Crew](/slots/hacksaw-gaming/cash-crew) offers a heist theme in which a scatter collects the cash symbols on screen.\n\nThe honest downside is the length of the road to the Cash Hit Feature: four rivals with ten hit points each must all be defeated first, and the page gives no idea how quickly bullets arrive.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=mafiagold&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Feature Reel multipliers are activated by golden-framed Mafia Boss symbols on the same row",
+    "Drive-By Feature creates three to eight wilds at random in the base game",
+    "Each defeated rival adds five Free Spins and turns its symbols into the Mafia Boss",
+    "Cash Hit Feature collects safe values after all four rivals fall",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Four rivals with ten hit points each stand between you and the Cash Hit Feature",
+    "Official page doesn't state the grid size or win type",
+    "Multiplier and safe values are not stated",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/mafia-gold.webp",
+  "related": [
+    "grand-patron",
+    "cash-crew",
+    "the-godfather-3-pillars-of-power"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/mafia-gold"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

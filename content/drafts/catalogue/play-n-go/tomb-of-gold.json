@@ -1,0 +1,64 @@
+{
+  "slug": "tomb-of-gold",
+  "name": "Tomb of Gold",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2024-04-11",
+  "releaseDatePrecision": "day",
+  "reels": "6x4",
+  "mechanics": [
+    "hold-and-win",
+    "respins",
+    "multipliers",
+    "free-spins",
+    "grid-expansion"
+  ],
+  "themes": [
+    "egypt"
+  ],
+  "features": [
+    {
+      "name": "Hold'n Spin",
+      "description": "Six Golden Coin Scatters expand the reels to 6x5, clear everything but Gold Coins and award five spins, with coins holding until the round ends."
+    },
+    {
+      "name": "Coin Multipliers",
+      "description": "Each coin added raises every coin's multiplier by one, a Special Coin Scatter adds a spin up to five, and the round is capped at x900 the bet."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three standard Scatters spin a wheel whose needle sets both the number of spins and the round's multiplier."
+    }
+  ],
+  "review": "Tomb of Gold is a Play'n GO slot that sends you under the desert dunes to a sealed royal tomb, and the free demo on this page runs the full game, so you can see the reels expand for Hold'n Spin before you play for money.\n\nThe page says you spin 6x4 reels to create winning combinations of symbols. It doesn't state the number of paylines or ways, so check the demo's paytable. The theme is straight Egyptian treasure hunting.\n\nHold'n Spin is the centrepiece. Landing six Golden Coin Scatters in the base game triggers it, and the tomb's mechanisms expand the reels to a 6x5 layout. Every symbol except the Gold Coins is removed and you get five spins. Each coin that lands holds in place until the round ends, and with each coin added, every coin's multiplier value rises by one, so with four coins on the reels each carries a x4 multiplier. A Special Coin Scatter adds one spin, up to a maximum of five. The page says you can win a maximum of x900 your bet during this round; that is the cap for the Hold'n Spin feature, not a maximum win for the game.\n\nFree Spins are separate. Three standard Scatter Symbols open the chamber, a wheel spins, and where the needle lands dictates both the number of spins and the multiplier for the round. The page doesn't print the wheel's spin counts or multiplier values, doesn't explain whether the two features can meet, and says nothing about a bonus buy. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing.\n\nIt suits players who like hold-and-win coin rounds with a twist, since the shared multiplier makes every extra coin count more than once. It is less suited to anyone who wants a big ceiling on the coin feature, because x900 is stated as its limit.\n\n[Legacy of Dead](/slots/play-n-go/legacy-of-dead) is the studio's own Egyptian benchmark on 5x3 reels with ten paylines and expanding symbols, listed here with a 5,000x maximum win. [Wolf Gold](/slots/pragmatic-play/wolf-gold) is the classic hold-and-win comparison, with moon respins on 5x3 reels and a 2,500x maximum win in our listing.\n\nThe honest downside is the x900 cap: a 6x5 grid of coins sounds dramatic, but the feature can't pay beyond that figure.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=tombofgold&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Every added coin raises every coin's multiplier by one",
+    "Reels expand to 6x5 for Hold'n Spin",
+    "Wheel-decided Free Spins with a round multiplier",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Play'n GO's page doesn't publish RTP, volatility or max win",
+    "Hold'n Spin wins are capped at x900 the bet",
+    "Wheel values and line count are not stated",
+    "Six coins needed to trigger the main feature"
+  ],
+  "image": "/thumbs/play-n-go/tomb-of-gold.webp",
+  "related": [
+    "legacy-of-dead",
+    "book-of-dead",
+    "wolf-gold",
+    "hand-of-anubis"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/tomb-of-gold"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}

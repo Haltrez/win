@@ -1,0 +1,68 @@
+{
+  "slug": "sweet-alchemy-100",
+  "name": "Sweet Alchemy 100",
+  "provider": "play-n-go",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": "2023-07-27",
+  "releaseDatePrecision": "day",
+  "mechanics": [
+    "cascades",
+    "free-spins",
+    "multipliers",
+    "progressive-multiplier",
+    "reel-modifiers"
+  ],
+  "themes": [
+    "candy",
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Witch Powers",
+      "description": "On non-winning spins Cherry upgrades a low symbol, Berry adds extra symbols or Apple removes two low-paying symbol types."
+    },
+    {
+      "name": "Trinity Metre",
+      "description": "High-paying wins fill the metre; when full, all three Witch Powers fire in succession for one free round, resetting the Win Multiplier unless Free Spins trigger."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Clearing the grid during the Trinity feature triggers Free Spins, where your chosen witch sets the spin count and fires on every non-winning spin."
+    },
+    {
+      "name": "Win Multiplier",
+      "description": "The Win Multiplier is limited to x100, and clearing the grid outside the Trinity feature pays a Clear Grid Prize of a 50x Win Multiplier."
+    }
+  ],
+  "review": "Sweet Alchemy 100 is a Play'n GO grid slot in which Candy the Witch hands the classroom to her three little sisters, and the free demo on this page runs the full game, so you can watch the Witch Powers fire before you play for money.\n\nWins come from removing Heart, Sugar Cube, Bean or Donut symbols from the grid, and the official page doesn't state the grid size or how many connected symbols make a win, so check the demo's paytable. A Win Multiplier builds as you go, capped at x100.\n\nWitch Powers fire on non-winning spins, one of the three at random. Cherry transforms a low-paying symbol into a more valuable one. Berry adds extra symbols to help reach Free Spins. Apple removes two types of low-paying symbol from the grid, and if none are left you choose a Wild or a high-paying symbol instead.\n\nHigh-paying wins fill the Trinity metre. When it is full, Cherry, Berry and Apple perform their powers in quick succession and grant one free round, but the Win Multiplier resets before that round starts unless the Free Spins are triggered. Clearing the grid during the Trinity feature triggers Free Spins. You pick one of the three witches, which sets the number of free spins and the non-winning effect, and her power fires on every non-winning free spin. Clear the grid without using the Trinity feature and a Clear Grid Prize pays a 50x Win Multiplier on top of your bet.\n\nThe page doesn't give the spin counts for each witch, what fills the Trinity metre or the cap on free spins beyond saying there is one. Play'n GO's page doesn't publish RTP, volatility or max win; the game's own info screen shows the RTP of the version you are playing. The x100 is a multiplier cap, not a maximum win.\n\nIt suits players who like the Moon Princess formula with the misses doing the work. It is a weaker fit for anyone who wants a scatter-triggered bonus.\n\n[Moon Princess](/slots/play-n-go/moon-princess) is the template, a 5x5 cascading grid where Trinity bursts clear the board for free spins; the site lists it with a 5,000x maximum win. [Sugar Rush](/slots/pragmatic-play/sugar-rush) is a candy cluster game with position multipliers.\n\nThe honest downside is the multiplier reset: a Trinity burst that doesn't clear the grid gives you one free round but wipes the Win Multiplier first.",
+  "demoUrl": "https://released.playngonetwork.com/casino/ContainerLauncher?pid=2&gid=sweetalchemy100&lang=en_GB&practice=1&channel=desktop&demo=2",
+  "pros": [
+    "Witch Powers fire on non-winning spins to transform, add or remove symbols",
+    "Win Multiplier builds up to x100",
+    "Clear Grid Prize pays a 50x Win Multiplier outside the Trinity feature",
+    "You choose the witch who sets the free spins count and non-winning effect",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "Win Multiplier resets before a Trinity free round unless Free Spins trigger",
+    "Free Spins only come from clearing the grid during the Trinity feature",
+    "Official page doesn't state the grid size or spin counts per witch",
+    "Play'n GO's page doesn't publish RTP, volatility or max win"
+  ],
+  "image": "/thumbs/play-n-go/sweet-alchemy-100.webp",
+  "related": [
+    "moon-princess",
+    "sugar-rush",
+    "rise-of-olympus"
+  ],
+  "sources": [
+    "https://www.playngo.com/games/sweet-alchemy-100"
+  ],
+  "verified": true,
+  "lastVerified": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "addedAt": "2026-12-20",
+  "author": "editorial-team"
+}
