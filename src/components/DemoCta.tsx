@@ -4,7 +4,6 @@ import { track } from './Analytics';
 import { FEATURES } from '@/lib/config';
 import { geoAllowed, geoExcluded, orderCasinos } from '@/lib/geo-match';
 import type { TrustFacts } from '@/lib/types';
-import { trustLine } from '@/lib/trust';
 
 export type CtaCasino = { slug: string; name: string; geos: string[]; bonus: Record<string, string>; terms: string; cta?: string; sweeps?: boolean; logo?: string; logoLight?: boolean; badge?: string; offer?: Record<string, { title: string; sub?: string }>; trust?: TrustFacts; rank?: Record<string, number> };
 
@@ -108,7 +107,6 @@ export function DemoCta({ casinos, slotName, slotKey, t }: { casinos: CtaCasino[
         ) : <strong className="dcp-name">{c.name}</strong>}
         <strong className="dcp-bonus">{offer ? offer.title : bonus}</strong>
         {offer?.sub ? <span className="dcp-sub">{offer.sub}</span> : null}
-        {c.trust ? <span className="dcp-trust">{trustLine(c.trust)} · <a href={`/casinos/${c.slug}`} target="_blank" rel="noopener">{L.why}</a></span> : null}
         <a className="btn btn-primary dcp-go" {...(c.slug === 'example' ? { href: '#', onClick: (e: React.MouseEvent) => e.preventDefault() } : { href: `/go/${c.slug}?src=demo-cta&slot=${encodeURIComponent(slotKey)}`, target: '_blank', 'data-event': 'affiliate_click' })} rel="sponsored nofollow noopener">
           {c.cta ?? (offer?.title && /\d/.test(offer.title) ? `Get ${offer.title.replace(/^Up to/i, 'up to')}` : L.claim)}
         </a>
