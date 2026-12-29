@@ -1035,3 +1035,15 @@ body { background-image: radial-gradient(60% 420px at 85% -60px, rgba(139,92,246
 @media (max-width: 520px) { .casino-grid:not(.casino-grid-all) { grid-template-columns: 1fr; } }
 @media (max-width: 640px) { .casino-grid > .casino-tile .casino-offer { font-size: 1.15rem; } .stat-strip dd { font-size: 1.45rem; } }
 @media (prefers-reduced-motion: reduce) { .hero .btn-primary::after, .casino-grid > .casino-tile:first-child, .casino-grid > .casino-tile:first-child .casino-get::after { animation: none; } }
+
+/* Slot page v3 (29 Dec): same button and card style as the homepage; text areas stay calm */
+.demo-facade .demo-cta, .cta-stack .btn-primary, .play-bar { background: linear-gradient(180deg, #7dff6f 0%, #4BB543 55%, #2f8f2a 100%); color: #04140a; font-weight: 900; box-shadow: 0 8px 26px rgba(75,181,67,.5); }
+.cta-stack .btn-primary { position: relative; overflow: hidden; border-radius: 10px; }
+.cta-stack .btn-primary::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.4), transparent); transform: skewX(-20deg); animation: h3-sweep 3.2s ease-in-out infinite; }
+.side-card { border: 2px solid transparent; border-radius: 14px; background: linear-gradient(180deg, #181d2c 0%, #0e121b 100%) padding-box, linear-gradient(160deg, #4BB543, #8b5cf6 55%, #ff2e63) border-box; }
+.side-card .score { background: linear-gradient(90deg, #ffd23f, #4BB543); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.pfr-logos a { border: 1px solid rgba(255,210,63,.35); transition: transform .15s, box-shadow .15s; }
+.pfr-logos a:hover { transform: translateY(-2px); box-shadow: 0 0 16px rgba(255,210,63,.4); }
+.pfr-label { color: #ffd23f; }
+.slot-kicker { color: #c9b8ff; }
+@media (prefers-reduced-motion: reduce) { .cta-stack .btn-primary::after { animation: none; } }
