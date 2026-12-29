@@ -80,7 +80,7 @@ export function CasinoModuleClient({ casinos, title, context, slotName, t, all }
           <div className="notice offshore-notice" role="note"><strong>{L.offshoreTitle}</strong> {L.offshoreText}</div>
         ) : null}
         {list.length === 0 ? <p className="muted">{L.none}</p> : null}
-        <ol className={`casino-grid${showAll ? '' : ' collapsed'}`}>
+        <ol className={`casino-grid${showAll || list.length <= 4 ? '' : ' collapsed'}`}>
           {list.map((c, i) => {
             const o = offerFor(c);
             return (
@@ -155,7 +155,7 @@ export function CasinoModuleClient({ casinos, title, context, slotName, t, all }
             </ol>
           </>
         ) : null}
-        {!showAll && list.length > 3 ? <button type="button" className="btn btn-ghost casino-more" onClick={() => setShowAll(true)}>{(L.showAll ?? 'Show all {n} casinos').replace('{n}', String(list.length))}</button> : null}
+        {!showAll && list.length > 4 ? <button type="button" className="btn btn-ghost casino-more" onClick={() => setShowAll(true)}>{(L.showAll ?? 'Show all {n} casinos').replace('{n}', String(list.length))}</button> : null}
         </>
       )}
       <p className="muted small">
