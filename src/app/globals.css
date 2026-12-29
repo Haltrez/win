@@ -1051,3 +1051,9 @@ body { background-image: radial-gradient(60% 420px at 85% -60px, rgba(139,92,246
 .cta-stack .btn-primary { animation: dcp-btn 1.8s ease-in-out infinite; min-height: 58px; font-size: 1.1rem; }
 .cta-stack .btn-primary::after { background: linear-gradient(100deg, transparent, rgba(255,255,255,.65), transparent); }
 @media (prefers-reduced-motion: reduce) { .cta-stack .btn-primary { animation: none; } }
+
+/* Casino list + review pages v3: centred card rows, gradient heading bar */
+.casinos > h2 { background: linear-gradient(90deg, #fff 20%, #ffd23f 70%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.casinos > h2::after { background: linear-gradient(90deg, #4BB543, #ffd23f, #ff2e63); width: 120px; }
+.casinos-all-h { color: #ffd23f; }
+@media (min-width: 640px) { .casino-grid:not(.casino-grid-all) { grid-template-columns: repeat(auto-fit, minmax(240px, 290px)); justify-content: center; } }
