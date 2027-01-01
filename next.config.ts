@@ -24,16 +24,23 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
   trailingSlash: false,
+  // Inlined at build, so server HTML and the browser agree on the year. Reading the clock in both broke hydration on
+  // 1 January, when the browser said 2027 and the prebuilt pages still said 2026.
+  env: { BUILD_YEAR: String(new Date().getFullYear()) },
   images: {
     formats: ['image/avif', 'image/webp'],
     // Add provider press-kit / CDN hosts here once image licensing is in place.
     remotePatterns: [],
+    // Files in /public, plus the guide artwork route (its version query must match guideArt() in src/lib/config.ts).
+    localPatterns: [{ pathname: '/**', search: '' }, { pathname: '/og/guide/**', search: '?v=3' }],
   },
   async headers() {
     return [
       { source: '/:path*', headers: securityHeaders },
       // Affiliate redirects must never be indexed or cached by shared caches.
       { source: '/go/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }, { key: 'Cache-Control', value: 'private, no-store' }] },
+      // Logos in /public default to max-age=0. Keep them for a day, then refresh in the background.
+      { source: '/:dir(casinos|providers)/:file(.+\\.(?:svg|png|webp|jpg|avif))', headers: [{ key: 'Cache-Control', value: 'public, max-age=86400, stale-while-revalidate=604800' }] },
       ...languageHeaders,
     ];
   },

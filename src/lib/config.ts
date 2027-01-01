@@ -28,7 +28,8 @@ export const SITE = {
   /** Role addresses on the domain (Namecheap Private Email aliases). Never a personal address. */
   contacts: { partners: 'partners@scatterdrop.com', press: 'press@scatterdrop.com', hello: 'hello@scatterdrop.com' },
   /** Year used in "best X slots [year]" titles. Computed at build time. */
-  year: new Date().getFullYear(),
+  /** Fixed at build time (next.config.ts), never read from the visitor's clock. */
+  year: Number(process.env.BUILD_YEAR) || new Date().getFullYear(),
 } as const;
 
 export const RG = {
@@ -67,3 +68,6 @@ const ALL_NAV = [
 export const NAV_CTA = { href: '/casinos', label: 'Casinos' } as const;
 
 export const NAV = ALL_NAV.filter((n) => !('realMoney' in n) || FEATURES.realMoney);
+
+/** Guide artwork. Bump the version here and in next.config.ts (images.localPatterns) together. */
+export const guideArt = (slug: string) => `/og/guide/${slug}?v=3`;

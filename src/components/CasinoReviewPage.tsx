@@ -44,7 +44,7 @@ export function CasinoReviewPage({ c }: { c: Casino }) {
   const avail = availability(c);
   const studios = c.providers.map(getProvider).filter(Boolean).slice(0, 12);
   const slots = getSlotsForCasino(c.providers, 8);
-  const year = new Date().getFullYear();
+  const year = SITE.year;
   const faq = [
     { q: `What is the ${c.name} welcome offer?`, a: `${o.title}${o.sub ? ` – ${o.sub}` : ''}.${t?.wagering ? ` Wagering: ${t.wagering}.` : ''}${c.promoCode ? ` Enter the promo code ${c.promoCode} when you register.` : ' No promo code is needed; the offer is applied through our link.'} ${c.terms}` },
     { q: `Is ${c.name} licensed?`, a: t?.regulator ? `${c.name} lists a ${t.regulator} licence${c.licenses?.[0] ? ` (${c.licenses[0]})` : ''}. We checked this on the operator's site${t.checked ? ` on ${fmtDate(t.checked)}` : ''}; licences can change, so check the footer of the casino before you deposit.` : `${c.name} states its licence in the footer of its site. We don't list regulators we couldn't confirm, so check there before you deposit.` },

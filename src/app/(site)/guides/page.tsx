@@ -1,4 +1,6 @@
+import Image from 'next/image';
 import Link from 'next/link';
+import { guideArt } from '@/lib/config';
 import { getGuides } from '@/lib/data';
 import { buildMetadata } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
@@ -22,8 +24,7 @@ export default function Guides() {
             {gs.filter((g) => g.category === cat).map((g) => (
               <article key={g.slug} className="info-card guide-card">
                 <Link href={`/guides/${g.slug}`} className="guide-thumb" aria-hidden tabIndex={-1}>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={`/og/guide/${g.slug}?v=3`} alt="" width={600} height={315} loading="lazy" />
+                  <Image src={guideArt(g.slug)} alt="" width={600} height={315} sizes="(max-width: 640px) 100vw, 380px" />
                 </Link>
                 <h3><Link href={`/guides/${g.slug}`}>{g.title}</Link></h3>
                 <p className="muted small">{g.description}</p>

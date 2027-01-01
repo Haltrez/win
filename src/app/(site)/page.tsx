@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { RecentSlots } from '@/components/RecentSlots';
 import { getGuides, getProviders, getSlots, getSlotsByProvider, getCasinos } from '@/lib/data';
@@ -5,7 +6,7 @@ import { getCategories, getCategorySlots } from '@/lib/categories';
 import { abs, buildMetadata } from '@/lib/seo';
 import { JsonLd } from '@/components/JsonLd';
 import { webPage } from '@/lib/schema';
-import { FEATURES, SITE } from '@/lib/config';
+import { FEATURES, SITE, guideArt } from '@/lib/config';
 import { SlotThumb } from '@/components/SlotThumb';
 import { Subscribe } from '@/components/Subscribe';
 import { TableArt } from '@/components/TableArt';
@@ -119,8 +120,7 @@ export default function Home() {
           {guides.map((g) => (
             <article key={g!.slug} className="info-card guide-card">
               <Link prefetch={false} href={`/guides/${g!.slug}`} className="guide-thumb" aria-hidden tabIndex={-1}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={`/og/guide/${g!.slug}?v=3`} alt="" width={600} height={315} loading="lazy" />
+                <Image src={guideArt(g!.slug)} alt="" width={600} height={315} sizes="(max-width: 640px) 100vw, 380px" />
               </Link>
               <h3><Link prefetch={false} href={`/guides/${g!.slug}`}>{g!.title}</Link></h3>
               <p className="muted small">{g!.description}</p>
