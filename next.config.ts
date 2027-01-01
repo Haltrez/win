@@ -31,8 +31,6 @@ const nextConfig: NextConfig = {
     formats: ['image/avif', 'image/webp'],
     // Add provider press-kit / CDN hosts here once image licensing is in place.
     remotePatterns: [],
-    // Files in /public, plus the guide artwork route (its version query must match guideArt() in src/lib/config.ts).
-    localPatterns: [{ pathname: '/**', search: '' }, { pathname: '/og/guide/**', search: '?v=3' }],
   },
   async headers() {
     return [

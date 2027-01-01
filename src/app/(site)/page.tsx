@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import { RecentSlots } from '@/components/RecentSlots';
 import { getGuides, getProviders, getSlots, getSlotsByProvider, getCasinos } from '@/lib/data';
@@ -120,7 +119,8 @@ export default function Home() {
           {guides.map((g) => (
             <article key={g!.slug} className="info-card guide-card">
               <Link prefetch={false} href={`/guides/${g!.slug}`} className="guide-thumb" aria-hidden tabIndex={-1}>
-                <Image src={guideArt(g!.slug)} alt="" width={600} height={315} sizes="(max-width: 640px) 100vw, 380px" />
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={guideArt(g!.slug)} alt="" width={760} height={399} loading="lazy" />
               </Link>
               <h3><Link prefetch={false} href={`/guides/${g!.slug}`}>{g!.title}</Link></h3>
               <p className="muted small">{g!.description}</p>

@@ -69,5 +69,5 @@ export const NAV_CTA = { href: '/casinos', label: 'Casinos' } as const;
 
 export const NAV = ALL_NAV.filter((n) => !('realMoney' in n) || FEATURES.realMoney);
 
-/** Guide artwork. Bump the version here and in next.config.ts (images.localPatterns) together. */
-export const guideArt = (slug: string) => `/og/guide/${slug}?v=3`;
+/** Small guide artwork for cards (src/app/og/guide/[slug]/card). Bump the version when the artwork changes. */
+export const guideArt = (slug: string) => `/og/guide/${slug}/card?v=1`;
