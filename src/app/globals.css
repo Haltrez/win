@@ -308,11 +308,13 @@ h2 { font-size: clamp(1.25rem, 2.4vw, 1.6rem); margin-top: 2em; }
 .provider-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 6px; }
 .provider-strip img { width: 100%; height: auto; border-radius: 4px; display: block; }
 .logo-tiles { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
-.logo-tiles a { display: flex; flex-direction: column; gap: 8px; padding: 8px; border: 1px solid var(--line); border-radius: 4px; background: var(--card); color: var(--text); text-decoration: none; transition: border-color .15s; }
+.logo-tiles a { display: flex; flex-direction: column; gap: 10px; height: 100%; padding: 8px 8px 12px; border: 1px solid var(--line); border-radius: 4px; background: var(--card); color: var(--text); text-decoration: none; transition: border-color .15s; }
 .logo-tiles a:hover { border-color: var(--brand); text-decoration: none; }
-.logo-tiles .logo-md { height: 64px; }
-.logo-tile-meta { display: flex; justify-content: space-between; font-weight: 700; font-size: .9rem; padding: 0 4px 2px; }
-.logo-tile-meta .count { color: var(--muted); font-weight: 500; }
+.logo-tiles .logo-md { height: 76px; padding: 0 12px; overflow: hidden; }
+.logo-tiles .logo-md img { width: 100%; max-width: 128px; height: 36px; max-height: 36px; object-fit: contain; }
+.logo-tile-meta { display: flex; flex-direction: column; gap: 2px; text-align: center; font-weight: 700; font-size: .9rem; line-height: 1.25; }
+.logo-tile-meta .name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.logo-tile-meta .count { color: var(--muted); font-weight: 500; font-size: .82rem; }
 .provider-head { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: .4em; }
 .provider-head h1 { margin: 0; }
 .provider-head .logo-md { width: 180px; }

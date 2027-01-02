@@ -108,9 +108,9 @@ export default function Home() {
         <ul className="logo-tiles">
           {providers.map(({ p, n }) => (
             <li key={p.slug}>
-              <Link prefetch={false} href={`/providers/${p.slug}`} aria-label={`${p.name} – ${n} slots`}>
+              <Link prefetch={false} href={`/providers/${p.slug}`} aria-label={`${p.name} – ${n} ${n === 1 ? 'slot' : 'slots'}`}>
                 <ProviderLogo p={p} size="md" />
-                <span className="logo-tile-meta">{p.name} <span className="count">{n}</span></span>
+                <span className="logo-tile-meta"><span className="name">{p.name}</span> <span className="count">{n} {n === 1 ? 'slot' : 'slots'}</span></span>
               </Link>
             </li>
           ))}
