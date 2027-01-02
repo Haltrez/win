@@ -1,0 +1,63 @@
+{
+  "slug": "paradox-atelier",
+  "name": "Paradox Atelier",
+  "provider": "anubbis",
+  "rtp": null,
+  "volatility": null,
+  "maxWin": null,
+  "releaseDate": null,
+  "reels": "5x3",
+  "winType": "30 paylines",
+  "mechanics": [
+    "paylines",
+    "free-spins",
+    "bonus-buy"
+  ],
+  "themes": [
+    "fantasy"
+  ],
+  "features": [
+    {
+      "name": "Prize wheel",
+      "description": "Three or more Bonus symbols anywhere open a wheel that spins once to reveal the prize."
+    },
+    {
+      "name": "Free Spins",
+      "description": "Three or more Free Spins symbols award the number of spins shown in the paytable."
+    },
+    {
+      "name": "Wild",
+      "description": "Wilds substitute for regular symbols to help complete lines."
+    },
+    {
+      "name": "Bonus Buy",
+      "description": "The Bonus Buy button sells three packs of spins picked by a wheel: 4–16, 5–35 or 10–50 spins, costing 10, 20 or 30 times the bet."
+    }
+  ],
+  "review": "Paradox Atelier is an Anubbis slot drawn like an old engraving, full of impossible staircases, looping shapes and repeating birds and fish. Fans of optical-illusion art will recognise the style straight away. The studio's free demo is on this page.\n\nUnder the artwork is a traditional slot. It has 5 reels, 3 rows and 30 bet lines, and wins need three or more matching symbols starting on reel one. The lizard is the top symbol on the first paytable page and pays $50 for five at the demo's $3 bet, or just under 17 times the stake.\n\nThere are two features, and they don't overlap. Three or more Bonus symbols anywhere on the reels open a prize wheel, which spins to show the amount you win. Three or more Free Spins symbols award the number of spins shown in the paytable, played automatically at the bet that triggered them. Neither symbol has to sit on a payline.\n\nWhat you won't find is anything more modern. The studio lists no multipliers, cascades or special Wilds here, so this is the plainest of the Anubbis games we cover. Some players will like that, and others will find it empty after a while.\n\nThe Bonus Buy button offers 4–16, 5–35 or 10–50 spins for 10, 20 or 30 times the bet, with a wheel choosing the number. The averages shown work out at about one bet per spin.\n\nAnubbis has not published an RTP, max win or volatility rating for Paradox Atelier, so we can't say how it compares on value. Check the information screen at the casino first.\n\nPlay it for the art and the simple rules. If you want more going on, [Emberbound Odyssey](/slots/anubbis/emberbound-odyssey) also uses 30 lines but adds cascades and a rising multiplier.",
+  "demoUrl": "https://anubbis.com/demo/openGame?id=192&lang=en&redirect=true",
+  "pros": [
+    "Distinctive optical-illusion artwork",
+    "Wheel bonus and free spins trigger separately",
+    "Simple rules on 30 lines",
+    "Full game playable in the official free demo"
+  ],
+  "cons": [
+    "No published RTP, max win or volatility rating",
+    "No multipliers or special Wilds",
+    "Line wins are small next to the stake"
+  ],
+  "image": "/thumbs/anubbis/paradox-atelier.webp",
+  "related": [
+    "emberbound-odyssey",
+    "velvet-getaway"
+  ],
+  "sources": [
+    "https://anubbis.com/games/paradox-atelier/"
+  ],
+  "verified": true,
+  "lastVerified": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "author": "editorial-team"
+}

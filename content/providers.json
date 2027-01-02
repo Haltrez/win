@@ -412,5 +412,23 @@
   ],
   "description": "AdvantPlay is a B2B game studio founded in 2023 that ships slots alongside provably fair originals, with every character and symbol drawn by its in-house artists rather than taken from stock. Its slot catalogue mixes classic line games with ways, scatter-pays and cluster-pays grids, and many titles add cascading reels, collect features or a Hold and Win bonus. Published default RTPs sit around 97% across almost the whole range, which is unusually high for the industry, while max wins run from a few hundred to several hundred thousand times the stake. The studio publishes a free demo for every game on its official site.",
   "logo": "/providers/advantplay.png"
+ },
+ {
+  "slug": "anubbis",
+  "name": "Anubbis",
+  "licenses": [],
+  "website": "https://anubbis.com",
+  "demoDomains": [
+   "anubbis.com"
+  ],
+  "tier": 3,
+  "signatureMechanics": [
+   "Moving Wilds",
+   "Expanding Wild respins",
+   "Cascades with a rising multiplier",
+   "Personal jackpots"
+  ],
+  "description": "Anubbis is a small game studio whose catalogue covers slots, bingo, keno, scratch cards and crash games. Its slots are built on a handful of shared formats, such as 1,024 ways with moving Wilds, 10-line games with expanding Wild respins, 30-line cascades and 5x5 cluster boards, each released with many different hand-drawn looks. We review one or two games of each format, since the others mostly change the artwork. The studio describes its RTP as configurable, and the figures it has confirmed to us are 93% and 94%, which is low for online slots. It does not publish max wins or volatility ratings yet. Every slot has a free demo.",
+  "logo": "/providers/anubbis.png"
  }
 ]
