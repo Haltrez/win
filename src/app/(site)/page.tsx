@@ -11,6 +11,7 @@ import { Subscribe } from '@/components/Subscribe';
 import { TableArt } from '@/components/TableArt';
 import { SlotRail } from '@/components/SlotCard';
 import { CasinoModule } from '@/components/CasinoModule';
+import { Spotlight } from '@/components/Spotlight';
 import { ProviderLogo } from '@/components/ProviderLogo';
 
 export const metadata = buildMetadata({
@@ -52,7 +53,9 @@ export default function Home() {
   return (
     <>
       <JsonLd data={webPage('/', `${SITE.name}: free slot demos, blackjack and roulette`, abs('/opengraph-image'), 'Popular slot artwork with the Scatter Drop logo')} />
-      <section className="hero">
+      <Spotlight />
+      <section className="hero hero-split">
+        <div className="hero-main">
         <h1>Play free: {slots.length.toLocaleString()} slot demos, blackjack, roulette and more</h1>
         <p>
           Official slot demos and our own free table games – no sign-up, no deposit – with the numbers that matter: RTP, volatility, max win,
@@ -62,6 +65,7 @@ export default function Home() {
           <Link prefetch={false} className="btn btn-primary btn-lg" href="/slots"><span className="demo-play" aria-hidden /> Play {slots.length.toLocaleString()} free demos</Link>
           <form action="/random" method="get" className="random-form"><button type="submit" className="btn btn-outline btn-lg">Random demo</button></form>
           <Link prefetch={false} className="btn btn-outline btn-lg" href="/tools/slot-finder">Find my slot</Link>
+        </div>
         </div>
         <ul className="quick" aria-label="Popular lists">
           {QUICK.map(([href, label, icon]) => <li key={href}><Link prefetch={false} href={href}><span className="quick-ico" aria-hidden>{icon}</span>{label}</Link></li>)}

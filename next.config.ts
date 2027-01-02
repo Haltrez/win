@@ -52,6 +52,9 @@ const nextConfig: NextConfig = {
       { source: '/slot/:provider/:slot', destination: '/slots/:provider/:slot', permanent: true },
       { source: '/provider/:provider', destination: '/providers/:provider', permanent: true },
       { source: '/category/:slug', destination: '/best/:slug', permanent: true },
+      // Automatic comparison pairs that no longer exist (404s in Search Console)
+      ...['le-prechaun', 'le-viking', 'le-bunny', 'le-pharaoh'].map((s) => ({ source: `/compare/le-zeus-vs-${s}`, destination: `/slots/hacksaw-gaming/${s}`, permanent: true })),
+      { source: '/compare/big-bass-bonanza-vs-big-bass-halloween', destination: '/slots/pragmatic-play/big-bass-halloween', permanent: true },
     ];
   },
 };

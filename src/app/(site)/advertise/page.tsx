@@ -21,11 +21,11 @@ export default function Page() {
         <h1>Advertise on {SITE.name}</h1>
         <p>Launching a new slot? Put it in front of people who come here to try demos. {SITE.name} covers {getSlots().length.toLocaleString('en-US')} slots, with specs taken from the studios themselves.</p>
       </div>
-      <section className="cards-3 ad-offers" aria-label="Prices">
+      <section className="cards-3 price-cards" aria-label="Prices">
         {OFFERS.map((o) => (
           <article key={o.name} className="info-card">
             <h2>{o.name}</h2>
-            <p className="ad-price">From <strong>{o.price}</strong> {o.per}</p>
+            <p className="price-from">From <strong>{o.price}</strong> {o.per}</p>
             <ul>{o.points.map((x) => <li key={x}>{x}</li>)}</ul>
             <a className="btn btn-primary" href={mail(o.subject)}>Get a quote</a>
           </article>
