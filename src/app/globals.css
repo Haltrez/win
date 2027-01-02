@@ -1057,3 +1057,11 @@ body { background-image: radial-gradient(60% 420px at 85% -60px, rgba(139,92,246
 .casinos > h2::after { background: linear-gradient(90deg, #4BB543, #ffd23f, #ff2e63); width: 120px; }
 .casinos-all-h { color: #ffd23f; }
 @media (min-width: 640px) { .casino-grid:not(.casino-grid-all) { grid-template-columns: repeat(auto-fit, minmax(240px, 290px)); justify-content: center; } }
+
+/* Advertise page */
+.ad-offers { margin: 20px 0 28px; }
+.ad-offers .info-card { display: flex; flex-direction: column; }
+.ad-offers h2 { margin: 0; font-size: 1.2rem; }
+.ad-offers ul { margin: 0 0 18px; padding-left: 18px; flex: 1; }
+.ad-offers li { margin: 6px 0; }
+.ad-price { margin: 8px 0 12px; } .ad-price strong { font-size: 2rem; margin: 0 4px; }

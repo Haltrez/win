@@ -59,6 +59,7 @@ export function Footer() {
               <li><Link prefetch={false} href="/privacy">Privacy &amp; cookies</Link></li>
               <li><Link prefetch={false} href="/terms">Terms</Link></li>
               <li><Link prefetch={false} href="/contact">Contact</Link></li>
+              <li><Link prefetch={false} href="/advertise">Advertise</Link></li>
               <li><a href={`mailto:${SITE.contacts.partners}`}>{SITE.contacts.partners}</a></li>
             </ul>
           </div>

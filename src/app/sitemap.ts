@@ -57,7 +57,7 @@ export default async function sitemap(props: { id: Promise<string> }): Promise<M
         // Casino pages and /bonuses: dated by the newest casino fact check, not the slot catalogue.
         ...(FEATURES.realMoney ? ['/bonuses', ...getCasinos().map((c) => `/casinos/${c.slug}`)].map((p) => ({ url: u(p), lastModified: getCasinos().reduce((m, c) => ((c.trust?.checked ?? '') > m ? c.trust!.checked! : m), '2026-11-30'), changeFrequency: 'weekly' as const, priority: 0.7 })) : []),
         ...getLetters().map((l) => ({ url: u(`/slots/a-z/${l}`), lastModified: latest, changeFrequency: 'weekly' as const, priority: 0.3 })),
-        ...['/about', '/how-we-review', ...(FEATURES.realMoney ? ['/affiliate-disclosure'] : []), '/responsible-gambling', '/contact', '/privacy', '/terms'].map((p) => ({ url: u(p), changeFrequency: 'yearly' as const, priority: 0.2 })),
+        ...['/about', '/how-we-review', ...(FEATURES.realMoney ? ['/affiliate-disclosure'] : []), '/responsible-gambling', '/contact', '/advertise', '/privacy', '/terms'].map((p) => ({ url: u(p), changeFrequency: 'yearly' as const, priority: 0.2 })),
       ];
   }
 }

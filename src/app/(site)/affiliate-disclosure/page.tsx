@@ -37,6 +37,8 @@ export default function Page() {
         </ul>
         <h2>What it can affect</h2>
         <p>We only list casinos we have commercial agreements with, and commercial terms may affect the order in casino comparison tables. We only show a casino to visitors from countries where it accepts players, and we link our responsible gambling resources next to every offer.</p>
+        <h2>Sponsored content</h2>
+        <p>Game studios can pay for a homepage spot or a launch article. These are always labelled &quot;Sponsored&quot; and never change a review, a score or a &quot;best of&quot; list. <Link href="/advertise">See what we offer</Link>.</p>
         <h2>Link labelling</h2>
         <p>Affiliate links are marked with <code>rel=&quot;sponsored&quot;</code> and routed via <code>/go/</code> URLs. We never use fake countdown timers, &quot;guaranteed win&quot; claims or other pressure tactics.</p>
         <p><Link href="/how-we-review">How we review slots and casinos →</Link></p>

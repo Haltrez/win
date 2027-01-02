@@ -14,7 +14,7 @@ export default function Page() {
         <p>Corrections, press and partnership enquiries – send us a message below. If you found an error in our slot data, include the slot name and the figure shown in the game&apos;s info screen; we aim to correct verified errors within 48 hours.</p>
         <h2>Email us</h2>
         <dl className="feature-list contact-emails">
-          <div><dt>Partnerships &amp; advertising</dt><dd><a href={`mailto:${SITE.contacts.partners}`}>{SITE.contacts.partners}</a></dd></div>
+          <div><dt>Partnerships &amp; <a href="/advertise">advertising</a></dt><dd><a href={`mailto:${SITE.contacts.partners}`}>{SITE.contacts.partners}</a></dd></div>
           <div><dt>Press &amp; data requests</dt><dd><a href={`mailto:${SITE.contacts.press}`}>{SITE.contacts.press}</a></dd></div>
           <div><dt>Everything else, including corrections</dt><dd><a href={`mailto:${SITE.contacts.hello}`}>{SITE.contacts.hello}</a></dd></div>
         </dl>
