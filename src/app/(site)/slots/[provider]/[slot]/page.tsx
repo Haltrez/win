@@ -77,18 +77,6 @@ function featureHeading(s: Slot): string {
   return `${s.name} features: ${list}`;
 }
 
-/** True when `src` is an http(s) URL on the provider's own website (same registrable host, `www.` ignored, subdomains allowed). */
-function isProviderUrl(src: string, website: string): boolean {
-  if (!/^https?:\/\//.test(src)) return false;
-  try {
-    const host = new URL(src).hostname.replace(/^www\./, '').toLowerCase();
-    const own = new URL(website).hostname.replace(/^www\./, '').toLowerCase();
-    return host === own || host.endsWith(`.${own}`);
-  } catch {
-    return false;
-  }
-}
-
 function pickGuides(s: Slot) {
   const all = getGuides();
   const want = [
@@ -186,14 +174,6 @@ export default async function SlotPage({ params }: { params: Promise<Params> }) 
             {FEATURES.realMoney && casinos.length > 1 ? <PlayForRealLogos casinos={casinos.filter((c) => c.logo).map((c) => ({ slug: c.slug, name: c.name, logo: c.logo!, logoLight: c.logoLight, geos: c.geos, rank: c.rank }))} slot={`${s.provider}/${s.slug}`} /> : null}
             <FavoriteButton id={`${s.provider}/${s.slug}`} name={s.name} url={url} />
           </div>
-          {/* Provenance next to the figures it backs. Only the provider's own game pages are linked (followed editorial sources);
-              any other URL (e.g. third-party RTP databases) is shown as plain text so the page never links out to affiliate sites. */}
-          <p className="muted small slot-sources" style={{ overflowWrap: 'anywhere' }}>
-            Data sources: {(s.sources ?? []).length ? (s.sources ?? []).map((src, i) => (
-              <span key={src}>{i ? '; ' : ''}{isProviderUrl(src, p.website) ? <a href={src} target="_blank" rel="noopener">{src}</a> : src}</span>
-            )) : 'provider game sheet'}.{' '}
-            {s.verified && s.lastVerified ? `Figures last verified ${fmtDate(s.lastVerified)}.` : 'Figures pending editorial verification.'} Spotted an error? <Link href="/contact">Tell us</Link>.
-          </p>
         </aside>
       </div>
 
