@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { marked } from 'marked';
 import { FEATURES, SITE } from '@/lib/config';
-import { getAuthor, getCasinosForProvider, getComparisons, getGuides, getProvider, getRelatedSlots, getSeries, seriesLabel, getSlot, getSlotBySlug, getSlots, getSlotsByProvider, slotUrl } from '@/lib/data';
+import { getAuthor, getCasinosForProvider, getComparisons, getGuides, getProvider, getSlotRail, getSeries, seriesLabel, getSlot, getSlotBySlug, getSlots, getSlotsByProvider, slotUrl } from '@/lib/data';
 import { getCategoriesForSlot } from '@/lib/categories';
 import { abs, buildMetadata, hasDemo, slotDescription, slotTitle } from '@/lib/seo';
 import { slotGame, webPage } from '@/lib/schema';
@@ -134,9 +134,7 @@ export default async function SlotPage({ params }: { params: Promise<Params> }) 
   const casinos = getCasinosForProvider(p.slug);
   const series = getSeries(s);
   const tryNext = (s.tryNext ?? []).map(getSlotBySlug).filter((x): x is Slot => Boolean(x));
-  // Over-fetch (12 plus one per series member, so big series such as Big Bass cannot empty the rail), then drop series members
-  // (already linked from "Also see") and the curated "Try next" picks, then slice to 6.
-  const related = getRelatedSlots(s, 12 + series.length).filter((r) => !series.some((x) => x.slug === r.slug) && !tryNext.includes(r)).slice(0, 6);
+  const related = getSlotRail(s);
   const cats = getCategoriesForSlot(s);
   const comparisons = getComparisons().filter((c) => c.a.slug === s.slug || c.b.slug === s.slug);
   const guides = pickGuides(s);

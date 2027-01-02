@@ -152,6 +152,16 @@ function fnv1a(str: string): number {
   return h >>> 0;
 }
 
+/** Shared mechanics ×1 + shared themes ×2 + same provider +2 + same published volatility +1. */
+function similarity(a: Slot, b: Slot): number {
+  let score = 0;
+  for (const m of b.mechanics) if (a.mechanics.includes(m)) score += 1;
+  for (const t of b.themes) if (a.themes.includes(t)) score += 2;
+  if (b.provider === a.provider) score += 2;
+  if (b.volatility && b.volatility === a.volatility) score += 1;
+  return score;
+}
+
 /**
  * Related slots: explicit editorial picks (`related`) first, then a similarity score on mechanics/themes/provider/volatility.
  *
@@ -178,12 +188,7 @@ export function getRelatedSlots(slot: Slot, limit = 6): Slot[] {
   for (const s of getSlots()) {
     // Identity check on purpose: getSlotBySlug returns the same memoised instances as getSlots().
     if (s.slug === slot.slug || picked.includes(s)) continue;
-    let score = 0;
-    for (const m of s.mechanics) if (slot.mechanics.includes(m)) score += 1;
-    for (const t of s.themes) if (slot.themes.includes(t)) score += 2;
-    if (s.provider === slot.provider) score += 2;
-    if (s.volatility && s.volatility === slot.volatility) score += 1;
-    scored.push({ s, score, same: s.provider === slot.provider, tie: fnv1a(`${slot.slug}|${s.slug}`) });
+    scored.push({ s, score: similarity(slot, s), same: s.provider === slot.provider, tie: fnv1a(`${slot.slug}|${s.slug}`) });
   }
   scored.sort((a, b) => b.score - a.score || a.tie - b.tie || a.s.slug.localeCompare(b.s.slug));
 
@@ -210,6 +215,51 @@ export function getRelatedSlots(slot: Slot, limit = 6): Slot[] {
   }
   return [...picked, ...out].slice(0, limit);
 }
+
+/** Every slot page should be linked from the "Play next" rail (or "Try next") of at least this many other slot pages. */
+const MIN_INBOUND = 3;
+/** At most this many games are added to one page's rail to reach MIN_INBOUND. */
+const MAX_EXTRA = 3;
+
+/**
+ * "Play next" rails for the whole catalogue: the 6 related slots of each page, plus up to MAX_EXTRA more so that slots
+ * few pages link to get at least MIN_INBOUND links. An added game goes to the most similar pages that have room, so the
+ * original six never change. Series members (linked from "Also see") and "Try next" picks are left out of the rail.
+ */
+const getRails = () =>
+  memo('rails', () => {
+    const slots = getSlots();
+    const rails = new Map<Slot, Slot[]>();
+    const skip = new Map<Slot, Set<Slot>>();
+    const inbound = new Map<Slot, number>(slots.map((s) => [s, 0]));
+    const extra = new Map<Slot, number>();
+    const add = (s: Slot) => inbound.set(s, (inbound.get(s) ?? 0) + 1);
+    for (const s of slots) {
+      const series = getSeries(s);
+      const tryNext = (s.tryNext ?? []).map(getSlotBySlug).filter((x): x is Slot => Boolean(x));
+      const out = new Set<Slot>([s, ...series, ...tryNext]);
+      // Over-fetch (12 plus one per series member), so big series such as Big Bass cannot empty the rail.
+      const rail = getRelatedSlots(s, 12 + series.length).filter((r) => !out.has(r)).slice(0, 6);
+      rails.set(s, rail);
+      skip.set(s, out);
+      rail.forEach(add);
+      tryNext.forEach(add);
+    }
+    const needy = slots.filter((s) => inbound.get(s)! < MIN_INBOUND).sort((a, b) => inbound.get(a)! - inbound.get(b)! || a.slug.localeCompare(b.slug));
+    for (const s of needy) {
+      const hosts = slots
+        .filter((h) => (extra.get(h) ?? 0) < MAX_EXTRA && !skip.get(h)!.has(s) && !rails.get(h)!.includes(s))
+        .map((h) => ({ h, score: similarity(h, s), tie: fnv1a(`${h.slug}|${s.slug}`) }))
+        .sort((a, b) => b.score - a.score || a.tie - b.tie);
+      for (const { h } of hosts.slice(0, MIN_INBOUND - inbound.get(s)!)) {
+        rails.get(h)!.push(s);
+        extra.set(h, (extra.get(h) ?? 0) + 1);
+        add(s);
+      }
+    }
+    return rails;
+  });
+export const getSlotRail = (slot: Slot): Slot[] => getRails().get(slot) ?? [];
 
 export function slotUrl(s: Pick<Slot, 'provider' | 'slug'>) {
   return `/slots/${s.provider}/${s.slug}`;
