@@ -10,6 +10,7 @@
   "winType": "Cluster pays",
   "mechanics": [
     "cluster-pays",
+    "cascades",
     "jackpot",
     "bonus-buy"
   ],
@@ -19,7 +20,7 @@
   "features": [
     {
       "name": "Cluster wins",
-      "description": "Four or more matching symbols that touch horizontally or vertically form a win."
+      "description": "Four or more matching symbols touching horizontally or vertically form a win. Winning groups clear and new symbols drop in."
     },
     {
       "name": "Personal Jackpot",
@@ -31,10 +32,10 @@
     },
     {
       "name": "Bonus Buy",
-      "description": "The Bonus Buy button sells three packs of spins picked by a wheel: 4–16, 5–35 or 10–50 spins, costing 10, 20 or 30 times the bet."
+      "description": "The Bonus Buy button sells three packs of free spins picked by a wheel: 4–16, 5–35 or 10–50 free spins, costing 10, 20 or 30 times the bet."
     }
   ],
-  "review": "Eclipse of Ra is an Egyptian cluster slot from Anubbis, drawn like an old adventure comic with scarabs, cobras, an ankh and a falcon-headed Wild. The studio's free demo is on this page.\n\nThere are no paylines. The board is 5 by 5, and a win needs four or more matching symbols touching at the sides, above or below. Diagonals don't count. Four is a low target, since many cluster slots ask for five, and the Wild can fill in for other symbols to complete a group.\n\nThe main goal is the jackpot meter on the right. Groups of four or more Jackpot symbols add to it, and when it reaches the displayed target, the pot is paid and a bonus opens with five items to pick from. In the demo we opened, the target showed $50 at a $0.10 bet, which is 500 times the stake. Progress is saved when you close the game, so a half-full meter will be waiting for you.\n\nKeep that saved progress in mind. A nearly full meter can tempt you to keep spinning, but it does not change the odds of the next spin.\n\nThe studio does not list free spins for this game. The Bonus Buy button sells packs of 4–16, 5–35 or 10–50 spins for 10, 20 or 30 times the bet, with a wheel choosing the number. The averages shown match the price, at about one bet per spin.\n\nAnubbis gives a 95% RTP for the demo. That is about a point below the usual 96%, and casinos may run a different version, so check the information screen first. Anubbis does not set a max win for the whole round. It gives a theoretical 10,200x the bet for a single drop, before any free spins, bonuses or further wins, so we leave the max win field blank. The studio rates the volatility as medium, which is its own rating and not a measured figure.\n\nIt suits players who like a long-term goal on a simple grid. If you prefer Egypt with free spins, [Book of Dead](/slots/play-n-go/book-of-dead) is the classic choice.",
+  "review": "Eclipse of Ra is an Egyptian cluster slot from Anubbis, drawn like an old adventure comic with scarabs, cobras, an ankh and a falcon-headed Wild. The studio's free demo is on this page.\n\nThere are no paylines. The board is 5 by 5, and a win needs four or more matching symbols touching at the sides, above or below. Diagonals don't count. Four is a low target, since many cluster slots ask for five, and the Wild can fill in for other symbols to complete a group. Winning groups then clear and new symbols drop in, so one spin can pay more than once. Bets run from $0.10 to $50 a spin.\n\nThe main goal is the jackpot meter on the right. Groups of four or more Jackpot symbols add to it, and when it reaches the displayed target, the pot is paid and a bonus opens with five items to pick from. In the demo we opened, the target showed $50 at a $0.10 bet, which is 500 times the stake. Progress is saved when you close the game, so a half-full meter will be waiting for you.\n\nKeep that saved progress in mind. A nearly full meter can tempt you to keep spinning, but it does not change the odds of the next spin.\n\nYou can't trigger free spins in normal play. The Bonus Buy button is the only way to get them, and it sells packs of 4–16, 5–35 or 10–50 for 10, 20 or 30 times the bet, with a wheel choosing the number. The averages shown match the price, at about one bet per spin.\n\nAnubbis gives a 95% RTP for the demo. That is about a point below the usual 96%, and casinos may run a different version, so check the information screen first. Anubbis does not set a max win for the whole round. It gives a theoretical 10,200x the bet for a single drop, before any free spins, bonuses or further wins, so we leave the max win field blank. The studio rates the volatility as medium, which is its own rating and not a measured figure.\n\nIt suits players who like a long-term goal on a simple grid. If you prefer Egypt with free spins, [Book of Dead](/slots/play-n-go/book-of-dead) is the classic choice.",
   "demoUrl": "https://anubbis.com/demo/openGame?id=509&lang=en&redirect=true",
   "pros": [
     "Wins start from only four touching symbols",
@@ -45,7 +46,7 @@
   "cons": [
     "95% RTP is below the usual 96%",
     "No max win given for the whole round",
-    "No free spins listed by the studio",
+    "Free spins only through the Bonus Buy",
     "Diagonal matches do not count"
   ],
   "image": "/thumbs/anubbis/eclipse-of-ra.webp",
