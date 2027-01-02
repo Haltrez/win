@@ -2,8 +2,8 @@
   "slug": "velvet-getaway",
   "name": "Velvet Getaway",
   "provider": "anubbis",
-  "rtp": null,
-  "volatility": null,
+  "rtp": 93.0,
+  "volatility": "medium",
   "maxWin": null,
   "releaseDate": null,
   "reels": "5x4",
@@ -35,7 +35,7 @@
       "description": "The Bonus Buy button sells three packs of spins picked by a wheel: 4–16, 5–35 or 10–50 spins, costing 10, 20 or 30 times the bet."
     }
   ],
-  "review": "Velvet Getaway is an Anubbis slot about a glamorous heist in an Art Deco city, with handcuffs, whisky glasses, a safe and a classic getaway car. The studio's free demo is on this page.\n\nIt uses 5 reels, 4 rows and 30 fixed lines that pay from left to right. The top symbol on the first paytable page, a man in a fedora, pays $50 for five at the demo's $3 bet. That is a little under 17 times the stake, so single line wins are modest and the features have to do the work.\n\nThe Wilds move. Each one steps one reel to the left on every following spin until it reaches reel one, so a Wild on the right side stays useful for several spins. Changing the coin size clears any Wilds that are still on the move, so settle on a stake first.\n\nThe bonus is the most interesting part. Three or more Bonus symbols, shown as a safe, open a pick game that moves up row by row. You choose a covered item in each row, and the prizes add up until the round ends. Free spins are a separate feature and need three or more Scatters, shown as the getaway car.\n\nThe Bonus Buy button sells 4–16, 5–35 or 10–50 spins for 10, 20 or 30 times the bet, and a wheel picks the number. With averages of 10, 20 and 30 spins, you pay roughly the normal price on average.\n\nAnubbis has not published an RTP, max win or volatility rating for this game. The studio's figures we do have are 93% and 94%, so look at the information screen before you play for money.\n\nIt suits players who want a stylish crime theme and a pick game with some tension. [Wildside Cup](/slots/anubbis/wildside-cup) has the same moving Wilds with 1,024 ways in place of fixed lines.",
+  "review": "Velvet Getaway is an Anubbis slot about a glamorous heist in an Art Deco city, with handcuffs, whisky glasses, a safe and a classic getaway car. The studio's free demo is on this page.\n\nIt uses 5 reels, 4 rows and 30 fixed lines that pay from left to right. The top symbol on the first paytable page, a man in a fedora, pays $50 for five at the demo's $3 bet. That is a little under 17 times the stake, so single line wins are modest and the features have to do the work.\n\nThe Wilds move. Each one steps one reel to the left on every following spin until it reaches reel one, so a Wild on the right side stays useful for several spins. Changing the coin size clears any Wilds that are still on the move, so settle on a stake first.\n\nThe bonus is the most interesting part. Three or more Bonus symbols, shown as a safe, open a pick game that moves up row by row. You choose a covered item in each row, and the prizes add up until the round ends. Free spins are a separate feature and need three or more Scatters, shown as the getaway car.\n\nThe Bonus Buy button sells 4–16, 5–35 or 10–50 spins for 10, 20 or 30 times the bet, and a wheel picks the number. With averages of 10, 20 and 30 spins, you pay roughly the normal price on average.\n\nThe weak point is a 93% RTP, about three points below the usual 96%. Over the long run that means about 7 lost per 100 wagered. Anubbis does not set a max win for the whole round. It gives a theoretical 340x the bet for a single grid, before any free spins, bonuses or further wins, so we leave the max win field blank. The studio rates the volatility as medium, which is its own rating and not a measured figure.\n\nIt suits players who want a stylish crime theme and a pick game with some tension. [Wildside Cup](/slots/anubbis/wildside-cup) has the same moving Wilds with 1,024 ways in place of fixed lines.",
   "demoUrl": "https://anubbis.com/demo/openGame?id=151&lang=en&redirect=true",
   "pros": [
     "Row-by-row pick bonus builds up prizes",
@@ -44,7 +44,8 @@
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "No published RTP, max win or volatility rating",
+    "93% RTP is below the usual 96%",
+    "No max win given for the whole round",
     "Line wins are small next to the stake",
     "Changing the coin size removes moving Wilds"
   ],
@@ -60,5 +61,6 @@
   "lastVerified": "2027-01-02",
   "updatedAt": "2027-01-02",
   "addedAt": "2027-01-02",
-  "author": "editorial-team"
+  "author": "editorial-team",
+  "rtpSource": "provider"
 }

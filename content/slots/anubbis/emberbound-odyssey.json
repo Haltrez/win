@@ -2,8 +2,8 @@
   "slug": "emberbound-odyssey",
   "name": "Emberbound Odyssey",
   "provider": "anubbis",
-  "rtp": null,
-  "volatility": null,
+  "rtp": 95.0,
+  "volatility": "medium",
   "maxWin": null,
   "releaseDate": null,
   "reels": "5x3",
@@ -37,7 +37,7 @@
       "description": "Wins with the Jackpot symbol fill a personal meter that pays out when it reaches its target."
     }
   ],
-  "review": "Emberbound Odyssey is an Anubbis slot set in a fiery Greek underworld, with a thunder god, a dark-haired goddess and a warrior Wild drawn in a comic-book style. The studio's free demo is on this page.\n\nThe grid has 5 reels, 3 rows and 30 bet lines. Winning symbols clear and new ones fall into the gaps, so one paid spin can produce several wins. Each win in the chain moves the multiplier up a step, through x1, x2, x3 and x5. When a drop brings no win, it goes back to x1. The fourth win in a row is therefore worth five times what it would be at the start, and that is the moment the game is built around.\n\nThe side meter is a personal jackpot. Wins with the Jackpot symbol add to it, and reaching the target pays the amount to your balance. It belongs to you alone and is not shared with other players. In the demo we opened, the target showed $200 at a $3 bet, or about 67 times the stake, so see it as a medium prize and not a life-changing one. The rules say your progress is kept between visits.\n\nScatters award free spins at the bet that triggered them. Wilds help complete lines but do not replace Free Spins symbols. The demo also has a Bonus Buy button.\n\nAnubbis has not published an RTP, max win or volatility rating for this game. The studio's other figures that we have are 93% and 94%, and it says its RTP can be configured, so check the information screen before playing for money.\n\nIt suits players who enjoy chains of cascades on a small grid. The same multiplier idea is better known from [Gonzo's Quest](/slots/netent/gonzos-quest), which is a good game to compare it with.",
+  "review": "Emberbound Odyssey is an Anubbis slot set in a fiery Greek underworld, with a thunder god, a dark-haired goddess and a warrior Wild drawn in a comic-book style. The studio's free demo is on this page.\n\nThe grid has 5 reels, 3 rows and 30 bet lines. Winning symbols clear and new ones fall into the gaps, so one paid spin can produce several wins. Each win in the chain moves the multiplier up a step, through x1, x2, x3 and x5. When a drop brings no win, it goes back to x1. The fourth win in a row is therefore worth five times what it would be at the start, and that is the moment the game is built around.\n\nThe side meter is a personal jackpot. Wins with the Jackpot symbol add to it, and reaching the target pays the amount to your balance. It belongs to you alone and is not shared with other players. In the demo we opened, the target showed $200 at a $3 bet, or about 67 times the stake, so see it as a medium prize and not a life-changing one. The rules say your progress is kept between visits.\n\nScatters award free spins at the bet that triggered them. Wilds help complete lines but do not replace Free Spins symbols. The demo also has a Bonus Buy button.\n\nThe demo runs at 95% RTP, according to Anubbis. That is the joint highest of its seven games here but still about a point below the usual 96%, and the studio says its RTP can be configured, so check the information screen before playing for money. Anubbis does not set a max win for the whole round. It gives a theoretical 12,500x the bet for one drop at the x5 multiplier, before any free spins, bonuses or further wins, so we leave the max win field blank. The studio rates the volatility as medium, which is its own rating and not a measured figure.\n\nIt suits players who enjoy chains of cascades on a small grid. The same multiplier idea is better known from [Gonzo's Quest](/slots/netent/gonzos-quest), which is a good game to compare it with.",
   "demoUrl": "https://anubbis.com/demo/openGame?id=185&lang=en&redirect=true",
   "pros": [
     "Cascade multiplier climbs to x5",
@@ -46,7 +46,8 @@
     "Full game playable in the official free demo"
   ],
   "cons": [
-    "No published RTP, max win or volatility rating",
+    "95% RTP is below the usual 96%",
+    "No max win given for the whole round",
     "Multiplier resets as soon as a chain ends",
     "The personal jackpot is modest for its name"
   ],
@@ -62,5 +63,6 @@
   "lastVerified": "2027-01-02",
   "updatedAt": "2027-01-02",
   "addedAt": "2027-01-02",
-  "author": "editorial-team"
+  "author": "editorial-team",
+  "rtpSource": "provider"
 }
